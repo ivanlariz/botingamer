@@ -153,6 +153,11 @@ async function comando(env, chat, texto) {
     return publicarManual(env, chat, arg, MANUALES[orden]);
   }
 
+  if (orden === "/cupones") {
+    if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
+    return publicarCupones(env, chat, texto);
+  }
+
   if (orden === "/quitar" || orden === "/amazonfuera") {
     if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
     const id = arg.trim();
@@ -233,6 +238,55 @@ async function publicarManual(env, chat, arg, tienda) {
     { expirationTtl: MANUAL_DIAS * 86400 });
   const web = antes && antes > precio ? "y saldrá en la web en la próxima publicación (si la rebaja es de un 15 % o más)" : "(sin precio antes no sale en la web)";
   return responder(env, chat, `📣 Publicado en el canal (${env.CANAL}) ${web}.\nPara quitarlo de la web: \`/quitar ${id}\``);
+}
+
+// ---------- cupones generales de AliExpress (solo admin) ----------
+// /cupones [título]            <- primera línea
+// ESBF02 -2 13                 <- una línea por código: código, descuento y compra mínima (en cualquier orden)
+// https://s.click.aliexpress.com/e/_xxx   <- opcional: enlace de afiliado a la campaña
+// cualquier otra línea         <- nota que se añade tal cual (p. ej. «PayPal: -20€ extra»)
+// Publica la lista en el canal, la fija y desfija la anterior. Sin líneas, enseña la lista guardada.
+
+const USO_CUPONES = "Uso (cada código en su línea: código, descuento y compra mínima):\n```\n/cupones Black Friday\nESBF02 -2 13\nESBF06 -6 46\nESBF10 -10 65\nhttps://s.click.aliexpress.com/e/_xxxx\n```\nPuedes añadir líneas de texto como notas. El enlace (opcional) tiene que ser de afiliado.";
+
+async function publicarCupones(env, chat, texto) {
+  const lineas = texto.split("\n").map((l) => l.trim()).filter(Boolean);
+  const titulo = lineas.shift().replace(/^\/cupones(@\w+)?/i, "").trim() || "Cupones de AliExpress";
+  const cupones = [], notas = [];
+  let enlace = "";
+  for (const l of lineas) {
+    if (/^https?:\/\//.test(l)) { enlace = l.split(/\s+/)[0]; continue; }
+    const codigo = (l.match(/\b(?=[A-Z0-9]*[A-Z])(?=[A-Z0-9]*\d)[A-Z0-9]{4,}\b/) || [])[0];
+    const nums = codigo ? (l.replace(codigo, " ").match(/\d+(?:[.,]\d+)?/g) || []).map((n) => parseFloat(n.replace(",", "."))) : [];
+    if (codigo && nums.length >= 2) cupones.push({ codigo, descuento: Math.min(...nums), minimo: Math.max(...nums) });
+    else notas.push(l);
+  }
+  const guardado = await env.ALERTAS.get("cupones", "json");
+  if (!cupones.length) {
+    if (!guardado) return responder(env, chat, USO_CUPONES);
+    return responder(env, chat, `*Cupones fijados ahora* (${guardado.titulo}):\n` +
+      guardado.cupones.map((c) => `\`${c.codigo}\` -${c.descuento}€ desde ${c.minimo}€`).join("\n") + "\n\n" + USO_CUPONES);
+  }
+  if (enlace && !/s\.click\.aliexpress\.com\/e\//.test(enlace))
+    return responder(env, chat, "El enlace tiene que ser de afiliado (https://s.click.aliexpress.com/e/…), si no, no cobramos comisión.");
+
+  cupones.sort((a, b) => a.minimo - b.minimo);
+  const num = (n) => String(n).replace(".", ",");
+  let post = `🎟️ <b>${escapa(titulo.toUpperCase())}</b> #Publicidad\n\nCupones activos de AliExpress para España:\n`;
+  post += cupones.map((c) => `\n🛒 Desde ${num(c.minimo)}€ → <b>-${num(c.descuento)}€</b>\n✂️ <code>${escapa(c.codigo)}</code>`).join("\n");
+  if (notas.length) post += "\n\n" + notas.map((n) => "ℹ️ " + escapa(n)).join("\n");
+  post += "\n\n💡 Mete el código al pagar (toca el código para copiarlo). Pruébalos todos el primer día: los que funcionan se quedan guardados en tu cuenta durante la promo.";
+  if (enlace) post += `\n\n🔗 <a href="${enlace}">Entrar en AliExpress</a>`;
+
+  const r = await tg(env, "sendMessage", { chat_id: env.CANAL, text: post, parse_mode: "HTML", link_preview_options: { is_disabled: true } });
+  if (!r.ok) return responder(env, chat, `No se pudo publicar: ${r.description}`);
+  const id = r.result.message_id;
+  if (guardado?.mensaje && guardado.canal === String(env.CANAL))
+    await tg(env, "unpinChatMessage", { chat_id: env.CANAL, message_id: guardado.mensaje });
+  const fijar = await tg(env, "pinChatMessage", { chat_id: env.CANAL, message_id: id, disable_notification: true });
+  await env.ALERTAS.put("cupones", JSON.stringify({ titulo, cupones, notas, enlace, mensaje: id, canal: String(env.CANAL), cuando: new Date().toISOString() }));
+  return responder(env, chat, `📌 ${cupones.length} cupones publicados en el canal (${env.CANAL})` +
+    (fijar.ok ? " y fijados." : `, pero no pude fijarlos: ${fijar.description} (dale al bot el permiso de editar/fijar mensajes en el canal).`));
 }
 
 async function manualesVigentes(env) {
