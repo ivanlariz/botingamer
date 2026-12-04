@@ -25,8 +25,15 @@ MODO = os.environ.get("MODO", "pruebas").strip().lower()
 TRADEDOUBLER_TOKEN = os.environ.get("TRADEDOUBLER_TOKEN", "")
 # id del sitio Botín Gamer en TradeDoubler (vacío = el del feed, RetrodelNorte 3510234)
 TRADEDOUBLER_SITE = os.environ.get("TRADEDOUBLER_SITE", "")
+# id del feed -> (tienda, solo_gaming). Las generalistas pasan por el filtro gaming.
+# Todos aceptados en TradeDoubler (dic-2026). laTostadora (ropa) no se lee.
 TRADEDOUBLER_FEEDS = {
-    106116: "Xtralife",
+    106116: ("Xtralife", False),
+    49575: ("MediaMarkt", True),
+    50247: ("PCbox", True),
+    51903: ("Beep", True),
+    21529: ("ToysRus", True),
+    258932: ("La Tienda de las Licencias", True),
 }
 
 # --- Reglas de publicación ---
