@@ -205,7 +205,7 @@ def menu() -> str:
 <a class="logo" href="/" aria-label="Botín Gamer, inicio"><img class="logo-img" src="/img/logo.svg" alt="" width="38" height="38">Botín<b>Gamer</b></a>
 <form class="buscador" action="/" method="get" role="search"><input type="search" name="q" placeholder="Busca un juego, consola o accesorio…" aria-label="Buscar"></form>
 <nav class="cab-acciones"><a class="btn-alerta" href="/alertas/">🔔 Alertas</a><a class="btn-tg" href="https://t.me/{CANAL}">Telegram</a></nav>
-</div><nav class="ancho plataformas" aria-label="Plataformas"><a href="/">Todo</a>{plats}<span class="sep"></span><a href="/categoria/consolas/">Consolas</a><a href="/categoria/accesorios/">Accesorios</a><a href="/juegos-gratis/">🎁 Gratis</a><a href="/precios/">💶 Precios hoy</a></nav></header>"""
+</div><nav class="ancho plataformas" aria-label="Plataformas"><a href="/">Todo</a>{plats}<span class="sep"></span><a href="/categoria/consolas/">Consolas</a><a href="/categoria/accesorios/">Accesorios</a><a href="/mejores-chollos-semana/">🏆 Top semana</a><a href="/juegos-gratis/">🎁 Gratis</a><a href="/precios/">💶 Precios hoy</a></nav></header>"""
 
 
 def pie() -> str:
@@ -217,7 +217,7 @@ def pie() -> str:
 <p><a class="btn-tg" href="https://t.me/{CANAL}">Únete al canal de Telegram</a></p></div>
 <div><h3>Plataformas</h3><ul>{plats}</ul></div>
 <div><h3>Categorías</h3><ul>{cats}</ul></div>
-<div><h3>Botín Gamer</h3><ul><li><a href="/alertas/">Alertas de precio</a></li><li><a href="/precios/">Precio de consolas hoy</a></li><li><a href="/juegos-gratis/">Juegos gratis hoy</a></li><li><a href="https://t.me/{CANAL}">Canal de Telegram</a></li>
+<div><h3>Botín Gamer</h3><ul><li><a href="/alertas/">Alertas de precio</a></li><li><a href="/precios/">Precio de consolas hoy</a></li><li><a href="/juegos-gratis/">Juegos gratis hoy</a></li><li><a href="/mejores-chollos-semana/">Mejores chollos de la semana</a></li><li><a href="https://t.me/{CANAL}">Canal de Telegram</a></li>
 <li><a href="https://t.me/BotinGamerRetro">Canal retro</a></li><li><a href="/afiliacion/">Cómo nos financiamos</a></li></ul></div>
 </div><div class="ancho pie-legal">Los enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. Los precios pueden cambiar en cualquier momento; manda el de la tienda.<br><a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · <a href="/cookies/">Cookies</a></div></footer>"""
 
@@ -965,6 +965,63 @@ def pagina_juego(slug: str, nombre: str, ofertas: list, vigentes: set, historial
     return pagina(f"{titulo} | {config.MARCA}", cuerpo, desc, f"/juego/{slug}/", imagen=(hoy or ofertas)[0].get("imagen", ""))
 
 
+def mejores_semana(actuales: list[dict], n: int = 10, plat: str = "") -> list[dict]:
+    """Los botines más gordos (por puntos) que siguen vigentes y aparecieron en los últimos 7 días.
+    Sin repetir producto y con 4 como mucho de la misma tienda, para que haya variedad."""
+    from datetime import timedelta
+    desde = (date.today() - timedelta(days=7)).isoformat()
+    elegidos, nombres, por_tienda = [], set(), {}
+    for c in sorted(actuales, key=lambda c: c.get("puntos", 0), reverse=True):
+        if (c.get("desde") or "") < desde or (plat and plat_slug(c) != plat):
+            continue
+        nombre = slug_juego(c["titulo"])[:40]
+        if nombre in nombres or por_tienda.get(c["tienda"], 0) >= 4:
+            continue
+        nombres.add(nombre)
+        por_tienda[c["tienda"]] = por_tienda.get(c["tienda"], 0) + 1
+        elegidos.append(c)
+        if len(elegidos) == n:
+            break
+    return elegidos
+
+
+def pagina_semana(actuales: list[dict]) -> str:
+    top = mejores_semana(actuales, 10)
+    filas = "".join(
+        f'<li><a href="/c/{c["slug"]}/"><b>{E(c["titulo"])}</b></a> — {euros(c["precio"])} '
+        f'<span class="t-dto en-linea">-{c["descuento"]}%</span> en {E(c["tienda"])}</li>' for c in top)
+    bloques = ""
+    for s, n, _ in PLATAFORMAS:
+        lista = mejores_semana(actuales, 4, s)
+        if len(lista) >= 2:
+            bloques += (f'<h2 class="titulo-sec">Lo mejor de la semana en {n}</h2><div class="rejilla">{"".join(tarjeta(c) for c in lista)}</div>'
+                        f'<p class="mas"><a href="/plataforma/{s}/">Todos los chollos de {n} →</a></p>')
+    preguntas = [
+        ("¿Cómo elegís los mejores chollos de la semana?",
+         "Un robot revisa los precios cada 15 minutos. De las rebajas que han aparecido en los últimos 7 días y siguen activas, "
+         "elegimos las que combinan más descuento y más ahorro en euros, sin repetir producto."),
+        ("¿Cada cuánto se actualiza esta lista?",
+         "Cada vez que revisamos precios. Además, cada domingo publicamos el resumen de la semana en nuestro canal de Telegram."),
+        ("¿Siguen disponibles estas ofertas?",
+         "Solo mostramos ofertas que seguían activas en la última revisión, pero los precios pueden cambiar en cualquier momento: manda el de la tienda."),
+    ]
+    cuerpo = f"""<div class="ancho"><nav class="migas"><a href="/">Inicio</a> › Mejores chollos de la semana</nav>
+<section class="cabecera-lista"><h1>🏆 Los mejores chollos gaming de la semana</h1>
+<p>Los botines más gordos de los últimos 7 días que siguen activos: juegos, consolas y accesorios con rebaja de verdad en tiendas españolas. Actualizado el {hoy_largo()}.</p></section>
+<section class="texto"><h2>Top 10 de la semana</h2><ol class="top-semana">{filas}</ol></section>
+<div class="rejilla">{"".join(tarjeta(c) for c in top)}</div>
+{bloques}
+{banda_alertas()}
+{faq_html(preguntas)}
+<p class="nota">#publi · Los enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti.</p></div>
+{itemlist_ld(top)}
+{migas_ld([("Inicio", "/"), ("Mejores chollos de la semana", "/mejores-chollos-semana/")])}"""
+    nombres = ", ".join(c["titulo"][:40] for c in top[:2])
+    return pagina(f"Mejores chollos gaming de la semana ({hoy_largo()}) | {config.MARCA}", cuerpo,
+                  f"Top 10 chollos de videojuegos y consolas de la semana: {nombres} y más. Rebajas reales que siguen activas.",
+                  "/mejores-chollos-semana/", imagen=top[0].get("imagen", "") if top else "")
+
+
 DIAS_SEMANA = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 
 
@@ -1078,11 +1135,12 @@ def generar():
         print(f"[gratis] falló: {type(e).__name__}")
         juegos_gratis = []
     escribir("/juegos-gratis/", pagina_gratis(juegos_gratis))
+    escribir("/mejores-chollos-semana/", pagina_semana(actuales))
     escribir("/afiliacion/", pagina_afiliacion())
     escribir("/aviso-legal/", pagina_aviso_legal())
     escribir("/privacidad/", pagina_privacidad())
     escribir("/cookies/", pagina_cookies())
-    urls = ["/", "/alertas/", "/juegos-gratis/", "/afiliacion/", "/aviso-legal/", "/privacidad/", "/cookies/"]
+    urls = ["/", "/alertas/", "/juegos-gratis/", "/mejores-chollos-semana/", "/afiliacion/", "/aviso-legal/", "/privacidad/", "/cookies/"]
 
     modelos = cargar(CONSOLAS, {})
     if modelos:

@@ -125,3 +125,22 @@ def publicar_gratis(j: dict) -> bool:
     if not r.ok:
         print(f"[telegram] error gratis {r.status_code}: {r.text[:200]}")
     return r.ok
+
+
+def publicar_semana(lista: list[dict]) -> bool:
+    """Domingo: los 10 botines de la semana en un solo mensaje, con enlace a la página."""
+    chat = destino()
+    if not chat or not config.TOKEN or not lista:
+        return False
+    nums = ["1️⃣", "2️⃣", "3️⃣", "4️⃣", "5️⃣", "6️⃣", "7️⃣", "8️⃣", "9️⃣", "🔟"]
+    items = [f"{nums[i]} <a href=\"{config.DOMINIO}/c/{c['slug']}/\">{html.escape(c['titulo'][:70])}</a>\n"
+             f"     💰 <b>{euros(c['precio'])}</b> (-{c['descuento']}%) · {html.escape(c['tienda'])}" for i, c in enumerate(lista)]
+    texto = ("🏆 <b>LOS 10 BOTINES DE LA SEMANA</b>\n\nLo más gordo de los últimos 7 días que sigue activo:\n\n"
+             + "\n\n".join(items) + "\n\n#publi")
+    botones = json.dumps({"inline_keyboard": [[{"text": "🏆 Ver el top de la semana", "url": f"{config.DOMINIO}/mejores-chollos-semana/"}]]})
+    r = requests.post(f"https://api.telegram.org/bot{config.TOKEN}/sendMessage", data={
+        "chat_id": chat, "text": texto, "parse_mode": "HTML", "reply_markup": botones,
+        "link_preview_options": '{"is_disabled": true}'}, timeout=30)
+    if not r.ok:
+        print(f"[telegram] error semana {r.status_code}: {r.text[:200]}")
+    return r.ok

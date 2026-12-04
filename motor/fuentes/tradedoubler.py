@@ -25,7 +25,8 @@ PLATAFORMAS = ["Switch 2", "Switch", "PS5", "PS4", "Xbox Series", "Xbox One", "P
 # tiendas generalistas: solo entra lo que suena a gaming (título + categoría)
 GAMING = re.compile(
     r"\b(ps5|ps4|playstation|nintendo|xbox|videojuegos?|consolas?|gaming|gamer|dualsense|dualshock|"
-    r"joy-?con|steam deck|amiibo|funko|pok[eé]mon|mario|zelda|lego (star wars|marvel|super mario))\b", re.I)
+    r"joy-?con|steam deck|amiibo|funko|pok[eé]mon|mario|zelda|lego (star wars|marvel|super mario)|"
+    r"evercade|retro|atari|anbernic|miyoo|retroid|8bitdo|sega|mega ?drive|the spectrum|my arcade|retron|neo ?geo|game ?boy)\b", re.I)
 # plataforma a partir del título cuando el feed no la trae en sus campos
 PLAT_TITULO = [
     ("Switch 2", re.compile(r"nintendo switch 2", re.I)),

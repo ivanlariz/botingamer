@@ -20,6 +20,8 @@ COLA = config.DATOS / "cola.json"
 ACTUALES = config.DATOS / "actuales.json"   # catálogo de chollos vigentes para la web (no se versiona)
 EN_WEB = config.DATOS / "en_web.json"       # claves con ficha en la última web publicada
 PENDIENTES = config.DATOS / "pendientes.json"
+ULTIMAS_TIENDAS = config.DATOS / "ultimas_tiendas.json"   # tiendas de los ultimos posts, para variar
+SEMANAS = config.DATOS / "semanas_publicadas.json"   # semanas cuyo top ya salio en el canal
 GRATIS_PUBLICADOS = config.DATOS / "gratis_publicados.json"  # id del juego gratis -> cuándo salió en el canal
 
 
@@ -67,6 +69,27 @@ def variados(chollos: list[dict], total: int) -> list[dict]:
     return elegidos
 
 
+def elegir_variados(candidatos: list[dict], n: int) -> list[dict]:
+    """Los mejores de la cola, pero sin que una tienda acapare el canal: como mucho 2 posts
+    seguidos de la misma tienda y no más de la mitad de los 10 últimos (si hay alternativa)."""
+    ultimas = detector.cargar(ULTIMAS_TIENDAS, [])
+    elegidos = []
+    for _ in range(n):
+        libres = [c for c in candidatos if c not in elegidos]
+        if not libres:
+            break
+
+        def cabe(c):
+            t = c["tienda"]
+            return ultimas[-2:] != [t, t] and ultimas[-10:].count(t) < 5
+
+        c = next((c for c in libres if cabe(c)), libres[0])
+        elegidos.append(c)
+        ultimas.append(c["tienda"])
+    detector.guardar(ULTIMAS_TIENDAS, ultimas[-10:])
+    return elegidos
+
+
 def preparar(productos=None):
     leidos = leer_fuentes() if productos is None else productos
     if leidos:
@@ -94,7 +117,7 @@ def preparar(productos=None):
     elegidos = []
     if en_horario() and config.MODO != "off":
         # solo chollos cuya ficha ya está (o va a estar) publicada, para no enlazar a un 404
-        elegidos = [c for c in cola if c["clave"] in en_web][:config.MAX_POR_PASADA]
+        elegidos = elegir_variados([c for c in cola if c["clave"] in en_web], config.MAX_POR_PASADA)
         fuera = {c["clave"] for c in elegidos}
         cola = [c for c in cola if c["clave"] not in fuera]
         for c in elegidos:
@@ -121,8 +144,23 @@ def publicar():
     detector.guardar(PENDIENTES, [])
     print(f"[publicar] {hechos}/{len(pendientes)} enviados")
     publicar_gratis()
+    publicar_semana()
     if rutas and config.MODO == "produccion":
         indexnow.avisar(rutas)
+
+
+def publicar_semana():
+    """Los domingos desde las 20:00 (Madrid), una vez por semana: el top 10 en el canal."""
+    ahora = datetime.now(ZoneInfo(config.ZONA))
+    if ahora.weekday() != 6 or ahora.hour < 20 or not en_horario() or config.MODO == "off":
+        return
+    semana = "%d-W%02d" % ahora.isocalendar()[:2]
+    hechas = detector.cargar(SEMANAS, [])
+    if semana in hechas:
+        return
+    if telegram.publicar_semana(web.mejores_semana(detector.cargar(ACTUALES, []), 10)):
+        detector.guardar(SEMANAS, (hechas + [semana])[-60:])
+        print(f"[semana] top {semana} publicado")
 
 
 def publicar_gratis():

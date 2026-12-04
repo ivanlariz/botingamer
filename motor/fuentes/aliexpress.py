@@ -26,9 +26,9 @@ BUSQUEDAS = [
     "8bitdo", "mando ps5", "mando nintendo switch", "mando xbox", "mando pc gaming",
     "auriculares gaming", "teclado mecanico gaming", "raton gaming", "alfombrilla gaming",
     "dock nintendo switch", "funda nintendo switch", "accesorios steam deck",
-    "retrotink", "cable euroconector rgb", "amiibo",
+    "retrotink", "cable euroconector rgb", "amiibo", "evercade",
 ]
-RETRO = re.compile(r"anbernic|miyoo|retroid|powkiddy|trimui|retro|euroconector|scart", re.I)
+RETRO = re.compile(r"evercade|anbernic|miyoo|retroid|powkiddy|trimui|retro|euroconector|scart", re.I)
 VENTAS_MINIMAS = 30  # productos con algo de historial de ventas
 
 

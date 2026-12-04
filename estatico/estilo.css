@@ -222,3 +222,4 @@ code{background:var(--azul-claro);padding:1px 6px;border-radius:4px;font-size:.9
 .tarjeta.gratis .ahorro{color:var(--azul);flex:1 1 100%}
 .t-desc{font-size:.85rem;color:var(--gris);margin:-4px 0 10px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .t-ir-sec{background:var(--blanco);color:var(--azul);border:1px solid var(--azul)}
+.top-semana li{margin:6px 0}.top-semana a{color:var(--azul-osc)}
