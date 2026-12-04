@@ -28,6 +28,9 @@ from motor.telegram import euros
 CHOLLOS = config.DATOS / "chollos.json"
 ACTUALES = config.DATOS / "actuales.json"
 CONSOLAS = config.DATOS / "consolas.json"
+ARCHIVO_JUEGOS = config.DATOS / "juegos.json"   # juegos con página fija (no se borran nunca)
+ARCHIVO_FICHAS = config.DATOS / "fichas.json"   # slug de cada ficha que ha existido -> adónde redirige
+CAMPOS_ARCHIVO = ("clave", "slug", "titulo", "tienda", "plataforma", "precio", "descuento", "imagen", "visto")
 MESES_LARGOS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
                 "septiembre", "octubre", "noviembre", "diciembre"]
 MAX_CHOLLOS = 600
@@ -591,7 +594,7 @@ def pagina_precios(modelos: dict) -> str:
                   "Precio de PS5, Nintendo Switch 2, Xbox Series y Steam Deck hoy en tiendas españolas.", "/precios/")
 
 
-def pagina_juego(slug: str, nombre: str, ofertas: list, vigentes: set, historial: dict) -> str:
+def pagina_juego(slug: str, nombre: str, ofertas: list, vigentes: set, historial: dict, vivas: set = frozenset()) -> str:
     """Página fija de un juego: las ofertas vigentes de todas las tiendas y plataformas, y su mínimo."""
     hoy = [c for c in ofertas if c["clave"] in vigentes]
     hoy.sort(key=lambda c: c["precio"])
@@ -609,10 +612,12 @@ def pagina_juego(slug: str, nombre: str, ofertas: list, vigentes: set, historial
                    f'Crea una alerta y te avisamos en cuanto vuelva a bajar.</p>')
 
     def fila(c, activa):
+        viva = c["clave"] in vivas  # la ficha existe todavía (si no, no se enlaza: redirigiría aquí mismo)
         enlace = (f'<a class="t-ir" href="/ir/{c["clave"]}" rel="sponsored nofollow noopener" target="_blank">Ver</a>' if activa
-                  else f'<a href="/c/{c["slug"]}/">Ficha</a>')
+                  else f'<a href="/c/{c["slug"]}/">Ficha</a>' if viva else (fecha_corta(c["visto"]) if c.get("visto") else ""))
+        producto = f'<a href="/c/{c["slug"]}/">{E(c["titulo"])}</a>' if viva else E(c["titulo"])
         return (f'<tr><td>{E(c["tienda"])}</td><td>{E(c.get("plataforma") or "—")}</td>'
-                f'<td><a href="/c/{c["slug"]}/">{E(c["titulo"])}</a></td><td class="num">{euros(c["precio"])}</td><td>{enlace}</td></tr>')
+                f'<td>{producto}</td><td class="num">{euros(c["precio"])}</td><td>{enlace}</td></tr>')
     tabla = ""
     if hoy:
         tabla = ('<h2>Ofertas activas</h2><table class="comparador"><thead><tr><th>Tienda</th><th>Plataforma</th><th>Producto</th>'
@@ -631,7 +636,7 @@ def pagina_juego(slug: str, nombre: str, ofertas: list, vigentes: set, historial
     ]
     if plats_txt:
         preguntas.append((f"¿Para qué plataformas hemos visto ofertas de {nombre}?", f"Hemos visto ofertas de {nombre} para {plats_txt}."))
-    alerta = f"https://t.me/{BOT}?start=a_{hoy[0]['clave'] if hoy else ofertas[0]['clave']}"
+    alerta = f"https://t.me/{BOT}?start=" + (f"a_{hoy[0]['clave']}" if hoy else "alertas")
     cuerpo = f"""<div class="ancho estrecho"><nav class="migas"><a href="/">Inicio</a> › <a href="/categoria/juegos/">Juegos</a> › {E(nombre)}</nav>
 <h1>{E(nombre)}: precio más barato hoy</h1>
 <p class="sub">Todas las ofertas de {E(nombre)}{" para " + E(plats_txt) if plats_txt else ""} en las tiendas españolas que seguimos, revisadas cada 15 minutos. Mínimo visto: <b>{euros(minimo)}</b>.</p>
@@ -650,6 +655,15 @@ def escribir(ruta: str, contenido: str):
     destino = config.SITIO / ruta.strip("/") / "index.html" if ruta.strip("/") else config.SITIO / "index.html"
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text(contenido, encoding="utf-8")
+
+
+def pagina_redirige(ruta: str) -> str:
+    """Ficha que ya no existe: redirección inmediata (Google la trata como permanente) a una página fija."""
+    url = E(config.DOMINIO + ruta)
+    return (f'<!doctype html><html lang="es"><head><meta charset="utf-8"><link rel="canonical" href="{url}">'
+            f'<meta http-equiv="refresh" content="0;url={url}"><title>Esta oferta ha terminado</title></head>'
+            f'<body><p>Esta oferta ha terminado. <a href="{url}">Mira las ofertas de ahora</a>.</p>'
+            f'<script>location.replace({json.dumps(config.DOMINIO + ruta)})</script></body></html>')
 
 
 def pagina_ir(destino: str) -> str:
@@ -696,31 +710,45 @@ def generar():
     todos = {c["clave"]: c for c in publicados}
     todos.update({c["clave"]: c for c in actuales})
 
-    # una página fija por juego que junta todas sus ofertas (tiendas, plataformas y pasadas)
-    juegos: dict[str, list] = {}
-    nombres: dict[str, str] = {}
+    # Una página fija por juego que junta todas sus ofertas. El archivo datos/juegos.json la
+    # mantiene para siempre aunque sus ofertas caduquen: estas son las páginas que posicionan.
+    archivo = cargar(ARCHIVO_JUEGOS, {})
+    juego_de = {}
     for c in todos.values():
         if es_juego(c):
             nombre = nombre_juego(c["titulo"])
             sj = slug_juego(nombre)
             if len(sj) >= 3:
-                juegos.setdefault(sj, []).append(c)
-                nombres.setdefault(sj, nombre)
+                j = archivo.setdefault(sj, {"nombre": nombre, "ofertas": {}})
+                j["ofertas"][c["clave"]] = {k: c.get(k) for k in CAMPOS_ARCHIVO}
+                juego_de[c["clave"]] = (sj, j["nombre"])
+    for j in archivo.values():  # solo las 15 ofertas más recientes de cada juego
+        recientes = sorted(j["ofertas"].values(), key=lambda o: o.get("visto") or "", reverse=True)[:15]
+        j["ofertas"] = {o["clave"]: o for o in recientes}
+    guardar(ARCHIVO_JUEGOS, archivo)
     historial = cargar(config.DATOS / "historial.json", {})
-    juego_de = {}
-    for sj, ofertas in juegos.items():
-        escribir(f"/juego/{sj}/", pagina_juego(sj, nombres[sj], ofertas, vigentes, historial))
+    for sj, j in archivo.items():
+        ofertas = [todos.get(k, o) for k, o in j["ofertas"].items()]
+        escribir(f"/juego/{sj}/", pagina_juego(sj, j["nombre"], ofertas, vigentes, historial, set(todos)))
         urls.append(f"/juego/{sj}/")
-        for c in ofertas:
-            juego_de[c["clave"]] = (sj, nombres[sj])
 
+    # Fichas: las de ahora se generan; las que ya no existen redirigen a su juego, plataforma o
+    # categoría (datos/fichas.json recuerda adónde), para no dejar un 404 en Google.
+    destinos = cargar(ARCHIVO_FICHAS, {})
     redirecciones = []
     for c in todos.values():
-        ps = plat_slug(c)
-        rel = [r for r in actuales if r["clave"] != c["clave"] and (plat_slug(r) == ps if ps else cat_slug(r) == cat_slug(c))][:4]
+        ps, cs = plat_slug(c), cat_slug(c)
+        rel = [r for r in actuales if r["clave"] != c["clave"] and (plat_slug(r) == ps if ps else cat_slug(r) == cs)][:4]
         escribir(f"/c/{c['slug']}/", ficha(c, rel, c["clave"] in vigentes, juego_de.get(c["clave"])))
         redirecciones.append(f"/ir/{c['clave']} {c['url_afiliado']} 302")
         urls.append(f"/c/{c['slug']}/")
+        destinos[c["slug"]] = (f"/juego/{juego_de[c['clave']][0]}/" if c["clave"] in juego_de else
+                               f"/plataforma/{ps}/" if ps else f"/categoria/{cs}/" if cs else "/")
+    guardar(ARCHIVO_FICHAS, destinos)
+    vivas = {c["slug"] for c in todos.values()}
+    for slug, destino in destinos.items():
+        if slug not in vivas:
+            escribir(f"/c/{slug}/", pagina_redirige(destino))
 
     hechas = {c["clave"] for c in todos.values()}
     for m in modelos.values():
@@ -746,5 +774,5 @@ def generar():
     (config.SITIO / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{mapa}</urlset>',
         encoding="utf-8")
-    print(f"[web] {len(actuales)} chollos vigentes, {len(todos)} fichas, {len(juegos)} juegos")
+    print(f"[web] {len(actuales)} chollos vigentes, {len(todos)} fichas, {len(archivo)} juegos")
     return set(todos)
