@@ -17,6 +17,8 @@ class Producto:
     categoria: str = ""
     plataforma: str = ""
     ean: str = ""
+    cupon: str = ""        # código de descuento (posts a mano con /ali o /amazon)
+    manual: bool = False   # publicado a mano desde el bot: ya salió en Telegram
 
     @property
     def clave(self) -> str:

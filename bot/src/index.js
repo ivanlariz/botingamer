@@ -147,28 +147,30 @@ async function comando(env, chat, texto) {
 
   if (orden === "/yo") return responder(env, chat, `Tu id de Telegram es \`${chat}\``);
 
-  if (orden === "/amazon") {
-    if (!env.ADMIN_ID || String(chat) !== String(env.ADMIN_ID)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
-    return publicarAmazon(env, chat, arg);
+  if (orden === "/amazon" || orden === "/ali") {
+    if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
+    return publicarManual(env, chat, arg, orden === "/ali" ? "AliExpress" : "Amazon");
   }
 
-  if (orden === "/amazonfuera") {
-    if (!env.ADMIN_ID || String(chat) !== String(env.ADMIN_ID)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
-    const asin = /^[A-Z0-9]{10}$/i.test(arg) ? arg.toUpperCase() : await asinDe(arg);
-    if (!asin) return responder(env, chat, "Uso: `/amazonfuera <ASIN o enlace>`");
-    await env.ALERTAS.delete("amz:" + asin);
-    return responder(env, chat, `🗑️ ${asin} quitado; desaparece de la web en la próxima publicación.`);
+  if (orden === "/quitar" || orden === "/amazonfuera") {
+    if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
+    const id = arg.trim();
+    if (!id) return responder(env, chat, "Uso: `/quitar <código>` (el que te di al publicarlo)");
+    await env.ALERTAS.delete("man:" + id);
+    return responder(env, chat, `🗑️ ${id} quitado; desaparece de la web en la próxima publicación.`);
   }
 
   return responder(env, chat, "No conozco ese comando.\n\n" + AYUDA);
 }
 
-// ---------- Amazon semiautomático (solo admin) ----------
-// /amazon <enlace> <precio> [precio_antes] <título>
-// Publica en env.CANAL (por defecto el canal de pruebas) con el tag de afiliado.
+// ---------- Amazon y AliExpress semiautomáticos (solo admin) ----------
+// /amazon <enlace> <precio> [precio_antes] [cupon:CODIGO] <título>
+// /ali <enlace s.click de afiliado> <precio> [precio_antes] [cupon:CODIGO] <título>
+// Publica en env.CANAL y lo guarda 3 días para la web (el motor lo lee de /manuales.json).
 
-const AMAZON_DIAS = 3;
+const MANUAL_DIAS = 3;
 const escapa = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const esAdmin = (env, chat) => env.ADMIN_ID && String(chat) === String(env.ADMIN_ID);
 
 async function asinDe(enlace) {
   let url = enlace;
@@ -180,37 +182,54 @@ async function asinDe(enlace) {
   return m ? m[1].toUpperCase() : null;
 }
 
-async function publicarAmazon(env, chat, arg) {
-  const uso = "Uso: `/amazon <enlace> <precio> [precio antes] <título>`\nEjemplo: `/amazon https://amzn.eu/d/abc 5,89 17 Bandolera Pokéball`";
+async function publicarManual(env, chat, arg, tienda) {
+  const cmd = tienda === "Amazon" ? "/amazon" : "/ali";
+  const uso = tienda === "Amazon"
+    ? "Uso: `/amazon <enlace> <precio> [precio antes] [cupon:CODIGO] <título>`\nEjemplo: `/amazon https://amzn.eu/d/abc 5,89 17 Bandolera Pokéball`"
+    : "Uso: `/ali <enlace de afiliado> <precio> [precio antes] [cupon:CODIGO] <título>`\nEjemplo: `/ali https://s.click.aliexpress.com/e/_abc 39,90 59 cupon:ESGAMER5 Anbernic RG35XX`\nEl enlace sácalo con «Compartir» en la app de AliExpress Afiliados o en el generador de enlaces del portal.";
   const partes = arg.split(/\s+/).filter(Boolean);
   const enlace = partes.shift();
   if (!enlace || !/^https?:\/\//.test(enlace)) return responder(env, chat, uso);
   const nums = [];
   while (partes.length && /^\d+(?:[.,]\d+)?€?$/.test(partes[0]) && nums.length < 2) nums.push(parseFloat(partes.shift().replace(",", ".").replace("€", "")));
+  let cupon = "";
+  const iCupon = partes.findIndex((p) => /^(cup[oó]n|codigo|código|code):\S+$/i.test(p));
+  if (iCupon >= 0) cupon = partes.splice(iCupon, 1)[0].split(":").slice(1).join(":");
   const titulo = partes.join(" ");
   if (!nums.length || !titulo) return responder(env, chat, uso);
-  const asin = await asinDe(enlace);
-  if (!asin) return responder(env, chat, "No encuentro el producto en ese enlace. Usa el enlace de la ficha de Amazon (con /dp/).");
+
+  let id, url;
+  if (tienda === "Amazon") {
+    const asin = await asinDe(enlace);
+    if (!asin) return responder(env, chat, "No encuentro el producto en ese enlace. Usa el enlace de la ficha de Amazon (con /dp/).");
+    id = asin;
+    url = `https://www.amazon.es/dp/${asin}?tag=${env.AMAZON_TAG}`;
+  } else {
+    // solo enlaces de afiliado: los normales de aliexpress.com no pagan comisión
+    const m = enlace.match(/s\.click\.aliexpress\.com\/e\/([\w-]+)/i);
+    if (!m) return responder(env, chat, "Ese enlace no es de afiliado. Usa uno que empiece por https://s.click.aliexpress.com/e/ (botón «Compartir» de la app de Afiliados o el generador de enlaces del portal).");
+    id = "ali-" + m[1];
+    url = enlace;
+  }
+
   const [precio, antes] = nums;
-  const url = `https://www.amazon.es/dp/${asin}?tag=${env.AMAZON_TAG}`;
   let texto = `✅ <b>${escapa(titulo)}</b> #Publicidad\n\n🟢 AHORA: <b>${euros(precio)}</b>`;
   if (antes && antes > precio) texto += ` (-${Math.round((1 - precio / antes) * 100)}%)\n❌ ANTES: <s>${euros(antes)}</s>`;
-  texto += `\n🏬 Amazon\n\n🛒 <a href="${url}">Ver en Amazon</a>`;
+  if (cupon) texto += `\n🎟️ CUPÓN: <code>${escapa(cupon)}</code>`;
+  texto += `\n🏬 ${tienda}\n\n🛒 <a href="${url}">Ver en ${tienda}</a>`;
   const r = await tg(env, "sendMessage", { chat_id: env.CANAL, text: texto, parse_mode: "HTML" });
   if (!r.ok) return responder(env, chat, `No se pudo publicar: ${r.description}`);
-  // también a la web: el motor lo lee de /amazon.json en su siguiente pasada (caduca a los 3 días)
-  await env.ALERTAS.put("amz:" + asin, JSON.stringify({ asin, titulo, precio, antes: antes || null, url, cuando: new Date().toISOString() }),
-    { expirationTtl: AMAZON_DIAS * 86400 });
+  await env.ALERTAS.put("man:" + id, JSON.stringify({ tienda, id, titulo, precio, antes: antes || null, cupon, url, cuando: new Date().toISOString() }),
+    { expirationTtl: MANUAL_DIAS * 86400 });
   const web = antes && antes > precio ? "y saldrá en la web en la próxima publicación (si la rebaja es de un 15 % o más)" : "(sin precio antes no sale en la web)";
-  return responder(env, chat, `📣 Publicado en el canal (${env.CANAL}) ${web}.
-Para quitarlo de la web: \`/amazonfuera ${asin}\``);
+  return responder(env, chat, `📣 Publicado en el canal (${env.CANAL}) ${web}.\nPara quitarlo de la web: \`/quitar ${id}\``);
 }
 
-async function amazonVigentes(env) {
+async function manualesVigentes(env) {
   const lista = [];
   let cursor;
   do {
-    const pagina = await env.ALERTAS.list({ prefix: "amz:", cursor });
+    const pagina = await env.ALERTAS.list({ prefix: "man:", cursor });
     for (const k of pagina.keys) {
       const v = await env.ALERTAS.get(k.name, "json");
       if (v) lista.push(v);
@@ -279,8 +298,8 @@ export default {
       ] });
       return Response.json({ webhook: w.ok, comandos: c.ok, descripcion: w.description });
     }
-    if (url.pathname === "/amazon.json") {
-      return Response.json(await amazonVigentes(env), { headers: { "cache-control": "no-store" } });
+    if (url.pathname === "/manuales.json") {
+      return Response.json(await manualesVigentes(env), { headers: { "cache-control": "no-store" } });
     }
     if (url.pathname === "/webhook" && req.method === "POST") {
       if (req.headers.get("X-Telegram-Bot-Api-Secret-Token") !== (await secretoWebhook(env))) return new Response("no", { status: 401 });

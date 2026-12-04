@@ -157,6 +157,12 @@ def precio_ref(c: dict) -> str:
     return f"<s>{euros(c['precio_ref'])}</s>"
 
 
+def cupon_html(c: dict) -> str:
+    if not c.get("cupon"):
+        return ""
+    return f'<p class="cupon">🎟️ Cupón: <code>{E(c["cupon"])}</code> <button class="copiar" data-url="{E(c["cupon"])}">Copiar</button></p>'
+
+
 def antes_txt(c: dict) -> str:
     if c.get("tienda_ref"):
         return f"en {c['tienda_ref']} costaba {euros(c['precio_ref'])}"
@@ -173,7 +179,7 @@ def tarjeta(c: dict) -> str:
         chapas += '<span class="chapa chapa-min">Mínimo</span>'
     return f"""<article class="tarjeta" data-p="{ps}" data-c="{cs}" data-precio="{c['precio']}" data-dto="{c['descuento']}" data-ahorro="{c.get('ahorro', 0)}" data-pts="{c.get('puntos', 0)}" data-t="{E(c['titulo'].lower())}">
 <a class="t-img" href="/c/{c['slug']}/">{img}<span class="t-dto">-{c['descuento']}%</span></a>
-<div class="t-cuerpo"><div class="t-meta"><span class="tienda">{E(c['tienda'])}</span>{chapas}</div>
+<div class="t-cuerpo"><div class="t-meta"><span class="tienda">{E(c['tienda'])}</span>{chapas}{'<span class="chapa chapa-cupon">Cupón</span>' if c.get('cupon') else ''}</div>
 <h3><a href="/c/{c['slug']}/">{E(c['titulo'])}</a></h3>
 <div class="t-precio"><b>{euros(c['precio'])}</b>{precio_ref(c)}</div>
 <div class="t-pie"><span class="ahorro">Ahorras {euros(c.get('ahorro') or c['precio_ref'] - c['precio'])}</span>
@@ -243,7 +249,7 @@ def ficha(c: dict, relacionados: list, vigente: bool) -> str:
     if vigente:
         compra = f"""<div class="caja-precio"><div class="cp-fila"><b>{euros(c['precio'])}</b>{precio_ref(c)}<span class="t-dto en-linea">-{c['descuento']}%</span></div>
 <p class="ahorro">Ahorras {euros(c.get('ahorro') or c['precio_ref'] - c['precio'])} · precio visto desde el {fecha_corta(c.get('desde') or c['visto'])}</p>
-<a class="btn-comprar" href="/ir/{c['clave']}" rel="sponsored nofollow noopener" target="_blank">Ver oferta en {E(c['tienda'])}</a>
+{cupon_html(c)}<a class="btn-comprar" href="/ir/{c['clave']}" rel="sponsored nofollow noopener" target="_blank">Ver oferta en {E(c['tienda'])}</a>
 <a class="btn-sec ancho-total" href="{alerta}">🔔 Avísame si baja más</a></div>"""
     else:
         compra = f"""<div class="caja-precio terminado"><p class="aviso-fin">Esta oferta ha terminado o ha cambiado de precio.</p>

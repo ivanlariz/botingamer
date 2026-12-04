@@ -196,3 +196,4 @@ code{background:var(--azul-claro);padding:1px 6px;border-radius:4px;font-size:.9
 .accesos-lista{margin:10px 0 30px;grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
 @media (max-width:700px){.comparador td:nth-child(2){font-size:.85rem}.comparador th,.comparador td{padding:8px}}
 .ref-otra{font-size:.82em;color:var(--gris,#666);margin-left:6px}
+.cupon{margin:8px 0;font-size:.95rem}.cupon code{background:var(--oro-claro);padding:2px 8px;border-radius:4px;font-weight:700}.chapa-cupon{background:var(--oro-claro)}
