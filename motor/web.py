@@ -358,6 +358,15 @@ def generar():
         urls.append(f"/c/{c['slug']}/")
 
     (config.SITIO / "_redirects").write_text("\n".join(redirecciones) + "\n", encoding="utf-8")
+
+    # chollos vigentes en JSON para el bot de alertas (Cloudflare Worker en bot/)
+    (config.SITIO / "datos").mkdir(exist_ok=True)
+    ligeros = [{
+        "clave": c["clave"], "titulo": c["titulo"], "precio": c["precio"], "precio_ref": c["precio_ref"],
+        "descuento": c["descuento"], "plataforma": plat_slug(c), "categoria": cat_slug(c),
+        "tienda": c["tienda"], "url": f"{config.DOMINIO}/c/{c['slug']}/",
+    } for c in actuales]
+    (config.SITIO / "datos" / "chollos.json").write_text(json.dumps(ligeros, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     mapa = "".join(f"<url><loc>{config.DOMINIO}{E(u)}</loc></url>" for u in urls)
     (config.SITIO / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{mapa}</urlset>',
