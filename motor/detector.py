@@ -89,7 +89,8 @@ def analizar(productos: list[Producto]) -> list[dict]:
         d["descuento"] = descuento
         if tienda_ref:
             d["tienda_ref"] = tienda_ref   # precio_ref es lo que cuesta en esa tienda, no un «antes»
-        d["minimo_historico"] = minimo_visto is None or p.precio <= minimo_visto
+        # solo es «mínimo histórico» si lo hemos visto más caro antes (un producto recién visto no lo es)
+        d["minimo_historico"] = bool(precios) and p.precio <= minimo_visto and max(precios) > p.precio
         d["visto"] = ahora().isoformat()
         d["desde"] = historial[p.clave][-1][0]          # día en que apareció este precio (estable entre pasadas)
         d["historial"] = historial[p.clave]

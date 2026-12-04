@@ -15,7 +15,9 @@ Datos:
 import hashlib
 import html
 import json
+import re
 import shutil
+import unicodedata
 from datetime import date
 from urllib.parse import quote
 
@@ -91,6 +93,73 @@ def nombre_cat(slug):
     return next((n for s, n, _ in CATEGORIAS if s == slug), "")
 
 
+def ld_json(datos) -> str:
+    return f'<script type="application/ld+json">{json.dumps(datos, ensure_ascii=False)}</script>'
+
+
+def migas_ld(pasos: list[tuple[str, str]]) -> str:
+    """Migas de pan para Google: [(nombre, ruta), ...] empezando por Inicio."""
+    return ld_json({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": n, "item": config.DOMINIO + r} for i, (n, r) in enumerate(pasos)]})
+
+
+def faq_ld(preguntas: list[tuple[str, str]]) -> str:
+    return ld_json({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": p, "acceptedAnswer": {"@type": "Answer", "text": r}} for p, r in preguntas]})
+
+
+def faq_html(preguntas: list[tuple[str, str]]) -> str:
+    items = "".join(f"<details><summary>{E(p)}</summary><p>{E(r)}</p></details>" for p, r in preguntas)
+    return f'<section class="faq texto"><h2>Preguntas frecuentes</h2>{items}</section>{faq_ld(preguntas)}'
+
+
+def titulo_unico(c: dict) -> str:
+    """Título de la ficha con plataforma y tienda, para que dos fichas del mismo juego no se pisen en Google."""
+    t, plat = c["titulo"], (c.get("plataforma") or "").strip()
+    if plat and plat.lower().split()[0] not in t.lower():
+        t += f" {plat}"
+    return f"{t} en {c['tienda']} a {euros(c['precio'])} (-{c['descuento']}%)"
+
+
+# ---------- juegos: una página por juego que junta todas sus ofertas ----------
+_RUIDO = re.compile(
+    r"\((?:[^)]*)\)|\[(?:[^\]]*)\]|\b(?:nintendo switch 2|nintendo switch|switch 2|switch|ps5|ps4|playstation ?[45]"
+    r"|xbox series x\|s|xbox series x|xbox series|xbox one|xbox|pc|mac|steam|epic games|ea app|ubisoft connect"
+    r"|rockstar|gog|microsoft store|playstation store|nintendo eshop|c[oó]digo de descarga)\b", re.I)
+# un trozo tras « - » que solo dice región («Europe & US & Canada») también es ruido
+_REGION = re.compile(r"\b(?:europe|eu|us|uk|canada|world|global|row)\b", re.I)
+
+
+# ediciones y packs van a la página del juego base (lo que la gente busca en Google)
+_EDICION = re.compile(r"\s*\+.*$|[\s:\-–]*\b(?:edici[oó]n|edition|deluxe|ultimate|goty|game of the year|gold|complete|completa"
+                      r"|coleccionista|collector'?s|limitada|day one|launch|cross-gen|season pass|pase de temporada)\b.*$", re.I)
+
+
+def nombre_juego(titulo: str) -> str:
+    """«Grand Theft Auto VI - XBOX Series X|S» -> «Grand Theft Auto VI»."""
+    partes = [p for p in re.split(r"\s+[-–|]\s+", titulo) if p.strip()]
+    base = partes[0]
+    # lo que va tras « - » solo se queda si no es plataforma/tienda (p. ej. «Destiny 2: La Forma Final»)
+    for p in partes[1:]:
+        if _REGION.sub("", _RUIDO.sub("", p)).strip(" &,+/"):
+            base += " - " + p
+        else:
+            break
+    base = _RUIDO.sub("", base)
+    base = _EDICION.sub("", base)
+    base = re.sub(r"\s{2,}", " ", base).strip(" -–:,&+/")
+    return base
+
+
+def slug_juego(nombre: str) -> str:
+    t = unicodedata.normalize("NFKD", nombre).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")[:70]
+
+
+def es_juego(c: dict) -> bool:
+    return cat_slug(c) == "juegos" or c.get("tienda") == "Instant Gaming"
+
+
 def fecha_corta(dia: str) -> str:
     d = date.fromisoformat(dia[:10])
     return f"{d.day} {MESES[d.month - 1]}"
@@ -148,6 +217,49 @@ def pagina(titulo, cuerpo, desc="", canonica="/", extra_head="", imagen="") -> s
 <script src="/app.js?v={_version("app.js")}" defer></script>
 </body></html>
 """
+
+
+# ---------- textos SEO de plataformas y categorías: intro + preguntas frecuentes ----------
+TEXTOS = {
+    "ps5": ("Juegos de PS5, mandos DualSense, auriculares y la propia consola con descuento en tiendas españolas como Xtralife, MediaMarkt o Instant Gaming. Solo publicamos rebajas reales: comparamos con el precio anterior y con otras tiendas.", [
+        ("¿Cuándo bajan de precio los juegos de PS5?", "Los mayores descuentos llegan en Black Friday, en las rebajas de enero y verano y en las Days of Play de junio. Muchos juegos bajan además a los pocos meses de salir. Con una alerta de precio te avisamos en cuanto bajen."),
+        ("¿Es mejor comprar el juego en físico o en digital?", "El formato físico se puede revender y suele bajar antes de precio en tiendas como Xtralife o MediaMarkt. Las claves digitales de tiendas como Instant Gaming a veces son aún más baratas, pero no se pueden revender."),
+        ("¿Cómo sé si una oferta de PS5 es buena?", "En cada ficha ves el precio anterior, cuánto ahorras y, si lo seguimos desde hace tiempo, el historial de precio con su mínimo."),
+    ]),
+    "ps4": ("Ofertas de juegos y accesorios de PS4, muchos de ellos también compatibles con PS5. Revisamos los precios cada 15 minutos.", [
+        ("¿Los juegos de PS4 funcionan en PS5?", "Casi todos los juegos de PS4 funcionan en PS5, y muchos tienen actualización gratuita a la versión de PS5. Revisa la ficha de cada juego en la tienda."),
+        ("¿Dónde están los juegos de PS4 más baratos?", "Las versiones físicas de PS4 suelen ser de los juegos más baratos del mercado. Aquí publicamos los que bajan de precio en tiendas españolas."),
+    ]),
+    "switch-2": ("Chollos de Nintendo Switch 2: juegos, mandos, fundas y la consola. Los juegos de Nintendo bajan poco, así que avisamos en cuanto aparece una rebaja de verdad.", [
+        ("¿Bajan de precio los juegos de Switch 2?", "Los juegos de Nintendo bajan menos y más despacio que los de otras plataformas, por eso merece la pena aprovechar cada rebaja. Crea una alerta y te avisamos."),
+        ("¿Los juegos de Switch funcionan en Switch 2?", "La mayoría de juegos de Switch funcionan en Switch 2, y algunos tienen mejoras o ediciones Nintendo Switch 2 Edition."),
+    ]),
+    "switch": ("Ofertas de Nintendo Switch: juegos físicos, mandos Pro, Joy-Con, amiibo y accesorios con descuento real en tiendas españolas.", [
+        ("¿Cuándo hay ofertas de juegos de Nintendo Switch?", "Las mejores suelen llegar en Black Friday, Navidad y rebajas. Los juegos físicos de terceros bajan bastante más que los de Nintendo."),
+        ("¿Sirven los juegos de Switch en Switch 2?", "Sí, la gran mayoría de juegos de Nintendo Switch funcionan también en Switch 2."),
+    ]),
+    "xbox": ("Chollos de Xbox Series X|S y Xbox One: juegos físicos, claves digitales, mandos y accesorios. Revisamos los precios cada 15 minutos.", [
+        ("¿Funcionan los juegos de Xbox One en Xbox Series?", "Sí, Xbox Series X|S es compatible con casi todo el catálogo de Xbox One, y muchos juegos tienen versión mejorada gratis (Smart Delivery)."),
+        ("¿Son fiables las claves de Xbox de Instant Gaming?", "Instant Gaming es una tienda europea que vende claves oficiales. Fíjate en la región de la clave en la ficha de la tienda antes de comprar."),
+    ]),
+    "pc": ("Ofertas de juegos de PC (claves de Steam, EA App, Ubisoft y más) y periféricos gaming: ratones, teclados, auriculares y monitores.", [
+        ("¿Dónde comprar juegos de PC más baratos?", "Las tiendas de claves como Instant Gaming suelen vender por debajo del precio de Steam. Aquí publicamos las rebajas más fuertes de cada día."),
+        ("¿Qué es una clave de Steam?", "Es un código que activas en tu cuenta de Steam para añadir el juego a tu biblioteca, igual que si lo compraras en Steam."),
+    ]),
+    "retro": ("Consolas retro portátiles (Anbernic, Miyoo, Retroid…), mandos 8BitDo, mini consolas y accesorios para jugar a lo clásico.", [
+        ("¿Qué consola retro portátil comprar?", "Depende de hasta qué sistemas quieras emular: las de gama de entrada van bien hasta PlayStation 1, y las más potentes llegan a PSP, Dreamcast o incluso GameCube."),
+        ("¿Dónde están más baratas las consolas retro?", "AliExpress suele tener los mejores precios en portátiles retro, sobre todo con cupones. Publicamos los que vemos con descuento."),
+    ]),
+    "juegos": ("Videojuegos con descuento para PS5, PS4, Switch, Xbox y PC, en formato físico y digital. Publicamos solo las rebajas reales.", [
+        ("¿Cómo sé si un juego está a su precio más bajo?", "En cada ficha ves el historial de precio desde que lo seguimos, y en la página de cada juego el precio más bajo que hemos visto en todas las tiendas."),
+    ]),
+    "consolas": ("Consolas y packs con descuento: PS5, Nintendo Switch 2, Xbox Series y Steam Deck. Mira también el comparador de precios de consolas.", [
+        ("¿Cuándo es mejor comprar una consola?", "Las bajadas más fuertes llegan en Black Friday y en los packs de Navidad. Puedes crear una alerta para la consola que buscas."),
+    ]),
+    "accesorios": ("Mandos, auriculares, volantes, cargadores, fundas y todo tipo de accesorios gaming con descuento.", []),
+    "merchandising": ("Figuras, ropa, peluches y coleccionables de tus juegos favoritos, con descuento.", []),
+    "juegos-de-mesa": ("Juegos de mesa y de cartas con descuento en tiendas españolas.", []),
+}
 
 
 # ---------- piezas ----------
@@ -233,14 +345,23 @@ def grafico(historial: list, precio_actual: float) -> str:
 <p class="nota">Desde que lo seguimos ({fecha_corta(historial[0][0])}).</p></section>"""
 
 
-def ficha(c: dict, relacionados: list, vigente: bool) -> str:
+def ficha(c: dict, relacionados: list, vigente: bool, juego: tuple | None = None) -> str:
     ps, cs = plat_slug(c), cat_slug(c)
     url = f"{config.DOMINIO}/c/{c['slug']}/"
     migas = '<a href="/">Inicio</a>'
+    pasos = [("Inicio", "/")]
     if ps:
         migas += f' › <a href="/plataforma/{ps}/">{nombre_plat(ps)}</a>'
+        pasos.append((f"Chollos {nombre_plat(ps)}", f"/plataforma/{ps}/"))
     elif cs:
         migas += f' › <a href="/categoria/{cs}/">{nombre_cat(cs)}</a>'
+        pasos.append((f"Ofertas en {nombre_cat(cs).lower()}", f"/categoria/{cs}/"))
+    if juego:
+        migas += f' › <a href="/juego/{juego[0]}/">{E(juego[1])}</a>'
+        pasos.append((juego[1], f"/juego/{juego[0]}/"))
+    pasos.append((c["titulo"], f"/c/{c['slug']}/"))
+    enlace_juego = (f'<p class="ver-juego"><a href="/juego/{juego[0]}/">📊 Todas las ofertas y el precio más bajo de {E(juego[1])}</a></p>'
+                    if juego else "")
     img = f'<img src="{E(c["imagen"])}" alt="{E(c["titulo"])}">' if c.get("imagen") else '<span class="sinimg">🎮</span>'
     chapas = "".join(x for x in [
         f'<a class="chapa chapa-{ps}" href="/plataforma/{ps}/">{nombre_plat(ps)}</a>' if ps else "",
@@ -270,22 +391,24 @@ def ficha(c: dict, relacionados: list, vigente: bool) -> str:
     cuerpo = f"""<div class="ancho"><nav class="migas" aria-label="Ruta">{migas}</nav>
 <article class="ficha"><div class="ficha-img">{img}</div><div class="ficha-info">
 <div class="t-meta">{chapas}</div><h1>{E(c['titulo'])}</h1><p class="tienda-txt">Vendido por <b>{E(c['tienda'])}</b></p>
-{compra}
+{compra}{enlace_juego}
 <div class="compartir"><span>Compartir:</span><a href="https://t.me/share/url?url={quote(url)}&text={texto_tg}">Telegram</a><a href="https://wa.me/?text={texto_tg}">WhatsApp</a><button class="copiar" data-url="{url}">Copiar enlace</button></div>
 <p class="nota">#publi · El precio lo comprueba un robot cada 15 minutos y puede cambiar en cualquier momento: manda el de la tienda al pagar.</p>
 </div></article>
 {grafico(c.get('historial') or [], c['precio']) if vigente else ''}
 {rel}
 {banda_alertas()}</div>
-<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>"""
+{ld_json(ld)}{migas_ld(pasos)}"""
     desc = f"{c['titulo']} a {euros(c['precio'])} (-{c['descuento']}%) en {c['tienda']}. {antes_txt(c)[0].upper() + antes_txt(c)[1:]}."
-    return pagina(f"{c['titulo']} a {euros(c['precio'])} (-{c['descuento']}%) | {config.MARCA}", cuerpo, desc, f"/c/{c['slug']}/", imagen=c.get("imagen", ""))
+    return pagina(f"{titulo_unico(c)} | {config.MARCA}", cuerpo, desc, f"/c/{c['slug']}/", imagen=c.get("imagen", ""))
 
 
 def listado(titulo, intro, lista, canonica, plat="", cat="") -> str:
+    texto, preguntas = TEXTOS.get(plat or cat, (intro, []))
     cuerpo = f"""<div class="ancho"><nav class="migas"><a href="/">Inicio</a> › {E(titulo)}</nav>
-<section class="cabecera-lista"><h1>{E(titulo)}</h1><p>{E(intro)}</p></section>
-{filtros(plat, cat)}{rejilla(lista)}{banda_alertas()}</div>"""
+<section class="cabecera-lista"><h1>{E(titulo)}</h1><p>{E(texto)}</p></section>
+{filtros(plat, cat)}{rejilla(lista)}{banda_alertas()}{faq_html(preguntas) if preguntas else ""}</div>
+{migas_ld([("Inicio", "/"), (titulo, canonica)])}"""
     return pagina(f"{titulo}: ofertas de hoy | {config.MARCA}", cuerpo, intro, canonica)
 
 
@@ -313,7 +436,12 @@ def portada(lista) -> str:
 <div class="ancho"><section class="accesos">{plats}</section>
 <section><h2 class="titulo-sec">🔥 Top chollos ahora</h2><div class="rejilla">{top}</div></section>
 {banda_alertas()}
-<section id="chollos"><h2 class="titulo-sec">Todos los chollos</h2>{filtros()}{rejilla(lista)}</section></div>"""
+<section id="chollos"><h2 class="titulo-sec">Todos los chollos</h2>{filtros()}{rejilla(lista)}</section></div>
+{ld_json({"@context": "https://schema.org", "@graph": [
+    {"@type": "Organization", "@id": config.DOMINIO + "/#marca", "name": config.MARCA, "url": config.DOMINIO + "/",
+     "logo": config.DOMINIO + "/img/logo-512.png", "sameAs": [f"https://t.me/{CANAL}"]},
+    {"@type": "WebSite", "name": config.MARCA, "url": config.DOMINIO + "/", "inLanguage": "es-ES", "publisher": {"@id": config.DOMINIO + "/#marca"},
+     "potentialAction": {"@type": "SearchAction", "target": config.DOMINIO + "/?q={search_term_string}", "query-input": "required name=search_term_string"}}]})}"""
     return pagina(f"{config.MARCA} · Chollos de videojuegos, consolas y accesorios", cuerpo)
 
 
@@ -463,6 +591,61 @@ def pagina_precios(modelos: dict) -> str:
                   "Precio de PS5, Nintendo Switch 2, Xbox Series y Steam Deck hoy en tiendas españolas.", "/precios/")
 
 
+def pagina_juego(slug: str, nombre: str, ofertas: list, vigentes: set, historial: dict) -> str:
+    """Página fija de un juego: las ofertas vigentes de todas las tiendas y plataformas, y su mínimo."""
+    hoy = [c for c in ofertas if c["clave"] in vigentes]
+    hoy.sort(key=lambda c: c["precio"])
+    pasadas = sorted((c for c in ofertas if c["clave"] not in vigentes), key=lambda c: c.get("visto", ""), reverse=True)
+    vistos = [(p, c) for c in ofertas for _, p in (historial.get(c["clave"]) or [[None, c["precio"]]])]
+    minimo, de = min(vistos, key=lambda x: x[0])
+    plats = sorted({c.get("plataforma") for c in ofertas if c.get("plataforma")})
+    plats_txt = ", ".join(plats)
+    if hoy:
+        m = hoy[0]
+        resumen = (f'<p class="precio-hoy">El precio más bajo de <b>{E(nombre)}</b> hoy es <b class="verde">{euros(m["precio"])}</b> '
+                   f'en <b>{E(m["tienda"])}</b>{" para " + E(m["plataforma"]) if m.get("plataforma") else ""} (-{m["descuento"]}%).</p>')
+    else:
+        resumen = (f'<p class="precio-hoy">Ahora mismo no hay ninguna oferta activa de <b>{E(nombre)}</b>. '
+                   f'Crea una alerta y te avisamos en cuanto vuelva a bajar.</p>')
+
+    def fila(c, activa):
+        enlace = (f'<a class="t-ir" href="/ir/{c["clave"]}" rel="sponsored nofollow noopener" target="_blank">Ver</a>' if activa
+                  else f'<a href="/c/{c["slug"]}/">Ficha</a>')
+        return (f'<tr><td>{E(c["tienda"])}</td><td>{E(c.get("plataforma") or "—")}</td>'
+                f'<td><a href="/c/{c["slug"]}/">{E(c["titulo"])}</a></td><td class="num">{euros(c["precio"])}</td><td>{enlace}</td></tr>')
+    tabla = ""
+    if hoy:
+        tabla = ('<h2>Ofertas activas</h2><table class="comparador"><thead><tr><th>Tienda</th><th>Plataforma</th><th>Producto</th>'
+                 '<th>Precio</th><th></th></tr></thead><tbody>' + "".join(fila(c, True) for c in hoy) + "</tbody></table>")
+    if pasadas:
+        tabla += ('<h2>Ofertas anteriores</h2><table class="comparador"><thead><tr><th>Tienda</th><th>Plataforma</th><th>Producto</th>'
+                  '<th>Precio visto</th><th></th></tr></thead><tbody>' + "".join(fila(c, False) for c in pasadas[:10]) + "</tbody></table>")
+    preguntas = [
+        (f"¿Cuál es el precio más bajo de {nombre}?",
+         f"El precio más bajo que hemos visto de {nombre} es {euros(minimo)} en {de['tienda']}"
+         f"{' (' + de['plataforma'] + ')' if de.get('plataforma') else ''}."),
+        (f"¿Dónde comprar {nombre} más barato?",
+         (f"Hoy, en {hoy[0]['tienda']} por {euros(hoy[0]['precio'])}." if hoy else
+          f"Ahora no hay ofertas activas. Crea una alerta en Telegram y te avisamos cuando baje.")
+         + " Revisamos los precios de las tiendas españolas cada 15 minutos."),
+    ]
+    if plats_txt:
+        preguntas.append((f"¿Para qué plataformas hemos visto ofertas de {nombre}?", f"Hemos visto ofertas de {nombre} para {plats_txt}."))
+    alerta = f"https://t.me/{BOT}?start=a_{hoy[0]['clave'] if hoy else ofertas[0]['clave']}"
+    cuerpo = f"""<div class="ancho estrecho"><nav class="migas"><a href="/">Inicio</a> › <a href="/categoria/juegos/">Juegos</a> › {E(nombre)}</nav>
+<h1>{E(nombre)}: precio más barato hoy</h1>
+<p class="sub">Todas las ofertas de {E(nombre)}{" para " + E(plats_txt) if plats_txt else ""} en las tiendas españolas que seguimos, revisadas cada 15 minutos. Mínimo visto: <b>{euros(minimo)}</b>.</p>
+{resumen}{tabla}
+<p><a class="btn-oro" href="{alerta}">🔔 Avísame si baja de precio</a></p>
+{faq_html(preguntas)}
+<p class="nota">#publi · Los enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. Manda el precio de la tienda.</p></div>
+{migas_ld([("Inicio", "/"), ("Juegos", "/categoria/juegos/"), (nombre, f"/juego/{slug}/")])}"""
+    titulo = (f"{nombre} al mejor precio: desde {euros(hoy[0]['precio'])} hoy" if hoy else f"{nombre}: precio más bajo y ofertas")
+    desc = (f"{nombre} desde {euros(hoy[0]['precio'])} hoy en {hoy[0]['tienda']}. Mínimo visto: {euros(minimo)}. Comparamos tiendas españolas cada 15 minutos."
+            if hoy else f"Ofertas de {nombre} y su precio más bajo visto ({euros(minimo)}). Te avisamos por Telegram cuando vuelva a bajar.")
+    return pagina(f"{titulo} | {config.MARCA}", cuerpo, desc, f"/juego/{slug}/", imagen=(hoy or ofertas)[0].get("imagen", ""))
+
+
 def escribir(ruta: str, contenido: str):
     destino = config.SITIO / ruta.strip("/") / "index.html" if ruta.strip("/") else config.SITIO / "index.html"
     destino.parent.mkdir(parents=True, exist_ok=True)
@@ -512,11 +695,30 @@ def generar():
 
     todos = {c["clave"]: c for c in publicados}
     todos.update({c["clave"]: c for c in actuales})
+
+    # una página fija por juego que junta todas sus ofertas (tiendas, plataformas y pasadas)
+    juegos: dict[str, list] = {}
+    nombres: dict[str, str] = {}
+    for c in todos.values():
+        if es_juego(c):
+            nombre = nombre_juego(c["titulo"])
+            sj = slug_juego(nombre)
+            if len(sj) >= 3:
+                juegos.setdefault(sj, []).append(c)
+                nombres.setdefault(sj, nombre)
+    historial = cargar(config.DATOS / "historial.json", {})
+    juego_de = {}
+    for sj, ofertas in juegos.items():
+        escribir(f"/juego/{sj}/", pagina_juego(sj, nombres[sj], ofertas, vigentes, historial))
+        urls.append(f"/juego/{sj}/")
+        for c in ofertas:
+            juego_de[c["clave"]] = (sj, nombres[sj])
+
     redirecciones = []
     for c in todos.values():
         ps = plat_slug(c)
         rel = [r for r in actuales if r["clave"] != c["clave"] and (plat_slug(r) == ps if ps else cat_slug(r) == cat_slug(c))][:4]
-        escribir(f"/c/{c['slug']}/", ficha(c, rel, c["clave"] in vigentes))
+        escribir(f"/c/{c['slug']}/", ficha(c, rel, c["clave"] in vigentes, juego_de.get(c["clave"])))
         redirecciones.append(f"/ir/{c['clave']} {c['url_afiliado']} 302")
         urls.append(f"/c/{c['slug']}/")
 
@@ -544,5 +746,5 @@ def generar():
     (config.SITIO / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{mapa}</urlset>',
         encoding="utf-8")
-    print(f"[web] {len(actuales)} chollos vigentes, {len(todos)} fichas")
+    print(f"[web] {len(actuales)} chollos vigentes, {len(todos)} fichas, {len(juegos)} juegos")
     return set(todos)

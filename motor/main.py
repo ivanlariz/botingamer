@@ -13,7 +13,7 @@ from zoneinfo import ZoneInfo
 
 from collections import Counter
 
-from motor import config, consolas, detector, telegram, web
+from motor import config, consolas, detector, indexnow, telegram, web
 from motor.fuentes import aliexpress, instantgaming, manuales, tradedoubler
 
 COLA = config.DATOS / "cola.json"
@@ -109,13 +109,18 @@ def preparar(productos=None):
 
 def publicar():
     pendientes = detector.cargar(PENDIENTES, [])
-    hechos = 0
+    hechos, rutas = 0, []
     for c in pendientes:
         if telegram.publicar(c):
             detector.marcar_publicado(c)
             hechos += 1
+            rutas.append(f"/c/{c['slug']}/")
+            if web.es_juego(c):
+                rutas.append(f"/juego/{web.slug_juego(web.nombre_juego(c['titulo']))}/")
     detector.guardar(PENDIENTES, [])
     print(f"[publicar] {hechos}/{len(pendientes)} enviados")
+    if rutas and config.MODO == "produccion":
+        indexnow.avisar(rutas)
 
 
 def prueba():
