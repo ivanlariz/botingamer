@@ -27,6 +27,9 @@ jobs:
       TELEGRAM_CANAL_PRUEBAS: ${{ secrets.TELEGRAM_CANAL_PRUEBAS }}
       TRADEDOUBLER_TOKEN: ${{ secrets.TRADEDOUBLER_TOKEN }}
       TRADEDOUBLER_SITE: ${{ vars.TRADEDOUBLER_SITE }}
+      ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
+      ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
+      ALIEXPRESS_TRACKING_ID: ${{ vars.ALIEXPRESS_TRACKING_ID }}
       MODO: ${{ vars.MODO || 'pruebas' }}
     steps:
       - uses: actions/checkout@v4

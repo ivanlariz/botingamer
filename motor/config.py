@@ -36,6 +36,11 @@ TRADEDOUBLER_FEEDS = {
     258932: ("La Tienda de las Licencias", True),
 }
 
+# AliExpress Affiliates (Open Platform). Sin claves, la fuente no se lee.
+ALIEXPRESS_APP_KEY = os.environ.get("ALIEXPRESS_APP_KEY", "")
+ALIEXPRESS_APP_SECRET = os.environ.get("ALIEXPRESS_APP_SECRET", "")
+ALIEXPRESS_TRACKING_ID = os.environ.get("ALIEXPRESS_TRACKING_ID", "") or "default"
+
 # --- Reglas de publicación ---
 ZONA = "Europe/Madrid"
 HORA_INICIO = 9      # primera hora en la que se publica

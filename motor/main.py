@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 from collections import Counter
 
 from motor import config, detector, telegram, web
-from motor.fuentes import tradedoubler
+from motor.fuentes import aliexpress, tradedoubler
 
 COLA = config.DATOS / "cola.json"
 ACTUALES = config.DATOS / "actuales.json"   # catálogo de chollos vigentes para la web (no se versiona)
@@ -32,6 +32,10 @@ def leer_fuentes():
         productos += tradedoubler.leer()
     except Exception as e:  # una fuente caída no para el resto
         print(f"[fuentes] TradeDoubler falló: {e}")
+    try:
+        productos += aliexpress.leer()
+    except Exception as e:
+        print(f"[fuentes] AliExpress falló: {type(e).__name__}")
     print(f"[fuentes] {len(productos)} productos leídos")
     return productos
 
