@@ -147,7 +147,7 @@ async function comando(env, chat, texto) {
 
   if (orden === "/yo") return responder(env, chat, `Tu id de Telegram es \`${chat}\``);
 
-  const MANUALES = { "/amazon": "Amazon", "/ali": "AliExpress", "/playasia": "Play-Asia" };
+  const MANUALES = { "/amazon": "Amazon", "/ali": "AliExpress", "/playasia": "Play-Asia", "/ig": "Instant Gaming" };
   if (MANUALES[orden]) {
     if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
     return publicarManual(env, chat, arg, MANUALES[orden]);
@@ -181,7 +181,7 @@ async function comando(env, chat, texto) {
   return responder(env, chat, "No conozco ese comando.\n\n" + AYUDA);
 }
 
-// ---------- Amazon, AliExpress y Play-Asia semiautomáticos (solo admin) ----------
+// ---------- Amazon, AliExpress, Play-Asia e Instant Gaming semiautomáticos (solo admin) ----------
 // /amazon <enlace> <precio> [precio_antes] [cupon:CODIGO] <título>
 // /ali <enlace s.click de afiliado> <precio> [precio_antes] [cupon:CODIGO] <título>
 // Publica en env.CANAL y lo guarda 3 días para la web (el motor lo lee de /manuales.json).
@@ -205,6 +205,7 @@ async function publicarManual(env, chat, arg, tienda) {
     "Amazon": "Uso: `/amazon <enlace> <precio> [precio antes] [cupon:CODIGO] <título>`\nEjemplo: `/amazon https://amzn.eu/d/abc 5,89 17 Bandolera Pokéball`",
     "AliExpress": "Uso: `/ali <enlace de afiliado> <precio> [precio antes] [cupon:CODIGO] <título>`\nEjemplo: `/ali https://s.click.aliexpress.com/e/_abc 39,90 59 cupon:ESGAMER5 Anbernic RG35XX`\nEl enlace sácalo con «Compartir» en la app de AliExpress Afiliados o en el generador de enlaces del portal.",
     "Play-Asia": "Uso: `/playasia <enlace del producto> <precio> [precio antes] [cupon:CODIGO] <título>`\nEjemplo: `/playasia https://www.play-asia.com/bunny-garden-2/13/70abcd 42,90 59 Bunny Garden 2 Switch`",
+    "Instant Gaming": "Uso: `/ig <enlace del juego> <precio> [precio antes] [cupon:CODIGO] <título>`\nEjemplo: `/ig https://www.instant-gaming.com/es/12345-comprar-elden-ring/ 24,99 59,99 Elden Ring PC`\nPega el enlace normal: el código de afiliado lo pongo yo.",
   }[tienda];
   const partes = arg.split(/\s+/).filter(Boolean);
   const enlace = partes.shift();
@@ -231,6 +232,14 @@ async function publicarManual(env, chat, arg, tienda) {
     const m = u.pathname.match(/\/13\/([0-9a-z]+)/i);
     id = "pa-" + (m ? m[1] : u.pathname.split("/").filter(Boolean).pop());
     url = u.toString();
+  } else if (tienda === "Instant Gaming") {
+    const u = new URL(enlace);
+    if (!/(^|\.)instant-gaming\.com$/.test(u.hostname)) return responder(env, chat, "Ese enlace no es de instant-gaming.com.");
+    u.search = ""; u.hash = "";
+    u.searchParams.set("igr", env.IG_REF); // nuestro código de afiliado (sustituye cualquier otro)
+    const m = u.pathname.match(/\/(\d+)-/);
+    id = "ig-" + (m ? m[1] : u.pathname.split("/").filter(Boolean).pop());
+    url = u.toString();
   } else {
     // solo enlaces de afiliado: los normales de aliexpress.com no pagan comisión
     const m = enlace.match(/s\.click\.aliexpress\.com\/e\/([\w-]+)/i);
@@ -241,7 +250,7 @@ async function publicarManual(env, chat, arg, tienda) {
 
   const [precio, antes] = nums;
   const rebaja = antes && antes > precio ? Math.round((1 - precio / antes) * 100) : 0;
-  const etiqueta = { "Amazon": "amazon", "AliExpress": "aliexpress", "Play-Asia": "playasia" }[tienda];
+  const etiqueta = { "Amazon": "amazon", "AliExpress": "aliexpress", "Play-Asia": "playasia", "Instant Gaming": "InstantGaming" }[tienda];
   let texto = `🔥 <b>${rebaja >= 40 ? "PRECIAZO" : "OFERTA"} EN ${tienda.toUpperCase()}</b> ‼️\n\n<b>${escapa(titulo)}</b>\n\n`;
   if (rebaja) texto += `❌ <s>${euros(antes)}</s>\n`;
   texto += `✅ <b>${euros(precio)}</b>${rebaja ? `  (-${rebaja}%)` : ""}`;

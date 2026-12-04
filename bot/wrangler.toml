@@ -10,6 +10,7 @@ DATOS_URL = "https://botingamer.es/datos/chollos.json"
 AMAZON_TAG = "botingamer-21"
 # afiliado de Play-Asia (Retro del Norte) para /playasia
 PLAYASIA_ID = "6971125"
+IG_REF = "gamer-88710b"     # código de afiliado de Instant Gaming (?igr=)
 # repo del motor: el cron de este Worker lanza su workflow (secret GH_TOKEN)
 REPO = "ivanlariz/botingamer"
 
