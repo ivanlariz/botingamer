@@ -296,6 +296,89 @@ TEXTOS = {
 
 # ---------- SEO a fondo de las páginas principales (título, H1, guía y FAQ propias) ----------
 SEO = {
+    "ps5": {
+        "title": "Ofertas PS5 hoy: juegos, mandos DualSense y consola rebajados | Botín Gamer",
+        "h1": "Ofertas PS5: juegos, mandos y consola con descuento",
+        "desc": "Chollos de PS5 revisados cada 15 minutos: juegos físicos y digitales, mandos DualSense, auriculares y la consola con rebaja real en Xtralife, MediaMarkt, Instant Gaming y más.",
+        "guia": """<h2>Cómo ahorrar en juegos de PS5</h2>
+<p>Los juegos de PS5 de lanzamiento salen a unos 70-80 €, pero la mayoría baja a 30-40 € en pocos meses. Las versiones físicas de tiendas como Xtralife, MediaMarkt o PCbox suelen ser las primeras en bajar, y además se pueden revender o prestar. Las claves digitales de tiendas como Instant Gaming dan a veces el precio más bajo, sobre todo en juegos con algunos años.</p>
+<h2>Mandos, auriculares y accesorios</h2>
+<p>El DualSense baja con frecuencia de su precio oficial, sobre todo en colores especiales y en packs. En auriculares, el Pulse 3D y los modelos de otras marcas compatibles con el audio 3D de PS5 son los que más rebajas tienen. Mira también las bases de carga, los SSD compatibles para ampliar memoria y los volantes.</p>
+<h2>Cuándo comprar</h2>
+<p>Las rebajas más fuertes llegan en el Black Friday, las Days of Play de junio, las rebajas de enero y verano y la vuelta al cole. Si buscas algo concreto, <a href="/alertas/">crea una alerta</a> y el bot te avisa por Telegram en cuanto baje; en cada ficha tienes además el historial de precio para saber si es buen momento.</p>""",
+    },
+    "ps4": {
+        "title": "Ofertas PS4 hoy: juegos baratos y accesorios | Botín Gamer",
+        "h1": "Ofertas PS4: juegos y accesorios con descuento",
+        "desc": "Juegos de PS4 a precio de saldo y accesorios con descuento real, revisados cada 15 minutos. Muchos funcionan también en PS5.",
+        "guia": """<h2>Por qué merece la pena comprar juegos de PS4</h2>
+<p>El catálogo de PS4 es enorme y está en su mejor momento de precio: muchos juegos físicos se encuentran por menos de 20 €. Casi todos funcionan en PS5, y bastantes tienen actualización gratuita a la versión de PS5, así que pueden ser la forma más barata de jugar a un título en la consola nueva.</p>
+<h2>Qué revisar antes de comprar</h2>
+<p>Comprueba si el juego tiene actualización gratuita a PS5 o si la versión de PS5 se vende aparte. En las ediciones de importación, mira el idioma: la ficha de la tienda indica si trae textos en castellano.</p>""",
+    },
+    "switch-2": {
+        "title": "Ofertas Nintendo Switch 2 hoy: juegos, mandos y consola | Botín Gamer",
+        "h1": "Ofertas Nintendo Switch 2: juegos, mandos y accesorios",
+        "desc": "Chollos de Nintendo Switch 2: juegos con descuento, mandos Pro, Joy-Con 2, fundas y la consola en packs. Avisamos en cuanto aparece una rebaja de verdad.",
+        "guia": """<h2>Cómo encontrar juegos de Switch 2 baratos</h2>
+<p>Los juegos de Nintendo bajan menos y más despacio que en otras plataformas, por eso cada rebaja cuenta. Los juegos de otras compañías y las ediciones físicas de tiendas españolas son los que primero bajan. La mayoría de juegos de Switch funcionan en Switch 2, así que muchos chollos de <a href="/plataforma/switch/">Switch</a> te sirven también.</p>
+<h2>Accesorios imprescindibles</h2>
+<p>Una funda rígida, un protector de pantalla, una tarjeta microSD Express para ampliar memoria y un mando Pro son las compras más habituales. Revisa siempre que el accesorio sea compatible con Switch 2, porque algunos de Switch no encajan.</p>""",
+    },
+    "switch": {
+        "title": "Ofertas Nintendo Switch hoy: juegos, Joy-Con y amiibo | Botín Gamer",
+        "h1": "Ofertas Nintendo Switch: juegos, mandos y accesorios",
+        "desc": "Chollos de Nintendo Switch revisados cada 15 minutos: juegos físicos, mandos Pro, Joy-Con, amiibo y accesorios con descuento real.",
+        "guia": """<h2>Los mejores momentos para comprar juegos de Switch</h2>
+<p>Los juegos de Nintendo rara vez bajan mucho, pero en Black Friday, Navidad y rebajas aparecen descuentos del 15-30 %. Los de otras compañías bajan bastante más. Los juegos físicos se pueden revender y siguen funcionando en <a href="/plataforma/switch-2/">Switch 2</a>, así que comprar en físico es una buena inversión.</p>
+<h2>Accesorios y amiibo</h2>
+<p>Los Joy-Con y el mando Pro bajan en packs y colores especiales. Los amiibo y las fundas tienen descuentos frecuentes en tiendas como Xtralife y ToysRus.</p>""",
+    },
+    "xbox": {
+        "title": "Ofertas Xbox Series X|S y Xbox One hoy: juegos y mandos | Botín Gamer",
+        "h1": "Ofertas Xbox: juegos, claves y mandos con descuento",
+        "desc": "Chollos de Xbox Series X|S y Xbox One: juegos físicos, claves digitales, mandos y accesorios con rebaja real, revisados cada 15 minutos.",
+        "guia": """<h2>Juegos de Xbox más baratos</h2>
+<p>En Xbox las claves digitales son muy competitivas: tiendas como Instant Gaming venden muchos juegos muy por debajo de la tienda oficial. Xbox Series X|S ejecuta casi todo el catálogo de Xbox One, y con Smart Delivery muchos juegos se actualizan gratis a la versión nueva.</p>
+<h2>Qué mirar en una clave</h2>
+<p>Comprueba la región de la clave (Europa o global) y si es para Xbox One, Series X|S o ambas, y también PC si es «Play Anywhere». La ficha de cada tienda lo indica.</p>""",
+    },
+    "pc": {
+        "title": "Ofertas juegos PC hoy: claves de Steam baratas y periféricos | Botín Gamer",
+        "h1": "Ofertas PC: claves de juegos y periféricos gaming",
+        "desc": "Claves de Steam, EA App y Ubisoft baratas y periféricos gaming (ratones, teclados, auriculares) con descuento real, revisados cada 15 minutos.",
+        "guia": """<h2>Claves de PC baratas</h2>
+<p>Las tiendas de claves como Instant Gaming venden juegos de PC muy por debajo de su precio en Steam, sobre todo lanzamientos recientes y juegos de algunos años. La clave se activa en tu cuenta de Steam, EA App o Ubisoft Connect, y el juego queda en tu biblioteca para siempre.</p>
+<h2>Periféricos gaming</h2>
+<p>Ratones, teclados mecánicos, auriculares y alfombrillas tienen rebajas constantes. Antes de comprar, fíjate en el tipo de interruptor del teclado, el peso y el sensor del ratón y si los auriculares son inalámbricos.</p>""",
+    },
+    "juegos": {
+        "title": "Videojuegos en oferta hoy: PS5, Switch, Xbox y PC | Botín Gamer",
+        "h1": "Videojuegos en oferta: físico y digital",
+        "desc": "Videojuegos con descuento para PS5, PS4, Switch, Switch 2, Xbox y PC. Juegos físicos y claves digitales con rebaja real y precio más bajo visto.",
+    },
+    "consolas": {
+        "title": "Consolas en oferta hoy: PS5, Switch 2, Xbox y retro | Botín Gamer",
+        "h1": "Consolas en oferta",
+        "desc": "Consolas y packs con descuento: PS5, Nintendo Switch 2, Xbox Series y consolas retro. Compara además el precio de cada consola en las tiendas españolas.",
+    },
+    "accesorios": {
+        "title": "Accesorios gaming en oferta: mandos, auriculares y más | Botín Gamer",
+        "h1": "Accesorios gaming en oferta",
+        "desc": "Mandos, auriculares, volantes, fundas, cargadores y accesorios gaming con descuento real para PS5, Switch, Xbox y PC.",
+        "faq": [
+            ("¿Qué accesorios de consola bajan más de precio?", "Los mandos en colores especiales, los auriculares y las fundas son los que más descuentos tienen. Los mandos oficiales bajan sobre todo en Black Friday y en packs."),
+            ("¿Son fiables los mandos de otras marcas?", "Marcas conocidas como 8BitDo, PowerA, Nacon o Hori fabrican mandos con licencia oficial que funcionan bien y suelen costar menos que los oficiales."),
+        ],
+    },
+    "merchandising": {
+        "title": "Merchandising gamer en oferta: figuras, ropa y coleccionables | Botín Gamer",
+        "h1": "Merchandising gamer en oferta",
+        "desc": "Figuras, Funko Pop, ropa, peluches y coleccionables de tus videojuegos favoritos con descuento.",
+        "faq": [
+            ("¿Dónde comprar merchandising de videojuegos barato?", "Tiendas como Xtralife y La Tienda de las Licencias tienen rebajas frecuentes en figuras, Funko y ropa. Publicamos las que bajan de verdad."),
+        ],
+    },
     "retro": {
         "title": "Consolas retro en oferta: portátiles, mini consolas y mandos | Botín Gamer",
         "h1": "Consolas retro en oferta: portátiles, mini consolas y mandos",
@@ -368,6 +451,44 @@ SUBPAGINAS = {
             ]}),
     ]),
 }
+
+
+def _subs_plataforma(n: str, largo: str, con_consola: bool):
+    """Subpáginas de una plataforma moderna por tipo: juegos, mandos y accesorios, consolas."""
+    partes = [
+        ("juegos", f"Juegos de {n}", {
+            "title": f"Juegos de {n} en oferta hoy: los más baratos | {config.MARCA}",
+            "h1": f"Juegos de {n} en oferta",
+            "desc": f"Juegos de {largo} con descuento real en físico y digital, revisados cada 15 minutos. Precio más bajo visto e historial en cada ficha.",
+            "texto": f"Los juegos de {largo} más rebajados de hoy en tiendas españolas, en formato físico y digital. Solo publicamos bajadas de precio reales.",
+            "faq": [
+                (f"¿Dónde comprar juegos de {n} baratos?", f"Comparamos cada 15 minutos tiendas como Xtralife, MediaMarkt, PCbox e Instant Gaming y publicamos los juegos de {n} que bajan de verdad."),
+                (f"¿Cuándo bajan de precio los juegos de {n}?", "En Black Friday, Navidad, rebajas de enero y verano, y a los pocos meses de salir. Crea una alerta y te avisamos en cuanto baje el que buscas."),
+            ]}),
+        ("accesorios", f"Mandos y accesorios {n}", {
+            "title": f"Mandos y accesorios {n} en oferta | {config.MARCA}",
+            "h1": f"Mandos y accesorios para {n} en oferta",
+            "desc": f"Mandos, auriculares, fundas, cargadores y accesorios para {largo} con descuento real.",
+            "texto": f"Mandos, auriculares, fundas, cargadores y más accesorios para {largo} con descuento en tiendas españolas.",
+            "faq": [
+                (f"¿Qué accesorios de {n} merecen la pena?", "Un segundo mando, unos buenos auriculares y una base de carga son las compras más útiles. Los mandos oficiales bajan sobre todo en packs y en Black Friday."),
+            ]}),
+    ]
+    if con_consola:
+        partes.append(("consolas", f"Consola {n}", {
+            "title": f"Consola {n} en oferta: packs y precio más bajo | {config.MARCA}",
+            "h1": f"Consola {n} en oferta",
+            "desc": f"Ofertas de la consola {largo} y sus packs en tiendas españolas. Mira también el comparador de precios de consolas.",
+            "texto": f"La consola {largo} y sus packs con descuento. Para ver su precio en todas las tiendas, usa el comparador de precios de consolas.",
+            "faq": [
+                (f"¿Cuándo baja de precio la {n}?", "Las bajadas más fuertes llegan en Black Friday y en los packs de Navidad. Crea una alerta y te avisamos."),
+            ]}))
+    return (cat_slug, partes)
+
+
+for _s, _n, _largo in PLATAFORMAS:
+    if _s not in SUBPAGINAS:
+        SUBPAGINAS[_s] = _subs_plataforma(_n, _largo, _s != "pc")
 
 
 # ---------- piezas ----------
@@ -901,21 +1022,28 @@ def generar():
     def juegos_de(filtro):
         return sorted({(j["nombre"], sj) for sj, j in archivo.items() if any(filtro(o) for o in j["ofertas"].values())})
 
+    por_tipo = {}  # juegos/accesorios/consolas -> subpáginas creadas, para enlazarlas desde las categorías
     for s, n, largo in PLATAFORMAS:
         lista = [c for c in actuales if plat_slug(c) == s]
         ruta = f"/plataforma/{s}/"
         subs = []
         if s in SUBPAGINAS:
             tipo, partes = SUBPAGINAS[s]
+            hechas_subs = []
             for ss, sn, sseo in partes:
                 sub_lista = [c for c in lista if tipo(c) == ss]
                 sruta = f"{ruta}{ss}/"
+                sub_vistos = seccion(f"{s}/{ss}", [c for c in todos.values() if plat_slug(c) == s and tipo(c) == ss])
+                if len(sub_lista) + len(sub_vistos) < 3:
+                    continue  # página demasiado pobre: no se crea hasta que tenga algo que enseñar
+                hechas_subs.append((ss, sn, sseo, sruta, sub_lista, sub_vistos))
+            for ss, sn, sseo, sruta, sub_lista, sub_vistos in hechas_subs:
                 escribir(sruta, listado(sn, sseo["texto"], sub_lista, sruta, plat=s, seo=sseo, migas=[(f"Chollos {n}", ruta)],
-                                        subs=[(x[1], f"{ruta}{x[0]}/", 0) for x in partes if x[0] != ss],
-                                        vistos=seccion(f"{s}/{ss}", [c for c in todos.values() if plat_slug(c) == s and tipo(c) == ss]),
-                                        vivas=vivas, juego_de=juego_de))
+                                        subs=[(x[1], x[3], 0) for x in hechas_subs if x[0] != ss],
+                                        vistos=sub_vistos, vivas=vivas, juego_de=juego_de))
                 urls.append(sruta)
                 subs.append((sn, sruta, len(sub_lista)))
+                por_tipo.setdefault(ss, []).append((n, sruta, len(sub_lista)))
         escribir(ruta, listado(f"Chollos {n}", f"Ofertas de {largo} revisadas cada 15 minutos: juegos, consolas y accesorios con descuento.",
                                lista, ruta, plat=s, seo=SEO.get(s), subs=subs,
                                vistos=seccion(s, [c for c in todos.values() if plat_slug(c) == s]), vivas=vivas, juego_de=juego_de,
@@ -924,7 +1052,7 @@ def generar():
     for s, n, txt in CATEGORIAS:
         lista = [c for c in actuales if cat_slug(c) == s]
         escribir(f"/categoria/{s}/", listado(f"Ofertas en {n.lower()}", f"Chollos en {txt}, revisados cada 15 minutos.", lista, f"/categoria/{s}/",
-                                             cat=s, seo=SEO.get(s), vistos=seccion("c/" + s, [c for c in todos.values() if cat_slug(c) == s]),
+                                             cat=s, seo=SEO.get(s), subs=por_tipo.get(s, []), vistos=seccion("c/" + s, [c for c in todos.values() if cat_slug(c) == s]),
                                              vivas=vivas, juego_de=juego_de))
         urls.append(f"/categoria/{s}/")
     guardar(ARCHIVO_SECCIONES, secciones)
