@@ -158,6 +158,18 @@ async function comando(env, chat, texto) {
     return publicarCupones(env, chat, texto);
   }
 
+  if (orden === "/foto") { // pone el logo como foto del canal: /foto [@canal]
+    if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
+    const destino = arg.trim() || env.CANAL;
+    const img = await fetch("https://botingamer.es/img/perfil-telegram.jpg");
+    if (!img.ok) return responder(env, chat, `No encuentro la foto en la web (${img.status}). Prueba tras la próxima pasada.`);
+    const form = new FormData();
+    form.append("chat_id", destino);
+    form.append("photo", new Blob([await img.arrayBuffer()], { type: "image/jpeg" }), "botingamer.jpg");
+    const r = await (await fetch(`https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/setChatPhoto`, { method: "POST", body: form })).json();
+    return responder(env, chat, r.ok ? `🖼️ Foto puesta en ${destino}.` : `No pude ponerla en ${destino}: ${r.description} (el bot necesita el permiso de cambiar la info del canal).`);
+  }
+
   if (orden === "/quitar" || orden === "/amazonfuera") {
     if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
     const id = arg.trim();
