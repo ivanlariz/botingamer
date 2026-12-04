@@ -111,7 +111,17 @@ def generar(c: dict) -> bytes:
     px0, py0, px1, py1 = 40, 130, W - 40, 740
     d.rounded_rectangle((px0, py0, px1, py1), radius=30, fill=BLANCO)
     foto = _foto(c.get("imagen", ""))
-    if foto:
+    if foto and foto.width / foto.height > 1.4:
+        # portada apaisada (juegos digitales): llena todo el panel, recortada y con las esquinas redondas
+        pw, ph = px1 - px0, py1 - py0
+        k = max(pw / foto.width, ph / foto.height)
+        foto = foto.resize((round(foto.width * k), round(foto.height * k)), Image.LANCZOS)
+        x, y = (foto.width - pw) // 2, (foto.height - ph) // 2
+        foto = foto.crop((x, y, x + pw, y + ph))
+        mascara = Image.new("L", (pw, ph), 0)
+        ImageDraw.Draw(mascara).rounded_rectangle((0, 0, pw - 1, ph - 1), radius=30, fill=255)
+        img.paste(foto, (px0, py0), mascara)
+    elif foto:
         caja_w, caja_h = px1 - px0 - 50, py1 - py0 - 50
         foto.thumbnail((caja_w, caja_h), Image.LANCZOS)
         if foto.width < caja_w * 0.6 and foto.height < caja_h * 0.6:  # fotos pequeñas: ampliar algo

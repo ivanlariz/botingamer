@@ -44,6 +44,9 @@ ALIEXPRESS_APP_KEY = os.environ.get("ALIEXPRESS_APP_KEY", "")
 ALIEXPRESS_APP_SECRET = os.environ.get("ALIEXPRESS_APP_SECRET", "")
 ALIEXPRESS_TRACKING_ID = os.environ.get("ALIEXPRESS_TRACKING_ID", "") or "default"
 
+# Instant Gaming: código de afiliado (?igr=), el mismo que usa /ig en el bot
+INSTANT_GAMING_REF = "gamer-88710b"
+
 # --- Reglas de publicación ---
 ZONA = "Europe/Madrid"
 HORA_INICIO = 9      # primera hora en la que se publica
