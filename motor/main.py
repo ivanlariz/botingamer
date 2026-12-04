@@ -37,14 +37,19 @@ def leer_fuentes():
 
 
 def variados(chollos: list[dict], total: int) -> list[dict]:
-    """Los mejores por puntos, pero ninguna tienda se queda con más del 60 % de la web."""
+    """Los mejores por puntos; una tienda pasa del 60 % de la web solo si las demás no llegan."""
     tope, cuenta, elegidos = int(total * 0.6), Counter(), []
     for c in chollos:
         if cuenta[c["tienda"]] < tope:
             elegidos.append(c)
             cuenta[c["tienda"]] += 1
         if len(elegidos) == total:
-            break
+            return elegidos
+    # si las demás tiendas no llegan, se rellena con lo mejor que quede
+    vistos = {id(c) for c in elegidos}
+    resto = [c for c in chollos if id(c) not in vistos]
+    elegidos += resto[: total - len(elegidos)]
+    elegidos.sort(key=lambda c: c.get("puntos", 0), reverse=True)
     return elegidos
 
 
