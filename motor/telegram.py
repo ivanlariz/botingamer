@@ -21,19 +21,28 @@ def euros(valor: float) -> str:
     return f"{valor:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".") + "€"
 
 
+def grito(descuento: int, minimo: bool = False) -> str:
+    """Cabecera pirata según lo gordo que sea el botín (igual que en el Worker: bot/src/index.js)."""
+    if descuento >= 50 or (minimo and descuento >= 35):
+        return "🏴‍☠️ <b>¡TESORO A LA VISTA!</b>"
+    if descuento >= 30:
+        return "💰 <b>¡BOTÍN JUGOSO!</b>"
+    return "🪙 <b>¡BOTÍN AVISTADO!</b>"
+
+
 def texto_post(c: dict) -> str:
     t = html.escape(c["titulo"])
-    lineas = [f"✅ <b>{t}</b> #Publicidad", ""]
-    lineas.append(f"🟢 AHORA: <b>{euros(c['precio'])}</b> (-{c['descuento']}%)")
+    lineas = [grito(c["descuento"], c.get("minimo_historico")), "", f"<b>{t}</b> #Publicidad", ""]
+    lineas.append(f"🪙 AHORA: <b>{euros(c['precio'])}</b> (-{c['descuento']}%)")
     if c.get("tienda_ref"):
-        lineas.append(f"🆚 En {html.escape(c['tienda_ref'])}: {euros(c['precio_ref'])}")
+        lineas.append(f"⚔️ En {html.escape(c['tienda_ref'])}: {euros(c['precio_ref'])}")
     else:
         lineas.append(f"❌ ANTES: <s>{euros(c['precio_ref'])}</s>")
     if c.get("minimo_historico"):
-        lineas.append("📉 Mínimo histórico")
-    lineas.append(f"🏬 {html.escape(c['tienda'])}")
+        lineas.append("📜 El precio más bajo jamás visto")
+    lineas.append(f"⚓ Puerto: {html.escape(c['tienda'])}")
     lineas.append("")
-    lineas.append(f"🛒 <b>Enlace:</b> {config.DOMINIO}/c/{c['slug']}/")
+    lineas.append(f"🗺️ <b>Mapa del tesoro:</b> {config.DOMINIO}/c/{c['slug']}/")
     return "\n".join(lineas)
 
 
