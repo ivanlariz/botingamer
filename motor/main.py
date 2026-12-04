@@ -124,6 +124,8 @@ def preparar(productos=None):
         try:
             tiendas_web = stock_web.leer()  # GAME, PcComponentes, Amazon, El Corte Inglés, Fnac...
             stock.revisar(leidos + tiendas_web, stock_web.leidas)
+            detector.guardar(config.DATOS / "stock_tiendas.json",
+                             {"cuando": detector.ahora().isoformat(), **stock_web.resumen})
         except Exception as e:  # el aviso de stock no puede parar la pasada
             print(f"[stock] falló: {type(e).__name__}: {e}")
     nuevos = detector.analizar(leidos)

@@ -109,31 +109,37 @@ def _amazon(texto: str, base: str) -> list[dict]:
 LECTORES = {"game": _game, "ldjson": _ldjson, "amazon": _amazon}
 
 
+resumen: dict[str, str] = {}  # tienda -> cómo ha ido (se guarda en datos/stock_tiendas.json)
 leidas: set[str] = set()  # tiendas que han respondido en esta pasada (lo que no sale en ellas está agotado)
 
 
 def leer() -> list[Producto]:
     productos, vistos = [], set()
     leidas.clear()
+    resumen.clear()
     for tienda, url, lector in PAGINAS:
         try:
             r = requests.get(url, headers=NAVEGADOR, timeout=25)
             r.encoding = "utf-8"
         except requests.RequestException as e:
             print(f"[stock_web] {tienda}: sin respuesta ({type(e).__name__})")
+            resumen.setdefault(tienda, f"sin respuesta ({type(e).__name__})")
             continue
         if r.status_code != 200 or len(r.text) < 20000:
             print(f"[stock_web] {tienda}: bloqueado o vacío (HTTP {r.status_code}, {len(r.text)} bytes)")
+            resumen.setdefault(tienda, f"bloqueada (HTTP {r.status_code})")
             continue
         items = LECTORES[lector](r.text, url)
         if not items:
             print(f"[stock_web] {tienda}: la página ha cambiado, no encuentro productos")
+            resumen.setdefault(tienda, "página cambiada")
             continue
         leidas.add(tienda)
         disponibles = [i for i in items if i["disponible"] and i["precio"] and i["precio"] >= 300
                        and ES_PS5.search(i["titulo"]) and not NO_CONSOLA.search(i["titulo"])
                        and (not i.get("vendedor") or tienda.lower()[:5] in i["vendedor"].lower())]
         estados = sorted({i["estado"] for i in items})
+        resumen[tienda] = f"ok: {len(items)} productos, {len(disponibles)} PS5 disponibles"
         print(f"[stock_web] {tienda}: {len(items)} productos, {len(disponibles)} disponibles; estados {estados[:6]}")
         for i in disponibles:
             if (tienda, i["id"]) in vistos:
