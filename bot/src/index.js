@@ -281,6 +281,24 @@ async function repasar(env) {
   } while (cursor);
 }
 
+// ---------- motor ----------
+// El cron de GitHub Actions se salta muchas pasadas, así que el cron de este Worker
+// lanza el workflow cada 15 min (secret GH_TOKEN: token fine-grained con
+// Actions: Read and write solo sobre el repo). GitHub encola, nunca solapa (concurrency).
+
+async function lanzarMotor(env) {
+  if (!env.GH_TOKEN) return;
+  const r = await fetch(`https://api.github.com/repos/${env.REPO}/actions/workflows/motor.yml/dispatches`, {
+    method: "POST",
+    headers: {
+      authorization: `Bearer ${env.GH_TOKEN}`, accept: "application/vnd.github+json",
+      "x-github-api-version": "2022-11-28", "user-agent": "botingamer-bot",
+    },
+    body: JSON.stringify({ ref: "main" }),
+  });
+  if (!r.ok) console.log("lanzarMotor", r.status, await r.text());
+}
+
 // ---------- entrada ----------
 
 export default {
@@ -314,6 +332,6 @@ export default {
     return new Response("Botín Gamer · bot de alertas. Escríbenos en https://t.me/BotinGamerBot", { headers: { "content-type": "text/plain; charset=utf-8" } });
   },
   async scheduled(evento, env, ctx) {
-    ctx.waitUntil(repasar(env));
+    ctx.waitUntil(Promise.all([repasar(env), lanzarMotor(env)]));
   },
 };

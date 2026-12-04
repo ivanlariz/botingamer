@@ -1,8 +1,9 @@
-name: Motor Botín Gamer
+﻿name: Motor Botín Gamer
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    # respaldo: el que lanza cada 15 min es el cron del Worker del bot (bot/src/index.js)
+    - cron: "7 * * * *"
   workflow_dispatch:
     inputs:
       prueba:

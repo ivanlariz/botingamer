@@ -8,6 +8,8 @@ workers_dev = true
 DATOS_URL = "https://botingamer.pages.dev/datos/chollos.json"
 # tag de Amazon Afiliados para /amazon (ADMIN_ID y CANAL van como secrets en Cloudflare)
 AMAZON_TAG = "retrodelnorte-21"
+# repo del motor: el cron de este Worker lanza su workflow (secret GH_TOKEN)
+REPO = "ivanlariz/botingamer"
 
 [triggers]
 crons = ["*/15 * * * *"]
