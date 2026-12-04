@@ -73,7 +73,7 @@ def analizar(productos: list[Producto]) -> list[dict]:
                 continue
             tienda_ref, referencia = min(otras.items(), key=lambda x: x[1])
             descuento = round((1 - p.precio / referencia) * 100)
-            if not (config.DESCUENTO_ENTRE_TIENDAS <= descuento <= config.DESCUENTO_MAXIMO):
+            if not (config.DESCUENTO_ENTRE_TIENDAS <= descuento <= 80):
                 continue  # >90 % suele ser un error del feed o un producto distinto con el mismo EAN
         if minimo_visto is not None and p.precio > minimo_visto:
             continue
