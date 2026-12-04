@@ -90,3 +90,38 @@ def publicar(c: dict) -> bool:
     if not r.ok:
         print(f"[telegram] error {r.status_code}: {r.text[:200]}")
     return r.ok
+
+
+def texto_gratis(j: dict) -> str:
+    from motor.web import fecha_hora
+    lineas = ["🎁 <b>¡JUEGO GRATIS PARA SIEMPRE!</b>", "", f"<b>{html.escape(j['titulo'])}</b>", ""]
+    lineas.append("💰 AHORA: <b>GRATIS</b>" + (f" (vale {euros(j['valor'])})" if j.get("valor") else ""))
+    lineas.append(f"⚓ Puerto: {html.escape(j['tienda'])} · {html.escape(j['plataforma'])}")
+    if j.get("hasta"):
+        lineas.append(f"⏳ Hasta el {fecha_hora(j['hasta'])}")
+    lineas += ["", "Inicia sesión, pulsa «Obtener» y es tuyo para siempre.", "",
+               f"🗺️ Todos los gratis de hoy: {config.DOMINIO}/juegos-gratis/"]
+    return "\n".join(lineas)
+
+
+def publicar_gratis(j: dict) -> bool:
+    chat = destino()
+    if not chat or not config.TOKEN:
+        print(f"[telegram] sin destino (MODO={config.MODO}); no se publica el gratis: {j['titulo']}")
+        return False
+    base = f"https://api.telegram.org/bot{config.TOKEN}"
+    botones = json.dumps({"inline_keyboard": [
+        [{"text": "🎁 Conseguir gratis", "url": j["url"]}],
+        [{"text": "🗺️ Todos los juegos gratis", "url": f"{config.DOMINIO}/juegos-gratis/"}]]})
+    texto = texto_gratis(j)
+    if j.get("imagen"):
+        r = requests.post(f"{base}/sendPhoto", data={"chat_id": chat, "photo": j["imagen"], "caption": texto,
+                                                     "parse_mode": "HTML", "reply_markup": botones}, timeout=30)
+        if r.ok:
+            return True
+        print(f"[telegram] foto del gratis rechazada ({r.status_code}), pruebo solo texto")
+    r = requests.post(f"{base}/sendMessage", data={"chat_id": chat, "text": texto, "parse_mode": "HTML",
+                                                   "reply_markup": botones}, timeout=30)
+    if not r.ok:
+        print(f"[telegram] error gratis {r.status_code}: {r.text[:200]}")
+    return r.ok

@@ -13,13 +13,14 @@ from zoneinfo import ZoneInfo
 
 from collections import Counter
 
-from motor import config, consolas, detector, indexnow, telegram, web
+from motor import config, consolas, detector, gratis, indexnow, telegram, web
 from motor.fuentes import aliexpress, instantgaming, manuales, tradedoubler
 
 COLA = config.DATOS / "cola.json"
 ACTUALES = config.DATOS / "actuales.json"   # catálogo de chollos vigentes para la web (no se versiona)
 EN_WEB = config.DATOS / "en_web.json"       # claves con ficha en la última web publicada
 PENDIENTES = config.DATOS / "pendientes.json"
+GRATIS_PUBLICADOS = config.DATOS / "gratis_publicados.json"  # id del juego gratis -> cuándo salió en el canal
 
 
 def en_horario() -> bool:
@@ -119,8 +120,28 @@ def publicar():
                 rutas.append(f"/juego/{web.slug_juego(web.nombre_juego(c['titulo']))}/")
     detector.guardar(PENDIENTES, [])
     print(f"[publicar] {hechos}/{len(pendientes)} enviados")
+    publicar_gratis()
     if rutas and config.MODO == "produccion":
         indexnow.avisar(rutas)
+
+
+def publicar_gratis():
+    """Cada juego gratis nuevo (de los que ya se pueden conseguir) sale una vez en el canal; uno por pasada."""
+    if not en_horario() or config.MODO == "off":
+        return
+    try:
+        juegos = gratis.actuales()
+    except Exception as e:
+        print(f"[gratis] falló: {type(e).__name__}")
+        return
+    hechos = detector.cargar(GRATIS_PUBLICADOS, {})
+    for j in juegos:
+        if j["estado"] == "ahora" and j["id"] not in hechos:
+            if telegram.publicar_gratis(j):
+                hechos[j["id"]] = datetime.now(timezone.utc).isoformat()
+                detector.guardar(GRATIS_PUBLICADOS, hechos)
+                print(f"[gratis] publicado: {j['titulo']}")
+            break
 
 
 def prueba():
