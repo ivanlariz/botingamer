@@ -34,7 +34,9 @@ def imagen(p: Producto) -> str:
                     return m.group(1)
             except requests.RequestException:
                 pass
-            return f"https://m.media-amazon.com/images/P/{asin}.01._SCLZZZZZZZ_.jpg"  # foto principal por ASIN
+            # foto principal por ASIN (si no la tiene, Amazon devuelve un gif de 43 bytes)
+            url = f"https://m.media-amazon.com/images/P/{asin}.01._SCLZZZZZZZ_.jpg"
+            return url if len(requests.get(url, headers=NAVEGADOR, timeout=20).content) > 1000 else ""
         html = requests.get(p.url_afiliado, headers=NAVEGADOR, timeout=20).text  # sigue las redirecciones
         m = (re.search(r'property="og:image"\s+content="([^"]+)"', html)
              or re.search(r'content="([^"]+)"\s+property="og:image"', html))
@@ -42,6 +44,24 @@ def imagen(p: Producto) -> str:
     except Exception as e:
         print(f"[manuales] sin foto de {p.id_tienda}: {type(e).__name__}")
         return ""
+
+
+FOTOS = config.DATOS / "manuales_fotos.json"  # id -> [foto, día del último intento]
+
+
+def _con_foto(productos: list[Producto]):
+    """Foto para la ficha de la web y la tarjeta; se busca una vez (o una vez al día si no hubo suerte)."""
+    from datetime import date
+    from motor import detector
+    fotos, hoy, cambio = detector.cargar(FOTOS, {}), date.today().isoformat(), False
+    for p in productos:
+        foto, dia = fotos.get(p.id_tienda, ["", ""])
+        if not foto and dia != hoy:
+            foto, cambio = imagen(p), True
+            fotos[p.id_tienda] = [foto, hoy]
+        p.imagen = foto
+    if cambio:
+        detector.guardar(FOTOS, fotos)
 
 
 def leer() -> list[Producto]:
@@ -67,5 +87,6 @@ def leer() -> list[Producto]:
         productos.append(p)
         if a.get("pendiente"):
             pendientes.append((p, a.get("cuando") or ""))
+    _con_foto(productos)
     print(f"[manuales] {len(productos)} publicados a mano, {len(pendientes)} pendientes de salir en Telegram")
     return productos

@@ -110,7 +110,7 @@ def manuales_pendientes(en_web: set) -> list[dict]:
         d["precio_ref"] = ref or p.precio
         d["descuento"] = round((1 - p.precio / ref) * 100) if ref else 0
         d["con_ficha"] = d["clave"] in en_web
-        d["imagen"] = manuales.imagen(p)
+        d["imagen"] = p.imagen or manuales.imagen(p)
         salida.append(d)
     if salida:
         print(f"[manuales] {len(salida)} pendientes van al canal con tarjeta")
