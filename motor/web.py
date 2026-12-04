@@ -118,7 +118,7 @@ def pie() -> str:
 <div><h3>Categorías</h3><ul>{cats}</ul></div>
 <div><h3>Botín Gamer</h3><ul><li><a href="/alertas/">Alertas de precio</a></li><li><a href="/precios/">Precio de consolas hoy</a></li><li><a href="https://t.me/{CANAL}">Canal de Telegram</a></li>
 <li><a href="https://t.me/BotinGamerRetro">Canal retro</a></li><li><a href="/afiliacion/">Cómo nos financiamos</a></li></ul></div>
-</div><div class="ancho pie-legal">Los enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. Los precios pueden cambiar en cualquier momento; manda el de la tienda.</div></footer>"""
+</div><div class="ancho pie-legal">Los enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. Los precios pueden cambiar en cualquier momento; manda el de la tienda.<br><a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · <a href="/cookies/">Cookies</a></div></footer>"""
 
 
 def _version(nombre: str) -> str:
@@ -347,6 +347,72 @@ def pagina_afiliacion() -> str:
     return pagina(f"Cómo nos financiamos | {config.MARCA}", cuerpo, "Botín Gamer se financia con enlaces de afiliado sin coste extra para ti.", "/afiliacion/")
 
 
+# ---------- páginas legales (datos del titular en config.TITULAR) ----------
+def _legal(slug: str, titulo: str, html_texto: str, desc: str) -> str:
+    cuerpo = f"""<div class="ancho estrecho"><nav class="migas"><a href="/">Inicio</a> › {E(titulo)}</nav>
+<section class="texto"><h1>{E(titulo)}</h1>{html_texto}
+<p><small>Última actualización: {config.LEGAL_FECHA}.</small></p></section></div>"""
+    return pagina(f"{titulo} | {config.MARCA}", cuerpo, desc, f"/{slug}/")
+
+
+def _titular() -> str:
+    t = config.TITULAR
+    return (f"<ul><li><b>Titular:</b> {E(t['nombre'])}</li><li><b>NIF:</b> {E(t['nif'])}</li>"
+            f"<li><b>Domicilio:</b> {E(t['domicilio'])}</li><li><b>Email:</b> {E(t['email'])}</li>"
+            f"<li><b>Sitio web:</b> {config.DOMINIO.replace('https://', '')}</li></ul>")
+
+
+def pagina_aviso_legal() -> str:
+    t = config.TITULAR
+    texto = f"""<p>En cumplimiento de la Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico (LSSI), estos son los datos del responsable de {config.MARCA}:</p>
+{_titular()}
+<h2>Qué es {config.MARCA}</h2>
+<p>{config.MARCA} es una web y un canal de Telegram que recopilan ofertas de videojuegos, consolas y accesorios de tiendas online. No vendemos nada: los productos se compran en la tienda correspondiente, que es la única responsable de la venta, el envío, la garantía y las devoluciones.</p>
+<h2>Enlaces de afiliado</h2>
+<p>Muchos enlaces son de afiliado: si compras a través de ellos, la tienda nos paga una comisión sin que a ti te cueste nada más. Por eso las publicaciones llevan la etiqueta <b>#publi</b>. Más detalles en <a href="/afiliacion/">Cómo nos financiamos</a>. Como Afiliado de Amazon, obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
+<h2>Precios y disponibilidad</h2>
+<p>Los precios se comprueban de forma automática y pueden cambiar o agotarse en cualquier momento. Hacemos lo posible por que sean correctos, pero el precio válido es siempre el que muestra la tienda al pagar. No respondemos de errores en los datos que facilitan las tiendas.</p>
+<h2>Propiedad intelectual</h2>
+<p>El diseño, los textos propios y el logotipo de {config.MARCA} pertenecen a {E(t['nombre'])}. Los nombres de productos, marcas e imágenes pertenecen a sus respectivos dueños y se muestran solo para identificar las ofertas.</p>
+<h2>Enlaces a otras webs</h2>
+<p>No controlamos el contenido de las tiendas ni de otras webs enlazadas y no somos responsables de él.</p>
+<h2>Legislación aplicable</h2>
+<p>Este aviso se rige por la legislación española. Para cualquier conflicto serán competentes los juzgados y tribunales que correspondan según la normativa de consumidores.</p>"""
+    return _legal("aviso-legal", "Aviso legal", texto, f"Datos del titular y condiciones de uso de {config.MARCA}.")
+
+
+def pagina_privacidad() -> str:
+    t = config.TITULAR
+    texto = f"""<p>Esta política explica qué datos personales trata {config.MARCA} y cómo, conforme al Reglamento (UE) 2016/679 (RGPD) y la Ley Orgánica 3/2018 (LOPDGDD).</p>
+<h2>Responsable</h2>
+{_titular()}
+<h2>La web no te pide datos</h2>
+<p>Para usar botingamer.es no hace falta registrarse ni rellenar ningún formulario, y no usamos herramientas de analítica ni publicidad que te sigan. Nuestro proveedor de alojamiento y red (Cloudflare) registra datos técnicos de las visitas, como la dirección IP, para servir la web y protegerla de ataques.</p>
+<h2>Canal y bot de Telegram</h2>
+<p>Si usas nuestro bot de Telegram para crear alertas de precio o votas en los botones de las publicaciones, guardamos tu identificador numérico de Telegram junto con tus alertas o tu voto. No vemos tu teléfono. Usamos esos datos solo para avisarte de las ofertas que has pedido y contar los votos.</p>
+<ul><li><b>Base legal:</b> tu consentimiento al usar el bot (art. 6.1.a RGPD).</li>
+<li><b>Conservación:</b> las alertas, hasta que las borres con /borrar; los votos, 14 días.</li>
+<li><b>Dónde se guardan:</b> en los servidores de Cloudflare, que cumple el RGPD y las cláusulas contractuales tipo de la Comisión Europea para transferencias fuera de la UE. Telegram trata tus datos según su propia política de privacidad.</li></ul>
+<h2>Compras en las tiendas</h2>
+<p>Cuando pulsas un enlace y compras, la compra la gestiona la tienda: no recibimos tus datos personales ni de pago. La tienda o la red de afiliados solo nos informa de que hubo una venta y de la comisión.</p>
+<h2>Tus derechos</h2>
+<p>Puedes pedir acceso, rectificación, supresión, oposición, limitación y portabilidad de tus datos escribiendo a {E(t['email'])}. En el bot también puedes borrar tus alertas tú mismo con /borrar todo. Si crees que no hemos atendido bien tu petición, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
+<p>No vendemos ni cedemos tus datos a nadie, salvo obligación legal.</p>"""
+    return _legal("privacidad", "Política de privacidad", texto, f"Qué datos trata {config.MARCA} y cómo ejercer tus derechos.")
+
+
+def pagina_cookies() -> str:
+    texto = f"""<p>Las cookies son pequeños archivos que una web guarda en tu navegador.</p>
+<h2>Qué cookies usa {config.MARCA}</h2>
+<p><b>No usamos cookies de analítica, publicidad ni redes sociales.</b> Por eso no te mostramos ningún aviso para aceptarlas.</p>
+<p>Nuestro proveedor de red, Cloudflare, puede poner cookies técnicas (por ejemplo <code>__cf_bm</code>) para distinguir personas de robots y proteger la web. Son necesarias para que la web funcione y, según el artículo 22.2 de la LSSI, no requieren consentimiento.</p>
+<h2>Al salir a una tienda</h2>
+<p>Cuando pulsas un enlace de una oferta vas a la web de la tienda, que puede usar sus propias cookies, incluida la de afiliación que le indica que llegaste desde {config.MARCA}. Esas cookies son de la tienda y se rigen por su política de cookies.</p>
+<h2>Cómo borrarlas</h2>
+<p>Puedes ver y borrar las cookies desde la configuración de tu navegador (Chrome, Firefox, Safari o Edge, en el apartado de privacidad).</p>"""
+    return _legal("cookies", "Política de cookies", texto, f"Qué cookies usa {config.MARCA}.")
+
+
 # ---------- generación ----------
 
 # ---------- comparador de consolas ----------
@@ -422,7 +488,10 @@ def generar():
     escribir("/", portada(actuales))
     escribir("/alertas/", pagina_alertas())
     escribir("/afiliacion/", pagina_afiliacion())
-    urls = ["/", "/alertas/", "/afiliacion/"]
+    escribir("/aviso-legal/", pagina_aviso_legal())
+    escribir("/privacidad/", pagina_privacidad())
+    escribir("/cookies/", pagina_cookies())
+    urls = ["/", "/alertas/", "/afiliacion/", "/aviso-legal/", "/privacidad/", "/cookies/"]
     for s, n, largo in PLATAFORMAS:
         lista = [c for c in actuales if plat_slug(c) == s]
         escribir(f"/plataforma/{s}/", listado(f"Chollos {n}", f"Ofertas de {largo} revisadas cada 15 minutos: juegos, consolas y accesorios con descuento.", lista, f"/plataforma/{s}/", plat=s))

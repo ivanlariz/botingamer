@@ -15,6 +15,15 @@ DOMINIO = "https://botingamer.es"
 BOT_URL = "https://botingamer-bot.dosmediabilbao.workers.dev"  # Worker del bot (alertas y /amazon)
 MARCA = "Botín Gamer"
 
+# Titular de la web para el aviso legal y la privacidad (LSSI art. 10). Rellenar los PENDIENTE.
+TITULAR = {
+    "nombre": "Dosmedia",            # razón social completa (p. ej. «Dosmedia S.L.»)
+    "nif": "PENDIENTE",
+    "domicilio": "PENDIENTE",
+    "email": "PENDIENTE",            # email de contacto público
+}
+LEGAL_FECHA = "4 de diciembre de 2026"
+
 # --- Telegram ---
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 CANAL = os.environ.get("TELEGRAM_CANAL", "@BotinGamer")
