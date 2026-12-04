@@ -660,7 +660,9 @@ export default {
         { command: "borrar", description: "Borrar una alerta: /borrar 1 o /borrar todo" },
         { command: "ayuda", description: "Cómo funciona" },
       ] });
-      return Response.json({ webhook: w.ok, comandos: c.ok, descripcion: w.description });
+      // nombre distinto del canal para encontrarlo fácil en el buscador de Telegram
+      const n = await tg(env, "setMyName", { name: "Botín Gamer Bot 🔔 Alertas" });
+      return Response.json({ webhook: w.ok, comandos: c.ok, nombre: n.ok || n.description, descripcion: w.description });
     }
     if (url.pathname === "/manuales.json") {
       return Response.json(await manualesVigentes(env), { headers: { "cache-control": "no-store" } });
