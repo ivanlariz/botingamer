@@ -1,5 +1,27 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1557529",
+  "titulo": "PS5 Agatha Christie - Hercule Poirot: The London Case",
+  "precio": 9.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1557529)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-agatha-christie-hercule-poirot-the-london-case-1557529.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_108191363/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "3701529509964",
+  "clave": "ad8b4336",
+  "slug": "ps5-agatha-christie-hercule-poirot-the-london-case-ad8b4336",
+  "precio_ref": 34.95,
+  "descuento": 71,
+  "tienda_ref": "Xtralife",
+  "minimo_historico": true,
+  "visto": "2026-12-04T17:50:25.412620+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 24.96,
+  "puntos": 231.2
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "75072",
   "titulo": "Oddworld Soulstorm Edición Coleccionista",
