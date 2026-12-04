@@ -219,6 +219,25 @@ async function comando(env, chat, texto) {
 // WhatsApp no deja publicar en canales por programa: el bot prepara los mejores
 // botines con el formato de WhatsApp (*negrita*, ~tachado~) y el admin los pega.
 const WA_DIAS = 3; // no repetir un chollo en WhatsApp durante estos días
+const WA_CANAL = "https://whatsapp.com/channel/0029VbEGpKf0VycEispvsK3U";
+const WA_HORAS = [11, 17, 21]; // horas de Madrid a las que el bot manda la tanda sola al admin
+const WA_POR_TANDA = 3;
+
+function horaMadrid(ms = Date.now()) {
+  const f = new Intl.DateTimeFormat("es-ES", { timeZone: "Europe/Madrid", hour: "numeric", minute: "numeric", hourCycle: "h23" });
+  const [h, m] = f.format(new Date(ms)).split(":").map(Number);
+  return { h, m };
+}
+
+// el cron va cada 15 min: en el primer cuarto de cada hora de WA_HORAS manda la tanda al admin
+async function whatsappAutomatico(env) {
+  const { h, m } = horaMadrid();
+  if (!env.ADMIN_ID || !WA_HORAS.includes(h) || m >= 15) return;
+  const marca = `wa-tanda:${new Date().toISOString().slice(0, 10)}:${h}`;
+  if (await env.ALERTAS.get(marca)) return;
+  await env.ALERTAS.put(marca, "1", { expirationTtl: 86400 });
+  await paraWhatsapp(env, env.ADMIN_ID, String(WA_POR_TANDA));
+}
 
 function textoWhatsapp(c) {
   const g = c.descuento >= 50 ? "🏴‍☠️ *¡TESORO A LA VISTA!*" : c.descuento >= 30 ? "💰 *¡BOTÍN JUGOSO!*" : "🪙 *¡BOTÍN AVISTADO!*";
@@ -235,9 +254,12 @@ async function paraWhatsapp(env, chat, arg) {
   const elegidos = todos.filter((c) => !usados.has(c.clave) && c.precio_ref > c.precio)
     .sort((a, b) => puntos(b) - puntos(a)).slice(0, n);
   if (!elegidos.length) return responder(env, chat, "No hay botines nuevos para WhatsApp ahora mismo. Prueba más tarde.");
-  await responder(env, chat, `📲 *${elegidos.length} botines para WhatsApp*\nMantén pulsado cada mensaje → Copiar → pégalo en el canal. No se repetirán en ${WA_DIAS} días.`);
+  await responder(env, chat, `📲 *${elegidos.length} botines para WhatsApp*\nEn cada uno: pulsa «📤 Enviar a WhatsApp» y elige el canal, o mantén pulsado → Copiar → pégalo en el canal. No se repetirán en ${WA_DIAS} días.`,
+    { reply_markup: { inline_keyboard: [[{ text: "📲 Abrir el canal de WhatsApp", url: WA_CANAL }]] } });
   for (const c of elegidos) {
-    await tg(env, "sendMessage", { chat_id: chat, text: textoWhatsapp(c), link_preview_options: { is_disabled: true } });
+    const texto = textoWhatsapp(c);
+    await tg(env, "sendMessage", { chat_id: chat, text: texto, link_preview_options: { is_disabled: true },
+      reply_markup: { inline_keyboard: [[{ text: "📤 Enviar a WhatsApp", url: "https://wa.me/?text=" + encodeURIComponent(texto) }]] } });
     await env.ALERTAS.put("wa:" + c.clave, "1", { expirationTtl: WA_DIAS * 86400 });
   }
 }
@@ -642,6 +664,6 @@ export default {
     return new Response("Botín Gamer · bot de alertas. Escríbenos en https://t.me/BotinGamerBot", { headers: { "content-type": "text/plain; charset=utf-8" } });
   },
   async scheduled(evento, env, ctx) {
-    ctx.waitUntil(Promise.all([repasar(env), lanzarMotor(env), publicarProgramados(env)]));
+    ctx.waitUntil(Promise.all([repasar(env), lanzarMotor(env), publicarProgramados(env), whatsappAutomatico(env)]));
   },
 };
