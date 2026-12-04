@@ -1,9 +1,12 @@
 """Publica chollos en el canal de Telegram con el bot @BotinGamerBot."""
 import html
+import json
 
 import requests
 
-from motor import config
+from motor import config, tarjeta
+
+BOT = "BotinGamerBot"
 
 
 def destino() -> str | None:
@@ -25,13 +28,22 @@ def texto_post(c: dict) -> str:
     if c.get("tienda_ref"):
         lineas.append(f"🆚 En {html.escape(c['tienda_ref'])}: {euros(c['precio_ref'])}")
     else:
-        lineas.append(f"❌ ANTES: {euros(c['precio_ref'])}")
+        lineas.append(f"❌ ANTES: <s>{euros(c['precio_ref'])}</s>")
     if c.get("minimo_historico"):
         lineas.append("📉 Mínimo histórico")
     lineas.append(f"🏬 {html.escape(c['tienda'])}")
     lineas.append("")
-    lineas.append(f"🔗 {config.DOMINIO}/c/{c['slug']}/")
+    lineas.append(f"🛒 <b>Enlace:</b> {config.DOMINIO}/c/{c['slug']}/")
     return "\n".join(lineas)
+
+
+def teclado(c: dict) -> dict:
+    """Botones bajo el post: votos (los atiende el Worker del bot) y alerta de un toque."""
+    return {"inline_keyboard": [
+        [{"text": "⚠️ Ya no está", "callback_data": f"x:{c['clave']}"},
+         {"text": "🔥 Chollazo", "callback_data": f"f:{c['clave']}"}],
+        [{"text": "🔔 Avísame de ofertas así", "url": f"https://t.me/{BOT}?start=a_{c['clave']}"}],
+    ]}
 
 
 def publicar(c: dict) -> bool:
@@ -41,15 +53,28 @@ def publicar(c: dict) -> bool:
         return False
     base = f"https://api.telegram.org/bot{config.TOKEN}"
     texto = texto_post(c)
+    botones = json.dumps(teclado(c))
+    if len(texto) <= 1024:
+        try:  # tarjeta generada: logo, foto, tienda y precio
+            png = tarjeta.generar(c)
+            r = requests.post(f"{base}/sendPhoto", data={
+                "chat_id": chat, "caption": texto, "parse_mode": "HTML", "reply_markup": botones},
+                files={"photo": ("chollo.png", png, "image/png")}, timeout=60)
+            if r.ok:
+                return True
+            print(f"[telegram] tarjeta rechazada ({r.status_code}): {r.text[:150]}")
+        except Exception as e:
+            print(f"[telegram] no pude generar la tarjeta: {type(e).__name__}: {e}")
     if c.get("imagen") and len(texto) <= 1024:
         r = requests.post(f"{base}/sendPhoto", data={
-            "chat_id": chat, "photo": c["imagen"], "caption": texto, "parse_mode": "HTML"}, timeout=30)
+            "chat_id": chat, "photo": c["imagen"], "caption": texto, "parse_mode": "HTML",
+            "reply_markup": botones}, timeout=30)
         if r.ok:
             return True
         print(f"[telegram] sendPhoto falló ({r.status_code}), pruebo solo texto")
     r = requests.post(f"{base}/sendMessage", data={
         "chat_id": chat, "text": texto, "parse_mode": "HTML",
-        "link_preview_options": '{"is_disabled": false}'}, timeout=30)
+        "link_preview_options": '{"is_disabled": false}', "reply_markup": botones}, timeout=30)
     if not r.ok:
         print(f"[telegram] error {r.status_code}: {r.text[:200]}")
     return r.ok

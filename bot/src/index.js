@@ -301,6 +301,42 @@ async function publicarCupones(env, chat, texto) {
     (fijar.ok ? " y fijados." : `, pero no pude fijarlos: ${fijar.description} (dale al bot el permiso de editar/fijar mensajes en el canal).`));
 }
 
+// ---------- botones de los posts: «🔥 Chollazo» y «⚠️ Ya no está» ----------
+// callback_data "f:<clave>" / "x:<clave>". Un voto por persona y chollo (14 días).
+// El contador se ve en el propio botón; los «ya no está» te llegan por privado (ADMIN_ID).
+
+const VOTO_DIAS = 14;
+const ETIQUETA_VOTO = { f: "🔥 Chollazo", x: "⚠️ Ya no está" };
+
+async function votar(env, q) {
+  const [tipo, clave] = (q.data || "").split(":");
+  if (!ETIQUETA_VOTO[tipo] || !clave) return tg(env, "answerCallbackQuery", { callback_query_id: q.id });
+  const marca = `voto:${tipo}:${clave}:${q.from.id}`;
+  if (await env.ALERTAS.get(marca))
+    return tg(env, "answerCallbackQuery", { callback_query_id: q.id, text: "Ya habías votado este chollo 😉" });
+  const ttl = { expirationTtl: VOTO_DIAS * 86400 };
+  await env.ALERTAS.put(marca, "1", ttl);
+  const votos = (await env.ALERTAS.get("votos:" + clave, "json")) || { f: 0, x: 0 };
+  votos[tipo] += 1;
+  await env.ALERTAS.put("votos:" + clave, JSON.stringify(votos), ttl);
+
+  const msg = q.message;
+  if (msg?.reply_markup) { // reescribe los textos con el contador y deja el resto de botones igual
+    const teclado = msg.reply_markup.inline_keyboard.map((fila) => fila.map((b) => {
+      const t = (b.callback_data || "").split(":")[0];
+      return ETIQUETA_VOTO[t] ? { text: votos[t] ? `${ETIQUETA_VOTO[t]} (${votos[t]})` : ETIQUETA_VOTO[t], callback_data: b.callback_data } : b;
+    }));
+    await tg(env, "editMessageReplyMarkup", { chat_id: msg.chat.id, message_id: msg.message_id, reply_markup: { inline_keyboard: teclado } });
+  }
+  if (tipo === "x" && env.ADMIN_ID && msg) {
+    const enlace = msg.chat.username ? `https://t.me/${msg.chat.username}/${msg.message_id}` : `mensaje ${msg.message_id}`;
+    await tg(env, "sendMessage", { chat_id: env.ADMIN_ID, text: `⚠️ ${votos.x} persona(s) dicen que ya no está el chollo ${clave}: ${enlace}`,
+      link_preview_options: { is_disabled: true } });
+  }
+  return tg(env, "answerCallbackQuery", { callback_query_id: q.id,
+    text: tipo === "f" ? "🔥 ¡Voto anotado, gracias!" : "Gracias por avisar, lo revisamos 👀" });
+}
+
 async function manualesVigentes(env) {
   const lista = [];
   let cursor;
@@ -382,7 +418,7 @@ export default {
     const url = new URL(req.url);
     if (url.pathname === "/setup") {
       const w = await tg(env, "setWebhook", {
-        url: `${url.origin}/webhook`, secret_token: await secretoWebhook(env), allowed_updates: ["message"], drop_pending_updates: true,
+        url: `${url.origin}/webhook`, secret_token: await secretoWebhook(env), allowed_updates: ["message", "callback_query"], drop_pending_updates: true,
       });
       const c = await tg(env, "setMyCommands", { commands: [
         { command: "alerta", description: "Crear una alerta: /alerta zelda 30" },
@@ -398,6 +434,10 @@ export default {
     if (url.pathname === "/webhook" && req.method === "POST") {
       if (req.headers.get("X-Telegram-Bot-Api-Secret-Token") !== (await secretoWebhook(env))) return new Response("no", { status: 401 });
       const upd = await req.json();
+      if (upd.callback_query) {
+        try { await votar(env, upd.callback_query); } catch (e) { /* un voto perdido no importa */ }
+        return new Response("ok");
+      }
       const m = upd.message;
       if (m && m.chat && m.chat.type === "private" && m.text) {
         try { await comando(env, m.chat.id, m.text); }
