@@ -1,6 +1,7 @@
 name = "botingamer-bot"
 main = "src/index.js"
 compatibility_date = "2026-11-01"
+workers_dev = true
 
 [vars]
 # chollos vigentes que publica la web (motor/web.py -> sitio/datos/chollos.json)
@@ -9,7 +10,7 @@ DATOS_URL = "https://botingamer.pages.dev/datos/chollos.json"
 [triggers]
 crons = ["*/15 * * * *"]
 
-# id rellenado tras: npx wrangler kv namespace create ALERTAS
+# almacén KV de alertas (botingamer-bot-ALERTAS)
 [[kv_namespaces]]
 binding = "ALERTAS"
-id = "PENDIENTE"
+id = "03c70682e28c427eaff1b85a99b06f07"
