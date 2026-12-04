@@ -1,0 +1,35 @@
+"""Configuración del motor de Botín Gamer.
+
+Los secretos (token del bot, feeds) llegan por variables de entorno desde
+GitHub Secrets; nunca se escriben en el repositorio.
+"""
+import os
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+DATOS = RAIZ / "datos"
+SITIO = RAIZ / "sitio"
+ESTATICO = RAIZ / "estatico"
+
+DOMINIO = "https://botingamer.es"
+MARCA = "Botín Gamer"
+
+# --- Telegram ---
+TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+CANAL = os.environ.get("TELEGRAM_CANAL", "@BotinGamer")
+CANAL_PRUEBAS = os.environ.get("TELEGRAM_CANAL_PRUEBAS", "")
+# "pruebas" publica en el canal privado; "produccion" en el público; "off" no publica.
+MODO = os.environ.get("MODO", "pruebas").strip().lower()
+
+# --- Fuentes ---
+TRADEDOUBLER_FEED = os.environ.get("TRADEDOUBLER_FEED", "")
+
+# --- Reglas de publicación ---
+ZONA = "Europe/Madrid"
+HORA_INICIO = 9      # primera hora en la que se publica
+HORA_FIN = 23        # a partir de esta hora no se publica
+MAX_POR_PASADA = 2   # la pasada es cada 15 min -> hasta 8 posts/hora
+DESCUENTO_MINIMO = 15        # % de rebaja respecto al precio de referencia
+PRECIO_MINIMO = 3.0          # descarta baratijas
+DIAS_SIN_REPETIR = 7         # no repetir producto salvo que baje más
+CADUCIDAD_COLA_HORAS = 12    # un chollo en cola más viejo que esto se descarta

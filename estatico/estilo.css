@@ -1,0 +1,33 @@
+:root{--azul:#1d3557;--azul-osc:#12233a;--oro:#c9a227;--fondo:#f4f5f7;--texto:#1f2328;--gris:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fondo);color:var(--texto);line-height:1.5}
+a{color:var(--azul)}
+.ancho{max-width:1100px;margin:0 auto;padding:0 16px}
+header{background:var(--azul-osc)}
+header .ancho{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{color:#fff;font-weight:800;font-size:1.4rem;text-decoration:none;letter-spacing:.5px}
+.logo span{color:var(--oro)}
+.tg{color:var(--azul-osc);background:var(--oro);padding:8px 14px;border-radius:6px;text-decoration:none;font-weight:600;font-size:.9rem}
+.titular{font-size:1.5rem;margin:28px 0 16px}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-bottom:40px}
+.tarjeta{background:#fff;border-radius:10px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 1px 3px rgba(0,0,0,.08);display:flex;flex-direction:column}
+.tarjeta:hover{box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.tarjeta img,.sinimg{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;padding:12px}
+.sinimg{display:flex;align-items:center;justify-content:center;font-size:3rem;background:#e8ebf0}
+.info{padding:12px 14px 14px}
+.info h2{font-size:.95rem;margin:0 0 8px;font-weight:600}
+.precio b{font-size:1.25rem;color:var(--azul)}
+.precio s{color:var(--gris);margin:0 6px}
+.dto{background:var(--oro);color:var(--azul-osc);font-weight:700;padding:2px 6px;border-radius:4px;font-size:.85rem}
+.meta{color:var(--gris);font-size:.8rem;margin:6px 0 0}
+.ficha{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px;background:#fff;border-radius:12px;padding:28px;margin:28px 0 40px}
+.ficha .grande{width:100%;max-height:420px;object-fit:contain}
+.ficha h1{font-size:1.5rem;margin-top:0}
+.ficha .precio b{font-size:2rem}
+.minimo{color:var(--azul);font-weight:600}
+.boton{display:inline-block;background:var(--azul);color:#fff;padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:700;font-size:1.1rem;border-bottom:3px solid var(--oro)}
+.boton:hover{background:var(--azul-osc)}
+.aviso{color:var(--gris);font-size:.85rem}
+footer{background:var(--azul-osc);color:#c7ceda;font-size:.85rem;padding:20px 0}
+footer a{color:var(--oro)}
+@media (max-width:700px){.ficha{grid-template-columns:1fr;padding:18px}.tg{font-size:.8rem;padding:6px 10px}}
