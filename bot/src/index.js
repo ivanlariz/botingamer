@@ -158,6 +158,18 @@ async function comando(env, chat, texto) {
     return publicarCupones(env, chat, texto);
   }
 
+  if (orden === "/bienvenida") { // publica y fija la bienvenida y pone la descripción del canal
+    if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
+    const r = await tg(env, "sendMessage", { chat_id: env.CANAL, text: BIENVENIDA, parse_mode: "HTML",
+      link_preview_options: { is_disabled: true } });
+    if (!r.ok) return responder(env, chat, `No se pudo publicar: ${r.description}`);
+    const fijar = await tg(env, "pinChatMessage", { chat_id: env.CANAL, message_id: r.result.message_id, disable_notification: true });
+    const desc = await tg(env, "setChatDescription", { chat_id: env.CANAL, description: DESCRIPCION_CANAL });
+    return responder(env, chat, `👋 Bienvenida publicada en ${env.CANAL}` +
+      (fijar.ok ? " y fijada." : ` (sin fijar: ${fijar.description}).`) +
+      (desc.ok ? " Descripción del canal actualizada." : ` Descripción sin cambiar: ${desc.description}.`));
+  }
+
   if (orden === "/foto") { // pone el logo como foto del canal: /foto [@canal]
     if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
     const destino = arg.trim() || env.CANAL;
@@ -185,6 +197,33 @@ async function comando(env, chat, texto) {
 // /amazon <enlace> <precio> [precio_antes] [cupon:CODIGO] <título>
 // /ali <enlace s.click de afiliado> <precio> [precio_antes] [cupon:CODIGO] <título>
 // Publica en env.CANAL y lo guarda 3 días para la web (el motor lo lee de /manuales.json).
+
+// ---------- bienvenida fijada y descripción del canal (/bienvenida) ----------
+const DESCRIPCION_CANAL = "🏴‍☠️ Cazamos botines gaming: juegos, consolas y accesorios con rebaja de verdad, revisados cada 15 min.\n🔔 Alertas de precio: @BotinGamerBot\n🌐 botingamer.es\n#publi: enlaces de afiliado, sin coste extra para ti.";
+const BIENVENIDA = `🏴‍☠️ <b>¡BIENVENIDO A BORDO, GRUMETE!</b>
+
+Aquí cazamos botines gaming: juegos, consolas y accesorios con rebaja de verdad en tiendas españolas (Xtralife, MediaMarkt, Instant Gaming, AliExpress, Amazon…).
+
+🤖 Un robot revisa los precios cada 15 minutos y solo publica cuando la rebaja es real o es el precio más bajo visto.
+
+<b>Cómo leer cada botín:</b>
+🏴‍☠️ ¡Tesoro a la vista! → -50 % o más
+💰 ¡Botín jugoso! → -30 % o más
+🪙 ¡Botín avistado! → rebajas más pequeñas
+🗺️ Mapa del tesoro → ficha con el historial de precio
+
+<b>Botones de cada post:</b>
+🪙 ¡Botín! → si te parece un chollo
+💀 Saqueado → si ya no está a ese precio
+🔔 Avísame si baja → el bot te escribe cuando baje más
+
+🔔 Alertas a tu medida: @BotinGamerBot (prueba con <code>/alerta ps5</code>)
+🌐 Todos los chollos: <a href="https://botingamer.es">botingamer.es</a>
+🕹️ Retro: @BotinGamerRetro
+
+Comparte el canal con tu tripulación 👉 t.me/BotinGamer
+
+#publi · Enlaces de afiliado: si compras, nos llevamos una pequeña comisión sin coste extra para ti.`;
 
 const MANUAL_DIAS = 3;
 // cabecera pirata según lo gordo que sea el botín (igual que grito() en motor/telegram.py)
