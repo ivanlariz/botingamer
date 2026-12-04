@@ -183,3 +183,15 @@ code{background:var(--azul-claro);padding:1px 6px;border-radius:4px;font-size:.9
   .destacado{grid-template-columns:100px 1fr}
   .destacado img{width:100px;height:100px}
 }
+
+/* comparador de precios de consolas */
+.sub{color:var(--gris);margin:-4px 0 18px}
+.precio-hoy{font-size:1.15rem;background:var(--blanco);border:1px solid var(--borde);border-left:4px solid var(--oro);border-radius:var(--radio);padding:14px 16px}
+.verde{color:var(--verde)}
+.comparador{width:100%;border-collapse:collapse;background:var(--blanco);border-radius:var(--radio);overflow:hidden;box-shadow:var(--sombra);margin:16px 0 22px;font-size:.95rem}
+.comparador th,.comparador td{padding:10px 12px;border-bottom:1px solid var(--borde);text-align:left;vertical-align:middle}
+.comparador th{background:var(--azul);color:#fff;font-weight:600}
+.comparador .num{font-weight:700;white-space:nowrap}
+.comparador tr.mejor td{background:var(--oro-claro)}
+.accesos-lista{margin:10px 0 30px;grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+@media (max-width:700px){.comparador td:nth-child(2){font-size:.85rem}.comparador th,.comparador td{padding:8px}}
