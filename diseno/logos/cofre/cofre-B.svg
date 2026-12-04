@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Botín Gamer">
+  <title>Cofre B · mando como emblema</title>
+  <defs>
+    <radialGradient id="brillo" cx="50%" cy="40%" r="50%"><stop offset="0" stop-color="#f3d978" stop-opacity=".55"/><stop offset="1" stop-color="#c9a227" stop-opacity="0"/></radialGradient>
+    <g id="mon"><circle r="20" fill="#c9a227" stroke="#8f7014" stroke-width="4"/><circle r="12" fill="none" stroke="#e8c85a" stroke-width="3"/></g>
+    <path id="des" d="M0 -16 Q3 -3 16 0 Q3 3 0 16 Q-3 3 -16 0 Q-3 -3 0 -16 Z" fill="#f7efd3"/>
+    <g id="mando">
+      <path d="M-62 -34 H62 C90 -34 104 -10 108 18 L114 52 C117 70 100 80 88 68 L66 46 H-66 L-88 68 C-100 80 -117 70 -114 52 L-108 18 C-104 -10 -90 -34 -62 -34 Z" fill="#f0c94a" stroke="#0f1f36" stroke-width="7"/>
+      <path d="M-66 -2 h12 v-12 h13 v12 h12 v13 h-12 v12 h-13 v-12 h-12 z" fill="#0f1f36"/>
+      <circle cx="52" cy="-10" r="8" fill="#0f1f36"/><circle cx="52" cy="20" r="8" fill="#0f1f36"/><circle cx="37" cy="5" r="8" fill="#0f1f36"/><circle cx="67" cy="5" r="8" fill="#0f1f36"/>
+    </g>
+  </defs>
+  <circle cx="256" cy="256" r="246" fill="#0f1f36"/>
+  <circle cx="256" cy="256" r="232" fill="none" stroke="#c9a227" stroke-width="10"/>
+  <circle cx="256" cy="230" r="170" fill="url(#brillo)"/>
+  <path d="M120 210 L136 128 Q256 92 376 128 L392 210 Z" fill="#070f1c" stroke="#c9a227" stroke-width="7" stroke-linejoin="round"/>
+  <use href="#mon" x="168" y="206"/><use href="#mon" x="208" y="196"/><use href="#mon" x="248" y="202"/><use href="#mon" x="290" y="196"/><use href="#mon" x="334" y="206"/><use href="#mon" x="228" y="184"/><use href="#mon" x="272" y="182"/>
+  <rect x="106" y="214" width="300" height="200" rx="18" fill="#1d3557" stroke="#c9a227" stroke-width="8"/>
+  <path d="M106 252 H406" stroke="#c9a227" stroke-width="7"/>
+  <circle cx="128" cy="236" r="5" fill="#e8c85a"/><circle cx="384" cy="236" r="5" fill="#e8c85a"/><circle cx="128" cy="394" r="5" fill="#e8c85a"/><circle cx="384" cy="394" r="5" fill="#e8c85a"/>
+  <use href="#mando" transform="translate(256 324) scale(1.12)"/>
+  <use href="#des" x="140" y="120"/><use href="#des" x="378" y="104"/>
+</svg>

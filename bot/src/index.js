@@ -252,7 +252,7 @@ async function publicarManual(env, chat, arg, tienda) {
 // cualquier otra línea         <- nota que se añade tal cual (p. ej. «PayPal: -20€ extra»)
 // Publica la lista en el canal, la fija y desfija la anterior. Sin líneas, enseña la lista guardada.
 
-const BANNER_CUPONES = "https://botingamer.es/img/cupones.png?v=1"; // sale de herramientas/banner_cupones.py
+const BANNER_CUPONES = "https://botingamer.es/img/cupones.png?v=2"; // sale de herramientas/banner_cupones.py
 
 const USO_CUPONES ="Uso (cada código en su línea: código, descuento y compra mínima):\n```\n/cupones Black Friday\nESBF02 -2 13\nESBF06 -6 46\nESBF10 -10 65\nhttps://s.click.aliexpress.com/e/_xxxx\n```\nPuedes añadir líneas de texto como notas. El enlace (opcional) tiene que ser de afiliado.";
 

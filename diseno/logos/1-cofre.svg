@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Botín Gamer">
+  <title>Botín Gamer</title>
+  <defs>
+    <radialGradient id="brillo" cx="50%" cy="42%" r="50%">
+      <stop offset="0" stop-color="#c9a227" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#c9a227" stop-opacity="0"/>
+    </radialGradient>
+    <g id="moneda">
+      <circle r="22" fill="#c9a227" stroke="#8f7014" stroke-width="4"/>
+      <circle r="14" fill="none" stroke="#e8c85a" stroke-width="3"/>
+    </g>
+    <path id="destello" d="M0 -16 Q3 -3 16 0 Q3 3 0 16 Q-3 3 -16 0 Q-3 -3 0 -16 Z" fill="#f7efd3"/>
+  </defs>
+
+  <!-- fondo: sello azul noche con borde dorado -->
+  <circle cx="256" cy="256" r="246" fill="#0f1f36"/>
+  <circle cx="256" cy="230" r="190" fill="url(#brillo)"/>
+  <circle cx="256" cy="256" r="232" fill="none" stroke="#c9a227" stroke-width="10"/>
+
+  <!-- tapa abierta del cofre (detrás) -->
+  <path d="M132 262 L150 150 Q256 104 362 150 L380 262 Z" fill="#070f1c" stroke="#c9a227" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M190 132 L178 262 M322 132 L334 262" stroke="#c9a227" stroke-width="7"/>
+
+  <!-- montón de monedas -->
+  <use href="#moneda" x="168" y="258"/>
+  <use href="#moneda" x="206" y="246"/>
+  <use href="#moneda" x="306" y="246"/>
+  <use href="#moneda" x="344" y="258"/>
+  <use href="#moneda" x="236" y="262"/>
+  <use href="#moneda" x="278" y="262"/>
+  <use href="#moneda" x="188" y="270"/>
+  <use href="#moneda" x="324" y="270"/>
+
+  <!-- mando dorado saliendo del tesoro -->
+  <g transform="translate(256 186) scale(.8)">
+    <path d="M-62 -34 H62 C90 -34 104 -10 108 18 L114 52 C117 70 100 80 88 68 L66 46 H-66 L-88 68 C-100 80 -117 70 -114 52 L-108 18 C-104 -10 -90 -34 -62 -34 Z"
+          fill="#e0b93a" stroke="#8f7014" stroke-width="5"/>
+    <path d="M-66 -2 h12 v-12 h13 v12 h12 v13 h-12 v12 h-13 v-12 h-12 z" fill="#0f1f36"/>
+    <circle cx="52" cy="-10" r="8" fill="#0f1f36"/>
+    <circle cx="52" cy="20" r="8" fill="#0f1f36"/>
+    <circle cx="37" cy="5" r="8" fill="#0f1f36"/>
+    <circle cx="67" cy="5" r="8" fill="#0f1f36"/>
+  </g>
+
+  <!-- cuerpo del cofre (delante) -->
+  <rect x="116" y="270" width="280" height="150" rx="16" fill="#1d3557" stroke="#c9a227" stroke-width="8"/>
+  <path d="M116 312 H396" stroke="#c9a227" stroke-width="7"/>
+  <path d="M176 270 V420 M336 270 V420" stroke="#c9a227" stroke-width="10"/>
+  <!-- cerradura -->
+  <rect x="232" y="296" width="48" height="58" rx="8" fill="#c9a227" stroke="#8f7014" stroke-width="4"/>
+  <circle cx="256" cy="318" r="8" fill="#0f1f36"/>
+  <path d="M252 322 h8 l3 18 h-14 z" fill="#0f1f36"/>
+  <!-- remaches -->
+  <g fill="#e8c85a">
+    <circle cx="134" cy="290" r="5"/><circle cx="378" cy="290" r="5"/>
+    <circle cx="134" cy="400" r="5"/><circle cx="378" cy="400" r="5"/>
+  </g>
+
+  <!-- monedas caídas y destellos -->
+  <use href="#moneda" x="108" y="428"/>
+  <use href="#moneda" x="404" y="420"/>
+  <use href="#destello" x="150" y="186" />
+  <use href="#destello" x="372" y="176" transform="scale(1)"/>
+  <use href="#destello" x="256" y="122"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Botín Gamer">
+  <title>Cofre D · rayos de luz</title>
+  <defs>
+    <radialGradient id="brillo" cx="50%" cy="40%" r="50%"><stop offset="0" stop-color="#f3d978" stop-opacity=".55"/><stop offset="1" stop-color="#c9a227" stop-opacity="0"/></radialGradient>
+    <g id="mon"><circle r="20" fill="#c9a227" stroke="#8f7014" stroke-width="4"/><circle r="12" fill="none" stroke="#e8c85a" stroke-width="3"/></g>
+    <path id="des" d="M0 -16 Q3 -3 16 0 Q3 3 0 16 Q-3 3 -16 0 Q-3 -3 0 -16 Z" fill="#f7efd3"/>
+    <g id="mando">
+      <path d="M-62 -34 H62 C90 -34 104 -10 108 18 L114 52 C117 70 100 80 88 68 L66 46 H-66 L-88 68 C-100 80 -117 70 -114 52 L-108 18 C-104 -10 -90 -34 -62 -34 Z" fill="#f0c94a" stroke="#0f1f36" stroke-width="7"/>
+      <path d="M-66 -2 h12 v-12 h13 v12 h12 v13 h-12 v12 h-13 v-12 h-12 z" fill="#0f1f36"/>
+      <circle cx="52" cy="-10" r="8" fill="#0f1f36"/><circle cx="52" cy="20" r="8" fill="#0f1f36"/><circle cx="37" cy="5" r="8" fill="#0f1f36"/><circle cx="67" cy="5" r="8" fill="#0f1f36"/>
+    </g>
+  </defs>
+  <circle cx="256" cy="256" r="246" fill="#0f1f36"/>
+  <circle cx="256" cy="256" r="232" fill="none" stroke="#c9a227" stroke-width="10"/>
+  <clipPath id="circ"><circle cx="256" cy="256" r="228"/></clipPath>
+  <g clip-path="url(#circ)"><path d="M256 290 L538 187 L523 154 Z" fill="#c9a227" opacity=".18"/><path d="M256 290 L495 108 L471 81 Z" fill="#c9a227" opacity=".18"/><path d="M256 290 L431 46 L400 27 Z" fill="#c9a227" opacity=".18"/><path d="M256 290 L351 5 L316 -4 Z" fill="#c9a227" opacity=".18"/><path d="M256 290 L262 -10 L226 -9 Z" fill="#c9a227" opacity=".18"/><path d="M256 290 L173 2 L139 14 Z" fill="#c9a227" opacity=".18"/><path d="M256 290 L92 39 L63 60 Z" fill="#c9a227" opacity=".18"/><path d="M256 290 L25 99 L4 128 Z" fill="#c9a227" opacity=".18"/><path d="M256 290 L-21 176 L-33 210 Z" fill="#c9a227" opacity=".18"/></g>
+  <path d="M124 300 L108 236 Q256 196 404 236 L388 300 Z" fill="#070f1c" stroke="#c9a227" stroke-width="7" stroke-linejoin="round"/>
+  <use href="#mon" x="160" y="292"/><use href="#mon" x="352" y="292"/><use href="#mon" x="196" y="282"/><use href="#mon" x="316" y="282"/>
+  <use href="#mon" x="236" y="290"/><use href="#mon" x="276" y="290"/><use href="#mon" x="256" y="276"/>
+  <rect x="116" y="300" width="280" height="130" rx="16" fill="#1d3557" stroke="#c9a227" stroke-width="8"/>
+  <path d="M116 338 H396" stroke="#c9a227" stroke-width="7"/>
+  <path d="M176 300 V430 M336 300 V430" stroke="#c9a227" stroke-width="10"/>
+  <rect x="234" y="320" width="44" height="52" rx="8" fill="#c9a227" stroke="#8f7014" stroke-width="4"/>
+  <circle cx="256" cy="340" r="7" fill="#0f1f36"/><path d="M252 343 h8 l3 16 h-14 z" fill="#0f1f36"/>
+  <use href="#mando" transform="translate(256 176) scale(1.25)"/>
+</svg>

@@ -90,9 +90,13 @@ def generar(c: dict) -> bytes:
     d = ImageDraw.Draw(img)
 
     # ---- cabecera: logo + descuento
-    _pixeles(d, 6, 6, 1, 1)
+    try:  # logo del cofre (estatico/img/logo-512.png)
+        marca = Image.open(config.ESTATICO / "img" / "logo-512.png").convert("RGBA").resize((104, 104), Image.LANCZOS)
+        img.paste(marca, (34, 10), marca)
+    except OSError:
+        _pixeles(d, 6, 6, 1, 1)
     logo = _f("Anton-Regular.ttf", 76)
-    x = 120
+    x = 156
     d.text((x, 62), "BOTÍN", font=logo, fill=BLANCO, anchor="lm")
     x += d.textlength("BOTÍN ", font=logo)
     d.text((x, 62), "GAMER", font=logo, fill=ORO, anchor="lm")

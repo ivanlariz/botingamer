@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Botín Gamer">
+  <title>Botín Gamer · doblón</title>
+  <!-- doblón de oro con un mando acuñado -->
+  <circle cx="256" cy="256" r="248" fill="#0f1f36"/>
+  <circle cx="256" cy="256" r="222" fill="#c9a227" stroke="#8f7014" stroke-width="10"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#8f7014" stroke-width="4"/>
+  <g fill="#8f7014">
+    <!-- cordón de puntos del canto -->
+    <circle cx="256" cy="76" r="5"/><circle cx="256" cy="436" r="5"/><circle cx="76" cy="256" r="5"/><circle cx="436" cy="256" r="5"/>
+    <circle cx="383" cy="129" r="5"/><circle cx="129" cy="129" r="5"/><circle cx="383" cy="383" r="5"/><circle cx="129" cy="383" r="5"/>
+    <circle cx="325" cy="90" r="5"/><circle cx="187" cy="90" r="5"/><circle cx="325" cy="422" r="5"/><circle cx="187" cy="422" r="5"/>
+    <circle cx="90" cy="187" r="5"/><circle cx="90" cy="325" r="5"/><circle cx="422" cy="187" r="5"/><circle cx="422" cy="325" r="5"/>
+  </g>
+  <!-- estrellas de la acuñación -->
+  <g fill="#f3d978">
+    <path d="M256 118 l7 15 16 2 -12 11 3 16 -14 -8 -14 8 3 -16 -12 -11 16 -2z"/>
+  </g>
+  <!-- mando en relieve -->
+  <g transform="translate(256 268)">
+    <path d="M-92 -52 H92 C132 -52 152 -16 158 26 L166 76 C170 102 146 116 128 98 L96 66 H-96 L-128 98 C-146 116 -170 102 -166 76 L-158 26 C-152 -16 -132 -52 -92 -52 Z"
+          fill="#e7c24a" stroke="#8f7014" stroke-width="8"/>
+    <path d="M-100 -6 h18 v-18 h20 v18 h18 v20 h-18 v18 h-20 v-18 h-18 z" fill="#8f7014"/>
+    <circle cx="78" cy="-20" r="12" fill="#8f7014"/><circle cx="78" cy="26" r="12" fill="#8f7014"/>
+    <circle cx="55" cy="3" r="12" fill="#8f7014"/><circle cx="101" cy="3" r="12" fill="#8f7014"/>
+  </g>
+  <!-- brillo -->
+  <path d="M130 170 A150 150 0 0 1 220 100" fill="none" stroke="#fff3c4" stroke-width="10" stroke-linecap="round" opacity=".55"/>
+</svg>

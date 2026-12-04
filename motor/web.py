@@ -101,7 +101,7 @@ def fecha_corta(dia: str) -> str:
 def menu() -> str:
     plats = "".join(f'<a href="/plataforma/{s}/">{n}</a>' for s, n, _ in PLATAFORMAS)
     return f"""<header class="cab"><div class="ancho cab-fila">
-<a class="logo" href="/" aria-label="Botín Gamer, inicio"><span class="logo-icono">🎮</span>Botín<b>Gamer</b></a>
+<a class="logo" href="/" aria-label="Botín Gamer, inicio"><img class="logo-img" src="/img/logo.svg" alt="" width="38" height="38">Botín<b>Gamer</b></a>
 <form class="buscador" action="/" method="get" role="search"><input type="search" name="q" placeholder="Busca un juego, consola o accesorio…" aria-label="Buscar"></form>
 <nav class="cab-acciones"><a class="btn-alerta" href="/alertas/">🔔 Alertas</a><a class="btn-tg" href="https://t.me/{CANAL}">Telegram</a></nav>
 </div><nav class="ancho plataformas" aria-label="Plataformas"><a href="/">Todo</a>{plats}<span class="sep"></span><a href="/categoria/consolas/">Consolas</a><a href="/categoria/accesorios/">Accesorios</a><a href="/precios/">💶 Precios hoy</a></nav></header>"""
@@ -111,7 +111,7 @@ def pie() -> str:
     plats = "".join(f'<li><a href="/plataforma/{s}/">Chollos {n}</a></li>' for s, n, _ in PLATAFORMAS)
     cats = "".join(f'<li><a href="/categoria/{s}/">{n}</a></li>' for s, n, _ in CATEGORIAS)
     return f"""<footer class="pie"><div class="ancho pie-cols">
-<div><a class="logo" href="/"><span class="logo-icono">🎮</span>Botín<b>Gamer</b></a>
+<div><a class="logo" href="/"><img class="logo-img" src="/img/logo.svg" alt="" width="38" height="38">Botín<b>Gamer</b></a>
 <p>Cazamos ofertas de videojuegos, consolas y accesorios en tiendas españolas y las revisamos cada 15 minutos.</p>
 <p><a class="btn-tg" href="https://t.me/{CANAL}">Únete al canal de Telegram</a></p></div>
 <div><h3>Plataformas</h3><ul>{plats}</ul></div>
@@ -128,7 +128,7 @@ def _version(nombre: str) -> str:
 
 def pagina(titulo, cuerpo, desc="", canonica="/", extra_head="", imagen="") -> str:
     desc = desc or "Chollos de videojuegos, consolas y accesorios gaming revisados cada 15 minutos. Mínimos históricos, alertas de precio y canal de Telegram."
-    og_img = f'<meta property="og:image" content="{E(imagen)}">' if imagen else ""
+    og_img = f'<meta property="og:image" content="{E(imagen or config.DOMINIO + "/img/logo-512.png")}">'
     return f"""<!DOCTYPE html>
 <html lang="es"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="verification" content="fc161bc869868a50b45303498f113a66">
@@ -137,7 +137,9 @@ def pagina(titulo, cuerpo, desc="", canonica="/", extra_head="", imagen="") -> s
 <link rel="canonical" href="{config.DOMINIO}{canonica}">
 <meta property="og:title" content="{E(titulo)}"><meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{config.DOMINIO}{canonica}"><meta property="og:site_name" content="{config.MARCA}">{og_img}
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/estilo.css?v={_version("estilo.css")}">{extra_head}
 </head><body>
 {menu()}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Botín Gamer">
+  <title>Botín Gamer · calavera con joysticks cruzados</title>
+  <circle cx="256" cy="256" r="246" fill="#0f1f36"/>
+  <circle cx="256" cy="256" r="232" fill="none" stroke="#c9a227" stroke-width="10"/>
+  <!-- joysticks arcade cruzados por detrás, como los huesos de la bandera pirata -->
+  <g stroke-linecap="round" stroke="#c9a227" stroke-width="20">
+    <path d="M112 318 L400 430"/><path d="M400 318 L112 430"/>
+  </g>
+  <circle cx="104" cy="314" r="30" fill="#e0b93a" stroke="#8f7014" stroke-width="5"/>
+  <circle cx="408" cy="314" r="30" fill="#e0b93a" stroke="#8f7014" stroke-width="5"/>
+  <circle cx="95" cy="304" r="9" fill="#f7e39a"/><circle cx="399" cy="304" r="9" fill="#f7e39a"/>
+  <rect x="372" y="418" width="64" height="24" rx="8" fill="#c9a227" stroke="#8f7014" stroke-width="4" transform="rotate(21 404 430)"/>
+  <rect x="76" y="418" width="64" height="24" rx="8" fill="#c9a227" stroke="#8f7014" stroke-width="4" transform="rotate(-21 108 430)"/>
+  <!-- calavera -->
+  <path d="M256 118 C330 118 374 170 374 234 C374 278 356 310 330 324 V362 H182 V324 C156 310 138 284 138 244 C138 170 182 118 256 118 Z" fill="#f7efd3" stroke="#0f1f36" stroke-width="6"/>
+  <!-- ojos: cruceta y botones -->
+  <circle cx="206" cy="246" r="38" fill="#0f1f36"/>
+  <circle cx="306" cy="246" r="38" fill="#0f1f36"/>
+  <path d="M192 240 h8 v-8 h12 v8 h8 v12 h-8 v8 h-12 v-8 h-8 z" fill="#c9a227"/>
+  <g fill="#c9a227"><circle cx="306" cy="230" r="6"/><circle cx="306" cy="262" r="6"/><circle cx="290" cy="246" r="6"/><circle cx="322" cy="246" r="6"/></g>
+  <path d="M256 276 l-14 26 h28 z" fill="#0f1f36"/>
+  <g stroke="#0f1f36" stroke-width="6"><path d="M220 330 V362 M244 330 V362 M268 330 V362 M292 330 V362"/></g>
+</svg>

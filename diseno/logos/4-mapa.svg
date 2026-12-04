@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Botín Gamer">
+  <title>Botín Gamer · mapa del tesoro</title>
+  <circle cx="256" cy="256" r="246" fill="#0f1f36"/>
+  <circle cx="256" cy="256" r="232" fill="none" stroke="#c9a227" stroke-width="10"/>
+  <!-- pergamino con forma de mando -->
+  <path d="M150 150 H362 C418 150 446 196 456 256 L470 336 C476 378 438 400 410 372 L364 326 H148 L102 372 C74 400 36 378 42 336 L56 256 C66 196 94 150 150 150 Z"
+        fill="#f7efd3" stroke="#c9a227" stroke-width="8"/>
+  <!-- ruta punteada hasta la X -->
+  <path d="M120 300 C150 250 190 290 220 240 S300 210 330 262" fill="none" stroke="#1d3557" stroke-width="8" stroke-dasharray="4 16" stroke-linecap="round"/>
+  <!-- isla/cruceta como punto de salida -->
+  <path d="M100 298 h12 v-12 h16 v12 h12 v16 h-12 v12 h-16 v-12 h-12 z" fill="#1d3557"/>
+  <!-- la X del tesoro -->
+  <g stroke="#b3261e" stroke-width="16" stroke-linecap="round">
+    <path d="M336 236 L384 284 M384 236 L336 284"/>
+  </g>
+  <!-- rosa de los vientos -->
+  <g transform="translate(256 196)">
+    <path d="M0 -30 L7 -7 L30 0 L7 7 L0 30 L-7 7 L-30 0 L-7 -7 Z" fill="#c9a227" stroke="#8f7014" stroke-width="3"/>
+    <circle r="5" fill="#0f1f36"/>
+  </g>
+  <!-- monedas al pie -->
+  <g stroke="#8f7014" stroke-width="4" fill="#c9a227">
+    <ellipse cx="226" cy="408" rx="26" ry="12"/><ellipse cx="256" cy="398" rx="26" ry="12"/><ellipse cx="286" cy="408" rx="26" ry="12"/>
+    <ellipse cx="256" cy="420" rx="26" ry="12"/>
+  </g>
+</svg>

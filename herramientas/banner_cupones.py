@@ -78,10 +78,12 @@ def main():
     for n, t in enumerate(["-2€", "-10€", "-50€"]):
         ticket(img, d, x0 + n * (ancho + hueco), 480, ancho, alto, t, f_ticket)
 
+    marca = Image.open(RAIZ / "estatico" / "img" / "logo-512.png").convert("RGBA").resize((92, 92), Image.LANCZOS)
     pie = fuente("segoeuib.ttf", 34)
     texto = "BOTÍN GAMER  ·  t.me/BotinGamer"
     w = d.textlength(texto, font=pie)
-    d.text(((W - w) / 2, 632), texto, font=pie, fill=ORO_CLARO)
+    d.text(((W - w) / 2 + 50, 632), texto, font=pie, fill=ORO_CLARO)
+    img.paste(marca, (int((W - w) / 2 + 50 - 104), 604), marca)
 
     SALIDA.parent.mkdir(parents=True, exist_ok=True)
     img.save(SALIDA, optimize=True)

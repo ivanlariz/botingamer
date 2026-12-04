@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Botín Gamer">
+  <title>Botín Gamer · saco del botín</title>
+  <circle cx="256" cy="256" r="246" fill="#0f1f36"/>
+  <circle cx="256" cy="256" r="232" fill="none" stroke="#c9a227" stroke-width="10"/>
+  <!-- saco de monedas -->
+  <path d="M206 150 C196 128 214 112 232 124 C244 104 268 104 280 124 C298 112 316 128 306 150 C392 196 424 282 402 352 C384 410 330 432 256 432 C182 432 128 410 110 352 C88 282 120 196 206 150 Z"
+        fill="#1d3557" stroke="#c9a227" stroke-width="8" stroke-linejoin="round"/>
+  <!-- atadura -->
+  <path d="M200 160 Q256 182 312 160" fill="none" stroke="#c9a227" stroke-width="12" stroke-linecap="round"/>
+  <path d="M300 166 q34 4 40 -24" fill="none" stroke="#c9a227" stroke-width="8" stroke-linecap="round"/>
+  <!-- monedas asomando -->
+  <g stroke="#8f7014" stroke-width="4" fill="#e0b93a">
+    <circle cx="226" cy="128" r="16"/><circle cx="256" cy="116" r="18"/><circle cx="288" cy="128" r="16"/>
+  </g>
+  <!-- mando estampado en el saco -->
+  <g transform="translate(256 310)">
+    <path d="M-74 -42 H74 C106 -42 122 -12 127 20 L133 60 C136 81 117 92 102 78 L76 52 H-76 L-102 78 C-117 92 -136 81 -133 60 L-127 20 C-122 -12 -106 -42 -74 -42 Z"
+          fill="#c9a227" stroke="#8f7014" stroke-width="6"/>
+    <path d="M-80 -6 h14 v-14 h16 v14 h14 v16 h-14 v14 h-16 v-14 h-14 z" fill="#0f1f36"/>
+    <circle cx="62" cy="-16" r="9" fill="#0f1f36"/><circle cx="62" cy="20" r="9" fill="#0f1f36"/>
+    <circle cx="44" cy="2" r="9" fill="#0f1f36"/><circle cx="80" cy="2" r="9" fill="#0f1f36"/>
+  </g>
+  <!-- destellos -->
+  <g fill="#f7efd3">
+    <path d="M128 140 q3 -13 6 0 q13 3 0 6 q-3 13 -6 0 q-13 -3 0 -6z"/>
+    <path d="M384 120 q4 -17 8 0 q17 4 0 8 q-4 17 -8 0 q-17 -4 0 -8z"/>
+  </g>
+</svg>

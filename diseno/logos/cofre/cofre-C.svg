@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Botín Gamer">
+  <title>Cofre C · cofre con forma de mando</title>
+  <defs>
+    <radialGradient id="brillo" cx="50%" cy="40%" r="50%"><stop offset="0" stop-color="#f3d978" stop-opacity=".55"/><stop offset="1" stop-color="#c9a227" stop-opacity="0"/></radialGradient>
+    <g id="mon"><circle r="20" fill="#c9a227" stroke="#8f7014" stroke-width="4"/><circle r="12" fill="none" stroke="#e8c85a" stroke-width="3"/></g>
+    <path id="des" d="M0 -16 Q3 -3 16 0 Q3 3 0 16 Q-3 3 -16 0 Q-3 -3 0 -16 Z" fill="#f7efd3"/>
+    <g id="mando">
+      <path d="M-62 -34 H62 C90 -34 104 -10 108 18 L114 52 C117 70 100 80 88 68 L66 46 H-66 L-88 68 C-100 80 -117 70 -114 52 L-108 18 C-104 -10 -90 -34 -62 -34 Z" fill="#f0c94a" stroke="#0f1f36" stroke-width="7"/>
+      <path d="M-66 -2 h12 v-12 h13 v12 h12 v13 h-12 v12 h-13 v-12 h-12 z" fill="#0f1f36"/>
+      <circle cx="52" cy="-10" r="8" fill="#0f1f36"/><circle cx="52" cy="20" r="8" fill="#0f1f36"/><circle cx="37" cy="5" r="8" fill="#0f1f36"/><circle cx="67" cy="5" r="8" fill="#0f1f36"/>
+    </g>
+  </defs>
+  <circle cx="256" cy="256" r="246" fill="#0f1f36"/>
+  <circle cx="256" cy="256" r="232" fill="none" stroke="#c9a227" stroke-width="10"/>
+<g transform="translate(256 262) scale(.8) translate(-256 -262)">
+  <circle cx="256" cy="220" r="160" fill="url(#brillo)"/>
+  <path d="M150 236 L140 150 Q256 112 372 150 L362 236 Z" fill="#070f1c" stroke="#c9a227" stroke-width="7" stroke-linejoin="round"/>
+  <use href="#mon" x="186" y="230"/><use href="#mon" x="226" y="220"/><use href="#mon" x="266" y="224"/><use href="#mon" x="306" y="220"/><use href="#mon" x="328" y="232"/><use href="#mon" x="246" y="204"/><use href="#mon" x="288" y="202"/>
+  <path d="M150 236 H362 C412 236 438 276 446 326 L458 394 C464 428 432 446 410 424 L372 382 H140 L102 424 C80 446 48 428 54 394 L66 326 C74 276 100 236 150 236 Z" fill="#1d3557" stroke="#c9a227" stroke-width="8"/>
+  <path d="M84 290 H428" stroke="#c9a227" stroke-width="7"/>
+  <path d="M150 304 h18 v-18 h22 v18 h18 v22 h-18 v18 h-22 v-18 h-18 z" fill="#c9a227"/>
+  <g fill="#c9a227"><circle cx="352" cy="296" r="13"/><circle cx="352" cy="344" r="13"/><circle cx="328" cy="320" r="13"/><circle cx="376" cy="320" r="13"/></g>
+  <rect x="234" y="300" width="44" height="52" rx="8" fill="#c9a227" stroke="#8f7014" stroke-width="4"/>
+  <circle cx="256" cy="320" r="7" fill="#0f1f36"/><path d="M252 323 h8 l3 16 h-14 z" fill="#0f1f36"/>
+  <use href="#des" x="150" y="130"/><use href="#des" x="366" y="118"/>
+</g>
+</svg>
