@@ -11,8 +11,9 @@ Cada 15 minutos, GitHub Actions (`.github/workflows/motor.yml`):
 1. `python -m motor.main preparar`: lee las fuentes, actualiza `datos/historial.json`,
    detecta chollos, los pone en cola y elige los que tocan (de 9 a 23 h, hora de Madrid).
    Genera la web en `sitio/`.
-2. Despliega `sitio/` en Cloudflare Pages (proyecto `botingamer`).
-3. `python -m motor.main publicar`: envía a Telegram los elegidos.
+2. Sube `datos/` y `sitio/` al repo. Cloudflare Pages (proyecto `botingamer`, conectado
+   a este repo, carpeta de salida `sitio`) publica la web en cada push.
+3. Espera 90 s y `python -m motor.main publicar` envía a Telegram los elegidos.
 4. Guarda `datos/` en el repo.
 
 Recorrido de un clic: post de Telegram → ficha `/c/<slug>/` → botón → `/ir/<clave>`
@@ -26,8 +27,6 @@ Recorrido de un clic: post de Telegram → ficha `/c/<slug>/` → botón → `/i
 | `TELEGRAM_CANAL` | `@BotinGamer` |
 | `TELEGRAM_CANAL_PRUEBAS` | id del canal privado «Botín Gamer PRUEBAS» (`-100…`) |
 | `TRADEDOUBLER_FEED` | URL del feed de productos de TradeDoubler |
-| `CLOUDFLARE_API_TOKEN` | token con permiso «Cloudflare Pages: Edit» |
-| `CLOUDFLARE_ACCOUNT_ID` | id de la cuenta de Cloudflare |
 
 Variable `MODO` (pestaña Variables): `pruebas` (por defecto, canal privado),
 `produccion` (canal público) u `off`.
