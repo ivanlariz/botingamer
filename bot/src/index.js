@@ -158,6 +158,11 @@ async function comando(env, chat, texto) {
     return publicarCupones(env, chat, texto);
   }
 
+  if (orden === "/whatsapp") {
+    if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
+    return paraWhatsapp(env, chat, arg.trim());
+  }
+
   if (orden === "/programar" || orden === "/programados" || orden === "/desprogramar") {
     if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
     if (orden === "/programados") return listarProgramados(env, chat);
@@ -210,7 +215,34 @@ async function comando(env, chat, texto) {
 // Se guarda en KV «prog:<ms>:<id>» y el cron (cada 15 min) lo lanza cuando llega la hora (hora de Madrid).
 // /programados lista la cola · /desprogramar <n> quita el número n.
 
-const PROGRAMABLES = ["/ig", "/ali", "/amazon", "/playasia", "/cupones", "/bienvenida"];
+// ---------- WhatsApp (semimanual) ----------
+// WhatsApp no deja publicar en canales por programa: el bot prepara los mejores
+// botines con el formato de WhatsApp (*negrita*, ~tachado~) y el admin los pega.
+const WA_DIAS = 3; // no repetir un chollo en WhatsApp durante estos días
+
+function textoWhatsapp(c) {
+  const g = c.descuento >= 50 ? "🏴‍☠️ *¡TESORO A LA VISTA!*" : c.descuento >= 30 ? "💰 *¡BOTÍN JUGOSO!*" : "🪙 *¡BOTÍN AVISTADO!*";
+  const antes = c.tienda_ref ? `⚔️ En ${c.tienda_ref}: ${euros(c.precio_ref)}` : `❌ ANTES: ~${euros(c.precio_ref)}~`;
+  return `${g}\n\n*${c.titulo}*\n\n🪙 AHORA: *${euros(c.precio)}* (-${c.descuento}%)\n${antes}\n⚓ Puerto: ${c.tienda}\n\n🗺️ ${c.url}\n\n#publi`;
+}
+
+async function paraWhatsapp(env, chat, arg) {
+  const n = Math.min(Math.max(parseInt(arg, 10) || 5, 1), 10);
+  const todos = await chollos(env);
+  const usados = new Set((await env.ALERTAS.list({ prefix: "wa:" })).keys.map((k) => k.name.slice(3)));
+  // misma puntuación que el motor: rebaja ponderada por el ahorro en euros
+  const puntos = (c) => c.descuento * Math.log1p(Math.max(c.precio_ref - c.precio, 0));
+  const elegidos = todos.filter((c) => !usados.has(c.clave) && c.precio_ref > c.precio)
+    .sort((a, b) => puntos(b) - puntos(a)).slice(0, n);
+  if (!elegidos.length) return responder(env, chat, "No hay botines nuevos para WhatsApp ahora mismo. Prueba más tarde.");
+  await responder(env, chat, `📲 *${elegidos.length} botines para WhatsApp*\nMantén pulsado cada mensaje → Copiar → pégalo en el canal. No se repetirán en ${WA_DIAS} días.`);
+  for (const c of elegidos) {
+    await tg(env, "sendMessage", { chat_id: chat, text: textoWhatsapp(c), link_preview_options: { is_disabled: true } });
+    await env.ALERTAS.put("wa:" + c.clave, "1", { expirationTtl: WA_DIAS * 86400 });
+  }
+}
+
+const PROGRAMABLES = ["/whatsapp", "/ig", "/ali", "/amazon", "/playasia", "/cupones", "/bienvenida"];
 const USO_PROGRAMAR = "Uso: `/programar [hoy|mañana|DD/MM] HH:MM <comando>`\nEjemplos:\n" +
   "`/programar 21:30 /ig https://www.instant-gaming.com/es/... 9,99 29,99 Elden Ring PC`\n" +
   "`/programar mañana 10:00 /ali https://s.click.aliexpress.com/e/_abc 39,90 59 Anbernic RG35XX`\n" +
