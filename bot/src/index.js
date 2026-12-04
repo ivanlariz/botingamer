@@ -66,14 +66,15 @@ const guardarUsuario = (env, chat, u) =>
 
 function interpretar(texto) {
   let t = normaliza(texto);
-  let max = null;
-  const m = t.match(/(?:^|\s)(\d+(?:[.,]\d+)?)\s*(?:€|eur|euros)?$/);
-  if (m) { max = parseFloat(m[1].replace(",", ".")); t = t.slice(0, m.index).trim(); }
+  // primero la plataforma: si no, en «switch 2» el 2 se tomaría por un precio máximo de 2 €
   let plat = "";
   for (const k of Object.keys(PLATAFORMAS).sort((a, b) => b.length - a.length)) {
     const re = new RegExp(`(^|\\s)${k}(\\s|$)`);
-    if (re.test(t)) { plat = PLATAFORMAS[k]; t = t.replace(re, " ").trim(); break; }
+    if (re.test(t)) { plat = PLATAFORMAS[k]; t = t.replace(re, " ").replace(/\s+/g, " ").trim(); break; }
   }
+  let max = null;
+  const m = t.match(/(?:^|\s)(\d+(?:[.,]\d+)?)\s*(?:€|eur|euros)?$/);
+  if (m) { max = parseFloat(m[1].replace(",", ".")); t = t.slice(0, m.index).trim(); }
   return { q: t, plat, max };
 }
 
@@ -162,6 +163,10 @@ async function comando(env, chat, texto) {
     if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
     return paraWhatsapp(env, chat, arg.trim());
   }
+  if (orden === "/wafiltro") {
+    if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
+    return filtroWhatsapp(env, chat, arg.trim());
+  }
 
   if (orden === "/programar" || orden === "/programados" || orden === "/desprogramar") {
     if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
@@ -247,7 +252,24 @@ async function whatsappAutomatico(env) {
   const marca = `wa-tanda:${new Date().toISOString().slice(0, 10)}:${h}`;
   if (await env.ALERTAS.get(marca)) return;
   await env.ALERTAS.put(marca, "1", { expirationTtl: 86400 });
-  await paraWhatsapp(env, env.ADMIN_ID, String(WA_POR_TANDA));
+  await paraWhatsapp(env, env.ADMIN_ID, (await env.ALERTAS.get("wa-filtro")) || "", WA_POR_TANDA);
+}
+
+// /wafiltro switch 2 → las tandas para WhatsApp solo traen eso · /wafiltro todo → sin filtro
+async function filtroWhatsapp(env, chat, arg) {
+  if (!arg) {
+    const f = await env.ALERTAS.get("wa-filtro");
+    return responder(env, chat, f ? `📲 Las tandas de WhatsApp solo traen: *${describir(interpretar(f))}*\n\`/wafiltro todo\` para quitarlo.`
+      : "📲 Las tandas de WhatsApp traen de todo.\nEjemplos: `/wafiltro switch 2` · `/wafiltro ps5` · `/wafiltro retro` · `/wafiltro switch 2 mario`");
+  }
+  if (/^(todo|nada|quitar|off)$/i.test(arg)) {
+    await env.ALERTAS.delete("wa-filtro");
+    return responder(env, chat, "📲 Filtro quitado: las tandas de WhatsApp vuelven a traer de todo.");
+  }
+  const a = interpretar(arg);
+  if (!a.q && !a.plat && a.max == null) return responder(env, chat, "No he entendido el filtro. Ejemplo: `/wafiltro switch 2`");
+  await env.ALERTAS.put("wa-filtro", arg);
+  return responder(env, chat, `📲 Hecho: las tandas de WhatsApp (${WA_HORAS.map((h) => h + ":00").join(", ")} y \`/whatsapp\`) solo traerán *${describir(a)}*.`);
 }
 
 function textoWhatsapp(c) {
@@ -256,16 +278,23 @@ function textoWhatsapp(c) {
   return `${g}\n\n*${c.titulo}*\n\n💰 AHORA: *${euros(c.precio)}* (-${c.descuento}%)\n${antes}\n⚓ Puerto: ${c.tienda}\n\n🗺️ ${c.url}\n\n#publi`;
 }
 
-async function paraWhatsapp(env, chat, arg) {
-  const n = Math.min(Math.max(parseInt(arg, 10) || 5, 1), 10);
+// /whatsapp [n] [filtro] — p. ej. /whatsapp, /whatsapp 3, /whatsapp switch 2. Sin filtro usa el de /wafiltro.
+async function paraWhatsapp(env, chat, arg, cuantos) {
+  let n = cuantos || 5, texto_filtro = (arg || "").trim();
+  const num = texto_filtro.match(/^(\d{1,2})(?:\s+|$)/);
+  if (num) { n = parseInt(num[1], 10); texto_filtro = texto_filtro.slice(num[0].length).trim(); }
+  n = Math.min(Math.max(n, 1), 10);
+  if (!texto_filtro) texto_filtro = (await env.ALERTAS.get("wa-filtro")) || "";
+  const filtro = texto_filtro ? interpretar(texto_filtro) : null;
   const todos = await chollos(env);
   const usados = new Set((await env.ALERTAS.list({ prefix: "wa:" })).keys.map((k) => k.name.slice(3)));
   // misma puntuación que el motor: rebaja ponderada por el ahorro en euros
   const puntos = (c) => c.descuento * Math.log1p(Math.max(c.precio_ref - c.precio, 0));
-  const elegidos = todos.filter((c) => !usados.has(c.clave) && c.precio_ref > c.precio)
+  const elegidos = todos.filter((c) => !usados.has(c.clave) && c.precio_ref > c.precio && (!filtro || encaja(filtro, c)))
     .sort((a, b) => puntos(b) - puntos(a)).slice(0, n);
-  if (!elegidos.length) return responder(env, chat, "No hay botines nuevos para WhatsApp ahora mismo. Prueba más tarde.");
-  await responder(env, chat, `📲 *${elegidos.length} botines para WhatsApp*\nEn cada uno: pulsa «📤 Enviar a WhatsApp» y elige el canal, o mantén pulsado → Copiar → pégalo en el canal. No se repetirán en ${WA_DIAS} días.`,
+  const de = filtro ? ` de ${describir(filtro)}` : "";
+  if (!elegidos.length) return responder(env, chat, `No hay botines nuevos${de} para WhatsApp ahora mismo. Prueba más tarde.`);
+  await responder(env, chat, `📲 *${elegidos.length} botines${de} para WhatsApp*\nEn cada uno: pulsa «📤 Enviar a WhatsApp» y elige el canal, o mantén pulsado → Copiar → pégalo en el canal. No se repetirán en ${WA_DIAS} días.`,
     { reply_markup: { inline_keyboard: [[{ text: "📲 Abrir el canal de WhatsApp", url: WA_CANAL }]] } });
   for (const c of elegidos) {
     const texto = textoWhatsapp(c);
