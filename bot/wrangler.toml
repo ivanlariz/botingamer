@@ -6,6 +6,8 @@ workers_dev = true
 [vars]
 # chollos vigentes que publica la web (motor/web.py -> sitio/datos/chollos.json)
 DATOS_URL = "https://botingamer.pages.dev/datos/chollos.json"
+# tag de Amazon Afiliados para /amazon (ADMIN_ID y CANAL van como secrets en Cloudflare)
+AMAZON_TAG = "retrodelnorte-21"
 
 [triggers]
 crons = ["*/15 * * * *"]

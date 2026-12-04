@@ -145,7 +145,51 @@ async function comando(env, chat, texto) {
     return responder(env, chat, `🗑️ Alerta borrada: ${describir(quitada)}.`);
   }
 
+  if (orden === "/yo") return responder(env, chat, `Tu id de Telegram es \`${chat}\``);
+
+  if (orden === "/amazon") {
+    if (!env.ADMIN_ID || String(chat) !== String(env.ADMIN_ID)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
+    return publicarAmazon(env, chat, arg);
+  }
+
   return responder(env, chat, "No conozco ese comando.\n\n" + AYUDA);
+}
+
+// ---------- Amazon semiautomático (solo admin) ----------
+// /amazon <enlace> <precio> [precio_antes] <título>
+// Publica en env.CANAL (por defecto el canal de pruebas) con el tag de afiliado.
+
+const escapa = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+async function asinDe(enlace) {
+  let url = enlace;
+  if (/amzn\.(eu|to)|a\.co\//.test(url)) { // enlace corto: seguir la redirección sin leer la página
+    const r = await fetch(url, { method: "HEAD", redirect: "manual" });
+    url = r.headers.get("location") || url;
+  }
+  const m = url.match(/\/(?:dp|gp\/product|gp\/aw\/d)\/([A-Z0-9]{10})/i);
+  return m ? m[1].toUpperCase() : null;
+}
+
+async function publicarAmazon(env, chat, arg) {
+  const uso = "Uso: `/amazon <enlace> <precio> [precio antes] <título>`\nEjemplo: `/amazon https://amzn.eu/d/abc 5,89 17 Bandolera Pokéball`";
+  const partes = arg.split(/\s+/).filter(Boolean);
+  const enlace = partes.shift();
+  if (!enlace || !/^https?:\/\//.test(enlace)) return responder(env, chat, uso);
+  const nums = [];
+  while (partes.length && /^\d+(?:[.,]\d+)?€?$/.test(partes[0]) && nums.length < 2) nums.push(parseFloat(partes.shift().replace(",", ".").replace("€", "")));
+  const titulo = partes.join(" ");
+  if (!nums.length || !titulo) return responder(env, chat, uso);
+  const asin = await asinDe(enlace);
+  if (!asin) return responder(env, chat, "No encuentro el producto en ese enlace. Usa el enlace de la ficha de Amazon (con /dp/).");
+  const [precio, antes] = nums;
+  const url = `https://www.amazon.es/dp/${asin}?tag=${env.AMAZON_TAG}`;
+  let texto = `✅ <b>${escapa(titulo)}</b> #Publicidad\n\n🟢 AHORA: <b>${euros(precio)}</b>`;
+  if (antes && antes > precio) texto += ` (-${Math.round((1 - precio / antes) * 100)}%)\n❌ ANTES: <s>${euros(antes)}</s>`;
+  texto += `\n🏬 Amazon\n\n🛒 <a href="${url}">Ver en Amazon</a>`;
+  const r = await tg(env, "sendMessage", { chat_id: env.CANAL, text: texto, parse_mode: "HTML" });
+  if (!r.ok) return responder(env, chat, `No se pudo publicar: ${r.description}`);
+  return responder(env, chat, `📣 Publicado en el canal (${env.CANAL}).`);
 }
 
 async function alertaProducto(env, chat, clave) {
