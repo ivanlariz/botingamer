@@ -12,6 +12,7 @@ Datos:
   datos/actuales.json   chollos vigentes (lo escribe main.preparar)
   datos/chollos.json    chollos publicados en Telegram (su ficha se mantiene aunque caduquen)
 """
+import hashlib
 import html
 import json
 import shutil
@@ -120,6 +121,11 @@ def pie() -> str:
 </div><div class="ancho pie-legal">Los enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. Los precios pueden cambiar en cualquier momento; manda el de la tienda.</div></footer>"""
 
 
+def _version(nombre: str) -> str:
+    """Huella corta del fichero estático: si cambia, el navegador descarga la versión nueva."""
+    return hashlib.sha1((config.ESTATICO / nombre).read_bytes()).hexdigest()[:8]
+
+
 def pagina(titulo, cuerpo, desc="", canonica="/", extra_head="", imagen="") -> str:
     desc = desc or "Chollos de videojuegos, consolas y accesorios gaming revisados cada 15 minutos. Mínimos históricos, alertas de precio y canal de Telegram."
     og_img = f'<meta property="og:image" content="{E(imagen)}">' if imagen else ""
@@ -132,12 +138,12 @@ def pagina(titulo, cuerpo, desc="", canonica="/", extra_head="", imagen="") -> s
 <meta property="og:title" content="{E(titulo)}"><meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{config.DOMINIO}{canonica}"><meta property="og:site_name" content="{config.MARCA}">{og_img}
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
-<link rel="stylesheet" href="/estilo.css">{extra_head}
+<link rel="stylesheet" href="/estilo.css?v={_version("estilo.css")}">{extra_head}
 </head><body>
 {menu()}
 <main>{cuerpo}</main>
 {pie()}
-<script src="/app.js" defer></script>
+<script src="/app.js?v={_version("app.js")}" defer></script>
 </body></html>
 """
 
