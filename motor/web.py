@@ -38,7 +38,6 @@ MAX_CHOLLOS = 600
 E = html.escape
 BOT = "BotinGamerBot"
 CANAL = "BotinGamer"
-WHATSAPP = "https://whatsapp.com/channel/0029VbEGpKf0VycEispvsK3U"
 
 PLATAFORMAS = [  # (slug, nombre corto, nombre largo)
     ("ps5", "PS5", "PlayStation 5"),
@@ -205,7 +204,7 @@ def menu() -> str:
     return f"""<header class="cab"><div class="ancho cab-fila">
 <a class="logo" href="/" aria-label="Botín Gamer, inicio"><img class="logo-img" src="/img/logo.svg" alt="" width="38" height="38">Botín<b>Gamer</b></a>
 <form class="buscador" action="/" method="get" role="search"><input type="search" name="q" placeholder="Busca un juego, consola o accesorio…" aria-label="Buscar"></form>
-<nav class="cab-acciones"><a class="btn-alerta" href="/alertas/">🔔 Alertas</a><a class="btn-wa" href="{WHATSAPP}">WhatsApp</a><a class="btn-tg" href="https://t.me/{CANAL}">Telegram</a></nav>
+<nav class="cab-acciones"><a class="btn-alerta" href="/alertas/">🔔 Alertas</a><a class="btn-tg" href="https://t.me/{CANAL}">Telegram</a></nav>
 </div><nav class="ancho plataformas" aria-label="Plataformas"><a href="/">Todo</a>{plats}<span class="sep"></span><a href="/categoria/consolas/">Consolas</a><a href="/categoria/accesorios/">Accesorios</a><a href="/juegos-gratis/">🎁 Gratis</a><a href="/precios/">💶 Precios hoy</a></nav></header>"""
 
 
@@ -219,7 +218,7 @@ def pie() -> str:
 <div><h3>Plataformas</h3><ul>{plats}</ul></div>
 <div><h3>Categorías</h3><ul>{cats}</ul></div>
 <div><h3>Botín Gamer</h3><ul><li><a href="/alertas/">Alertas de precio</a></li><li><a href="/precios/">Precio de consolas hoy</a></li><li><a href="/juegos-gratis/">Juegos gratis hoy</a></li><li><a href="https://t.me/{CANAL}">Canal de Telegram</a></li>
-<li><a href="{WHATSAPP}">Canal de WhatsApp</a></li><li><a href="https://t.me/BotinGamerRetro">Canal retro</a></li><li><a href="/afiliacion/">Cómo nos financiamos</a></li></ul></div>
+<li><a href="https://t.me/BotinGamerRetro">Canal retro</a></li><li><a href="/afiliacion/">Cómo nos financiamos</a></li></ul></div>
 </div><div class="ancho pie-legal">Los enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. Los precios pueden cambiar en cualquier momento; manda el de la tienda.<br><a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · <a href="/cookies/">Cookies</a></div></footer>"""
 
 
@@ -715,7 +714,7 @@ def portada(lista) -> str:
 <p class="sobretitulo">● Revisado cada 15 minutos</p>
 <h1>Los mejores chollos gaming, <span>sin perder el tiempo</span></h1>
 <p class="lead">Juegos, consolas y accesorios con descuento de verdad en tiendas españolas. Comparamos con el precio anterior y te avisamos de los mínimos históricos.</p>
-<p class="heroe-cta"><a class="btn-oro" href="#chollos">Ver chollos</a><a class="btn-claro" href="https://t.me/{CANAL}">Canal de Telegram</a><a class="btn-claro" href="{WHATSAPP}">WhatsApp</a><a class="btn-claro" href="/alertas/">🔔 Crear alerta</a></p>
+<p class="heroe-cta"><a class="btn-oro" href="#chollos">Ver chollos</a><a class="btn-claro" href="https://t.me/{CANAL}">Canal de Telegram</a><a class="btn-claro" href="/alertas/">🔔 Crear alerta</a></p>
 <div class="stats"><div><b>{n}</b><span>chollos activos</span></div><div><b>{ahorro_medio}%</b><span>descuento medio</span></div><div><b>15 min</b><span>entre revisiones</span></div></div>
 </div>{dest_html}</div></section>
 <div class="ancho"><section class="accesos">{plats}</section>
@@ -724,7 +723,7 @@ def portada(lista) -> str:
 <section id="chollos"><h2 class="titulo-sec">Todos los chollos</h2>{filtros()}{rejilla(lista)}</section></div>
 {ld_json({"@context": "https://schema.org", "@graph": [
     {"@type": "Organization", "@id": config.DOMINIO + "/#marca", "name": config.MARCA, "url": config.DOMINIO + "/",
-     "logo": config.DOMINIO + "/img/logo-512.png", "sameAs": [f"https://t.me/{CANAL}", WHATSAPP]},
+     "logo": config.DOMINIO + "/img/logo-512.png", "sameAs": [f"https://t.me/{CANAL}"]},
     {"@type": "WebSite", "name": config.MARCA, "url": config.DOMINIO + "/", "inLanguage": "es-ES", "publisher": {"@id": config.DOMINIO + "/#marca"},
      "potentialAction": {"@type": "SearchAction", "target": config.DOMINIO + "/?q={search_term_string}", "query-input": "required name=search_term_string"}}]})}"""
     return pagina(f"{config.MARCA} · Chollos de videojuegos, consolas y accesorios", cuerpo)
@@ -734,15 +733,15 @@ def pagina_alertas() -> str:
     plats = "".join(f'<li><code>/alerta {n.lower()}</code> — cualquier chollo de {l}</li>' for s, n, l in PLATAFORMAS[:5])
     preguntas = [
         ("¿Qué diferencia hay entre el canal y las alertas?",
-         "El canal (Telegram o WhatsApp) es igual para todos: publicamos los mejores chollos del día de cualquier plataforma. "
+         "El canal de Telegram es igual para todos: publicamos los mejores chollos del día de cualquier plataforma. "
          "Las alertas son personales: el bot te escribe por privado solo cuando aparece lo que tú le has pedido, por ejemplo solo Switch 2."),
         ("Solo quiero chollos de una consola, ¿qué hago?",
          "Crea una alerta con esa plataforma, por ejemplo «/alerta switch 2», y si no quieres el resto silencia el canal o sal de él. "
          "Así solo te llegan los avisos privados de Switch 2, incluidas ofertas que no salen en el canal."),
         ("¿Dónde escribo /alerta?",
          f"En el chat privado con el bot, «Botín Gamer Bot 🔔 Alertas» (@{BOT}). No en el canal ni en su chat de comentarios: ahí no funciona y lo vería todo el mundo."),
-        ("¿Hay alertas por WhatsApp?",
-         "No. El canal de WhatsApp es general, como el de Telegram, pero WhatsApp no permite avisos personales gratuitos. Las alertas personales son solo por Telegram."),
+        ("¿Hay alertas por WhatsApp o por email?",
+         "No. Las alertas y el canal son solo por Telegram, que es gratis y permite avisos automáticos al momento."),
         ("¿Cuánto cuesta?", "Nada. Las alertas son gratis, sin registro y sin email."),
         ("¿Cómo borro una alerta?", "Escribe /misalertas para ver la lista numerada y /borrar 2 para quitar la número 2. Con /borrar todo eliminas todas tus alertas y tus datos."),
     ]
@@ -750,10 +749,9 @@ def pagina_alertas() -> str:
 <section class="cabecera-lista"><h1>🔔 Alertas de precio: que el chollo te encuentre a ti</h1>
 <p>Dinos qué buscas (un juego, una consola o una plataforma entera) y te escribimos por Telegram en cuanto aparezca a buen precio. Gratis, sin registro y sin email.</p></section>
 
-<section class="texto"><h2>Tres formas de seguir Botín Gamer</h2>
+<section class="texto"><h2>Dos formas de seguir Botín Gamer</h2>
 <table class="comparador"><thead><tr><th></th><th>Qué recibes</th><th>Para quién</th></tr></thead><tbody>
 <tr><td><b>📢 Canal de Telegram</b><br><a href="https://t.me/{CANAL}">@{CANAL}</a></td><td>Los mejores chollos de todo tipo, uno cada 15 minutos de 9:00 a 23:00. Igual para todos.</td><td>Quien quiere verlo todo.</td></tr>
-<tr><td><b>📲 Canal de WhatsApp</b><br><a href="{WHATSAPP}">Seguir</a></td><td>Un resumen al día con los 5 mejores botines, por la tarde. Igual para todos.</td><td>Quien prefiere WhatsApp y un solo mensaje al día.</td></tr>
 <tr><td><b>🔔 Alertas personales</b><br><a href="https://t.me/{BOT}">@{BOT}</a></td><td>Solo lo que tú pides, por privado en Telegram: por ejemplo, solo Switch 2 o solo el DualSense por menos de 50 €.</td><td>Quien busca algo concreto.</td></tr>
 </tbody></table>
 <p>Puedes combinarlas: seguir el canal y además tener alertas. Si solo quieres tus alertas, silencia el canal (en Telegram: abre el canal › los tres puntos › <em>Silenciar</em>).</p></section>
@@ -778,10 +776,10 @@ def pagina_alertas() -> str:
 <h2>Desde cualquier ficha</h2><p>En cada chollo de la web y en cada post del canal tienes el botón <b>«🔔 Avísame si baja»</b>: abre el bot con ese producto ya elegido y te avisamos si baja todavía más.</p>
 <h2>Tus datos</h2><p>Solo guardamos tu identificador de Telegram y lo que nos pides vigilar, para poder escribirte. Puedes borrarlo todo cuando quieras con <code>/borrar todo</code>.</p></section>
 {faq_html(preguntas)}
-<section class="banda"><div><h2>¿Prefieres verlo todo?</h2><p>En Telegram, los mejores chollos de 9:00 a 23:00; en WhatsApp, un resumen diario con los 5 mejores.</p></div><a class="btn-oro" href="https://t.me/{CANAL}">Unirme en Telegram</a> <a class="btn-claro" href="{WHATSAPP}">Seguir en WhatsApp</a></section></div>
+<section class="banda"><div><h2>¿Prefieres verlo todo?</h2><p>En el canal publicamos los mejores chollos del día, de 9:00 a 23:00.</p></div><a class="btn-oro" href="https://t.me/{CANAL}">Unirme en Telegram</a></section></div>
 {migas_ld([("Inicio", "/"), ("Alertas", "/alertas/")])}"""
     return pagina(f"Alertas de precio de videojuegos y consolas en Telegram | {config.MARCA}", cuerpo,
-                  "Crea alertas de precio gratis en Telegram: solo Switch 2, solo PS5 o el juego que buscas. Te avisamos por privado cuando baje. Canal de Telegram y WhatsApp.", "/alertas/")
+                  "Crea alertas de precio gratis en Telegram: solo Switch 2, solo PS5 o el juego que buscas. Te avisamos por privado cuando baje.", "/alertas/")
 
 
 def pagina_afiliacion() -> str:
@@ -1016,7 +1014,7 @@ def pagina_gratis(juegos: list[dict]) -> str:
         ("¿Tengo que pagar algo o dar mi tarjeta?",
          "No. Basta con iniciar sesión en la tienda y pulsar «Obtener» o «Añadir a la biblioteca». Si una tienda te pide la tarjeta para un juego gratis, desconfía."),
         ("¿Cómo me entero de los juegos gratis sin entrar cada día?",
-         "Únete a nuestro canal de Telegram o WhatsApp: publicamos los juegos gratis en cuanto salen, junto con los mejores chollos del día."),
+         "Únete a nuestro canal de Telegram: publicamos los juegos gratis en cuanto salen, junto con los mejores chollos del día."),
     ]
     cuerpo = f"""<div class="ancho"><nav class="migas"><a href="/">Inicio</a> › Juegos gratis</nav>
 <section class="cabecera-lista"><h1>🎁 Juegos gratis hoy para PC</h1>
@@ -1030,7 +1028,7 @@ def pagina_gratis(juegos: list[dict]) -> str:
 <li>El juego queda en tu biblioteca para siempre: puedes descargarlo cuando quieras.</li></ol>
 <p>Epic Games cambia sus juegos gratis cada jueves a las 17:00. Los de Steam, GOG y otras tiendas aparecen sin fecha fija y duran pocos días, así que lo mejor es <a href="https://t.me/{CANAL}">seguir el canal</a>.</p></section>
 {faq_html(preguntas)}
-<section class="banda"><div><h2>Que no se te escape ninguno</h2><p>Avisamos de los juegos gratis y de los mejores chollos en nuestros canales.</p></div><a class="btn-oro" href="https://t.me/{CANAL}">Unirme en Telegram</a> <a class="btn-claro" href="{WHATSAPP}">Seguir en WhatsApp</a></section>
+<section class="banda"><div><h2>Que no se te escape ninguno</h2><p>Avisamos de los juegos gratis y de los mejores chollos en el canal de Telegram.</p></div><a class="btn-oro" href="https://t.me/{CANAL}">Unirme en Telegram</a></section>
 <p class="nota">Datos de Epic Games Store y de <a href="https://www.gamerpower.com" rel="nofollow noopener">GamerPower</a>. Las fechas son en hora peninsular y las marca cada tienda.</p></div>
 {migas_ld([("Inicio", "/"), ("Juegos gratis", "/juegos-gratis/")])}"""
     nombres = ", ".join(j["titulo"] for j in ahora_[:2])

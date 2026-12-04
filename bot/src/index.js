@@ -179,6 +179,12 @@ async function comando(env, chat, texto) {
     return programar(env, chat, texto);
   }
 
+  if (orden === "/descripcion") { // solo actualiza la descripción del canal
+    if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
+    const desc = await tg(env, "setChatDescription", { chat_id: env.CANAL, description: DESCRIPCION_CANAL });
+    return responder(env, chat, desc.ok ? "📝 Descripción del canal actualizada (sin WhatsApp)." : `Descripción sin cambiar: ${desc.description}.`);
+  }
+
   if (orden === "/bienvenida") { // publica y fija la bienvenida y pone la descripción del canal
     if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
     const r = await tg(env, "sendMessage", { chat_id: env.CANAL, text: BIENVENIDA, parse_mode: "HTML",
@@ -356,7 +362,7 @@ async function paraWhatsapp(env, chat, arg, cuantos) {
   }
 }
 
-const PROGRAMABLES = ["/whatsapp", "/resumenwa", "/ig", "/ali", "/amazon", "/playasia", "/cupones", "/bienvenida"];
+const PROGRAMABLES = ["/descripcion", "/whatsapp", "/resumenwa", "/ig", "/ali", "/amazon", "/playasia", "/cupones", "/bienvenida"];
 const USO_PROGRAMAR = "Uso: `/programar [hoy|mañana|DD/MM] HH:MM <comando>`\nEjemplos:\n" +
   "`/programar 21:30 /ig https://www.instant-gaming.com/es/... 9,99 29,99 Elden Ring PC`\n" +
   "`/programar mañana 10:00 /ali https://s.click.aliexpress.com/e/_abc 39,90 59 Anbernic RG35XX`\n" +
@@ -445,7 +451,7 @@ async function publicarProgramados(env) {
 }
 
 // ---------- bienvenida fijada y descripción del canal (/bienvenida) ----------
-const DESCRIPCION_CANAL = "🏴‍☠️ Botines gaming con rebaja de verdad, revisados cada 15 min.\n🔔 Alertas: @BotinGamerBot\n🌐 botingamer.es\n📲 WhatsApp: whatsapp.com/channel/0029VbEGpKf0VycEispvsK3U\n#publi: enlaces de afiliado, sin coste extra para ti.";
+const DESCRIPCION_CANAL = "🏴‍☠️ Botines gaming con rebaja de verdad, revisados cada 15 min.\n🔔 Alertas: @BotinGamerBot\n🌐 botingamer.es\n🎁 Juegos gratis: botingamer.es/juegos-gratis/\n#publi: enlaces de afiliado, sin coste extra para ti.";
 const ANUNCIO_WA = `📲 <b>¡ABRIMOS PUERTO EN WHATSAPP!</b>
 
 Ahora también puedes seguir a Botín Gamer en WhatsApp. Allí soltamos solo los <b>mejores botines del día</b>, unos pocos y bien elegidos, para quien prefiere no tener tanto movimiento.
@@ -765,6 +771,6 @@ export default {
     return new Response("Botín Gamer · bot de alertas. Escríbenos en https://t.me/BotinGamerBot", { headers: { "content-type": "text/plain; charset=utf-8" } });
   },
   async scheduled(evento, env, ctx) {
-    ctx.waitUntil(Promise.all([repasar(env), lanzarMotor(env), publicarProgramados(env), whatsappAutomatico(env)]));
+    ctx.waitUntil(Promise.all([repasar(env), lanzarMotor(env), publicarProgramados(env)]));
   },
 };
