@@ -158,3 +158,47 @@ def publicar_semana(lista: list[dict]) -> bool:
     if not r.ok:
         print(f"[telegram] error semana {r.status_code}: {r.text[:200]}")
     return r.ok
+
+
+def texto_stock(avisos: list[dict]) -> str:
+    modelos = " y ".join(dict.fromkeys(a["modelo"] for a in avisos))
+    lineas = [f"🚨 <b>¡HAY STOCK DE {html.escape(modelos.upper())}!</b>", ""]
+    for a in avisos[:6]:
+        lineas.append(f"🎮 <b>{html.escape(a['titulo'][:90])}</b>")
+        lineas.append(f"💰 {euros(a['precio'])} · ⚓ {html.escape(a['tienda'])}")
+        lineas.append(f"👉 <a href=\"{html.escape(a['url_afiliado'])}\">Comprar ahora</a>")
+        lineas.append("")
+    lineas += ["⚡ Estas unidades vuelan: si la quieres, entra ya.",
+               f"🔔 Aviso por privado la próxima vez: t.me/{BOT}?start=stock", "", "#stockPS5 #publi"]
+    return "\n".join(lineas)
+
+
+def publicar_stock(avisos: list[dict], silencioso: bool = False) -> bool:
+    chat = destino()
+    if not chat or not config.TOKEN or not avisos:
+        print(f"[telegram] sin destino (MODO={config.MODO}); stock sin publicar: {len(avisos)}")
+        return False
+    base = f"https://api.telegram.org/bot{config.TOKEN}"
+    a = avisos[0]
+    botones = json.dumps({"inline_keyboard": [
+        [{"text": f"🛒 Comprar en {a['tienda']}", "url": a["url_afiliado"]}],
+        [{"text": "🔔 Avísame por privado", "url": f"https://t.me/{BOT}?start=stock"}]]})
+    texto = texto_stock(avisos)
+    comun = {"chat_id": chat, "parse_mode": "HTML", "reply_markup": botones,
+             "disable_notification": "true" if silencioso else "false"}
+    if len(texto) <= 1024:
+        try:  # la misma tarjeta que los chollos, con «STOCK» en la cabecera
+            png = tarjeta.generar({**a, "precio_ref": a.get("precio_antes") or a["precio"],
+                                   "descuento": 0, "etiqueta": "STOCK", "minimo_historico": False})
+            r = requests.post(f"{base}/sendPhoto", data={**comun, "caption": texto},
+                              files={"photo": ("stock.png", png, "image/png")}, timeout=60)
+            if r.ok:
+                return True
+            print(f"[telegram] tarjeta de stock rechazada ({r.status_code}): {r.text[:150]}")
+        except Exception as e:
+            print(f"[telegram] no pude generar la tarjeta de stock: {type(e).__name__}: {e}")
+    r = requests.post(f"{base}/sendMessage", data={**comun, "text": texto,
+                                                   "link_preview_options": '{"is_disabled": true}'}, timeout=30)
+    if not r.ok:
+        print(f"[telegram] error stock {r.status_code}: {r.text[:200]}")
+    return r.ok

@@ -1263,6 +1263,11 @@ def generar():
         "tienda": c["tienda"], "tienda_ref": c.get("tienda_ref"), "url": f"{config.DOMINIO}/c/{c['slug']}/",
     } for c in actuales]
     (config.SITIO / "datos" / "chollos.json").write_text(json.dumps(ligeros, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    try:  # avisos de stock de PS5 de las últimas 48 h: el Worker los manda por privado a quien hizo /stock
+        from motor import stock
+        (config.SITIO / "datos" / "stock.json").write_text(json.dumps(stock.recientes(), ensure_ascii=False), encoding="utf-8")
+    except Exception as e:
+        print(f"[web] stock.json falló: {type(e).__name__}")
     mapa = "".join(f"<url><loc>{config.DOMINIO}{E(u)}</loc></url>" for u in urls)
     (config.SITIO / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{mapa}</urlset>',

@@ -13,7 +13,7 @@ from zoneinfo import ZoneInfo
 
 from collections import Counter
 
-from motor import config, consolas, detector, gratis, indexnow, telegram, web
+from motor import config, consolas, detector, gratis, indexnow, stock, telegram, web
 from motor.fuentes import aliexpress, instantgaming, manuales, tradedoubler
 
 COLA = config.DATOS / "cola.json"
@@ -121,6 +121,10 @@ def preparar(productos=None):
     leidos = leer_fuentes() if productos is None else productos
     if leidos:
         consolas.guardar(leidos)
+        try:
+            stock.revisar(leidos)
+        except Exception as e:  # el aviso de stock no puede parar la pasada
+            print(f"[stock] falló: {type(e).__name__}: {e}")
     nuevos = detector.analizar(leidos)
     print(f"[detector] {len(nuevos)} chollos vigentes: {dict(Counter(c['tienda'] for c in nuevos))}")
     if nuevos or productos is not None:
@@ -161,7 +165,17 @@ def preparar(productos=None):
           f"elegidos {len(elegidos)}, en cola {len(cola)}")
 
 
+def publicar_stock():
+    """Stock de PS5: sale al momento, a cualquier hora (es lo que la gente espera)."""
+    avisos = detector.cargar(stock.PENDIENTES, [])
+    if not avisos or config.MODO == "off":
+        return
+    if telegram.publicar_stock(avisos, silencioso=not en_horario()):
+        detector.guardar(stock.PENDIENTES, [])
+
+
 def publicar():
+    publicar_stock()
     pendientes = detector.cargar(PENDIENTES, [])
     hechos, rutas = 0, []
     for c in pendientes:

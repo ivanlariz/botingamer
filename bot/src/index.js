@@ -26,6 +26,8 @@ Dime qué buscas y te escribo cuando aparezca a buen precio:
 \`/alerta ps5\` — cualquier chollo de PS5
 \`/alerta switch 2 mario\` — Mario para Switch 2
 
+\`/stock\` — 🚨 aviso cuando vuelva a haber stock de PS5 (otra vez para quitarlo)
+
 \`/misalertas\` — ver tus alertas
 \`/borrar 2\` — quitar la alerta número 2
 \`/borrar todo\` — borrar todas tus alertas y tus datos
@@ -108,6 +110,7 @@ async function comando(env, chat, texto) {
 
   if (orden === "/start") {
     if (arg.startsWith("a_")) return alertaProducto(env, chat, arg.slice(2));
+    if (arg === "stock") return apuntarStock(env, chat, true);
     return responder(env, chat, AYUDA);
   }
   if (orden === "/ayuda" || orden === "/help") return responder(env, chat, AYUDA);
@@ -126,6 +129,8 @@ async function comando(env, chat, texto) {
     if (ahora.length) msg += "\n\n*Ahora mismo hay estos:*\n" + ahora.map((c) => `• ${c.titulo} — *${euros(c.precio)}* (-${c.descuento}%)\n${c.url}`).join("\n");
     return responder(env, chat, msg);
   }
+
+  if (orden === "/stock") return apuntarStock(env, chat, normaliza(arg) === "no" ? false : null);
 
   if (orden === "/misalertas") {
     const u = await cargarUsuario(env, chat);
@@ -714,6 +719,44 @@ async function repasar(env) {
   } while (cursor);
 }
 
+// ---------- stock de PS5 ----------
+// El motor detecta cuándo vuelve el stock y lo deja en botingamer.es/datos/stock.json (últimas 48 h).
+// Cada 15 min se mandan por privado los avisos nuevos a quien hizo /stock (clave st:<chat>).
+
+async function apuntarStock(env, chat, alta) {
+  const dentro = (await env.ALERTAS.get("st:" + chat)) !== null;
+  if (alta === null) alta = !dentro; // /stock solo: alterna
+  if (!alta) {
+    await env.ALERTAS.delete("st:" + chat);
+    return responder(env, chat, "🔕 Ya no te aviso del stock de PS5. Para volver: /stock");
+  }
+  await env.ALERTAS.put("st:" + chat, "1");
+  return responder(env, chat, "🚨 *Apuntado al aviso de stock de PS5* (normal, Digital y Pro).\n\nEn cuanto vuelva a haber unidades en MediaMarkt, Xtralife, ToysRus, PCbox o Beep te escribo por aquí con el enlace. Vuelan rápido: entra en cuanto te llegue.\n\nPara quitarlo: `/stock no`");
+}
+
+async function repasarStock(env) {
+  const r = await fetch(env.DATOS_URL.replace("chollos.json", "stock.json"), { cf: { cacheTtl: 0 } });
+  if (!r.ok) return;
+  const avisos = await r.json();
+  const visto = (await env.ALERTAS.get("stockvisto")) || "";
+  const nuevos = avisos.filter((a) => a.cuando > visto);
+  if (!nuevos.length) return;
+  await env.ALERTAS.put("stockvisto", nuevos.map((a) => a.cuando).sort().pop());
+  if (!visto) return; // primera vez: solo marca dónde va
+  const texto = "🚨 ¡Hay stock de PS5!\n\n" + nuevos.slice(0, 5).map((a) =>
+    `🎮 ${a.titulo}\n💰 ${euros(a.precio)} · ${a.tienda}\n👉 ${a.url_afiliado}`).join("\n\n") +
+    "\n\n#publi · /stock no para dejar de recibirlo";
+  let cursor;
+  do {
+    const pagina = await env.ALERTAS.list({ prefix: "st:", cursor });
+    for (const k of pagina.keys) {
+      const res = await responder(env, k.name.slice(3), texto, { parse_mode: undefined }); // texto plano: los títulos traen * y _
+      if (!res.ok && res.error_code === 403) await env.ALERTAS.delete(k.name); // bloqueó el bot
+    }
+    cursor = pagina.list_complete ? null : pagina.cursor;
+  } while (cursor);
+}
+
 // ---------- motor ----------
 // El cron de GitHub Actions se salta muchas pasadas, así que el cron de este Worker
 // lanza el workflow cada 15 min (secret GH_TOKEN: token fine-grained con
@@ -771,6 +814,6 @@ export default {
     return new Response("Botín Gamer · bot de alertas. Escríbenos en https://t.me/BotinGamerBot", { headers: { "content-type": "text/plain; charset=utf-8" } });
   },
   async scheduled(evento, env, ctx) {
-    ctx.waitUntil(Promise.all([repasar(env), lanzarMotor(env), publicarProgramados(env)]));
+    ctx.waitUntil(Promise.all([repasar(env), repasarStock(env).catch(() => {}), lanzarMotor(env), publicarProgramados(env)]));
   },
 };

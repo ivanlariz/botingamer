@@ -101,7 +101,7 @@ def generar(c: dict) -> bytes:
     x += d.textlength("BOTÍN ", font=logo)
     d.text((x, 62), "GAMER", font=logo, fill=ORO, anchor="lm")
 
-    dto = f"-{c['descuento']}%" if c.get("descuento") else "CHOLLO"
+    dto = c.get("etiqueta") or (f"-{c['descuento']}%" if c.get("descuento") else "CHOLLO")
     fd = _f("Anton-Regular.ttf", 64)
     wd = d.textlength(dto, font=fd)
     d.rounded_rectangle((W - 60 - wd - 44, 18, W - 60, 108), radius=45, fill=ORO)
