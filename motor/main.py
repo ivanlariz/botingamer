@@ -13,7 +13,7 @@ from zoneinfo import ZoneInfo
 
 from collections import Counter
 
-from motor import config, detector, telegram, web
+from motor import config, consolas, detector, telegram, web
 from motor.fuentes import aliexpress, tradedoubler
 
 COLA = config.DATOS / "cola.json"
@@ -58,7 +58,10 @@ def variados(chollos: list[dict], total: int) -> list[dict]:
 
 
 def preparar(productos=None):
-    nuevos = detector.analizar(leer_fuentes() if productos is None else productos)
+    leidos = leer_fuentes() if productos is None else productos
+    if leidos:
+        consolas.guardar(leidos)
+    nuevos = detector.analizar(leidos)
     print(f"[detector] {len(nuevos)} chollos vigentes: {dict(Counter(c['tienda'] for c in nuevos))}")
     if nuevos or productos is not None:
         detector.guardar(ACTUALES, variados(nuevos, config.MAX_EN_WEB))

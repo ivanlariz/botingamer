@@ -24,6 +24,9 @@ from motor.telegram import euros
 
 CHOLLOS = config.DATOS / "chollos.json"
 ACTUALES = config.DATOS / "actuales.json"
+CONSOLAS = config.DATOS / "consolas.json"
+MESES_LARGOS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
+                "septiembre", "octubre", "noviembre", "diciembre"]
 MAX_CHOLLOS = 600
 E = html.escape
 BOT = "BotinGamerBot"
@@ -100,7 +103,7 @@ def menu() -> str:
 <a class="logo" href="/" aria-label="Botín Gamer, inicio"><span class="logo-icono">🎮</span>Botín<b>Gamer</b></a>
 <form class="buscador" action="/" method="get" role="search"><input type="search" name="q" placeholder="Busca un juego, consola o accesorio…" aria-label="Buscar"></form>
 <nav class="cab-acciones"><a class="btn-alerta" href="/alertas/">🔔 Alertas</a><a class="btn-tg" href="https://t.me/{CANAL}">Telegram</a></nav>
-</div><nav class="ancho plataformas" aria-label="Plataformas"><a href="/">Todo</a>{plats}<span class="sep"></span><a href="/categoria/consolas/">Consolas</a><a href="/categoria/accesorios/">Accesorios</a></nav></header>"""
+</div><nav class="ancho plataformas" aria-label="Plataformas"><a href="/">Todo</a>{plats}<span class="sep"></span><a href="/categoria/consolas/">Consolas</a><a href="/categoria/accesorios/">Accesorios</a><a href="/precios/">💶 Precios hoy</a></nav></header>"""
 
 
 def pie() -> str:
@@ -112,7 +115,7 @@ def pie() -> str:
 <p><a class="btn-tg" href="https://t.me/{CANAL}">Únete al canal de Telegram</a></p></div>
 <div><h3>Plataformas</h3><ul>{plats}</ul></div>
 <div><h3>Categorías</h3><ul>{cats}</ul></div>
-<div><h3>Botín Gamer</h3><ul><li><a href="/alertas/">Alertas de precio</a></li><li><a href="https://t.me/{CANAL}">Canal de Telegram</a></li>
+<div><h3>Botín Gamer</h3><ul><li><a href="/alertas/">Alertas de precio</a></li><li><a href="/precios/">Precio de consolas hoy</a></li><li><a href="https://t.me/{CANAL}">Canal de Telegram</a></li>
 <li><a href="https://t.me/BotinGamerRetro">Canal retro</a></li><li><a href="/afiliacion/">Cómo nos financiamos</a></li></ul></div>
 </div><div class="ancho pie-legal">Los enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. Los precios pueden cambiar en cualquier momento; manda el de la tienda.</div></footer>"""
 
@@ -319,6 +322,53 @@ def pagina_afiliacion() -> str:
 
 # ---------- generación ----------
 
+# ---------- comparador de consolas ----------
+
+def pagina_precio(slug: str, m: dict, otros: dict) -> str:
+    hoy = date.today()
+    fecha = f"{hoy.day} de {MESES_LARGOS[hoy.month - 1]} de {hoy.year}"
+    ofertas = m["ofertas"]
+    if ofertas:
+        mejor = ofertas[0]
+        resumen = (f'<p class="precio-hoy">El precio más bajo de <b>{E(m["nombre"])}</b> hoy es '
+                   f'<b class="verde">{euros(mejor["precio"])}</b> en <b>{E(mejor["tienda"])}</b>.</p>')
+        filas = "".join(
+            f'<tr{" class=mejor" if i == 0 else ""}><td>{E(o["tienda"])}</td><td>{E(o["titulo"])}</td>'
+            f'<td class="num">{euros(o["precio"])}</td>'
+            f'<td><a class="t-ir" href="/ir/{o["clave"]}" rel="sponsored nofollow noopener" target="_blank">Ver</a></td></tr>'
+            for i, o in enumerate(ofertas))
+        tabla = f'<table class="comparador"><thead><tr><th>Tienda</th><th>Producto</th><th>Precio</th><th></th></tr></thead><tbody>{filas}</tbody></table>'
+    else:
+        resumen = f'<p class="precio-hoy">Ahora mismo no tenemos stock de {E(m["nombre"])} en las tiendas que seguimos. Crea una alerta y te avisamos.</p>'
+        tabla = ""
+    enlaces = " · ".join(f'<a href="/precio/{s2}/">{E(o["nombre"])}</a>' for s2, o in otros.items() if s2 != slug)
+    cuerpo = f"""<div class="ancho estrecho"><nav class="migas"><a href="/">Inicio</a> › <a href="/precios/">Precios hoy</a> › {E(m["nombre"])}</nav>
+<h1>Precio de {E(m["nombre"])} hoy</h1>
+<p class="sub">Comparamos el precio de {E(m["texto"])} en las tiendas españolas que seguimos. Actualizado el {fecha}; revisamos los precios cada 15 minutos.</p>
+{resumen}{tabla}
+<p><a class="btn-oro" href="https://t.me/BotinGamerBot?start=alertas">🔔 Avísame si baja de precio</a></p>
+<p class="nota">Los enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. Manda el precio de la tienda.</p>
+<h2>Otras consolas</h2><p>{enlaces}</p></div>"""
+    titulo = f"Precio de {m['nombre']} hoy: dónde comprarla más barata"
+    desc = f"Precio de {m['nombre']} hoy en tiendas españolas, de más barata a más cara. Actualizado cada 15 minutos."
+    if ofertas:
+        desc = f"{m['nombre']} desde {euros(ofertas[0]['precio'])} hoy en {ofertas[0]['tienda']}. Comparamos tiendas españolas cada 15 minutos."
+    return pagina(titulo, cuerpo, desc, f"/precio/{slug}/")
+
+
+def pagina_precios(modelos: dict) -> str:
+    filas = "".join(
+        f'<a class="acceso" href="/precio/{s}/"><b>{E(m["nombre"])}</b>'
+        f'<span>{"desde " + euros(m["ofertas"][0]["precio"]) if m["ofertas"] else "sin stock ahora"}</span></a>'
+        for s, m in modelos.items())
+    cuerpo = f"""<div class="ancho"><nav class="migas"><a href="/">Inicio</a> › Precios hoy</nav>
+<h1>Precio de las consolas hoy</h1>
+<p class="sub">El precio más bajo de cada consola en las tiendas españolas que seguimos, revisado cada 15 minutos.</p>
+<div class="accesos accesos-lista">{filas}</div></div>"""
+    return pagina("Precio de las consolas hoy: PS5, Switch 2, Xbox y Steam Deck", cuerpo,
+                  "Precio de PS5, Nintendo Switch 2, Xbox Series y Steam Deck hoy en tiendas españolas.", "/precios/")
+
+
 def escribir(ruta: str, contenido: str):
     destino = config.SITIO / ruta.strip("/") / "index.html" if ruta.strip("/") else config.SITIO / "index.html"
     destino.parent.mkdir(parents=True, exist_ok=True)
@@ -347,6 +397,14 @@ def generar():
         escribir(f"/categoria/{s}/", listado(f"Ofertas en {n.lower()}", f"Chollos en {txt}, revisados cada 15 minutos.", lista, f"/categoria/{s}/", cat=s))
         urls.append(f"/categoria/{s}/")
 
+    modelos = cargar(CONSOLAS, {})
+    if modelos:
+        escribir("/precios/", pagina_precios(modelos))
+        urls.append("/precios/")
+        for slug, m in modelos.items():
+            escribir(f"/precio/{slug}/", pagina_precio(slug, m, modelos))
+            urls.append(f"/precio/{slug}/")
+
     todos = {c["clave"]: c for c in publicados}
     todos.update({c["clave"]: c for c in actuales})
     redirecciones = []
@@ -357,6 +415,12 @@ def generar():
         redirecciones.append(f"/ir/{c['clave']} {c['url_afiliado']} 302")
         urls.append(f"/c/{c['slug']}/")
 
+    hechas = {c["clave"] for c in todos.values()}
+    for m in modelos.values():
+        for o in m["ofertas"]:
+            if o["clave"] not in hechas:
+                redirecciones.append(f"/ir/{o['clave']} {o['url_afiliado']} 302")
+                hechas.add(o["clave"])
     (config.SITIO / "_redirects").write_text("\n".join(redirecciones) + "\n", encoding="utf-8")
 
     # chollos vigentes en JSON para el bot de alertas (Cloudflare Worker en bot/)
