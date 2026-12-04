@@ -205,7 +205,7 @@ def menu() -> str:
 <a class="logo" href="/" aria-label="Botín Gamer, inicio"><img class="logo-img" src="/img/logo.svg" alt="" width="38" height="38">Botín<b>Gamer</b></a>
 <form class="buscador" action="/" method="get" role="search"><input type="search" name="q" placeholder="Busca un juego, consola o accesorio…" aria-label="Buscar"></form>
 <nav class="cab-acciones"><a class="btn-alerta" href="/alertas/">🔔 Alertas</a><a class="btn-tg" href="https://t.me/{CANAL}">Telegram</a></nav>
-</div><nav class="ancho plataformas" aria-label="Plataformas"><a href="/">Todo</a>{plats}<span class="sep"></span><a href="/categoria/consolas/">Consolas</a><a href="/categoria/accesorios/">Accesorios</a><a href="/mejores-chollos-semana/">🏆 Top semana</a><a href="/juegos-gratis/">🎁 Gratis</a><a href="/precios/">💶 Precios hoy</a></nav></header>"""
+</div><nav class="ancho plataformas" aria-label="Plataformas"><a href="/">Todo</a>{plats}<span class="sep"></span><a href="/categoria/consolas/">Consolas</a><a href="/categoria/accesorios/">Accesorios</a><a href="/mejores-chollos-semana/">🏆 Top semana</a><a href="/juegos-gratis/">🎁 Gratis</a><a href="/stock-ps5/">📦 Stock PS5</a><a href="/precios/">💶 Precios hoy</a></nav></header>"""
 
 
 def pie() -> str:
@@ -217,7 +217,7 @@ def pie() -> str:
 <p><a class="btn-tg" href="https://t.me/{CANAL}">Únete al canal de Telegram</a></p></div>
 <div><h3>Plataformas</h3><ul>{plats}</ul></div>
 <div><h3>Categorías</h3><ul>{cats}</ul></div>
-<div><h3>Botín Gamer</h3><ul><li><a href="/alertas/">Alertas de precio</a></li><li><a href="/precios/">Precio de consolas hoy</a></li><li><a href="/juegos-gratis/">Juegos gratis hoy</a></li><li><a href="/mejores-chollos-semana/">Mejores chollos de la semana</a></li><li><a href="https://t.me/{CANAL}">Canal de Telegram</a></li>
+<div><h3>Botín Gamer</h3><ul><li><a href="/alertas/">Alertas de precio</a></li><li><a href="/precios/">Precio de consolas hoy</a></li><li><a href="/stock-ps5/">¿Hay stock de PS5?</a></li><li><a href="/juegos-gratis/">Juegos gratis hoy</a></li><li><a href="/mejores-chollos-semana/">Mejores chollos de la semana</a></li><li><a href="https://t.me/{CANAL}">Canal de Telegram</a></li>
 <li><a href="https://t.me/BotinGamerRetro">Canal retro</a></li><li><a href="/afiliacion/">Cómo nos financiamos</a></li></ul></div>
 </div><div class="ancho pie-legal">Los enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. Los precios pueden cambiar en cualquier momento; manda el de la tienda.<br><a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · <a href="/cookies/">Cookies</a></div></footer>"""
 
@@ -885,6 +885,7 @@ def pagina_precio(slug: str, m: dict, otros: dict) -> str:
 <h1>Precio de {E(m["nombre"])} hoy</h1>
 <p class="sub">Comparamos el precio de {E(m["texto"])} en las tiendas españolas que seguimos. Actualizado el {fecha}; revisamos los precios cada 15 minutos.</p>
 {resumen}{tabla}
+{'<p class="precio-hoy">📦 ¿Está agotada? Mira <a href="/stock-ps5/">dónde hay stock de PS5 ahora mismo</a> y pide el aviso por Telegram.</p>' if slug.startswith("ps5") else ""}
 <p><a class="btn-oro" href="https://t.me/BotinGamerBot?start=alertas">🔔 Avísame si baja de precio</a></p>
 <p class="nota">Los enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. Manda el precio de la tienda.</p>
 <h2>Otras consolas</h2><p>{enlaces}</p></div>"""
@@ -1095,6 +1096,90 @@ def pagina_gratis(juegos: list[dict]) -> str:
                   imagen=ahora_[0]["imagen"] if ahora_ else "")
 
 
+def pagina_stock() -> str:
+    """/stock-ps5/: si hay PS5 (Digital, con lector y Pro) en cada tienda ahora mismo y cuántos días ha habido."""
+    from motor import stock
+    from motor.fuentes.stock_web import MODELOS, PVP
+    r = stock.resumen_web()
+    rev = r["revision"].get("cuando")
+    cuando = fecha_hora(rev) if rev else hoy_largo()
+    descr = {"PS5 Digital": "Slim · 825 GB · sin lector de discos", "PS5 con lector": "Slim · 1 TB · con lector de discos",
+             "PS5 Pro": "2 TB · sin lector (se puede añadir)"}
+    con_stock = []
+    tarjetas = []
+    for m in MODELOS:
+        filas = r["filas"].get(m, [])
+        hay = [e for e in filas if e["disponible"] and stock.a_precio_de_tienda(e)]
+        if hay:
+            con_stock.append(m)
+            cab = (f'<p class="st-estado st-si">✅ Hay stock en <b>{E(", ".join(sorted({e["tienda"] for e in hay})))}</b>'
+                   f' desde {euros(hay[0]["precio"])}</p>')
+        else:
+            cab = '<p class="st-estado st-no">❌ Agotada en todas las tiendas que vigilamos</p>'
+        lineas = []
+        for e in filas:
+            ok = e["disponible"] and stock.a_precio_de_tienda(e)
+            estado = ('<span class="st-si">En stock</span>' if ok else
+                      '<span class="st-no">Revendedor</span>' if e["disponible"] else '<span class="st-no">Agotada</span>')
+            boton = (f'<a class="t-ir" href="{E(e["url"])}" rel="sponsored nofollow noopener" target="_blank">Comprar</a>' if ok
+                     else f'<a class="st-ver" href="{E(e["url"])}" rel="sponsored nofollow noopener" target="_blank">Ver ficha</a>')
+            lineas.append(f'<tr{" class=mejor" if ok else ""}><td>{E(e["tienda"])}</td><td>{estado}</td>'
+                          f'<td class="num">{euros(e["precio"])}</td><td>{boton}</td></tr>')
+        tabla = (f'<table class="comparador"><thead><tr><th>Tienda</th><th>Stock</th><th>Precio</th><th></th></tr></thead>'
+                 f'<tbody>{"".join(lineas)}</tbody></table>' if lineas else
+                 '<p class="nota">Aún no tenemos datos de este modelo: los vamos recogiendo en cada pasada.</p>')
+        tarjetas.append(f'<section class="st-modelo"><h2>{E(m)}</h2><p class="sub">{descr[m]} · precio oficial {euros(PVP[m])}</p>'
+                        f'{cab}{tabla}<p><a class="btn-oro" href="https://t.me/BotinGamerBot?start=stock">🔔 Avísame cuando vuelva</a></p></section>')
+    if con_stock:
+        resumen = f'Hoy, {cuando}: <b>hay stock de {E(" y ".join(con_stock))}</b> a precio de tienda. Corre, que vuela.'
+    else:
+        resumen = f'Hoy, {cuando}: <b>la PS5 no tiene stock</b> a precio de tienda en ninguna de las tiendas que vigilamos.'
+    dias, dt, ultima = r["dias"], r["dias_tienda"], r["ultima"]
+    if dt:
+        filas_h = "".join(f'<tr><td>{E(t)}</td><td class="num">{n} de {dias}</td><td>{fecha_corta(ultima[t])}</td></tr>'
+                          for t, n in sorted(dt.items(), key=lambda x: -x[1]))
+        historial = (f'<h2>¿Dónde vuelve más la PS5?</h2><p>Días con alguna PS5 en stock a precio de tienda en los últimos {dias} días que llevamos vigilando:</p>'
+                     f'<table class="comparador"><thead><tr><th>Tienda</th><th>Días con stock</th><th>Última vez</th></tr></thead><tbody>{filas_h}</tbody></table>')
+    else:
+        historial = (f'<h2>¿Dónde vuelve más la PS5?</h2><p>Llevamos {dias or 1} día{"s" if dias != 1 else ""} vigilando y aún no ha vuelto a ninguna tienda. '
+                     'Aquí verás cuántos días ha tenido stock cada una.</p>')
+    tiendas = ", ".join(r["revision"].get("tiendas") or [])
+    preguntas = [
+        ("¿Dónde hay stock de PS5 hoy?",
+         "Arriba tienes cada modelo (Digital, con lector y Pro) con el estado de cada tienda, revisado cada 15 minutos. Si pone «En stock», puedes comprarla ya."),
+        ("¿Cómo me entero cuando vuelva el stock de PS5?",
+         "Escribe /stock a @BotinGamerBot en Telegram y te mandamos un mensaje privado en cuanto vuelva a alguna tienda. También lo publicamos al momento en el canal @BotinGamer."),
+        ("¿Por qué no hay stock de PS5?",
+         "Sony está mandando menos consolas a las tiendas porque la memoria escasea, y la salida de GTA 6 ha disparado la demanda. Cuando una tienda repone, las unidades suelen durar minutos."),
+        ("¿Qué es «precio de tienda»?",
+         "Solo contamos la consola nueva que vende la propia tienda a un precio normal. Si alguien la revende muy por encima del precio oficial, no lo damos como stock."),
+        ("¿Cuál es el precio oficial de la PS5?",
+         f"PS5 Digital, {euros(PVP['PS5 Digital'])}; PS5 con lector, {euros(PVP['PS5 con lector'])}; PS5 Pro, {euros(PVP['PS5 Pro'])}. Algunas tiendas la venden en pack con juegos o con seguro, por eso puede salir algo más cara."),
+    ]
+    cuerpo = f"""<div class="ancho estrecho"><nav class="migas"><a href="/">Inicio</a> › <a href="/precios/">Precios hoy</a> › Stock de PS5</nav>
+<h1>¿Hay stock de PS5? Dónde comprarla hoy</h1>
+<p class="precio-hoy">{resumen}</p>
+<p class="sub">Vigilamos cada 15 minutos, de día y de noche, si la PS5 Digital, la PS5 con lector y la PS5 Pro están disponibles en cada tienda. Última revisión: {cuando}.</p>
+<section class="banda"><div><h2>🚨 Aviso de stock de PS5</h2><p>Te escribimos por Telegram en cuanto vuelva a cualquier tienda. Gratis y sin registro.</p></div><a class="btn-oro" href="https://t.me/BotinGamerBot?start=stock">Avisarme por Telegram</a></section>
+{"".join(tarjetas)}
+{historial}
+<section class="texto"><h2>Cómo lo vigilamos</h2>
+<p>Leemos cada 15 minutos la ficha de la PS5 en las tiendas que nos dejan hacerlo y los catálogos de las que trabajan con nosotros{(" (en la última pasada: " + E(tiendas) + ")") if tiendas else ""}. Solo cuenta la consola nueva vendida por la propia tienda a precio normal: los revendedores se quedan fuera. Si una tienda no deja ver su stock, no aparece.</p>
+<p>¿Buscas otra consola? Mira el <a href="/precios/">precio de las consolas hoy</a> o los <a href="/categoria/consolas/">chollos de consolas</a>.</p></section>
+{faq_html(preguntas)}
+<p class="nota">Algunos enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. El precio y el stock pueden cambiar en cualquier momento: manda lo que diga la tienda.</p></div>
+{migas_ld([("Inicio", "/"), ("Precios hoy", "/precios/"), ("Stock de PS5", "/stock-ps5/")])}"""
+    desc = (f"Stock de PS5 hoy: hay en {', '.join(con_stock)}. " if con_stock else "Stock de PS5 hoy: agotada en todas las tiendas que vigilamos. ") + \
+        "Digital, con lector y Pro, revisado cada 15 minutos. Aviso gratis por Telegram cuando vuelva."
+    return pagina(f"¿Hay stock de PS5 hoy? Dónde comprarla | {config.MARCA}", cuerpo, desc, "/stock-ps5/")
+
+
+def fecha_corta(dia: str) -> str:
+    """'2026-12-04' -> '4 dic'."""
+    a, m, d = (int(x) for x in dia.split("-"))
+    return f"{d} {MESES[m - 1]}"
+
+
 def escribir(ruta: str, contenido: str):
     destino = config.SITIO / ruta.strip("/") / "index.html" if ruta.strip("/") else config.SITIO / "index.html"
     destino.parent.mkdir(parents=True, exist_ok=True)
@@ -1136,11 +1221,15 @@ def generar():
         juegos_gratis = []
     escribir("/juegos-gratis/", pagina_gratis(juegos_gratis))
     escribir("/mejores-chollos-semana/", pagina_semana(actuales))
+    try:
+        escribir("/stock-ps5/", pagina_stock())
+    except Exception as e:
+        print(f"[web] /stock-ps5/ falló: {type(e).__name__}: {e}")
     escribir("/afiliacion/", pagina_afiliacion())
     escribir("/aviso-legal/", pagina_aviso_legal())
     escribir("/privacidad/", pagina_privacidad())
     escribir("/cookies/", pagina_cookies())
-    urls = ["/", "/alertas/", "/juegos-gratis/", "/mejores-chollos-semana/", "/afiliacion/", "/aviso-legal/", "/privacidad/", "/cookies/"]
+    urls = ["/", "/alertas/", "/juegos-gratis/", "/stock-ps5/", "/mejores-chollos-semana/", "/afiliacion/", "/aviso-legal/", "/privacidad/", "/cookies/"]
 
     modelos = cargar(CONSOLAS, {})
     if modelos:

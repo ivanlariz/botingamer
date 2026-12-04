@@ -223,3 +223,13 @@ code{background:var(--azul-claro);padding:1px 6px;border-radius:4px;font-size:.9
 .t-desc{font-size:.85rem;color:var(--gris);margin:-4px 0 10px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .t-ir-sec{background:var(--blanco);color:var(--azul);border:1px solid var(--azul)}
 .top-semana li{margin:6px 0}.top-semana a{color:var(--azul-osc)}
+
+/* Stock PS5 */
+.st-modelo{margin-top:28px}
+.st-modelo h2{margin-bottom:2px}
+.st-estado{display:inline-block;font-size:.8rem;font-weight:700;padding:3px 10px;border-radius:999px}
+.st-si{color:var(--verde);font-weight:700}
+.st-estado.st-si{background:#e3f3ea;color:var(--verde)}
+.st-no{color:var(--gris)}
+.st-estado.st-no{background:var(--azul-claro);color:var(--gris)}
+.st-ver{white-space:nowrap;font-weight:600;font-size:.9rem}

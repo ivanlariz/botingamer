@@ -169,6 +169,7 @@ def texto_stock(avisos: list[dict]) -> str:
         lineas.append(f"👉 <a href=\"{html.escape(a['url_afiliado'])}\">Comprar ahora</a>")
         lineas.append("")
     lineas += ["⚡ Estas unidades vuelan: si la quieres, entra ya.",
+               f"📦 Stock en todas las tiendas: {config.DOMINIO}/stock-ps5/",
                f"🔔 Aviso por privado la próxima vez: t.me/{BOT}?start=stock", "", "#stockPS5 #publi"]
     return "\n".join(lineas)
 

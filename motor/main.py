@@ -122,8 +122,8 @@ def preparar(productos=None):
     if leidos:
         consolas.guardar(leidos)
         try:
-            tiendas_web = stock_web.leer()  # GAME, PcComponentes, Amazon, El Corte Inglés, Fnac...
-            stock.revisar(leidos + tiendas_web, stock_web.leidas)
+            fichas = stock_web.leer()  # GAME, PlayStation Direct, TodoConsolas, PcComponentes
+            stock.revisar(leidos, fichas, stock_web.leidas)
             detector.guardar(config.DATOS / "stock_tiendas.json",
                              {"cuando": detector.ahora().isoformat(), **stock_web.resumen})
         except Exception as e:  # el aviso de stock no puede parar la pasada

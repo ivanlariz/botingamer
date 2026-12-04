@@ -1,84 +1,164 @@
-"""Aviso de stock: cuando una PS5 vuelve a estar disponible en una tienda.
+"""Stock de PS5 (Digital, con lector y Pro) en cada tienda: aviso, página y historial.
 
-Cada pasada (15 min) los feeds traen solo lo que está en stock. Si una consola
-vigilada falta durante un rato y reaparece (o aparece un pack nuevo), es un aviso:
-sale en el canal al momento y el Worker lo manda por privado a quien hizo /stock
-(lo lee de botingamer.es/datos/stock.json).
+Fuentes de cada pasada (15 min):
+- feeds (MediaMarkt, Xtralife, ToysRus...): solo traen lo que está en stock; si una consola
+  que estaba deja de venir, se da por agotada.
+- fichas de tiendas sin feed (motor/fuentes/stock_web.py): dicen si está agotada o no.
+
+Cuando una consola vuelve a estar disponible a precio de tienda (no más de un 25 % sobre el
+PVP de Sony: fuera revendedores), es un aviso: sale en el canal y el Worker lo manda por
+privado a quien hizo /stock (botingamer.es/datos/stock.json). La web pinta /stock-ps5/ con
+el estado de cada tienda y los días con stock de los últimos 30 (datos/stock_historial.json).
 """
+import hashlib
 import re
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
-from motor import config, consolas, detector
+from motor import config, detector
+from motor.fuentes.stock_web import MODELOS, PVP, modelo_de
 
-ESTADO = config.DATOS / "stock.json"            # clave -> {tienda, titulo, modelo, fuera, aviso}
-AVISOS = config.DATOS / "stock_avisos.json"     # historial de avisos (la web publica los recientes)
+ESTADO = config.DATOS / "stock.json"                 # tienda|id -> última foto de esa consola en esa tienda
+AVISOS = config.DATOS / "stock_avisos.json"          # avisos enviados (la web publica los de 48 h)
 PENDIENTES = config.DATOS / "stock_pendientes.json"  # avisos aún sin publicar en el canal
+HISTORIAL = config.DATOS / "stock_historial.json"    # día -> modelo -> tiendas que la tuvieron en stock
+REVISION = config.DATOS / "stock_revision.json"      # cuándo fue la última pasada y qué tiendas se leyeron
 
-VIGILAR = ("ps5", "ps5-pro")           # modelos de motor/consolas.py
-AUSENTE_MIN = timedelta(hours=2)       # cuánto tiene que faltar para que la vuelta cuente (evita fallos del feed)
-REPOSO = timedelta(hours=12)           # como mucho un aviso por producto cada 12 h
+AUSENTE_MIN = timedelta(hours=1)   # feeds: lo que falta menos de esto es un hipo del feed, no una reposición
+REPOSO = timedelta(hours=6)        # como mucho un aviso por consola y tienda cada 6 h
+NO_CONSOLA = re.compile(r"disco|drive|ssd|unidad de|portal|vr ?2|soporte|funda|base de carga|cargador|"
+                        r"auricular|monitor|televisor|\btv\b|cable|cover|skin|licencia oficial|"
+                        r"reacondicionad|segunda mano|usad", re.I)
 
 
 def _iso(t: str | None) -> datetime | None:
     return datetime.fromisoformat(t) if t else None
 
 
-def revisar(productos, otras_leidas=()) -> list[dict]:
+def _clave(tienda: str, id_: str) -> str:
+    return hashlib.sha1(f"stock:{tienda}:{id_}".encode()).hexdigest()[:8]
+
+
+def de_feeds(productos) -> list[dict]:
+    """Las PS5 que vienen en los feeds (todas están en stock: el feed solo trae eso)."""
+    salida = []
+    for p in productos:
+        modelo = modelo_de(p.titulo)
+        if (not modelo or p.manual or p.precio < 300 or NO_CONSOLA.search(p.titulo)
+                or "consola" not in f"{p.titulo} {p.categoria}".lower()):
+            continue
+        salida.append({"tienda": p.tienda, "modelo": modelo, "id": p.id_tienda, "titulo": p.titulo,
+                       "precio": p.precio, "url": p.url_afiliado, "imagen": p.imagen, "disponible": True,
+                       "feed": True})
+    return salida
+
+
+def a_precio_de_tienda(e: dict) -> bool:
+    return e["precio"] <= PVP[e["modelo"]] * 1.25
+
+
+def revisar(productos, fichas: list[dict], fichas_leidas=()) -> list[dict]:
     ahora = detector.ahora()
-    estado = detector.cargar(ESTADO, {})
+    # las entradas del formato antiguo (clave sin «tienda|id») se descartan: esa pasada solo toma nota
+    estado = {k: v for k, v in detector.cargar(ESTADO, {}).items() if "|" in k and "disponible" in v}
     primera = not estado  # la primera pasada solo toma nota de lo que hay
-    tiendas_leidas = {p.tienda for p in productos} | set(otras_leidas)
+    entradas = de_feeds(productos) + fichas
+    tiendas_leidas = {p.tienda for p in productos} | set(fichas_leidas)
 
-    vistos = {}
-    for slug, nombre, patron, minimo, _ in consolas.MODELOS:
-        if slug not in VIGILAR:
+    avisos, vistos = [], set()
+    for e in entradas:
+        k = f"{e['tienda']}|{e['id']}"
+        vistos.add(k)
+        previo = estado.get(k) or {}
+        fuera = _iso(previo.get("fuera"))
+        ultimo = _iso(previo.get("aviso"))
+        if e["disponible"]:
+            if not previo:
+                volvio = not primera  # consola nueva que aparece ya en stock
+            elif e.get("feed"):
+                volvio = fuera is not None and ahora - fuera >= AUSENTE_MIN
+            else:
+                volvio = fuera is not None  # la ficha decía «agotada» y ahora no
+            if volvio and a_precio_de_tienda(e) and (ultimo is None or ahora - ultimo >= REPOSO):
+                avisos.append({**e, "clave": _clave(e["tienda"], e["id"]), "url_afiliado": e["url"],
+                               "cuando": ahora.isoformat()})
+                ultimo = ahora
+            fuera = None
+        elif fuera is None:
+            fuera = ahora
+        estado[k] = {"tienda": e["tienda"], "modelo": e["modelo"], "titulo": e["titulo"], "precio": e["precio"],
+                     "url": e["url"], "imagen": e.get("imagen", ""), "disponible": e["disponible"],
+                     "feed": bool(e.get("feed")), "visto": ahora.isoformat(),
+                     "fuera": fuera.isoformat() if fuera else None, "aviso": ultimo.isoformat() if ultimo else None}
+
+    # lo que no ha venido de una tienda que sí se ha leído: agotado desde ahora
+    limite = ahora - timedelta(days=45)
+    for k in list(estado):
+        e = estado[k]
+        if k in vistos or e["tienda"] not in tiendas_leidas:
             continue
-        rx = re.compile(patron, re.I)
-        for p in productos:
-            if consolas.es_consola(p, rx, minimo):
-                vistos.setdefault(p.clave, (nombre, p))
-
-    avisos = []
-    for clave, (nombre, p) in vistos.items():
-        e = estado.get(clave)
-        if e is None:
-            volvio = not primera
-        else:
-            fuera = _iso(e.get("fuera"))
-            volvio = fuera is not None and ahora - fuera >= AUSENTE_MIN
-        ultimo = _iso((e or {}).get("aviso"))
-        if volvio and (ultimo is None or ahora - ultimo >= REPOSO):
-            d = p.a_dict()
-            d["modelo"] = nombre
-            d["cuando"] = ahora.isoformat()
-            avisos.append(d)
-            ultimo = ahora
-        estado[clave] = {"tienda": p.tienda, "titulo": p.titulo, "modelo": nombre, "fuera": None,
-                         "aviso": ultimo.isoformat() if ultimo else None}
-
-    # lo que no ha venido (de tiendas que sí se han leído) se queda sin stock desde ahora
-    limite = ahora - timedelta(days=30)
-    for clave in list(estado):
-        e = estado[clave]
-        if clave in vistos or e["tienda"] not in tiendas_leidas:
-            continue
-        if not e.get("fuera"):
-            e["fuera"] = ahora.isoformat()
-        elif _iso(e["fuera"]) < limite:
-            del estado[clave]
+        if e["disponible"]:
+            e["disponible"], e["fuera"] = False, ahora.isoformat()
+        elif _iso(e["fuera"]) and _iso(e["fuera"]) < limite:
+            del estado[k]
 
     detector.guardar(ESTADO, estado)
+    _historial(estado, ahora)
+    detector.guardar(REVISION, {"cuando": ahora.isoformat(), "tiendas": sorted(tiendas_leidas)})
     if avisos:
         detector.guardar(PENDIENTES, detector.cargar(PENDIENTES, []) + avisos)
-        detector.guardar(AVISOS, (detector.cargar(AVISOS, []) + avisos)[-100:])
-        print(f"[stock] ¡vuelve el stock! {[(a['tienda'], a['titulo']) for a in avisos]}")
+        detector.guardar(AVISOS, (detector.cargar(AVISOS, []) + avisos)[-200:])
+        print(f"[stock] ¡vuelve el stock! {[(a['tienda'], a['modelo'], a['precio']) for a in avisos]}")
     else:
-        print(f"[stock] {len(vistos)} consolas vigiladas en stock, sin novedades")
+        con = sorted({(e['tienda'], e['modelo']) for e in estado.values() if e['disponible']})
+        print(f"[stock] sin novedades; en stock ahora: {con or 'nada'}")
     return avisos
+
+
+def _historial(estado: dict, ahora: datetime):
+    hoy = ahora.astimezone(ZoneInfo(config.ZONA)).date().isoformat()
+    h = detector.cargar(HISTORIAL, {})
+    dia = h.setdefault(hoy, {})
+    for e in estado.values():
+        if e["disponible"] and a_precio_de_tienda(e):
+            tiendas = set(dia.get(e["modelo"], []))
+            tiendas.add(e["tienda"])
+            dia[e["modelo"]] = sorted(tiendas)
+    for d in sorted(h)[:-60]:
+        del h[d]
+    detector.guardar(HISTORIAL, h)
 
 
 def recientes(horas: int = 48) -> list[dict]:
     """Para la web (datos/stock.json): lo que el Worker manda por privado."""
     limite = datetime.now(timezone.utc) - timedelta(hours=horas)
-    campos = ("clave", "modelo", "tienda", "titulo", "precio", "url_afiliado", "slug", "cuando")
+    campos = ("clave", "modelo", "tienda", "titulo", "precio", "url_afiliado", "cuando")
     return [{k: a.get(k) for k in campos} for a in detector.cargar(AVISOS, []) if _iso(a["cuando"]) > limite]
+
+
+def resumen_web() -> dict:
+    """Lo que necesita la página /stock-ps5/: por modelo, la mejor oferta de cada tienda; y el historial."""
+    estado = detector.cargar(ESTADO, {})
+    por_modelo = {m: {} for m in MODELOS}
+    for e in estado.values():
+        if e.get("modelo") not in por_modelo or "disponible" not in e or e["precio"] > PVP[e["modelo"]] * 1.6:
+            continue
+        actual = por_modelo[e["modelo"]].get(e["tienda"])
+        mejor = (not e["disponible"], e["precio"])
+        if actual is None or mejor < (not actual["disponible"], actual["precio"]):
+            por_modelo[e["modelo"]][e["tienda"]] = e
+    filas = {m: sorted(t.values(), key=lambda e: (not (e["disponible"] and a_precio_de_tienda(e)), e["precio"]))
+             for m, t in por_modelo.items()}
+    h = detector.cargar(HISTORIAL, {})
+    dias = sorted(h)[-30:]
+    # días (no modelos) con alguna PS5 en stock en cada tienda
+    dias_tienda = {}
+    for d in dias:
+        for t in {t for tiendas in h[d].values() for t in tiendas}:
+            dias_tienda[t] = dias_tienda.get(t, 0) + 1
+    ultima = {}
+    for d in dias:
+        for t in {t for tiendas in h[d].values() for t in tiendas}:
+            ultima[t] = d
+    return {"filas": filas, "dias": len(dias), "dias_tienda": dias_tienda, "ultima": ultima,
+            "revision": detector.cargar(REVISION, {})}
