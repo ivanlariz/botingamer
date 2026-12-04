@@ -5,6 +5,7 @@
   (GitHub Actions despliega sitio/ en Cloudflare Pages)
   python -m motor.main publicar   enviar a Telegram los elegidos
   python -m motor.main web        solo regenerar la web
+  python -m motor.main prueba     enviar un post de ejemplo (comprobar el bot)
 """
 import sys
 from datetime import datetime, timedelta, timezone
@@ -68,6 +69,17 @@ def publicar():
     print(f"[publicar] {hechos}/{len(pendientes)} enviados")
 
 
+def prueba():
+    """Envía un post de ejemplo al canal de destino para comprobar el bot."""
+    c = {"titulo": "🧪 PRUEBA · Mando DualSense (post de ejemplo)", "precio": 49.99,
+         "precio_ref": 69.99, "descuento": 29, "minimo_historico": True,
+         "tienda": "Tienda de prueba", "slug": "prueba", "imagen": ""}
+    ok = telegram.publicar(c)
+    print(f"[prueba] enviado: {ok}")
+    if not ok:
+        sys.exit(1)
+
+
 if __name__ == "__main__":
     orden = sys.argv[1] if len(sys.argv) > 1 else "preparar"
-    {"preparar": preparar, "publicar": publicar, "web": web.generar}[orden]()
+    {"preparar": preparar, "publicar": publicar, "web": web.generar, "prueba": prueba}[orden]()

@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
+    inputs:
+      prueba:
+        description: "Solo enviar un post de prueba al canal de destino"
+        type: boolean
+        default: false
 
 concurrency:
   group: motor
@@ -32,11 +37,17 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: Post de prueba
+        if: inputs.prueba
+        run: python -m motor.main prueba
+
       - name: Detectar chollos y generar la web
+        if: ${{ !inputs.prueba }}
         run: python -m motor.main preparar
 
       # Cloudflare Pages está conectado al repo: cada push a main publica sitio/
       - name: Subir datos y web
+        if: ${{ !inputs.prueba }}
         run: |
           git config user.name "botingamer-bot"
           git config user.email "actions@users.noreply.github.com"
@@ -44,13 +55,16 @@ jobs:
           git diff --cached --quiet || { git commit -q -m "pasada $(date -u +%Y-%m-%dT%H:%MZ)"; git push; }
 
       - name: Esperar a que Cloudflare publique las fichas nuevas
+        if: ${{ !inputs.prueba }}
         run: |
           if [ "$(cat datos/pendientes.json)" != "[]" ]; then sleep 90; fi
 
       - name: Publicar en Telegram
+        if: ${{ !inputs.prueba }}
         run: python -m motor.main publicar
 
       - name: Guardar estado
+        if: ${{ !inputs.prueba }}
         run: |
           git add datos
           git diff --cached --quiet || { git commit -q -m "publicados $(date -u +%Y-%m-%dT%H:%MZ)"; git push; }
