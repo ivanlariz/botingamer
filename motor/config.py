@@ -15,12 +15,14 @@ DOMINIO = "https://botingamer.es"
 BOT_URL = "https://botingamer-bot.dosmediabilbao.workers.dev"  # Worker del bot (alertas y /amazon)
 MARCA = "Botín Gamer"
 
-# Titular de la web para el aviso legal y la privacidad (LSSI art. 10). Rellenar los PENDIENTE.
+# Titular de la web para el aviso legal y la privacidad (LSSI art. 10).
+# Datos tal como los publica Dosmedia en https://www.dosmedia.com/aviso-legal/
 TITULAR = {
-    "nombre": "Dosmedia",            # razón social completa (p. ej. «Dosmedia S.L.»)
-    "nif": "PENDIENTE",
-    "domicilio": "PENDIENTE",
-    "email": "PENDIENTE",            # email de contacto público
+    "nombre": "D.M. Green 3415, S.L. (nombre comercial: Dosmedia)",
+    "nif": "B48582969",
+    "domicilio": "C/ Juan Garaigorta, 2, 1.º C, 48480 Arrigorriaga (Bizkaia)",
+    "email": "ivan@dosmedia.com",
+    "registro": "Registro Mercantil de Bizkaia, tomo BI-781, folio 176, hoja BI-10725-B",
 }
 LEGAL_FECHA = "4 de diciembre de 2026"
 

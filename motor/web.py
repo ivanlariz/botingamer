@@ -359,6 +359,7 @@ def _titular() -> str:
     t = config.TITULAR
     return (f"<ul><li><b>Titular:</b> {E(t['nombre'])}</li><li><b>NIF:</b> {E(t['nif'])}</li>"
             f"<li><b>Domicilio:</b> {E(t['domicilio'])}</li><li><b>Email:</b> {E(t['email'])}</li>"
+            f"<li><b>Inscripción:</b> {E(t['registro'])}</li>"
             f"<li><b>Sitio web:</b> {config.DOMINIO.replace('https://', '')}</li></ul>")
 
 
