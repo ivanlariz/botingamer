@@ -1,1 +1,58 @@
-[]
+[
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1549547",
+  "titulo": "Figura Funko Pop! - Álbumes Deluxe: TLC Ooooohhh... On The Tip, Vinilo",
+  "precio": 10.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1549547)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_figura-funko-pop-albumes-deluxe-tlc-ooooohhh-on-the-tlc-tip-vinilo-1549547.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_103175669/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0889698657761",
+  "clave": "50fe9bc9",
+  "slug": "figura-funko-pop-albumes-deluxe-tlc-ooooohhh-on-the-tip-vini-50fe9bc9",
+  "precio_ref": 105.95,
+  "descuento": 90,
+  "tienda_ref": "Xtralife",
+  "minimo_historico": true,
+  "visto": "2026-12-04T17:50:25.413331+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    10.9
+   ]
+  ],
+  "ahorro": 95.05,
+  "puntos": 410.8
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "94489",
+  "titulo": "Dead Island 2 Edición Ultimate",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-94489)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdead-island-2-edicion-ultimate%2F94489)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/4MC6-DJ8D579116-fullhd_w1920_h1080_q75-dead-island-2-edicion-ultimate-ps5-portada-1726134287.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "4020628574116",
+  "clave": "ec066003",
+  "slug": "dead-island-2-edicion-ultimate-ec066003",
+  "precio_ref": 72.99,
+  "descuento": 73,
+  "tienda_ref": "MediaMarkt",
+  "minimo_historico": true,
+  "visto": "2026-12-04T17:50:25.380869+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ]
+  ],
+  "ahorro": 53.0,
+  "puntos": 291.2
+ }
+]
