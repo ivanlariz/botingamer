@@ -179,6 +179,14 @@ async function comando(env, chat, texto) {
     return programar(env, chat, texto);
   }
 
+  if (orden === "/borrarpost") { // /borrarpost 11 → borra ese mensaje del canal
+    if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
+    const id = parseInt(arg, 10);
+    if (!id) return responder(env, chat, "Uso: `/borrarpost <número del post>`");
+    const r = await tg(env, "deleteMessage", { chat_id: env.CANAL, message_id: id });
+    return responder(env, chat, r.ok ? `🗑️ Post ${id} borrado del canal.` : `No se pudo borrar el post ${id}: ${r.description}`);
+  }
+
   if (orden === "/descripcion") { // solo actualiza la descripción del canal
     if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
     const desc = await tg(env, "setChatDescription", { chat_id: env.CANAL, description: DESCRIPCION_CANAL });
@@ -362,7 +370,7 @@ async function paraWhatsapp(env, chat, arg, cuantos) {
   }
 }
 
-const PROGRAMABLES = ["/descripcion", "/whatsapp", "/resumenwa", "/ig", "/ali", "/amazon", "/playasia", "/cupones", "/bienvenida"];
+const PROGRAMABLES = ["/borrarpost", "/descripcion", "/whatsapp", "/resumenwa", "/ig", "/ali", "/amazon", "/playasia", "/cupones", "/bienvenida"];
 const USO_PROGRAMAR = "Uso: `/programar [hoy|mañana|DD/MM] HH:MM <comando>`\nEjemplos:\n" +
   "`/programar 21:30 /ig https://www.instant-gaming.com/es/... 9,99 29,99 Elden Ring PC`\n" +
   "`/programar mañana 10:00 /ali https://s.click.aliexpress.com/e/_abc 39,90 59 Anbernic RG35XX`\n" +
