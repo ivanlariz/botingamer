@@ -135,6 +135,8 @@ def leer() -> list[Producto]:
             resumen.setdefault(tienda, "página cambiada")
             continue
         leidas.add(tienda)
+        for i in items:  # Amazon escribe «PlayStation®5»
+            i["titulo"] = re.sub(r"\s*[®™]\s*", " ", H.unescape(i["titulo"])).strip()
         disponibles = [i for i in items if i["disponible"] and i["precio"] and i["precio"] >= 300
                        and ES_PS5.search(i["titulo"]) and not NO_CONSOLA.search(i["titulo"])
                        and (not i.get("vendedor") or tienda.lower()[:5] in i["vendedor"].lower())]
