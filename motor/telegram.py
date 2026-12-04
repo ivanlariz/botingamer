@@ -38,11 +38,12 @@ def texto_post(c: dict) -> str:
 
 
 def teclado(c: dict) -> dict:
-    """Botones bajo el post: votos (los atiende el Worker del bot) y alerta de un toque."""
+    """Botones bajo el post: votos «¡Botín!» / «Saqueado» (los atiende el Worker), alerta de un toque y ficha."""
     return {"inline_keyboard": [
-        [{"text": "⚠️ Ya no está", "callback_data": f"x:{c['clave']}"},
-         {"text": "🔥 Chollazo", "callback_data": f"f:{c['clave']}"}],
-        [{"text": "🔔 Avísame de ofertas así", "url": f"https://t.me/{BOT}?start=a_{c['clave']}"}],
+        [{"text": "🪙 ¡Botín!", "callback_data": f"f:{c['clave']}"},
+         {"text": "💀 Saqueado", "callback_data": f"x:{c['clave']}"}],
+        [{"text": "🔔 Avísame si baja", "url": f"https://t.me/{BOT}?start=a_{c['clave']}"},
+         {"text": "📈 Ver ficha", "url": f"{config.DOMINIO}/c/{c['slug']}/"}],
     ]}
 
 

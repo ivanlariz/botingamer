@@ -301,12 +301,12 @@ async function publicarCupones(env, chat, texto) {
     (fijar.ok ? " y fijados." : `, pero no pude fijarlos: ${fijar.description} (dale al bot el permiso de editar/fijar mensajes en el canal).`));
 }
 
-// ---------- botones de los posts: «🔥 Chollazo» y «⚠️ Ya no está» ----------
+// ---------- botones de los posts: «🪙 ¡Botín!» (buen chollo) y «💀 Saqueado» (ya no está) ----------
 // callback_data "f:<clave>" / "x:<clave>". Un voto por persona y chollo (14 días).
 // El contador se ve en el propio botón; los «ya no está» te llegan por privado (ADMIN_ID).
 
 const VOTO_DIAS = 14;
-const ETIQUETA_VOTO = { f: "🔥 Chollazo", x: "⚠️ Ya no está" };
+const ETIQUETA_VOTO = { f: "🪙 ¡Botín!", x: "💀 Saqueado" };
 
 async function votar(env, q) {
   const [tipo, clave] = (q.data || "").split(":");
@@ -330,11 +330,11 @@ async function votar(env, q) {
   }
   if (tipo === "x" && env.ADMIN_ID && msg) {
     const enlace = msg.chat.username ? `https://t.me/${msg.chat.username}/${msg.message_id}` : `mensaje ${msg.message_id}`;
-    await tg(env, "sendMessage", { chat_id: env.ADMIN_ID, text: `⚠️ ${votos.x} persona(s) dicen que ya no está el chollo ${clave}: ${enlace}`,
+    await tg(env, "sendMessage", { chat_id: env.ADMIN_ID, text: `💀 ${votos.x} persona(s) dicen que el chollo ${clave} está saqueado (agotado o sin precio): ${enlace}`,
       link_preview_options: { is_disabled: true } });
   }
   return tg(env, "answerCallbackQuery", { callback_query_id: q.id,
-    text: tipo === "f" ? "🔥 ¡Voto anotado, gracias!" : "Gracias por avisar, lo revisamos 👀" });
+    text: tipo === "f" ? "🪙 ¡Botín anotado, gracias!" : "💀 Gracias por avisar, lo revisamos" });
 }
 
 async function manualesVigentes(env) {

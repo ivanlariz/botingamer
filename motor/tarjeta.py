@@ -70,6 +70,21 @@ def _pixeles(d: ImageDraw.ImageDraw, x0: int, y0: int, hacia_x: int, hacia_y: in
                          max(x, x + hacia_x * (s - 3)), max(y, y + hacia_y * (s - 3))), fill=c)
 
 
+def nivel(c: dict) -> int:
+    """Nivel de botín de 1 a 5 monedas: descuento y mínimo histórico."""
+    n = 1 + sum(c["descuento"] >= x for x in (20, 35, 50, 65))
+    return min(5, n + (1 if c.get("minimo_historico") else 0))
+
+
+def _moneda(d: ImageDraw.ImageDraw, cx: int, cy: int, r: int, llena: bool):
+    if llena:
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=ORO, outline=(150, 118, 20), width=3)
+        d.ellipse((cx - r + 7, cy - r + 7, cx + r - 7, cy + r - 7), outline=(232, 200, 90), width=3)
+        d.text((cx, cy + 1), "B", font=_f("Anton-Regular.ttf", int(r * 1.1)), fill=(150, 118, 20), anchor="mm")
+    else:
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=AZUL, width=4)
+
+
 def generar(c: dict) -> bytes:
     img = Image.new("RGB", (W, H), AZUL_OSC)
     d = ImageDraw.Draw(img)
@@ -103,6 +118,14 @@ def generar(c: dict) -> bytes:
         ft = _ajusta(d, c["titulo"][:60], "Anton-Regular.ttf", 80, px1 - px0 - 80)
         d.text(((px0 + px1) / 2, (py0 + py1) / 2), c["titulo"][:60], font=ft, fill=AZUL_OSC, anchor="mm")
 
+    ahorro = c["precio_ref"] - c["precio"]
+    if ahorro >= 1:
+        fa_ = _f("Anton-Regular.ttf", 44)
+        t = f"AHORRAS {_euros(ahorro).replace(',00€', '€')}"
+        wt = d.textlength(t, font=fa_)
+        d.rounded_rectangle((px0 + 24, py0 + 22, px0 + 24 + wt + 44, py0 + 90), radius=16, fill=AZUL_OSC)
+        d.text((px0 + 46 + wt / 2, py0 + 56), t, font=fa_, fill=ORO, anchor="mm")
+
     if c.get("minimo_historico"):
         fm = _f("Barlow-Bold.ttf", 30)
         t = "MÍNIMO HISTÓRICO"
@@ -112,12 +135,16 @@ def generar(c: dict) -> bytes:
 
     # ---- pie: tienda a la izquierda, precio a la derecha
     izq_w = 450
-    ft = _ajusta(d, c["tienda"].upper(), "Anton-Regular.ttf", 120, izq_w)
-    d.text((60, 900), c["tienda"].upper(), font=ft, fill=BLANCO, anchor="lm")
+    ft = _ajusta(d, c["tienda"].upper(), "Anton-Regular.ttf", 104, izq_w)
+    d.text((60, 840), c["tienda"].upper(), font=ft, fill=BLANCO, anchor="lm")
     extra = " · ".join(x for x in (c.get("plataforma"), c.get("categoria")) if x)
     if extra:
-        fe = _ajusta(d, extra, "Barlow-SemiBold.ttf", 36, izq_w)
-        d.text((62, 990), extra, font=fe, fill=ORO_CLARO, anchor="lm")
+        fe = _ajusta(d, extra, "Barlow-SemiBold.ttf", 34, izq_w)
+        d.text((62, 918), extra, font=fe, fill=ORO_CLARO, anchor="lm")
+    d.text((62, 975), "NIVEL DE BOTÍN", font=_f("Barlow-Bold.ttf", 26), fill=GRIS, anchor="lm")
+    n = nivel(c)
+    for i in range(5):
+        _moneda(d, 86 + i * 66, 1028, 26, i < n)
 
     pill = (540, 880, W - 40, 1040)
     d.rounded_rectangle(pill, radius=80, fill=ORO)
