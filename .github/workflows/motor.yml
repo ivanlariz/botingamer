@@ -76,8 +76,20 @@ jobs:
         continue-on-error: true
         uses: actions/deploy-pages@v4
 
+      # el artefacto a veces tarda unos segundos en estar visible: se espera antes de reintentar
+      - if: ${{ !inputs.prueba && steps.pages.outcome == 'failure' }}
+        run: sleep 20
+
       - id: pages2
         if: ${{ !inputs.prueba && steps.pages.outcome == 'failure' }}
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - if: ${{ !inputs.prueba && steps.pages2.outcome == 'failure' }}
+        run: sleep 45
+
+      - id: pages3
+        if: ${{ !inputs.prueba && steps.pages2.outcome == 'failure' }}
         continue-on-error: true
         uses: actions/deploy-pages@v4
 
