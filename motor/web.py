@@ -131,7 +131,7 @@ def pagina(titulo, cuerpo, desc="", canonica="/", extra_head="", imagen="") -> s
     og_img = f'<meta property="og:image" content="{E(imagen)}">' if imagen else ""
     return f"""<!DOCTYPE html>
 <html lang="es"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="verification" content="fc161bc869868a50b45303498f113a66">
 <title>{E(titulo)}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{config.DOMINIO}{canonica}">
