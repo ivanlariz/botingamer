@@ -26,7 +26,7 @@ Recorrido de un clic: post de Telegram → ficha `/c/<slug>/` → botón → `/i
 | `TELEGRAM_BOT_TOKEN` | token de @BotinGamerBot (BotFather) |
 | `TELEGRAM_CANAL` | `@BotinGamer` |
 | `TELEGRAM_CANAL_PRUEBAS` | id del canal privado «Botín Gamer PRUEBAS» (`-100…`) |
-| `TRADEDOUBLER_FEED` | URL del feed de productos de TradeDoubler |
+| `TRADEDOUBLER_TOKEN` | token de la Products API (TradeDoubler > Feed de Producto) |
 
 Variable `MODO` (pestaña Variables): `pruebas` (por defecto, canal privado),
 `produccion` (canal público) u `off`.

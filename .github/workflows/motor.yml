@@ -25,7 +25,8 @@ jobs:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CANAL: ${{ secrets.TELEGRAM_CANAL }}
       TELEGRAM_CANAL_PRUEBAS: ${{ secrets.TELEGRAM_CANAL_PRUEBAS }}
-      TRADEDOUBLER_FEED: ${{ secrets.TRADEDOUBLER_FEED }}
+      TRADEDOUBLER_TOKEN: ${{ secrets.TRADEDOUBLER_TOKEN }}
+      TRADEDOUBLER_SITE: ${{ vars.TRADEDOUBLER_SITE }}
       MODO: ${{ vars.MODO || 'pruebas' }}
     steps:
       - uses: actions/checkout@v4

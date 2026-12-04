@@ -1,16 +1,25 @@
-"""Lector del feed de productos de TradeDoubler (Xtralife y otros anunciantes).
+"""Lector de los feeds de producto de TradeDoubler (Products API).
 
-TRADEDOUBLER_FEED es la URL completa del feed (con su token) que da
-TradeDoubler en «Productos > Feeds». Acepta JSON de la Products API o CSV.
-El formato exacto se ajustará cuando tengamos el feed real de Xtralife.
+Solo hace falta el token del panel (Gestión de anuncios > Feed de Producto),
+que va en el secret TRADEDOUBLER_TOKEN. Los feeds que se leen están en
+config.TRADEDOUBLER_FEEDS (id del feed -> nombre de la tienda).
+
+Formato real (Xtralife, dic-2026): products[].offers[0].priceHistory[0].price.value
+es el precio actual; si hay rebaja, fields trae PreviousPrice (precio tachado).
 """
-import csv
 import io
 import json
+import re
+import zipfile
 
 import requests
 
+from motor import config
 from motor.modelo import Producto
+
+API = "https://api.tradedoubler.com/1.0/productsUnlimited.json;compress=zip;fid={fid}?token={token}"
+
+PLATAFORMAS = ["Switch 2", "Switch", "PS5", "PS4", "Xbox Series", "Xbox One", "PC", "Retro"]
 
 
 def _num(valor) -> float | None:
@@ -22,59 +31,68 @@ def _num(valor) -> float | None:
         return None
 
 
-def _desde_json(datos: dict) -> list[Producto]:
-    productos = []
-    for p in datos.get("products", []):
-        for oferta in p.get("offers", []) or [{}]:
-            historial = oferta.get("priceHistory") or []
-            precio = _num(historial[0]["price"]["value"]) if historial else None
-            url = oferta.get("productUrl", "")
-            if precio is None or not url:
-                continue
-            categorias = p.get("categories") or [{}]
-            productos.append(Producto(
-                tienda=oferta.get("programName") or "TradeDoubler",
-                id_tienda=str(oferta.get("sourceProductId") or oferta.get("id") or p.get("name")),
-                titulo=p.get("name", "").strip(),
-                precio=precio,
-                precio_antes=_num((oferta.get("fields") or {}).get("oldPrice")),
-                url_afiliado=url,
-                imagen=(p.get("productImage") or {}).get("url", ""),
-                categoria=categorias[0].get("name", ""),
-                ean=",".join(i.get("value", "") for i in (p.get("identifiers") or {}).get("ean", []) if isinstance(i, dict)),
-            ))
-    return productos
+def _producto(p: dict, tienda: str) -> Producto | None:
+    ofertas = p.get("offers") or []
+    if not ofertas:
+        return None
+    o = ofertas[0]
+    if o.get("availability") not in (None, "in stock"):
+        return None
+    historial = o.get("priceHistory") or []
+    precio = _num(historial[0]["price"]["value"]) if historial else None
+    url = o.get("productUrl", "")
+    if precio is None or not url:
+        return None
+
+    campos = {}
+    valores = []
+    for f in p.get("fields") or []:
+        if "value" in f:
+            campos.setdefault(f["name"], f["value"])
+            valores.append(f["value"])
+    plataforma = next((pl for pl in PLATAFORMAS if pl in valores), "")
+
+    if config.TRADEDOUBLER_SITE:  # tracking del sitio Botín Gamer en vez del de la cuenta del feed
+        url = re.sub(r"a\(\d+\)", f"a({config.TRADEDOUBLER_SITE})", url, count=1)
+
+    return Producto(
+        tienda=tienda or o.get("programName", "TradeDoubler"),
+        id_tienda=str(o.get("sourceProductId") or campos.get("ProductID") or o.get("id")),
+        titulo=(p.get("name") or "").strip(),
+        precio=precio,
+        precio_antes=_num(campos.get("PreviousPrice")),
+        url_afiliado=url,
+        imagen=(p.get("productImage") or {}).get("url", ""),
+        categoria=((p.get("categories") or [{}])[0]).get("name", ""),
+        plataforma=plataforma,
+        ean=campos.get("ean", ""),
+    )
 
 
-def _desde_csv(texto: str) -> list[Producto]:
-    productos = []
-    lector = csv.DictReader(io.StringIO(texto), delimiter=";" if texto.count(";") > texto.count(",") else ",")
-    for fila in lector:
-        f = {k.strip().lower(): (v or "").strip() for k, v in fila.items() if k}
-        precio = _num(f.get("price") or f.get("precio"))
-        url = f.get("producturl") or f.get("url") or f.get("deeplink")
-        if precio is None or not url:
-            continue
-        productos.append(Producto(
-            tienda=f.get("programname") or f.get("tienda") or "TradeDoubler",
-            id_tienda=f.get("sku") or f.get("id") or f.get("tdproductid") or f.get("name"),
-            titulo=f.get("name") or f.get("nombre"),
-            precio=precio,
-            precio_antes=_num(f.get("oldprice") or f.get("previousprice") or f.get("pvp")),
-            url_afiliado=url,
-            imagen=f.get("imageurl") or f.get("imagen", ""),
-            categoria=f.get("merchantcategoryname") or f.get("categoria", ""),
-            ean=f.get("ean", ""),
-        ))
-    return productos
-
-
-def leer(url_feed: str) -> list[Producto]:
-    if not url_feed:
-        return []
-    r = requests.get(url_feed, timeout=60)
+def leer_feed(fid: int, tienda: str, token: str) -> list[Producto]:
+    r = requests.get(API.format(fid=fid, token=token), timeout=180)
     r.raise_for_status()
-    texto = r.text.lstrip("﻿")
-    if texto.lstrip().startswith("{"):
-        return _desde_json(json.loads(texto))
-    return _desde_csv(texto)
+    if r.status_code == 202:  # TradeDoubler aún está generando el fichero completo
+        print(f"[tradedoubler] {tienda}: fichero en preparación, se reintenta en la próxima pasada")
+        return []
+    contenido = r.content
+    if contenido[:2] == b"PK":
+        with zipfile.ZipFile(io.BytesIO(contenido)) as z:
+            contenido = z.read(z.namelist()[0])
+    datos = json.loads(contenido.decode("utf-8-sig"))
+    productos = [x for x in (_producto(p, tienda) for p in datos.get("products", [])) if x]
+    return productos
+
+
+def leer() -> list[Producto]:
+    if not config.TRADEDOUBLER_TOKEN:
+        return []
+    productos = []
+    for fid, tienda in config.TRADEDOUBLER_FEEDS.items():
+        try:
+            leidos = leer_feed(fid, tienda, config.TRADEDOUBLER_TOKEN)
+            print(f"[tradedoubler] {tienda}: {len(leidos)} productos")
+            productos += leidos
+        except Exception as e:  # un feed caído no para los demás
+            print(f"[tradedoubler] {tienda} falló: {type(e).__name__}")
+    return productos

@@ -7,6 +7,7 @@ El precio de referencia es el PVP de la tienda si lo da, y si no la mediana
 de nuestro propio historial (hace falta haber visto el producto antes).
 """
 import json
+import math
 import statistics
 from datetime import datetime, timedelta, timezone
 
@@ -43,15 +44,13 @@ def analizar(productos: list[Producto]) -> list[dict]:
     for p in productos:
         if p.precio < config.PRECIO_MINIMO or not p.titulo:
             continue
-        h = historial.setdefault(p.clave, {"titulo": p.titulo, "precios": []})
-        precios = [x["p"] for x in h["precios"]]
+        # historial compacto: clave -> [[fecha, precio], ...], solo cuando el precio cambia
+        h = historial.setdefault(p.clave, [])
+        precios = [x[1] for x in h]
         minimo_visto = min(precios) if precios else None
-
-        if h["precios"] and h["precios"][-1]["d"] == hoy:
-            h["precios"][-1]["p"] = min(h["precios"][-1]["p"], p.precio)
-        else:
-            h["precios"].append({"d": hoy, "p": p.precio})
-        h["precios"] = h["precios"][-MAX_PUNTOS:]
+        if not h or h[-1][1] != p.precio:
+            h.append([hoy, p.precio])
+            historial[p.clave] = h[-MAX_PUNTOS:]
 
         referencia = p.precio_antes if p.precio_antes and p.precio_antes > p.precio else None
         if referencia is None and len(precios) >= 3:
@@ -60,8 +59,8 @@ def analizar(productos: list[Producto]) -> list[dict]:
             continue
 
         descuento = round((1 - p.precio / referencia) * 100)
-        if descuento < config.DESCUENTO_MINIMO:
-            continue
+        if descuento < config.DESCUENTO_MINIMO or descuento > config.DESCUENTO_MAXIMO:
+            continue  # >90 % suele ser un precio tachado erróneo en el feed
         if minimo_visto is not None and p.precio > minimo_visto:
             continue
 
@@ -76,10 +75,12 @@ def analizar(productos: list[Producto]) -> list[dict]:
         d["descuento"] = descuento
         d["minimo_historico"] = minimo_visto is None or p.precio <= minimo_visto
         d["visto"] = ahora().isoformat()
+        # puntuación: rebaja % ponderada por el ahorro en euros (prima un juego a -40 % sobre una funda a -75 %)
+        d["puntos"] = round(descuento * math.log1p(referencia - p.precio), 1)
         chollos.append(d)
 
     guardar(HISTORIAL, historial)
-    return sorted(chollos, key=lambda c: c["descuento"], reverse=True)
+    return sorted(chollos, key=lambda c: c["puntos"], reverse=True)
 
 
 def marcar_publicado(chollo: dict):

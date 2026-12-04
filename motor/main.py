@@ -26,7 +26,7 @@ def en_horario() -> bool:
 def leer_fuentes():
     productos = []
     try:
-        productos += tradedoubler.leer(config.TRADEDOUBLER_FEED)
+        productos += tradedoubler.leer()
     except Exception as e:  # una fuente caída no para el resto
         print(f"[fuentes] TradeDoubler falló: {e}")
     print(f"[fuentes] {len(productos)} productos leídos")
@@ -42,7 +42,7 @@ def preparar(productos=None):
     cola = [c for c in cola if datetime.fromisoformat(c["visto"]) > limite]
     claves = {c["clave"] for c in cola}
     cola += [c for c in nuevos if c["clave"] not in claves]
-    cola.sort(key=lambda c: c["descuento"], reverse=True)
+    cola.sort(key=lambda c: c.get("puntos", 0), reverse=True)
 
     elegidos = []
     if en_horario() and config.MODO != "off":
