@@ -731,23 +731,57 @@ def portada(lista) -> str:
 
 
 def pagina_alertas() -> str:
-    plats = "".join(f'<li><code>/alerta {n.lower()}</code> — cualquier chollo de {l}</li>' for s, n, l in PLATAFORMAS[:4])
+    plats = "".join(f'<li><code>/alerta {n.lower()}</code> — cualquier chollo de {l}</li>' for s, n, l in PLATAFORMAS[:5])
+    preguntas = [
+        ("¿Qué diferencia hay entre el canal y las alertas?",
+         "El canal (Telegram o WhatsApp) es igual para todos: publicamos los mejores chollos del día de cualquier plataforma. "
+         "Las alertas son personales: el bot te escribe por privado solo cuando aparece lo que tú le has pedido, por ejemplo solo Switch 2."),
+        ("Solo quiero chollos de una consola, ¿qué hago?",
+         "Crea una alerta con esa plataforma, por ejemplo «/alerta switch 2», y si no quieres el resto silencia el canal o sal de él. "
+         "Así solo te llegan los avisos privados de Switch 2, incluidas ofertas que no salen en el canal."),
+        ("¿Dónde escribo /alerta?",
+         f"En el chat privado con el bot, «Botín Gamer Bot 🔔 Alertas» (@{BOT}). No en el canal ni en su chat de comentarios: ahí no funciona y lo vería todo el mundo."),
+        ("¿Hay alertas por WhatsApp?",
+         "No. El canal de WhatsApp es general, como el de Telegram, pero WhatsApp no permite avisos personales gratuitos. Las alertas personales son solo por Telegram."),
+        ("¿Cuánto cuesta?", "Nada. Las alertas son gratis, sin registro y sin email."),
+        ("¿Cómo borro una alerta?", "Escribe /misalertas para ver la lista numerada y /borrar 2 para quitar la número 2. Con /borrar todo eliminas todas tus alertas y tus datos."),
+    ]
     cuerpo = f"""<div class="ancho estrecho"><nav class="migas"><a href="/">Inicio</a> › Alertas</nav>
-<section class="cabecera-lista"><h1>🔔 Alertas de precio en Telegram</h1>
-<p>Dinos qué buscas y te escribimos por Telegram en cuanto aparezca un chollo que encaje. Sin registro, sin email y sin apps nuevas.</p></section>
-<div class="pasos"><div><b>1</b><h3>Abre el bot</h3><p>Entra en <a href="https://t.me/{BOT}">@{BOT}</a> y pulsa <em>Iniciar</em>.</p></div>
-<div><b>2</b><h3>Dile qué buscas</h3><p>Escribe <code>/alerta</code> y lo que quieras vigilar: un juego, una consola o una plataforma.</p></div>
-<div><b>3</b><h3>Recibe el aviso</h3><p>Cuando lo cacemos a buen precio te llega un mensaje privado con el enlace.</p></div></div>
-<p class="centro"><a class="btn-oro" href="https://t.me/{BOT}?start=alertas">Crear mi alerta en Telegram</a></p>
-<section class="texto"><h2>Ejemplos</h2><ul>
-<li><code>/alerta zelda</code> — cualquier oferta con «zelda» en el nombre</li>
-<li><code>/alerta dualsense 50</code> — mandos DualSense por 50 € o menos</li>{plats}
-<li><code>/misalertas</code> — ver tus alertas · <code>/borrar 2</code> — quitar la alerta número 2</li></ul>
-<h2>Desde cualquier ficha</h2><p>En cada chollo tienes el botón <b>«🔔 Avísame si baja más»</b>: abre el bot con ese producto ya elegido y te avisamos si baja de precio.</p>
+<section class="cabecera-lista"><h1>🔔 Alertas de precio: que el chollo te encuentre a ti</h1>
+<p>Dinos qué buscas (un juego, una consola o una plataforma entera) y te escribimos por Telegram en cuanto aparezca a buen precio. Gratis, sin registro y sin email.</p></section>
+
+<section class="texto"><h2>Tres formas de seguir Botín Gamer</h2>
+<table class="comparador"><thead><tr><th></th><th>Qué recibes</th><th>Para quién</th></tr></thead><tbody>
+<tr><td><b>📢 Canal de Telegram</b><br><a href="https://t.me/{CANAL}">@{CANAL}</a></td><td>Los mejores chollos de todo tipo, uno cada 15 minutos de 9:00 a 23:00. Igual para todos.</td><td>Quien quiere verlo todo.</td></tr>
+<tr><td><b>📲 Canal de WhatsApp</b><br><a href="{WHATSAPP}">Seguir</a></td><td>Una selección de los mejores botines del día, unos pocos. Igual para todos.</td><td>Quien prefiere WhatsApp y poco movimiento.</td></tr>
+<tr><td><b>🔔 Alertas personales</b><br><a href="https://t.me/{BOT}">@{BOT}</a></td><td>Solo lo que tú pides, por privado en Telegram: por ejemplo, solo Switch 2 o solo el DualSense por menos de 50 €.</td><td>Quien busca algo concreto.</td></tr>
+</tbody></table>
+<p>Puedes combinarlas: seguir el canal y además tener alertas. Si solo quieres tus alertas, silencia el canal (en Telegram: abre el canal › los tres puntos › <em>Silenciar</em>).</p></section>
+
+<h2>Cómo crear una alerta, paso a paso</h2>
+<div class="pasos"><div><b>1</b><h3>Abre el bot</h3><p>Pulsa el botón de abajo o busca en Telegram <b>«Botín Gamer Bot 🔔 Alertas»</b> (@{BOT}, con el logo del cofre) y pulsa <em>Iniciar</em>.</p></div>
+<div><b>2</b><h3>Escríbele qué buscas</h3><p>En ese chat privado escribe <code>/alerta</code> y lo que quieras, por ejemplo <code>/alerta switch 2</code>. El bot te confirma la alerta.</p></div>
+<div><b>3</b><h3>Recibe el aviso</h3><p>Cuando aparezca un chollo que encaje, el bot te escribe por privado con el precio y el enlace.</p></div></div>
+<p class="centro"><a class="btn-oro" href="https://t.me/{BOT}?start=alertas">Abrir el bot y crear mi alerta</a></p>
+<p class="nota">⚠️ Escribe <code>/alerta</code> en el chat privado con el bot, no en el canal ni en su chat de comentarios: ahí no funciona y lo vería todo el mundo.</p>
+
+<section class="texto"><h2>Ejemplos de alertas</h2><ul>{plats}
+<li><code>/alerta switch 2 mario</code> — solo juegos de Mario para Switch 2</li>
+<li><code>/alerta ps5 consola 450</code> — la consola PS5 por 450 € o menos</li>
+<li><code>/alerta zelda</code> — cualquier oferta con «zelda» en el nombre, en cualquier plataforma</li>
+<li><code>/alerta dualsense 50</code> — mandos DualSense por 50 € o menos</li></ul>
+<p>Si pones un número al final, es el precio máximo en euros. Puedes tener hasta 10 alertas.</p>
+<h2>Gestionar tus alertas</h2><ul>
+<li><code>/misalertas</code> — ver tus alertas numeradas</li>
+<li><code>/borrar 2</code> — quitar la alerta número 2</li>
+<li><code>/borrar todo</code> — borrar todas tus alertas y tus datos</li></ul>
+<h2>Desde cualquier ficha</h2><p>En cada chollo de la web y en cada post del canal tienes el botón <b>«🔔 Avísame si baja»</b>: abre el bot con ese producto ya elegido y te avisamos si baja todavía más.</p>
 <h2>Tus datos</h2><p>Solo guardamos tu identificador de Telegram y lo que nos pides vigilar, para poder escribirte. Puedes borrarlo todo cuando quieras con <code>/borrar todo</code>.</p></section>
-<section class="banda"><div><h2>¿Prefieres verlo todo?</h2><p>En el canal publicamos los mejores chollos del día, de 9:00 a 23:00.</p></div><a class="btn-oro" href="https://t.me/{CANAL}">Unirme en Telegram</a> <a class="btn-claro" href="{WHATSAPP}">Seguir en WhatsApp</a></section></div>"""
-    return pagina(f"Alertas de precio de videojuegos y consolas | {config.MARCA}", cuerpo,
-                  "Crea alertas de precio gratis en Telegram: te avisamos cuando baje el juego o la consola que buscas.", "/alertas/")
+{faq_html(preguntas)}
+<section class="banda"><div><h2>¿Prefieres verlo todo?</h2><p>En los canales publicamos los mejores chollos del día, de 9:00 a 23:00.</p></div><a class="btn-oro" href="https://t.me/{CANAL}">Unirme en Telegram</a> <a class="btn-claro" href="{WHATSAPP}">Seguir en WhatsApp</a></section></div>
+{migas_ld([("Inicio", "/"), ("Alertas", "/alertas/")])}"""
+    return pagina(f"Alertas de precio de videojuegos y consolas en Telegram | {config.MARCA}", cuerpo,
+                  "Crea alertas de precio gratis en Telegram: solo Switch 2, solo PS5 o el juego que buscas. Te avisamos por privado cuando baje. Canal de Telegram y WhatsApp.", "/alertas/")
 
 
 def pagina_afiliacion() -> str:
