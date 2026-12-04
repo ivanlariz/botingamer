@@ -69,8 +69,16 @@ jobs:
         with:
           path: sitio
 
+      # GitHub falla a veces al leer el artefacto: se reintenta una vez y, si vuelve
+      # a fallar, el canal se publica igual (la web se actualiza en la pasada siguiente)
       - id: pages
         if: ${{ !inputs.prueba }}
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - id: pages2
+        if: ${{ !inputs.prueba && steps.pages.outcome == 'failure' }}
+        continue-on-error: true
         uses: actions/deploy-pages@v4
 
       - name: Publicar en Telegram
@@ -78,7 +86,7 @@ jobs:
         run: python -m motor.main publicar
 
       - name: Guardar estado
-        if: ${{ !inputs.prueba }}
+        if: ${{ always() && !inputs.prueba }}
         run: |
           git add datos
           git diff --cached --quiet || { git config user.name "botingamer-bot"; git config user.email "actions@users.noreply.github.com"; git commit -q -m "pasada $(date -u +%Y-%m-%dT%H:%MZ) [CF-Pages-Skip]"; git pull -q --rebase -X theirs; git push; }
