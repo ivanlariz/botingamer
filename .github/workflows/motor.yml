@@ -21,11 +21,16 @@ concurrency:
 
 permissions:
   contents: write
+  pages: write      # publicar la web en GitHub Pages
+  id-token: write
 
 jobs:
   pasada:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
     env:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CANAL: ${{ secrets.TELEGRAM_CANAL }}
@@ -36,10 +41,11 @@ jobs:
       ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
       ALIEXPRESS_TRACKING_ID: ${{ vars.ALIEXPRESS_TRACKING_ID }}
       MODO: ${{ vars.MODO || 'pruebas' }}
+      DESPLEGAR: "1"   # GitHub Pages: la web se publica en cada pasada
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 60   # para saber cuándo se publicó la web por última vez
+          fetch-depth: 1
 
       - uses: actions/setup-python@v5
         with:
@@ -52,39 +58,20 @@ jobs:
         if: inputs.prueba
         run: python -m motor.main prueba
 
-      # Cloudflare Pages (gratis) permite 500 despliegues al mes: la web se publica
-      # cada ~2 h y el resto de pasadas suben solo datos/ con [CF-Pages-Skip].
-      - name: ¿Toca publicar la web?
-        if: ${{ !inputs.prueba }}
-        run: |
-          ultima=$(git log -1 --format=%ct --grep='^web ' || true)
-          ahora=$(date +%s)
-          if [ -z "$ultima" ] || [ $((ahora - ultima)) -ge 6900 ] || [ "${{ inputs.web }}" = "true" ]; then
-            echo "DESPLEGAR=1" >> "$GITHUB_ENV"; echo "Se publica la web"
-          else
-            echo "DESPLEGAR=0" >> "$GITHUB_ENV"; echo "Solo datos"
-          fi
-
       - name: Detectar chollos y generar la web
         if: ${{ !inputs.prueba }}
         run: python -m motor.main preparar
 
-      - name: Subir datos (y web si toca)
+      # la web va a GitHub Pages como artefacto (no se guarda en git); deploy-pages
+      # espera a que esté publicada, así el post nunca enlaza a una ficha que aún no existe
+      - uses: actions/upload-pages-artifact@v3
         if: ${{ !inputs.prueba }}
-        run: |
-          git config user.name "botingamer-bot"
-          git config user.email "actions@users.noreply.github.com"
-          if [ "$DESPLEGAR" = "1" ]; then
-            git add datos sitio; msg="web $(date -u +%Y-%m-%dT%H:%MZ)"
-          else
-            git add datos; msg="pasada $(date -u +%Y-%m-%dT%H:%MZ) [CF-Pages-Skip]"
-          fi
-          git diff --cached --quiet || { git commit -q -m "$msg"; git pull -q --rebase -X theirs; git push; }
+        with:
+          path: sitio
 
-      - name: Esperar a que Cloudflare publique las fichas nuevas
+      - id: pages
         if: ${{ !inputs.prueba }}
-        run: |
-          if [ "$DESPLEGAR" = "1" ] && [ "$(cat datos/pendientes.json)" != "[]" ]; then sleep 120; fi
+        uses: actions/deploy-pages@v4
 
       - name: Publicar en Telegram
         if: ${{ !inputs.prueba }}
@@ -94,4 +81,4 @@ jobs:
         if: ${{ !inputs.prueba }}
         run: |
           git add datos
-          git diff --cached --quiet || { git commit -q -m "publicados $(date -u +%Y-%m-%dT%H:%MZ) [CF-Pages-Skip]"; git pull -q --rebase -X theirs; git push; }
+          git diff --cached --quiet || { git config user.name "botingamer-bot"; git config user.email "actions@users.noreply.github.com"; git commit -q -m "pasada $(date -u +%Y-%m-%dT%H:%MZ) [CF-Pages-Skip]"; git pull -q --rebase -X theirs; git push; }

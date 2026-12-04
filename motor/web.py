@@ -400,6 +400,14 @@ def escribir(ruta: str, contenido: str):
     destino.write_text(contenido, encoding="utf-8")
 
 
+def pagina_ir(destino: str) -> str:
+    d = E(destino)
+    return (f'<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">'
+            f'<meta http-equiv="refresh" content="0;url={d}"><title>Yendo a la tienda…</title></head>'
+            f'<body><p>Te llevamos a la tienda… Si no pasa nada, <a href="{d}" rel="sponsored nofollow">pulsa aquí</a>.</p>'
+            f'<script>location.replace({json.dumps(destino)})</script></body></html>')
+
+
 def generar():
     actuales = cargar(ACTUALES, [])
     publicados = cargar(CHOLLOS, [])
@@ -447,6 +455,10 @@ def generar():
                 redirecciones.append(f"/ir/{o['clave']} {o['url_afiliado']} 302")
                 hechas.add(o["clave"])
     (config.SITIO / "_redirects").write_text("\n".join(redirecciones) + "\n", encoding="utf-8")
+    # GitHub Pages no lee _redirects: cada /ir/<clave>/ es una página que salta a la tienda
+    for linea in redirecciones:
+        ruta, resto = linea.split(" ", 1)
+        escribir(ruta + "/", pagina_ir(resto.rsplit(" ", 1)[0]))
 
     # chollos vigentes en JSON para el bot de alertas (Cloudflare Worker en bot/)
     (config.SITIO / "datos").mkdir(exist_ok=True)
