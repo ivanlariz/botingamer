@@ -158,6 +158,13 @@ async function comando(env, chat, texto) {
     return publicarCupones(env, chat, texto);
   }
 
+  if (orden === "/programar" || orden === "/programados" || orden === "/desprogramar") {
+    if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
+    if (orden === "/programados") return listarProgramados(env, chat);
+    if (orden === "/desprogramar") return desprogramar(env, chat, arg.trim());
+    return programar(env, chat, texto);
+  }
+
   if (orden === "/bienvenida") { // publica y fija la bienvenida y pone la descripción del canal
     if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
     const r = await tg(env, "sendMessage", { chat_id: env.CANAL, text: BIENVENIDA, parse_mode: "HTML",
@@ -197,6 +204,99 @@ async function comando(env, chat, texto) {
 // /amazon <enlace> <precio> [precio_antes] [cupon:CODIGO] <título>
 // /ali <enlace s.click de afiliado> <precio> [precio_antes] [cupon:CODIGO] <título>
 // Publica en env.CANAL y lo guarda 3 días para la web (el motor lo lee de /manuales.json).
+
+// ---------- posts programados (solo admin) ----------
+// /programar [hoy|mañana|DD/MM] HH[:MM] /ig https://... 9,99 29,99 Título
+// Se guarda en KV «prog:<ms>:<id>» y el cron (cada 15 min) lo lanza cuando llega la hora (hora de Madrid).
+// /programados lista la cola · /desprogramar <n> quita el número n.
+
+const PROGRAMABLES = ["/ig", "/ali", "/amazon", "/playasia", "/cupones", "/bienvenida"];
+const USO_PROGRAMAR = "Uso: `/programar [hoy|mañana|DD/MM] HH:MM <comando>`\nEjemplos:\n" +
+  "`/programar 21:30 /ig https://www.instant-gaming.com/es/... 9,99 29,99 Elden Ring PC`\n" +
+  "`/programar mañana 10:00 /ali https://s.click.aliexpress.com/e/_abc 39,90 59 Anbernic RG35XX`\n" +
+  "`/programar 25/12 9:00 /cupones Navidad` (y debajo los códigos, como siempre)\n" +
+  "Sale en la siguiente revisión del bot (cada 15 min). Ver la cola: /programados";
+
+// minutos que Madrid va por delante de UTC en ese momento (60 en invierno, 120 en verano)
+function desfaseMadrid(ms) {
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Madrid", hourCycle: "h23",
+    year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }).formatToParts(new Date(ms))
+    .map((x) => [x.type, Number(x.value)]));
+  return (Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute) - Math.floor(ms / 60000) * 60000) / 60000;
+}
+
+function madrid(ms) { // {año, mes, dia} de Madrid para un instante
+  const d = new Date(ms + desfaseMadrid(ms) * 60000);
+  return { y: d.getUTCFullYear(), m: d.getUTCMonth(), d: d.getUTCDate() };
+}
+
+function horaMadridAMs(y, m, d, h, mi) {
+  const aprox = Date.UTC(y, m, d, h, mi);
+  return aprox - desfaseMadrid(aprox) * 60000;
+}
+
+const fechaBonita = (ms) => new Intl.DateTimeFormat("es-ES", { timeZone: "Europe/Madrid", weekday: "short", day: "numeric",
+  month: "short", hour: "2-digit", minute: "2-digit" }).format(new Date(ms));
+
+async function programar(env, chat, texto) {
+  const m = texto.trim().match(/^\/programar(?:@\w+)?\s+(?:(hoy|ma[nñ]ana|\d{1,2}\/\d{1,2})\s+)?(\d{1,2})(?::(\d{2}))?h?\s+(\/[\s\S]+)$/i);
+  if (!m) return responder(env, chat, USO_PROGRAMAR);
+  const [, dia, hh, mm = "0", orden] = m;
+  const cmd = orden.trim().split(/\s+/)[0].toLowerCase();
+  if (!PROGRAMABLES.includes(cmd)) return responder(env, chat, `Solo se pueden programar: ${PROGRAMABLES.join(", ")}.`);
+  const h = Number(hh), mi = Number(mm);
+  if (h > 23 || mi > 59) return responder(env, chat, "Esa hora no existe.");
+  const ahora = Date.now();
+  let { y, m: mes, d } = madrid(ahora);
+  if (dia && /^ma/i.test(dia)) ({ y, m: mes, d } = madrid(ahora + 86400000));
+  else if (dia && dia.includes("/")) {
+    const [dd, mo] = dia.split("/").map(Number);
+    d = dd; mes = mo - 1;
+    if (horaMadridAMs(y, mes, d, h, mi) < ahora) y += 1; // 05/01 en diciembre = el año que viene
+  }
+  let cuando = horaMadridAMs(y, mes, d, h, mi);
+  if (!dia && cuando < ahora) cuando += 86400000; // «21:30» ya pasado hoy -> mañana
+  if (cuando < ahora - 60000) return responder(env, chat, "Esa hora ya ha pasado.");
+  const clave = `prog:${cuando}:${crypto.randomUUID().slice(0, 6)}`;
+  await env.ALERTAS.put(clave, JSON.stringify({ texto: orden.trim(), chat, cuando }), { expirationTtl: Math.max(60, Math.ceil((cuando - ahora) / 1000) + 7 * 86400) });
+  return responder(env, chat, `⏰ Programado para el ${fechaBonita(cuando)} (sale en la siguiente revisión, como mucho 15 min después).\nVer la cola: /programados`);
+}
+
+async function colaProgramados(env) {
+  const { keys } = await env.ALERTAS.list({ prefix: "prog:" });
+  return keys.map((k) => k.name).sort((a, b) => Number(a.split(":")[1]) - Number(b.split(":")[1]));
+}
+
+async function listarProgramados(env, chat) {
+  const cola = await colaProgramados(env);
+  if (!cola.length) return responder(env, chat, "No hay nada programado.\n\n" + USO_PROGRAMAR);
+  const lineas = await Promise.all(cola.map(async (k, i) => {
+    const p = await env.ALERTAS.get(k, "json");
+    const resumen = (p?.texto || "").split("\n")[0].replace(/https?:\/\/\S+/, "…").slice(0, 70);
+    return `${i + 1}. ${fechaBonita(Number(k.split(":")[1]))} · \`${resumen}\``;
+  }));
+  return responder(env, chat, `*Programados:*\n${lineas.join("\n")}\n\nQuitar uno: \`/desprogramar 1\``);
+}
+
+async function desprogramar(env, chat, arg) {
+  const cola = await colaProgramados(env);
+  const i = parseInt(arg, 10) - 1;
+  if (isNaN(i) || !cola[i]) return responder(env, chat, "Dime el número (míralo en /programados).");
+  await env.ALERTAS.delete(cola[i]);
+  return responder(env, chat, `🗑️ Quitado el programado número ${i + 1}.`);
+}
+
+async function publicarProgramados(env) {
+  const ahora = Date.now();
+  for (const k of await colaProgramados(env)) {
+    if (Number(k.split(":")[1]) > ahora) break;
+    const p = await env.ALERTAS.get(k, "json");
+    await env.ALERTAS.delete(k); // primero se borra: si algo falla no se publica dos veces
+    if (!p) continue;
+    await responder(env, p.chat, `⏰ Toca el programado: \`${p.texto.split("\n")[0].slice(0, 60)}\``);
+    await comando(env, p.chat, p.texto);
+  }
+}
 
 // ---------- bienvenida fijada y descripción del canal (/bienvenida) ----------
 const DESCRIPCION_CANAL = "🏴‍☠️ Cazamos botines gaming: juegos, consolas y accesorios con rebaja de verdad, revisados cada 15 min.\n🔔 Alertas de precio: @BotinGamerBot\n🌐 botingamer.es\n#publi: enlaces de afiliado, sin coste extra para ti.";
@@ -510,6 +610,6 @@ export default {
     return new Response("Botín Gamer · bot de alertas. Escríbenos en https://t.me/BotinGamerBot", { headers: { "content-type": "text/plain; charset=utf-8" } });
   },
   async scheduled(evento, env, ctx) {
-    ctx.waitUntil(Promise.all([repasar(env), lanzarMotor(env)]));
+    ctx.waitUntil(Promise.all([repasar(env), lanzarMotor(env), publicarProgramados(env)]));
   },
 };
