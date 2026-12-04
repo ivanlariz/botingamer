@@ -182,6 +182,17 @@ async function comando(env, chat, texto) {
       (desc.ok ? " Descripción del canal actualizada." : ` Descripción sin cambiar: ${desc.description}.`));
   }
 
+  if (orden === "/anunciowa") { // anuncia el canal de WhatsApp en el de Telegram y lo pone en la descripción
+    if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
+    const r = await tg(env, "sendMessage", { chat_id: env.CANAL, text: ANUNCIO_WA, parse_mode: "HTML",
+      link_preview_options: { is_disabled: true },
+      reply_markup: { inline_keyboard: [[{ text: "📲 Seguir en WhatsApp", url: WA_CANAL }]] } });
+    if (!r.ok) return responder(env, chat, `No se pudo publicar: ${r.description}`);
+    const desc = await tg(env, "setChatDescription", { chat_id: env.CANAL, description: DESCRIPCION_CANAL });
+    return responder(env, chat, `📲 Canal de WhatsApp anunciado en ${env.CANAL}.` +
+      (desc.ok ? " Descripción actualizada." : ` Descripción sin cambiar: ${desc.description}.`));
+  }
+
   if (orden === "/foto") { // pone el logo como foto del canal: /foto [@canal]
     if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
     const destino = arg.trim() || env.CANAL;
@@ -353,7 +364,14 @@ async function publicarProgramados(env) {
 }
 
 // ---------- bienvenida fijada y descripción del canal (/bienvenida) ----------
-const DESCRIPCION_CANAL = "🏴‍☠️ Cazamos botines gaming: juegos, consolas y accesorios con rebaja de verdad, revisados cada 15 min.\n🔔 Alertas de precio: @BotinGamerBot\n🌐 botingamer.es\n#publi: enlaces de afiliado, sin coste extra para ti.";
+const DESCRIPCION_CANAL = "🏴‍☠️ Botines gaming con rebaja de verdad, revisados cada 15 min.\n🔔 Alertas: @BotinGamerBot\n🌐 botingamer.es\n📲 WhatsApp: whatsapp.com/channel/0029VbEGpKf0VycEispvsK3U\n#publi: enlaces de afiliado, sin coste extra para ti.";
+const ANUNCIO_WA = `📲 <b>¡ABRIMOS PUERTO EN WHATSAPP!</b>
+
+Ahora también puedes seguir a Botín Gamer en WhatsApp. Allí soltamos solo los <b>mejores botines del día</b>, unos pocos y bien elegidos, para quien prefiere no tener tanto movimiento.
+
+🏴‍☠️ Aquí en Telegram seguimos con todo el botín, cada 15 minutos.
+
+👉 <a href="${"https://whatsapp.com/channel/0029VbEGpKf0VycEispvsK3U"}">Seguir el canal de WhatsApp</a>`;
 const BIENVENIDA = `🏴‍☠️ <b>¡BIENVENIDO A BORDO, GRUMETE!</b>
 
 Aquí cazamos botines gaming: juegos, consolas y accesorios con rebaja de verdad en tiendas españolas (Xtralife, MediaMarkt, Instant Gaming, AliExpress, Amazon…).
