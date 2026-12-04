@@ -95,7 +95,7 @@ function describir(a) {
 }
 
 function textoAviso(c) {
-  return `🔔 *Tu alerta ha saltado*\n\n✅ ${c.titulo}\n🟢 *${euros(c.precio)}* (-${c.descuento}%) · ${c.tienda_ref ? "en " + c.tienda_ref : "antes"} ${euros(c.precio_ref)}\n🏬 ${c.tienda}\n\n👉 ${c.url}\n\n_#Publicidad · /misalertas para gestionarlas_`;
+  return `🔔 *Tu alerta ha saltado*\n\n✅ ${c.titulo}\n🟢 *${euros(c.precio)}* (-${c.descuento}%) · ${c.tienda_ref ? "en " + c.tienda_ref : "antes"} ${euros(c.precio_ref)}\n🏬 ${c.tienda}\n\n👉 ${c.url}\n\n_#publi · /misalertas para gestionarlas_`;
 }
 
 // ---------- comandos ----------
@@ -257,7 +257,7 @@ async function publicarManual(env, chat, arg, tienda) {
   if (rebaja) texto += `❌ ANTES: <s>${euros(antes)}</s>\n`;
   texto += `🪙 AHORA: <b>${euros(precio)}</b>${rebaja ? `  (-${rebaja}%)` : ""}`;
   if (cupon) texto += `\n\n🗝️ Llave del cofre (cupón): <code>${escapa(cupon)}</code>  <i>(toca para copiar)</i>`;
-  texto += `\n\n🏴‍☠️ <b><a href="${url}">¡Al abordaje en ${tienda}!</a></b> 👈\n\n#${etiqueta} #ofertas #gaming #botingamer #Publicidad`;
+  texto += `\n\n🏴‍☠️ <b><a href="${url}">¡Al abordaje en ${tienda}!</a></b> 👈\n\n#${etiqueta} #ofertas #gaming #botingamer #publi`;
   // la ficha del producto (con su foto) va grande encima del texto
   const r = await tg(env, "sendMessage", { chat_id: env.CANAL, text: texto, parse_mode: "HTML",
     link_preview_options: { url, prefer_large_media: true, show_above_text: true } });
@@ -310,7 +310,7 @@ async function publicarCupones(env, chat, texto) {
   if (notas.length) post += "\n\n" + notas.map((n) => "➕ " + escapa(n)).join("\n");
   post += "\n\n👆 Toca el código para copiarlo y pégalo al pagar.";
   if (enlace) post += `\n\n🏴‍☠️ <b><a href="${enlace}">¡Al abordaje en AliExpress!</a></b> 👈`;
-  post += "\n\n🔔 Más botín cada día en @BotinGamer\n\n#aliexpress #cupones #ofertas #gaming #botingamer #Publicidad";
+  post += "\n\n🔔 Más botín cada día en @BotinGamer\n\n#aliexpress #cupones #ofertas #gaming #botingamer #publi";
 
   const r = await tg(env, "sendMessage", { chat_id: env.CANAL, text: post, parse_mode: "HTML",
     link_preview_options: { url: BANNER_CUPONES, prefer_large_media: true, show_above_text: true } });

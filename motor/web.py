@@ -272,7 +272,7 @@ def ficha(c: dict, relacionados: list, vigente: bool) -> str:
 <div class="t-meta">{chapas}</div><h1>{E(c['titulo'])}</h1><p class="tienda-txt">Vendido por <b>{E(c['tienda'])}</b></p>
 {compra}
 <div class="compartir"><span>Compartir:</span><a href="https://t.me/share/url?url={quote(url)}&text={texto_tg}">Telegram</a><a href="https://wa.me/?text={texto_tg}">WhatsApp</a><button class="copiar" data-url="{url}">Copiar enlace</button></div>
-<p class="nota">#Publicidad · El precio lo comprueba un robot cada 15 minutos y puede cambiar en cualquier momento: manda el de la tienda al pagar.</p>
+<p class="nota">#publi · El precio lo comprueba un robot cada 15 minutos y puede cambiar en cualquier momento: manda el de la tienda al pagar.</p>
 </div></article>
 {grafico(c.get('historial') or [], c['precio']) if vigente else ''}
 {rel}
@@ -341,7 +341,7 @@ def pagina_afiliacion() -> str:
     cuerpo = f"""<div class="ancho estrecho"><nav class="migas"><a href="/">Inicio</a> › Cómo nos financiamos</nav>
 <section class="texto"><h1>Cómo nos financiamos</h1>
 <p>Botín Gamer publica ofertas de videojuegos, consolas y productos gaming. Muchos enlaces son <b>enlaces de afiliado</b>: si compras a través de ellos, la tienda nos paga una pequeña comisión. Tú pagas exactamente lo mismo.</p>
-<p>Por eso cada publicación lleva la etiqueta <b>#Publicidad</b>. Ninguna tienda paga por aparecer ni decide qué publicamos: lo elige un robot según la rebaja real.</p>
+<p>Por eso cada publicación lleva la etiqueta <b>#publi</b> (publicidad). Ninguna tienda paga por aparecer ni decide qué publicamos: lo elige un robot según la rebaja real.</p>
 <p>Como Afiliado de Amazon, obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
 <p>Los precios se comprueban de forma automática cada 15 minutos y pueden cambiar en cualquier momento. El precio válido es siempre el que muestra la tienda al pagar.</p></section></div>"""
     return pagina(f"Cómo nos financiamos | {config.MARCA}", cuerpo, "Botín Gamer se financia con enlaces de afiliado sin coste extra para ti.", "/afiliacion/")

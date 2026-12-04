@@ -32,7 +32,7 @@ def grito(descuento: int, minimo: bool = False) -> str:
 
 def texto_post(c: dict) -> str:
     t = html.escape(c["titulo"])
-    lineas = [grito(c["descuento"], c.get("minimo_historico")), "", f"<b>{t}</b> #Publicidad", ""]
+    lineas = [grito(c["descuento"], c.get("minimo_historico")), "", f"<b>{t}</b>", ""]
     lineas.append(f"🪙 AHORA: <b>{euros(c['precio'])}</b> (-{c['descuento']}%)")
     if c.get("tienda_ref"):
         lineas.append(f"⚔️ En {html.escape(c['tienda_ref'])}: {euros(c['precio_ref'])}")
@@ -43,6 +43,8 @@ def texto_post(c: dict) -> str:
     lineas.append(f"⚓ Puerto: {html.escape(c['tienda'])}")
     lineas.append("")
     lineas.append(f"🗺️ <b>Mapa del tesoro:</b> {config.DOMINIO}/c/{c['slug']}/")
+    lineas.append("")
+    lineas.append("#publi")
     return "\n".join(lineas)
 
 
