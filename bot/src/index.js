@@ -163,6 +163,10 @@ async function comando(env, chat, texto) {
     if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
     return paraWhatsapp(env, chat, arg.trim());
   }
+  if (orden === "/resumenwa") {
+    if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
+    return resumenWhatsapp(env, chat, arg.trim());
+  }
   if (orden === "/wafiltro") {
     if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
     return filtroWhatsapp(env, chat, arg.trim());
@@ -236,8 +240,8 @@ async function comando(env, chat, texto) {
 // botines con el formato de WhatsApp (*negrita*, ~tachado~) y el admin los pega.
 const WA_DIAS = 3; // no repetir un chollo en WhatsApp durante estos días
 const WA_CANAL = "https://whatsapp.com/channel/0029VbEGpKf0VycEispvsK3U";
-const WA_HORAS = [11, 17, 21]; // horas de Madrid a las que el bot manda la tanda sola al admin
-const WA_POR_TANDA = 3;
+const WA_HORAS = [20]; // hora de Madrid a la que el bot manda al admin el resumen del día
+const WA_RESUMEN = 5;   // botines en el resumen diario
 
 function horaMadrid(ms = Date.now()) {
   const f = new Intl.DateTimeFormat("es-ES", { timeZone: "Europe/Madrid", hour: "numeric", minute: "numeric", hourCycle: "h23" });
@@ -245,31 +249,84 @@ function horaMadrid(ms = Date.now()) {
   return { h, m };
 }
 
-// el cron va cada 15 min: en el primer cuarto de cada hora de WA_HORAS manda la tanda al admin
+// el cron va cada 15 min: en el primer cuarto de cada hora de WA_HORAS manda el resumen al admin
 async function whatsappAutomatico(env) {
   const { h, m } = horaMadrid();
   if (!env.ADMIN_ID || !WA_HORAS.includes(h) || m >= 15) return;
   const marca = `wa-tanda:${new Date().toISOString().slice(0, 10)}:${h}`;
   if (await env.ALERTAS.get(marca)) return;
   await env.ALERTAS.put(marca, "1", { expirationTtl: 86400 });
-  await paraWhatsapp(env, env.ADMIN_ID, (await env.ALERTAS.get("wa-filtro")) || "", WA_POR_TANDA);
+  await resumenWhatsapp(env, env.ADMIN_ID);
 }
 
-// /wafiltro switch 2 → las tandas para WhatsApp solo traen eso · /wafiltro todo → sin filtro
+// los mejores botines que no hayan salido en WhatsApp en WA_DIAS días (sin repetir producto)
+async function mejoresParaWhatsapp(env, filtro, n) {
+  const todos = await chollos(env);
+  const usados = new Set((await env.ALERTAS.list({ prefix: "wa:" })).keys.map((k) => k.name.slice(3)));
+  // misma puntuación que el motor: rebaja ponderada por el ahorro en euros
+  const puntos = (c) => c.descuento * Math.log1p(Math.max(c.precio_ref - c.precio, 0));
+  const vistos = new Set(), elegidos = [];
+  for (const c of todos.filter((c) => !usados.has(c.clave) && c.precio_ref > c.precio && (!filtro || encaja(filtro, c)))
+    .sort((a, b) => puntos(b) - puntos(a))) {
+    const nombre = normaliza(c.titulo).slice(0, 40);
+    if (vistos.has(nombre)) continue;
+    vistos.add(nombre);
+    elegidos.push(c);
+    if (elegidos.length === n) break;
+  }
+  return elegidos;
+}
+
+const NUMEROS = ["1️⃣", "2️⃣", "3️⃣", "4️⃣", "5️⃣", "6️⃣", "7️⃣", "8️⃣", "9️⃣", "🔟"];
+
+function textoResumen(lista) {
+  const dia = new Intl.DateTimeFormat("es-ES", { timeZone: "Europe/Madrid", weekday: "long", day: "numeric", month: "long" }).format(new Date());
+  const items = lista.map((c, i) => {
+    const antes = c.tienda_ref ? `en ${c.tienda_ref}: ${euros(c.precio_ref)}` : `~${euros(c.precio_ref)}~`;
+    return `${NUMEROS[i]} *${c.titulo}*
+💰 *${euros(c.precio)}* (-${c.descuento}%) · ${antes}
+⚓ ${c.tienda} · 🗺️ ${c.url}`;
+  }).join("\n\n");
+  return `💰 *LOS ${lista.length} BOTINES DEL DÍA*
+_${dia}_
+
+${items}
+
+🔔 ¿Solo quieres los de tu consola? Crea una alerta gratis: t.me/BotinGamerBot
+🎁 Juegos gratis hoy: botingamer.es/juegos-gratis/
+
+#publi`;
+}
+
+// /resumenwa [filtro] — un solo mensaje con los 5 mejores del día, listo para pegar en el canal de WhatsApp
+async function resumenWhatsapp(env, chat, arg = "") {
+  const texto_filtro = (arg || "").trim() || (await env.ALERTAS.get("wa-filtro")) || "";
+  const filtro = texto_filtro ? interpretar(texto_filtro) : null;
+  const elegidos = await mejoresParaWhatsapp(env, filtro, WA_RESUMEN);
+  if (!elegidos.length) return responder(env, chat, "No hay botines nuevos para el resumen de WhatsApp ahora mismo.");
+  const texto = textoResumen(elegidos);
+  await tg(env, "sendMessage", { chat_id: chat, text: "📲 *Resumen del día para WhatsApp*\nPulsa «📤 Publicar en WhatsApp», elige el canal *Botín Gamer* y envía. Son 3 toques.",
+    parse_mode: "Markdown" });
+  await tg(env, "sendMessage", { chat_id: chat, text: texto, link_preview_options: { is_disabled: true },
+    reply_markup: { inline_keyboard: [[{ text: "📤 Publicar en WhatsApp", url: "https://wa.me/?text=" + encodeURIComponent(texto) }]] } });
+  for (const c of elegidos) await env.ALERTAS.put("wa:" + c.clave, "1", { expirationTtl: WA_DIAS * 86400 });
+}
+
+// /wafiltro switch 2 → el resumen de WhatsApp solo trae eso · /wafiltro todo → sin filtro
 async function filtroWhatsapp(env, chat, arg) {
   if (!arg) {
     const f = await env.ALERTAS.get("wa-filtro");
-    return responder(env, chat, f ? `📲 Las tandas de WhatsApp solo traen: *${describir(interpretar(f))}*\n\`/wafiltro todo\` para quitarlo.`
-      : "📲 Las tandas de WhatsApp traen de todo.\nEjemplos: `/wafiltro switch 2` · `/wafiltro ps5` · `/wafiltro retro` · `/wafiltro switch 2 mario`");
+    return responder(env, chat, f ? `📲 El resumen de WhatsApp solo trae: *${describir(interpretar(f))}*\n\`/wafiltro todo\` para quitarlo.`
+      : "📲 El resumen de WhatsApp trae de todo.\nEjemplos: `/wafiltro switch 2` · `/wafiltro ps5` · `/wafiltro retro` · `/wafiltro switch 2 mario`");
   }
   if (/^(todo|nada|quitar|off)$/i.test(arg)) {
     await env.ALERTAS.delete("wa-filtro");
-    return responder(env, chat, "📲 Filtro quitado: las tandas de WhatsApp vuelven a traer de todo.");
+    return responder(env, chat, "📲 Filtro quitado: el resumen de WhatsApp vuelve a traer de todo.");
   }
   const a = interpretar(arg);
   if (!a.q && !a.plat && a.max == null) return responder(env, chat, "No he entendido el filtro. Ejemplo: `/wafiltro switch 2`");
   await env.ALERTAS.put("wa-filtro", arg);
-  return responder(env, chat, `📲 Hecho: las tandas de WhatsApp (${WA_HORAS.map((h) => h + ":00").join(", ")} y \`/whatsapp\`) solo traerán *${describir(a)}*.`);
+  return responder(env, chat, `📲 Hecho: el resumen de WhatsApp (${WA_HORAS.map((h) => h + ":00").join(", ")}) y \`/whatsapp\` solo traerán *${describir(a)}*.`);
 }
 
 function textoWhatsapp(c) {
@@ -286,12 +343,7 @@ async function paraWhatsapp(env, chat, arg, cuantos) {
   n = Math.min(Math.max(n, 1), 10);
   if (!texto_filtro) texto_filtro = (await env.ALERTAS.get("wa-filtro")) || "";
   const filtro = texto_filtro ? interpretar(texto_filtro) : null;
-  const todos = await chollos(env);
-  const usados = new Set((await env.ALERTAS.list({ prefix: "wa:" })).keys.map((k) => k.name.slice(3)));
-  // misma puntuación que el motor: rebaja ponderada por el ahorro en euros
-  const puntos = (c) => c.descuento * Math.log1p(Math.max(c.precio_ref - c.precio, 0));
-  const elegidos = todos.filter((c) => !usados.has(c.clave) && c.precio_ref > c.precio && (!filtro || encaja(filtro, c)))
-    .sort((a, b) => puntos(b) - puntos(a)).slice(0, n);
+  const elegidos = await mejoresParaWhatsapp(env, filtro, n);
   const de = filtro ? ` de ${describir(filtro)}` : "";
   if (!elegidos.length) return responder(env, chat, `No hay botines nuevos${de} para WhatsApp ahora mismo. Prueba más tarde.`);
   await responder(env, chat, `📲 *${elegidos.length} botines${de} para WhatsApp*\nEn cada uno: pulsa «📤 Enviar a WhatsApp» y elige el canal, o mantén pulsado → Copiar → pégalo en el canal. No se repetirán en ${WA_DIAS} días.`,
@@ -304,7 +356,7 @@ async function paraWhatsapp(env, chat, arg, cuantos) {
   }
 }
 
-const PROGRAMABLES = ["/whatsapp", "/ig", "/ali", "/amazon", "/playasia", "/cupones", "/bienvenida"];
+const PROGRAMABLES = ["/whatsapp", "/resumenwa", "/ig", "/ali", "/amazon", "/playasia", "/cupones", "/bienvenida"];
 const USO_PROGRAMAR = "Uso: `/programar [hoy|mañana|DD/MM] HH:MM <comando>`\nEjemplos:\n" +
   "`/programar 21:30 /ig https://www.instant-gaming.com/es/... 9,99 29,99 Elden Ring PC`\n" +
   "`/programar mañana 10:00 /ali https://s.click.aliexpress.com/e/_abc 39,90 59 Anbernic RG35XX`\n" +
