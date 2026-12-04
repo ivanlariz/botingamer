@@ -41,6 +41,8 @@ def texto_post(c: dict) -> str:
     if c.get("minimo_historico"):
         lineas.append("📜 El precio más bajo jamás visto")
     lineas.append(f"⚓ Puerto: {html.escape(c['tienda'])}")
+    if c.get("envio_rapido"):
+        lineas.append("🚚 Envío rápido: llega en 5 días o menos")
     lineas.append("")
     lineas.append(f"🗺️ <b>Mapa del tesoro:</b> {config.DOMINIO}/c/{c['slug']}/")
     lineas.append("")

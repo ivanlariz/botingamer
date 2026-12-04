@@ -101,6 +101,8 @@ def analizar(productos: list[Producto]) -> list[dict]:
         d["ahorro"] = round(referencia - p.precio, 2)
         # puntuación: rebaja % ponderada por el ahorro en euros (prima un juego a -40 % sobre una funda a -75 %)
         d["puntos"] = round(descuento * math.log1p(referencia - p.precio), 1)
+        if d.get("envio_rapido"):
+            d["puntos"] = round(d["puntos"] * 1.3, 1)  # prioridad a lo que se envía desde España/UE
         chollos.append(d)
 
     guardar(HISTORIAL, historial)

@@ -58,7 +58,7 @@ def _num(v) -> float | None:
         return None
 
 
-def _producto(p: dict) -> Producto | None:
+def _producto(p: dict, rapido: bool = False) -> Producto | None:
     precio = _num(p.get("target_sale_price") or p.get("sale_price"))
     antes = _num(p.get("target_original_price") or p.get("original_price"))
     url = p.get("promotion_link")
@@ -80,15 +80,17 @@ def _producto(p: dict) -> Producto | None:
         imagen=p.get("product_main_image_url", ""),
         categoria=p.get("second_level_category_name") or p.get("first_level_category_name") or "Accesorios",
         plataforma=plataforma,
+        envio_rapido=rapido,
     )
 
 
-def buscar(palabras: str) -> list[dict]:
+def buscar(palabras: str, rapido: bool = False) -> list[dict]:
+    extra = {"delivery_days": "5"} if rapido else {}  # 5 días o menos: almacenes de España/UE
     datos = _llamar(
         "aliexpress.affiliate.product.query",
         keywords=palabras, page_no=1, page_size=50,
         target_currency="EUR", target_language="ES", ship_to_country="ES",
-        sort="LAST_VOLUME_DESC", tracking_id=config.ALIEXPRESS_TRACKING_ID,
+        sort="LAST_VOLUME_DESC", tracking_id=config.ALIEXPRESS_TRACKING_ID, **extra,
     )
     if "error_response" in datos:
         raise RuntimeError(datos["error_response"].get("code", "error"))
@@ -100,15 +102,17 @@ def leer() -> list[Producto]:
     if not (config.ALIEXPRESS_APP_KEY and config.ALIEXPRESS_APP_SECRET):
         return []
     vistos, productos = set(), []
-    for palabras in BUSQUEDAS:
+    # primero lo que llega rápido (envío desde España/UE): tiene prioridad y se marca como tal
+    for palabras, rapido in [(b, True) for b in BUSQUEDAS] + [(b, False) for b in BUSQUEDAS]:
         try:
-            for p in buscar(palabras):
-                prod = _producto(p)
+            for p in buscar(palabras, rapido):
+                prod = _producto(p, rapido)
                 if prod and prod.id_tienda not in vistos:
                     vistos.add(prod.id_tienda)
                     productos.append(prod)
         except Exception as e:  # una búsqueda fallida no para las demás
             print(f"[aliexpress] «{palabras}» falló: {type(e).__name__} {e}")
     rebajas = sum(1 for p in productos if p.precio_antes)
-    print(f"[aliexpress] {len(productos)} productos, {rebajas} con precio tachado")
+    rapidos = sum(1 for p in productos if p.envio_rapido)
+    print(f"[aliexpress] {len(productos)} productos ({rapidos} con envío rápido), {rebajas} con precio tachado")
     return productos
