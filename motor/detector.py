@@ -75,6 +75,9 @@ def analizar(productos: list[Producto]) -> list[dict]:
         d["descuento"] = descuento
         d["minimo_historico"] = minimo_visto is None or p.precio <= minimo_visto
         d["visto"] = ahora().isoformat()
+        d["desde"] = historial[p.clave][-1][0]          # día en que apareció este precio (estable entre pasadas)
+        d["historial"] = historial[p.clave]
+        d["ahorro"] = round(referencia - p.precio, 2)
         # puntuación: rebaja % ponderada por el ahorro en euros (prima un juego a -40 % sobre una funda a -75 %)
         d["puntos"] = round(descuento * math.log1p(referencia - p.precio), 1)
         chollos.append(d)

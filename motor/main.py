@@ -15,6 +15,7 @@ from motor import config, detector, telegram, web
 from motor.fuentes import tradedoubler
 
 COLA = config.DATOS / "cola.json"
+ACTUALES = config.DATOS / "actuales.json"   # catálogo de chollos vigentes para la web (no se versiona)
 PENDIENTES = config.DATOS / "pendientes.json"
 
 
@@ -35,7 +36,9 @@ def leer_fuentes():
 
 def preparar(productos=None):
     nuevos = detector.analizar(leer_fuentes() if productos is None else productos)
-    print(f"[detector] {len(nuevos)} chollos nuevos")
+    print(f"[detector] {len(nuevos)} chollos vigentes")
+    if nuevos or productos is not None:
+        detector.guardar(ACTUALES, nuevos[:config.MAX_EN_WEB])
 
     cola = detector.cargar(COLA, [])
     limite = datetime.now(timezone.utc) - timedelta(hours=config.CADUCIDAD_COLA_HORAS)

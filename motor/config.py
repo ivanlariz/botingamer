@@ -39,3 +39,4 @@ DESCUENTO_MAXIMO = 90        # por encima, casi siempre es un error del feed
 PRECIO_MINIMO = 5.0          # descarta baratijas
 DIAS_SIN_REPETIR = 7         # no repetir producto salvo que baje más
 CADUCIDAD_COLA_HORAS = 12    # un chollo en cola más viejo que esto se descarta
+MAX_EN_WEB = 600             # chollos vigentes que se muestran en la web

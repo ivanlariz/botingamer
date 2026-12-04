@@ -1,101 +1,365 @@
-"""Genera la web estática de botingamer.es (Cloudflare Pages sirve la carpeta sitio/).
+"""Genera la web estática de botingamer.es (Cloudflare Pages publica la carpeta sitio/).
 
-- /                 portada con los últimos chollos
-- /c/<slug>/        ficha de cada chollo (el post de Telegram enlaza aquí)
-- /ir/<clave>       redirección 302 al enlace de afiliado (fichero _redirects);
-                    solo se llega con un clic del usuario en la ficha
+Páginas:
+  /                         portada: destacados + todos los chollos con filtros
+  /plataforma/<slug>/       chollos de PS5, Switch 2, Xbox...
+  /categoria/<slug>/        juegos, consolas, accesorios...
+  /c/<slug>/                ficha de cada chollo (los posts de Telegram enlazan aquí)
+  /alertas/                 cómo funcionan las alertas
+  /ir/<clave>               302 al enlace de afiliado (fichero _redirects), siempre tras un clic
+
+Datos:
+  datos/actuales.json   chollos vigentes (lo escribe main.preparar)
+  datos/chollos.json    chollos publicados en Telegram (su ficha se mantiene aunque caduquen)
 """
 import html
+import json
 import shutil
-from datetime import datetime
-from zoneinfo import ZoneInfo
+from datetime import date
+from urllib.parse import quote
 
 from motor import config
 from motor.detector import cargar, guardar
 from motor.telegram import euros
 
 CHOLLOS = config.DATOS / "chollos.json"
+ACTUALES = config.DATOS / "actuales.json"
 MAX_CHOLLOS = 600
 E = html.escape
+BOT = "BotinGamerBot"
+CANAL = "BotinGamer"
 
+PLATAFORMAS = [  # (slug, nombre corto, nombre largo)
+    ("ps5", "PS5", "PlayStation 5"),
+    ("ps4", "PS4", "PlayStation 4"),
+    ("switch-2", "Switch 2", "Nintendo Switch 2"),
+    ("switch", "Switch", "Nintendo Switch"),
+    ("xbox", "Xbox", "Xbox Series y Xbox One"),
+    ("pc", "PC", "PC"),
+    ("retro", "Retro", "consolas y juegos retro"),
+]
+CATEGORIAS = [  # (slug, nombre, texto)
+    ("juegos", "Juegos", "videojuegos en formato físico"),
+    ("consolas", "Consolas", "consolas y packs"),
+    ("accesorios", "Accesorios", "mandos, auriculares, volantes y más"),
+    ("merchandising", "Merchandising", "figuras, ropa y coleccionables"),
+    ("juegos-de-mesa", "Juegos de mesa", "juegos de mesa y cartas"),
+]
+MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+
+
+# ---------- datos ----------
 
 def registrar(chollo: dict):
-    lista = cargar(CHOLLOS, [])
-    lista = [c for c in lista if c["clave"] != chollo["clave"]]
-    lista.insert(0, chollo)
+    """Guarda un chollo publicado en Telegram para que su ficha no desaparezca."""
+    lista = [c for c in cargar(CHOLLOS, []) if c["clave"] != chollo["clave"]]
+    lista.insert(0, {k: v for k, v in chollo.items() if k != "historial"})
     guardar(CHOLLOS, lista[:MAX_CHOLLOS])
 
 
-def fecha(iso: str) -> str:
-    d = datetime.fromisoformat(iso).astimezone(ZoneInfo(config.ZONA))
-    return d.strftime("%d/%m/%Y %H:%M")
+def plat_slug(c: dict) -> str:
+    p = (c.get("plataforma") or "").lower()
+    if p.startswith("xbox"):
+        return "xbox"
+    return {"ps5": "ps5", "ps4": "ps4", "switch 2": "switch-2", "switch": "switch", "pc": "pc", "retro": "retro"}.get(p, "")
 
 
-def pagina(titulo: str, cuerpo: str, descripcion: str = "", canonica: str = "/") -> str:
+def cat_slug(c: dict) -> str:
+    cat = (c.get("categoria") or "").lower()
+    if cat.startswith("juegos de mesa"):
+        return "juegos-de-mesa"
+    if cat.startswith("juego"):
+        return "juegos"
+    if cat.startswith("consola"):
+        return "consolas"
+    if cat.startswith("accesorio"):
+        return "accesorios"
+    if cat.startswith("catálogo") or "merchand" in cat or "figura" in cat:
+        return "merchandising"
+    return ""
+
+
+def nombre_plat(slug):
+    return next((n for s, n, _ in PLATAFORMAS if s == slug), "")
+
+
+def nombre_cat(slug):
+    return next((n for s, n, _ in CATEGORIAS if s == slug), "")
+
+
+def fecha_corta(dia: str) -> str:
+    d = date.fromisoformat(dia[:10])
+    return f"{d.day} {MESES[d.month - 1]}"
+
+
+# ---------- plantilla ----------
+
+def menu() -> str:
+    plats = "".join(f'<a href="/plataforma/{s}/">{n}</a>' for s, n, _ in PLATAFORMAS)
+    return f"""<header class="cab"><div class="ancho cab-fila">
+<a class="logo" href="/" aria-label="Botín Gamer, inicio"><span class="logo-icono">🎮</span>Botín<b>Gamer</b></a>
+<form class="buscador" action="/" method="get" role="search"><input type="search" name="q" placeholder="Busca un juego, consola o accesorio…" aria-label="Buscar"></form>
+<nav class="cab-acciones"><a class="btn-alerta" href="/alertas/">🔔 Alertas</a><a class="btn-tg" href="https://t.me/{CANAL}">Telegram</a></nav>
+</div><nav class="ancho plataformas" aria-label="Plataformas"><a href="/">Todo</a>{plats}<span class="sep"></span><a href="/categoria/consolas/">Consolas</a><a href="/categoria/accesorios/">Accesorios</a></nav></header>"""
+
+
+def pie() -> str:
+    plats = "".join(f'<li><a href="/plataforma/{s}/">Chollos {n}</a></li>' for s, n, _ in PLATAFORMAS)
+    cats = "".join(f'<li><a href="/categoria/{s}/">{n}</a></li>' for s, n, _ in CATEGORIAS)
+    return f"""<footer class="pie"><div class="ancho pie-cols">
+<div><a class="logo" href="/"><span class="logo-icono">🎮</span>Botín<b>Gamer</b></a>
+<p>Cazamos ofertas de videojuegos, consolas y accesorios en tiendas españolas y las revisamos cada 15 minutos.</p>
+<p><a class="btn-tg" href="https://t.me/{CANAL}">Únete al canal de Telegram</a></p></div>
+<div><h3>Plataformas</h3><ul>{plats}</ul></div>
+<div><h3>Categorías</h3><ul>{cats}</ul></div>
+<div><h3>Botín Gamer</h3><ul><li><a href="/alertas/">Alertas de precio</a></li><li><a href="https://t.me/{CANAL}">Canal de Telegram</a></li>
+<li><a href="https://t.me/BotinGamerRetro">Canal retro</a></li><li><a href="/afiliacion/">Cómo nos financiamos</a></li></ul></div>
+</div><div class="ancho pie-legal">Los enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. Los precios pueden cambiar en cualquier momento; manda el de la tienda.</div></footer>"""
+
+
+def pagina(titulo, cuerpo, desc="", canonica="/", extra_head="", imagen="") -> str:
+    desc = desc or "Chollos de videojuegos, consolas y accesorios gaming revisados cada 15 minutos. Mínimos históricos, alertas de precio y canal de Telegram."
+    og_img = f'<meta property="og:image" content="{E(imagen)}">' if imagen else ""
     return f"""<!DOCTYPE html>
 <html lang="es"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(titulo)}</title>
-<meta name="description" content="{E(descripcion or 'Chollos gaming verificados: consolas, juegos, periféricos y sillas gaming al mejor precio.')}">
+<meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{config.DOMINIO}{canonica}">
-<link rel="stylesheet" href="/estilo.css">
+<meta property="og:title" content="{E(titulo)}"><meta property="og:description" content="{E(desc)}">
+<meta property="og:url" content="{config.DOMINIO}{canonica}"><meta property="og:site_name" content="{config.MARCA}">{og_img}
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
+<link rel="stylesheet" href="/estilo.css">{extra_head}
 </head><body>
-<header><div class="ancho"><a class="logo" href="/">Botín<span>Gamer</span></a>
-<a class="tg" href="https://t.me/BotinGamer">Únete al canal de Telegram</a></div></header>
-<main class="ancho">{cuerpo}</main>
-<footer><div class="ancho">
-<p>Los enlaces de esta web son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. Los precios pueden cambiar en cualquier momento; el que manda es el de la tienda.</p>
-<p><a href="/afiliacion/">Afiliación</a> · <a href="https://t.me/BotinGamer">Telegram</a> · <a href="https://t.me/BotinGamerRetro">Retro</a></p>
-</div></footer>
+{menu()}
+<main>{cuerpo}</main>
+{pie()}
+<script src="/app.js" defer></script>
 </body></html>
 """
 
 
+# ---------- piezas ----------
+
 def tarjeta(c: dict) -> str:
-    img = f'<img src="{E(c["imagen"])}" alt="" loading="lazy">' if c.get("imagen") else '<div class="sinimg">🎮</div>'
-    return f"""<a class="tarjeta" href="/c/{c['slug']}/">{img}
-<div class="info"><h2>{E(c['titulo'])}</h2>
-<p class="precio"><b>{euros(c['precio'])}</b> <s>{euros(c['precio_ref'])}</s> <span class="dto">-{c['descuento']}%</span></p>
-<p class="meta">{E(c['tienda'])} · {fecha(c['visto'])}</p></div></a>"""
+    ps, cs = plat_slug(c), cat_slug(c)
+    img = f'<img src="{E(c["imagen"])}" alt="" loading="lazy">' if c.get("imagen") else '<span class="sinimg">🎮</span>'
+    chapas = ""
+    if ps:
+        chapas += f'<span class="chapa chapa-{ps}">{nombre_plat(ps)}</span>'
+    if c.get("minimo_historico") and len(c.get("historial") or []) > 1:
+        chapas += '<span class="chapa chapa-min">Mínimo</span>'
+    return f"""<article class="tarjeta" data-p="{ps}" data-c="{cs}" data-precio="{c['precio']}" data-dto="{c['descuento']}" data-ahorro="{c.get('ahorro', 0)}" data-pts="{c.get('puntos', 0)}" data-t="{E(c['titulo'].lower())}">
+<a class="t-img" href="/c/{c['slug']}/">{img}<span class="t-dto">-{c['descuento']}%</span></a>
+<div class="t-cuerpo"><div class="t-meta"><span class="tienda">{E(c['tienda'])}</span>{chapas}</div>
+<h3><a href="/c/{c['slug']}/">{E(c['titulo'])}</a></h3>
+<div class="t-precio"><b>{euros(c['precio'])}</b><s>{euros(c['precio_ref'])}</s></div>
+<div class="t-pie"><span class="ahorro">Ahorras {euros(c.get('ahorro') or c['precio_ref'] - c['precio'])}</span>
+<a class="t-ir" href="/ir/{c['clave']}" rel="sponsored nofollow noopener" target="_blank">Ver oferta</a></div></div></article>"""
 
 
-def ficha(c: dict) -> str:
-    img = f'<img class="grande" src="{E(c["imagen"])}" alt="{E(c["titulo"])}">' if c.get("imagen") else ""
-    minimo = '<p class="minimo">📉 Mínimo histórico según nuestro seguimiento</p>' if c.get("minimo_historico") else ""
-    cuerpo = f"""<article class="ficha">{img}<div>
-<h1>{E(c['titulo'])}</h1>
-<p class="precio"><b>{euros(c['precio'])}</b> <s>{euros(c['precio_ref'])}</s> <span class="dto">-{c['descuento']}%</span></p>
-{minimo}
-<p><a class="boton" href="/ir/{c['clave']}" rel="sponsored nofollow">Ir a {E(c['tienda'])}</a></p>
-<p class="aviso">Precio visto el {fecha(c['visto'])}. Puede cambiar; comprueba el precio final en la tienda. #Publicidad</p>
-</div></article>"""
-    desc = f"{c['titulo']} a {euros(c['precio'])} (-{c['descuento']}%) en {c['tienda']}."
-    return pagina(f"{c['titulo']} a {euros(c['precio'])} | {config.MARCA}", cuerpo, desc, f"/c/{c['slug']}/")
+def filtros(plat_fija="", cat_fija="") -> str:
+    chips = '<button class="chip activo" data-f="">Todas</button>' + "".join(
+        f'<button class="chip" data-f="{s}">{n}</button>' for s, n, _ in PLATAFORMAS)
+    chips_html = "" if plat_fija else f'<div class="chips" role="group" aria-label="Plataforma">{chips}</div>'
+    cats = '<option value="">Todo tipo</option>' + "".join(f'<option value="{s}">{n}</option>' for s, n, _ in CATEGORIAS)
+    sel_cat = "" if cat_fija else f'<select id="f-cat" aria-label="Tipo">{cats}</select>'
+    return f"""<div class="filtros" data-plat="{plat_fija}" data-cat="{cat_fija}">{chips_html}
+<div class="filtros-fila"><input id="f-q" type="search" placeholder="Filtrar por nombre…" aria-label="Filtrar por nombre">{sel_cat}
+<select id="f-max" aria-label="Precio máximo"><option value="">Cualquier precio</option><option value="20">Hasta 20 €</option><option value="40">Hasta 40 €</option><option value="70">Hasta 70 €</option><option value="150">Hasta 150 €</option></select>
+<select id="f-orden" aria-label="Ordenar"><option value="pts">Mejores chollos</option><option value="dto">Más descuento</option><option value="ahorro">Más ahorro en €</option><option value="barato">Más baratos</option></select></div>
+<p class="contador"><span id="f-n"></span></p></div>"""
+
+
+def rejilla(lista) -> str:
+    return '<div class="rejilla" id="rejilla">' + "\n".join(tarjeta(c) for c in lista) + '</div><p class="mas"><button id="ver-mas" class="btn-sec">Ver más chollos</button></p><p class="vacio" id="vacio" hidden>No hay chollos con esos filtros ahora mismo. Prueba con otros o <a href="/alertas/">crea una alerta</a>.</p>'
+
+
+def banda_alertas() -> str:
+    return f"""<section class="banda"><div><h2>🔔 Que el chollo te encuentre a ti</h2>
+<p>Dinos qué buscas y nuestro bot de Telegram te escribe cuando baje de precio. Sin registro y sin email.</p></div>
+<a class="btn-oro" href="/alertas/">Crear una alerta</a></section>"""
+
+
+def grafico(historial: list, precio_actual: float) -> str:
+    puntos = [(date.fromisoformat(d), p) for d, p in historial]
+    if len(puntos) < 2:
+        return ""
+    x0, x1 = puntos[0][0].toordinal(), max(puntos[-1][0].toordinal(), puntos[0][0].toordinal() + 1)
+    pmin, pmax = min(p for _, p in puntos), max(p for _, p in puntos)
+    pmax = pmax if pmax > pmin else pmin + 1
+    W, H, M = 600, 160, 24
+    fx = lambda d: M + (d.toordinal() - x0) / (x1 - x0) * (W - 2 * M)
+    fy = lambda p: H - M - (p - pmin) / (pmax - pmin) * (H - 2 * M)
+    camino = f"M{fx(puntos[0][0]):.1f},{fy(puntos[0][1]):.1f}"
+    for (d, p), (_, pprev) in zip(puntos[1:], puntos):
+        camino += f" H{fx(d):.1f} V{fy(p):.1f}"
+    camino += f" H{W - M}"  # el último precio sigue vigente hasta hoy
+    return f"""<section class="historial"><h2>Historial de precio</h2>
+<svg viewBox="0 0 {W} {H}" role="img" aria-label="Evolución del precio: mínimo {euros(pmin)}, máximo {euros(pmax)}">
+<line x1="{M}" x2="{W - M}" y1="{fy(pmin):.1f}" y2="{fy(pmin):.1f}" class="g-min"/><path d="{camino}" class="g-linea"/>
+<text x="{W - M}" y="{fy(pmin) - 6:.1f}" text-anchor="end" class="g-txt">mín. {euros(pmin)}</text>
+<text x="{M}" y="{fy(pmax) - 6:.1f}" class="g-txt">{euros(pmax)}</text></svg>
+<p class="nota">Desde que lo seguimos ({fecha_corta(historial[0][0])}).</p></section>"""
+
+
+def ficha(c: dict, relacionados: list, vigente: bool) -> str:
+    ps, cs = plat_slug(c), cat_slug(c)
+    url = f"{config.DOMINIO}/c/{c['slug']}/"
+    migas = '<a href="/">Inicio</a>'
+    if ps:
+        migas += f' › <a href="/plataforma/{ps}/">{nombre_plat(ps)}</a>'
+    elif cs:
+        migas += f' › <a href="/categoria/{cs}/">{nombre_cat(cs)}</a>'
+    img = f'<img src="{E(c["imagen"])}" alt="{E(c["titulo"])}">' if c.get("imagen") else '<span class="sinimg">🎮</span>'
+    chapas = "".join(x for x in [
+        f'<a class="chapa chapa-{ps}" href="/plataforma/{ps}/">{nombre_plat(ps)}</a>' if ps else "",
+        f'<a class="chapa" href="/categoria/{cs}/">{nombre_cat(cs)}</a>' if cs else "",
+        '<span class="chapa chapa-min">Mínimo histórico</span>' if vigente and c.get("minimo_historico") and len(c.get("historial") or []) > 1 else ""])
+    texto_tg = quote(f"{c['titulo']} a {euros(c['precio'])} (-{c['descuento']}%) {url}")
+    alerta = f"https://t.me/{BOT}?start=a_{c['clave']}"
+    if vigente:
+        compra = f"""<div class="caja-precio"><div class="cp-fila"><b>{euros(c['precio'])}</b><s>{euros(c['precio_ref'])}</s><span class="t-dto en-linea">-{c['descuento']}%</span></div>
+<p class="ahorro">Ahorras {euros(c.get('ahorro') or c['precio_ref'] - c['precio'])} · precio visto desde el {fecha_corta(c.get('desde') or c['visto'])}</p>
+<a class="btn-comprar" href="/ir/{c['clave']}" rel="sponsored nofollow noopener" target="_blank">Ver oferta en {E(c['tienda'])}</a>
+<a class="btn-sec ancho-total" href="{alerta}">🔔 Avísame si baja más</a></div>"""
+    else:
+        compra = f"""<div class="caja-precio terminado"><p class="aviso-fin">Esta oferta ha terminado o ha cambiado de precio.</p>
+<p>La vimos a <b>{euros(c['precio'])}</b> (antes {euros(c['precio_ref'])}).</p>
+<a class="btn-sec ancho-total" href="{alerta}">🔔 Avísame si vuelve a bajar</a>
+<a class="btn-sec ancho-total" href="/ir/{c['clave']}" rel="sponsored nofollow noopener" target="_blank">Ver precio actual en {E(c['tienda'])}</a></div>"""
+    rel = ""
+    if relacionados:
+        rel = f'<section><h2 class="titulo-sec">Más chollos {("de " + nombre_plat(ps)) if ps else "parecidos"}</h2><div class="rejilla">{"".join(tarjeta(r) for r in relacionados)}</div></section>'
+    ld = {"@context": "https://schema.org", "@type": "Product", "name": c["titulo"], "image": c.get("imagen") or None,
+          "sku": c.get("id_tienda"), "gtin13": c.get("ean") or None,
+          "offers": {"@type": "Offer", "price": f"{c['precio']:.2f}", "priceCurrency": "EUR", "url": url,
+                     "availability": "https://schema.org/InStock" if vigente else "https://schema.org/OutOfStock",
+                     "seller": {"@type": "Organization", "name": c["tienda"]}}}
+    ld = {k: v for k, v in ld.items() if v}
+    cuerpo = f"""<div class="ancho"><nav class="migas" aria-label="Ruta">{migas}</nav>
+<article class="ficha"><div class="ficha-img">{img}</div><div class="ficha-info">
+<div class="t-meta">{chapas}</div><h1>{E(c['titulo'])}</h1><p class="tienda-txt">Vendido por <b>{E(c['tienda'])}</b></p>
+{compra}
+<div class="compartir"><span>Compartir:</span><a href="https://t.me/share/url?url={quote(url)}&text={texto_tg}">Telegram</a><a href="https://wa.me/?text={texto_tg}">WhatsApp</a><button class="copiar" data-url="{url}">Copiar enlace</button></div>
+<p class="nota">#Publicidad · El precio lo comprueba un robot cada 15 minutos y puede cambiar en cualquier momento: manda el de la tienda al pagar.</p>
+</div></article>
+{grafico(c.get('historial') or [], c['precio']) if vigente else ''}
+{rel}
+{banda_alertas()}</div>
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>"""
+    desc = f"{c['titulo']} a {euros(c['precio'])} (-{c['descuento']}%) en {c['tienda']}. Antes {euros(c['precio_ref'])}."
+    return pagina(f"{c['titulo']} a {euros(c['precio'])} (-{c['descuento']}%) | {config.MARCA}", cuerpo, desc, f"/c/{c['slug']}/", imagen=c.get("imagen", ""))
+
+
+def listado(titulo, intro, lista, canonica, plat="", cat="") -> str:
+    cuerpo = f"""<div class="ancho"><nav class="migas"><a href="/">Inicio</a> › {E(titulo)}</nav>
+<section class="cabecera-lista"><h1>{E(titulo)}</h1><p>{E(intro)}</p></section>
+{filtros(plat, cat)}{rejilla(lista)}{banda_alertas()}</div>"""
+    return pagina(f"{titulo}: ofertas de hoy | {config.MARCA}", cuerpo, intro, canonica)
+
+
+def portada(lista) -> str:
+    n = len(lista)
+    ahorro_medio = round(sum(c["descuento"] for c in lista) / n) if n else 0
+    destacado = lista[0] if lista else None
+    dest_html = ""
+    if destacado:
+        d = destacado
+        img = f'<img src="{E(d["imagen"])}" alt="">' if d.get("imagen") else ""
+        dest_html = f"""<a class="destacado" href="/c/{d['slug']}/"><span class="etiqueta">★ Chollo destacado</span>{img}
+<div><h2>{E(d['titulo'])}</h2><p class="t-precio"><b>{euros(d['precio'])}</b><s>{euros(d['precio_ref'])}</s><span class="t-dto en-linea">-{d['descuento']}%</span></p><p class="tienda-txt">{E(d['tienda'])}</p></div></a>"""
+    plats = "".join(
+        f'<a class="acceso" href="/plataforma/{s}/"><b>{n_}</b><span>{sum(1 for c in lista if plat_slug(c) == s)} chollos</span></a>'
+        for s, n_, _ in PLATAFORMAS)
+    top = "".join(tarjeta(c) for c in lista[1:9])
+    cuerpo = f"""<section class="heroe"><div class="ancho heroe-fila"><div>
+<p class="sobretitulo">● Revisado cada 15 minutos</p>
+<h1>Los mejores chollos gaming, <span>sin perder el tiempo</span></h1>
+<p class="lead">Juegos, consolas y accesorios con descuento de verdad en tiendas españolas. Comparamos con el precio anterior y te avisamos de los mínimos históricos.</p>
+<p class="heroe-cta"><a class="btn-oro" href="#chollos">Ver chollos</a><a class="btn-claro" href="https://t.me/{CANAL}">Canal de Telegram</a><a class="btn-claro" href="/alertas/">🔔 Crear alerta</a></p>
+<div class="stats"><div><b>{n}</b><span>chollos activos</span></div><div><b>{ahorro_medio}%</b><span>descuento medio</span></div><div><b>15 min</b><span>entre revisiones</span></div></div>
+</div>{dest_html}</div></section>
+<div class="ancho"><section class="accesos">{plats}</section>
+<section><h2 class="titulo-sec">🔥 Top chollos ahora</h2><div class="rejilla">{top}</div></section>
+{banda_alertas()}
+<section id="chollos"><h2 class="titulo-sec">Todos los chollos</h2>{filtros()}{rejilla(lista)}</section></div>"""
+    return pagina(f"{config.MARCA} · Chollos de videojuegos, consolas y accesorios", cuerpo)
+
+
+def pagina_alertas() -> str:
+    plats = "".join(f'<li><code>/alerta {n.lower()}</code> — cualquier chollo de {l}</li>' for s, n, l in PLATAFORMAS[:4])
+    cuerpo = f"""<div class="ancho estrecho"><nav class="migas"><a href="/">Inicio</a> › Alertas</nav>
+<section class="cabecera-lista"><h1>🔔 Alertas de precio en Telegram</h1>
+<p>Dinos qué buscas y te escribimos por Telegram en cuanto aparezca un chollo que encaje. Sin registro, sin email y sin apps nuevas.</p></section>
+<div class="pasos"><div><b>1</b><h3>Abre el bot</h3><p>Entra en <a href="https://t.me/{BOT}">@{BOT}</a> y pulsa <em>Iniciar</em>.</p></div>
+<div><b>2</b><h3>Dile qué buscas</h3><p>Escribe <code>/alerta</code> y lo que quieras vigilar: un juego, una consola o una plataforma.</p></div>
+<div><b>3</b><h3>Recibe el aviso</h3><p>Cuando lo cacemos a buen precio te llega un mensaje privado con el enlace.</p></div></div>
+<p class="centro"><a class="btn-oro" href="https://t.me/{BOT}?start=alertas">Crear mi alerta en Telegram</a></p>
+<section class="texto"><h2>Ejemplos</h2><ul>
+<li><code>/alerta zelda</code> — cualquier oferta con «zelda» en el nombre</li>
+<li><code>/alerta dualsense 50</code> — mandos DualSense por 50 € o menos</li>{plats}
+<li><code>/misalertas</code> — ver tus alertas · <code>/borrar 2</code> — quitar la alerta número 2</li></ul>
+<h2>Desde cualquier ficha</h2><p>En cada chollo tienes el botón <b>«🔔 Avísame si baja más»</b>: abre el bot con ese producto ya elegido y te avisamos si baja de precio.</p>
+<h2>Tus datos</h2><p>Solo guardamos tu identificador de Telegram y lo que nos pides vigilar, para poder escribirte. Puedes borrarlo todo cuando quieras con <code>/borrar todo</code>.</p></section>
+<section class="banda"><div><h2>¿Prefieres verlo todo?</h2><p>En el canal publicamos los mejores chollos del día, de 9:00 a 23:00.</p></div><a class="btn-oro" href="https://t.me/{CANAL}">Unirme al canal</a></section></div>"""
+    return pagina(f"Alertas de precio de videojuegos y consolas | {config.MARCA}", cuerpo,
+                  "Crea alertas de precio gratis en Telegram: te avisamos cuando baje el juego o la consola que buscas.", "/alertas/")
+
+
+def pagina_afiliacion() -> str:
+    cuerpo = f"""<div class="ancho estrecho"><nav class="migas"><a href="/">Inicio</a> › Cómo nos financiamos</nav>
+<section class="texto"><h1>Cómo nos financiamos</h1>
+<p>Botín Gamer publica ofertas de videojuegos, consolas y productos gaming. Muchos enlaces son <b>enlaces de afiliado</b>: si compras a través de ellos, la tienda nos paga una pequeña comisión. Tú pagas exactamente lo mismo.</p>
+<p>Por eso cada publicación lleva la etiqueta <b>#Publicidad</b>. Ninguna tienda paga por aparecer ni decide qué publicamos: lo elige un robot según la rebaja real.</p>
+<p>Como Afiliado de Amazon, obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
+<p>Los precios se comprueban de forma automática cada 15 minutos y pueden cambiar en cualquier momento. El precio válido es siempre el que muestra la tienda al pagar.</p></section></div>"""
+    return pagina(f"Cómo nos financiamos | {config.MARCA}", cuerpo, "Botín Gamer se financia con enlaces de afiliado sin coste extra para ti.", "/afiliacion/")
+
+
+# ---------- generación ----------
+
+def escribir(ruta: str, contenido: str):
+    destino = config.SITIO / ruta.strip("/") / "index.html" if ruta.strip("/") else config.SITIO / "index.html"
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    destino.write_text(contenido, encoding="utf-8")
 
 
 def generar():
-    lista = cargar(CHOLLOS, [])
+    actuales = cargar(ACTUALES, [])
+    publicados = cargar(CHOLLOS, [])
+    vigentes = {c["clave"] for c in actuales}
+
     if config.SITIO.exists():
         shutil.rmtree(config.SITIO)
     shutil.copytree(config.ESTATICO, config.SITIO)
 
-    tarjetas = "\n".join(tarjeta(c) for c in lista[:60]) or "<p>Muy pronto, los primeros chollos.</p>"
-    portada = f'<h1 class="titular">Últimos chollos gaming</h1><div class="rejilla">{tarjetas}</div>'
-    (config.SITIO / "index.html").write_text(
-        pagina(f"{config.MARCA} · Chollos gaming verificados", portada), encoding="utf-8")
+    escribir("/", portada(actuales))
+    escribir("/alertas/", pagina_alertas())
+    escribir("/afiliacion/", pagina_afiliacion())
+    urls = ["/", "/alertas/", "/afiliacion/"]
+    for s, n, largo in PLATAFORMAS:
+        lista = [c for c in actuales if plat_slug(c) == s]
+        escribir(f"/plataforma/{s}/", listado(f"Chollos {n}", f"Ofertas de {largo} revisadas cada 15 minutos: juegos, consolas y accesorios con descuento.", lista, f"/plataforma/{s}/", plat=s))
+        urls.append(f"/plataforma/{s}/")
+    for s, n, txt in CATEGORIAS:
+        lista = [c for c in actuales if cat_slug(c) == s]
+        escribir(f"/categoria/{s}/", listado(f"Ofertas en {n.lower()}", f"Chollos en {txt}, revisados cada 15 minutos.", lista, f"/categoria/{s}/", cat=s))
+        urls.append(f"/categoria/{s}/")
 
+    todos = {c["clave"]: c for c in publicados}
+    todos.update({c["clave"]: c for c in actuales})
     redirecciones = []
-    urls = [f"{config.DOMINIO}/"]
-    for c in lista:
-        carpeta = config.SITIO / "c" / c["slug"]
-        carpeta.mkdir(parents=True, exist_ok=True)
-        (carpeta / "index.html").write_text(ficha(c), encoding="utf-8")
+    for c in todos.values():
+        ps = plat_slug(c)
+        rel = [r for r in actuales if r["clave"] != c["clave"] and (plat_slug(r) == ps if ps else cat_slug(r) == cat_slug(c))][:4]
+        escribir(f"/c/{c['slug']}/", ficha(c, rel, c["clave"] in vigentes))
         redirecciones.append(f"/ir/{c['clave']} {c['url_afiliado']} 302")
-        urls.append(f"{config.DOMINIO}/c/{c['slug']}/")
+        urls.append(f"/c/{c['slug']}/")
 
     (config.SITIO / "_redirects").write_text("\n".join(redirecciones) + "\n", encoding="utf-8")
-    mapa = "".join(f"<url><loc>{E(u)}</loc></url>" for u in urls)
+    mapa = "".join(f"<url><loc>{config.DOMINIO}{E(u)}</loc></url>" for u in urls)
     (config.SITIO / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{mapa}</urlset>',
         encoding="utf-8")
-    print(f"[web] {len(lista)} fichas generadas")
+    print(f"[web] {len(actuales)} chollos vigentes, {len(todos)} fichas")
