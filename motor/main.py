@@ -122,7 +122,7 @@ def preparar(productos=None):
     if leidos:
         consolas.guardar(leidos)
         try:
-            fichas = stock_web.leer()  # GAME, PlayStation Direct, TodoConsolas, PcComponentes
+            fichas = stock_web.leer()  # GAME, PS Direct, TodoConsolas, PcComponentes, Coolmod, Amazon
             stock.revisar(leidos, fichas, stock_web.leidas)
             detector.guardar(config.DATOS / "stock_tiendas.json",
                              {"cuando": detector.ahora().isoformat(), **stock_web.resumen})

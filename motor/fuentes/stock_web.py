@@ -3,7 +3,7 @@
 Solo para el aviso y la página de stock (motor/stock.py), no para chollos. Una petición
 normal a cada ficha; si la tienda la bloquea, esa tienda no cuenta en la pasada (no se
 intenta saltar su bloqueo). Las tiendas con feed (MediaMarkt, Xtralife...) van por el feed,
-y El Corte Inglés, Fnac, Carrefour o PcComponentes entrarán por su feed de Awin.
+y El Corte Inglés, Fnac o Carrefour entrarán por su feed de Awin.
 """
 import html as H
 import json
@@ -33,7 +33,15 @@ FICHAS = [
     ("PcComponentes", DIGITAL, "https://www.pccomponentes.com/sony-playstation-5-slim-digital-chasis-e"),
     ("PcComponentes", LECTOR, "https://www.pccomponentes.com/sony-playstation-5-slim-chasis-e"),
     ("PcComponentes", PRO, "https://www.pccomponentes.com/sony-playstation-5-pro"),
+    ("Coolmod", DIGITAL, "https://www.coolmod.com/sony-playstation-5-slim-digital/"),
+    ("Coolmod", PRO, "https://www.coolmod.com/sony-playstation-5-pro/"),
+    ("Amazon", DIGITAL, "https://www.amazon.es/dp/B0FN7ZG39D"),
+    ("Amazon", LECTOR, "https://www.amazon.es/dp/B0CLT54ZNZ"),
+    ("Amazon", PRO, "https://www.amazon.es/dp/B0DHSV68YZ"),
 ]
+AMAZON_TAG = "botingamer-21"
+AMAZON_ES = "A1AT7YVPFBWXBL"   # vendedor Amazon.es: solo cuenta lo que vende Amazon, no revendedores
+
 
 
 def modelo_de(titulo: str) -> str | None:
@@ -56,8 +64,25 @@ def _precio(v) -> float | None:
         return None
 
 
+def _amazon(texto: str) -> dict | None:
+    """Ficha de Amazon: disponible solo si la vende y envía Amazon.es (con «En stock» y precio)."""
+    titulo = re.search(r'id="productTitle"[^>]*>\s*([^<]+?)\s*<', texto)
+    if not titulo:
+        return None
+    precio = re.search(r'priceToPay[^>]*>\s*([\d.]+,\d{2})', texto) or re.search(
+        r'id="corePrice_feature_div".*?class="a-offscreen">([\d.]+,\d{2})', texto, re.S)
+    disp = re.search(r'id="availability"[^>]*>(.{0,600})', texto, re.S)
+    img = re.search(r'"hiRes":"(https://[^"]+)"', texto)
+    disponible = bool(precio and disp and re.search(r"En stock|Quedan", disp.group(1))
+                      and f'"merchantId":"{AMAZON_ES}"' in texto and "buybox-see-all-buying-choices" not in texto)
+    return {"titulo": H.unescape(titulo.group(1)), "precio": _precio(precio.group(1)) if precio else None,
+            "disponible": disponible, "imagen": img.group(1) if img else ""}
+
+
 def _ficha(texto: str) -> dict | None:
     """Nombre, precio y disponibilidad de una ficha de producto (JSON-LD o microdatos)."""
+    if 'id="productTitle"' in texto and "amazon" in texto[:5000].lower():
+        return _amazon(texto)
     info = None
     for bloque in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', texto, re.S):
         try:
@@ -90,6 +115,9 @@ def _ficha(texto: str) -> dict | None:
     boton = re.search(r'data-qa="mfeCtaMain#offer0#finalPrice"[^>]*>([^<]+)<', texto)
     if boton and "€" not in boton.group(1):
         info["disponible"] = False
+    # Coolmod marca InStock en el JSON-LD aunque la ficha diga «Artículo no disponible»
+    if re.search(r"Disponibilidad\s*(?:<[^>]+>\s*)*Artículo no disponible", texto):
+        info["disponible"] = False
     info["titulo"] = re.sub(r"\s*[®™]\s*", " ", H.unescape(info["titulo"])).strip()
     return info
 
@@ -115,6 +143,8 @@ def leer() -> list[dict]:
             print(f"[stock_web] {tienda} {modelo}: HTTP {r.status_code}")
             continue
         info = _ficha(r.text)
+        if info and not info["precio"] and tienda == "Amazon":
+            info["precio"] = PVP[modelo]  # agotada en Amazon: sin precio, se apunta el oficial
         if not info or not info["precio"]:
             resumen.setdefault(tienda, "ficha cambiada")
             print(f"[stock_web] {tienda} {modelo}: no entiendo la ficha")
@@ -124,5 +154,6 @@ def leer() -> list[dict]:
         previo = resumen.get(tienda, "")
         resumen[tienda] = (previo + " · " if previo.startswith("ok") else "ok · ") + f"{modelo}: {estado}"
         print(f"[stock_web] {tienda} {modelo}: {estado} a {info['precio']}€")
-        catalogo.append({"tienda": tienda, "modelo": modelo, "id": url, "url": r.url or url, **info})
+        enlace = f"{url}?tag={AMAZON_TAG}" if tienda == "Amazon" else (r.url or url)
+        catalogo.append({"tienda": tienda, "modelo": modelo, "id": url, "url": enlace, **info})
     return catalogo
