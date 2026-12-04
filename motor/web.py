@@ -29,6 +29,7 @@ CHOLLOS = config.DATOS / "chollos.json"
 ACTUALES = config.DATOS / "actuales.json"
 CONSOLAS = config.DATOS / "consolas.json"
 ARCHIVO_JUEGOS = config.DATOS / "juegos.json"   # juegos con página fija (no se borran nunca)
+ARCHIVO_SECCIONES = config.DATOS / "secciones.json"  # últimos botines de cada plataforma/categoría
 ARCHIVO_FICHAS = config.DATOS / "fichas.json"   # slug de cada ficha que ha existido -> adónde redirige
 CAMPOS_ARCHIVO = ("clave", "slug", "titulo", "tienda", "plataforma", "precio", "descuento", "imagen", "visto")
 MESES_LARGOS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
@@ -37,6 +38,7 @@ MAX_CHOLLOS = 600
 E = html.escape
 BOT = "BotinGamerBot"
 CANAL = "BotinGamer"
+WHATSAPP = "https://whatsapp.com/channel/0029VbEGpKf0VycEispvsK3U"
 
 PLATAFORMAS = [  # (slug, nombre corto, nombre largo)
     ("ps5", "PS5", "PlayStation 5"),
@@ -66,11 +68,39 @@ def registrar(chollo: dict):
     guardar(CHOLLOS, lista[:MAX_CHOLLOS])
 
 
+# Retro: lo que no trae plataforma moderna pero suena a clásico (My Arcade, Atari, mandos de N64…)
+RETRO_TITULO = re.compile(
+    r"\b(retro|suparetron|retron|anbernic|miyoo|retroid|powkiddy|trimui|8bitdo|retrotink|euroconector|scart|"
+    r"nes|snes|super nintendo|famicom|mega ?drive|sega genesis|master system|game ?boy|game gear|nintendo 64|n64|"
+    r"atari|neo ?geo|dreamcast|sega saturn|psx|ps1|playstation classic|mini consola|commodore|c64|amiga|"
+    r"zx spectrum|the spectrum|amstrad|evercade|polymega|analogue pocket|my arcade|recreativa|bartop)\b", re.I)
+NO_RETRO = re.compile(r"bolso|mochila|ri[ñn]onera|libro|lego|camiseta|sudadera|taza|peluche|retroilumin", re.I)
+
+
 def plat_slug(c: dict) -> str:
     p = (c.get("plataforma") or "").lower()
     if p.startswith("xbox"):
         return "xbox"
-    return {"ps5": "ps5", "ps4": "ps4", "switch 2": "switch-2", "switch": "switch", "pc": "pc", "retro": "retro"}.get(p, "")
+    s = {"ps5": "ps5", "ps4": "ps4", "switch 2": "switch-2", "switch": "switch", "pc": "pc", "retro": "retro"}.get(p, "")
+    if not s and RETRO_TITULO.search(c.get("titulo", "")) and not NO_RETRO.search(c.get("titulo", "")):
+        return "retro"
+    return s
+
+
+# Subpáginas de Retro: /plataforma/retro/<sub>/
+_PORTATIL = re.compile(r"port[aá]til|pocket|anbernic|miyoo|retroid|powkiddy|trimui|handheld|\brg ?\d|game ?boy", re.I)
+_MANDO = re.compile(r"mando|8bitdo|controller|joystick|arcade stick|cable|euroconector|scart|adaptador|retrotink|hdmi|cargador|funda", re.I)
+
+
+def retro_tipo(c: dict) -> str:
+    t = c.get("titulo", "")
+    if cat_slug(c) == "juegos" or re.search(r"cartucho", t, re.I):
+        return "juegos"
+    if _PORTATIL.search(t):
+        return "portatiles"
+    if (_MANDO.search(t) and not re.search(r"consola", t, re.I)) or cat_slug(c) == "accesorios":
+        return "mandos"
+    return "mini-consolas"
 
 
 def cat_slug(c: dict) -> str:
@@ -189,7 +219,7 @@ def pie() -> str:
 <div><h3>Plataformas</h3><ul>{plats}</ul></div>
 <div><h3>Categorías</h3><ul>{cats}</ul></div>
 <div><h3>Botín Gamer</h3><ul><li><a href="/alertas/">Alertas de precio</a></li><li><a href="/precios/">Precio de consolas hoy</a></li><li><a href="https://t.me/{CANAL}">Canal de Telegram</a></li>
-<li><a href="https://t.me/BotinGamerRetro">Canal retro</a></li><li><a href="/afiliacion/">Cómo nos financiamos</a></li></ul></div>
+<li><a href="{WHATSAPP}">Canal de WhatsApp</a></li><li><a href="https://t.me/BotinGamerRetro">Canal retro</a></li><li><a href="/afiliacion/">Cómo nos financiamos</a></li></ul></div>
 </div><div class="ancho pie-legal">Los enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. Los precios pueden cambiar en cualquier momento; manda el de la tienda.<br><a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · <a href="/cookies/">Cookies</a></div></footer>"""
 
 
@@ -262,6 +292,81 @@ TEXTOS = {
     "accesorios": ("Mandos, auriculares, volantes, cargadores, fundas y todo tipo de accesorios gaming con descuento.", []),
     "merchandising": ("Figuras, ropa, peluches y coleccionables de tus juegos favoritos, con descuento.", []),
     "juegos-de-mesa": ("Juegos de mesa y de cartas con descuento en tiendas españolas.", []),
+}
+
+# ---------- SEO a fondo de las páginas principales (título, H1, guía y FAQ propias) ----------
+SEO = {
+    "retro": {
+        "title": "Consolas retro en oferta: portátiles, mini consolas y mandos | Botín Gamer",
+        "h1": "Consolas retro en oferta: portátiles, mini consolas y mandos",
+        "desc": "Ofertas de consolas retro portátiles (Anbernic, Miyoo, Retroid), mini consolas Atari y My Arcade, mandos 8BitDo y juegos clásicos. Precios revisados cada 15 minutos.",
+        "texto": "Consolas retro portátiles como Anbernic, Miyoo o Retroid, mini consolas de Atari, My Arcade o Sega, mandos 8BitDo y juegos clásicos con descuento en tiendas españolas y en AliExpress. Revisamos los precios cada 15 minutos y solo publicamos rebajas de verdad.",
+        "guia": """<h2>Cómo elegir una consola retro</h2>
+<p>Hay tres grandes tipos de consola retro, y cada una encaja con un tipo de jugador:</p>
+<ul>
+<li><b>Portátiles de emulación</b> (Anbernic, Miyoo, Retroid, TrimUI, Powkiddy): pantalla y batería propias. Las de entrada mueven bien hasta PlayStation 1; las de gama media llegan a PSP, Nintendo DS y Dreamcast, y las más potentes, con Android, se atreven con GameCube o PS2. Son las que más bajan de precio en AliExpress, sobre todo con cupón.</li>
+<li><b>Mini consolas y consolas «plug &amp; play»</b> (Atari 2600+, My Arcade, The Spectrum, Evercade…): se conectan a la tele o traen pantalla y llevan juegos oficiales incluidos. Son el regalo retro clásico y bajan mucho en Black Friday y rebajas.</li>
+<li><b>Hardware para tus consolas originales</b>: mandos 8BitDo, réplicas de mandos de Nintendo 64 o Super Nintendo, cables euroconector RGB y escaladores para conectar la consola de siempre a una tele moderna.</li>
+</ul>
+<h2>Qué mirar antes de comprar</h2>
+<ul>
+<li><b>Hasta qué sistema emula.</b> Es lo que más marca el precio: no pagues de más por potencia que no vas a usar si solo juegas a 8 y 16 bits.</li>
+<li><b>Pantalla.</b> Las 4:3 son ideales para consolas clásicas; las panorámicas, para PSP y sistemas posteriores.</li>
+<li><b>Controles.</b> Si vas a jugar a PlayStation o Nintendo 64 te harán falta dos palancas analógicas.</li>
+<li><b>Juegos.</b> Las mini consolas oficiales traen juegos con licencia. En las portátiles de emulación debes usar copias de seguridad de juegos que tengas.</li>
+</ul>
+<h2>Cuándo bajan de precio</h2>
+<p>Las portátiles retro de AliExpress caen sobre todo en el 11.11, el Black Friday y las campañas de aniversario de marzo, casi siempre con cupones que se suman al descuento. Las mini consolas de tiendas españolas bajan en Black Friday, Navidad y rebajas de enero. Si buscas un modelo concreto, <a href="/alertas/">crea una alerta</a> y te avisamos por Telegram en cuanto baje. También tenemos un canal solo de retro: <a href="https://t.me/BotinGamerRetro">@BotinGamerRetro</a>.</p>""",
+        "faq": [
+            ("¿Qué consola retro portátil comprar?", "Depende de hasta qué sistemas quieras emular: las de gama de entrada (Miyoo Mini, Anbernic RG35XX) van bien hasta PlayStation 1; las de gama media llegan a PSP y Dreamcast, y las más potentes, con Android (Retroid Pocket, Anbernic de gama alta), llegan a GameCube o PS2."),
+            ("¿Dónde están más baratas las consolas retro?", "Las portátiles de emulación suelen estar más baratas en AliExpress, sobre todo con cupones en el 11.11 y en Black Friday. Las mini consolas oficiales (Atari, My Arcade, The Spectrum) se encuentran a buen precio en tiendas españolas como MediaMarkt o Xtralife."),
+            ("¿Es legal una consola retro?", "Sí, las consolas son legales. Las mini consolas oficiales traen juegos con licencia; en las portátiles de emulación lo legal es usar copias de seguridad de juegos que ya tienes."),
+            ("¿Qué mando sirve para jugar a juegos retro?", "Los mandos 8BitDo son los más populares: imitan a los de NES, Super Nintendo o Mega Drive y funcionan en PC, Switch, móvil y muchas portátiles retro."),
+            ("¿Cómo conecto una consola antigua a una tele moderna?", "Lo más sencillo es un cable HDMI específico para tu consola; para la mejor imagen, un cable euroconector RGB con un escalador como RetroTINK."),
+            ("¿Cada cuánto se actualizan estas ofertas?", "Revisamos los precios cada 15 minutos. Las ofertas que caducan desaparecen de la lista, pero abajo dejamos las últimas que hemos visto como referencia de precio."),
+        ],
+    },
+}
+
+# Subpáginas: plataforma -> (función que da el tipo, [(slug, nombre, seo)])
+SUBPAGINAS = {
+    "retro": (retro_tipo, [
+        ("portatiles", "Consolas retro portátiles", {
+            "title": "Consolas retro portátiles en oferta: Anbernic, Miyoo, Retroid | Botín Gamer",
+            "h1": "Consolas retro portátiles en oferta",
+            "desc": "Ofertas de consolas retro portátiles Anbernic, Miyoo, Retroid, TrimUI y My Arcade. Te avisamos cuando bajan de precio.",
+            "texto": "Portátiles de emulación como Anbernic, Miyoo Mini, Retroid Pocket o TrimUI, y portátiles con juegos incluidos de My Arcade, con descuento. Revisamos los precios cada 15 minutos.",
+            "faq": [
+                ("¿Cuál es la mejor consola retro portátil calidad-precio?", "Para empezar, las Miyoo Mini y las Anbernic RG35XX son las más recomendadas: baratas y muy capaces hasta PlayStation 1. Si quieres PSP, Dreamcast o GameCube, mira las Retroid Pocket o las Anbernic con Android."),
+                ("¿Cuándo bajan de precio las Anbernic y Miyoo?", "Sobre todo en el 11.11 y el Black Friday de AliExpress, con cupones que se suman al descuento. Crea una alerta y te avisamos."),
+            ]}),
+        ("mini-consolas", "Mini consolas retro", {
+            "title": "Mini consolas retro en oferta: Atari, My Arcade, Spectrum | Botín Gamer",
+            "h1": "Mini consolas retro en oferta",
+            "desc": "Mini consolas y consolas retro plug & play con juegos incluidos (Atari, My Arcade, The Spectrum, Evercade) con descuento real.",
+            "texto": "Mini consolas y consolas plug & play con juegos clásicos incluidos: Atari 2600+, My Arcade, The Spectrum, Evercade y más, con descuento en tiendas españolas.",
+            "faq": [
+                ("¿Qué mini consola retro regalar?", "Si quien la recibe jugó en los 80, una Atari o una The Spectrum; para arcade, las My Arcade con licencias como Pac-Man o Street Fighter; y si quieres ampliar con cartuchos, Evercade."),
+                ("¿Las mini consolas se conectan a la tele?", "La mayoría sí, por HDMI. Las My Arcade «Micro Player» o «Pocket Player» traen su propia pantalla."),
+            ]}),
+        ("mandos", "Mandos y accesorios retro", {
+            "title": "Mandos retro y accesorios en oferta: 8BitDo, N64, cables RGB | Botín Gamer",
+            "h1": "Mandos y accesorios retro en oferta",
+            "desc": "Ofertas en mandos 8BitDo, réplicas de mandos de Nintendo 64 y Super Nintendo, cables euroconector RGB y adaptadores para consolas antiguas.",
+            "texto": "Mandos 8BitDo, réplicas de mandos clásicos, cables euroconector RGB, escaladores y adaptadores para jugar con tus consolas de siempre en una tele moderna.",
+            "faq": [
+                ("¿Qué mando retro comprar para PC o Switch?", "Los 8BitDo SN30 Pro y Ultimate son los más versátiles: funcionan en PC, Switch, móvil y muchas portátiles retro."),
+                ("¿Hay mandos inalámbricos para Nintendo 64?", "Sí, hay réplicas inalámbricas como los Hyperkin Admiral o los 8BitDo 64 que funcionan en la consola original con su receptor o en Switch y PC."),
+            ]}),
+        ("juegos", "Juegos retro", {
+            "title": "Juegos retro en oferta: recopilatorios y clásicos | Botín Gamer",
+            "h1": "Juegos retro y recopilatorios en oferta",
+            "desc": "Juegos retro, recopilatorios clásicos y cartuchos con descuento: NES, Atari, Neo Geo y más.",
+            "texto": "Recopilatorios de clásicos, cartuchos nuevos para consolas antiguas y juegos de estilo retro con descuento.",
+            "faq": [
+                ("¿Se siguen haciendo juegos para consolas antiguas?", "Sí, hay editoras que lanzan cartuchos nuevos para NES, Super Nintendo o Mega Drive, y muchos recopilatorios de clásicos para consolas actuales."),
+            ]}),
+    ]),
 }
 
 
@@ -406,13 +511,69 @@ def ficha(c: dict, relacionados: list, vigente: bool, juego: tuple | None = None
     return pagina(f"{titulo_unico(c)} | {config.MARCA}", cuerpo, desc, f"/c/{c['slug']}/", imagen=c.get("imagen", ""))
 
 
-def listado(titulo, intro, lista, canonica, plat="", cat="") -> str:
+def hoy_largo() -> str:
+    d = date.today()
+    return f"{d.day} de {MESES_LARGOS[d.month - 1]} de {d.year}"
+
+
+def itemlist_ld(lista) -> str:
+    return ld_json({"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
+        {"@type": "ListItem", "position": i, "url": f"{config.DOMINIO}/c/{c['slug']}/", "name": c["titulo"]}
+        for i, c in enumerate(lista[:30], 1)]})
+
+
+def vistos_html(vistos, vivas, juego_de, nombre) -> str:
+    """Botines de esta sección que ya caducaron: así la página nunca se queda vacía."""
+    if not vistos:
+        return ""
+    filas = []
+    for o in vistos:
+        if o["slug"] in vivas:
+            prod = f'<a href="/c/{o["slug"]}/">{E(o["titulo"])}</a>'
+        elif o["clave"] in juego_de:
+            prod = f'<a href="/juego/{juego_de[o["clave"]][0]}/">{E(o["titulo"])}</a>'
+        else:
+            prod = E(o["titulo"])
+        filas.append(f'<tr><td>{prod}</td><td>{E(o["tienda"])}</td><td class="num">{euros(o["precio"])} '
+                     f'<small>(-{o["descuento"]}%)</small></td><td>{fecha_corta(o["visto"][:10]) if o.get("visto") else ""}</td></tr>')
+    return (f'<section class="vistos"><h2>Últimos botines de {E(nombre)} que hemos visto</h2>'
+            '<p>Precios a los que los vimos: sirven de referencia para saber cuándo una oferta es buena de verdad.</p>'
+            '<table class="comparador"><thead><tr><th>Producto</th><th>Tienda</th><th>Precio visto</th><th>Fecha</th></tr></thead><tbody>'
+            + "".join(filas) + "</tbody></table></section>")
+
+
+def listado(titulo, intro, lista, canonica, plat="", cat="", seo=None, migas=(), subs=(),
+            vistos=(), vivas=frozenset(), juego_de=None, juegos=()) -> str:
+    """Página de plataforma, categoría o subcategoría.
+
+    seo: dict opcional con title, h1, desc, texto, faq y guia (HTML con <h2>) para afinar la página.
+    migas: pasos intermedios [(nombre, ruta)] entre Inicio y esta página.
+    subs: [(nombre, ruta, n)] subpáginas; vistos: ofertas ya caducadas; juegos: [(nombre, slug)].
+    """
     texto, preguntas = TEXTOS.get(plat or cat, (intro, []))
-    cuerpo = f"""<div class="ancho"><nav class="migas"><a href="/">Inicio</a> › {E(titulo)}</nav>
-<section class="cabecera-lista"><h1>{E(titulo)}</h1><p>{E(texto)}</p></section>
-{filtros(plat, cat)}{rejilla(lista)}{banda_alertas()}{faq_html(preguntas) if preguntas else ""}</div>
-{migas_ld([("Inicio", "/"), (titulo, canonica)])}"""
-    return pagina(f"{titulo}: ofertas de hoy | {config.MARCA}", cuerpo, intro, canonica)
+    seo = seo or {}
+    texto, preguntas = seo.get("texto", texto), seo.get("faq", preguntas)
+    h1 = seo.get("h1", titulo)
+    pasos = [("Inicio", "/"), *migas, (titulo, canonica)]
+    migas_html = " › ".join(f'<a href="{r}">{E(n)}</a>' for n, r in pasos[:-1]) + f" › {E(titulo)}"
+    subs_html = ""
+    if subs:
+        subs_html = '<nav class="subs" aria-label="Secciones">' + "".join(
+            f'<a href="{r}">{E(n)}{f" <small>{k}</small>" if k else ""}</a>' for n, r, k in subs) + "</nav>"
+    n = len(lista)
+    estado = (f'<p class="actualizado">{n} oferta{"s" if n != 1 else ""} activa{"s" if n != 1 else ""} · actualizado el {hoy_largo()}</p>' if n else
+              f'<p class="actualizado">Ahora mismo no hay ofertas activas aquí (actualizado el {hoy_largo()}). '
+              f'Abajo tienes los últimos botines que hemos visto; <a href="/alertas/">crea una alerta</a> y te avisamos del próximo.</p>')
+    juegos_html = ""
+    if juegos:
+        juegos_html = ('<section class="juegos-rel"><h2>Juegos que seguimos</h2><ul class="lista-juegos">' + "".join(
+            f'<li><a href="/juego/{s}/">{E(nj)}</a></li>' for nj, s in juegos[:24]) + "</ul></section>")
+    guia = f'<section class="guia">{seo["guia"]}</section>' if seo.get("guia") else ""
+    cuerpo = f"""<div class="ancho"><nav class="migas">{migas_html}</nav>
+<section class="cabecera-lista"><h1>{E(h1)}</h1><p>{E(texto)}</p>{estado}</section>
+{subs_html}{filtros(plat, cat)}{rejilla(lista)}{vistos_html(vistos, vivas, juego_de or {}, titulo)}{juegos_html}{banda_alertas()}{guia}{faq_html(preguntas) if preguntas else ""}</div>
+{migas_ld(pasos)}{itemlist_ld(lista) if lista else ""}"""
+    return pagina(seo.get("title", f"{titulo}: ofertas de hoy | {config.MARCA}"), cuerpo, seo.get("desc", intro), canonica)
 
 
 def portada(lista) -> str:
@@ -433,7 +594,7 @@ def portada(lista) -> str:
 <p class="sobretitulo">● Revisado cada 15 minutos</p>
 <h1>Los mejores chollos gaming, <span>sin perder el tiempo</span></h1>
 <p class="lead">Juegos, consolas y accesorios con descuento de verdad en tiendas españolas. Comparamos con el precio anterior y te avisamos de los mínimos históricos.</p>
-<p class="heroe-cta"><a class="btn-oro" href="#chollos">Ver chollos</a><a class="btn-claro" href="https://t.me/{CANAL}">Canal de Telegram</a><a class="btn-claro" href="/alertas/">🔔 Crear alerta</a></p>
+<p class="heroe-cta"><a class="btn-oro" href="#chollos">Ver chollos</a><a class="btn-claro" href="https://t.me/{CANAL}">Canal de Telegram</a><a class="btn-claro" href="{WHATSAPP}">WhatsApp</a><a class="btn-claro" href="/alertas/">🔔 Crear alerta</a></p>
 <div class="stats"><div><b>{n}</b><span>chollos activos</span></div><div><b>{ahorro_medio}%</b><span>descuento medio</span></div><div><b>15 min</b><span>entre revisiones</span></div></div>
 </div>{dest_html}</div></section>
 <div class="ancho"><section class="accesos">{plats}</section>
@@ -442,7 +603,7 @@ def portada(lista) -> str:
 <section id="chollos"><h2 class="titulo-sec">Todos los chollos</h2>{filtros()}{rejilla(lista)}</section></div>
 {ld_json({"@context": "https://schema.org", "@graph": [
     {"@type": "Organization", "@id": config.DOMINIO + "/#marca", "name": config.MARCA, "url": config.DOMINIO + "/",
-     "logo": config.DOMINIO + "/img/logo-512.png", "sameAs": [f"https://t.me/{CANAL}"]},
+     "logo": config.DOMINIO + "/img/logo-512.png", "sameAs": [f"https://t.me/{CANAL}", WHATSAPP]},
     {"@type": "WebSite", "name": config.MARCA, "url": config.DOMINIO + "/", "inLanguage": "es-ES", "publisher": {"@id": config.DOMINIO + "/#marca"},
      "potentialAction": {"@type": "SearchAction", "target": config.DOMINIO + "/?q={search_term_string}", "query-input": "required name=search_term_string"}}]})}"""
     return pagina(f"{config.MARCA} · Chollos de videojuegos, consolas y accesorios", cuerpo)
@@ -463,7 +624,7 @@ def pagina_alertas() -> str:
 <li><code>/misalertas</code> — ver tus alertas · <code>/borrar 2</code> — quitar la alerta número 2</li></ul>
 <h2>Desde cualquier ficha</h2><p>En cada chollo tienes el botón <b>«🔔 Avísame si baja más»</b>: abre el bot con ese producto ya elegido y te avisamos si baja de precio.</p>
 <h2>Tus datos</h2><p>Solo guardamos tu identificador de Telegram y lo que nos pides vigilar, para poder escribirte. Puedes borrarlo todo cuando quieras con <code>/borrar todo</code>.</p></section>
-<section class="banda"><div><h2>¿Prefieres verlo todo?</h2><p>En el canal publicamos los mejores chollos del día, de 9:00 a 23:00.</p></div><a class="btn-oro" href="https://t.me/{CANAL}">Unirme al canal</a></section></div>"""
+<section class="banda"><div><h2>¿Prefieres verlo todo?</h2><p>En el canal publicamos los mejores chollos del día, de 9:00 a 23:00.</p></div><a class="btn-oro" href="https://t.me/{CANAL}">Unirme en Telegram</a> <a class="btn-claro" href="{WHATSAPP}">Seguir en WhatsApp</a></section></div>"""
     return pagina(f"Alertas de precio de videojuegos y consolas | {config.MARCA}", cuerpo,
                   "Crea alertas de precio gratis en Telegram: te avisamos cuando baje el juego o la consola que buscas.", "/alertas/")
 
@@ -690,14 +851,6 @@ def generar():
     escribir("/privacidad/", pagina_privacidad())
     escribir("/cookies/", pagina_cookies())
     urls = ["/", "/alertas/", "/afiliacion/", "/aviso-legal/", "/privacidad/", "/cookies/"]
-    for s, n, largo in PLATAFORMAS:
-        lista = [c for c in actuales if plat_slug(c) == s]
-        escribir(f"/plataforma/{s}/", listado(f"Chollos {n}", f"Ofertas de {largo} revisadas cada 15 minutos: juegos, consolas y accesorios con descuento.", lista, f"/plataforma/{s}/", plat=s))
-        urls.append(f"/plataforma/{s}/")
-    for s, n, txt in CATEGORIAS:
-        lista = [c for c in actuales if cat_slug(c) == s]
-        escribir(f"/categoria/{s}/", listado(f"Ofertas en {n.lower()}", f"Chollos en {txt}, revisados cada 15 minutos.", lista, f"/categoria/{s}/", cat=s))
-        urls.append(f"/categoria/{s}/")
 
     modelos = cargar(CONSOLAS, {})
     if modelos:
@@ -732,6 +885,50 @@ def generar():
         escribir(f"/juego/{sj}/", pagina_juego(sj, j["nombre"], ofertas, vigentes, historial, set(todos)))
         urls.append(f"/juego/{sj}/")
 
+    # Plataformas, categorías y subpáginas. datos/secciones.json guarda los últimos botines de cada
+    # sección aunque caduquen, para que ninguna página se quede vacía (y Google vea contenido estable).
+    vivas = {c["slug"] for c in todos.values()}
+    secciones = cargar(ARCHIVO_SECCIONES, {})
+
+    def seccion(clave, lista_todos):
+        guardadas = secciones.setdefault(clave, {})
+        for c in lista_todos:
+            guardadas[c["clave"]] = {k: c.get(k) for k in CAMPOS_ARCHIVO}
+        recientes = sorted(guardadas.values(), key=lambda o: o.get("visto") or "", reverse=True)[:30]
+        secciones[clave] = {o["clave"]: o for o in recientes}
+        return [o for o in recientes if o["clave"] not in vigentes][:15]
+
+    def juegos_de(filtro):
+        return sorted({(j["nombre"], sj) for sj, j in archivo.items() if any(filtro(o) for o in j["ofertas"].values())})
+
+    for s, n, largo in PLATAFORMAS:
+        lista = [c for c in actuales if plat_slug(c) == s]
+        ruta = f"/plataforma/{s}/"
+        subs = []
+        if s in SUBPAGINAS:
+            tipo, partes = SUBPAGINAS[s]
+            for ss, sn, sseo in partes:
+                sub_lista = [c for c in lista if tipo(c) == ss]
+                sruta = f"{ruta}{ss}/"
+                escribir(sruta, listado(sn, sseo["texto"], sub_lista, sruta, plat=s, seo=sseo, migas=[(f"Chollos {n}", ruta)],
+                                        subs=[(x[1], f"{ruta}{x[0]}/", 0) for x in partes if x[0] != ss],
+                                        vistos=seccion(f"{s}/{ss}", [c for c in todos.values() if plat_slug(c) == s and tipo(c) == ss]),
+                                        vivas=vivas, juego_de=juego_de))
+                urls.append(sruta)
+                subs.append((sn, sruta, len(sub_lista)))
+        escribir(ruta, listado(f"Chollos {n}", f"Ofertas de {largo} revisadas cada 15 minutos: juegos, consolas y accesorios con descuento.",
+                               lista, ruta, plat=s, seo=SEO.get(s), subs=subs,
+                               vistos=seccion(s, [c for c in todos.values() if plat_slug(c) == s]), vivas=vivas, juego_de=juego_de,
+                               juegos=juegos_de(lambda o, s=s: plat_slug(o) == s)))
+        urls.append(ruta)
+    for s, n, txt in CATEGORIAS:
+        lista = [c for c in actuales if cat_slug(c) == s]
+        escribir(f"/categoria/{s}/", listado(f"Ofertas en {n.lower()}", f"Chollos en {txt}, revisados cada 15 minutos.", lista, f"/categoria/{s}/",
+                                             cat=s, seo=SEO.get(s), vistos=seccion("c/" + s, [c for c in todos.values() if cat_slug(c) == s]),
+                                             vivas=vivas, juego_de=juego_de))
+        urls.append(f"/categoria/{s}/")
+    guardar(ARCHIVO_SECCIONES, secciones)
+
     # Fichas: las de ahora se generan; las que ya no existen redirigen a su juego, plataforma o
     # categoría (datos/fichas.json recuerda adónde), para no dejar un 404 en Google.
     destinos = cargar(ARCHIVO_FICHAS, {})
@@ -745,7 +942,6 @@ def generar():
         destinos[c["slug"]] = (f"/juego/{juego_de[c['clave']][0]}/" if c["clave"] in juego_de else
                                f"/plataforma/{ps}/" if ps else f"/categoria/{cs}/" if cs else "/")
     guardar(ARCHIVO_FICHAS, destinos)
-    vivas = {c["slug"] for c in todos.values()}
     for slug, destino in destinos.items():
         if slug not in vivas:
             escribir(f"/c/{slug}/", pagina_redirige(destino))

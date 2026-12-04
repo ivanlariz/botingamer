@@ -202,3 +202,11 @@ code{background:var(--azul-claro);padding:1px 6px;border-radius:4px;font-size:.9
 .ver-juego{margin:14px 0 0}.ver-juego a{font-weight:600}
 .faq details{border:1px solid #e3e8ef;border-radius:10px;padding:10px 14px;margin:8px 0;background:#fff}
 .faq summary{cursor:pointer;font-weight:600}.faq details p{margin:8px 0 0}
+/* páginas de sección: subpáginas, estado, guía, últimos vistos y juegos */
+.actualizado{font-size:.9rem;color:var(--gris);margin:-8px 0 16px}
+.subs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.subs a{border:1px solid #d6dde8;border-radius:999px;padding:6px 14px;background:#fff;font-weight:600;text-decoration:none}
+.subs a:hover{border-color:var(--oro)}.subs small{color:var(--gris);font-weight:400}
+.vistos,.juegos-rel,.guia{margin:32px 0}.vistos p{color:var(--gris)}
+.lista-juegos{columns:3 220px;padding-left:18px}.lista-juegos li{margin:4px 0}
+.guia{max-width:780px;line-height:1.65}.guia h2{margin-top:28px}.guia li{margin:6px 0}
