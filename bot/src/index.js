@@ -228,11 +228,16 @@ async function publicarManual(env, chat, arg, tienda) {
   }
 
   const [precio, antes] = nums;
-  let texto = `✅ <b>${escapa(titulo)}</b> #Publicidad\n\n🟢 AHORA: <b>${euros(precio)}</b>`;
-  if (antes && antes > precio) texto += ` (-${Math.round((1 - precio / antes) * 100)}%)\n❌ ANTES: <s>${euros(antes)}</s>`;
-  if (cupon) texto += `\n🎟️ CUPÓN: <code>${escapa(cupon)}</code>`;
-  texto += `\n🏬 ${tienda}\n\n🛒 <a href="${url}">Ver en ${tienda}</a>`;
-  const r = await tg(env, "sendMessage", { chat_id: env.CANAL, text: texto, parse_mode: "HTML" });
+  const rebaja = antes && antes > precio ? Math.round((1 - precio / antes) * 100) : 0;
+  const etiqueta = { "Amazon": "amazon", "AliExpress": "aliexpress", "Play-Asia": "playasia" }[tienda];
+  let texto = `🔥 <b>${rebaja >= 40 ? "PRECIAZO" : "OFERTA"} EN ${tienda.toUpperCase()}</b> ‼️\n\n<b>${escapa(titulo)}</b>\n\n`;
+  if (rebaja) texto += `❌ <s>${euros(antes)}</s>\n`;
+  texto += `✅ <b>${euros(precio)}</b>${rebaja ? `  (-${rebaja}%)` : ""}`;
+  if (cupon) texto += `\n\n✂️ Cupón: <code>${escapa(cupon)}</code>  <i>(toca para copiar)</i>`;
+  texto += `\n\n🛒 <b><a href="${url}">Enlace ${tienda} AQUÍ</a></b> 👈\n\n#${etiqueta} #ofertas #gaming #botingamer #Publicidad`;
+  // la ficha del producto (con su foto) va grande encima del texto
+  const r = await tg(env, "sendMessage", { chat_id: env.CANAL, text: texto, parse_mode: "HTML",
+    link_preview_options: { url, prefer_large_media: true, show_above_text: true } });
   if (!r.ok) return responder(env, chat, `No se pudo publicar: ${r.description}`);
   await env.ALERTAS.put("man:" + id, JSON.stringify({ tienda, id, titulo, precio, antes: antes || null, cupon, url, cuando: new Date().toISOString() }),
     { expirationTtl: MANUAL_DIAS * 86400 });
@@ -247,7 +252,9 @@ async function publicarManual(env, chat, arg, tienda) {
 // cualquier otra línea         <- nota que se añade tal cual (p. ej. «PayPal: -20€ extra»)
 // Publica la lista en el canal, la fija y desfija la anterior. Sin líneas, enseña la lista guardada.
 
-const USO_CUPONES = "Uso (cada código en su línea: código, descuento y compra mínima):\n```\n/cupones Black Friday\nESBF02 -2 13\nESBF06 -6 46\nESBF10 -10 65\nhttps://s.click.aliexpress.com/e/_xxxx\n```\nPuedes añadir líneas de texto como notas. El enlace (opcional) tiene que ser de afiliado.";
+const BANNER_CUPONES = "https://botingamer.es/img/cupones.png?v=1"; // sale de herramientas/banner_cupones.py
+
+const USO_CUPONES ="Uso (cada código en su línea: código, descuento y compra mínima):\n```\n/cupones Black Friday\nESBF02 -2 13\nESBF06 -6 46\nESBF10 -10 65\nhttps://s.click.aliexpress.com/e/_xxxx\n```\nPuedes añadir líneas de texto como notas. El enlace (opcional) tiene que ser de afiliado.";
 
 async function publicarCupones(env, chat, texto) {
   const lineas = texto.split("\n").map((l) => l.trim()).filter(Boolean);
@@ -272,13 +279,18 @@ async function publicarCupones(env, chat, texto) {
 
   cupones.sort((a, b) => a.minimo - b.minimo);
   const num = (n) => String(n).replace(".", ",");
-  let post = `🎟️ <b>${escapa(titulo.toUpperCase())}</b> #Publicidad\n\nCupones activos de AliExpress para España:\n`;
-  post += cupones.map((c) => `\n🛒 Desde ${num(c.minimo)}€ → <b>-${num(c.descuento)}€</b>\n✂️ <code>${escapa(c.codigo)}</code>`).join("\n");
-  if (notas.length) post += "\n\n" + notas.map((n) => "ℹ️ " + escapa(n)).join("\n");
-  post += "\n\n💡 Mete el código al pagar (toca el código para copiarlo). Pruébalos todos el primer día: los que funcionan se quedan guardados en tu cuenta durante la promo.";
-  if (enlace) post += `\n\n🔗 <a href="${enlace}">Entrar en AliExpress</a>`;
+  let post = `<a href="${BANNER_CUPONES}">&#8203;</a>⚠️ <b>${escapa(titulo.toUpperCase())}</b> ‼️\n\n` +
+    "<i>Consejo: mete todos los cupones el primer día aunque no compres todavía (prueba con algo caro en el carrito). " +
+    "Una vez probados, se quedan guardados en tu cuenta durante toda la promo.</i>\n\n" +
+    "🇪🇸 <b>Cupones ACTIVOS para España:</b>\n";
+  post += cupones.map((c) => `\n🛒 Compras desde <b>${num(c.minimo)}€</b>\n✂️ <code>${escapa(c.codigo)}</code>  ➜  <b>-${num(c.descuento)}€</b>`).join("\n");
+  if (notas.length) post += "\n\n" + notas.map((n) => "➕ " + escapa(n)).join("\n");
+  post += "\n\n👆 Toca el código para copiarlo y pégalo al pagar.";
+  if (enlace) post += `\n\n🛒 <b><a href="${enlace}">Entrar en AliExpress AQUÍ</a></b> 👈`;
+  post += "\n\n🔔 Las ofertas con cupón, en @BotinGamer\n\n#aliexpress #cupones #ofertas #gaming #botingamer #Publicidad";
 
-  const r = await tg(env, "sendMessage", { chat_id: env.CANAL, text: post, parse_mode: "HTML", link_preview_options: { is_disabled: true } });
+  const r = await tg(env, "sendMessage", { chat_id: env.CANAL, text: post, parse_mode: "HTML",
+    link_preview_options: { url: BANNER_CUPONES, prefer_large_media: true, show_above_text: true } });
   if (!r.ok) return responder(env, chat, `No se pudo publicar: ${r.description}`);
   const id = r.result.message_id;
   if (guardado?.mensaje && guardado.canal === String(env.CANAL))
