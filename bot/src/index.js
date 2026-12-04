@@ -101,7 +101,7 @@ function textoAviso(c) {
 // ---------- comandos ----------
 
 async function comando(env, chat, texto) {
-  const [cmd, ...resto] = texto.trim().split(/\s+/);
+  const [cmd, ...resto] = texto.trim().split("\n")[0].trim().split(/\s+/);
   const arg = resto.join(" ");
   const orden = cmd.toLowerCase().replace(/@\w+$/, "");
 
