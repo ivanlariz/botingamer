@@ -12,6 +12,7 @@ SITIO = RAIZ / "sitio"
 ESTATICO = RAIZ / "estatico"
 
 DOMINIO = "https://botingamer.es"
+BOT_URL = "https://botingamer-bot.dosmediabilbao.workers.dev"  # Worker del bot (alertas y /amazon)
 MARCA = "Botín Gamer"
 
 # --- Telegram ---
@@ -49,6 +50,7 @@ HORA_INICIO = 9      # primera hora en la que se publica
 HORA_FIN = 23        # a partir de esta hora no se publica
 MAX_POR_PASADA = 2   # la pasada es cada 15 min -> hasta 8 posts/hora
 DESCUENTO_MINIMO = 15        # % de rebaja respecto al precio de referencia
+DESCUENTO_ENTRE_TIENDAS = 10  # % más barato que la tienda más barata de las demás (mismo EAN)
 DESCUENTO_MAXIMO = 90        # por encima, casi siempre es un error del feed
 PRECIO_MINIMO = 5.0          # descarta baratijas
 DIAS_SIN_REPETIR = 7         # no repetir producto salvo que baje más

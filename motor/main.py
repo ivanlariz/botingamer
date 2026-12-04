@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 from collections import Counter
 
 from motor import config, consolas, detector, telegram, web
-from motor.fuentes import aliexpress, tradedoubler
+from motor.fuentes import aliexpress, amazon, tradedoubler
 
 COLA = config.DATOS / "cola.json"
 ACTUALES = config.DATOS / "actuales.json"   # catálogo de chollos vigentes para la web (no se versiona)
@@ -37,6 +37,10 @@ def leer_fuentes():
         productos += aliexpress.leer()
     except Exception as e:
         print(f"[fuentes] AliExpress falló: {type(e).__name__}")
+    try:
+        productos += amazon.leer()
+    except Exception as e:
+        print(f"[fuentes] Amazon (bot) falló: {type(e).__name__}")
     print(f"[fuentes] {len(productos)} productos leídos")
     return productos
 
@@ -71,7 +75,8 @@ def preparar(productos=None):
     limite = datetime.now(timezone.utc) - timedelta(hours=config.CADUCIDAD_COLA_HORAS)
     cola = [c for c in cola if datetime.fromisoformat(c["visto"]) > limite]
     claves = {c["clave"] for c in cola}
-    cola += [c for c in nuevos if c["clave"] not in claves]
+    # los de Amazon ya salieron en Telegram con /amazon: solo van a la web
+    cola += [c for c in nuevos if c["clave"] not in claves and c["tienda"] != "Amazon"]
     cola.sort(key=lambda c: c.get("puntos", 0), reverse=True)
 
     # La web solo se publica cada ~2 h (límite de 500 despliegues/mes de Cloudflare Pages).

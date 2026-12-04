@@ -150,6 +150,19 @@ def pagina(titulo, cuerpo, desc="", canonica="/", extra_head="", imagen="") -> s
 
 # ---------- piezas ----------
 
+def precio_ref(c: dict) -> str:
+    """Precio tachado (rebaja de la tienda o de nuestro historial) o, si el chollo es por comparar tiendas, lo que cuesta en la otra."""
+    if c.get("tienda_ref"):
+        return f'<span class="ref-otra">{euros(c["precio_ref"])} en {E(c["tienda_ref"])}</span>'
+    return f"<s>{euros(c['precio_ref'])}</s>"
+
+
+def antes_txt(c: dict) -> str:
+    if c.get("tienda_ref"):
+        return f"en {c['tienda_ref']} costaba {euros(c['precio_ref'])}"
+    return f"antes {euros(c['precio_ref'])}"
+
+
 def tarjeta(c: dict) -> str:
     ps, cs = plat_slug(c), cat_slug(c)
     img = f'<img src="{E(c["imagen"])}" alt="" loading="lazy">' if c.get("imagen") else '<span class="sinimg">🎮</span>'
@@ -162,7 +175,7 @@ def tarjeta(c: dict) -> str:
 <a class="t-img" href="/c/{c['slug']}/">{img}<span class="t-dto">-{c['descuento']}%</span></a>
 <div class="t-cuerpo"><div class="t-meta"><span class="tienda">{E(c['tienda'])}</span>{chapas}</div>
 <h3><a href="/c/{c['slug']}/">{E(c['titulo'])}</a></h3>
-<div class="t-precio"><b>{euros(c['precio'])}</b><s>{euros(c['precio_ref'])}</s></div>
+<div class="t-precio"><b>{euros(c['precio'])}</b>{precio_ref(c)}</div>
 <div class="t-pie"><span class="ahorro">Ahorras {euros(c.get('ahorro') or c['precio_ref'] - c['precio'])}</span>
 <a class="t-ir" href="/ir/{c['clave']}" rel="sponsored nofollow noopener" target="_blank">Ver oferta</a></div></div></article>"""
 
@@ -228,13 +241,13 @@ def ficha(c: dict, relacionados: list, vigente: bool) -> str:
     texto_tg = quote(f"{c['titulo']} a {euros(c['precio'])} (-{c['descuento']}%) {url}")
     alerta = f"https://t.me/{BOT}?start=a_{c['clave']}"
     if vigente:
-        compra = f"""<div class="caja-precio"><div class="cp-fila"><b>{euros(c['precio'])}</b><s>{euros(c['precio_ref'])}</s><span class="t-dto en-linea">-{c['descuento']}%</span></div>
+        compra = f"""<div class="caja-precio"><div class="cp-fila"><b>{euros(c['precio'])}</b>{precio_ref(c)}<span class="t-dto en-linea">-{c['descuento']}%</span></div>
 <p class="ahorro">Ahorras {euros(c.get('ahorro') or c['precio_ref'] - c['precio'])} · precio visto desde el {fecha_corta(c.get('desde') or c['visto'])}</p>
 <a class="btn-comprar" href="/ir/{c['clave']}" rel="sponsored nofollow noopener" target="_blank">Ver oferta en {E(c['tienda'])}</a>
 <a class="btn-sec ancho-total" href="{alerta}">🔔 Avísame si baja más</a></div>"""
     else:
         compra = f"""<div class="caja-precio terminado"><p class="aviso-fin">Esta oferta ha terminado o ha cambiado de precio.</p>
-<p>La vimos a <b>{euros(c['precio'])}</b> (antes {euros(c['precio_ref'])}).</p>
+<p>La vimos a <b>{euros(c['precio'])}</b> ({antes_txt(c)}).</p>
 <a class="btn-sec ancho-total" href="{alerta}">🔔 Avísame si vuelve a bajar</a>
 <a class="btn-sec ancho-total" href="/ir/{c['clave']}" rel="sponsored nofollow noopener" target="_blank">Ver precio actual en {E(c['tienda'])}</a></div>"""
     rel = ""
@@ -257,7 +270,7 @@ def ficha(c: dict, relacionados: list, vigente: bool) -> str:
 {rel}
 {banda_alertas()}</div>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>"""
-    desc = f"{c['titulo']} a {euros(c['precio'])} (-{c['descuento']}%) en {c['tienda']}. Antes {euros(c['precio_ref'])}."
+    desc = f"{c['titulo']} a {euros(c['precio'])} (-{c['descuento']}%) en {c['tienda']}. {antes_txt(c)[0].upper() + antes_txt(c)[1:]}."
     return pagina(f"{c['titulo']} a {euros(c['precio'])} (-{c['descuento']}%) | {config.MARCA}", cuerpo, desc, f"/c/{c['slug']}/", imagen=c.get("imagen", ""))
 
 
@@ -277,7 +290,7 @@ def portada(lista) -> str:
         d = destacado
         img = f'<img src="{E(d["imagen"])}" alt="">' if d.get("imagen") else ""
         dest_html = f"""<a class="destacado" href="/c/{d['slug']}/"><span class="etiqueta">★ Chollo destacado</span>{img}
-<div><h2>{E(d['titulo'])}</h2><p class="t-precio"><b>{euros(d['precio'])}</b><s>{euros(d['precio_ref'])}</s><span class="t-dto en-linea">-{d['descuento']}%</span></p><p class="tienda-txt">{E(d['tienda'])}</p></div></a>"""
+<div><h2>{E(d['titulo'])}</h2><p class="t-precio"><b>{euros(d['precio'])}</b>{precio_ref(d)}<span class="t-dto en-linea">-{d['descuento']}%</span></p><p class="tienda-txt">{E(d['tienda'])}</p></div></a>"""
     plats = "".join(
         f'<a class="acceso" href="/plataforma/{s}/"><b>{n_}</b><span>{sum(1 for c in lista if plat_slug(c) == s)} chollos</span></a>'
         for s, n_, _ in PLATAFORMAS)
@@ -434,7 +447,7 @@ def generar():
     ligeros = [{
         "clave": c["clave"], "titulo": c["titulo"], "precio": c["precio"], "precio_ref": c["precio_ref"],
         "descuento": c["descuento"], "plataforma": plat_slug(c), "categoria": cat_slug(c),
-        "tienda": c["tienda"], "url": f"{config.DOMINIO}/c/{c['slug']}/",
+        "tienda": c["tienda"], "tienda_ref": c.get("tienda_ref"), "url": f"{config.DOMINIO}/c/{c['slug']}/",
     } for c in actuales]
     (config.SITIO / "datos" / "chollos.json").write_text(json.dumps(ligeros, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     mapa = "".join(f"<url><loc>{config.DOMINIO}{E(u)}</loc></url>" for u in urls)

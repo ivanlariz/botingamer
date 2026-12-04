@@ -5,6 +5,9 @@ Un producto es chollo si su precio actual:
   - no es más caro que el mínimo que hemos visto.
 El precio de referencia es el PVP de la tienda si lo da, y si no la mediana
 de nuestro propio historial (hace falta haber visto el producto antes).
+Si no hay rebaja propia, también es chollo lo que cuesta al menos
+DESCUENTO_ENTRE_TIENDAS % menos que en la tienda más barata de las demás
+(mismo EAN); entonces el chollo lleva tienda_ref.
 """
 import json
 import math
@@ -40,6 +43,12 @@ def analizar(productos: list[Producto]) -> list[dict]:
     publicados = cargar(PUBLICADOS, {})
     hoy = ahora().strftime("%Y-%m-%d")
     chollos = []
+    # precio más bajo de cada producto (por EAN) en cada tienda, para comparar entre tiendas
+    por_ean = {}
+    for p in productos:
+        if p.ean and p.precio >= config.PRECIO_MINIMO:
+            tiendas = por_ean.setdefault(p.ean, {})
+            tiendas[p.tienda] = min(p.precio, tiendas.get(p.tienda, p.precio))
 
     for p in productos:
         if p.precio < config.PRECIO_MINIMO or not p.titulo:
@@ -55,12 +64,17 @@ def analizar(productos: list[Producto]) -> list[dict]:
         referencia = p.precio_antes if p.precio_antes and p.precio_antes > p.precio else None
         if referencia is None and len(precios) >= 3:
             referencia = statistics.median(precios)
-        if not referencia:
-            continue
-
-        descuento = round((1 - p.precio / referencia) * 100)
-        if descuento < config.DESCUENTO_MINIMO or descuento > config.DESCUENTO_MAXIMO:
-            continue  # >90 % suele ser un precio tachado erróneo en el feed
+        descuento = round((1 - p.precio / referencia) * 100) if referencia else 0
+        tienda_ref = None
+        if not (config.DESCUENTO_MINIMO <= descuento <= config.DESCUENTO_MAXIMO):
+            # sin rebaja propia: chollo si es bastante más barato que en todas las demás tiendas
+            otras = {t: pr for t, pr in por_ean.get(p.ean, {}).items() if t != p.tienda} if p.ean else {}
+            if not otras:
+                continue
+            tienda_ref, referencia = min(otras.items(), key=lambda x: x[1])
+            descuento = round((1 - p.precio / referencia) * 100)
+            if not (config.DESCUENTO_ENTRE_TIENDAS <= descuento <= config.DESCUENTO_MAXIMO):
+                continue  # >90 % suele ser un error del feed o un producto distinto con el mismo EAN
         if minimo_visto is not None and p.precio > minimo_visto:
             continue
 
@@ -73,6 +87,8 @@ def analizar(productos: list[Producto]) -> list[dict]:
         d = p.a_dict()
         d["precio_ref"] = round(referencia, 2)
         d["descuento"] = descuento
+        if tienda_ref:
+            d["tienda_ref"] = tienda_ref   # precio_ref es lo que cuesta en esa tienda, no un «antes»
         d["minimo_historico"] = minimo_visto is None or p.precio <= minimo_visto
         d["visto"] = ahora().isoformat()
         d["desde"] = historial[p.clave][-1][0]          # día en que apareció este precio (estable entre pasadas)

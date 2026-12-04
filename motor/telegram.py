@@ -22,7 +22,10 @@ def texto_post(c: dict) -> str:
     t = html.escape(c["titulo"])
     lineas = [f"✅ <b>{t}</b> #Publicidad", ""]
     lineas.append(f"🟢 AHORA: <b>{euros(c['precio'])}</b> (-{c['descuento']}%)")
-    lineas.append(f"❌ ANTES: {euros(c['precio_ref'])}")
+    if c.get("tienda_ref"):
+        lineas.append(f"🆚 En {html.escape(c['tienda_ref'])}: {euros(c['precio_ref'])}")
+    else:
+        lineas.append(f"❌ ANTES: {euros(c['precio_ref'])}")
     if c.get("minimo_historico"):
         lineas.append("📉 Mínimo histórico")
     lineas.append(f"🏬 {html.escape(c['tienda'])}")

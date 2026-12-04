@@ -86,8 +86,19 @@ def _producto(p: dict, tienda: str, solo_gaming: bool = False) -> Producto | Non
         imagen=(p.get("productImage") or {}).get("url", ""),
         categoria=categoria,
         plataforma=plataforma,
-        ean=campos.get("ean", ""),
+        ean=_ean(p, campos),
     )
+
+
+def _ean(p: dict, campos: dict) -> str:
+    """EAN de 13 cifras venga en el campo que venga (cada tienda lo llama distinto)."""
+    ids = p.get("identifiers") or {}
+    for v in (campos.get("ean"), campos.get("EAN"), campos.get("gtin"), campos.get("GTIN"),
+              ids.get("ean"), ids.get("gtin")):
+        cifras = re.sub(r"\D", "", str(v or ""))
+        if 8 <= len(cifras) <= 14 and set(cifras) != {"0"}:
+            return cifras.zfill(13)[-13:]
+    return ""
 
 
 def leer_feed(fid: int, tienda: str, token: str, solo_gaming: bool = False) -> list[Producto]:
@@ -106,7 +117,12 @@ def leer_feed(fid: int, tienda: str, token: str, solo_gaming: bool = False) -> l
     # resumen en el log de Actions para afinar filtros sin tocar el token
     cats = Counter(x.categoria for x in productos).most_common(6)
     rebajas = sum(1 for x in productos if x.precio_antes)
-    print(f"[tradedoubler] {tienda}: {len(productos)}/{len(todos)} productos, {rebajas} con precio tachado; categorías: {cats}")
+    con_ean = sum(1 for x in productos if x.ean)
+    print(f"[tradedoubler] {tienda}: {len(productos)}/{len(todos)} productos, {rebajas} con precio tachado, "
+          f"{con_ean} con EAN; categorías: {cats}")
+    if todos and not con_ean:  # para saber cómo llama esta tienda al EAN
+        print(f"[tradedoubler] {tienda}: campos de ejemplo {[f.get('name') for f in todos[0].get('fields') or []][:25]} "
+              f"identifiers={todos[0].get('identifiers')}")
     return productos
 
 

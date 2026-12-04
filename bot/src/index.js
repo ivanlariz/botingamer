@@ -95,7 +95,7 @@ function describir(a) {
 }
 
 function textoAviso(c) {
-  return `🔔 *Tu alerta ha saltado*\n\n✅ ${c.titulo}\n🟢 *${euros(c.precio)}* (-${c.descuento}%) · antes ${euros(c.precio_ref)}\n🏬 ${c.tienda}\n\n👉 ${c.url}\n\n_#Publicidad · /misalertas para gestionarlas_`;
+  return `🔔 *Tu alerta ha saltado*\n\n✅ ${c.titulo}\n🟢 *${euros(c.precio)}* (-${c.descuento}%) · ${c.tienda_ref ? "en " + c.tienda_ref : "antes"} ${euros(c.precio_ref)}\n🏬 ${c.tienda}\n\n👉 ${c.url}\n\n_#Publicidad · /misalertas para gestionarlas_`;
 }
 
 // ---------- comandos ----------
@@ -152,6 +152,14 @@ async function comando(env, chat, texto) {
     return publicarAmazon(env, chat, arg);
   }
 
+  if (orden === "/amazonfuera") {
+    if (!env.ADMIN_ID || String(chat) !== String(env.ADMIN_ID)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
+    const asin = /^[A-Z0-9]{10}$/i.test(arg) ? arg.toUpperCase() : await asinDe(arg);
+    if (!asin) return responder(env, chat, "Uso: `/amazonfuera <ASIN o enlace>`");
+    await env.ALERTAS.delete("amz:" + asin);
+    return responder(env, chat, `🗑️ ${asin} quitado; desaparece de la web en la próxima publicación.`);
+  }
+
   return responder(env, chat, "No conozco ese comando.\n\n" + AYUDA);
 }
 
@@ -159,6 +167,7 @@ async function comando(env, chat, texto) {
 // /amazon <enlace> <precio> [precio_antes] <título>
 // Publica en env.CANAL (por defecto el canal de pruebas) con el tag de afiliado.
 
+const AMAZON_DIAS = 3;
 const escapa = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 async function asinDe(enlace) {
@@ -189,7 +198,26 @@ async function publicarAmazon(env, chat, arg) {
   texto += `\n🏬 Amazon\n\n🛒 <a href="${url}">Ver en Amazon</a>`;
   const r = await tg(env, "sendMessage", { chat_id: env.CANAL, text: texto, parse_mode: "HTML" });
   if (!r.ok) return responder(env, chat, `No se pudo publicar: ${r.description}`);
-  return responder(env, chat, `📣 Publicado en el canal (${env.CANAL}).`);
+  // también a la web: el motor lo lee de /amazon.json en su siguiente pasada (caduca a los 3 días)
+  await env.ALERTAS.put("amz:" + asin, JSON.stringify({ asin, titulo, precio, antes: antes || null, url, cuando: new Date().toISOString() }),
+    { expirationTtl: AMAZON_DIAS * 86400 });
+  const web = antes && antes > precio ? "y saldrá en la web en la próxima publicación (si la rebaja es de un 15 % o más)" : "(sin precio antes no sale en la web)";
+  return responder(env, chat, `📣 Publicado en el canal (${env.CANAL}) ${web}.
+Para quitarlo de la web: \`/amazonfuera ${asin}\``);
+}
+
+async function amazonVigentes(env) {
+  const lista = [];
+  let cursor;
+  do {
+    const pagina = await env.ALERTAS.list({ prefix: "amz:", cursor });
+    for (const k of pagina.keys) {
+      const v = await env.ALERTAS.get(k.name, "json");
+      if (v) lista.push(v);
+    }
+    cursor = pagina.list_complete ? null : pagina.cursor;
+  } while (cursor);
+  return lista;
 }
 
 async function alertaProducto(env, chat, clave) {
@@ -250,6 +278,9 @@ export default {
         { command: "ayuda", description: "Cómo funciona" },
       ] });
       return Response.json({ webhook: w.ok, comandos: c.ok, descripcion: w.description });
+    }
+    if (url.pathname === "/amazon.json") {
+      return Response.json(await amazonVigentes(env), { headers: { "cache-control": "no-store" } });
     }
     if (url.pathname === "/webhook" && req.method === "POST") {
       if (req.headers.get("X-Telegram-Bot-Api-Secret-Token") !== (await secretoWebhook(env))) return new Response("no", { status: 401 });
