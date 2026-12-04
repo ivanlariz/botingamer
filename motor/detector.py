@@ -78,13 +78,17 @@ def analizar(productos: list[Producto]) -> list[dict]:
         if minimo_visto is not None and p.precio > minimo_visto:
             continue
 
+        # ya publicado hace poco y sin bajar más: sigue siendo chollo (la web lo mantiene vigente),
+        # pero no vuelve a la cola de Telegram
         previo = publicados.get(p.clave)
+        repetido = False
         if previo:
             hace = ahora() - datetime.fromisoformat(previo["cuando"])
-            if hace < timedelta(days=config.DIAS_SIN_REPETIR) and p.precio >= previo["precio"]:
-                continue
+            repetido = hace < timedelta(days=config.DIAS_SIN_REPETIR) and p.precio >= previo["precio"]
 
         d = p.a_dict()
+        if repetido:
+            d["repetido"] = True
         d["precio_ref"] = round(referencia, 2)
         d["descuento"] = descuento
         if tienda_ref:

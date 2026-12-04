@@ -80,7 +80,7 @@ def preparar(productos=None):
     cola = [c for c in cola if datetime.fromisoformat(c["visto"]) > limite]
     claves = {c["clave"] for c in cola}
     # los publicados a mano con /amazon o /ali ya salieron en Telegram: solo van a la web
-    cola += [c for c in nuevos if c["clave"] not in claves and not c.get("manual")]
+    cola += [c for c in nuevos if c["clave"] not in claves and not c.get("manual") and not c.get("repetido")]
     cola.sort(key=lambda c: c.get("puntos", 0), reverse=True)
 
     # La web solo se publica cada ~2 h (límite de 500 despliegues/mes de Cloudflare Pages).
