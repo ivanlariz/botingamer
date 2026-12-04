@@ -11,6 +11,8 @@ import sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
+from collections import Counter
+
 from motor import config, detector, telegram, web
 from motor.fuentes import tradedoubler
 
@@ -34,11 +36,23 @@ def leer_fuentes():
     return productos
 
 
+def variados(chollos: list[dict], total: int) -> list[dict]:
+    """Los mejores por puntos, pero ninguna tienda se queda con más del 60 % de la web."""
+    tope, cuenta, elegidos = int(total * 0.6), Counter(), []
+    for c in chollos:
+        if cuenta[c["tienda"]] < tope:
+            elegidos.append(c)
+            cuenta[c["tienda"]] += 1
+        if len(elegidos) == total:
+            break
+    return elegidos
+
+
 def preparar(productos=None):
     nuevos = detector.analizar(leer_fuentes() if productos is None else productos)
-    print(f"[detector] {len(nuevos)} chollos vigentes")
+    print(f"[detector] {len(nuevos)} chollos vigentes: {dict(Counter(c['tienda'] for c in nuevos))}")
     if nuevos or productos is not None:
-        detector.guardar(ACTUALES, nuevos[:config.MAX_EN_WEB])
+        detector.guardar(ACTUALES, variados(nuevos, config.MAX_EN_WEB))
 
     cola = detector.cargar(COLA, [])
     limite = datetime.now(timezone.utc) - timedelta(hours=config.CADUCIDAD_COLA_HORAS)
