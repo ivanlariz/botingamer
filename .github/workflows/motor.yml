@@ -9,6 +9,10 @@ on:
         description: "Solo enviar un post de prueba al canal de destino"
         type: boolean
         default: false
+      web:
+        description: "Publicar la web ya (sin esperar a las 2 h)"
+        type: boolean
+        default: false
 
 concurrency:
   group: motor
@@ -33,6 +37,8 @@ jobs:
       MODO: ${{ vars.MODO || 'pruebas' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 60   # para saber cuándo se publicó la web por última vez
 
       - uses: actions/setup-python@v5
         with:
@@ -45,23 +51,39 @@ jobs:
         if: inputs.prueba
         run: python -m motor.main prueba
 
+      # Cloudflare Pages (gratis) permite 500 despliegues al mes: la web se publica
+      # cada ~2 h y el resto de pasadas suben solo datos/ con [CF-Pages-Skip].
+      - name: ¿Toca publicar la web?
+        if: ${{ !inputs.prueba }}
+        run: |
+          ultima=$(git log -1 --format=%ct --grep='^web ' || true)
+          ahora=$(date +%s)
+          if [ -z "$ultima" ] || [ $((ahora - ultima)) -ge 6900 ] || [ "${{ inputs.web }}" = "true" ]; then
+            echo "DESPLEGAR=1" >> "$GITHUB_ENV"; echo "Se publica la web"
+          else
+            echo "DESPLEGAR=0" >> "$GITHUB_ENV"; echo "Solo datos"
+          fi
+
       - name: Detectar chollos y generar la web
         if: ${{ !inputs.prueba }}
         run: python -m motor.main preparar
 
-      # Cloudflare Pages está conectado al repo: cada push a main publica sitio/
-      - name: Subir datos y web
+      - name: Subir datos (y web si toca)
         if: ${{ !inputs.prueba }}
         run: |
           git config user.name "botingamer-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add datos sitio
-          git diff --cached --quiet || { git commit -q -m "pasada $(date -u +%Y-%m-%dT%H:%MZ)"; git pull -q --rebase -X theirs; git push; }
+          if [ "$DESPLEGAR" = "1" ]; then
+            git add datos sitio; msg="web $(date -u +%Y-%m-%dT%H:%MZ)"
+          else
+            git add datos; msg="pasada $(date -u +%Y-%m-%dT%H:%MZ) [CF-Pages-Skip]"
+          fi
+          git diff --cached --quiet || { git commit -q -m "$msg"; git pull -q --rebase -X theirs; git push; }
 
       - name: Esperar a que Cloudflare publique las fichas nuevas
         if: ${{ !inputs.prueba }}
         run: |
-          if [ "$(cat datos/pendientes.json)" != "[]" ]; then sleep 90; fi
+          if [ "$DESPLEGAR" = "1" ] && [ "$(cat datos/pendientes.json)" != "[]" ]; then sleep 120; fi
 
       - name: Publicar en Telegram
         if: ${{ !inputs.prueba }}
@@ -71,4 +93,4 @@ jobs:
         if: ${{ !inputs.prueba }}
         run: |
           git add datos
-          git diff --cached --quiet || { git commit -q -m "publicados $(date -u +%Y-%m-%dT%H:%MZ)"; git pull -q --rebase -X theirs; git push; }
+          git diff --cached --quiet || { git commit -q -m "publicados $(date -u +%Y-%m-%dT%H:%MZ) [CF-Pages-Skip]"; git pull -q --rebase -X theirs; git push; }

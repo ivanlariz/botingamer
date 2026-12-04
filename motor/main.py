@@ -18,6 +18,7 @@ from motor.fuentes import aliexpress, tradedoubler
 
 COLA = config.DATOS / "cola.json"
 ACTUALES = config.DATOS / "actuales.json"   # catálogo de chollos vigentes para la web (no se versiona)
+EN_WEB = config.DATOS / "en_web.json"       # claves con ficha en la última web publicada
 PENDIENTES = config.DATOS / "pendientes.json"
 
 
@@ -73,9 +74,19 @@ def preparar(productos=None):
     cola += [c for c in nuevos if c["clave"] not in claves]
     cola.sort(key=lambda c: c.get("puntos", 0), reverse=True)
 
+    # La web solo se publica cada ~2 h (límite de 500 despliegues/mes de Cloudflare Pages).
+    # Si esta pasada publica, se genera la web y sus fichas cuentan como «en la web».
+    en_web = set(detector.cargar(EN_WEB, []))
+    if config.DESPLEGAR:
+        en_web = web.generar()
+        detector.guardar(EN_WEB, sorted(en_web))
+
     elegidos = []
     if en_horario() and config.MODO != "off":
-        elegidos, cola = cola[:config.MAX_POR_PASADA], cola[config.MAX_POR_PASADA:]
+        # solo chollos cuya ficha ya está (o va a estar) publicada, para no enlazar a un 404
+        elegidos = [c for c in cola if c["clave"] in en_web][:config.MAX_POR_PASADA]
+        fuera = {c["clave"] for c in elegidos}
+        cola = [c for c in cola if c["clave"] not in fuera]
         for c in elegidos:
             web.registrar(c)
     else:
@@ -83,8 +94,8 @@ def preparar(productos=None):
 
     detector.guardar(COLA, cola)
     detector.guardar(PENDIENTES, elegidos)
-    web.generar()
-    print(f"[preparar] elegidos {len(elegidos)}, en cola {len(cola)}")
+    print(f"[preparar] web {'publicada' if config.DESPLEGAR else 'sin cambios'}, "
+          f"elegidos {len(elegidos)}, en cola {len(cola)}")
 
 
 def publicar():

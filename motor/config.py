@@ -20,6 +20,8 @@ CANAL = os.environ.get("TELEGRAM_CANAL", "@BotinGamer")
 CANAL_PRUEBAS = os.environ.get("TELEGRAM_CANAL_PRUEBAS", "")
 # "pruebas" publica en el canal privado; "produccion" en el público; "off" no publica.
 MODO = os.environ.get("MODO", "pruebas").strip().lower()
+# el workflow pone DESPLEGAR=1 cuando toca publicar la web (cada ~2 h)
+DESPLEGAR = os.environ.get("DESPLEGAR", "1") == "1"
 
 # --- Fuentes ---
 TRADEDOUBLER_TOKEN = os.environ.get("TRADEDOUBLER_TOKEN", "")
