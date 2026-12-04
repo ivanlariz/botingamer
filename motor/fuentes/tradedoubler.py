@@ -65,7 +65,7 @@ def _producto(p: dict, tienda: str, solo_gaming: bool = False) -> Producto | Non
         if "value" in f:
             campos.setdefault(f["name"], f["value"])
             valores.append(f["value"])
-    titulo = (p.get("name") or "").strip()
+    titulo = (p.get("name") or "").replace("�", '"').strip()  # MediaMarkt trae las pulgadas rotas
     categoria = ((p.get("categories") or [{}])[0]).get("name", "")
     plataforma = next((pl for pl in PLATAFORMAS if pl in valores), "")
     if not plataforma:
