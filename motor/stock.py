@@ -23,11 +23,11 @@ def _iso(t: str | None) -> datetime | None:
     return datetime.fromisoformat(t) if t else None
 
 
-def revisar(productos) -> list[dict]:
+def revisar(productos, otras_leidas=()) -> list[dict]:
     ahora = detector.ahora()
     estado = detector.cargar(ESTADO, {})
     primera = not estado  # la primera pasada solo toma nota de lo que hay
-    tiendas_leidas = {p.tienda for p in productos}
+    tiendas_leidas = {p.tienda for p in productos} | set(otras_leidas)
 
     vistos = {}
     for slug, nombre, patron, minimo, _ in consolas.MODELOS:

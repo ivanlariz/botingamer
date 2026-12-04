@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 from collections import Counter
 
 from motor import config, consolas, detector, gratis, indexnow, stock, telegram, web
-from motor.fuentes import aliexpress, instantgaming, manuales, tradedoubler
+from motor.fuentes import aliexpress, instantgaming, manuales, stock_web, tradedoubler
 
 COLA = config.DATOS / "cola.json"
 ACTUALES = config.DATOS / "actuales.json"   # catálogo de chollos vigentes para la web (no se versiona)
@@ -122,7 +122,8 @@ def preparar(productos=None):
     if leidos:
         consolas.guardar(leidos)
         try:
-            stock.revisar(leidos)
+            tiendas_web = stock_web.leer()  # GAME, PcComponentes, Amazon, El Corte Inglés, Fnac...
+            stock.revisar(leidos + tiendas_web, stock_web.leidas)
         except Exception as e:  # el aviso de stock no puede parar la pasada
             print(f"[stock] falló: {type(e).__name__}: {e}")
     nuevos = detector.analizar(leidos)
