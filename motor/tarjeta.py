@@ -101,7 +101,7 @@ def generar(c: dict) -> bytes:
     x += d.textlength("BOTÍN ", font=logo)
     d.text((x, 62), "GAMER", font=logo, fill=ORO, anchor="lm")
 
-    dto = f"-{c['descuento']}%"
+    dto = f"-{c['descuento']}%" if c.get("descuento") else "CHOLLO"
     fd = _f("Anton-Regular.ttf", 64)
     wd = d.textlength(dto, font=fd)
     d.rounded_rectangle((W - 60 - wd - 44, 18, W - 60, 108), radius=45, fill=ORO)
@@ -167,6 +167,11 @@ def generar(c: dict) -> bytes:
     d.text(((pill[0] + pill[2]) / 2, (pill[1] + pill[3]) / 2 - 4), precio, font=fp, fill=AZUL_OSC, anchor="mm")
 
     cx = (pill[0] + pill[2]) / 2
+    if c["precio_ref"] <= c["precio"]:  # publicado a mano sin precio «antes»: no hay nada que tachar
+        _pixeles(d, W - 22, H - 22, -1, -1)
+        salida = io.BytesIO()
+        img.save(salida, "PNG", optimize=True)
+        return salida.getvalue()
     antes = _euros(c["precio_ref"])
     fa = _f("Barlow-Bold.ttf", 64)
     if c.get("tienda_ref"):  # chollo entre tiendas: se compara con el precio de otra tienda

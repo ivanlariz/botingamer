@@ -70,8 +70,8 @@ def variados(chollos: list[dict], total: int) -> list[dict]:
 
 
 def elegir_variados(candidatos: list[dict], n: int) -> list[dict]:
-    """Los mejores de la cola, pero sin que una tienda acapare el canal: como mucho 2 posts
-    seguidos de la misma tienda y no más de la mitad de los 10 últimos (si hay alternativa)."""
+    """Los mejores de la cola, pero sin que una tienda acapare el canal: nunca 2 posts seguidos
+    de la misma tienda ni más de 4 de los 10 últimos (si hay alternativa)."""
     ultimas = detector.cargar(ULTIMAS_TIENDAS, [])
     elegidos = []
     for _ in range(n):
@@ -81,13 +81,40 @@ def elegir_variados(candidatos: list[dict], n: int) -> list[dict]:
 
         def cabe(c):
             t = c["tienda"]
-            return ultimas[-2:] != [t, t] and ultimas[-10:].count(t) < 5
+            return ultimas[-1:] != [t] and ultimas[-10:].count(t) < 4
 
         c = next((c for c in libres if cabe(c)), libres[0])
         elegidos.append(c)
         ultimas.append(c["tienda"])
     detector.guardar(ULTIMAS_TIENDAS, ultimas[-10:])
     return elegidos
+
+
+def _fecha(iso: str) -> datetime:
+    try:
+        return datetime.fromisoformat(iso.replace("Z", "+00:00"))
+    except ValueError:
+        return datetime.min.replace(tzinfo=timezone.utc)
+
+
+def manuales_pendientes(en_web: set) -> list[dict]:
+    """Los que el equipo ha mandado con /amazon, /ali, /ig o /playasia y aún no han salido en el canal."""
+    publicados = detector.cargar(detector.PUBLICADOS, {})
+    salida = []
+    for p, cuando in manuales.pendientes:
+        previo = publicados.get(p.clave)
+        if previo and _fecha(previo["cuando"]) >= _fecha(cuando):
+            continue  # ya salió después de que lo mandaran
+        d = p.a_dict()
+        ref = p.precio_antes if p.precio_antes and p.precio_antes > p.precio else None
+        d["precio_ref"] = ref or p.precio
+        d["descuento"] = round((1 - p.precio / ref) * 100) if ref else 0
+        d["con_ficha"] = d["clave"] in en_web
+        d["imagen"] = manuales.imagen(p)
+        salida.append(d)
+    if salida:
+        print(f"[manuales] {len(salida)} pendientes van al canal con tarjeta")
+    return salida
 
 
 def preparar(productos=None):
@@ -125,6 +152,9 @@ def preparar(productos=None):
     else:
         print("[cola] fuera de horario o MODO=off: no se elige nada")
 
+    if config.MODO != "off":  # /amazon, /ali... del bot: salen ya, con su tarjeta, a cualquier hora
+        elegidos = manuales_pendientes(en_web) + elegidos
+
     detector.guardar(COLA, cola)
     detector.guardar(PENDIENTES, elegidos)
     print(f"[preparar] web {'publicada' if config.DESPLEGAR else 'sin cambios'}, "
@@ -138,8 +168,9 @@ def publicar():
         if telegram.publicar(c):
             detector.marcar_publicado(c)
             hechos += 1
-            rutas.append(f"/c/{c['slug']}/")
-            if web.es_juego(c):
+            if c.get("con_ficha", True):
+                rutas.append(f"/c/{c['slug']}/")
+            if c.get("con_ficha", True) and web.es_juego(c):
                 rutas.append(f"/juego/{web.slug_juego(web.nombre_juego(c['titulo']))}/")
     detector.guardar(PENDIENTES, [])
     print(f"[publicar] {hechos}/{len(pendientes)} enviados")

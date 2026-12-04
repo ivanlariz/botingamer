@@ -33,18 +33,24 @@ def grito(descuento: int, minimo: bool = False) -> str:
 def texto_post(c: dict) -> str:
     t = html.escape(c["titulo"])
     lineas = [grito(c["descuento"], c.get("minimo_historico")), "", f"<b>{t}</b>", ""]
-    lineas.append(f"💰 AHORA: <b>{euros(c['precio'])}</b> (-{c['descuento']}%)")
+    rebaja = f" (-{c['descuento']}%)" if c.get("descuento") else ""
+    lineas.append(f"💰 AHORA: <b>{euros(c['precio'])}</b>{rebaja}")
     if c.get("tienda_ref"):
         lineas.append(f"⚔️ En {html.escape(c['tienda_ref'])}: {euros(c['precio_ref'])}")
-    else:
+    elif c["precio_ref"] > c["precio"]:
         lineas.append(f"❌ ANTES: <s>{euros(c['precio_ref'])}</s>")
     if c.get("minimo_historico"):
         lineas.append("📜 El precio más bajo jamás visto")
     lineas.append(f"⚓ Puerto: {html.escape(c['tienda'])}")
     if c.get("envio_rapido"):
         lineas.append("🚚 Envío rápido: llega en 5 días o menos")
+    if c.get("cupon"):
+        lineas.append(f"🗝️ Llave del cofre (cupón): <code>{html.escape(c['cupon'])}</code>  <i>(toca para copiar)</i>")
     lineas.append("")
-    lineas.append(f"🗺️ <b>Mapa del tesoro:</b> {config.DOMINIO}/c/{c['slug']}/")
+    if c.get("con_ficha", True):
+        lineas.append(f"🗺️ <b>Mapa del tesoro:</b> {config.DOMINIO}/c/{c['slug']}/")
+    else:  # publicado a mano sin ficha en la web: enlace directo a la tienda
+        lineas.append(f"🏴‍☠️ <b><a href=\"{html.escape(c['url_afiliado'])}\">¡Al abordaje en {html.escape(c['tienda'])}!</a></b> 👈")
     lineas.append("")
     lineas.append("#publi")
     return "\n".join(lineas)
@@ -52,6 +58,12 @@ def texto_post(c: dict) -> str:
 
 def teclado(c: dict) -> dict:
     """Botones bajo el post: votos «¡Botín!» / «Saqueado» (los atiende el Worker), alerta de un toque y ficha."""
+    if not c.get("con_ficha", True):  # manual sin ficha: botón directo a la tienda
+        return {"inline_keyboard": [
+            [{"text": "💰 ¡Botín!", "callback_data": f"f:{c['clave']}"},
+             {"text": "💀 Saqueado", "callback_data": f"x:{c['clave']}"}],
+            [{"text": f"🛒 Ir a {c['tienda']}", "url": c["url_afiliado"]}],
+        ]}
     return {"inline_keyboard": [
         [{"text": "💰 ¡Botín!", "callback_data": f"f:{c['clave']}"},
          {"text": "💀 Saqueado", "callback_data": f"x:{c['clave']}"}],

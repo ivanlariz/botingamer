@@ -3,8 +3,11 @@
 Sin API no se pueden leer precios de Amazon (hasta tener la Creators API) ni de
 AliExpress (hasta que aprueben la Affiliates API), así que la web muestra lo que
 el equipo publica con el bot. El Worker los guarda 3 días y los sirve en
-/manuales.json. Ya han salido en Telegram: el motor no los vuelve a mandar.
+/manuales.json. Los marcados «pendiente» aún no han salido en Telegram: los
+publica el motor con su tarjeta (main.preparar); al resto no los vuelve a mandar.
 """
+import re
+
 import requests
 
 from motor import config
@@ -12,7 +15,37 @@ from motor.fuentes.tradedoubler import PLAT_TITULO
 from motor.modelo import Producto
 
 
+# (Producto, cuando) de los que el bot ha dejado para que el motor los publique con tarjeta
+pendientes: list[tuple[Producto, str]] = []
+
+NAVEGADOR = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                           "Chrome/131.0 Safari/537.36", "Accept-Language": "es-ES,es;q=0.9"}
+
+
+def imagen(p: Producto) -> str:
+    """Foto del producto para la tarjeta, sacada de su página (sin API). Vacío si no se puede."""
+    try:
+        if p.tienda == "Amazon":
+            asin = p.id_tienda
+            try:
+                html = requests.get(f"https://www.amazon.es/dp/{asin}", headers=NAVEGADOR, timeout=20).text
+                m = re.search(r'data-old-hires="(https://[^"]+)"', html) or re.search(r'"hiRes":"(https://[^"]+)"', html)
+                if m:
+                    return m.group(1)
+            except requests.RequestException:
+                pass
+            return f"https://m.media-amazon.com/images/P/{asin}.01._SCLZZZZZZZ_.jpg"  # foto principal por ASIN
+        html = requests.get(p.url_afiliado, headers=NAVEGADOR, timeout=20).text  # sigue las redirecciones
+        m = (re.search(r'property="og:image"\s+content="([^"]+)"', html)
+             or re.search(r'content="([^"]+)"\s+property="og:image"', html))
+        return m.group(1) if m else ""
+    except Exception as e:
+        print(f"[manuales] sin foto de {p.id_tienda}: {type(e).__name__}")
+        return ""
+
+
 def leer() -> list[Producto]:
+    pendientes.clear()
     r = requests.get(f"{config.BOT_URL}/manuales.json", timeout=30)
     r.raise_for_status()
     productos = []
@@ -20,7 +53,7 @@ def leer() -> list[Producto]:
         titulo = (a.get("titulo") or "").strip()
         if not titulo or not a.get("precio") or not a.get("url"):
             continue
-        productos.append(Producto(
+        p = Producto(
             tienda=a.get("tienda") or "Amazon",
             id_tienda=a["id"],
             titulo=titulo,
@@ -30,6 +63,9 @@ def leer() -> list[Producto]:
             plataforma=next((pl for pl, rx in PLAT_TITULO if rx.search(titulo)), ""),
             cupon=a.get("cupon") or "",
             manual=True,
-        ))
-    print(f"[manuales] {len(productos)} publicados con /amazon o /ali")
+        )
+        productos.append(p)
+        if a.get("pendiente"):
+            pendientes.append((p, a.get("cuando") or ""))
+    print(f"[manuales] {len(productos)} publicados a mano, {len(pendientes)} pendientes de salir en Telegram")
     return productos

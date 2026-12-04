@@ -557,21 +557,13 @@ async function publicarManual(env, chat, arg, tienda) {
   }
 
   const [precio, antes] = nums;
-  const rebaja = antes && antes > precio ? Math.round((1 - precio / antes) * 100) : 0;
-  const etiqueta = { "Amazon": "amazon", "AliExpress": "aliexpress", "Play-Asia": "playasia", "Instant Gaming": "InstantGaming" }[tienda];
-  let texto = `${grito(rebaja)}\n⚓ Puerto: ${tienda}\n\n<b>${escapa(titulo)}</b>\n\n`;
-  if (rebaja) texto += `❌ ANTES: <s>${euros(antes)}</s>\n`;
-  texto += `💰 AHORA: <b>${euros(precio)}</b>${rebaja ? `  (-${rebaja}%)` : ""}`;
-  if (cupon) texto += `\n\n🗝️ Llave del cofre (cupón): <code>${escapa(cupon)}</code>  <i>(toca para copiar)</i>`;
-  texto += `\n\n🏴‍☠️ <b><a href="${url}">¡Al abordaje en ${tienda}!</a></b> 👈\n\n#${etiqueta} #ofertas #gaming #botingamer #publi`;
-  // la ficha del producto (con su foto) va grande encima del texto
-  const r = await tg(env, "sendMessage", { chat_id: env.CANAL, text: texto, parse_mode: "HTML",
-    link_preview_options: { url, prefer_large_media: true, show_above_text: true } });
-  if (!r.ok) return responder(env, chat, `No se pudo publicar: ${r.description}`);
-  await env.ALERTAS.put("man:" + id, JSON.stringify({ tienda, id, titulo, precio, antes: antes || null, cupon, url, cuando: new Date().toISOString() }),
-    { expirationTtl: MANUAL_DIAS * 86400 });
-  const web = antes && antes > precio ? "y saldrá en la web en la próxima publicación (si la rebaja es de un 15 % o más)" : "(sin precio antes no sale en la web)";
-  return responder(env, chat, `📣 Publicado en el canal (${env.CANAL}) ${web}.\nPara quitarlo de la web: \`/quitar ${id}\``);
+  // no se manda desde aquí: el motor (GitHub Actions) lo publica con la tarjeta maquetada, como los automáticos
+  await env.ALERTAS.put("man:" + id, JSON.stringify({ tienda, id, titulo, precio, antes: antes || null, cupon, url,
+    cuando: new Date().toISOString(), pendiente: true }), { expirationTtl: MANUAL_DIAS * 86400 });
+  await lanzarMotor(env);
+  const web = antes && antes > precio ? "y saldrá en la web (si la rebaja es de un 15 % o más)" : "(sin precio antes no sale en la web)";
+  return responder(env, chat, `⏳ En cola: sale en el canal (${env.CANAL}) con su tarjeta en 2-4 minutos ${web}.
+Para quitarlo de la web: \`/quitar ${id}\``);
 }
 
 // ---------- cupones generales de AliExpress (solo admin) ----------
