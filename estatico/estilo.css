@@ -215,3 +215,10 @@ code{background:var(--azul-claro);padding:1px 6px;border-radius:4px;font-size:.9
 .vistos,.juegos-rel,.guia{margin:32px 0}.vistos p{color:var(--gris)}
 .lista-juegos{columns:3 220px;padding-left:18px}.lista-juegos li{margin:4px 0}
 .guia{max-width:780px;line-height:1.65}.guia h2{margin-top:28px}.guia li{margin:6px 0}
+/* juegos gratis */
+.tarjeta.gratis .t-img{aspect-ratio:16/9;padding:0;background:var(--azul-osc)}
+.tarjeta.gratis .t-img img{object-fit:cover}
+.tarjeta.gratis .t-pie{flex-wrap:wrap}
+.tarjeta.gratis .ahorro{color:var(--azul);flex:1 1 100%}
+.t-desc{font-size:.85rem;color:var(--gris);margin:-4px 0 10px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.t-ir-sec{background:var(--blanco);color:var(--azul);border:1px solid var(--azul)}

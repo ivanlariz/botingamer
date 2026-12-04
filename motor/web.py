@@ -21,7 +21,7 @@ import unicodedata
 from datetime import date
 from urllib.parse import quote
 
-from motor import config
+from motor import config, gratis
 from motor.detector import cargar, guardar
 from motor.telegram import euros
 
@@ -206,7 +206,7 @@ def menu() -> str:
 <a class="logo" href="/" aria-label="Botín Gamer, inicio"><img class="logo-img" src="/img/logo.svg" alt="" width="38" height="38">Botín<b>Gamer</b></a>
 <form class="buscador" action="/" method="get" role="search"><input type="search" name="q" placeholder="Busca un juego, consola o accesorio…" aria-label="Buscar"></form>
 <nav class="cab-acciones"><a class="btn-alerta" href="/alertas/">🔔 Alertas</a><a class="btn-wa" href="{WHATSAPP}">WhatsApp</a><a class="btn-tg" href="https://t.me/{CANAL}">Telegram</a></nav>
-</div><nav class="ancho plataformas" aria-label="Plataformas"><a href="/">Todo</a>{plats}<span class="sep"></span><a href="/categoria/consolas/">Consolas</a><a href="/categoria/accesorios/">Accesorios</a><a href="/precios/">💶 Precios hoy</a></nav></header>"""
+</div><nav class="ancho plataformas" aria-label="Plataformas"><a href="/">Todo</a>{plats}<span class="sep"></span><a href="/categoria/consolas/">Consolas</a><a href="/categoria/accesorios/">Accesorios</a><a href="/juegos-gratis/">🎁 Gratis</a><a href="/precios/">💶 Precios hoy</a></nav></header>"""
 
 
 def pie() -> str:
@@ -218,7 +218,7 @@ def pie() -> str:
 <p><a class="btn-tg" href="https://t.me/{CANAL}">Únete al canal de Telegram</a></p></div>
 <div><h3>Plataformas</h3><ul>{plats}</ul></div>
 <div><h3>Categorías</h3><ul>{cats}</ul></div>
-<div><h3>Botín Gamer</h3><ul><li><a href="/alertas/">Alertas de precio</a></li><li><a href="/precios/">Precio de consolas hoy</a></li><li><a href="https://t.me/{CANAL}">Canal de Telegram</a></li>
+<div><h3>Botín Gamer</h3><ul><li><a href="/alertas/">Alertas de precio</a></li><li><a href="/precios/">Precio de consolas hoy</a></li><li><a href="/juegos-gratis/">Juegos gratis hoy</a></li><li><a href="https://t.me/{CANAL}">Canal de Telegram</a></li>
 <li><a href="{WHATSAPP}">Canal de WhatsApp</a></li><li><a href="https://t.me/BotinGamerRetro">Canal retro</a></li><li><a href="/afiliacion/">Cómo nos financiamos</a></li></ul></div>
 </div><div class="ancho pie-legal">Los enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. Los precios pueden cambiar en cualquier momento; manda el de la tienda.<br><a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · <a href="/cookies/">Cookies</a></div></footer>"""
 
@@ -967,6 +967,79 @@ def pagina_juego(slug: str, nombre: str, ofertas: list, vigentes: set, historial
     return pagina(f"{titulo} | {config.MARCA}", cuerpo, desc, f"/juego/{slug}/", imagen=(hoy or ofertas)[0].get("imagen", ""))
 
 
+DIAS_SEMANA = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+
+
+def fecha_hora(iso: str) -> str:
+    """'2026-12-10T16:00:00.000Z' -> 'jueves 10 dic, 17:00' (hora de Madrid)."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    d = datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(ZoneInfo(config.ZONA))
+    return f"{DIAS_SEMANA[d.weekday()]} {d.day} {MESES[d.month - 1]}, {d:%H:%M}"
+
+
+def tarjeta_gratis(j: dict) -> str:
+    img = f'<img src="{E(j["imagen"])}" alt="" loading="lazy">' if j.get("imagen") else '<span class="sinimg">🎁</span>'
+    if j["estado"] == "ahora":
+        cuando = f'Gratis hasta el {fecha_hora(j["hasta"])}' if j.get("hasta") else "Gratis por tiempo limitado"
+        boton = f'<a class="t-ir" href="{E(j["url"])}" rel="nofollow noopener" target="_blank">Conseguir gratis</a>'
+    else:
+        cuando = f'Gratis desde el {fecha_hora(j["desde"])}' if j.get("desde") else "Gratis muy pronto"
+        boton = f'<a class="t-ir t-ir-sec" href="{E(j["url"])}" rel="nofollow noopener" target="_blank">Ver en la tienda</a>'
+    valor = f'<s>{euros(j["valor"])}</s>' if j.get("valor") else ""
+    desc = f'<p class="t-desc">{E(j["desc"])}</p>' if j.get("desc") else ""
+    return f"""<article class="tarjeta gratis">
+<a class="t-img" href="{E(j["url"])}" rel="nofollow noopener" target="_blank">{img}<span class="t-dto">{"GRATIS" if j["estado"] == "ahora" else "PRÓXIMO"}</span></a>
+<div class="t-cuerpo"><div class="t-meta"><span class="tienda">{E(j["tienda"])}</span><span class="chapa">{E(j["plataforma"])}</span></div>
+<h3>{E(j["titulo"])}</h3>{desc}
+<div class="t-precio"><b>0 €</b>{valor}</div>
+<div class="t-pie"><span class="ahorro">{cuando}</span>{boton}</div></div></article>"""
+
+
+def pagina_gratis(juegos: list[dict]) -> str:
+    ahora_ = [j for j in juegos if j["estado"] == "ahora"]
+    pronto = [j for j in juegos if j["estado"] == "pronto"]
+    total = sum(j.get("valor") or 0 for j in ahora_)
+    resumen = (f"Ahora mismo hay <b>{len(ahora_)} juego{'s' if len(ahora_) != 1 else ''} gratis</b>"
+               + (f", que valen {euros(total)} en total" if total else "") + "." if ahora_ else
+               "Ahora mismo no hay juegos gratis para quedarse: vuelve en unos días o únete al canal y te avisamos.")
+    bloque_ahora = f'<div class="rejilla">{"".join(tarjeta_gratis(j) for j in ahora_)}</div>' if ahora_ else ""
+    bloque_pronto = (f'<h2 class="titulo-sec">⏳ Próximamente gratis</h2><div class="rejilla">{"".join(tarjeta_gratis(j) for j in pronto)}</div>'
+                     if pronto else "")
+    preguntas = [
+        ("¿Los juegos gratis de Epic Games son para siempre?",
+         "Sí. Si lo añades a tu biblioteca mientras está gratis, el juego es tuyo para siempre aunque luego vuelva a costar dinero. Solo necesitas una cuenta gratuita de Epic Games."),
+        ("¿Cuándo da Epic Games juegos gratis?",
+         "Cada jueves a las 17:00 (hora peninsular) Epic cambia los juegos gratis de la semana. En Navidad suele regalar un juego distinto cada día, los «juegos misteriosos»."),
+        ("¿Hay juegos gratis en Steam o GOG?",
+         "Sí, de vez en cuando Steam y GOG regalan juegos durante unos días. Los añadimos aquí en cuanto aparecen."),
+        ("¿Tengo que pagar algo o dar mi tarjeta?",
+         "No. Basta con iniciar sesión en la tienda y pulsar «Obtener» o «Añadir a la biblioteca». Si una tienda te pide la tarjeta para un juego gratis, desconfía."),
+        ("¿Cómo me entero de los juegos gratis sin entrar cada día?",
+         "Únete a nuestro canal de Telegram o WhatsApp: publicamos los juegos gratis en cuanto salen, junto con los mejores chollos del día."),
+    ]
+    cuerpo = f"""<div class="ancho"><nav class="migas"><a href="/">Inicio</a> › Juegos gratis</nav>
+<section class="cabecera-lista"><h1>🎁 Juegos gratis hoy para PC</h1>
+<p>Juegos que puedes conseguir gratis y quedártelos para siempre en Epic Games Store, Steam, GOG y más. {resumen} Actualizado el {hoy_largo()}.</p></section>
+{bloque_ahora}
+{bloque_pronto}
+<section class="texto"><h2>Cómo conseguir un juego gratis</h2><ol>
+<li>Pulsa <b>«Conseguir gratis»</b> y entra en la tienda (Epic Games, Steam, GOG…).</li>
+<li>Inicia sesión o crea una cuenta gratuita.</li>
+<li>Pulsa <b>«Obtener»</b> o <b>«Añadir a la biblioteca»</b>. No hace falta tarjeta.</li>
+<li>El juego queda en tu biblioteca para siempre: puedes descargarlo cuando quieras.</li></ol>
+<p>Epic Games cambia sus juegos gratis cada jueves a las 17:00. Los de Steam, GOG y otras tiendas aparecen sin fecha fija y duran pocos días, así que lo mejor es <a href="https://t.me/{CANAL}">seguir el canal</a>.</p></section>
+{faq_html(preguntas)}
+<section class="banda"><div><h2>Que no se te escape ninguno</h2><p>Avisamos de los juegos gratis y de los mejores chollos en nuestros canales.</p></div><a class="btn-oro" href="https://t.me/{CANAL}">Unirme en Telegram</a> <a class="btn-claro" href="{WHATSAPP}">Seguir en WhatsApp</a></section>
+<p class="nota">Datos de Epic Games Store y de <a href="https://www.gamerpower.com" rel="nofollow noopener">GamerPower</a>. Las fechas son en hora peninsular y las marca cada tienda.</p></div>
+{migas_ld([("Inicio", "/"), ("Juegos gratis", "/juegos-gratis/")])}"""
+    nombres = ", ".join(j["titulo"] for j in ahora_[:2])
+    desc = (f"Juegos gratis hoy: {nombres}" + (" y más" if len(ahora_) > 2 else "") + ". Gratis para siempre en Epic Games, Steam y GOG. Actualizado cada día."
+            if ahora_ else "Juegos gratis para PC en Epic Games, Steam y GOG para quedártelos para siempre. Actualizado cada día.")
+    return pagina(f"Juegos gratis hoy: Epic Games, Steam y GOG | {config.MARCA}", cuerpo, desc, "/juegos-gratis/",
+                  imagen=ahora_[0]["imagen"] if ahora_ else "")
+
+
 def escribir(ruta: str, contenido: str):
     destino = config.SITIO / ruta.strip("/") / "index.html" if ruta.strip("/") else config.SITIO / "index.html"
     destino.parent.mkdir(parents=True, exist_ok=True)
@@ -1001,11 +1074,17 @@ def generar():
 
     escribir("/", portada(actuales))
     escribir("/alertas/", pagina_alertas())
+    try:
+        juegos_gratis = gratis.actuales()
+    except Exception as e:  # sin la página de gratis la web se publica igual
+        print(f"[gratis] falló: {type(e).__name__}")
+        juegos_gratis = []
+    escribir("/juegos-gratis/", pagina_gratis(juegos_gratis))
     escribir("/afiliacion/", pagina_afiliacion())
     escribir("/aviso-legal/", pagina_aviso_legal())
     escribir("/privacidad/", pagina_privacidad())
     escribir("/cookies/", pagina_cookies())
-    urls = ["/", "/alertas/", "/afiliacion/", "/aviso-legal/", "/privacidad/", "/cookies/"]
+    urls = ["/", "/alertas/", "/juegos-gratis/", "/afiliacion/", "/aviso-legal/", "/privacidad/", "/cookies/"]
 
     modelos = cargar(CONSOLAS, {})
     if modelos:
