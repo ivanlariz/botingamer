@@ -251,9 +251,9 @@ async function whatsappAutomatico(env) {
 }
 
 function textoWhatsapp(c) {
-  const g = c.descuento >= 50 ? "🏴‍☠️ *¡TESORO A LA VISTA!*" : c.descuento >= 30 ? "💰 *¡BOTÍN JUGOSO!*" : "🪙 *¡BOTÍN AVISTADO!*";
+  const g = c.descuento >= 50 ? "🏴‍☠️ *¡TESORO A LA VISTA!*" : c.descuento >= 30 ? "💰 *¡BOTÍN JUGOSO!*" : "🔭 *¡BOTÍN AVISTADO!*";
   const antes = c.tienda_ref ? `⚔️ En ${c.tienda_ref}: ${euros(c.precio_ref)}` : `❌ ANTES: ~${euros(c.precio_ref)}~`;
-  return `${g}\n\n*${c.titulo}*\n\n🪙 AHORA: *${euros(c.precio)}* (-${c.descuento}%)\n${antes}\n⚓ Puerto: ${c.tienda}\n\n🗺️ ${c.url}\n\n#publi`;
+  return `${g}\n\n*${c.titulo}*\n\n💰 AHORA: *${euros(c.precio)}* (-${c.descuento}%)\n${antes}\n⚓ Puerto: ${c.tienda}\n\n🗺️ ${c.url}\n\n#publi`;
 }
 
 async function paraWhatsapp(env, chat, arg) {
@@ -381,11 +381,11 @@ Aquí cazamos botines gaming: juegos, consolas y accesorios con rebaja de verdad
 <b>Cómo leer cada botín:</b>
 🏴‍☠️ ¡Tesoro a la vista! → -50 % o más
 💰 ¡Botín jugoso! → -30 % o más
-🪙 ¡Botín avistado! → rebajas más pequeñas
+🔭 ¡Botín avistado! → rebajas más pequeñas
 🗺️ Mapa del tesoro → ficha con el historial de precio
 
 <b>Botones de cada post:</b>
-🪙 ¡Botín! → si te parece un chollo
+💰 ¡Botín! → si te parece un chollo
 💀 Saqueado → si ya no está a ese precio
 🔔 Avísame si baja → el bot te escribe cuando baje más
 
@@ -399,7 +399,7 @@ Comparte el canal con tu tripulación 👉 t.me/BotinGamer
 
 const MANUAL_DIAS = 3;
 // cabecera pirata según lo gordo que sea el botín (igual que grito() en motor/telegram.py)
-const grito = (d) => d >= 50 ? "🏴‍☠️ <b>¡TESORO A LA VISTA!</b>" : d >= 30 ? "💰 <b>¡BOTÍN JUGOSO!</b>" : "🪙 <b>¡BOTÍN AVISTADO!</b>";
+const grito = (d) => d >= 50 ? "🏴‍☠️ <b>¡TESORO A LA VISTA!</b>" : d >= 30 ? "💰 <b>¡BOTÍN JUGOSO!</b>" : "🔭 <b>¡BOTÍN AVISTADO!</b>";
 const escapa = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const esAdmin = (env, chat) => env.ADMIN_ID && String(chat) === String(env.ADMIN_ID);
 
@@ -466,7 +466,7 @@ async function publicarManual(env, chat, arg, tienda) {
   const etiqueta = { "Amazon": "amazon", "AliExpress": "aliexpress", "Play-Asia": "playasia", "Instant Gaming": "InstantGaming" }[tienda];
   let texto = `${grito(rebaja)}\n⚓ Puerto: ${tienda}\n\n<b>${escapa(titulo)}</b>\n\n`;
   if (rebaja) texto += `❌ ANTES: <s>${euros(antes)}</s>\n`;
-  texto += `🪙 AHORA: <b>${euros(precio)}</b>${rebaja ? `  (-${rebaja}%)` : ""}`;
+  texto += `💰 AHORA: <b>${euros(precio)}</b>${rebaja ? `  (-${rebaja}%)` : ""}`;
   if (cupon) texto += `\n\n🗝️ Llave del cofre (cupón): <code>${escapa(cupon)}</code>  <i>(toca para copiar)</i>`;
   texto += `\n\n🏴‍☠️ <b><a href="${url}">¡Al abordaje en ${tienda}!</a></b> 👈\n\n#${etiqueta} #ofertas #gaming #botingamer #publi`;
   // la ficha del producto (con su foto) va grande encima del texto
@@ -535,12 +535,12 @@ async function publicarCupones(env, chat, texto) {
     (fijar.ok ? " y fijados." : `, pero no pude fijarlos: ${fijar.description} (dale al bot el permiso de editar/fijar mensajes en el canal).`));
 }
 
-// ---------- botones de los posts: «🪙 ¡Botín!» (buen chollo) y «💀 Saqueado» (ya no está) ----------
+// ---------- botones de los posts: «💰 ¡Botín!» (buen chollo) y «💀 Saqueado» (ya no está) ----------
 // callback_data "f:<clave>" / "x:<clave>". Un voto por persona y chollo (14 días).
 // El contador se ve en el propio botón; los «ya no está» te llegan por privado (ADMIN_ID).
 
 const VOTO_DIAS = 14;
-const ETIQUETA_VOTO = { f: "🪙 ¡Botín!", x: "💀 Saqueado" };
+const ETIQUETA_VOTO = { f: "💰 ¡Botín!", x: "💀 Saqueado" };
 
 async function votar(env, q) {
   const [tipo, clave] = (q.data || "").split(":");
@@ -568,7 +568,7 @@ async function votar(env, q) {
       link_preview_options: { is_disabled: true } });
   }
   return tg(env, "answerCallbackQuery", { callback_query_id: q.id,
-    text: tipo === "f" ? "🪙 ¡Botín anotado, gracias!" : "💀 Gracias por avisar, lo revisamos" });
+    text: tipo === "f" ? "💰 ¡Botín anotado, gracias!" : "💀 Gracias por avisar, lo revisamos" });
 }
 
 async function manualesVigentes(env) {

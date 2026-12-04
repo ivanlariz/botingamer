@@ -27,13 +27,13 @@ def grito(descuento: int, minimo: bool = False) -> str:
         return "🏴‍☠️ <b>¡TESORO A LA VISTA!</b>"
     if descuento >= 30:
         return "💰 <b>¡BOTÍN JUGOSO!</b>"
-    return "🪙 <b>¡BOTÍN AVISTADO!</b>"
+    return "🔭 <b>¡BOTÍN AVISTADO!</b>"
 
 
 def texto_post(c: dict) -> str:
     t = html.escape(c["titulo"])
     lineas = [grito(c["descuento"], c.get("minimo_historico")), "", f"<b>{t}</b>", ""]
-    lineas.append(f"🪙 AHORA: <b>{euros(c['precio'])}</b> (-{c['descuento']}%)")
+    lineas.append(f"💰 AHORA: <b>{euros(c['precio'])}</b> (-{c['descuento']}%)")
     if c.get("tienda_ref"):
         lineas.append(f"⚔️ En {html.escape(c['tienda_ref'])}: {euros(c['precio_ref'])}")
     else:
@@ -51,7 +51,7 @@ def texto_post(c: dict) -> str:
 def teclado(c: dict) -> dict:
     """Botones bajo el post: votos «¡Botín!» / «Saqueado» (los atiende el Worker), alerta de un toque y ficha."""
     return {"inline_keyboard": [
-        [{"text": "🪙 ¡Botín!", "callback_data": f"f:{c['clave']}"},
+        [{"text": "💰 ¡Botín!", "callback_data": f"f:{c['clave']}"},
          {"text": "💀 Saqueado", "callback_data": f"x:{c['clave']}"}],
         [{"text": "🔔 Avísame si baja", "url": f"https://t.me/{BOT}?start=a_{c['clave']}"},
          {"text": "📈 Ver ficha", "url": f"{config.DOMINIO}/c/{c['slug']}/"}],
