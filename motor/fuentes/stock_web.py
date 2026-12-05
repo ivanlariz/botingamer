@@ -27,11 +27,7 @@ NAVEGADOR = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKi
 PROXY = os.environ.get("PROXY_URL", "").strip()
 if PROXY and "://" not in PROXY:  # el botón «Copiar» de DataImpulse da usuario:clave@host:puerto
     PROXY = "http://" + PROXY
-# DataImpulse elige el país con «__cr.es» pegado al usuario: sin eso la IP puede salir de cualquier
-# país y tiendas como PcComponentes o Carrefour dan 403 a lo que no viene de España
-_m = re.match(r"(\w+://)([^:@/]+)(:[^@]*@.*)", PROXY)
-if _m and "__cr." not in _m.group(2):
-    PROXY = _m.group(1) + _m.group(2) + "__cr.es" + _m.group(3)
+# (el país del proxy se elige en el panel de DataImpulse: «__cr.es» en el usuario lo rompe)
 HUELLAS = ["chrome", "safari", "edge"]   # si una tienda da 403, se reintenta imitando otro navegador
 CON_PROXY = {"TodoConsolas", "PcComponentes", "Coolmod", "Amazon", "Carrefour"}
 
