@@ -186,7 +186,7 @@ def guion_parte_ps5() -> tuple[list[tuple[Image.Image, str]], str]:
             d.text((W - 110, y + 115), _e(merc[m]["mediana"]), font=_f("Anton-Regular.ttf", 96), fill=ORO, anchor="rm")
             y += 270
         lector = merc.get("PS5 con lector") or next(iter(merc.values()))
-        voz = (f"¿Y de segunda mano? En Wallapop, la PS5 con lector se anuncia de normal a unos {_num(lector['mediana'])} euros. "
+        voz = (f"¿Y de segunda mano? En Guálapop, la PS5 con lector se anuncia de normal a unos {_num(lector['mediana'])} euros. "
                f"Por debajo de {_num(int(BUEN_PRECIO['PS5 con lector']))} es buen precio.")
         if sm.get("anuncios"):
             a = sm["anuncios"][0]
