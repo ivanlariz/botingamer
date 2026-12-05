@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-05T11:48:50.873197+00:00",
+ "cuando": "2026-12-05T11:58:05.933860+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 75
+   "mediana": 728,
+   "anuncios": 76
   },
   "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 31
+   "mediana": 758,
+   "anuncios": 28
   },
   "PS5 Pro": {
    "mediana": 1175,
@@ -158,6 +158,22 @@
    "segunda_mano": true,
    "detectado": "2026-12-05T11:31:50.207886+00:00",
    "fuera": "2026-12-05T11:31:50.207886+00:00"
+  },
+  "xzoge2gvrlj9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "xzoge2gvrlj9",
+   "titulo": "Consola PlayStation 5 (PS5) + Juego FC24",
+   "precio": 520.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5---juego-fc24-1331501857",
+   "ciudad": "Majadahonda",
+   "valoraciones": 40,
+   "ventas": 49,
+   "nota": null,
+   "subido": 1796471621339,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T11:58:05.933860+00:00",
+   "fuera": "2026-12-05T11:58:05.933860+00:00"
   }
  }
 }
