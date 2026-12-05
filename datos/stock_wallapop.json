@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-05T14:16:30.912677+00:00",
+ "cuando": "2026-12-05T14:31:30.981191+00:00",
  "mercado": {
   "PS5 Digital": {
    "mediana": 700,
    "anuncios": 29
   },
   "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 72
+   "mediana": 715,
+   "anuncios": 74
   },
   "PS5 Pro": {
-   "mediana": 1099,
-   "anuncios": 9
+   "mediana": 1100,
+   "anuncios": 10
   }
  },
  "anuncios": {
@@ -206,6 +206,22 @@
    "segunda_mano": true,
    "detectado": "2026-12-05T13:16:26.494266+00:00",
    "fuera": "2026-12-05T13:16:26.494266+00:00"
+  },
+  "8j3834r0m2z9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8j3834r0m2z9",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1331553634",
+   "ciudad": "Algezares",
+   "valoraciones": 6,
+   "ventas": 0,
+   "nota": null,
+   "subido": 1796480199832,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T14:31:30.981191+00:00",
+   "fuera": "2026-12-05T14:31:30.981191+00:00"
   }
  }
 }
