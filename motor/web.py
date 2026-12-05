@@ -1184,7 +1184,9 @@ def _segunda_mano_html(d: dict, descr: dict) -> str:
             f'<p class="sub">Anuncios reales de las últimas 48 h que siguen a la venta · revisado {fecha_hora(d["cuando"])}</p>'
             f'{lista}{tabla_m}'
             f'<p class="nota">Filtro: con envío, vendedor con 5+ valoraciones y sin señales de estafa. '
-            'Paga siempre con el envío de Wallapop, nunca por Bizum ni transferencia.</p></section>')
+            'Paga siempre con el envío de Wallapop, nunca por Bizum ni transferencia.</p>'
+            '<p class="nota"><b>Aviso:</b> son anuncios de particulares en Wallapop. Botín Gamer no vende ni '
+            'intermedia en estas compras y no se hace responsable de ellas: el trato es entre comprador y vendedor.</p></section>')
 
 
 def pagina_stock() -> str:

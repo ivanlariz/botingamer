@@ -187,6 +187,7 @@ def texto_segunda_mano(nuevas: list[dict]) -> str:
         lineas.append(f"👉 <a href=\"{html.escape(n['url'])}\">Ver el anuncio</a>")
         lineas.append("")
     lineas += ["🛡️ Paga siempre con el envío de Wallapop, nunca por fuera (Bizum, transferencia...).",
+               "⚠️ Anuncio de un particular: Botín Gamer no intermedia ni se hace responsable de la compra.",
                f"📦 Stock nuevo y segunda mano: {config.DOMINIO}/stock-ps5/", "", "#segundamano #PS5"]
     return "\n".join(lineas)
 

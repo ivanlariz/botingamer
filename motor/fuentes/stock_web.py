@@ -60,6 +60,16 @@ FICHAS = [
     # Carrefour solo vende él mismo la PS5 en pack (la Pro suelta es de revendedores del marketplace)
     ("Carrefour", DIGITAL, "https://www.carrefour.es/consola-playstation-5-digital-825gb-e-con-grand-theft-auto-vi-edicion-estandar-codigo-en-caja/VLOT-35005806/p"),
     ("Carrefour", LECTOR, "https://www.carrefour.es/consola-playstation-5-estandar-e-1tb-2-mando-dualsense-blanco/VC4A-32254502/p"),
+    # packs (consola + juego o 2.º mando): es donde más sale el stock (fichas de ofertasjuegos.es, dic-2026)
+    ("Carrefour", DIGITAL, "https://www.carrefour.es/consola-playstation-5-digital-825gb-2-mando-dualsense-blanco-grand-theft-auto-vi/VLOT-35195714/p"),
+    ("El Corte Inglés", DIGITAL, "https://www.elcorteingles.es/videojuegos/A200225263-playstation-5-digital-2-mandos-dualsense/"),
+    ("GAME", LECTOR, "https://www.game.es/consola-playstation-5-chassis-e-aon-marvel-lobezno-marvels-spider-man-2/269537"),
+    ("PlayStation Direct", LECTOR, "https://www.playstation.com/es-es/ps5/ghost-of-yotei-limited-edition-bundle-black/product/playstation-5-console-model-group-slim/"),
+    # MediaMarkt directo: su feed de TradeDoubler va con horas de retraso y las reposiciones duran minutos
+    ("MediaMarkt", DIGITAL, "https://www.mediamarkt.es/es/product/_consola-sony-ps5-slim-digital-edition-825-gb-ssd-4k-1-mando-chasis-e-blanco-1605666.html"),
+    ("MediaMarkt", DIGITAL, "https://www.mediamarkt.es/es/product/_consola-sony-ps5-slim-digital-edition-825-gb-ssd-4k-2-mandos-dualsense-chasis-e-blanco-1608844.html"),
+    ("MediaMarkt", LECTOR, "https://www.mediamarkt.es/es/product/_consola-ardistel-ps5tm-slim-standard-1-tb-ssd-4k-1-mando-chasis-e-blanco-marvel-lobezno-marvels-spider-man-2-1678222.html"),
+    ("MediaMarkt", LECTOR, "https://www.mediamarkt.es/es/product/_consola-ardistel-ps5tm-slim-standard-1tb-ssd-4k-1-mando-chasis-e-blanco-juego-en-disco-the-blood-of-dawnwalker-juego-en-disco-ghost-of-yotei-1678224.html"),
 ]
 AMAZON_TAG = "botingamer-21"
 AMAZON_ES = "A1AT7YVPFBWXBL"   # vendedor Amazon.es: solo cuenta lo que vende Amazon, no revendedores
@@ -113,12 +123,17 @@ def _ficha(texto: str) -> dict | None:
             continue
         nodos = j if isinstance(j, list) else (j.get("@graph") or [j]) if isinstance(j, dict) else []
         for n in nodos:
+            if isinstance(n, dict) and n.get("@type") == "BuyAction":  # MediaMarkt mete el producto dentro
+                n = n.get("object") or {}
             if isinstance(n, dict) and n.get("@type") == "Product" and n.get("offers"):
                 o = n["offers"]
                 o = o[0] if isinstance(o, list) else o
                 img = n.get("image")
+                vendedor = str((o.get("seller") or {}).get("name") or "") if isinstance(o.get("seller"), dict) else ""
+                # MediaMarkt a veces da la oferta de un vendedor del marketplace: eso no es stock de la tienda
+                de_otro = bool(vendedor) and "mediamarkt" in texto[:20000].lower() and "mediamarkt" not in vendedor.lower()
                 info = {"titulo": n.get("name") or "", "precio": _precio(o.get("price") or o.get("lowPrice")),
-                        "disponible": "InStock" in str(o.get("availability")),
+                        "disponible": "InStock" in str(o.get("availability")) and not de_otro,
                         "imagen": img[0] if isinstance(img, list) else (img if isinstance(img, str) else "")}
                 break
         if info:

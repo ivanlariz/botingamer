@@ -75,7 +75,10 @@ def de_feeds(productos) -> list[dict]:
 
 
 def a_precio_de_tienda(e: dict) -> bool:
-    return e["precio"] <= PVP[e["modelo"]] * 1.25
+    """Stock que cuenta: las fichas que vigilamos son de la propia tienda y avisan siempre, aunque
+    sea un pack con juego (el usuario quiere aviso sí o sí). En los feeds, hasta el oficial + 40 %
+    para que entren los packs y no los revendedores del marketplace."""
+    return not e.get("feed") or e["precio"] <= PVP[e["modelo"]] * 1.40
 
 
 def revisar(productos, fichas: list[dict], fichas_leidas=()) -> list[dict]:
