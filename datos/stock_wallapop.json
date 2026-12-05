@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-05T21:17:38.046357+00:00",
+ "cuando": "2026-12-05T21:29:40.477152+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 44
-  },
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 68
+   "anuncios": 71
+  },
+  "PS5 Digital": {
+   "mediana": 750,
+   "anuncios": 41
   }
  },
  "anuncios": {
@@ -581,6 +581,21 @@
    "subido": 1796504949952,
    "segunda_mano": true,
    "detectado": "2026-12-05T21:17:38.046357+00:00"
+  },
+  "x6qqrmeoyn6y": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "x6qqrmeoyn6y",
+   "titulo": "Consola PlayStation 5 (PS5) y Mando DualSense",
+   "precio": 450.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-y-mando-dualsense-1331674042",
+   "ciudad": "Don Benito",
+   "valoraciones": 16,
+   "ventas": 41,
+   "nota": null,
+   "subido": 1796505489232,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T21:29:40.477152+00:00"
   }
  }
 }
