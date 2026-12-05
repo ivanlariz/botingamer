@@ -188,7 +188,8 @@ def publicar_segunda_mano():
         return
     # las de hace más de 3 h (de madrugada) probablemente ya estén vendidas: no salen
     limite = datetime.now(timezone.utc) - timedelta(hours=3)
-    nuevas = [n for n in nuevas if datetime.fromisoformat(n["detectado"]) > limite]
+    nuevas = [n for n in nuevas if datetime.fromisoformat(n["detectado"]) > limite
+              and wallapop.sigue_disponible(n) is not False]
     if not nuevas:
         detector.guardar(stock.WALLAPOP_PENDIENTES, [])
         return

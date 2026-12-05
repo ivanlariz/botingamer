@@ -205,6 +205,13 @@ def segunda_mano(buenas: list[dict], mercado: dict) -> list[dict]:
                 nuevas.append(vistos[b["id"]])
     limite = ahora - timedelta(days=7)
     vistos = {k: v for k, v in vistos.items() if _iso(v["detectado"]) > limite}
+    # los de las últimas 48 h se vuelven a mirar: si se ha reservado, vendido o subido de precio, fuera
+    from motor.fuentes.wallapop import sigue_disponible
+    reciente = ahora - timedelta(hours=48)
+    for v in vistos.values():
+        if not v.get("fuera") and _iso(v["detectado"]) > reciente and sigue_disponible(v) is False:
+            v["fuera"] = ahora.isoformat()
+            print(f"[wallapop] ya no está (reservada, vendida o más cara): {v['modelo']} {v['precio']}")
     detector.guardar(WALLAPOP, {"cuando": ahora.isoformat(), "mercado": mercado or previo.get("mercado", {}),
                                 "anuncios": vistos})
     if nuevas:
@@ -216,6 +223,6 @@ def segunda_mano(buenas: list[dict], mercado: dict) -> list[dict]:
 def segunda_mano_web(horas: int = 48) -> dict:
     d = detector.cargar(WALLAPOP, {})
     limite = datetime.now(timezone.utc) - timedelta(hours=horas)
-    anuncios = sorted((a for a in d.get("anuncios", {}).values() if _iso(a["detectado"]) > limite),
+    anuncios = sorted((a for a in d.get("anuncios", {}).values() if _iso(a["detectado"]) > limite and not a.get("fuera")),
                       key=lambda a: a["detectado"], reverse=True)
     return {"cuando": d.get("cuando"), "mercado": d.get("mercado", {}), "anuncios": anuncios[:8]}

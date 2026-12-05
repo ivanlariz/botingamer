@@ -90,6 +90,24 @@ def de_fiar(v: dict | None) -> bool:
     # mucho para las valoraciones que tienen
 
 
+def sigue_disponible(a: dict) -> bool | None:
+    """¿El anuncio sigue a la venta, sin reservar y a buen precio? None si Wallapop no responde."""
+    try:
+        r = requests.get(f"{API}/items/{a['id']}", headers=CABECERAS, timeout=20)
+    except requests.RequestException:
+        return None
+    if r.status_code in (404, 410):
+        return False  # vendido o borrado
+    if not r.ok:
+        return None
+    try:
+        it = r.json()
+    except ValueError:
+        return None
+    precio = (it.get("price") or {}).get("amount") or 0
+    return not (it.get("reserved") or {}).get("flag") and 0 < precio <= BUEN_PRECIO.get(a["modelo"], 0)
+
+
 def buscar(cache_vendedores: dict | None = None) -> tuple[list[dict], dict]:
     """Las PS5 de segunda mano que merecen aviso ahora mismo (las más nuevas primero) y el
     precio mediano de lo que se anuncia de cada modelo (para la web)."""
