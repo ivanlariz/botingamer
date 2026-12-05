@@ -1,6 +1,11 @@
 name: Motor Botín Gamer
 
 on:
+  # al subir código, estilos o un artículo del blog, la web se regenera al momento
+  # (los commits de «pasada» solo tocan datos/ y además los hace el propio workflow: no disparan nada)
+  push:
+    branches: [main]
+    paths: ["motor/**", "blog/**", "estatico/**", "requirements.txt", ".github/workflows/motor.yml"]
   schedule:
     # respaldo: el que lanza cada 15 min es el cron del Worker del bot (bot/src/index.js)
     - cron: "7 * * * *"
