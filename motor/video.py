@@ -10,6 +10,7 @@ nada de tráilers ni fotos ajenas más allá de la foto oficial del producto.
 Necesita ffmpeg y el paquete edge-tts.
 """
 import asyncio
+import re
 import shutil
 import subprocess
 import tempfile
@@ -259,5 +260,215 @@ def parte_ps5() -> Path:
     return destino
 
 
+
+# ── utilidades comunes de los demás formatos ─────────────────────────────────────────────
+def _parrafo(d, texto: str, y: int, fuente: str, tam: int, color, ancho: int = W - 140, max_lineas: int = 3) -> int:
+    """Texto centrado partido en líneas que quepan en «ancho»."""
+    f = _f(fuente, tam)
+    lineas, actual = [], ""
+    for palabra in texto.split():
+        prueba = f"{actual} {palabra}".strip()
+        if d.textlength(prueba, font=f) <= ancho:
+            actual = prueba
+        else:
+            lineas.append(actual)
+            actual = palabra
+    lineas.append(actual)
+    if len(lineas) > max_lineas:
+        lineas = lineas[:max_lineas]
+        lineas[-1] = lineas[-1].rstrip(" ,.-") + "…"
+    for linea in lineas:
+        d.text((W // 2, y), linea, font=f, fill=color, anchor="mt")
+        y += int(tam * 1.2)
+    return y
+
+
+def _cierre(titulo: str, sub: str, voz: str) -> tuple[Image.Image, str]:
+    im, d = _base()
+    y = _titulo(d, titulo, 520, 160, ORO)
+    d.text((W // 2, y + 30), sub, font=_f("Barlow-Bold.ttf", 56), fill=BLANCO, anchor="mt")
+    y = _pastilla(d, "ENLACE EN EL PERFIL", y + 200, ORO, AZUL_OSC, 72)
+    d.text((W // 2, y + 80), "Telegram: @BotinGamer", font=_f("Barlow-Bold.ttf", 56), fill=BLANCO, anchor="mt")
+    return im, voz
+
+
+def _hoy() -> str:
+    a = datetime.now(ZoneInfo(config.ZONA))
+    return f"{DIAS[a.weekday()]} {a.day} de {MESES[a.month - 1]}"
+
+
+def _para_voz(titulo: str) -> str:
+    """Quita del título lo que suena mal leído: plataforma entre guiones, paréntesis, códigos."""
+    import re
+    t = re.sub(r"\s*[-–|]\s*(PC|PS4|PS5|Xbox.*|Switch.*|Steam|Epic.*|EU|Europe)\b.*$", "", titulo, flags=re.I)
+    t = re.sub(r"\(.*?\)|\[.*?\]", "", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+# ── formato 2: los 3 mejores botines del día ─────────────────────────────────────────────
+def guion_top_chollos(n: int = 3) -> tuple[list, str]:
+    import json
+    chollos = json.loads((config.DATOS / "chollos.json").read_text(encoding="utf-8"))
+    elegidos, tiendas = [], set()
+    for c in sorted(chollos, key=lambda c: -c.get("puntos", 0)):
+        if c.get("imagen") and c.get("descuento", 0) >= 20 and not re.search(r"funko|figura|peluche|camiseta|taza", c["titulo"], re.I) and (c["tienda"] not in tiendas or len(tiendas) >= n):
+            elegidos.append(c)
+            tiendas.add(c["tienda"])
+        if len(elegidos) == n:
+            break
+    hoy = _hoy()
+    escenas = []
+    im, d = _base()
+    y = _titulo(d, f"{n} BOTINES\nDE HOY", 460, 220)
+    _pastilla(d, hoy.upper(), y + 30, ORO, AZUL_OSC, 58)
+    ahorro = sum((c.get("precio_ref") or c["precio"]) - c["precio"] for c in elegidos)
+    d.text((W // 2, y + 250), f"Te ahorras {_e(round(ahorro))} entre los {n}", font=_f("Barlow-Bold.ttf", 58), fill=BLANCO, anchor="mm")
+    escenas.append((im, f"Los {n} mejores botines gamer de hoy, {hoy}. Atento al número {n}."))
+    for i, c in enumerate(elegidos, 1):
+        im, d = _base()
+        d.text((W // 2, 250), f"#{i}", font=_f("Anton-Regular.ttf", 140), fill=ORO, anchor="mt")
+        _foto_en(im, c["imagen"], (110, 450, 970, 1000))
+        y = _parrafo(d, c["titulo"], 1050, "Barlow-Bold.ttf", 56, BLANCO, max_lineas=2)
+        antes = c.get("precio_ref") or c.get("precio_antes")
+        y += 30
+        d.text((W // 2, y), _e(c["precio"]), font=_f("Anton-Regular.ttf", 170), fill=ORO, anchor="mt")
+        y += 210
+        if antes and antes > c["precio"]:
+            fa = _f("Barlow-Bold.ttf", 60)
+            txt = f"antes {_e(antes)}"
+            ancho = d.textlength(txt, font=fa)
+            d.text((W // 2, y), txt, font=fa, fill=GRIS, anchor="mt")
+            d.line((W // 2 - ancho / 2, y + 36, W // 2 + ancho / 2, y + 36), fill=ROJO, width=6)
+            y += 100
+        _pastilla(d, f"-{c['descuento']} % · {c['tienda'].upper()}", y, ROJO, BLANCO, 60)
+        voz = f"Número {i}: {_para_voz(c['titulo'])}, a {_num(c['precio'])} euros en {c['tienda']}"
+        voz += f", un {c['descuento']} por ciento menos." if c.get("descuento") else "."
+        escenas.append((im, voz))
+    escenas.append(_cierre("CADA DÍA,\nMÁS BOTINES", "Chollos gamer cada 15 minutos",
+                           "Cada día publicamos los mejores chollos gamer en cuanto salen. El enlace está en el perfil. "
+                           "¿Con cuál te quedas?"))
+    post = (f"Los {n} mejores botines gamer de hoy ({hoy}) 🏴‍☠️\n\n"
+            + "\n".join(f"{i}. {c['titulo'][:60]} — {_e(c['precio'])} en {c['tienda']} (-{c['descuento']} %)"
+                        for i, c in enumerate(elegidos, 1))
+            + "\n\n¿Con cuál te quedas? 👇\n\nTodos los chollos: enlace en el perfil 👆\n\n#chollos #videojuegos #gaming #ofertas #publi")
+    return escenas, post
+
+
+# ── formato 3: ¿dónde está más barata la consola hoy? ────────────────────────────────────
+def guion_precio_consola(slug: str = "switch-2") -> tuple[list, str]:
+    import json
+    datos = json.loads((config.DATOS / "consolas.json").read_text(encoding="utf-8"))[slug]
+    nombre = datos["nombre"]
+    mejor_por_tienda = {}
+    for o in datos["ofertas"]:
+        if o["tienda"] not in mejor_por_tienda or o["precio"] < mejor_por_tienda[o["tienda"]]["precio"]:
+            mejor_por_tienda[o["tienda"]] = o
+    ranking = sorted(mejor_por_tienda.values(), key=lambda o: o["precio"])[:4]
+    hoy = _hoy()
+    escenas = []
+    im, d = _base()
+    y = _titulo(d, f"¿DÓNDE ESTÁ\nMÁS BARATA LA\n{nombre.upper()}?", 380, 125)
+    _pastilla(d, hoy.upper(), y + 20, ORO, AZUL_OSC, 58)
+    foto = next((o["imagen"] for o in datos["ofertas"] if o.get("imagen")), "")
+    _foto_en(im, foto, (160, y + 200, 920, y + 720))
+    escenas.append((im, f"¿Dónde está más barata la {nombre} hoy? Hemos comparado {len(datos['ofertas'])} ofertas."))
+
+    im, d = _base()
+    y = _titulo(d, "PRECIO HOY", 280, 150)
+    d.text((W // 2, y), "la más barata de cada tienda", font=_f("Barlow-Bold.ttf", 50), fill=GRIS, anchor="mt")
+    y += 120
+    for i, o in enumerate(ranking):
+        alto = 300
+        d.rounded_rectangle((70, y, W - 70, y + alto), radius=30, fill=VERDE if i == 0 else AZUL)
+        d.text((110, y + 40), o["tienda"], font=_f("Anton-Regular.ttf", 72), fill=BLANCO)
+        f_t = _f("Barlow-SemiBold.ttf", 40)
+        t = o["titulo"]
+        while d.textlength(t, font=f_t) > 560 and len(t) > 10:
+            t = t[:-2]
+        d.text((110, y + 150), t if t == o["titulo"] else t.rstrip() + "…", font=f_t, fill=GRIS if i else BLANCO)
+        d.text((W - 110, y + alto // 2), _e(o["precio"]), font=_f("Anton-Regular.ttf", 100), fill=ORO, anchor="rm")
+        y += alto + 30
+    primera, ultima = ranking[0], ranking[-1]
+    voz = f"La más barata hoy, en {primera['tienda']}: {_num(primera['precio'])} euros."
+    if len(ranking) > 1:
+        voz += f" Le sigue {ranking[1]['tienda']}, a {_num(ranking[1]['precio'])}."
+    if ultima["precio"] - primera["precio"] >= 10:
+        voz += f" Entre una tienda y otra hay hasta {_num(round(ultima['precio'] - primera['precio']))} euros de diferencia."
+    escenas.append((im, voz))
+    escenas.append(_cierre("COMPARA ANTES\nDE COMPRAR", "Precios de consolas, cada día",
+                           f"Antes de comprar la {nombre}, compara: el precio cambia cada día. "
+                           "El comparador está en el enlace del perfil. ¿Tú dónde la comprarías?"))
+    post = (f"¿Dónde está más barata la {nombre} hoy? ({hoy}) 🎮\n\n"
+            + "\n".join(f"{'🥇🥈🥉🏅'[i]} {o['tienda']}: {_e(o['precio'])}" for i, o in enumerate(ranking))
+            + "\n\n¿Tú dónde la comprarías? 👇\n\nComparador de precios: enlace en el perfil 👆\n\n"
+            + f"#{nombre.replace(' ', '').lower()} #nintendo #consolas #chollos #publi")
+    return escenas, post
+
+
+# ── formato 4: juegos gratis de la semana ────────────────────────────────────────────────
+def guion_gratis() -> tuple[list, str]:
+    import json
+    g = json.loads((config.DATOS / "gratis.json").read_text(encoding="utf-8"))
+    juegos = [j for lista in g.values() if isinstance(lista, list) for j in lista if isinstance(j, dict) and j.get("estado") == "ahora" and j.get("imagen")]
+    juegos.sort(key=lambda j: -(j.get("valor") or 0))
+    juegos = juegos[:4]
+    total = sum(j.get("valor") or 0 for j in juegos)
+    escenas = []
+    im, d = _base()
+    y = _titulo(d, "JUEGOS\nGRATIS", 420, 240, ORO)
+    d.text((W // 2, y + 10), "para quedártelos para siempre", font=_f("Barlow-Bold.ttf", 58), fill=BLANCO, anchor="mt")
+    if total:
+        _pastilla(d, f"{_e(round(total))} EN JUEGOS, A 0 €", y + 150, VERDE, BLANCO, 66)
+    escenas.append((im, f"Juegos gratis para quedártelos para siempre. Esta semana hay {len(juegos)}"
+                        + (f", que valen {_num(round(total))} euros." if total else ".")))
+    for j in juegos:
+        im, d = _base()
+        _pastilla(d, j["tienda"].upper(), 260, AZUL, BLANCO, 64)
+        _foto_en(im, j["imagen"], (70, 420, 1010, 950))
+        y = _parrafo(d, j["titulo"], 1010, "Anton-Regular.ttf", 96, BLANCO, max_lineas=2)
+        if j.get("valor"):
+            fa = _f("Barlow-Bold.ttf", 64)
+            txt = _e(j["valor"])
+            ancho = d.textlength(txt, font=fa)
+            d.text((W // 2 - 140, y + 90), txt, font=fa, fill=GRIS, anchor="mm")
+            d.line((W // 2 - 140 - ancho / 2, y + 90, W // 2 - 140 + ancho / 2, y + 90), fill=ROJO, width=6)
+            d.text((W // 2 + 120, y + 90), "GRATIS", font=_f("Anton-Regular.ttf", 110), fill=ORO, anchor="mm")
+            y += 170
+        hasta = j.get("hasta")
+        if hasta:
+            fin = datetime.fromisoformat(hasta.replace("Z", "+00:00")).astimezone(ZoneInfo(config.ZONA))
+            d.text((W // 2, y + 60), f"hasta el {DIAS[fin.weekday()]} {fin.day} a las {fin:%H:%M}",
+                   font=_f("Barlow-Bold.ttf", 52), fill=BLANCO, anchor="mt")
+        voz = f"{_para_voz(j['titulo'])}, gratis en {j['tienda']}"
+        if hasta:
+            voz += f" hasta el {DIAS[fin.weekday()]} {fin.day}"
+        voz += (f". Normalmente cuesta {_num(j['valor'])} euros." if j.get("valor") else ".")
+        escenas.append((im, voz))
+    escenas.append(_cierre("QUE NO SE TE\nESCAPE NINGUNO", "Avisamos de cada juego gratis",
+                           "Cada vez que hay un juego gratis, lo avisamos al momento por Telegram. El enlace está en el perfil. "
+                           "¿Cuál te vas a pillar?"))
+    post = ("Juegos GRATIS para quedártelos para siempre 🎁\n\n"
+            + "\n".join(f"🎮 {j['titulo']} ({j['tienda']})" + (f" — valor {_e(j['valor'])}" if j.get('valor') else "")
+                        for j in juegos)
+            + "\n\n¿Cuál te vas a pillar? 👇\n\nAviso de cada juego gratis: enlace en el perfil 👆\n\n#juegosgratis #epicgames #steam #pcgaming #gratis")
+    return escenas, post
+
+
+FORMATOS = {"parte-ps5": guion_parte_ps5, "top-chollos": guion_top_chollos,
+            "precio-switch-2": lambda: guion_precio_consola("switch-2"), "gratis": guion_gratis}
+
+
+def generar(formato: str) -> Path:
+    escenas, post = FORMATOS[formato]()
+    hoy = datetime.now(ZoneInfo(config.ZONA)).date().isoformat()
+    destino = CARPETA / f"{formato}-{hoy}.mp4"
+    montar(escenas, destino)
+    destino.with_suffix(".txt").write_text(post, encoding="utf-8")
+    print(f"[video] {destino} ({len(escenas)} escenas)")
+    return destino
+
+
 if __name__ == "__main__":
-    parte_ps5()
+    import sys
+    for formato in (sys.argv[1:] or ["parte-ps5"]):
+        generar(formato)
