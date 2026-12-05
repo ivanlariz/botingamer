@@ -35,13 +35,16 @@ def texto_post(c: dict) -> str:
     lineas = [grito(c["descuento"], c.get("minimo_historico")), "", f"<b>{t}</b>", ""]
     rebaja = f" (-{c['descuento']}%)" if c.get("descuento") else ""
     lineas.append(f"💰 AHORA: <b>{euros(c['precio'])}</b>{rebaja}")
-    if c.get("tienda_ref"):
-        lineas.append(f"⚔️ En {html.escape(c['tienda_ref'])}: {euros(c['precio_ref'])}")
-    elif c["precio_ref"] > c["precio"]:
+    otras = c.get("otras") or ([[c["tienda_ref"], c["precio_ref"]]] if c.get("tienda_ref") else [])
+    if not c.get("tienda_ref") and c["precio_ref"] > c["precio"]:
         lineas.append(f"❌ ANTES: <s>{euros(c['precio_ref'])}</s>")
     if c.get("minimo_historico"):
         lineas.append("📜 El precio más bajo jamás visto")
     lineas.append(f"⚓ Puerto: {html.escape(c['tienda'])}")
+    if otras:  # el mismo producto en otras tiendas, más caro
+        lineas += ["", "🆚 <b>Compara:</b>"]
+        lineas += [f"❌ {html.escape(t)}: {euros(pr)}" for t, pr in otras]
+        lineas.append(f"✅ {html.escape(c['tienda'])}: <b>{euros(c['precio'])}</b>")
     if c.get("envio_rapido"):
         lineas.append("🚚 Envío rápido: llega en 5 días o menos")
     if c.get("cupon"):

@@ -93,6 +93,11 @@ def analizar(productos: list[Producto]) -> list[dict]:
         d["descuento"] = descuento
         if tienda_ref:
             d["tienda_ref"] = tienda_ref   # precio_ref es lo que cuesta en esa tienda, no un «antes»
+        # mismo producto (EAN) en otras tiendas, más caro: para el «compara» del post (las 2 más baratas)
+        caras = sorted((pr, t) for t, pr in (por_ean.get(p.ean, {}) if p.ean else {}).items()
+                       if t != p.tienda and pr > p.precio)
+        if caras:
+            d["otras"] = [[t, round(pr, 2)] for pr, t in caras[:2]]
         # solo es «mínimo histórico» si lo hemos visto más caro antes (un producto recién visto no lo es)
         d["minimo_historico"] = bool(precios) and p.precio <= minimo_visto and max(precios) > p.precio
         d["visto"] = ahora().isoformat()

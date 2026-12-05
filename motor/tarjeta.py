@@ -5,6 +5,7 @@ abajo la tienda y el precio en una pastilla dorada con el precio anterior tachad
 Colores de la web (azul noche + dorado). Fuentes libres en recursos/tipos (OFL).
 """
 import io
+import re
 
 import requests
 from PIL import Image, ImageDraw, ImageFont
@@ -22,6 +23,16 @@ BLANCO = (255, 255, 255)
 GRIS = (160, 172, 189)
 ROJO = (214, 51, 51)
 VERDE = (31, 122, 77)
+
+
+def logo_tienda(tienda: str) -> Image.Image | None:
+    """Logo de la tienda (estatico/img/tiendas/<tienda>.png, ya preparado para fondo oscuro) o None."""
+    nombre = re.sub(r"[^a-z0-9]", "", tienda.lower())
+    ruta = config.ESTATICO / "img" / "tiendas" / f"{nombre}.png"
+    try:
+        return Image.open(ruta).convert("RGBA")
+    except OSError:
+        return None
 
 
 def _f(nombre: str, tam: int) -> ImageFont.FreeTypeFont:
@@ -149,8 +160,13 @@ def generar(c: dict) -> bytes:
 
     # ---- pie: tienda a la izquierda, precio a la derecha
     izq_w = 450
-    ft = _ajusta(d, c["tienda"].upper(), "Anton-Regular.ttf", 104, izq_w)
-    d.text((60, 840), c["tienda"].upper(), font=ft, fill=BLANCO, anchor="lm")
+    logo = logo_tienda(c["tienda"])
+    if logo:
+        logo.thumbnail((izq_w, 110), Image.LANCZOS)
+        img.paste(logo, (60, 840 - logo.height // 2), logo)
+    else:
+        ft = _ajusta(d, c["tienda"].upper(), "Anton-Regular.ttf", 104, izq_w)
+        d.text((60, 840), c["tienda"].upper(), font=ft, fill=BLANCO, anchor="lm")
     extra = " · ".join(x for x in (c.get("plataforma"), c.get("categoria")) if x)
     if extra:
         fe = _ajusta(d, extra, "Barlow-SemiBold.ttf", 34, izq_w)
