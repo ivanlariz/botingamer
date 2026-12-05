@@ -1,0 +1,29 @@
+name: Métricas
+
+# Una vez al día apunta en datos/metricas.csv los seguidores de cada red y las visitas reales a la web.
+on:
+  schedule:
+    - cron: "50 22 * * *"   # casi medianoche en Madrid
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  metricas:
+    runs-on: ubuntu-latest
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CANAL: ${{ secrets.TELEGRAM_CANAL }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m motor.metricas
+      - run: |
+          git add datos/metricas.csv
+          git diff --cached --quiet || { git config user.name "botingamer-bot"; git config user.email "actions@users.noreply.github.com"; git commit -q -m "métricas $(date -u +%F) [CF-Pages-Skip]"; git pull -q --rebase -X theirs; git push; }
