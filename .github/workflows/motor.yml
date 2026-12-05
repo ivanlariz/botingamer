@@ -45,6 +45,8 @@ jobs:
       ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
       ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
       ALIEXPRESS_TRACKING_ID: ${{ vars.ALIEXPRESS_TRACKING_ID }}
+      WHATSAPP_TELEFONO: ${{ secrets.WHATSAPP_TELEFONO }}
+      WHATSAPP_APIKEY: ${{ secrets.WHATSAPP_APIKEY }}
       MODO: ${{ vars.MODO || 'pruebas' }}
       DESPLEGAR: "1"   # GitHub Pages: la web se publica en cada pasada
     steps:

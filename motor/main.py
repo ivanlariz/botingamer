@@ -13,7 +13,7 @@ from zoneinfo import ZoneInfo
 
 from collections import Counter
 
-from motor import config, consolas, detector, gratis, indexnow, stock, telegram, web
+from motor import config, consolas, detector, gratis, indexnow, stock, telegram, web, whatsapp
 from motor.fuentes import aliexpress, instantgaming, manuales, stock_web, tradedoubler, wallapop
 
 COLA = config.DATOS / "cola.json"
@@ -179,6 +179,7 @@ def publicar_stock():
         return
     if telegram.publicar_stock(avisos, silencioso=not en_horario()):
         detector.guardar(stock.PENDIENTES, [])
+        whatsapp.avisar_stock(avisos)  # aviso personal al dueño, si tiene CallMeBot configurado
 
 
 def publicar_segunda_mano():
