@@ -612,7 +612,7 @@ def guion_promo_stock() -> tuple[list, str]:
     escenas.append((im, "Todo en directo en botingamer punto es."))
 
     # 7. cierre
-    escenas.append(_cierre("ACTIVA\nEL AVISO", "Gratis · nueva y de segunda mano",
+    escenas.append(_cierre("ACTIVA\nEL AVISO", "Gratis · stock en tiendas al momento",
                            "Activa el aviso gratis, enlace en el perfil. ¡Que no te la quiten!"))
 
     post = ("¿Buscas una PS5 y está agotada? 🎮 La vigilamos por ti en "

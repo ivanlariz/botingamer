@@ -201,7 +201,9 @@ def publicar_segunda_mano():
 
 def publicar():
     publicar_stock()
-    publicar_segunda_mano()
+    # Wallapop ya no sale en el canal (decisión del usuario, 5-dic-2026): solo en la web /stock-ps5/.
+    # El canal avisa solo del stock nuevo en tiendas. Se vacía la cola para que no se acumule.
+    detector.guardar(stock.WALLAPOP_PENDIENTES, [])
     pendientes = detector.cargar(PENDIENTES, [])
     hechos, rutas = 0, []
     for c in pendientes:
