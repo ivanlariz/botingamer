@@ -1,17 +1,13 @@
 {
- "cuando": "2026-12-05T21:01:46.514750+00:00",
+ "cuando": "2026-12-05T21:17:38.046357+00:00",
  "mercado": {
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 45
+   "anuncios": 44
   },
   "PS5 con lector": {
    "mediana": 750,
    "anuncios": 68
-  },
-  "PS5 Pro": {
-   "mediana": 1100,
-   "anuncios": 3
   }
  },
  "anuncios": {
@@ -493,7 +489,8 @@
    "nota": null,
    "subido": 1796496327244,
    "segunda_mano": true,
-   "detectado": "2026-12-05T18:58:07.067770+00:00"
+   "detectado": "2026-12-05T18:58:07.067770+00:00",
+   "fuera": "2026-12-05T21:17:38.046357+00:00"
   },
   "wzyrd48dqx65": {
    "tienda": "Wallapop",
@@ -569,6 +566,21 @@
    "subido": 1796502734671,
    "segunda_mano": true,
    "detectado": "2026-12-05T20:40:58.209217+00:00"
+  },
+  "w67vq42rqw6x": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67vq42rqw6x",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1331672252",
+   "ciudad": "El Doctoral",
+   "valoraciones": 5,
+   "ventas": 7,
+   "nota": null,
+   "subido": 1796504949952,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T21:17:38.046357+00:00"
   }
  }
 }
