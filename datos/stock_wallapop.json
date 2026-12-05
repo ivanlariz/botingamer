@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-05T10:01:25.059881+00:00",
+ "cuando": "2026-12-05T10:16:23.777829+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 75
-  },
-  "PS5 Digital": {
-   "mediana": 765,
-   "anuncios": 27
+   "mediana": 725,
+   "anuncios": 80
   },
   "PS5 Pro": {
    "mediana": 1150,
    "anuncios": 7
+  },
+  "PS5 Digital": {
+   "mediana": 765,
+   "anuncios": 23
   }
  },
  "anuncios": {
@@ -62,6 +62,54 @@
    "segunda_mano": true,
    "detectado": "2026-12-05T08:58:24.626955+00:00",
    "fuera": "2026-12-05T08:58:24.626955+00:00"
+  },
+  "e65q4839rk6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "e65q4839rk6o",
+   "titulo": "Coche RC Hyper TT Hobao  HAGO CAMBIO POR PS5",
+   "precio": 295.0,
+   "url": "https://es.wallapop.com/item/coche-rc-hyper-tt-hobao-hago-cambio-por-ps5-1331464000",
+   "ciudad": "Vitoria-Gasteiz",
+   "valoraciones": 542,
+   "ventas": 728,
+   "nota": null,
+   "subido": 1796465363062,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T10:16:23.777829+00:00",
+   "fuera": "2026-12-05T10:16:23.777829+00:00"
+  },
+  "w67vq4gk876x": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67vq4gk876x",
+   "titulo": "COCHE RC LRP S8 NXR ,CAMBIO POR PS5",
+   "precio": 290.0,
+   "url": "https://es.wallapop.com/item/coche-rc-lrp-s8-nxr-cambio-por-ps5-1331463752",
+   "ciudad": "Vitoria-Gasteiz",
+   "valoraciones": 542,
+   "ventas": 728,
+   "nota": null,
+   "subido": 1796465323369,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T10:16:23.777829+00:00",
+   "fuera": "2026-12-05T10:16:23.777829+00:00"
+  },
+  "xzoge2vg47j9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "xzoge2vg47j9",
+   "titulo": "COCHE RC BUGGY 1/8 NITRO  Cambio por  ps5",
+   "precio": 329.99,
+   "url": "https://es.wallapop.com/item/coche-rc-buggy-1-8-nitro-cambio-por-ps5-1331462433",
+   "ciudad": "Vitoria-Gasteiz",
+   "valoraciones": 542,
+   "ventas": 728,
+   "nota": null,
+   "subido": 1796465130130,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T10:16:23.777829+00:00",
+   "fuera": "2026-12-05T10:16:23.777829+00:00"
   }
  }
 }
