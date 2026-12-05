@@ -121,12 +121,31 @@ def preparar_instagram() -> None:
     print(f"[instagram] {len(pendientes)} mejores del día preparados")
 
 
+def _esperar_fotos(urls: list[str]) -> None:
+    """Instagram falla con «Media ID is not available» si alguna foto tarda en servirse (recién
+    desplegada): antes de avisar a Make se comprueba que todas cargan, y se deja un margen."""
+    for url in urls:
+        for _ in range(12):
+            try:
+                r = requests.get(url, timeout=20)
+                if r.ok and r.headers.get("content-type", "").startswith("image/"):
+                    break
+            except requests.RequestException:
+                pass
+            time.sleep(10)
+        else:
+            print(f"[instagram] la foto no carga: {url}")
+    if urls:
+        time.sleep(20)
+
+
 def publicar_instagram() -> None:
     """Manda a Make los preparados (la web con sus tarjetas ya está desplegada)."""
     pendientes = detector.cargar(IG_PENDIENTES, [])
     if not pendientes or not _activo():
         return
     for i, d in enumerate(pendientes):
+        _esperar_fotos([x["image_url"] for x in d.get("imagenes", [])] + ([d["tarjeta"]] if d.get("tarjeta") else []))
         if i:
             # Instagram tarda en procesar cada foto: si llegan varias a la vez falla con
             # «Media ID is not available» y Make desactiva el escenario (5-dic-2026)
