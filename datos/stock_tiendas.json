@@ -1,11 +1,11 @@
 {
- "cuando": "2026-12-05T15:48:08.966117+00:00",
+ "cuando": "2026-12-05T15:52:17.079275+00:00",
  "GAME": "ok · PS5 Digital: agotada · PS5 con lector: agotada · PS5 Pro: agotada",
  "PlayStation Direct": "ok · PS5 Digital: agotada · PS5 con lector: agotada · PS5 Pro: agotada",
- "TodoConsolas": "no deja leer (HTTP 403)",
- "PcComponentes": "no deja leer (HTTP 403)",
- "Coolmod": "ok · PS5 Digital: agotada · PS5 Pro: agotada",
- "Amazon": "ok · PS5 Digital: agotada · PS5 con lector: agotada · PS5 Pro: agotada",
+ "TodoConsolas": "sin respuesta (ProxyError)",
+ "PcComponentes": "sin respuesta (ProxyError)",
+ "Coolmod": "sin respuesta (ProxyError)",
+ "Amazon": "sin respuesta (ProxyError)",
  "El Corte Inglés": "ok · PS5 Digital: agotada · PS5 con lector: agotada · PS5 Pro: agotada",
- "Carrefour": "no deja leer (HTTP 403)"
+ "Carrefour": "sin respuesta (ProxyError)"
 }
