@@ -249,6 +249,9 @@ async def _voz(texto: str, destino: Path):
         texto = texto.replace(marca, dicho)
     if _voz_eleven(texto, destino):
         return
+    # el usuario quiere siempre la voz de ElevenLabs: Edge solo si se pide a propósito (VOZ_EDGE=1)
+    if os.environ.get("VOZ_EDGE") != "1":
+        raise RuntimeError("ElevenLabs no ha dado la voz (¿falta ELEVENLABS_API_KEY o saldo?): vídeo sin generar")
     import edge_tts
     await edge_tts.Communicate(texto, VOZ, rate="+15%").save(str(destino))
 
