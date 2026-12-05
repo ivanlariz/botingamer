@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-05T11:01:34.079242+00:00",
+ "cuando": "2026-12-05T11:04:14.125244+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 765,
-   "anuncios": 25
+  "PS5 Pro": {
+   "mediana": 1125,
+   "anuncios": 8
   },
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 80
+   "anuncios": 77
   },
-  "PS5 Pro": {
-   "mediana": 1150,
-   "anuncios": 7
+  "PS5 Digital": {
+   "mediana": 742,
+   "anuncios": 26
   }
  },
  "anuncios": {
@@ -126,6 +126,22 @@
    "segunda_mano": true,
    "detectado": "2026-12-05T10:31:37.706150+00:00",
    "fuera": "2026-12-05T10:31:37.706150+00:00"
+  },
+  "pzpkv2rm4lj3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "pzpkv2rm4lj3",
+   "titulo": "PS5 (PlayStation 5) Digital 1TB",
+   "precio": 500.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-digital-1tb-1331480902",
+   "ciudad": "Benalmádena",
+   "valoraciones": 23,
+   "ventas": 32,
+   "nota": null,
+   "subido": 1796468258308,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T11:04:14.125244+00:00",
+   "fuera": "2026-12-05T11:04:14.125244+00:00"
   }
  }
 }
