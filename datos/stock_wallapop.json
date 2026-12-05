@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-05T08:46:23.585240+00:00",
+ "cuando": "2026-12-05T08:58:24.626955+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 79
+   "anuncios": 82
   },
   "PS5 Digital": {
-   "mediana": 740,
-   "anuncios": 23
+   "mediana": 700,
+   "anuncios": 21
   },
   "PS5 Pro": {
    "mediana": 1150,
@@ -30,6 +30,38 @@
    "segunda_mano": true,
    "detectado": "2026-12-05T08:28:19.253025+00:00",
    "fuera": "2026-12-05T08:42:18.028107+00:00"
+  },
+  "wzvgx4ryy4zl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "wzvgx4ryy4zl",
+   "titulo": "Sony PlayStation 5 Digital Edition",
+   "precio": 545.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-digital-edition-1331432117",
+   "ciudad": "Logroño",
+   "valoraciones": 8,
+   "ventas": 22,
+   "nota": null,
+   "subido": 1796460364075,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T08:58:24.626955+00:00",
+   "fuera": "2026-12-05T08:58:24.626955+00:00"
+  },
+  "pj948md8p26e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pj948md8p26e",
+   "titulo": "Sony PlayStation 5 (PS5) y Mando DualSense",
+   "precio": 480.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-y-mando-dualsense-1331430737",
+   "ciudad": "Olivenza",
+   "valoraciones": 53,
+   "ventas": 108,
+   "nota": null,
+   "subido": 1796460119366,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T08:58:24.626955+00:00",
+   "fuera": "2026-12-05T08:58:24.626955+00:00"
   }
  }
 }
