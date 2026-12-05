@@ -24,10 +24,11 @@ NAVEGADOR = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKi
 
 # Proxy residencial (secreto PROXY_URL, http://usuario:clave@host:puerto): solo para las tiendas que
 # bloquean las IP de GitHub. Las demás van directas para no gastar tráfico de pago.
-PROXY = os.environ.get("PROXY_URL", "").strip()
-if PROXY and "://" not in PROXY:  # el botón «Copiar» de DataImpulse da usuario:clave@host:puerto
-    PROXY = "http://" + PROXY
-# (el país del proxy se elige en el panel de DataImpulse: «__cr.es» en el usuario lo rompe)
+# Del secreto se saca solo usuario:clave@host:puerto, se pegue como se pegue: la línea de «Copiar»,
+# con http:// o el ejemplo entero de DataImpulse (curl -x "http://…" https://api.ipify.org/)
+_p = re.search(r"([^\s\"'/]+:[^\s\"'@/]+@[\w.-]+:\d+)", os.environ.get("PROXY_URL", ""))
+PROXY = "http://" + _p.group(1) if _p else ""
+# (el país, España, va en el propio usuario: «__cr.es», tal como lo da DataImpulse)
 HUELLAS = ["chrome", "safari", "edge"]   # si una tienda da 403, se reintenta imitando otro navegador
 CON_PROXY = {"TodoConsolas", "PcComponentes", "Coolmod", "Amazon", "Carrefour"}
 
