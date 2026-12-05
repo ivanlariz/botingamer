@@ -45,6 +45,7 @@ jobs:
       ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
       ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
       ALIEXPRESS_TRACKING_ID: ${{ vars.ALIEXPRESS_TRACKING_ID }}
+      MAKE_WEBHOOK: ${{ secrets.MAKE_WEBHOOK }}
       WHATSAPP_TELEFONO: ${{ secrets.WHATSAPP_TELEFONO }}
       WHATSAPP_APIKEY: ${{ secrets.WHATSAPP_APIKEY }}
       MODO: ${{ vars.MODO || 'pruebas' }}

@@ -13,7 +13,7 @@ from zoneinfo import ZoneInfo
 
 from collections import Counter
 
-from motor import config, consolas, detector, gratis, indexnow, stock, telegram, web, whatsapp
+from motor import config, consolas, detector, gratis, indexnow, facebook, stock, telegram, web, whatsapp
 from motor.fuentes import aliexpress, instantgaming, manuales, stock_web, tradedoubler, wallapop
 
 COLA = config.DATOS / "cola.json"
@@ -207,6 +207,7 @@ def publicar():
         if telegram.publicar(c):
             detector.marcar_publicado(c)
             hechos += 1
+            facebook.publicar(c)
             if c.get("con_ficha", True):
                 rutas.append(f"/c/{c['slug']}/")
             if c.get("con_ficha", True) and web.es_juego(c):

@@ -1,0 +1,55 @@
+"""Chollos a la página de Facebook «Botín Gamer» a través de Make.com.
+
+El motor manda cada chollo publicado en el canal a un webhook de Make (secreto MAKE_WEBHOOK)
+y el escenario de Make lo publica en la página con el enlace a la ficha (Facebook saca la
+vista previa con la foto). Sin el secreto no hace nada.
+
+Como mucho MAX_DIA posts al día: el plan gratis de Make da 1.000 operaciones al mes y cada
+post gasta 2 (webhook + publicar). Además, en Facebook más de eso cansa.
+"""
+import html
+import os
+import re
+from datetime import datetime
+from zoneinfo import ZoneInfo
+
+import requests
+
+from motor import config, detector
+
+MAX_DIA = 8
+CUENTA = config.DATOS / "facebook_dia.json"   # {"dia": "AAAA-MM-DD", "n": posts enviados ese día}
+
+
+def _texto(c: dict) -> str:
+    from motor.telegram import texto_post
+    t = texto_post(c)
+    t = re.sub(r"<s>(.*?)</s>", r"\1", t)          # en Facebook no hay tachado
+    t = re.sub(r"<[^>]+>", "", t)
+    t = html.unescape(t)
+    t = re.sub(r"🗺️ Mapa del tesoro: \S+\n?", "", t)  # el enlace va aparte (vista previa)
+    t = t.replace("#publi", "Aviso al momento en Telegram: t.me/BotinGamer\n\n#publi")
+    return re.sub(r"\n{3,}", "\n\n", t).strip()
+
+
+def publicar(c: dict) -> bool:
+    url = os.environ.get("MAKE_WEBHOOK")
+    if not url or config.MODO != "produccion" or not c.get("con_ficha", True):
+        return False
+    hoy = datetime.now(ZoneInfo(config.ZONA)).date().isoformat()
+    cuenta = detector.cargar(CUENTA, {})
+    if cuenta.get("dia") != hoy:
+        cuenta = {"dia": hoy, "n": 0}
+    if cuenta["n"] >= MAX_DIA:
+        return False
+    try:
+        r = requests.post(url, json={"mensaje": _texto(c), "enlace": f"{config.DOMINIO}/c/{c['slug']}/",
+                                     "imagen": c.get("imagen", ""), "titulo": c["titulo"]}, timeout=30)
+    except requests.RequestException as e:
+        print(f"[facebook] Make no responde: {type(e).__name__}")
+        return False
+    if r.ok:
+        cuenta["n"] += 1
+        detector.guardar(CUENTA, cuenta)
+    print(f"[facebook] {c['titulo'][:40]} → Make: {r.status_code}")
+    return r.ok
