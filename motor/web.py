@@ -1161,25 +1161,30 @@ def _segunda_mano_html(d: dict, descr: dict) -> str:
                f'<th>Buen precio</th></tr></thead><tbody>{filas_m}</tbody></table>') if filas_m else ""
     items = []
     for a in d["anuncios"]:
-        nota = f' · ⭐ {a["nota"]}' if a.get("nota") else ""
-        items.append(f'<tr class="mejor"><td><b>{E(a["modelo"])}</b><br><span class="sub">{E(a["titulo"][:70])}</span></td>'
-                     f'<td>{a["valoraciones"]} valoraciones · {a["ventas"]} ventas{nota}<br><span class="sub">detectada {fecha_hora(a["detectado"])}</span></td>'
-                     f'<td class="num">{euros(a["precio"])}</td>'
-                     f'<td><a class="st-ver" href="{E(a["url"])}" rel="nofollow noopener" target="_blank">Ver anuncio</a></td></tr>')
+        mediana = (merc.get(a["modelo"]) or {}).get("mediana")
+        ahorro = (f'<span class="wp-ahorro">{euros(mediana - a["precio"])} menos que lo normal</span>'
+                  if mediana and mediana > a["precio"] else "")
+        nota = f' · ⭐ {a["nota"]:.1f}'.replace(".", ",") if a.get("nota") else ""
+        ciudad = f'📍 {E(a["ciudad"])} · ' if a.get("ciudad") else ""
+        items.append(
+            f'<article class="wp-anuncio"><div class="wp-cab"><span class="wp-modelo">{E(a["modelo"])}</span>'
+            f'<b class="wp-precio">{euros(a["precio"])}</b></div>'
+            f'<p class="wp-titulo">{E(a["titulo"][:90])}</p>{ahorro}'
+            f'<ul class="wp-datos"><li>✅ Con envío de Wallapop (pago protegido)</li>'
+            f'<li>👤 Vendedor con {a["valoraciones"]} valoraciones · {a["ventas"]} ventas{nota}</li>'
+            f'<li>{ciudad}visto {fecha_hora(a["detectado"])}</li></ul>'
+            f'<a class="btn-oro wp-ver" href="{E(a["url"])}" rel="nofollow noopener" target="_blank">Ver anuncio en Wallapop</a>'
+            f'</article>')
     if items:
-        lista = ('<p>Estas son las PS5 de segunda mano a buen precio que hemos visto en las últimas 48 horas. '
-                 'Vuelan: puede que alguna ya esté vendida.</p>'
-                 '<table class="comparador"><thead><tr><th>Consola</th><th>Vendedor</th><th>Precio</th><th></th></tr></thead>'
-                 f'<tbody>{"".join(items)}</tbody></table>')
+        lista = f'<div class="wp-lista">{"".join(items)}</div>'
     else:
-        lista = ('<p class="st-estado st-no">Ahora mismo no hay ninguna PS5 de segunda mano a buen precio de un vendedor de fiar. '
-                 'En cuanto salga una, la publicamos en el canal <a href="https://t.me/BotinGamer">@BotinGamer</a>.</p>')
-    return (f'<section class="st-modelo"><h2>♻️ PS5 de segunda mano</h2>'
-            f'<p class="sub">Revisamos Wallapop cada 15 minutos. Última revisión: {fecha_hora(d["cuando"])}.</p>'
+        lista = ('<p class="st-estado st-no">Ahora mismo no hay ninguna a buen precio. '
+                 'Te avisamos en <a href="https://t.me/BotinGamer">@BotinGamer</a>.</p>')
+    return (f'<section class="st-modelo"><h2>♻️ PS5 de segunda mano en Wallapop</h2>'
+            f'<p class="sub">Anuncios reales de las últimas 48 h que siguen a la venta · revisado {fecha_hora(d["cuando"])}</p>'
             f'{lista}{tabla_m}'
-            '<p class="nota">Solo anuncios con envío, por debajo del buen precio de cada modelo y de vendedores con al menos 5 valoraciones '
-            'y sin señales de estafa. Paga siempre con el envío de Wallapop (tienes protección si no llega o no es lo anunciado), '
-            'nunca por Bizum, transferencia o fuera de la app.</p></section>')
+            f'<p class="nota">Filtro: con envío, vendedor con 5+ valoraciones y sin señales de estafa. '
+            'Paga siempre con el envío de Wallapop, nunca por Bizum ni transferencia.</p></section>')
 
 
 def pagina_stock() -> str:

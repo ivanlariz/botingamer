@@ -225,4 +225,4 @@ def segunda_mano_web(horas: int = 48) -> dict:
     limite = datetime.now(timezone.utc) - timedelta(hours=horas)
     anuncios = sorted((a for a in d.get("anuncios", {}).values() if _iso(a["detectado"]) > limite and not a.get("fuera")),
                       key=lambda a: a["detectado"], reverse=True)
-    return {"cuando": d.get("cuando"), "mercado": d.get("mercado", {}), "anuncios": anuncios[:8]}
+    return {"cuando": d.get("cuando"), "mercado": d.get("mercado", {}), "anuncios": anuncios[:12]}

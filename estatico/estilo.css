@@ -292,3 +292,14 @@ code{background:var(--azul-claro);padding:1px 6px;border-radius:4px;font-size:.9
 @keyframes fs-punto{0%,20%{opacity:0}40%,100%{opacity:1}}
 @media(prefers-reduced-motion:reduce){.fs-buscando,.fs-buscando i,.fs-puntos b{animation:none;opacity:1}}
 @media(max-width:700px){.fs-buscando{margin:6px 0 0;display:flex;width:max-content}}
+
+/* anuncios de Wallapop en /stock-ps5/ */
+.wp-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin:14px 0 22px}
+.wp-anuncio{background:#fff;border:1px solid #dde3ec;border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;box-shadow:0 4px 14px rgba(15,31,54,.06)}
+.wp-cab{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.wp-modelo{background:var(--azul-osc);color:#fff;font-size:.78rem;font-weight:800;padding:3px 10px;border-radius:999px}
+.wp-precio{font-size:1.45rem;color:var(--azul-osc)}
+.wp-titulo{margin:0;font-weight:600;line-height:1.3}
+.wp-ahorro{align-self:flex-start;background:#e8f6ee;color:#1e7a46;font-weight:700;font-size:.82rem;padding:2px 8px;border-radius:6px}
+.wp-datos{list-style:none;margin:4px 0 6px;padding:0;font-size:.88rem;color:#4a5568;display:grid;gap:3px}
+.wp-ver{margin-top:auto;text-align:center}

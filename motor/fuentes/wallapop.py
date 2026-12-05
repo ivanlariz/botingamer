@@ -106,8 +106,22 @@ def sigue_disponible(a: dict) -> bool | None:
         it = r.json()
     except ValueError:
         return None
-    precio = (it.get("price") or {}).get("amount") or 0
-    return not (it.get("reserved") or {}).get("flag") and 0 < precio <= BUEN_PRECIO.get(a["modelo"], 0)
+    precio = _precio(it)
+    if not precio:
+        return None  # formato desconocido: mejor no dar por retirado un anuncio que sigue ahí
+    return not _reservado(it) and precio <= BUEN_PRECIO.get(a["modelo"], 0)
+
+
+def _precio(it: dict) -> float:
+    """Precio del anuncio: la búsqueda lo da en price.amount y la ficha en price.cash.amount (dic-2026)."""
+    p = it.get("price") or {}
+    if not isinstance(p, dict):
+        return float(p or 0)
+    return float(p.get("amount") or (p.get("cash") or {}).get("amount") or 0)
+
+
+def _reservado(it: dict) -> bool:
+    return bool((it.get("reserved") or {}).get("flag") or (it.get("flags") or {}).get("reserved"))
 
 
 def buscar(cache_vendedores: dict | None = None) -> tuple[list[dict], dict]:
@@ -134,12 +148,12 @@ def buscar(cache_vendedores: dict | None = None) -> tuple[list[dict], dict]:
     buenas, precios = [], {}
     for it in items:
         m = modelo(it.get("title", ""))
-        precio = (it.get("price") or {}).get("amount") or 0
+        precio = _precio(it)
         t, td = nn(it.get("title")), nn(f"{it.get('title')} {it.get('description') or ''}")
         if not m or NO_EMPIEZA.match(t) or DESCARTE.search(td):
             continue
         precios.setdefault(m, []).append(precio)
-        if (precio > BUEN_PRECIO[m] or (it.get("reserved") or {}).get("flag")
+        if (precio > BUEN_PRECIO[m] or _reservado(it)
                 or not (it.get("shipping") or {}).get("user_allows_shipping")):
             continue
         v = _vendedor(it.get("user_id", ""), cache)
