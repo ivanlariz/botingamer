@@ -37,7 +37,7 @@ def _texto(c: dict) -> str:
 
 
 IG_HORA = 20          # a partir de esta hora (Madrid) salen en Instagram los mejores del día
-IG_N = 5             # chollos en la foto resumen del día (una sola publicación)
+IG_N = 8             # chollos del carrusel del día (portada + una tarjeta por chollo; máx. 10 fotos)
 IG_DIA = config.DATOS / "instagram_dia.json"        # {"dia": ..., "hecho": bool}
 IG_PENDIENTES = config.DATOS / "instagram_pendientes.json"
 NO_IG = re.compile(r"funko|figura|peluche|camiseta|taza|llavero", re.I)
@@ -67,7 +67,7 @@ def _texto_resumen(elegidos: list[dict]) -> str:
 
 
 def preparar_instagram() -> None:
-    """Una vez al día, desde las IG_HORA: UNA foto resumen con los IG_N mejores chollos publicados hoy
+    """Una vez al día, desde las IG_HORA: UN carrusel con los IG_N mejores chollos publicados hoy
     (los chollos sueltos ya van a Telegram), en JPG dentro de la web que se va a desplegar
     (Instagram pide una foto pública)."""
     if not _activo() or not config.DESPLEGAR:
@@ -97,18 +97,25 @@ def preparar_instagram() -> None:
     pendientes = []
     if len(elegidos) >= 3:   # con menos no merece una publicación
         try:
-            nombre = f"resumen-{hoy}.jpg"
-            jpg = tarjeta.resumen(elegidos, ahora.date())
             carpeta = config.SITIO / "img" / "t"
             carpeta.mkdir(parents=True, exist_ok=True)
-            (carpeta / nombre).write_bytes(jpg)
-            # copia en datos/ (con la fecha delante) para que la web la siga sirviendo unos días
             (config.DATOS / "tarjetas_ig").mkdir(exist_ok=True)
-            (config.DATOS / "tarjetas_ig" / f"{hoy}__{nombre}").write_bytes(jpg)
-            pendientes.append({"red": "instagram", "tarjeta": f"{config.DOMINIO}/img/t/{nombre}",
+            fotos = [(f"carrusel-{hoy}.jpg", tarjeta.portada_carrusel(elegidos, ahora.date()))]
+            for c in elegidos:
+                jpg = io.BytesIO()
+                Image.open(io.BytesIO(tarjeta.generar(c))).convert("RGB").save(jpg, "JPEG", quality=88)
+                fotos.append((f"{c['slug']}.jpg", jpg.getvalue()))
+            for nombre, datos in fotos:
+                (carpeta / nombre).write_bytes(datos)
+                # copia en datos/ (con la fecha delante) para que la web la siga sirviendo unos días
+                (config.DATOS / "tarjetas_ig" / f"{hoy}__{nombre}").write_bytes(datos)
+            pendientes.append({"red": "carrusel",
+                               # mismo formato que pide «Create a carousel post» de Make (campo Files mapeado)
+                               "imagenes": [{"media_type": "IMAGE", "image_url": f"{config.DOMINIO}/img/t/{n}"}
+                                            for n, _ in fotos],
                                "mensaje": _texto_resumen(elegidos), "titulo": f"Los {len(elegidos)} chollos de hoy"})
         except Exception as e:
-            print(f"[instagram] resumen: {type(e).__name__}: {e}")
+            print(f"[instagram] carrusel: {type(e).__name__}: {e}")
     detector.guardar(IG_PENDIENTES, pendientes)
     detector.guardar(IG_DIA, {"dia": hoy})
     print(f"[instagram] {len(pendientes)} mejores del día preparados")

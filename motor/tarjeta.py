@@ -322,3 +322,56 @@ def resumen(chollos: list[dict], dia) -> bytes:
     out = io.BytesIO()
     img.save(out, "JPEG", quality=88)
     return out.getvalue()
+
+
+def portada_carrusel(chollos: list[dict], dia) -> bytes:
+    """Primera foto del carrusel de Instagram (1080x1080): título, fecha y las fotos de los chollos
+    en cuadrícula con su descuento; el resto de fotos del carrusel son las tarjetas de cada chollo."""
+    img = Image.new("RGB", (W, H), AZUL_OSC)
+    d = ImageDraw.Draw(img)
+    _pixeles(d, W - 22, H - 22, -1, -1)
+    try:
+        marca = Image.open(config.ESTATICO / "img" / "logo-512.png").convert("RGBA").resize((120, 120), Image.LANCZOS)
+        img.paste(marca, (54, 52), marca)
+    except OSError:
+        pass
+    n = len(chollos)
+    grande = _f("Anton-Regular.ttf", 104)
+    d.text((196, 88), f"LOS {n} CHOLLOS", font=grande, fill=BLANCO, anchor="lm")
+    d.text((196, 196), "DE HOY", font=grande, fill=ORO, anchor="lm")
+    x = 196 + d.textlength("DE HOY  ", font=grande)
+    d.text((x, 214), f"{dia.day} de {MESES[dia.month - 1]}", font=_f("Barlow-Bold.ttf", 40), fill=GRIS, anchor="ls")
+
+    # cuadrícula de fotos (4 por fila)
+    cols, lado, hueco = 4, 228, 20
+    x0 = (W - cols * lado - (cols - 1) * hueco) // 2
+    y0 = 300
+    fb = _f("Anton-Regular.ttf", 34)
+    for i, c in enumerate(chollos[:8]):
+        fx = x0 + (i % cols) * (lado + hueco)
+        fy = y0 + (i // cols) * (lado + hueco)
+        d.rounded_rectangle((fx, fy, fx + lado, fy + lado), radius=18, fill=BLANCO)
+        foto = _foto(c.get("imagen", ""))
+        if foto:
+            foto.thumbnail((lado - 24, lado - 24), Image.LANCZOS)
+            img.paste(foto, (fx + (lado - foto.width) // 2, fy + (lado - foto.height) // 2))
+        else:
+            for k, l in enumerate(_lineas(d, c["titulo"], _f("Barlow-Bold.ttf", 26), lado - 24, 4)):
+                d.text((fx + 12, fy + 14 + k * 32), l, font=_f("Barlow-Bold.ttf", 26), fill=AZUL_OSC)
+        pd = f"-{c['descuento']}%"
+        wpd = d.textlength(pd, font=fb)
+        d.rounded_rectangle((fx + lado - wpd - 30, fy + lado - 56, fx + lado - 8, fy + lado - 10), radius=23, fill=ORO)
+        d.text((fx + lado - 19, fy + lado - 33), pd, font=fb, fill=AZUL_OSC, anchor="rm")
+
+    # pie: desliza
+    py = y0 + 2 * lado + hueco + 60
+    fd = _f("Anton-Regular.ttf", 56)
+    txt = "DESLIZA PARA VERLOS  ›"
+    wt = d.textlength(txt, font=fd)
+    d.rounded_rectangle(((W - wt) / 2 - 40, py, (W + wt) / 2 + 40, py + 92), radius=46, fill=ORO)
+    d.text((W / 2, py + 46), txt, font=fd, fill=AZUL_OSC, anchor="mm")
+    d.text((W / 2, py + 140), "Todos al momento en Telegram: t.me/BotinGamer", font=_f("Barlow-Bold.ttf", 30),
+           fill=ORO_CLARO, anchor="mm")
+    out = io.BytesIO()
+    img.save(out, "JPEG", quality=88)
+    return out.getvalue()
