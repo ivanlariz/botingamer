@@ -1096,6 +1096,41 @@ def pagina_gratis(juegos: list[dict]) -> str:
                   imagen=ahora_[0]["imagen"] if ahora_ else "")
 
 
+def _segunda_mano_html(d: dict, descr: dict) -> str:
+    """Bloque «PS5 de segunda mano» de /stock-ps5/: precio de mercado en Wallapop y los anuncios
+    a buen precio de vendedores con valoraciones (sin nombre ni fotos del vendedor)."""
+    from motor.fuentes.wallapop import BUEN_PRECIO
+    from motor.fuentes.stock_web import MODELOS
+    if not d.get("cuando"):
+        return ""
+    merc = d["mercado"]
+    filas_m = "".join(f'<tr><td>{E(m)}</td><td class="num">{euros(merc[m]["mediana"])}</td>'
+                      f'<td class="num">hasta {euros(BUEN_PRECIO[m])}</td></tr>' for m in MODELOS if m in merc)
+    tabla_m = (f'<table class="comparador"><thead><tr><th>Modelo</th><th>Lo normal en Wallapop</th>'
+               f'<th>Buen precio</th></tr></thead><tbody>{filas_m}</tbody></table>') if filas_m else ""
+    items = []
+    for a in d["anuncios"]:
+        nota = f' · ⭐ {a["nota"]}' if a.get("nota") else ""
+        items.append(f'<tr class="mejor"><td><b>{E(a["modelo"])}</b><br><span class="sub">{E(a["titulo"][:70])}</span></td>'
+                     f'<td>{a["valoraciones"]} valoraciones · {a["ventas"]} ventas{nota}<br><span class="sub">detectada {fecha_hora(a["detectado"])}</span></td>'
+                     f'<td class="num">{euros(a["precio"])}</td>'
+                     f'<td><a class="st-ver" href="{E(a["url"])}" rel="nofollow noopener" target="_blank">Ver anuncio</a></td></tr>')
+    if items:
+        lista = ('<p>Estas son las PS5 de segunda mano a buen precio que hemos visto en las últimas 48 horas. '
+                 'Vuelan: puede que alguna ya esté vendida.</p>'
+                 '<table class="comparador"><thead><tr><th>Consola</th><th>Vendedor</th><th>Precio</th><th></th></tr></thead>'
+                 f'<tbody>{"".join(items)}</tbody></table>')
+    else:
+        lista = ('<p class="st-estado st-no">Ahora mismo no hay ninguna PS5 de segunda mano a buen precio de un vendedor de fiar. '
+                 'En cuanto salga una, la publicamos en el canal <a href="https://t.me/BotinGamer">@BotinGamer</a>.</p>')
+    return (f'<section class="st-modelo"><h2>♻️ PS5 de segunda mano</h2>'
+            f'<p class="sub">Revisamos Wallapop cada 15 minutos. Última revisión: {fecha_hora(d["cuando"])}.</p>'
+            f'{lista}{tabla_m}'
+            '<p class="nota">Solo anuncios con envío, por debajo del buen precio de cada modelo y de vendedores con al menos 5 valoraciones '
+            'y sin señales de estafa. Paga siempre con el envío de Wallapop (tienes protección si no llega o no es lo anunciado), '
+            'nunca por Bizum, transferencia o fuera de la app.</p></section>')
+
+
 def pagina_stock() -> str:
     """/stock-ps5/: si hay PS5 (Digital, con lector y Pro) en cada tienda ahora mismo y cuántos días ha habido."""
     from motor import stock
@@ -1143,6 +1178,7 @@ def pagina_stock() -> str:
     else:
         historial = (f'<h2>¿Dónde vuelve más la PS5?</h2><p>Llevamos {dias or 1} día{"s" if dias != 1 else ""} vigilando y aún no ha vuelto a ninguna tienda. '
                      'Aquí verás cuántos días ha tenido stock cada una.</p>')
+    segunda = _segunda_mano_html(stock.segunda_mano_web(), descr)
     tiendas = ", ".join(r["revision"].get("tiendas") or [])
     preguntas = [
         ("¿Dónde hay stock de PS5 hoy?",
@@ -1153,6 +1189,8 @@ def pagina_stock() -> str:
          "Sony está mandando menos consolas a las tiendas porque la memoria escasea, y la salida de GTA 6 ha disparado la demanda. Cuando una tienda repone, las unidades suelen durar minutos."),
         ("¿Qué es «precio de tienda»?",
          "Solo contamos la consola nueva que vende la propia tienda a un precio normal. Si alguien la revende muy por encima del precio oficial, no lo damos como stock."),
+        ("¿Merece la pena una PS5 de segunda mano?",
+         "Sí, si está a buen precio y el vendedor tiene buenas valoraciones. Solo enseñamos anuncios de Wallapop con envío, por debajo del precio de mercado y de vendedores con al menos 5 valoraciones y sin señales de estafa. Paga siempre con el envío de Wallapop, nunca por Bizum o transferencia."),
         ("¿Cuál es el precio oficial de la PS5?",
          f"PS5 Digital, {euros(PVP['PS5 Digital'])}; PS5 con lector, {euros(PVP['PS5 con lector'])}; PS5 Pro, {euros(PVP['PS5 Pro'])}. Algunas tiendas la venden en pack con juegos o con seguro, por eso puede salir algo más cara."),
     ]
@@ -1162,6 +1200,7 @@ def pagina_stock() -> str:
 <p class="sub">Vigilamos cada 15 minutos, de día y de noche, si la PS5 Digital, la PS5 con lector y la PS5 Pro están disponibles en cada tienda. Última revisión: {cuando}.</p>
 <section class="banda"><div><h2>🚨 Aviso de stock de PS5</h2><p>Te escribimos por Telegram en cuanto vuelva a cualquier tienda. Gratis y sin registro.</p></div><a class="btn-oro" href="https://t.me/BotinGamerBot?start=stock">Avisarme por Telegram</a></section>
 {"".join(tarjetas)}
+{segunda}
 {historial}
 <section class="texto"><h2>Cómo lo vigilamos</h2>
 <p>Leemos cada 15 minutos la ficha de la PS5 en las tiendas que nos dejan hacerlo y los catálogos de las que trabajan con nosotros{(" (en la última pasada: " + E(tiendas) + ")") if tiendas else ""}. Solo cuenta la consola nueva vendida por la propia tienda a precio normal: los revendedores se quedan fuera. Si una tienda no deja ver su stock, no aparece.</p>

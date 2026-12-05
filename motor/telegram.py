@@ -174,6 +174,36 @@ def texto_stock(avisos: list[dict]) -> str:
     return "\n".join(lineas)
 
 
+def texto_segunda_mano(nuevas: list[dict]) -> str:
+    lineas = ["♻️ <b>PS5 DE SEGUNDA MANO A BUEN PRECIO</b>", ""]
+    for n in nuevas[:4]:
+        nota = f" · ⭐ {n['nota']}" if n.get("nota") else ""
+        lineas.append(f"🎮 <b>{html.escape(n['titulo'][:90])}</b>")
+        lineas.append(f"💰 {euros(n['precio'])} en Wallapop · 📦 con envío")
+        lineas.append(f"👤 Vendedor con {n['valoraciones']} valoraciones y {n['ventas']} ventas{nota}")
+        lineas.append(f"👉 <a href=\"{html.escape(n['url'])}\">Ver el anuncio</a>")
+        lineas.append("")
+    lineas += ["🛡️ Paga siempre con el envío de Wallapop, nunca por fuera (Bizum, transferencia...).",
+               f"📦 Stock nuevo y segunda mano: {config.DOMINIO}/stock-ps5/", "", "#segundamano #PS5"]
+    return "\n".join(lineas)
+
+
+def publicar_segunda_mano(nuevas: list[dict]) -> bool:
+    """Sin foto: las del anuncio son del vendedor. Solo texto y el botón al anuncio."""
+    chat = destino()
+    if not chat or not config.TOKEN or not nuevas:
+        print(f"[telegram] sin destino (MODO={config.MODO}); segunda mano sin publicar: {len(nuevas)}")
+        return False
+    botones = json.dumps({"inline_keyboard": [[{"text": "♻️ Ver en Wallapop", "url": nuevas[0]["url"]}],
+                                              [{"text": "📦 Stock de PS5", "url": f"{config.DOMINIO}/stock-ps5/"}]]})
+    r = requests.post(f"https://api.telegram.org/bot{config.TOKEN}/sendMessage",
+                      data={"chat_id": chat, "parse_mode": "HTML", "text": texto_segunda_mano(nuevas),
+                            "reply_markup": botones, "link_preview_options": '{"is_disabled": true}'}, timeout=30)
+    if not r.ok:
+        print(f"[telegram] error segunda mano {r.status_code}: {r.text[:200]}")
+    return r.ok
+
+
 def publicar_stock(avisos: list[dict], silencioso: bool = False) -> bool:
     chat = destino()
     if not chat or not config.TOKEN or not avisos:

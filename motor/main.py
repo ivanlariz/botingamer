@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 from collections import Counter
 
 from motor import config, consolas, detector, gratis, indexnow, stock, telegram, web
-from motor.fuentes import aliexpress, instantgaming, manuales, stock_web, tradedoubler
+from motor.fuentes import aliexpress, instantgaming, manuales, stock_web, tradedoubler, wallapop
 
 COLA = config.DATOS / "cola.json"
 ACTUALES = config.DATOS / "actuales.json"   # catálogo de chollos vigentes para la web (no se versiona)
@@ -128,6 +128,10 @@ def preparar(productos=None):
                              {"cuando": detector.ahora().isoformat(), **stock_web.resumen})
         except Exception as e:  # el aviso de stock no puede parar la pasada
             print(f"[stock] falló: {type(e).__name__}: {e}")
+        try:  # PS5 de segunda mano a buen precio y de vendedor con valoraciones
+            stock.segunda_mano(*wallapop.buscar())
+        except Exception as e:
+            print(f"[wallapop] falló: {type(e).__name__}: {e}")
     nuevos = detector.analizar(leidos)
     print(f"[detector] {len(nuevos)} chollos vigentes: {dict(Counter(c['tienda'] for c in nuevos))}")
     if nuevos or productos is not None:
@@ -177,8 +181,24 @@ def publicar_stock():
         detector.guardar(stock.PENDIENTES, [])
 
 
+def publicar_segunda_mano():
+    """PS5 de segunda mano a buen precio: al canal en horario (fuera, esperan a la mañana)."""
+    nuevas = detector.cargar(stock.WALLAPOP_PENDIENTES, [])
+    if not nuevas or config.MODO == "off" or not en_horario():
+        return
+    # las de hace más de 3 h (de madrugada) probablemente ya estén vendidas: no salen
+    limite = datetime.now(timezone.utc) - timedelta(hours=3)
+    nuevas = [n for n in nuevas if datetime.fromisoformat(n["detectado"]) > limite]
+    if not nuevas:
+        detector.guardar(stock.WALLAPOP_PENDIENTES, [])
+        return
+    if telegram.publicar_segunda_mano(nuevas):
+        detector.guardar(stock.WALLAPOP_PENDIENTES, [])
+
+
 def publicar():
     publicar_stock()
+    publicar_segunda_mano()
     pendientes = detector.cargar(PENDIENTES, [])
     hechos, rutas = 0, []
     for c in pendientes:

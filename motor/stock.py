@@ -183,3 +183,39 @@ def resumen_web() -> dict:
             ultima[t] = d
     return {"filas": filas, "dias": len(dias), "dias_tienda": dias_tienda, "ultima": ultima,
             "revision": detector.cargar(REVISION, {})}
+
+
+# ── Segunda mano (Wallapop) ──────────────────────────────────────────────────────────────
+WALLAPOP = config.DATOS / "stock_wallapop.json"                  # anuncios a buen precio vistos y precio de mercado
+WALLAPOP_PENDIENTES = config.DATOS / "stock_wallapop_pendientes.json"  # aún sin publicar en el canal
+
+
+def segunda_mano(buenas: list[dict], mercado: dict) -> list[dict]:
+    """Guarda las PS5 de segunda mano a buen precio; las que no se habían visto van al canal
+    (la primera pasada solo toma nota). La web enseña las de las últimas 48 h."""
+    ahora = detector.ahora()
+    previo = detector.cargar(WALLAPOP, {})
+    vistos = previo.get("anuncios", {})
+    primera = "anuncios" not in previo
+    nuevas = []
+    for b in buenas:
+        if b["id"] not in vistos:
+            vistos[b["id"]] = {**b, "detectado": ahora.isoformat()}
+            if not primera:
+                nuevas.append(vistos[b["id"]])
+    limite = ahora - timedelta(days=7)
+    vistos = {k: v for k, v in vistos.items() if _iso(v["detectado"]) > limite}
+    detector.guardar(WALLAPOP, {"cuando": ahora.isoformat(), "mercado": mercado or previo.get("mercado", {}),
+                                "anuncios": vistos})
+    if nuevas:
+        detector.guardar(WALLAPOP_PENDIENTES, detector.cargar(WALLAPOP_PENDIENTES, []) + nuevas)
+        print(f"[wallapop] nuevas a buen precio: {[(n['modelo'], n['precio']) for n in nuevas]}")
+    return nuevas
+
+
+def segunda_mano_web(horas: int = 48) -> dict:
+    d = detector.cargar(WALLAPOP, {})
+    limite = datetime.now(timezone.utc) - timedelta(hours=horas)
+    anuncios = sorted((a for a in d.get("anuncios", {}).values() if _iso(a["detectado"]) > limite),
+                      key=lambda a: a["detectado"], reverse=True)
+    return {"cuando": d.get("cuando"), "mercado": d.get("mercado", {}), "anuncios": anuncios[:8]}
