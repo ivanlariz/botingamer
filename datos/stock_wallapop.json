@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-05T13:08:27.830815+00:00",
+ "cuando": "2026-12-05T13:16:26.494266+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 730,
-   "anuncios": 73
-  },
   "PS5 Digital": {
    "mediana": 725,
    "anuncios": 29
   },
+  "PS5 con lector": {
+   "mediana": 745,
+   "anuncios": 71
+  },
   "PS5 Pro": {
    "mediana": 1100,
-   "anuncios": 6
+   "anuncios": 7
   }
  },
  "anuncios": {
@@ -190,6 +190,22 @@
    "segunda_mano": true,
    "detectado": "2026-12-05T12:46:35.191661+00:00",
    "fuera": "2026-12-05T12:46:35.191661+00:00"
+  },
+  "vjrelqodowzk": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "vjrelqodowzk",
+   "titulo": "PS5 Pro (PlayStation 5 Pro) 2TB Blanca",
+   "precio": 850.0,
+   "url": "https://es.wallapop.com/item/ps5-pro-playstation-5-pro-2tb-blanca-1331529043",
+   "ciudad": "Tuineje",
+   "valoraciones": 5,
+   "ventas": 5,
+   "nota": null,
+   "subido": 1796476085577,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T13:16:26.494266+00:00",
+   "fuera": "2026-12-05T13:16:26.494266+00:00"
   }
  }
 }
