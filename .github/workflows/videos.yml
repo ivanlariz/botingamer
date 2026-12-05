@@ -12,6 +12,10 @@ on:
         description: "Formatos separados por espacios (vacío = los de hoy). Ej.: top-chollos precio-ps5 gratis"
         type: string
         default: ""
+      publicar:
+        description: "Publicar también como Reel en Instagram (con formatos a mano)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # subir el vídeo a la release «reels»
@@ -45,7 +49,7 @@ jobs:
         run: python -m motor.video diario $FORMATOS
 
       - name: Reel a Instagram
-        if: ${{ env.MAKE_WEBHOOK != '' && inputs.formatos == '' }}
+        if: ${{ env.MAKE_WEBHOOK != '' && (inputs.formatos == '' || inputs.publicar) }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
