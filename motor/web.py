@@ -205,7 +205,7 @@ def menu() -> str:
 <a class="logo" href="/" aria-label="Botín Gamer, inicio"><img class="logo-img" src="/img/logo.svg" alt="" width="38" height="38">Botín<b>Gamer</b></a>
 <form class="buscador" action="/" method="get" role="search"><input type="search" name="q" placeholder="Busca un juego, consola o accesorio…" aria-label="Buscar"></form>
 <nav class="cab-acciones"><a class="btn-alerta" href="/alertas/">🔔 Alertas</a><a class="btn-tg" href="https://t.me/{CANAL}">Telegram</a></nav>
-</div><nav class="ancho plataformas" aria-label="Plataformas"><a href="/">Todo</a>{plats}<span class="sep"></span><a href="/categoria/consolas/">Consolas</a><a href="/categoria/accesorios/">Accesorios</a><a href="/mejores-chollos-semana/">🏆 Top semana</a><a href="/juegos-gratis/">🎁 Gratis</a><a href="/stock-ps5/">📦 Stock PS5</a><a href="/precios/">💶 Precios hoy</a><a href="/blog/">📰 Blog</a></nav></header>"""
+</div><nav class="ancho plataformas" aria-label="Menú">{plats}<span class="sep"></span><a href="/stock-ps5/">Stock PS5</a><a href="/precios/">Precios hoy</a><a href="/mejores-chollos-semana/">Top semana</a><a href="/juegos-gratis/">Gratis</a><a class="menu-oro" href="/blog/">Blog</a></nav></header>"""
 
 
 def pie() -> str:

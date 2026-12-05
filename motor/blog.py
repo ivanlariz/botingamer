@@ -42,10 +42,30 @@ class Articulo:
     keyword: str = ""
     actualizado: date | None = None
     preguntas: tuple = ()
+    etiqueta: str = "Guía de compra"
 
     @property
     def ruta(self) -> str:
         return f"/blog/{self.slug}/"
+
+    @property
+    def minutos(self) -> int:
+        return max(2, round(len(re.sub(r"<[^>]+>", " ", self.cuerpo).split()) / 200))
+
+
+def cabecera(f) -> tuple[dict, list, str]:
+    """Lee un artículo: (campos de la cabecera, preguntas frecuentes, cuerpo)."""
+    texto = f.read_text(encoding="utf-8")
+    cab, _, cuerpo = texto.partition("\n---\n")
+    meta, preguntas = {}, []
+    for linea in cab.splitlines():
+        k, _, v = linea.partition(":")
+        if k.strip() == "pregunta":
+            q, _, r = v.partition("||")
+            preguntas.append((q.strip(), r.strip()))
+        else:
+            meta[k.strip()] = v.strip()
+    return meta, preguntas, cuerpo.strip()
 
 
 def leer() -> list[Articulo]:
@@ -53,20 +73,14 @@ def leer() -> list[Articulo]:
     hoy = datetime.now(ZoneInfo(config.ZONA)).date()
     articulos = []
     for f in sorted(CARPETA.glob("*.html")):
-        texto = f.read_text(encoding="utf-8")
-        cabecera, _, cuerpo = texto.partition("\n---\n")
-        meta, preguntas = {}, []
-        for linea in cabecera.splitlines():
-            k, _, v = linea.partition(":")
-            if k.strip() == "pregunta":
-                q, _, r = v.partition("||")
-                preguntas.append((q.strip(), r.strip()))
-            else:
-                meta[k.strip()] = v.strip()
+        meta, preguntas, cuerpo = cabecera(f)
+        portada = (config.ESTATICO / "img" / "blog" / f"{f.stem}.jpg")
+        imagen = meta.get("imagen") or (f"{config.DOMINIO}/img/blog/{f.stem}.jpg" if portada.exists() else "")
         try:
             a = Articulo(f.stem, meta["titulo"], date.fromisoformat(meta["fecha"]), meta.get("descripcion", ""),
-                         meta.get("imagen", ""), cuerpo.strip(), meta.get("keyword", ""),
-                         date.fromisoformat(meta["actualizado"]) if meta.get("actualizado") else None, tuple(preguntas))
+                         imagen, cuerpo, meta.get("keyword", ""),
+                         date.fromisoformat(meta["actualizado"]) if meta.get("actualizado") else None, tuple(preguntas),
+                         meta.get("etiqueta") or "Guía de compra")
         except (KeyError, ValueError) as e:
             print(f"[blog] {f.name}: cabecera incompleta ({e})")
             continue
@@ -125,18 +139,20 @@ def _rellenar(cuerpo: str) -> str:
 
 
 def _tarjeta(a: Articulo) -> str:
-    return (f'<article class="bl-item"><p class="bl-fecha">{fecha_larga(a.fecha)}</p>'
+    img = (f'<a class="bl-img" href="{a.ruta}"><img src="{a.imagen.replace(config.DOMINIO, "")}" alt="{E(a.titulo)}" '
+           f'width="1200" height="630" loading="lazy"></a>' if a.imagen else "")
+    return (f'<article class="bl-item">{img}<div class="bl-cuerpo"><p class="bl-etiqueta">{E(a.etiqueta)}</p>'
             f'<h2><a href="{a.ruta}">{E(a.titulo)}</a></h2><p>{E(a.descripcion)}</p>'
-            f'<a class="bl-leer" href="{a.ruta}">Leer el artículo →</a></article>')
+            f'<p class="bl-fecha">{a.fecha:%d/%m/%Y} · {a.minutos} min</p></div></article>')
 
 
 def pagina_indice(articulos: list[Articulo]) -> str:
     from motor.web import pagina, migas_ld
     lista = "".join(_tarjeta(a) for a in articulos) or '<p class="nota">Pronto, el primer artículo.</p>'
-    cuerpo = f"""<div class="ancho estrecho"><nav class="migas"><a href="/">Inicio</a> › Blog</nav>
+    cuerpo = f"""<div class="ancho"><nav class="migas"><a href="/">Inicio</a> › Blog</nav>
 <h1>Blog de Botín Gamer</h1>
 <p class="sub">Stock, precios y chollos de consolas y videojuegos en España, con los datos que recogemos cada 15 minutos en las tiendas. <a href="/blog/feed.xml">RSS</a></p>
-{lista}
+<div class="bl-rejilla">{lista}</div>
 <section class="banda"><div><h2>Los chollos, al momento</h2><p>En el canal de Telegram publicamos cada rebaja en cuanto la vemos.</p></div><a class="btn-oro" href="https://t.me/{config.CANAL}">Unirme al canal</a></section></div>
 {migas_ld([("Inicio", "/"), ("Blog", "/blog/")])}"""
     return pagina(f"Blog: stock, precios y chollos gaming | {config.MARCA}", cuerpo,
@@ -158,6 +174,7 @@ def pagina_articulo(a: Articulo, otros: list[Articulo]) -> str:
     mas = f'<section class="bl-mas"><h2>Más del blog</h2><ul>{mas}</ul></section>' if mas else ""
     cuerpo = f"""<div class="ancho estrecho"><nav class="migas"><a href="/">Inicio</a> › <a href="/blog/">Blog</a> › {E(a.titulo)}</nav>
 <article class="bl-articulo"><h1>{E(a.titulo)}</h1>
+{f'<img class="bl-portada" src="{a.imagen.replace(config.DOMINIO, "")}" alt="{E(a.titulo)}" width="1200" height="630">' if a.imagen else ""}
 <p class="bl-fecha">{fecha_larga(a.fecha)}{" · actualizado el " + fecha_larga(a.actualizado) if a.actualizado else ""} · {config.MARCA}</p>
 <div class="texto bl-texto">{_rellenar(a.cuerpo)}</div>
 {faq_html(list(a.preguntas)) if a.preguntas else ""}</article>

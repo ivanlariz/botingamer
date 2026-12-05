@@ -15,6 +15,8 @@ import re
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
+import requests
+
 from motor import config, detector
 from motor.fuentes.stock_web import MODELOS, PVP, modelo_de
 
@@ -39,16 +41,35 @@ def _clave(tienda: str, id_: str) -> str:
     return hashlib.sha1(f"stock:{tienda}:{id_}".encode()).hexdigest()[:8]
 
 
+def xtralife_disponible(id_tienda: str) -> bool | None:
+    """El feed de Xtralife trae también lo agotado: su API pública dice si se puede comprar ya
+    («sell») o no («out_of_stock», «maybe_out_of_stock»...). None si la API no responde."""
+    try:
+        r = requests.get("https://api.xtralife.com/public-api/v1/sku/offer",
+                         params={"storefront_id": 1, "id": id_tienda},
+                         headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"}, timeout=15)
+        return r.json()["body"]["disponibility"]["disponibility"] == "sell"
+    except Exception as e:
+        print(f"[stock] API de Xtralife sin respuesta para {id_tienda}: {type(e).__name__}")
+        return None
+
+
 def de_feeds(productos) -> list[dict]:
-    """Las PS5 que vienen en los feeds (todas están en stock: el feed solo trae eso)."""
+    """Las PS5 que vienen en los feeds. Casi todos solo traen lo que está en stock; Xtralife
+    trae también lo agotado, así que se confirma con su API."""
     salida = []
     for p in productos:
         modelo = modelo_de(p.titulo)
         if (not modelo or p.manual or p.precio < 300 or NO_CONSOLA.search(p.titulo)
                 or "consola" not in f"{p.titulo} {p.categoria}".lower()):
             continue
+        disponible = True
+        if p.tienda == "Xtralife":
+            disponible = xtralife_disponible(p.id_tienda)
+            if disponible is None:
+                continue  # sin confirmar: esta consola no cuenta en la pasada
         salida.append({"tienda": p.tienda, "modelo": modelo, "id": p.id_tienda, "titulo": p.titulo,
-                       "precio": p.precio, "url": p.url_afiliado, "imagen": p.imagen, "disponible": True,
+                       "precio": p.precio, "url": p.url_afiliado, "imagen": p.imagen, "disponible": disponible,
                        "feed": True})
     return salida
 
