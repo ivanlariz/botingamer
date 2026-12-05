@@ -38,6 +38,11 @@ MAX_CHOLLOS = 600
 E = html.escape
 BOT = "BotinGamerBot"
 CANAL = "BotinGamer"
+REDES = [("Instagram", "https://www.instagram.com/botingamer/"),
+         ("TikTok", "https://www.tiktok.com/@botingamer.es"),
+         ("YouTube", "https://www.youtube.com/channel/UCz1lVz67t2X3bef5luyKoxA"),
+         ("Facebook", "https://www.facebook.com/profile.php?id=61596941713357")]
+REDES_HTML = " · ".join(f'<a href="{u}" rel="noopener" target="_blank">{n}</a>' for n, u in REDES)
 
 PLATAFORMAS = [  # (slug, nombre corto, nombre largo)
     ("ps5", "PS5", "PlayStation 5"),
@@ -218,7 +223,8 @@ def pie() -> str:
     return f"""<footer class="pie"><div class="ancho pie-cols">
 <div><a class="logo" href="/"><img class="logo-img" src="/img/logo.svg" alt="" width="38" height="38">Botín<b>Gamer</b></a>
 <p>Cazamos ofertas de videojuegos, consolas y accesorios en tiendas españolas y las revisamos cada 15 minutos.</p>
-<p><a class="btn-tg" href="https://t.me/{CANAL}">Únete al canal de Telegram</a></p></div>
+<p><a class="btn-tg" href="https://t.me/{CANAL}">Únete al canal de Telegram</a></p>
+<p class="redes">Síguenos: {REDES_HTML}</p></div>
 <div><h3>Plataformas</h3><ul>{plats}</ul></div>
 <div><h3>Categorías</h3><ul>{cats}</ul></div>
 <div><h3>Botín Gamer</h3><ul><li><a href="/alertas/">Alertas de precio</a></li><li><a href="/precios/">Precio de consolas hoy</a></li><li><a href="/stock-ps5/">¿Hay stock de PS5?</a></li><li><a href="/juegos-gratis/">Juegos gratis hoy</a></li><li><a href="/mejores-chollos-semana/">Mejores chollos de la semana</a></li><li><a href="/blog/">Blog</a></li><li><a href="https://t.me/{CANAL}">Canal de Telegram</a></li>
@@ -727,7 +733,7 @@ def portada(lista) -> str:
 <section id="chollos"><h2 class="titulo-sec">Todos los chollos</h2>{filtros()}{rejilla(lista)}</section></div>
 {ld_json({"@context": "https://schema.org", "@graph": [
     {"@type": "Organization", "@id": config.DOMINIO + "/#marca", "name": config.MARCA, "url": config.DOMINIO + "/",
-     "logo": config.DOMINIO + "/img/logo-512.png", "sameAs": [f"https://t.me/{CANAL}"]},
+     "logo": config.DOMINIO + "/img/logo-512.png", "sameAs": [f"https://t.me/{CANAL}"] + [u for _, u in REDES]},
     {"@type": "WebSite", "name": config.MARCA, "url": config.DOMINIO + "/", "inLanguage": "es-ES", "publisher": {"@id": config.DOMINIO + "/#marca"},
      "potentialAction": {"@type": "SearchAction", "target": config.DOMINIO + "/?q={search_term_string}", "query-input": "required name=search_term_string"}}]})}"""
     return pagina(f"{config.MARCA} · Chollos de videojuegos, consolas y accesorios", cuerpo)
