@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-05T17:32:09.492260+00:00",
+ "cuando": "2026-12-05T17:41:05.025456+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 64
+   "mediana": 730,
+   "anuncios": 67
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 35
+   "anuncios": 34
   },
   "PS5 Pro": {
-   "mediana": 1000,
-   "anuncios": 11
+   "mediana": 975,
+   "anuncios": 10
   }
  },
  "anuncios": {
@@ -444,6 +444,21 @@
    "subido": 1796490363823,
    "segunda_mano": true,
    "detectado": "2026-12-05T17:32:09.492260+00:00"
+  },
+  "qjwrm4ne7g6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrm4ne7g6o",
+   "titulo": "PlayStation 5 (PS5) 825GB con GTA VI",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-con-gta-vi-1331611405",
+   "ciudad": "Majadahonda",
+   "valoraciones": 15,
+   "ventas": 15,
+   "nota": null,
+   "subido": 1796491898918,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T17:41:05.025456+00:00"
   }
  }
 }
