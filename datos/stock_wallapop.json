@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-05T16:17:11.044075+00:00",
+ "cuando": "2026-12-05T16:18:38.360182+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 730,
@@ -261,7 +261,7 @@
    "subido": 1796485873072,
    "segunda_mano": true,
    "detectado": "2026-12-05T15:59:29.613700+00:00",
-   "fuera": "2026-12-05T16:17:11.044075+00:00"
+   "fuera": "2026-12-05T16:18:38.360182+00:00"
   },
   "ejkm18w2wpzx": {
    "tienda": "Wallapop",
@@ -337,6 +337,21 @@
    "subido": 1796476243852,
    "segunda_mano": true,
    "detectado": "2026-12-05T16:05:40.036341+00:00"
+  },
+  "nz0874xy3r6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nz0874xy3r6o",
+   "titulo": "Herihor (PS5)",
+   "precio": 250.0,
+   "url": "https://es.wallapop.com/item/herihor-ps5-1331588527",
+   "ciudad": "Villafranca del Castillo",
+   "valoraciones": 355,
+   "ventas": 248,
+   "nota": null,
+   "subido": 1796487314579,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T16:18:38.360182+00:00"
   }
  }
 }
