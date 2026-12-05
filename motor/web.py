@@ -1174,11 +1174,6 @@ def pagina_stock() -> str:
     return pagina(f"¿Hay stock de PS5 hoy? Dónde comprarla | {config.MARCA}", cuerpo, desc, "/stock-ps5/")
 
 
-def fecha_corta(dia: str) -> str:
-    """'2026-12-04' -> '4 dic'."""
-    a, m, d = (int(x) for x in dia.split("-"))
-    return f"{d} {MESES[m - 1]}"
-
 
 def escribir(ruta: str, contenido: str):
     destino = config.SITIO / ruta.strip("/") / "index.html" if ruta.strip("/") else config.SITIO / "index.html"
