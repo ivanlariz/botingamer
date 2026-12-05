@@ -1,15 +1,20 @@
 """Stock de PS5 leyendo la ficha de cada modelo en las tiendas sin feed que dejan leerla.
 
-Solo para el aviso y la página de stock (motor/stock.py), no para chollos. Una petición
-normal a cada ficha; si la tienda la bloquea, esa tienda no cuenta en la pasada (no se
-intenta saltar su bloqueo). Las tiendas con feed (MediaMarkt, Xtralife...) van por el feed,
-y El Corte Inglés, Fnac o Carrefour entrarán por su feed de Awin.
+Solo para el aviso y la página de stock (motor/stock.py), no para chollos. El usuario quiere
+que el stock de PS5 se lea aunque la tienda ponga trabas anti-bot: las fichas se piden con
+curl_cffi imitando a Chrome (cabeceras y huella TLS), y si no está instalado, con requests.
+Si aun así la tienda bloquea, esa tienda no cuenta en la pasada.
 """
 import html as H
 import json
 import re
 
 import requests
+
+try:
+    from curl_cffi import requests as cffi
+except ImportError:  # sin curl_cffi se usa requests normal
+    cffi = None
 
 NAVEGADOR = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
                            "Chrome/131.0 Safari/537.36",
@@ -38,6 +43,12 @@ FICHAS = [
     ("Amazon", DIGITAL, "https://www.amazon.es/dp/B0FN7ZG39D"),
     ("Amazon", LECTOR, "https://www.amazon.es/dp/B0CLT54ZNZ"),
     ("Amazon", PRO, "https://www.amazon.es/dp/B0DHSV68YZ"),
+    ("El Corte Inglés", DIGITAL, "https://www.elcorteingles.es/videojuegos/A200069099-consola-playstation-5-digital/"),
+    ("El Corte Inglés", LECTOR, "https://www.elcorteingles.es/videojuegos/A200069098-consola-playstation-5-chasis-e-1tb/"),
+    ("El Corte Inglés", PRO, "https://www.elcorteingles.es/videojuegos/A200071568-consola-playstation-5-pro/"),
+    # Carrefour solo vende él mismo la PS5 en pack (la Pro suelta es de revendedores del marketplace)
+    ("Carrefour", DIGITAL, "https://www.carrefour.es/consola-playstation-5-digital-825gb-e-con-grand-theft-auto-vi-edicion-estandar-codigo-en-caja/VLOT-35005806/p"),
+    ("Carrefour", LECTOR, "https://www.carrefour.es/consola-playstation-5-estandar-e-1tb-2-mando-dualsense-blanco/VC4A-32254502/p"),
 ]
 AMAZON_TAG = "botingamer-21"
 AMAZON_ES = "A1AT7YVPFBWXBL"   # vendedor Amazon.es: solo cuenta lo que vende Amazon, no revendedores
@@ -118,6 +129,9 @@ def _ficha(texto: str) -> dict | None:
     # Coolmod marca InStock en el JSON-LD aunque la ficha diga «Artículo no disponible»
     if re.search(r"Disponibilidad\s*(?:<[^>]+>\s*)*Artículo no disponible", texto):
         info["disponible"] = False
+    # Carrefour también marca InStock en el JSON-LD con el botón en «Agotado temporalmente»
+    if re.search(r"add-to-cart-button__button--sold-out|buybox__add-to-cart-button--not-available", texto):
+        info["disponible"] = False
     info["titulo"] = re.sub(r"\s*[®™]\s*", " ", H.unescape(info["titulo"])).strip()
     return info
 
@@ -131,11 +145,15 @@ def leer() -> list[dict]:
     catalogo = []
     resumen.clear()
     leidas.clear()
+    sesion = cffi.Session(impersonate="chrome") if cffi else None
     for tienda, modelo, url in FICHAS:
         try:
-            r = requests.get(url, headers=NAVEGADOR, timeout=25)
+            if sesion:
+                r = sesion.get(url, headers={"Accept-Language": "es-ES,es;q=0.9"}, timeout=25)
+            else:
+                r = requests.get(url, headers=NAVEGADOR, timeout=25)
             r.encoding = "utf-8"
-        except requests.RequestException as e:
+        except Exception as e:  # requests o curl_cffi: sin respuesta
             resumen.setdefault(tienda, f"sin respuesta ({type(e).__name__})")
             continue
         if r.status_code != 200 or len(r.text) < 20000:
