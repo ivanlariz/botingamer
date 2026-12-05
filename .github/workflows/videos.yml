@@ -1,0 +1,47 @@
+name: Vídeos del día
+
+# Cada mañana genera los vídeos verticales (Reels, Shorts, TikTok) con los datos del momento
+# y los manda al canal de pruebas de Telegram con su texto, listos para subirlos.
+on:
+  schedule:
+    - cron: "15 7 * * *"   # 8:15 en invierno, 9:15 en verano (hora de Madrid)
+  workflow_dispatch:
+    inputs:
+      formatos:
+        description: "Formatos separados por espacios (vacío = los de hoy). Ej.: top-chollos precio-ps5 gratis"
+        type: string
+        default: ""
+
+jobs:
+  videos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CANAL_PRUEBAS: ${{ secrets.TELEGRAM_CANAL_PRUEBAS }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -r requirements.txt edge-tts
+
+      - name: Generar y enviar los vídeos
+        env:
+          FORMATOS: ${{ inputs.formatos }}
+        run: python -m motor.video diario $FORMATOS
+
+      # copia de seguridad: los vídeos se pueden descargar desde la ejecución durante 7 días
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: videos
+          path: videos/
+          retention-days: 7

@@ -408,7 +408,7 @@ def guion_precio_consola(slug: str = "switch-2") -> tuple[list, str]:
     post = (f"¿Dónde está más barata la {nombre} hoy? ({hoy}) 🎮\n\n"
             + "\n".join(f"{'🥇🥈🥉🏅'[i]} {o['tienda']}: {_e(o['precio'])}" for i, o in enumerate(ranking))
             + "\n\n¿Tú dónde la comprarías? 👇\n\nComparador de precios: enlace en el perfil 👆\n\n"
-            + f"#{nombre.replace(' ', '').lower()} #nintendo #consolas #chollos #publi")
+            + f"#{nombre.replace(' ', '').lower()} #{MARCA.get(slug, 'consolas')} #consolas #chollos #publi")
     return escenas, post
 
 
@@ -461,12 +461,25 @@ def guion_gratis() -> tuple[list, str]:
     return escenas, post
 
 
-FORMATOS = {"parte-ps5": guion_parte_ps5, "top-chollos": guion_top_chollos,
-            "precio-switch-2": lambda: guion_precio_consola("switch-2"), "gratis": guion_gratis}
+MARCA = {"ps5": "playstation", "ps5-pro": "playstation", "switch-2": "nintendo", "switch-oled": "nintendo",
+         "xbox-series-x": "xbox", "xbox-series-s": "xbox", "steam-deck": "steamdeck"}
+
+FORMATOS = {"parte-ps5": guion_parte_ps5, "top-chollos": guion_top_chollos, "gratis": guion_gratis}
+
+# qué sale cada día (0 = lunes), además del parte de PS5 de todos los días.
+# El viernes, juegos gratis: Epic cambia el suyo el jueves por la tarde.
+SEMANA = {0: "top-chollos", 1: "precio-ps5", 2: "top-chollos", 3: "precio-switch-2",
+          4: "gratis", 5: "top-chollos", 6: "precio-xbox-series-x"}
+
+
+def _guion(formato: str):
+    if formato.startswith("precio-"):
+        return guion_precio_consola(formato.removeprefix("precio-"))
+    return FORMATOS[formato]()
 
 
 def generar(formato: str) -> Path:
-    escenas, post = FORMATOS[formato]()
+    escenas, post = _guion(formato)
     hoy = datetime.now(ZoneInfo(config.ZONA)).date().isoformat()
     destino = CARPETA / f"{formato}-{hoy}.mp4"
     montar(escenas, destino)
@@ -475,7 +488,33 @@ def generar(formato: str) -> Path:
     return destino
 
 
+def diario(formatos: list[str] | None = None) -> None:
+    """Los vídeos del día: se generan y se mandan al canal de pruebas con su texto, listos para
+    descargarlos en el móvil y subirlos a TikTok, Reels y Shorts."""
+    import requests
+    hoy = datetime.now(ZoneInfo(config.ZONA))
+    formatos = formatos or ["parte-ps5", SEMANA[hoy.weekday()]]
+    for formato in formatos:
+        try:
+            destino = generar(formato)
+        except Exception as e:  # un formato sin datos no tumba los demás
+            print(f"[video] {formato} no se ha podido generar: {type(e).__name__}: {e}")
+            continue
+        if not (config.TOKEN and config.CANAL_PRUEBAS):
+            continue
+        post = destino.with_suffix(".txt").read_text(encoding="utf-8")
+        with open(destino, "rb") as f:
+            r = requests.post(f"https://api.telegram.org/bot{config.TOKEN}/sendVideo",
+                              data={"chat_id": config.CANAL_PRUEBAS, "caption": post[:1024],
+                                    "supports_streaming": "true", "width": W, "height": H},
+                              files={"video": (destino.name, f, "video/mp4")}, timeout=300)
+        print(f"[video] {destino.name} al canal de pruebas: {r.status_code}")
+
+
 if __name__ == "__main__":
     import sys
-    for formato in (sys.argv[1:] or ["parte-ps5"]):
-        generar(formato)
+    if sys.argv[1:2] == ["diario"]:
+        diario(sys.argv[2:] or None)
+    else:
+        for formato in (sys.argv[1:] or ["parte-ps5"]):
+            generar(formato)
