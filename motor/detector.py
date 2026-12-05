@@ -10,6 +10,7 @@ DESCUENTO_ENTRE_TIENDAS % menos que en la tienda más barata de las demás
 (mismo EAN); entonces el chollo lleva tienda_ref.
 """
 import json
+import re
 import math
 import statistics
 from datetime import datetime, timedelta, timezone
@@ -37,6 +38,11 @@ def ahora() -> datetime:
     return datetime.now(timezone.utc)
 
 
+def excluido(tienda: str, titulo: str) -> bool:
+    patron = config.EXCLUIR.get(tienda)
+    return bool(patron and re.search(patron, titulo, re.I))
+
+
 def analizar(productos: list[Producto]) -> list[dict]:
     """Actualiza el historial y devuelve los chollos nuevos (dicts listos para publicar)."""
     historial = cargar(HISTORIAL, {})
@@ -52,6 +58,8 @@ def analizar(productos: list[Producto]) -> list[dict]:
 
     for p in productos:
         if p.precio < config.PRECIO_MINIMO or not p.titulo:
+            continue
+        if excluido(p.tienda, p.titulo):
             continue
         # historial compacto: clave -> [[fecha, precio], ...], solo cuando el precio cambia
         h = historial.setdefault(p.clave, [])

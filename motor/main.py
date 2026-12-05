@@ -139,7 +139,8 @@ def preparar(productos=None):
 
     cola = detector.cargar(COLA, [])
     limite = datetime.now(timezone.utc) - timedelta(hours=config.CADUCIDAD_COLA_HORAS)
-    cola = [c for c in cola if datetime.fromisoformat(c["visto"]) > limite]
+    cola = [c for c in cola if datetime.fromisoformat(c["visto"]) > limite
+            and not detector.excluido(c["tienda"], c["titulo"])]
     claves = {c["clave"] for c in cola}
     # los publicados a mano con /amazon o /ali ya salieron en Telegram: solo van a la web
     cola += [c for c in nuevos if c["clave"] not in claves and not c.get("manual") and not c.get("repetido")]
