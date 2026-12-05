@@ -45,7 +45,9 @@ def texto_post(c: dict) -> str:
         lineas += ["", "🆚 <b>Compara:</b>"]
         lineas += [f"❌ {html.escape(t)}: {euros(pr)}" for t, pr in otras]
         lineas.append(f"✅ {html.escape(c['tienda'])}: <b>{euros(c['precio'])}</b>")
-    if c.get("envio_rapido"):
+    if c.get("envio_espana"):
+        lineas.append("🇪🇸 Envío desde España: sin aduanas y llega en pocos días")
+    elif c.get("envio_rapido"):
         lineas.append("🚚 Envío rápido: llega en 5 días o menos")
     if c.get("cupon"):
         lineas.append(f"🗝️ Llave del cofre (cupón): <code>{html.escape(c['cupon'])}</code>  <i>(toca para copiar)</i>")

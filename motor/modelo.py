@@ -20,6 +20,7 @@ class Producto:
     cupon: str = ""        # código de descuento (posts a mano con /ali o /amazon)
     manual: bool = False   # publicado a mano desde el bot: ya salió en Telegram
     envio_rapido: bool = False  # AliExpress: llega en 5 días o menos (almacén en España/UE)
+    envio_espana: bool = False  # AliExpress: se envía desde España (comprobado en la ficha)
 
     @property
     def clave(self) -> str:

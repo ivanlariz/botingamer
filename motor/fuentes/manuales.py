@@ -55,6 +55,8 @@ def _con_foto(productos: list[Producto]):
     from motor import detector
     fotos, hoy, cambio = detector.cargar(FOTOS, {}), date.today().isoformat(), False
     for p in productos:
+        if p.imagen:
+            continue
         foto, dia = fotos.get(p.id_tienda, ["", ""])
         if not foto and dia != hoy:
             foto, cambio = imagen(p), True
@@ -62,6 +64,35 @@ def _con_foto(productos: list[Producto]):
         p.imagen = foto
     if cambio:
         detector.guardar(FOTOS, fotos)
+
+
+PROPUESTOS = config.DATOS / "propuestos.json"
+PROPUESTOS_DIAS = 3
+
+
+def _propuestos() -> list[Producto]:
+    """Chollos de Amazon/AliExpress buscados a mano (semiautomático, hasta tener las API) y guardados en
+    datos/propuestos.json con nuestro enlace de afiliado y la hora a la que deben salir («salir»).
+    Salen como si se hubieran mandado con /amazon o /ali: con tarjeta en el canal y 3 días en la web."""
+    from datetime import datetime, timedelta, timezone
+    from motor import detector
+    ahora = datetime.now(timezone.utc)
+    productos = []
+    for a in detector.cargar(PROPUESTOS, []):
+        salir = datetime.fromisoformat(a["salir"])
+        if salir > ahora or ahora - salir > timedelta(days=PROPUESTOS_DIAS):
+            continue
+        p = Producto(
+            tienda=a["tienda"], id_tienda=a["id"], titulo=a["titulo"], precio=float(a["precio"]),
+            precio_antes=float(a["antes"]) if a.get("antes") else None, url_afiliado=a["url"],
+            plataforma=next((pl for pl, rx in PLAT_TITULO if rx.search(a["titulo"])), ""),
+            cupon=a.get("cupon") or "", manual=True, envio_espana=bool(a.get("envio_espana")),
+        )
+        if a.get("imagen"):
+            p.imagen = a["imagen"]
+        productos.append(p)
+        pendientes.append((p, a["salir"]))   # manuales_pendientes descarta los que ya salieron
+    return productos
 
 
 def leer() -> list[Producto]:
@@ -87,6 +118,7 @@ def leer() -> list[Producto]:
         productos.append(p)
         if a.get("pendiente"):
             pendientes.append((p, a.get("cuando") or ""))
+    productos += _propuestos()
     _con_foto(productos)
     print(f"[manuales] {len(productos)} publicados a mano, {len(pendientes)} pendientes de salir en Telegram")
     return productos
