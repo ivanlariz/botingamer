@@ -161,7 +161,8 @@ def leer() -> list[dict]:
             pais = sesion.get("https://ipinfo.io/country", proxies={"https": PROXY}, timeout=20).text.strip()
             print(f"[stock_web] proxy sale por: {pais}")
         except Exception as e:
-            print(f"[stock_web] proxy no responde: {type(e).__name__}")
+            detalle = re.sub(r"[^\s/]*@", "***@", str(e))[:300]  # sin usuario ni clave en el log
+            print(f"[stock_web] proxy no responde: {type(e).__name__}: {detalle}")
     for tienda, modelo, url in FICHAS:
         proxies = {"http": PROXY, "https": PROXY} if PROXY and tienda in CON_PROXY else None
         try:
