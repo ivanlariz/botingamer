@@ -50,16 +50,33 @@ def _euros(v: float) -> str:
     return f"{v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".") + "€"
 
 
+def _bajar(url: str):
+    """Descarga la foto imitando a Chrome (huella TLS con curl_cffi). ToysRus, tras Cloudflare, bloquea
+    las IP de GitHub: si la descarga directa falla se repite por el proxy residencial (secreto PROXY_URL)."""
+    from motor.fuentes.stock_web import PROXY, cffi
+    cab = {"Accept": "image/avif,image/webp,image/*,*/*;q=0.8", "Accept-Language": "es-ES,es;q=0.9"}
+    intentos = [None] + ([{"http": PROXY, "https": PROXY}] if PROXY else [])
+    for proxies in intentos:
+        try:
+            if cffi:
+                r = cffi.get(url, headers=cab, timeout=25, proxies=proxies, impersonate="chrome")
+            else:
+                cab["User-Agent"] = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                                     "(KHTML, like Gecko) Chrome/140.0 Safari/537.36")
+                r = requests.get(url, headers=cab, timeout=25, proxies=proxies)
+            if r.status_code == 200 and r.content[:4] != b"<!DO":
+                return r
+            print(f"[tarjeta] foto {'por proxy' if proxies else 'directa'}: HTTP {r.status_code}")
+        except Exception as e:
+            print(f"[tarjeta] foto {'por proxy' if proxies else 'directa'}: {type(e).__name__}")
+    raise IOError("foto no descargada")
+
+
 def _foto(url: str) -> Image.Image | None:
     if not url:
         return None
     try:
-        # cabecera de navegador normal: ToysRus (tras Cloudflare) da 403 a un User-Agent de bot
-        r = requests.get(url, timeout=20, headers={
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-                          "(KHTML, like Gecko) Chrome/140.0 Safari/537.36",
-            "Accept": "image/avif,image/webp,image/*,*/*;q=0.8", "Accept-Language": "es-ES,es;q=0.9"})
-        r.raise_for_status()
+        r = _bajar(url)
         img = Image.open(io.BytesIO(r.content))
         img.load()
         if img.mode in ("RGBA", "LA", "P"):
