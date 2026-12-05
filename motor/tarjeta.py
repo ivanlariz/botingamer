@@ -54,7 +54,11 @@ def _foto(url: str) -> Image.Image | None:
     if not url:
         return None
     try:
-        r = requests.get(url, timeout=20, headers={"User-Agent": "Mozilla/5.0 (BotinGamer)"})
+        # cabecera de navegador normal: ToysRus (tras Cloudflare) da 403 a un User-Agent de bot
+        r = requests.get(url, timeout=20, headers={
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                          "(KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+            "Accept": "image/avif,image/webp,image/*,*/*;q=0.8", "Accept-Language": "es-ES,es;q=0.9"})
         r.raise_for_status()
         img = Image.open(io.BytesIO(r.content))
         img.load()

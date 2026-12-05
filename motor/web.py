@@ -221,7 +221,7 @@ def menu() -> str:
 <a class="logo" href="/" aria-label="Botín Gamer, inicio"><img class="logo-img" src="/img/logo.svg" alt="" width="38" height="38">Botín<b>Gamer</b></a>
 <form class="buscador" action="/" method="get" role="search"><input type="search" name="q" placeholder="Busca un juego, consola o accesorio…" aria-label="Buscar"></form>
 <nav class="cab-acciones"><span class="redes-cab">{REDES_ICONOS}</span><a class="btn-alerta" href="/alertas/">🔔 Alertas</a><a class="btn-tg" href="https://t.me/{CANAL}">Telegram</a></nav>
-</div><nav class="ancho plataformas" aria-label="Menú">{plats}<span class="sep"></span><a href="/precios/">Precios hoy</a><a href="/mejores-chollos-semana/">Top semana</a><a href="/juegos-gratis/">Gratis</a><a class="menu-oro" href="/blog/">Blog</a></nav></header>"""
+</div><nav class="ancho plataformas" aria-label="Menú">{plats}<span class="sep"></span><a class="menu-stock" href="/stock-ps5/">📦 Stock PS5</a><a href="/precios/">Precios hoy</a><a href="/mejores-chollos-semana/">Top semana</a><a href="/juegos-gratis/">Gratis</a><a class="menu-oro" href="/blog/">Blog</a></nav></header>"""
 
 
 def pie() -> str:
@@ -530,7 +530,7 @@ def antes_txt(c: dict) -> str:
 
 def tarjeta(c: dict) -> str:
     ps, cs = plat_slug(c), cat_slug(c)
-    img = f'<img src="{E(c["imagen"])}" alt="" loading="lazy">' if c.get("imagen") else '<span class="sinimg">🎮</span>'
+    img = f'<img src="{E(c["imagen"])}" alt="" loading="lazy" referrerpolicy="no-referrer">' if c.get("imagen") else '<span class="sinimg">🎮</span>'
     chapas = ""
     if ps:
         chapas += f'<span class="chapa chapa-{ps}">{nombre_plat(ps)}</span>'
@@ -607,7 +607,7 @@ def ficha(c: dict, relacionados: list, vigente: bool, juego: tuple | None = None
     pasos.append((c["titulo"], f"/c/{c['slug']}/"))
     enlace_juego = (f'<p class="ver-juego"><a href="/juego/{juego[0]}/">📊 Todas las ofertas y el precio más bajo de {E(juego[1])}</a></p>'
                     if juego else "")
-    img = f'<img src="{E(c["imagen"])}" alt="{E(c["titulo"])}">' if c.get("imagen") else '<span class="sinimg">🎮</span>'
+    img = f'<img src="{E(c["imagen"])}" alt="{E(c["titulo"])}" referrerpolicy="no-referrer">' if c.get("imagen") else '<span class="sinimg">🎮</span>'
     chapas = "".join(x for x in [
         f'<a class="chapa chapa-{ps}" href="/plataforma/{ps}/">{nombre_plat(ps)}</a>' if ps else "",
         f'<a class="chapa" href="/categoria/{cs}/">{nombre_cat(cs)}</a>' if cs else "",
@@ -713,6 +713,33 @@ def listado(titulo, intro, lista, canonica, plat="", cat="", seo=None, migas=(),
     return pagina(seo.get("title", f"{titulo}: ofertas de hoy | {config.MARCA}"), cuerpo, seo.get("desc", intro), canonica)
 
 
+def franja_stock_ps5() -> str:
+    """Franja de portada con el estado del stock de PS5 ahora mismo y el aviso por Telegram."""
+    try:
+        from motor import stock
+        from motor.fuentes.stock_web import MODELOS
+        r = stock.resumen_web()
+        hay = {}
+        for m in MODELOS:
+            ok = [e for e in r["filas"].get(m, []) if e["disponible"] and stock.a_precio_de_tienda(e)]
+            if ok:
+                hay[m] = ok[0]
+    except Exception as e:  # sin datos de stock la franja sale igual, sin estado
+        print(f"[web] franja stock PS5: {type(e).__name__}: {e}")
+        hay = None
+    if hay:
+        estado = ('<span class="fs-luz fs-si"></span><b>Hay stock ahora:</b> ' + " · ".join(
+            f'{E(m)} en {E(e["tienda"])} ({euros(e["precio"])})' for m, e in hay.items()))
+    elif hay == {}:
+        estado = '<span class="fs-luz fs-no"></span><b>Agotada ahora</b> en todas las tiendas que vigilamos'
+    else:
+        estado = "Lo revisamos cada 15 minutos en las principales tiendas"
+    return (f'<section class="franja-stock"><div class="fs-txt"><p class="fs-tit">📦 ¿Hay stock de PS5?</p>'
+            f'<p class="fs-estado">{estado}</p></div><div class="fs-cta">'
+            f'<a class="btn-oro" href="https://t.me/BotinGamerBot?start=stock">🔔 Avísame cuando haya</a>'
+            f'<a class="btn-claro" href="/stock-ps5/">Ver tiendas</a></div></section>')
+
+
 def portada(lista) -> str:
     n = len(lista)
     ahorro_medio = round(sum(c["descuento"] for c in lista) / n) if n else 0
@@ -720,7 +747,7 @@ def portada(lista) -> str:
     dest_html = ""
     if destacado:
         d = destacado
-        img = f'<img src="{E(d["imagen"])}" alt="">' if d.get("imagen") else ""
+        img = f'<img src="{E(d["imagen"])}" alt="" referrerpolicy="no-referrer">' if d.get("imagen") else ""
         dest_html = f"""<a class="destacado" href="/c/{d['slug']}/"><span class="etiqueta">★ Chollo destacado</span>{img}
 <div><h2>{E(d['titulo'])}</h2><p class="t-precio"><b>{euros(d['precio'])}</b>{precio_ref(d)}<span class="t-dto en-linea">-{d['descuento']}%</span></p><p class="tienda-txt">{E(d['tienda'])}</p></div></a>"""
     plats = "".join(
@@ -734,7 +761,7 @@ def portada(lista) -> str:
 <p class="heroe-cta"><a class="btn-oro" href="#chollos">Ver chollos</a><a class="btn-claro" href="https://t.me/{CANAL}">Canal de Telegram</a><a class="btn-claro" href="/alertas/">🔔 Crear alerta</a></p>
 <div class="stats"><div><b>{n}</b><span>chollos activos</span></div><div><b>{ahorro_medio}%</b><span>descuento medio</span></div><div><b>15 min</b><span>entre revisiones</span></div></div>
 </div>{dest_html}</div></section>
-<div class="ancho"><section class="accesos">{plats}</section>
+<div class="ancho">{franja_stock_ps5()}<section class="accesos">{plats}</section>
 <section><h2 class="titulo-sec">🔥 Top chollos ahora</h2><div class="rejilla">{top}</div></section>
 {banda_alertas()}
 <section id="chollos"><h2 class="titulo-sec">Todos los chollos</h2>{filtros()}{rejilla(lista)}</section></div>
