@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-05T23:01:48.657679+00:00",
+ "cuando": "2026-12-05T23:16:52.044804+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 72
+   "anuncios": 75
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 33
+   "anuncios": 30
   },
   "PS5 Pro": {
    "mediana": 990,
@@ -616,6 +616,51 @@
    "subido": 1796509050427,
    "segunda_mano": true,
    "detectado": "2026-12-05T22:32:07.653663+00:00"
+  },
+  "pzpkv20nd4j3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pzpkv20nd4j3",
+   "titulo": "Consola PlayStation 5 Slim con lector de disco",
+   "precio": 669.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-slim-con-lector-de-disco-1331692026",
+   "ciudad": "Bilbao",
+   "valoraciones": 252,
+   "ventas": 292,
+   "nota": null,
+   "subido": 1796512248036,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T23:16:52.044804+00:00"
+  },
+  "pzpkv20pxlj3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pzpkv20pxlj3",
+   "titulo": "PS5 (PlayStation 5) con GTA 6",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-con-gta-6-1331691598",
+   "ciudad": "Las Charquillas",
+   "valoraciones": 91,
+   "ventas": 83,
+   "nota": null,
+   "subido": 1796512018917,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T23:16:52.044804+00:00"
+  },
+  "nz0874ee936o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nz0874ee936o",
+   "titulo": "PS5 (PlayStation 5) Slim 1TB",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-slim-1tb-1331690703",
+   "ciudad": "Cova da Iria",
+   "valoraciones": 326,
+   "ventas": 481,
+   "nota": null,
+   "subido": 1796511584903,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T23:16:52.044804+00:00"
   }
  }
 }
