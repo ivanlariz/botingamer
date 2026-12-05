@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-05T17:16:51.580553+00:00",
+ "cuando": "2026-12-05T17:32:09.492260+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 725,
-   "anuncios": 60
+   "mediana": 750,
+   "anuncios": 64
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 38
+   "anuncios": 35
   },
   "PS5 Pro": {
-   "mediana": 1050,
-   "anuncios": 13
+   "mediana": 1000,
+   "anuncios": 11
   }
  },
  "anuncios": {
@@ -414,6 +414,36 @@
    "subido": 1796490309547,
    "segunda_mano": true,
    "detectado": "2026-12-05T17:16:51.580553+00:00"
+  },
+  "3zlmo8pqoqjx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zlmo8pqoqjx",
+   "titulo": "PS5 (PlayStation 5) con lector, mando y caja",
+   "precio": 699.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-con-lector-mando-y-caja-1331609469",
+   "ciudad": "Burgos",
+   "valoraciones": 33,
+   "ventas": 21,
+   "nota": null,
+   "subido": 1796491455357,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T17:32:09.492260+00:00"
+  },
+  "ejkm18nwxrzx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "ejkm18nwxrzx",
+   "titulo": "Consola PlayStation 5 Pro (PS5 Pro)",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-pro-ps5-pro-1331603747",
+   "ciudad": "Coria del Río",
+   "valoraciones": 9,
+   "ventas": 15,
+   "nota": null,
+   "subido": 1796490363823,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T17:32:09.492260+00:00"
   }
  }
 }
