@@ -166,7 +166,7 @@ def preparar(productos=None):
     if config.MODO != "off":  # /amazon, /ali... del bot: salen ya, con su tarjeta, a cualquier hora
         elegidos = manuales_pendientes(en_web) + elegidos
 
-    facebook.preparar_tarjetas(elegidos)  # foto para Instagram, publicada con la web
+    facebook.preparar_instagram()  # los mejores del día, con su tarjeta publicada en la web
     detector.guardar(COLA, cola)
     detector.guardar(PENDIENTES, elegidos)
     print(f"[preparar] web {'publicada' if config.DESPLEGAR else 'sin cambios'}, "
@@ -215,6 +215,7 @@ def publicar():
                 rutas.append(f"/juego/{web.slug_juego(web.nombre_juego(c['titulo']))}/")
     detector.guardar(PENDIENTES, [])
     print(f"[publicar] {hechos}/{len(pendientes)} enviados")
+    facebook.publicar_instagram()
     publicar_gratis()
     publicar_semana()
     if rutas and config.MODO == "produccion":

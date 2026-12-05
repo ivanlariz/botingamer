@@ -10,6 +10,7 @@ nada de tráilers ni fotos ajenas más allá de la foto oficial del producto.
 Necesita ffmpeg y el paquete edge-tts.
 """
 import asyncio
+import os
 import re
 import shutil
 import subprocess
@@ -217,10 +218,38 @@ PRONUNCIA = [("Xtralife", "Extraláif"), ("Instant Gaming", "Instant Guéiming")
              ("Steam", "Estím"), ("MediaMarkt", "Médiamarkt"), ("Wallapop", "Guálapop"), ("GOG", "Gog")]
 
 
+# ElevenLabs (más natural): la cuenta de Dosmedia, plan Starter, 40.000 caracteres al mes compartidos
+# con otros proyectos. Voz «Dani», chico joven de España. Sin clave se usa la de Edge.
+ELEVEN_VOZ = os.environ.get("ELEVENLABS_VOZ", "7QQzpAyzlKTVrRzQJmTE")
+
+
+def _voz_eleven(texto: str, destino: Path) -> bool:
+    clave = os.environ.get("ELEVENLABS_API_KEY")
+    if not clave:
+        return False
+    import requests
+    try:
+        r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{ELEVEN_VOZ}?output_format=mp3_44100_128",
+                          headers={"xi-api-key": clave},
+                          json={"text": texto, "model_id": "eleven_multilingual_v2", "language_code": "es",
+                                "voice_settings": {"stability": 0.45, "similarity_boost": 0.8, "speed": 1.1}},
+                          timeout=120)
+    except requests.RequestException as e:
+        print(f"[video] ElevenLabs no responde ({type(e).__name__}): voz de Edge")
+        return False
+    if not r.ok:
+        print(f"[video] ElevenLabs {r.status_code}: voz de Edge")
+        return False
+    destino.write_bytes(r.content)
+    return True
+
+
 async def _voz(texto: str, destino: Path):
-    import edge_tts
     for marca, dicho in PRONUNCIA:
         texto = texto.replace(marca, dicho)
+    if _voz_eleven(texto, destino):
+        return
+    import edge_tts
     await edge_tts.Communicate(texto, VOZ, rate="+15%").save(str(destino))
 
 
@@ -466,7 +495,7 @@ MARCA = {"ps5": "playstation", "ps5-pro": "playstation", "switch-2": "nintendo",
 
 FORMATOS = {"parte-ps5": guion_parte_ps5, "top-chollos": guion_top_chollos, "gratis": guion_gratis}
 
-# qué sale cada día (0 = lunes), además del parte de PS5 de todos los días.
+# qué sale cada día (0 = lunes); el parte de PS5 solo a mano (python -m motor.video parte-ps5).
 # El viernes, juegos gratis: Epic cambia el suyo el jueves por la tarde.
 SEMANA = {0: "top-chollos", 1: "precio-ps5", 2: "top-chollos", 3: "precio-switch-2",
           4: "gratis", 5: "top-chollos", 6: "precio-xbox-series-x"}
@@ -493,7 +522,7 @@ def diario(formatos: list[str] | None = None) -> None:
     descargarlos en el móvil y subirlos a TikTok, Reels y Shorts."""
     import requests
     hoy = datetime.now(ZoneInfo(config.ZONA))
-    formatos = formatos or ["parte-ps5", SEMANA[hoy.weekday()]]
+    formatos = formatos or [SEMANA[hoy.weekday()]]
     for formato in formatos:
         try:
             destino = generar(formato)
@@ -511,10 +540,26 @@ def diario(formatos: list[str] | None = None) -> None:
         print(f"[video] {destino.name} al canal de pruebas: {r.status_code}")
 
 
+def reel(ruta: str) -> None:
+    """Manda a Make el vídeo (ya subido a la release «reels» de GitHub) para publicarlo como Reel."""
+    import requests
+    url = os.environ.get("MAKE_WEBHOOK")
+    if not url:
+        return
+    video = Path(ruta)
+    texto = video.with_suffix(".txt").read_text(encoding="utf-8").strip()
+    texto += "\n\n🔗 Enlace en la bio · Avisos al momento en Telegram: t.me/BotinGamer"
+    publico = f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'ivanlariz/botingamer')}/releases/download/reels/{video.name}"
+    r = requests.post(url, json={"red": "reel", "video": publico, "mensaje": texto[:2200], "titulo": video.stem}, timeout=30)
+    print(f"[video] Reel {video.name} → Make: {r.status_code}")
+
+
 if __name__ == "__main__":
     import sys
     if sys.argv[1:2] == ["diario"]:
         diario(sys.argv[2:] or None)
+    elif sys.argv[1:2] == ["reel"]:
+        reel(sys.argv[2])
     else:
         for formato in (sys.argv[1:] or ["parte-ps5"]):
             generar(formato)

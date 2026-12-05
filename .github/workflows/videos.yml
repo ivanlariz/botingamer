@@ -1,7 +1,8 @@
 name: Vídeos del día
 
-# Cada mañana genera los vídeos verticales (Reels, Shorts, TikTok) con los datos del momento
-# y los manda al canal de pruebas de Telegram con su texto, listos para subirlos.
+# Cada mañana genera el vídeo vertical del día (Reels, Shorts, TikTok) con los datos del momento,
+# lo manda al canal de pruebas de Telegram con su texto y lo publica como Reel en Instagram
+# (se sube a la release «reels» de GitHub para que Make tenga un enlace público).
 on:
   schedule:
     - cron: "15 7 * * *"   # 8:15 en invierno, 9:15 en verano (hora de Madrid)
@@ -12,6 +13,9 @@ on:
         type: string
         default: ""
 
+permissions:
+  contents: write   # subir el vídeo a la release «reels»
+
 jobs:
   videos:
     runs-on: ubuntu-latest
@@ -19,6 +23,8 @@ jobs:
     env:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CANAL_PRUEBAS: ${{ secrets.TELEGRAM_CANAL_PRUEBAS }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      MAKE_WEBHOOK: ${{ secrets.MAKE_WEBHOOK }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -37,6 +43,17 @@ jobs:
         env:
           FORMATOS: ${{ inputs.formatos }}
         run: python -m motor.video diario $FORMATOS
+
+      - name: Reel a Instagram
+        if: ${{ env.MAKE_WEBHOOK != '' && inputs.formatos == '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view reels >/dev/null 2>&1 || gh release create reels --title "Reels" --notes "Vídeo diario para Instagram (enlace público para Make)."
+          for f in videos/*.mp4; do
+            gh release upload reels "$f" --clobber
+            python -m motor.video reel "$f"
+          done
 
       # copia de seguridad: los vídeos se pueden descargar desde la ejecución durante 7 días
       - uses: actions/upload-artifact@v4

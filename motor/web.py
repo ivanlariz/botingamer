@@ -63,7 +63,11 @@ MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "
 def registrar(chollo: dict):
     """Guarda un chollo publicado en Telegram para que su ficha no desaparezca."""
     lista = [c for c in cargar(CHOLLOS, []) if c["clave"] != chollo["clave"]]
-    lista.insert(0, {k: v for k, v in chollo.items() if k != "historial"})
+    from motor.detector import ahora
+    from zoneinfo import ZoneInfo
+    d = {k: v for k, v in chollo.items() if k != "historial"}
+    d.setdefault("publicado", ahora().astimezone(ZoneInfo(config.ZONA)).isoformat())
+    lista.insert(0, d)
     guardar(CHOLLOS, lista[:MAX_CHOLLOS])
 
 
