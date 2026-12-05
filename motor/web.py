@@ -1304,6 +1304,18 @@ def generar():
     if config.SITIO.exists():
         shutil.rmtree(config.SITIO)
     shutil.copytree(config.ESTATICO, config.SITIO)
+    # tarjetas de Instagram: se guardan en datos/ para que sigan en la web en las pasadas siguientes
+    # (Instagram/Make pueden leerlas más tarde, p. ej. al reprocesar la cola); 3 días y fuera
+    tarjetas = config.DATOS / "tarjetas_ig"
+    if tarjetas.exists():
+        from datetime import timedelta
+        limite = (date.today() - timedelta(days=3)).isoformat()
+        (config.SITIO / "img" / "t").mkdir(parents=True, exist_ok=True)
+        for f in tarjetas.glob("*.jpg"):
+            if f.name[:10] < limite:   # el nombre empieza por la fecha: «2026-12-05__slug.jpg»
+                f.unlink()
+            else:
+                shutil.copy2(f, config.SITIO / "img" / "t" / f.name.split("__", 1)[-1])
 
     escribir("/", portada(actuales))
     escribir("/alertas/", pagina_alertas())

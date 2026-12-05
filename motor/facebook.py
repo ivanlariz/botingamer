@@ -11,6 +11,7 @@ post gasta 2 (webhook + publicar). Además, en Facebook más de eso cansa.
 """
 import html
 import os
+import shutil
 import time
 import re
 from datetime import datetime
@@ -85,6 +86,9 @@ def preparar_instagram() -> None:
         try:
             png = tarjeta.generar(c)
             Image.open(io.BytesIO(png)).convert("RGB").save(carpeta / f"{c['slug']}.jpg", quality=88)
+            # copia en datos/ (con la fecha delante) para que la web la siga sirviendo unos días
+            (config.DATOS / "tarjetas_ig").mkdir(exist_ok=True)
+            shutil.copy2(carpeta / f"{c['slug']}.jpg", config.DATOS / "tarjetas_ig" / f"{hoy}__{c['slug']}.jpg")
             pendientes.append({"red": "instagram", "tarjeta": f"{config.DOMINIO}/img/t/{c['slug']}.jpg",
                                "mensaje": _texto_ig(c), "titulo": c["titulo"]})
         except Exception as e:
