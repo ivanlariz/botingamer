@@ -24,7 +24,9 @@ NAVEGADOR = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKi
 
 # Proxy residencial (secreto PROXY_URL, http://usuario:clave@host:puerto): solo para las tiendas que
 # bloquean las IP de GitHub. Las demás van directas para no gastar tráfico de pago.
-PROXY = os.environ.get("PROXY_URL", "")
+PROXY = os.environ.get("PROXY_URL", "").strip()
+if PROXY and "://" not in PROXY:  # el botón «Copiar» de DataImpulse da usuario:clave@host:puerto
+    PROXY = "http://" + PROXY
 CON_PROXY = {"TodoConsolas", "PcComponentes", "Coolmod", "Amazon", "Carrefour"}
 
 DIGITAL, LECTOR, PRO = "PS5 Digital", "PS5 con lector", "PS5 Pro"
