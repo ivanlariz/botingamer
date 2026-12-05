@@ -1,9 +1,9 @@
 {
- "cuando": "2026-12-05T16:56:28.388540+00:00",
+ "cuando": "2026-12-05T17:01:50.545731+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 730,
-   "anuncios": 62
+   "mediana": 725,
+   "anuncios": 60
   },
   "PS5 Pro": {
    "mediana": 1050,
@@ -384,6 +384,21 @@
    "subido": 1796489332805,
    "segunda_mano": true,
    "detectado": "2026-12-05T16:56:28.388540+00:00"
+  },
+  "8j3834kex8z9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8j3834kex8z9",
+   "titulo": "PlayStation 5 (PS5) con accesorios",
+   "precio": 565.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-con-accesorios-1331599182",
+   "ciudad": "San Fernando",
+   "valoraciones": 9,
+   "ventas": 12,
+   "nota": null,
+   "subido": 1796489502374,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T17:01:50.545731+00:00"
   }
  }
 }
