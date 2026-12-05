@@ -154,12 +154,14 @@ def generar(c: dict) -> bytes:
         ImageDraw.Draw(mascara).rounded_rectangle((0, 0, pw - 1, ph - 1), radius=30, fill=255)
         img.paste(foto, (px0, py0), mascara)
     elif foto:
-        caja_w, caja_h = px1 - px0 - 50, py1 - py0 - 50
+        # con «AHORRAS» arriba a la izquierda, la foto va debajo para que la etiqueta no la tape
+        arriba = 100 if c["precio_ref"] - c["precio"] >= 1 else 25
+        caja_w, caja_h = px1 - px0 - 50, py1 - py0 - arriba - 25
         foto.thumbnail((caja_w, caja_h), Image.LANCZOS)
         if foto.width < caja_w * 0.6 and foto.height < caja_h * 0.6:  # fotos pequeñas: ampliar algo
             k = min(caja_w * 0.8 / foto.width, caja_h * 0.8 / foto.height)
             foto = foto.resize((int(foto.width * k), int(foto.height * k)), Image.LANCZOS)
-        img.paste(foto, (px0 + (px1 - px0 - foto.width) // 2, py0 + (py1 - py0 - foto.height) // 2))
+        img.paste(foto, (px0 + (px1 - px0 - foto.width) // 2, py0 + arriba + (caja_h - foto.height) // 2))
     else:
         ft = _ajusta(d, c["titulo"][:60], "Anton-Regular.ttf", 80, px1 - px0 - 80)
         d.text(((px0 + px1) / 2, (py0 + py1) / 2), c["titulo"][:60], font=ft, fill=AZUL_OSC, anchor="mm")
