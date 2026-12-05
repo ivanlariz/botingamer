@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-05T16:05:40.036341+00:00",
+ "cuando": "2026-12-05T16:10:19.016442+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 730,
-   "anuncios": 67
-  },
   "PS5 Digital": {
-   "mediana": 725,
-   "anuncios": 35
+   "mediana": 750,
+   "anuncios": 34
   },
   "PS5 Pro": {
-   "mediana": 1074,
-   "anuncios": 10
+   "mediana": 1050,
+   "anuncios": 11
+  },
+  "PS5 con lector": {
+   "mediana": 730,
+   "anuncios": 65
   }
  },
  "anuncios": {
@@ -58,7 +58,8 @@
    "nota": null,
    "subido": 1796460119366,
    "segunda_mano": true,
-   "detectado": "2026-12-05T08:58:24.626955+00:00"
+   "detectado": "2026-12-05T08:58:24.626955+00:00",
+   "fuera": "2026-12-05T16:10:19.016442+00:00"
   },
   "e65q4839rk6o": {
    "tienda": "Wallapop",
@@ -118,7 +119,8 @@
    "nota": null,
    "subido": 1796466291670,
    "segunda_mano": true,
-   "detectado": "2026-12-05T10:31:37.706150+00:00"
+   "detectado": "2026-12-05T10:31:37.706150+00:00",
+   "fuera": "2026-12-05T16:10:19.016442+00:00"
   },
   "pzpkv2rm4lj3": {
    "tienda": "Wallapop",
@@ -133,7 +135,8 @@
    "nota": null,
    "subido": 1796468258308,
    "segunda_mano": true,
-   "detectado": "2026-12-05T11:04:14.125244+00:00"
+   "detectado": "2026-12-05T11:04:14.125244+00:00",
+   "fuera": "2026-12-05T16:10:19.016442+00:00"
   },
   "4z48deegovjy": {
    "tienda": "Wallapop",
@@ -148,7 +151,8 @@
    "nota": null,
    "subido": 1796469420711,
    "segunda_mano": true,
-   "detectado": "2026-12-05T11:31:50.207886+00:00"
+   "detectado": "2026-12-05T11:31:50.207886+00:00",
+   "fuera": "2026-12-05T16:10:19.016442+00:00"
   },
   "xzoge2gvrlj9": {
    "tienda": "Wallapop",
@@ -208,7 +212,8 @@
    "nota": null,
    "subido": 1796480199832,
    "segunda_mano": true,
-   "detectado": "2026-12-05T14:31:30.981191+00:00"
+   "detectado": "2026-12-05T14:31:30.981191+00:00",
+   "fuera": "2026-12-05T16:10:19.016442+00:00"
   },
   "3zlmo85xgnjx": {
    "tienda": "Wallapop",
@@ -223,7 +228,8 @@
    "nota": null,
    "subido": 1796484803502,
    "segunda_mano": true,
-   "detectado": "2026-12-05T15:38:13.726690+00:00"
+   "detectado": "2026-12-05T15:38:13.726690+00:00",
+   "fuera": "2026-12-05T16:10:19.016442+00:00"
   },
   "xzoge20y34j9": {
    "tienda": "Wallapop",
@@ -238,7 +244,8 @@
    "nota": null,
    "subido": 1796485993318,
    "segunda_mano": true,
-   "detectado": "2026-12-05T15:59:29.613700+00:00"
+   "detectado": "2026-12-05T15:59:29.613700+00:00",
+   "fuera": "2026-12-05T16:10:19.016442+00:00"
   },
   "vjrelqx049zk": {
    "tienda": "Wallapop",
