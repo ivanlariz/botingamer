@@ -42,6 +42,13 @@ REDES = [("Instagram", "https://www.instagram.com/botingamer/"),
          ("TikTok", "https://www.tiktok.com/@botingamer.es"),
          ("YouTube", "https://www.youtube.com/channel/UCz1lVz67t2X3bef5luyKoxA"),
          ("Facebook", "https://www.facebook.com/profile.php?id=61596941713357")]
+ICONOS = {  # trazos sencillos en currentColor
+    "Instagram": '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
+    "TikTok": '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M16.5 3c.4 2.3 1.8 3.8 4 4v3.2c-1.5 0-2.8-.4-4-1.2v6.3a5.8 5.8 0 1 1-5.8-5.8c.3 0 .6 0 .9.1v3.3a2.6 2.6 0 1 0 1.7 2.4V3h3.2z"/></svg>',
+    "YouTube": '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M22 8.2c-.2-1.6-1-2.6-2.6-2.8C17.2 5.1 12 5.1 12 5.1s-5.2 0-7.4.3C3 5.6 2.2 6.6 2 8.2 1.8 9.6 1.8 12 1.8 12s0 2.4.2 3.8c.2 1.6 1 2.6 2.6 2.8 2.2.3 7.4.3 7.4.3s5.2 0 7.4-.3c1.6-.2 2.4-1.2 2.6-2.8.2-1.4.2-3.8.2-3.8s0-2.4-.2-3.8zM10 15.2V8.8l5.4 3.2L10 15.2z"/></svg>',
+    "Facebook": '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M14 8.5V6.8c0-.8.5-1 1-1h2.3V2.1L14.1 2C10.8 2 10 4.5 10 6.1v2.4H7.6v3.8H10V22h4v-9.7h3l.4-3.8H14z"/></svg>',
+}
+REDES_ICONOS = "".join(f'<a class="red" href="{u}" rel="noopener" target="_blank" aria-label="Botín Gamer en {n}" title="{n}">{ICONOS[n]}</a>' for n, u in REDES)
 REDES_HTML = " · ".join(f'<a href="{u}" rel="noopener" target="_blank">{n}</a>' for n, u in REDES)
 
 PLATAFORMAS = [  # (slug, nombre corto, nombre largo)
@@ -213,7 +220,7 @@ def menu() -> str:
     return f"""<header class="cab"><div class="ancho cab-fila">
 <a class="logo" href="/" aria-label="Botín Gamer, inicio"><img class="logo-img" src="/img/logo.svg" alt="" width="38" height="38">Botín<b>Gamer</b></a>
 <form class="buscador" action="/" method="get" role="search"><input type="search" name="q" placeholder="Busca un juego, consola o accesorio…" aria-label="Buscar"></form>
-<nav class="cab-acciones"><a class="btn-alerta" href="/alertas/">🔔 Alertas</a><a class="btn-tg" href="https://t.me/{CANAL}">Telegram</a></nav>
+<nav class="cab-acciones"><span class="redes-cab">{REDES_ICONOS}</span><a class="btn-alerta" href="/alertas/">🔔 Alertas</a><a class="btn-tg" href="https://t.me/{CANAL}">Telegram</a></nav>
 </div><nav class="ancho plataformas" aria-label="Menú">{plats}<span class="sep"></span><a href="/precios/">Precios hoy</a><a href="/mejores-chollos-semana/">Top semana</a><a href="/juegos-gratis/">Gratis</a><a class="menu-oro" href="/blog/">Blog</a></nav></header>"""
 
 
@@ -224,7 +231,7 @@ def pie() -> str:
 <div><a class="logo" href="/"><img class="logo-img" src="/img/logo.svg" alt="" width="38" height="38">Botín<b>Gamer</b></a>
 <p>Cazamos ofertas de videojuegos, consolas y accesorios en tiendas españolas y las revisamos cada 15 minutos.</p>
 <p><a class="btn-tg" href="https://t.me/{CANAL}">Únete al canal de Telegram</a></p>
-<p class="redes">Síguenos: {REDES_HTML}</p></div>
+<p class="redes">Síguenos:</p><p class="redes-pie">{REDES_ICONOS}</p></div>
 <div><h3>Plataformas</h3><ul>{plats}</ul></div>
 <div><h3>Categorías</h3><ul>{cats}</ul></div>
 <div><h3>Botín Gamer</h3><ul><li><a href="/alertas/">Alertas de precio</a></li><li><a href="/precios/">Precio de consolas hoy</a></li><li><a href="/stock-ps5/">¿Hay stock de PS5?</a></li><li><a href="/juegos-gratis/">Juegos gratis hoy</a></li><li><a href="/mejores-chollos-semana/">Mejores chollos de la semana</a></li><li><a href="/blog/">Blog</a></li><li><a href="https://t.me/{CANAL}">Canal de Telegram</a></li>

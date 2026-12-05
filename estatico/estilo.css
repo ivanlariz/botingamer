@@ -26,7 +26,10 @@ code{background:var(--azul-claro);padding:1px 6px;border-radius:4px;font-size:.9
 .buscador input{width:100%;border:1px solid #2b4366;background:#172b47;color:#fff;border-radius:10px;padding:10px 14px;font-size:.95rem}
 .buscador input::placeholder{color:#9fb0c6}
 .buscador input:focus{outline:2px solid var(--oro);border-color:transparent}
-.cab-acciones{display:flex;gap:10px;margin-left:auto}
+.cab-acciones{display:flex;gap:10px;margin-left:auto;align-items:center}
+.redes-cab,.redes-pie{display:flex;gap:6px;align-items:center}
+.red{display:inline-flex;width:34px;height:34px;border-radius:50%;align-items:center;justify-content:center;color:var(--oro);border:1px solid rgba(201,162,39,.45);text-decoration:none}
+.red:hover{background:var(--oro);color:var(--azul-osc)}
 .btn-alerta,.btn-tg,.btn-wa{padding:9px 14px;border-radius:9px;text-decoration:none;font-weight:600;font-size:.9rem;white-space:nowrap}
 .btn-alerta{color:#fff;border:1px solid #33507a}
 .btn-alerta:hover{border-color:var(--oro)}
@@ -181,6 +184,7 @@ code{background:var(--azul-claro);padding:1px 6px;border-radius:4px;font-size:.9
   .cab .logo{font-size:1.05rem;gap:6px}
   .cab .logo-img{width:30px;height:30px}
   .cab-acciones{gap:6px}
+  .redes-cab{display:none}
   .heroe h1{font-size:1.9rem}
   .accesos{grid-template-columns:repeat(2,1fr);margin-top:-20px}
   .ficha{grid-template-columns:1fr;padding:18px}
