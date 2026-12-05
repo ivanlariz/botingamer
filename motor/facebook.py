@@ -11,6 +11,7 @@ post gasta 2 (webhook + publicar). Además, en Facebook más de eso cansa.
 """
 import html
 import os
+import time
 import re
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -98,7 +99,11 @@ def publicar_instagram() -> None:
     pendientes = detector.cargar(IG_PENDIENTES, [])
     if not pendientes or not _activo():
         return
-    for d in pendientes:
+    for i, d in enumerate(pendientes):
+        if i:
+            # Instagram tarda en procesar cada foto: si llegan varias a la vez falla con
+            # «Media ID is not available» y Make desactiva el escenario (5-dic-2026)
+            time.sleep(45)
         try:
             r = requests.post(os.environ["MAKE_WEBHOOK"], json=d, timeout=30)
             print(f"[instagram] {d['titulo'][:40]} → Make: {r.status_code}")
