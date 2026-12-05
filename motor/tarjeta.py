@@ -223,3 +223,102 @@ def generar(c: dict) -> bytes:
     salida = io.BytesIO()
     img.save(salida, "PNG", optimize=True)
     return salida.getvalue()
+
+
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
+         "septiembre", "octubre", "noviembre", "diciembre"]
+
+
+def _lineas(d: ImageDraw.ImageDraw, texto: str, fuente, ancho: int, maximo: int = 2) -> list[str]:
+    """Parte el texto en líneas que quepan en ancho (la última con «…» si no cabe todo)."""
+    palabras, lineas, actual = texto.split(), [], ""
+    for p in palabras:
+        prueba = f"{actual} {p}".strip()
+        if d.textlength(prueba, font=fuente) <= ancho:
+            actual = prueba
+            continue
+        lineas.append(actual)
+        actual = p
+        if len(lineas) == maximo:
+            break
+    if len(lineas) < maximo and actual:
+        lineas.append(actual)
+    usadas = " ".join(lineas).split()
+    if len(usadas) < len(palabras):
+        ultima = lineas[-1]
+        while ultima and d.textlength(ultima + "…", font=fuente) > ancho:
+            ultima = ultima[:-1]
+        lineas[-1] = ultima.rstrip(" -–,·") + "…"
+    return lineas
+
+
+def resumen(chollos: list[dict], dia) -> bytes:
+    """Foto resumen para Instagram (1080x1350, 4:5): los mejores chollos del día en filas."""
+    RW, RH = 1080, 1350
+    img = Image.new("RGB", (RW, RH), AZUL_OSC)
+    d = ImageDraw.Draw(img)
+    _pixeles(d, RW - 22, RH - 22, -1, -1)
+
+    # cabecera
+    try:
+        marca = Image.open(config.ESTATICO / "img" / "logo-512.png").convert("RGBA").resize((96, 96), Image.LANCZOS)
+        img.paste(marca, (40, 34), marca)
+    except OSError:
+        pass
+    n = len(chollos)
+    titulo = _f("Anton-Regular.ttf", 74)
+    d.text((156, 82), f"LOS {n} CHOLLOS", font=titulo, fill=BLANCO, anchor="lm")
+    x = 156 + d.textlength(f"LOS {n} CHOLLOS ", font=titulo)
+    d.text((x, 82), "DE HOY", font=titulo, fill=ORO, anchor="lm")
+    d.text((158, 146), f"{dia.day} de {MESES[dia.month - 1]} · Botín Gamer", font=_f("Barlow-SemiBold.ttf", 30),
+           fill=GRIS, anchor="lm")
+
+    # filas
+    sep, y = 16, 196
+    alto = min(240, (RH - y - 110 - sep * (n - 1)) // max(n, 1))   # las filas llenan el hueco
+    f_tit = _f("Barlow-Bold.ttf", 34)
+    f_tienda = _f("Barlow-SemiBold.ttf", 26)
+    for i, c in enumerate(chollos):
+        d.rounded_rectangle((32, y, RW - 32, y + alto), radius=22, fill=AZUL)
+        # número
+        d.text((70, y + alto // 2), str(i + 1), font=_f("Anton-Regular.ttf", 64), fill=ORO, anchor="mm")
+        # foto en panel blanco
+        px, lado = 108, alto - 32
+        d.rounded_rectangle((px, y + 16, px + lado, y + 16 + lado), radius=14, fill=BLANCO)
+        foto = _foto(c.get("imagen", ""))
+        if foto:
+            foto.thumbnail((lado - 16, lado - 16), Image.LANCZOS)
+            img.paste(foto, (px + (lado - foto.width) // 2, y + 16 + (lado - foto.height) // 2))
+        # texto
+        tx = px + lado + 24
+        ancho_txt = RW - 32 - 250 - tx
+        lineas = _lineas(d, c["titulo"], f_tit, ancho_txt)
+        ty = y + 30
+        for l in lineas:
+            d.text((tx, ty), l, font=f_tit, fill=BLANCO)
+            ty += 42
+        d.text((tx, y + alto - 30), c["tienda"], font=f_tienda, fill=GRIS, anchor="ls")
+        # precio a la derecha
+        dx = RW - 56
+        pd = f"-{c['descuento']}%"
+        fp = _f("Anton-Regular.ttf", 34)
+        wpd = d.textlength(pd, font=fp)
+        d.rounded_rectangle((dx - wpd - 28, y + 22, dx, y + 72), radius=25, fill=ORO)
+        d.text((dx - 14, y + 47), pd, font=fp, fill=AZUL_OSC, anchor="rm")
+        precio = _ajusta(d, _euros(c["precio"]), "Anton-Regular.ttf", 62, 230)
+        d.text((dx, y + alto - 28), _euros(c["precio"]), font=precio, fill=ORO, anchor="rs")
+        if c.get("precio_ref") and not c.get("tienda_ref"):
+            antes = _euros(c["precio_ref"])
+            fa = _f("Barlow-SemiBold.ttf", 28)
+            ay = y + alto - 98
+            d.text((dx, ay), antes, font=fa, fill=GRIS, anchor="rm")
+            wa = d.textlength(antes, font=fa)
+            d.line((dx - wa - 2, ay + 3, dx + 2, ay + 3), fill=ROJO, width=3)
+        y += alto + sep
+
+    # pie
+    d.text((RW // 2, RH - 52), "Todos los chollos al momento en Telegram: t.me/BotinGamer",
+           font=_f("Barlow-Bold.ttf", 30), fill=ORO_CLARO, anchor="mm")
+    out = io.BytesIO()
+    img.save(out, "JPEG", quality=88)
+    return out.getvalue()

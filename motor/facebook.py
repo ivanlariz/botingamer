@@ -37,7 +37,7 @@ def _texto(c: dict) -> str:
 
 
 IG_HORA = 20          # a partir de esta hora (Madrid) salen en Instagram los mejores del día
-IG_N = 3
+IG_N = 5             # chollos en la foto resumen del día (una sola publicación)
 IG_DIA = config.DATOS / "instagram_dia.json"        # {"dia": ..., "hecho": bool}
 IG_PENDIENTES = config.DATOS / "instagram_pendientes.json"
 NO_IG = re.compile(r"funko|figura|peluche|camiseta|taza|llavero", re.I)
@@ -54,9 +54,22 @@ def _texto_ig(c: dict) -> str:
             "\n\n#chollos #videojuegos #ofertas #gaming #botingamer #publi")
 
 
+def _texto_resumen(elegidos: list[dict]) -> str:
+    """Texto de la foto resumen: la lista de chollos (en Instagram los enlaces no se pueden pulsar)."""
+    from motor.tarjeta import _euros
+    lineas = [f"🔥 Los {len(elegidos)} chollos gaming de hoy", ""]
+    for i, c in enumerate(elegidos, 1):
+        lineas.append(f"{i}. {c['titulo']} · {_euros(c['precio'])} (-{c['descuento']}%) en {c['tienda']}")
+    lineas += ["", "Los precios pueden cambiar en cualquier momento.",
+               "🔗 Todos en la web (enlace en la bio) y al momento en Telegram: t.me/BotinGamer",
+               "", "#chollos #videojuegos #ofertas #gaming #botingamer #publi"]
+    return "\n".join(lineas)
+
+
 def preparar_instagram() -> None:
-    """Una vez al día, desde las IG_HORA: los IG_N mejores chollos publicados hoy, con su tarjeta en
-    JPG dentro de la web que se va a desplegar (Instagram pide una foto pública)."""
+    """Una vez al día, desde las IG_HORA: UNA foto resumen con los IG_N mejores chollos publicados hoy
+    (los chollos sueltos ya van a Telegram), en JPG dentro de la web que se va a desplegar
+    (Instagram pide una foto pública)."""
     if not _activo() or not config.DESPLEGAR:
         return
     ahora = datetime.now(ZoneInfo(config.ZONA))
@@ -71,28 +84,31 @@ def preparar_instagram() -> None:
     chollos = json.loads((config.DATOS / "chollos.json").read_text(encoding="utf-8"))
     de_hoy = [c for c in chollos if (c.get("publicado") or c.get("visto") or "")[:10] == hoy
               and not NO_IG.search(c["titulo"])]
+    # los mejores, primero uno por tienda (variedad) y, si faltan, se completa con el resto
+    orden = sorted(de_hoy, key=lambda c: -c.get("puntos", 0))
     elegidos, tiendas = [], set()
-    for c in sorted(de_hoy, key=lambda c: -c.get("puntos", 0)):
-        if c["tienda"] in tiendas and len(de_hoy) > IG_N:
-            continue  # variedad de tiendas
-        elegidos.append(c)
-        tiendas.add(c["tienda"])
-        if len(elegidos) == IG_N:
-            break
-    carpeta = config.SITIO / "img" / "t"
-    carpeta.mkdir(parents=True, exist_ok=True)
+    for c in orden:
+        if c["tienda"] not in tiendas:
+            elegidos.append(c)
+            tiendas.add(c["tienda"])
+    elegidos = elegidos[:IG_N]
+    elegidos += [c for c in orden if c not in elegidos][:IG_N - len(elegidos)]
+    elegidos.sort(key=lambda c: -c.get("puntos", 0))
     pendientes = []
-    for c in elegidos:
+    if len(elegidos) >= 3:   # con menos no merece una publicación
         try:
-            png = tarjeta.generar(c)
-            Image.open(io.BytesIO(png)).convert("RGB").save(carpeta / f"{c['slug']}.jpg", quality=88)
+            nombre = f"resumen-{hoy}.jpg"
+            jpg = tarjeta.resumen(elegidos, ahora.date())
+            carpeta = config.SITIO / "img" / "t"
+            carpeta.mkdir(parents=True, exist_ok=True)
+            (carpeta / nombre).write_bytes(jpg)
             # copia en datos/ (con la fecha delante) para que la web la siga sirviendo unos días
             (config.DATOS / "tarjetas_ig").mkdir(exist_ok=True)
-            shutil.copy2(carpeta / f"{c['slug']}.jpg", config.DATOS / "tarjetas_ig" / f"{hoy}__{c['slug']}.jpg")
-            pendientes.append({"red": "instagram", "tarjeta": f"{config.DOMINIO}/img/t/{c['slug']}.jpg",
-                               "mensaje": _texto_ig(c), "titulo": c["titulo"]})
+            (config.DATOS / "tarjetas_ig" / f"{hoy}__{nombre}").write_bytes(jpg)
+            pendientes.append({"red": "instagram", "tarjeta": f"{config.DOMINIO}/img/t/{nombre}",
+                               "mensaje": _texto_resumen(elegidos), "titulo": f"Los {len(elegidos)} chollos de hoy"})
         except Exception as e:
-            print(f"[instagram] tarjeta de {c.get('slug')}: {type(e).__name__}: {e}")
+            print(f"[instagram] resumen: {type(e).__name__}: {e}")
     detector.guardar(IG_PENDIENTES, pendientes)
     detector.guardar(IG_DIA, {"dia": hoy})
     print(f"[instagram] {len(pendientes)} mejores del día preparados")
