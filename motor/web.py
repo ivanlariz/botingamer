@@ -205,7 +205,7 @@ def menu() -> str:
 <a class="logo" href="/" aria-label="Botín Gamer, inicio"><img class="logo-img" src="/img/logo.svg" alt="" width="38" height="38">Botín<b>Gamer</b></a>
 <form class="buscador" action="/" method="get" role="search"><input type="search" name="q" placeholder="Busca un juego, consola o accesorio…" aria-label="Buscar"></form>
 <nav class="cab-acciones"><a class="btn-alerta" href="/alertas/">🔔 Alertas</a><a class="btn-tg" href="https://t.me/{CANAL}">Telegram</a></nav>
-</div><nav class="ancho plataformas" aria-label="Plataformas"><a href="/">Todo</a>{plats}<span class="sep"></span><a href="/categoria/consolas/">Consolas</a><a href="/categoria/accesorios/">Accesorios</a><a href="/mejores-chollos-semana/">🏆 Top semana</a><a href="/juegos-gratis/">🎁 Gratis</a><a href="/stock-ps5/">📦 Stock PS5</a><a href="/precios/">💶 Precios hoy</a></nav></header>"""
+</div><nav class="ancho plataformas" aria-label="Plataformas"><a href="/">Todo</a>{plats}<span class="sep"></span><a href="/categoria/consolas/">Consolas</a><a href="/categoria/accesorios/">Accesorios</a><a href="/mejores-chollos-semana/">🏆 Top semana</a><a href="/juegos-gratis/">🎁 Gratis</a><a href="/stock-ps5/">📦 Stock PS5</a><a href="/precios/">💶 Precios hoy</a><a href="/blog/">📰 Blog</a></nav></header>"""
 
 
 def pie() -> str:
@@ -217,7 +217,7 @@ def pie() -> str:
 <p><a class="btn-tg" href="https://t.me/{CANAL}">Únete al canal de Telegram</a></p></div>
 <div><h3>Plataformas</h3><ul>{plats}</ul></div>
 <div><h3>Categorías</h3><ul>{cats}</ul></div>
-<div><h3>Botín Gamer</h3><ul><li><a href="/alertas/">Alertas de precio</a></li><li><a href="/precios/">Precio de consolas hoy</a></li><li><a href="/stock-ps5/">¿Hay stock de PS5?</a></li><li><a href="/juegos-gratis/">Juegos gratis hoy</a></li><li><a href="/mejores-chollos-semana/">Mejores chollos de la semana</a></li><li><a href="https://t.me/{CANAL}">Canal de Telegram</a></li>
+<div><h3>Botín Gamer</h3><ul><li><a href="/alertas/">Alertas de precio</a></li><li><a href="/precios/">Precio de consolas hoy</a></li><li><a href="/stock-ps5/">¿Hay stock de PS5?</a></li><li><a href="/juegos-gratis/">Juegos gratis hoy</a></li><li><a href="/mejores-chollos-semana/">Mejores chollos de la semana</a></li><li><a href="/blog/">Blog</a></li><li><a href="https://t.me/{CANAL}">Canal de Telegram</a></li>
 <li><a href="https://t.me/BotinGamerRetro">Canal retro</a></li><li><a href="/afiliacion/">Cómo nos financiamos</a></li></ul></div>
 </div><div class="ancho pie-legal">Los enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. Los precios pueden cambiar en cualquier momento; manda el de la tienda.<br><a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · <a href="/cookies/">Cookies</a></div></footer>"""
 
@@ -1220,11 +1220,17 @@ def generar():
         escribir("/stock-ps5/", pagina_stock())
     except Exception as e:
         print(f"[web] /stock-ps5/ falló: {type(e).__name__}: {e}")
+    try:
+        from motor import blog
+        rutas_blog = blog.generar(escribir)
+    except Exception as e:  # sin blog la web se publica igual
+        print(f"[web] blog falló: {type(e).__name__}: {e}")
+        rutas_blog = []
     escribir("/afiliacion/", pagina_afiliacion())
     escribir("/aviso-legal/", pagina_aviso_legal())
     escribir("/privacidad/", pagina_privacidad())
     escribir("/cookies/", pagina_cookies())
-    urls = ["/", "/alertas/", "/juegos-gratis/", "/stock-ps5/", "/mejores-chollos-semana/", "/afiliacion/", "/aviso-legal/", "/privacidad/", "/cookies/"]
+    urls = ["/", "/alertas/", "/juegos-gratis/", "/stock-ps5/", "/mejores-chollos-semana/", "/afiliacion/", "/aviso-legal/", "/privacidad/", "/cookies/"] + rutas_blog
 
     modelos = cargar(CONSOLAS, {})
     if modelos:

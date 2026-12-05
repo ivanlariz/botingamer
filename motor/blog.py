@@ -1,0 +1,191 @@
+"""Blog de Botín Gamer: artículos con datos propios (stock, precios, chollos de la semana).
+
+Cada artículo es un fichero blog/<slug>.html con una cabecera y el cuerpo en HTML:
+
+    titulo: ¿Hay stock de PS5? ...
+    fecha: 2026-12-05
+    descripcion: Resumen para Google y redes (unos 150 caracteres).
+    imagen: https://... (opcional; si no, el logo)
+    keyword: la búsqueda a la que va el artículo (una sola: así lo seguimos en el rank tracker)
+    actualizado: 2026-12-20 (opcional: si se revisa el texto)
+    pregunta: ¿Pregunta frecuente? || Respuesta (tantas líneas como preguntas: FAQ con schema)
+    ---
+    <p>Primer párrafo...</p>
+
+Un fichero con fecha futura no se publica hasta ese día. Salen en /blog/, /blog/<slug>/,
+/blog/feed.xml y el sitemap.
+
+En el cuerpo se pueden poner bloques que se rellenan en cada pasada con los datos del día:
+    {{precios:ps5}}   tabla de las ofertas más baratas de esa consola (slugs de datos/consolas.json)
+    {{stock_ps5}}     estado del stock de PS5 por tienda ahora mismo
+"""
+import html
+import re
+from dataclasses import dataclass
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
+
+from motor import config
+
+CARPETA = config.RAIZ / "blog"
+E = html.escape
+
+
+@dataclass
+class Articulo:
+    slug: str
+    titulo: str
+    fecha: date
+    descripcion: str
+    imagen: str
+    cuerpo: str
+    keyword: str = ""
+    actualizado: date | None = None
+    preguntas: tuple = ()
+
+    @property
+    def ruta(self) -> str:
+        return f"/blog/{self.slug}/"
+
+
+def leer() -> list[Articulo]:
+    """Los artículos ya publicables, del más nuevo al más viejo."""
+    hoy = datetime.now(ZoneInfo(config.ZONA)).date()
+    articulos = []
+    for f in sorted(CARPETA.glob("*.html")):
+        texto = f.read_text(encoding="utf-8")
+        cabecera, _, cuerpo = texto.partition("\n---\n")
+        meta, preguntas = {}, []
+        for linea in cabecera.splitlines():
+            k, _, v = linea.partition(":")
+            if k.strip() == "pregunta":
+                q, _, r = v.partition("||")
+                preguntas.append((q.strip(), r.strip()))
+            else:
+                meta[k.strip()] = v.strip()
+        try:
+            a = Articulo(f.stem, meta["titulo"], date.fromisoformat(meta["fecha"]), meta.get("descripcion", ""),
+                         meta.get("imagen", ""), cuerpo.strip(), meta.get("keyword", ""),
+                         date.fromisoformat(meta["actualizado"]) if meta.get("actualizado") else None, tuple(preguntas))
+        except (KeyError, ValueError) as e:
+            print(f"[blog] {f.name}: cabecera incompleta ({e})")
+            continue
+        if a.fecha <= hoy:
+            articulos.append(a)
+    return sorted(articulos, key=lambda a: (a.fecha, a.slug), reverse=True)
+
+
+def fecha_larga(d: date) -> str:
+    from motor.web import MESES_LARGOS
+    return f"{d.day} de {MESES_LARGOS[d.month - 1]} de {d.year}"
+
+
+def _bloque_precios(slug: str) -> str:
+    from motor.web import cargar, CONSOLAS, euros
+    m = cargar(CONSOLAS, {}).get(slug)
+    if not m:
+        return ""
+    if not m["ofertas"]:
+        return (f'<p class="precio-hoy">Hoy no hay {E(m["nombre"])} en stock en las tiendas que seguimos. '
+                f'<a href="/precio/{slug}/">Mira su precio al momento</a>.</p>')
+    filas = "".join(
+        f'<tr{" class=mejor" if i == 0 else ""}><td>{E(o["tienda"])}</td><td>{E(o["titulo"])}</td><td class="num">{euros(o["precio"])}</td>'
+        f'<td><a class="t-ir" href="/ir/{o["clave"]}" rel="sponsored nofollow noopener" target="_blank">Ver</a></td></tr>'
+        for i, o in enumerate(m["ofertas"][:5]))
+    return (f'<table class="comparador"><thead><tr><th>Tienda</th><th>{E(m["nombre"])}</th><th>Precio hoy</th><th></th></tr></thead>'
+            f'<tbody>{filas}</tbody></table><p class="nota">Precios de hoy, revisados cada 15 minutos. '
+            f'<a href="/precio/{slug}/">Todas las tiendas con {E(m["nombre"])}</a>.</p>')
+
+
+def _bloque_stock() -> str:
+    from motor import stock
+    from motor.web import euros
+    filas = []
+    for modelo, lista in stock.resumen_web()["filas"].items():
+        for e in lista:
+            ok = e["disponible"] and stock.a_precio_de_tienda(e)
+            filas.append(f'<tr><td>{E(modelo)}</td><td>{E(e["tienda"])}</td>'
+                         f'<td>{"<span class=st-si>En stock</span>" if ok else "<span class=st-no>Agotada</span>"}</td>'
+                         f'<td class="num">{euros(e["precio"])}</td></tr>')
+    if not filas:
+        return ""
+    return ('<table class="comparador"><thead><tr><th>Modelo</th><th>Tienda</th><th>Stock</th><th>Precio</th></tr></thead>'
+            f'<tbody>{"".join(filas)}</tbody></table><p class="nota">Estado de hoy, revisado cada 15 minutos. '
+            'Al momento en <a href="/stock-ps5/">¿Hay stock de PS5?</a></p>')
+
+
+def _rellenar(cuerpo: str) -> str:
+    def bloque(m):
+        try:
+            return _bloque_stock() if m.group(1) == "stock_ps5" else _bloque_precios(m.group(2))
+        except Exception as e:
+            print(f"[blog] bloque {m.group(0)} falló: {type(e).__name__}: {e}")
+            return ""
+    return re.sub(r"\{\{(stock_ps5|precios:([\w-]+))\}\}", bloque, cuerpo)
+
+
+def _tarjeta(a: Articulo) -> str:
+    return (f'<article class="bl-item"><p class="bl-fecha">{fecha_larga(a.fecha)}</p>'
+            f'<h2><a href="{a.ruta}">{E(a.titulo)}</a></h2><p>{E(a.descripcion)}</p>'
+            f'<a class="bl-leer" href="{a.ruta}">Leer el artículo →</a></article>')
+
+
+def pagina_indice(articulos: list[Articulo]) -> str:
+    from motor.web import pagina, migas_ld
+    lista = "".join(_tarjeta(a) for a in articulos) or '<p class="nota">Pronto, el primer artículo.</p>'
+    cuerpo = f"""<div class="ancho estrecho"><nav class="migas"><a href="/">Inicio</a> › Blog</nav>
+<h1>Blog de Botín Gamer</h1>
+<p class="sub">Stock, precios y chollos de consolas y videojuegos en España, con los datos que recogemos cada 15 minutos en las tiendas. <a href="/blog/feed.xml">RSS</a></p>
+{lista}
+<section class="banda"><div><h2>Los chollos, al momento</h2><p>En el canal de Telegram publicamos cada rebaja en cuanto la vemos.</p></div><a class="btn-oro" href="https://t.me/{config.CANAL}">Unirme al canal</a></section></div>
+{migas_ld([("Inicio", "/"), ("Blog", "/blog/")])}"""
+    return pagina(f"Blog: stock, precios y chollos gaming | {config.MARCA}", cuerpo,
+                  "Artículos sobre stock de PS5, precio de consolas y chollos de videojuegos en España, con datos propios.",
+                  "/blog/", extra_head=f'<link rel="alternate" type="application/rss+xml" title="Blog de {config.MARCA}" href="/blog/feed.xml">')
+
+
+def pagina_articulo(a: Articulo, otros: list[Articulo]) -> str:
+    from motor.web import pagina, migas_ld, ld_json, faq_html
+    url = config.DOMINIO + a.ruta
+    modificado = a.actualizado or a.fecha
+    ld = ld_json({"@context": "https://schema.org", "@type": "NewsArticle", "headline": a.titulo,
+                  "description": a.descripcion, "datePublished": a.fecha.isoformat(), "dateModified": modificado.isoformat(),
+                  "mainEntityOfPage": url, "image": [a.imagen or config.DOMINIO + "/img/logo-512.png"],
+                  "author": {"@type": "Organization", "name": config.MARCA, "url": config.DOMINIO},
+                  "publisher": {"@type": "Organization", "name": config.MARCA,
+                                "logo": {"@type": "ImageObject", "url": config.DOMINIO + "/img/logo-512.png"}}})
+    mas = "".join(f'<li><a href="{o.ruta}">{E(o.titulo)}</a></li>' for o in otros[:4])
+    mas = f'<section class="bl-mas"><h2>Más del blog</h2><ul>{mas}</ul></section>' if mas else ""
+    cuerpo = f"""<div class="ancho estrecho"><nav class="migas"><a href="/">Inicio</a> › <a href="/blog/">Blog</a> › {E(a.titulo)}</nav>
+<article class="bl-articulo"><h1>{E(a.titulo)}</h1>
+<p class="bl-fecha">{fecha_larga(a.fecha)}{" · actualizado el " + fecha_larga(a.actualizado) if a.actualizado else ""} · {config.MARCA}</p>
+<div class="texto bl-texto">{_rellenar(a.cuerpo)}</div>
+{faq_html(list(a.preguntas)) if a.preguntas else ""}</article>
+<section class="banda"><div><h2>🔔 Que no se te escape</h2><p>Únete al canal de Telegram: chollos y avisos de stock al momento.</p></div><a class="btn-oro" href="https://t.me/{config.CANAL}">Unirme al canal</a></section>
+{mas}
+<p class="nota">Algunos enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. Precios y stock del día del artículo: pueden cambiar en cualquier momento.</p></div>
+{migas_ld([("Inicio", "/"), ("Blog", "/blog/"), (a.titulo, a.ruta)])}{ld}"""
+    return pagina(f"{a.titulo} | {config.MARCA}", cuerpo, a.descripcion, a.ruta, imagen=a.imagen,
+                  extra_head=f'<meta property="og:type" content="article"><link rel="alternate" type="application/rss+xml" title="Blog de {config.MARCA}" href="/blog/feed.xml">')
+
+
+def feed(articulos: list[Articulo]) -> str:
+    from email.utils import format_datetime
+    items = "".join(
+        f"<item><title>{E(a.titulo)}</title><link>{config.DOMINIO}{a.ruta}</link><guid>{config.DOMINIO}{a.ruta}</guid>"
+        f"<pubDate>{format_datetime(datetime(a.fecha.year, a.fecha.month, a.fecha.day, 9, tzinfo=ZoneInfo(config.ZONA)))}</pubDate>"
+        f"<description>{E(a.descripcion)}</description></item>" for a in articulos[:30])
+    return (f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Blog de {config.MARCA}</title>'
+            f"<link>{config.DOMINIO}/blog/</link><description>Stock, precios y chollos gaming en España</description>"
+            f"<language>es-es</language>{items}</channel></rss>")
+
+
+def generar(escribir) -> list[str]:
+    """Escribe el blog en el sitio y devuelve sus rutas para el sitemap."""
+    articulos = leer()
+    escribir("/blog/", pagina_indice(articulos))
+    for a in articulos:
+        escribir(a.ruta, pagina_articulo(a, [o for o in articulos if o is not a]))
+    (config.SITIO / "blog" / "feed.xml").write_text(feed(articulos), encoding="utf-8")
+    print(f"[blog] {len(articulos)} artículos")
+    return ["/blog/"] + [a.ruta for a in articulos]

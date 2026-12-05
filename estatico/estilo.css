@@ -233,3 +233,20 @@ code{background:var(--azul-claro);padding:1px 6px;border-radius:4px;font-size:.9
 .st-no{color:var(--gris)}
 .st-estado.st-no{background:var(--azul-claro);color:var(--gris)}
 .st-ver{white-space:nowrap;font-weight:600;font-size:.9rem}
+
+/* Blog */
+.bl-item{background:var(--blanco);border:1px solid var(--borde);border-radius:16px;padding:18px 24px;margin:16px 0;box-shadow:var(--sombra)}
+.bl-item h2{margin:4px 0 8px;font-size:1.35rem}
+.bl-item h2 a{text-decoration:none;color:var(--azul-osc)}
+.bl-item h2 a:hover{color:var(--azul)}
+.bl-item p{margin:0 0 10px}
+.bl-fecha{color:var(--gris);font-size:.85rem;margin:0}
+.bl-leer{font-weight:600}
+.bl-articulo h1{font-size:2.1rem;margin:10px 0 6px}
+.bl-articulo .bl-fecha{margin-bottom:18px}
+.bl-texto{font-size:1.05rem;line-height:1.7}
+.bl-texto h2{margin-top:32px}
+.bl-texto .comparador{font-size:.95rem}
+.bl-texto .btn-oro{margin:4px 8px 4px 0;display:inline-block}
+.bl-mas ul{padding-left:20px}
+.bl-mas li{margin:6px 0}
