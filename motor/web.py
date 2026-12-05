@@ -749,7 +749,7 @@ def pagina_alertas() -> str:
          "Crea una alerta con esa plataforma, por ejemplo «/alerta switch 2», y si no quieres el resto silencia el canal o sal de él. "
          "Así solo te llegan los avisos privados de Switch 2, incluidas ofertas que no salen en el canal."),
         ("¿Dónde escribo /alerta?",
-         f"En el chat privado con el bot, «Botín Gamer Bot 🔔 Alertas» (@{BOT}). No en el canal ni en su chat de comentarios: ahí no funciona y lo vería todo el mundo."),
+         f"En el chat privado con el bot, «Botín Gamer Bot 🔔 Alertas» (@{BOT}). En el canal no funciona."),
         ("¿Hay alertas por WhatsApp o por email?",
          "No. Las alertas y el canal son solo por Telegram, que es gratis y permite avisos automáticos al momento."),
         ("¿Cuánto cuesta?", "Nada. Las alertas son gratis, sin registro y sin email."),
@@ -771,7 +771,7 @@ def pagina_alertas() -> str:
 <div><b>2</b><h3>Escríbele qué buscas</h3><p>En ese chat privado escribe <code>/alerta</code> y lo que quieras, por ejemplo <code>/alerta switch 2</code>. El bot te confirma la alerta.</p></div>
 <div><b>3</b><h3>Recibe el aviso</h3><p>Cuando aparezca un chollo que encaje, el bot te escribe por privado con el precio y el enlace.</p></div></div>
 <p class="centro"><a class="btn-oro" href="https://t.me/{BOT}?start=alertas">Abrir el bot y crear mi alerta</a></p>
-<p class="nota">⚠️ Escribe <code>/alerta</code> en el chat privado con el bot, no en el canal ni en su chat de comentarios: ahí no funciona y lo vería todo el mundo.</p>
+<p class="nota">⚠️ Escribe <code>/alerta</code> en el chat privado con el bot, no en el canal: ahí no funciona.</p>
 
 <section class="texto"><h2>Ejemplos de alertas</h2><ul>{plats}
 <li><code>/alerta switch 2 mario</code> — solo juegos de Mario para Switch 2</li>
