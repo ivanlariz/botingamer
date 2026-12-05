@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-05T20:32:02.371098+00:00",
+ "cuando": "2026-12-05T20:37:32.323638+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 71
-  },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 41
+   "anuncios": 42
+  },
+  "PS5 con lector": {
+   "mediana": 750,
+   "anuncios": 70
   },
   "PS5 Pro": {
-   "mediana": 1150,
-   "anuncios": 4
+   "mediana": 1100,
+   "anuncios": 3
   }
  },
  "anuncios": {
@@ -539,6 +539,21 @@
    "subido": 1796500724344,
    "segunda_mano": true,
    "detectado": "2026-12-05T20:16:51.519954+00:00"
+  },
+  "nzxe34xkxe62": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nzxe34xkxe62",
+   "titulo": "PS5 (PlayStation 5)  + mando - Firmware 13.20",
+   "precio": 670.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-1tb-con-mando-1331664030",
+   "ciudad": "Burgos",
+   "valoraciones": 33,
+   "ventas": 21,
+   "nota": null,
+   "subido": 1796502516593,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T20:37:32.323638+00:00"
   }
  }
 }
