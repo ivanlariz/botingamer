@@ -46,6 +46,7 @@ jobs:
       ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
       ALIEXPRESS_TRACKING_ID: ${{ vars.ALIEXPRESS_TRACKING_ID }}
       MAKE_WEBHOOK: ${{ secrets.MAKE_WEBHOOK }}
+      PROXY_URL: ${{ secrets.PROXY_URL }}   # proxy residencial: tiendas que bloquean a GitHub (stock PS5)
       WHATSAPP_TELEFONO: ${{ secrets.WHATSAPP_TELEFONO }}
       WHATSAPP_APIKEY: ${{ secrets.WHATSAPP_APIKEY }}
       MODO: ${{ vars.MODO || 'pruebas' }}

@@ -7,6 +7,7 @@ Si aun así la tienda bloquea, esa tienda no cuenta en la pasada.
 """
 import html as H
 import json
+import os
 import re
 
 import requests
@@ -20,6 +21,11 @@ NAVEGADOR = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKi
                            "Chrome/131.0 Safari/537.36",
              "Accept-Language": "es-ES,es;q=0.9",
              "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"}
+
+# Proxy residencial (secreto PROXY_URL, http://usuario:clave@host:puerto): solo para las tiendas que
+# bloquean las IP de GitHub. Las demás van directas para no gastar tráfico de pago.
+PROXY = os.environ.get("PROXY_URL", "")
+CON_PROXY = {"TodoConsolas", "PcComponentes", "Coolmod", "Amazon", "Carrefour"}
 
 DIGITAL, LECTOR, PRO = "PS5 Digital", "PS5 con lector", "PS5 Pro"
 MODELOS = [DIGITAL, LECTOR, PRO]
@@ -147,11 +153,12 @@ def leer() -> list[dict]:
     leidas.clear()
     sesion = cffi.Session(impersonate="chrome") if cffi else None
     for tienda, modelo, url in FICHAS:
+        proxies = {"http": PROXY, "https": PROXY} if PROXY and tienda in CON_PROXY else None
         try:
             if sesion:
-                r = sesion.get(url, headers={"Accept-Language": "es-ES,es;q=0.9"}, timeout=25)
+                r = sesion.get(url, headers={"Accept-Language": "es-ES,es;q=0.9"}, timeout=40, proxies=proxies)
             else:
-                r = requests.get(url, headers=NAVEGADOR, timeout=25)
+                r = requests.get(url, headers=NAVEGADOR, timeout=40, proxies=proxies)
             r.encoding = "utf-8"
         except Exception as e:  # requests o curl_cffi: sin respuesta
             resumen.setdefault(tienda, f"sin respuesta ({type(e).__name__})")
