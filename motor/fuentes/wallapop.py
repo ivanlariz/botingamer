@@ -4,8 +4,9 @@ Cada pasada busca las PS5 recién subidas (API pública de búsqueda de Wallapop
 usa el bot de alertas) y se queda con las que cumplen todo esto:
 - es la consola (no un mando, un juego, una caja vacía o una avería), del modelo Slim Digital,
   Slim con lector o Pro;
-- cuesta como mucho el «buen precio» de cada modelo (hoja de vigilancia del bot de alertas,
-  Wallacademy dic-2026) y por debajo del precio oficial;
+- cuesta como mucho el «buen precio» de cada modelo: hasta un 10 % por encima del precio
+  oficial de Sony (con la PS5 agotada en tiendas, al público le interesa aunque no sea precio
+  de reventa);
 - admite envío (así vale para cualquiera en España) y no está reservada;
 - el vendedor tiene al menos VALORACIONES_MIN valoraciones, más de 30 días de cuenta y
   ninguna señal de estafa.
@@ -30,9 +31,10 @@ LAT, LON = 40.4168, -3.7038   # Wallapop exige coordenadas; solo entran anuncios
 CONSOLAS = 10088              # categoría «Consolas» de Wallapop
 VALORACIONES_MIN = 5
 
-# buen precio de segunda mano (hoja de vigilancia del bot de alertas, dic-2026), sin pasar del oficial
-BUEN_PRECIO = {DIGITAL: min(547, PVP[DIGITAL] * 0.95), LECTOR: min(566, PVP[LECTOR] * 0.95),
-               PRO: min(900, PVP[PRO] * 0.95)}
+# buen precio para el público (no para revender): hasta el oficial + 10 % (decisión del usuario, 5-dic-2026).
+# El de reventa de la hoja de vigilancia era 547 / 566 / 900 €.
+MARGEN_SOBRE_PVP = 1.10
+BUEN_PRECIO = {m: round(PVP[m] * MARGEN_SOBRE_PVP, 2) for m in (DIGITAL, LECTOR, PRO)}
 MINIMO = 250                  # por debajo, casi siempre es estafa, avería o solo una pieza
 
 DESCARTE = re.compile(
