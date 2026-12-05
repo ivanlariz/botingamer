@@ -212,8 +212,15 @@ def guion_parte_ps5() -> tuple[list[tuple[Image.Image, str]], str]:
 
 
 # ── montaje ──────────────────────────────────────────────────────────────────────────────
+# cómo se dicen las marcas en voz (en pantalla salen bien escritas)
+PRONUNCIA = [("Xtralife", "Extraláif"), ("Instant Gaming", "Instant Guéiming"), ("Epic Games", "Épic Guéims"),
+             ("Steam", "Estím"), ("MediaMarkt", "Médiamarkt"), ("Wallapop", "Guálapop"), ("GOG", "Gog")]
+
+
 async def _voz(texto: str, destino: Path):
     import edge_tts
+    for marca, dicho in PRONUNCIA:
+        texto = texto.replace(marca, dicho)
     await edge_tts.Communicate(texto, VOZ, rate="+15%").save(str(destino))
 
 
