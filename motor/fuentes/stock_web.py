@@ -27,6 +27,12 @@ NAVEGADOR = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKi
 PROXY = os.environ.get("PROXY_URL", "").strip()
 if PROXY and "://" not in PROXY:  # el botón «Copiar» de DataImpulse da usuario:clave@host:puerto
     PROXY = "http://" + PROXY
+# DataImpulse elige el país con «__cr.es» pegado al usuario: sin eso la IP puede salir de cualquier
+# país y tiendas como PcComponentes o Carrefour dan 403 a lo que no viene de España
+_m = re.match(r"(\w+://)([^:@/]+)(:[^@]*@.*)", PROXY)
+if _m and "__cr." not in _m.group(2):
+    PROXY = _m.group(1) + _m.group(2) + "__cr.es" + _m.group(3)
+HUELLAS = ["chrome", "safari", "edge"]   # si una tienda da 403, se reintenta imitando otro navegador
 CON_PROXY = {"TodoConsolas", "PcComponentes", "Coolmod", "Amazon", "Carrefour"}
 
 DIGITAL, LECTOR, PRO = "PS5 Digital", "PS5 con lector", "PS5 Pro"
@@ -154,11 +160,24 @@ def leer() -> list[dict]:
     resumen.clear()
     leidas.clear()
     sesion = cffi.Session(impersonate="chrome") if cffi else None
+    if PROXY and sesion:  # de qué país sale el proxy (solo el país, para el log)
+        try:
+            pais = sesion.get("https://ipinfo.io/country", proxies={"https": PROXY}, timeout=20).text.strip()
+            print(f"[stock_web] proxy sale por: {pais}")
+        except Exception as e:
+            print(f"[stock_web] proxy no responde: {type(e).__name__}")
     for tienda, modelo, url in FICHAS:
         proxies = {"http": PROXY, "https": PROXY} if PROXY and tienda in CON_PROXY else None
         try:
             if sesion:
-                r = sesion.get(url, headers={"Accept-Language": "es-ES,es;q=0.9"}, timeout=40, proxies=proxies)
+                for huella in HUELLAS:
+                    r = sesion.get(url, headers={"Accept-Language": "es-ES,es;q=0.9"}, timeout=40,
+                                   proxies=proxies, impersonate=huella)
+                    if r.status_code != 403 or not proxies:
+                        break
+                    trozo = re.sub(r"<[^>]+>|\s+", " ", r.text[:400])[:160]
+                    print(f"[stock_web] {tienda} {modelo}: 403 como {huella} (server={r.headers.get('server')}, "
+                          f"cf-mitigated={r.headers.get('cf-mitigated')}) {trozo}")
             else:
                 r = requests.get(url, headers=NAVEGADOR, timeout=40, proxies=proxies)
             r.encoding = "utf-8"
