@@ -78,6 +78,8 @@ def a_precio_de_tienda(e: dict) -> bool:
     """Stock que cuenta: las fichas que vigilamos son de la propia tienda y avisan siempre, aunque
     sea un pack con juego (el usuario quiere aviso sí o sí). En los feeds, hasta el oficial + 40 %
     para que entren los packs y no los revendedores del marketplace."""
+    if e.get("marketplace"):  # vendedor del Marketplace de la tienda: vale, pero no a precio de reventa
+        return e["precio"] <= PVP[e["modelo"]] * 1.40
     return not e.get("feed") or e["precio"] <= PVP[e["modelo"]] * 1.40
 
 
@@ -111,6 +113,7 @@ def revisar(productos, fichas: list[dict], fichas_leidas=()) -> list[dict]:
         elif fuera is None:
             fuera = ahora
         estado[k] = {"tienda": e["tienda"], "modelo": e["modelo"], "titulo": e["titulo"], "precio": e["precio"],
+                     "marketplace": e.get("marketplace", ""),
                      "url": e["url"], "imagen": e.get("imagen", ""), "disponible": e["disponible"],
                      "feed": bool(e.get("feed")), "visto": ahora.isoformat(),
                      "fuera": fuera.isoformat() if fuera else None, "aviso": ultimo.isoformat() if ultimo else None}

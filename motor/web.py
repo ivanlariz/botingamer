@@ -1216,7 +1216,8 @@ def pagina_stock() -> str:
                       '<span class="st-no">Revendedor</span>' if e["disponible"] else '<span class="st-no">Agotada</span>')
             boton = (f'<a class="t-ir" href="{E(e["url"])}" rel="sponsored nofollow noopener" target="_blank">Comprar</a>' if ok
                      else f'<a class="st-ver" href="{E(e["url"])}" rel="sponsored nofollow noopener" target="_blank">Ver ficha</a>')
-            lineas.append(f'<tr{" class=mejor" if ok else ""}><td>{E(e["tienda"])}</td><td>{estado}</td>'
+            mk = (f'<br><span class="sub">* Marketplace: {E(e["marketplace"])}</span>' if e.get("marketplace") else "")
+            lineas.append(f'<tr{" class=mejor" if ok else ""}><td>{E(e["tienda"])}{"*" if mk else ""}{mk}</td><td>{estado}</td>'
                           f'<td class="num">{euros(e["precio"])}</td><td>{boton}</td></tr>')
         tabla = (f'<table class="comparador"><thead><tr><th>Tienda</th><th>Stock</th><th>Precio</th><th></th></tr></thead>'
                  f'<tbody>{"".join(lineas)}</tbody></table>' if lineas else

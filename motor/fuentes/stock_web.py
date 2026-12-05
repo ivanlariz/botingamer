@@ -30,7 +30,7 @@ _p = re.search(r"([^\s\"'/]+:[^\s\"'@/]+@[\w.-]+:\d+)", os.environ.get("PROXY_UR
 PROXY = "http://" + _p.group(1) if _p else ""
 # (el país, España, va en el propio usuario: «__cr.es», tal como lo da DataImpulse)
 HUELLAS = ["chrome", "safari", "edge"]   # si una tienda da 403, se reintenta imitando otro navegador
-CON_PROXY = {"TodoConsolas", "PcComponentes", "Coolmod", "Amazon", "Carrefour"}
+CON_PROXY = {"TodoConsolas", "PcComponentes", "Coolmod", "Amazon", "Carrefour", "MediaMarkt"}
 
 DIGITAL, LECTOR, PRO = "PS5 Digital", "PS5 con lector", "PS5 Pro"
 MODELOS = [DIGITAL, LECTOR, PRO]
@@ -130,10 +130,11 @@ def _ficha(texto: str) -> dict | None:
                 o = o[0] if isinstance(o, list) else o
                 img = n.get("image")
                 vendedor = str((o.get("seller") or {}).get("name") or "") if isinstance(o.get("seller"), dict) else ""
-                # MediaMarkt a veces da la oferta de un vendedor del marketplace: eso no es stock de la tienda
+                # MediaMarkt a veces da la oferta de un vendedor de su Marketplace: cuenta, pero se marca
                 de_otro = bool(vendedor) and "mediamarkt" in texto[:20000].lower() and "mediamarkt" not in vendedor.lower()
                 info = {"titulo": n.get("name") or "", "precio": _precio(o.get("price") or o.get("lowPrice")),
-                        "disponible": "InStock" in str(o.get("availability")) and not de_otro,
+                        "disponible": "InStock" in str(o.get("availability")),
+                        "marketplace": vendedor if de_otro else "",
                         "imagen": img[0] if isinstance(img, list) else (img if isinstance(img, str) else "")}
                 break
         if info:
@@ -172,13 +173,6 @@ def leer() -> list[dict]:
     resumen.clear()
     leidas.clear()
     sesion = cffi.Session(impersonate="chrome") if cffi else None
-    if PROXY and sesion:  # de qué país sale el proxy (solo el país, para el log)
-        try:
-            pais = sesion.get("https://ipinfo.io/country", proxies={"https": PROXY}, timeout=20).text.strip()
-            print(f"[stock_web] proxy sale por: {pais}")
-        except Exception as e:
-            detalle = re.sub(r"[^\s/]*@", "***@", str(e))[:300]  # sin usuario ni clave en el log
-            print(f"[stock_web] proxy no responde: {type(e).__name__}: {detalle}")
     for tienda, modelo, url in FICHAS:
         proxies = {"http": PROXY, "https": PROXY} if PROXY and tienda in CON_PROXY else None
         try:

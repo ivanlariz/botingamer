@@ -168,7 +168,9 @@ def texto_stock(avisos: list[dict]) -> str:
     lineas = [f"🚨 <b>¡HAY STOCK DE {html.escape(modelos.upper())}!</b>", ""]
     for a in avisos[:6]:
         lineas.append(f"🎮 <b>{html.escape(a['titulo'][:90])}</b>")
-        lineas.append(f"💰 {euros(a['precio'])} · ⚓ {html.escape(a['tienda'])}")
+        lineas.append(f"💰 {euros(a['precio'])} · ⚓ {html.escape(a['tienda'])}" + ("*" if a.get("marketplace") else ""))
+        if a.get("marketplace"):
+            lineas.append(f"<i>* Marketplace: lo vende {html.escape(a['marketplace'])}, no {html.escape(a['tienda'])}</i>")
         lineas.append(f"👉 <a href=\"{html.escape(a['url_afiliado'])}\">Comprar ahora</a>")
         lineas.append("")
     lineas += ["⚡ Estas unidades vuelan: si la quieres, entra ya.",
