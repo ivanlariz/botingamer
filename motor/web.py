@@ -732,9 +732,16 @@ def franja_stock_ps5() -> str:
             f'{E(m)} en {E(e["tienda"])} ({euros(e["precio"])})' for m, e in hay.items()))
     elif hay == {}:
         estado = '<span class="fs-luz fs-no"></span><b>Agotada ahora</b> en todas las tiendas que vigilamos'
+    if hay is not None:  # cuenta atrás a la próxima búsqueda (el motor pasa cada 15 min; la mueve app.js)
+        import time
+        estado += (f'<span class="fs-cuenta" data-ultima="{int(time.time())}"> · Nueva búsqueda en '
+                   f'<b>15 min</b></span>')
     else:
         estado = "Lo revisamos cada 15 minutos en las principales tiendas"
-    return (f'<section class="franja-stock"><div class="fs-txt"><p class="fs-tit">📦 ¿Hay stock de PS5?</p>'
+    # mientras no hay stock, píldora naranja que palpita: se ve que lo estamos vigilando en directo
+    buscando = ('' if hay else '<span class="fs-buscando"><i></i>Buscando stock<span class="fs-puntos">'
+                '<b>.</b><b>.</b><b>.</b></span></span>')
+    return (f'<section class="franja-stock"><div class="fs-txt"><p class="fs-tit">📦 ¿Hay stock de PS5? {buscando}</p>'
             f'<p class="fs-estado">{estado}</p></div><div class="fs-cta">'
             f'<a class="btn-oro" href="https://t.me/BotinGamerBot?start=stock">🔔 Avísame cuando haya</a>'
             f'<a class="btn-claro" href="/stock-ps5/">Ver tiendas</a></div></section>')

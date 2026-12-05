@@ -282,3 +282,13 @@ code{background:var(--azul-claro);padding:1px 6px;border-radius:4px;font-size:.9
 @keyframes fs-pulso{50%{box-shadow:0 0 0 8px rgba(46,204,113,0)}}
 @media(max-width:700px){.franja-stock{margin-top:-20px;padding:16px}.franja-stock .fs-cta{width:100%}.franja-stock .fs-cta a{flex:1;text-align:center}}
 .franja-stock + .accesos{margin-top:0}
+.fs-cuenta{color:#f5b041}.fs-cuenta b{color:#f5b041!important;font-variant-numeric:tabular-nums}
+.fs-buscando{display:inline-flex;align-items:center;gap:8px;margin-left:10px;padding:4px 12px;border-radius:999px;background:#f39c12;color:#1a1300;font-size:.8rem;font-weight:800;vertical-align:middle;animation:fs-latido 1.4s ease-in-out infinite}
+.fs-buscando i{width:8px;height:8px;border-radius:50%;background:#fff;animation:fs-radar 1.4s infinite}
+.fs-puntos b{animation:fs-punto 1.4s infinite;opacity:0}
+.fs-puntos b:nth-child(2){animation-delay:.2s}.fs-puntos b:nth-child(3){animation-delay:.4s}
+@keyframes fs-latido{0%,100%{box-shadow:0 0 0 0 rgba(243,156,18,.7)}50%{box-shadow:0 0 0 9px rgba(243,156,18,0)}}
+@keyframes fs-radar{0%,100%{opacity:1}50%{opacity:.3}}
+@keyframes fs-punto{0%,20%{opacity:0}40%,100%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.fs-buscando,.fs-buscando i,.fs-puntos b{animation:none;opacity:1}}
+@media(max-width:700px){.fs-buscando{margin:6px 0 0;display:flex;width:max-content}}

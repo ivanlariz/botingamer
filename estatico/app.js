@@ -58,3 +58,18 @@
   verMas.addEventListener("click", function () { visibles += POR_PAGINA; aplicar(); });
   aplicar();
 })();
+
+// franja de stock PS5: cuenta atrás hasta la próxima búsqueda (cada 15 min desde la última)
+(function () {
+  var el = document.querySelector(".fs-cuenta");
+  if (!el) return;
+  var b = el.querySelector("b"), ultima = +el.dataset.ultima * 1000, ciclo = 15 * 60 * 1000;
+  function pinta() {
+    var falta = ultima + ciclo - Date.now();
+    if (falta <= 0) { el.firstChild.nodeValue = " · "; b.textContent = "Buscando ahora…"; return; }
+    var m = Math.floor(falta / 60000), s = Math.floor(falta / 1000) % 60;
+    el.firstChild.nodeValue = " · Nueva búsqueda en ";
+    b.textContent = m + ":" + (s < 10 ? "0" : "") + s;
+  }
+  pinta(); setInterval(pinta, 1000);
+})();
