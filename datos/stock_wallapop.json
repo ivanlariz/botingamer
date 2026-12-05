@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-05T17:53:50.303863+00:00",
+ "cuando": "2026-12-05T18:08:54.228267+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 67
+   "anuncios": 68
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 35
+   "anuncios": 34
   },
   "PS5 Pro": {
    "mediana": 1050,
@@ -461,6 +461,21 @@
    "subido": 1796491898918,
    "segunda_mano": true,
    "detectado": "2026-12-05T17:42:48.826574+00:00"
+  },
+  "pzpkv2meo9j3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pzpkv2meo9j3",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1331620802",
+   "ciudad": "Mollet del Vallès",
+   "valoraciones": 5,
+   "ventas": 16,
+   "nota": null,
+   "subido": 1796493975232,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T18:08:54.228267+00:00"
   }
  }
 }
