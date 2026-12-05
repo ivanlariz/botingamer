@@ -1,0 +1,34 @@
+{
+ "cuando": "2026-12-05T08:28:19.253025+00:00",
+ "mercado": {
+  "PS5 con lector": {
+   "mediana": 750,
+   "anuncios": 77
+  },
+  "PS5 Digital": {
+   "mediana": 740,
+   "anuncios": 23
+  },
+  "PS5 Pro": {
+   "mediana": 1100,
+   "anuncios": 10
+  }
+ },
+ "anuncios": {
+  "vjrelqym34zk": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "vjrelqym34zk",
+   "titulo": "Sony PlayStation 5 ps5",
+   "precio": 500.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-1331424919",
+   "ciudad": "Villaverde del Río",
+   "valoraciones": 48,
+   "ventas": 15,
+   "nota": null,
+   "subido": 1796459060715,
+   "segunda_mano": true,
+   "detectado": "2026-12-05T08:28:19.253025+00:00"
+  }
+ }
+}
