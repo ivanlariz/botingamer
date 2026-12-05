@@ -4,6 +4,7 @@ Se lanza a mano (workflow «Mensaje fijado»): publica la foto con el texto y el
 sin notificar. Los botones solo los puede poner un bot, por eso va por la API y no desde la app.
 """
 import json
+import sys
 
 import requests
 
@@ -36,5 +37,20 @@ def publicar() -> None:
     print(f"[fijado] mensaje {msg} publicado; fijar: {p.status_code} {p.json().get('description', 'ok')}")
 
 
+def cambiar_imagen() -> None:
+    """Sustituye la foto del fijado más reciente (el de las alertas) sin publicar otro mensaje."""
+    api = f"https://api.telegram.org/bot{config.TOKEN}"
+    fijado = requests.get(f"{api}/getChat", params={"chat_id": config.CANAL}, timeout=30).json()["result"].get("pinned_message")
+    if not fijado or "Crear mi alerta" not in json.dumps(fijado.get("reply_markup", {}), ensure_ascii=False):
+        sys.exit("[fijado] el último mensaje fijado no es el de las alertas; no toco nada")
+    media = {"type": "photo", "media": "attach://foto", "caption": TEXTO, "parse_mode": "HTML"}
+    with open(config.RAIZ / "recursos" / "fijado-alertas.jpg", "rb") as f:
+        r = requests.post(f"{api}/editMessageMedia", data={
+            "chat_id": config.CANAL, "message_id": fijado["message_id"], "media": json.dumps(media),
+            "reply_markup": json.dumps(BOTON)}, files={"foto": f}, timeout=60)
+    print(f"[fijado] imagen del mensaje {fijado['message_id']}: {r.status_code} {r.json().get('description', 'ok')}")
+    r.raise_for_status()
+
+
 if __name__ == "__main__":
-    publicar()
+    cambiar_imagen() if "--cambiar-imagen" in sys.argv else publicar()
