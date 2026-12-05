@@ -1,8 +1,9 @@
-"""Chollos a la página de Facebook «Botín Gamer» a través de Make.com.
+"""Chollos a la página de Facebook «Botín Gamer» (y a Instagram @botingamer) a través de Make.com.
 
 El motor manda cada chollo publicado en el canal a un webhook de Make (secreto MAKE_WEBHOOK)
 y el escenario de Make lo publica en la página con el enlace a la ficha (Facebook saca la
-vista previa con la foto). Sin el secreto no hace nada.
+vista previa con la foto). Para Instagram, que pide una foto JPG pública, la tarjeta del chollo se
+guarda en la web (sitio/img/t/<slug>.jpg) al preparar, antes de desplegar. Sin el secreto no hace nada.
 
 Como mucho MAX_DIA posts al día: el plan gratis de Make da 1.000 operaciones al mes y cada
 post gasta 2 (webhook + publicar). Además, en Facebook más de eso cansa.
@@ -32,6 +33,24 @@ def _texto(c: dict) -> str:
     return re.sub(r"\n{3,}", "\n\n", t).strip()
 
 
+def preparar_tarjetas(elegidos: list[dict]) -> None:
+    """Guarda la tarjeta de cada elegido como JPG en la web que se va a desplegar."""
+    if not os.environ.get("MAKE_WEBHOOK") or config.MODO != "produccion" or not config.DESPLEGAR:
+        return
+    import io
+    from PIL import Image
+    from motor import tarjeta
+    carpeta = config.SITIO / "img" / "t"
+    carpeta.mkdir(parents=True, exist_ok=True)
+    for c in elegidos:
+        try:
+            png = tarjeta.generar(c)
+            Image.open(io.BytesIO(png)).convert("RGB").save(carpeta / f"{c['slug']}.jpg", quality=88)
+            c["tarjeta"] = f"{config.DOMINIO}/img/t/{c['slug']}.jpg"
+        except Exception as e:  # sin tarjeta, Instagram se lo salta; Facebook sigue
+            print(f"[facebook] tarjeta de {c.get('slug')}: {type(e).__name__}: {e}")
+
+
 def publicar(c: dict) -> bool:
     url = os.environ.get("MAKE_WEBHOOK")
     if not url or config.MODO != "produccion" or not c.get("con_ficha", True):
@@ -44,7 +63,7 @@ def publicar(c: dict) -> bool:
         return False
     try:
         r = requests.post(url, json={"mensaje": _texto(c), "enlace": f"{config.DOMINIO}/c/{c['slug']}/",
-                                     "imagen": c.get("imagen", ""), "titulo": c["titulo"]}, timeout=30)
+                                     "imagen": c.get("imagen", ""), "tarjeta": c.get("tarjeta", ""), "titulo": c["titulo"]}, timeout=30)
     except requests.RequestException as e:
         print(f"[facebook] Make no responde: {type(e).__name__}")
         return False

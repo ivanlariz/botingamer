@@ -166,6 +166,7 @@ def preparar(productos=None):
     if config.MODO != "off":  # /amazon, /ali... del bot: salen ya, con su tarjeta, a cualquier hora
         elegidos = manuales_pendientes(en_web) + elegidos
 
+    facebook.preparar_tarjetas(elegidos)  # foto para Instagram, publicada con la web
     detector.guardar(COLA, cola)
     detector.guardar(PENDIENTES, elegidos)
     print(f"[preparar] web {'publicada' if config.DESPLEGAR else 'sin cambios'}, "
