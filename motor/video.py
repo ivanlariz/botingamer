@@ -493,7 +493,137 @@ def guion_gratis() -> tuple[list, str]:
 MARCA = {"ps5": "playstation", "ps5-pro": "playstation", "switch-2": "nintendo", "switch-oled": "nintendo",
          "xbox-series-x": "xbox", "xbox-series-s": "xbox", "steam-deck": "steamdeck"}
 
-FORMATOS = {"parte-ps5": guion_parte_ps5, "top-chollos": guion_top_chollos, "gratis": guion_gratis}
+# ── formato promo: cómo vigilamos el stock de PS5 (reel para promocionar, a mano) ─────────
+def _chips(d, nombres: list[str], y: int, tam: int = 50) -> int:
+    """Nombres en pastillas, repartidos en filas centradas."""
+    f = _f("Barlow-Bold.ttf", tam)
+    filas, fila, ancho = [], [], 0
+    for n in nombres:
+        w = d.textlength(n, font=f) + 70
+        if fila and ancho + w + 24 > W - 100:
+            filas.append((fila, ancho))
+            fila, ancho = [], 0
+        fila.append((n, w))
+        ancho += w + (24 if ancho else 0)
+    filas.append((fila, ancho))
+    for fila, ancho in filas:
+        x = (W - ancho) // 2
+        for n, w in fila:
+            d.rounded_rectangle((x, y, x + w, y + tam + 44), radius=(tam + 44) // 2, fill=AZUL, outline=ORO, width=3)
+            d.text((x + w / 2, y + (tam + 44) / 2), n, font=f, fill=BLANCO, anchor="mm")
+            x += w + 24
+        y += tam + 44 + 24
+    return y
+
+
+def _burbuja(im, d, y: int, lineas: list[tuple[str, str, int, tuple]], alto: int):
+    """Mensaje tipo Telegram: caja oscura redondeada con líneas (texto, fuente, tamaño, color)."""
+    x0, x1 = 90, W - 90
+    d.rounded_rectangle((x0, y, x1, y + alto), radius=36, fill=(23, 33, 48), outline=(60, 80, 110), width=2)
+    yy = y + 40
+    for texto, fuente, tam, color in lineas:
+        d.text((x0 + 44, yy), texto, font=_f(fuente, tam), fill=color)
+        yy += int(tam * 1.35)
+
+
+def guion_promo_stock() -> tuple[list, str]:
+    """Reel de promoción: qué hacemos con el stock de PS5 (nueva en 9 tiendas y de segunda mano en
+    Wallapop) y que se active el aviso en Telegram. Los datos de Wallapop salen de datos/."""
+    from motor.fuentes.stock_web import FICHAS
+    tiendas = list(dict.fromkeys(t for t, _, _ in FICHAS))
+    escenas = []
+
+    # 1. gancho
+    im, d = _base()
+    _foto_en(im, FOTOS["PS5 con lector"], (190, 330, W - 190, 1030))
+    y = _titulo(d, "¿BUSCAS\nUNA PS5?", 1090, 190, ORO)
+    _pastilla(d, "AGOTADA EN TODAS PARTES", y + 10, ROJO, BLANCO, 64)
+    escenas.append((im, "¿Buscas una PS5 y está agotada en todas partes? La buscamos por ti."))
+
+    # 2. las tiendas
+    im, d = _base()
+    y = _titulo(d, f"VIGILAMOS\n{len(tiendas)} TIENDAS", 300, 170, BLANCO)
+    y = _pastilla(d, "CADA 15 MINUTOS", y + 10, ORO, AZUL_OSC, 70)
+    _chips(d, tiendas, y + 90, 50)
+    escenas.append((im, f"Vigilamos {len(tiendas)} tiendas cada quince minutos: GAME, MediaMarkt, Amazon, El Corte Inglés y más."))
+
+    # 3. también packs y marketplace
+    im, d = _base()
+    y = _titulo(d, "NO SOLO\nLA CONSOLA", 330, 170, BLANCO)
+    for texto in ["Consola suelta", "Packs con juego", "Packs con 2.º mando", "Día y noche"]:
+        f = _f("Barlow-Bold.ttf", 64)
+        d.rounded_rectangle((140, y, W - 140, y + 130), radius=30, fill=AZUL)
+        d.ellipse((180, y + 45, 220, y + 85), fill=VERDE)
+        d.text((250, y + 65), texto, font=f, fill=BLANCO, anchor="lm")
+        y += 160
+    escenas.append((im, "Y también los packs, que es donde más sale el stock."))
+
+    # 4. aviso en Telegram
+    im, d = _base()
+    y = _titulo(d, "TE AVISAMOS\nAL MOMENTO", 300, 170, ORO)
+    _burbuja(im, d, y + 40, [("Botín Gamer", "Barlow-Bold.ttf", 46, (110, 180, 255)),
+                             ("🚨 ¡HAY STOCK DE PS5 DIGITAL!".replace("🚨 ", ""), "Anton-Regular.ttf", 66, BLANCO),
+                             ("Consola PS5 Slim Digital", "Barlow-SemiBold.ttf", 48, (220, 228, 240)),
+                             ("599,99 € · MediaMarkt", "Barlow-Bold.ttf", 52, ORO),
+                             ("Comprar ahora ›", "Barlow-Bold.ttf", 52, (110, 180, 255))], 470)
+    d.text((W // 2, y + 540), "ejemplo de aviso", font=_f("Barlow-SemiBold.ttf", 36), fill=GRIS, anchor="mt")
+    _pastilla(d, "GRATIS EN TELEGRAM", y + 620, ORO, AZUL_OSC, 70)
+    escenas.append((im, "Cuando vuelve, te avisamos al momento en Telegram, con el enlace para comprarla."))
+
+    # 5. segunda mano en Wallapop (datos reales)
+    sm = stock.segunda_mano_web()
+    merc = sm.get("mercado", {})
+    # ejemplo creíble: ahorro de 50 a 250 € frente a lo normal y, entre esos, el vendedor más valorado
+    creibles = [x for x in sm.get("anuncios", [])
+                if 50 <= (merc.get(x["modelo"]) or {}).get("mediana", 0) - x["precio"] <= 250]
+    a = max(creibles, key=lambda x: x["valoraciones"], default=None)
+    im, d = _base()
+    y = _titulo(d, "¿Y DE SEGUNDA\nMANO?", 300, 160, BLANCO)
+    if a:
+        ahorro = merc[a["modelo"]]["mediana"] - a["precio"]
+        x0, x1, yc = 110, W - 110, y + 40
+        d.rounded_rectangle((x0, yc, x1, yc + 560), radius=36, fill=BLANCO)
+        d.rounded_rectangle((x0 + 40, yc + 40, x0 + 40 + 330, yc + 110), radius=35, fill=AZUL_OSC)
+        d.text((x0 + 205, yc + 75), a["modelo"].upper(), font=_f("Barlow-Bold.ttf", 38), fill=BLANCO, anchor="mm")
+        d.text((x1 - 40, yc + 75), _e(a["precio"]), font=_f("Anton-Regular.ttf", 84), fill=AZUL_OSC, anchor="rm")
+        d.rounded_rectangle((x0 + 40, yc + 150, x0 + 560, yc + 220), radius=14, fill=(232, 246, 238))
+        d.text((x0 + 60, yc + 185), f"{_e(ahorro)} menos que lo normal", font=_f("Barlow-Bold.ttf", 40),
+               fill=VERDE, anchor="lm")
+        for i, t in enumerate(["✓ Con envío de Wallapop".replace("✓ ", ""), f"Vendedor con {a['valoraciones']} valoraciones",
+                               f"{a['ventas']} ventas · {a.get('ciudad') or 'España'}"]):
+            d.ellipse((x0 + 44, yc + 268 + i * 80, x0 + 74, yc + 298 + i * 80), fill=VERDE)
+            d.text((x0 + 100, yc + 283 + i * 80), t, font=_f("Barlow-SemiBold.ttf", 46), fill=(60, 70, 85), anchor="lm")
+        y = yc + 600
+    _pastilla(d, "SOLO VENDEDORES DE FIAR", y + 20, ORO, AZUL_OSC, 64)
+    voz = "¿Y de segunda mano? En Wallapop solo te enseñamos PS5 con envío, a buen precio y de vendedores de fiar."
+    if a:
+        voz += f" Como esta, {_num(round(ahorro))} euros por debajo de lo normal."
+    escenas.append((im, voz))
+
+    # 6. la web
+    im, d = _base()
+    y = _titulo(d, "TODO EN\nDIRECTO", 330, 180, BLANCO)
+    d.rounded_rectangle((110, y + 20, W - 110, y + 330), radius=30, fill=AZUL_OSC, outline=ORO, width=5)
+    d.text((160, y + 70), "¿Hay stock de PS5?", font=_f("Anton-Regular.ttf", 64), fill=ORO)
+    d.rounded_rectangle((160, y + 170, 600, y + 240), radius=35, fill=(243, 156, 18))
+    d.text((380, y + 205), "BUSCANDO STOCK...", font=_f("Barlow-Bold.ttf", 40), fill=(26, 19, 0), anchor="mm")
+    d.text((160, y + 270), "Nueva búsqueda en 14:32", font=_f("Barlow-Bold.ttf", 40), fill=(245, 176, 65))
+    _pastilla(d, "botingamer.es/stock-ps5", y + 420, ORO, AZUL_OSC, 66)
+    escenas.append((im, "Todo en directo en botingamer punto es."))
+
+    # 7. cierre
+    escenas.append(_cierre("ACTIVA\nEL AVISO", "Gratis · nueva y de segunda mano",
+                           "Activa el aviso gratis, enlace en el perfil. ¡Que no te la quiten!"))
+
+    post = ("¿Buscas una PS5 y está agotada? 🎮 La vigilamos por ti en "
+            f"{len(tiendas)} tiendas cada 15 minutos (también packs) y en Wallapop de segunda mano, "
+            "solo vendedores de fiar. Cuando vuelve, aviso al momento en Telegram 🔔\n\n"
+            "Stock en directo: botingamer.es/stock-ps5 · Enlace en el perfil 👆\n\n"
+            "#ps5 #stockps5 #playstation5 #ps5slim #wallapop #gaming #chollos")
+    return escenas, post
+
+
+FORMATOS = {"parte-ps5": guion_parte_ps5, "promo-stock": guion_promo_stock, "top-chollos": guion_top_chollos, "gratis": guion_gratis}
 
 # qué sale cada día (0 = lunes); el parte de PS5 solo a mano (python -m motor.video parte-ps5).
 # El viernes, juegos gratis: Epic cambia el suyo el jueves por la tarde.
