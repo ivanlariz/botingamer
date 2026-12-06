@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-06T14:33:14.426647+00:00",
+ "cuando": "2026-12-06T14:48:12.401819+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 79
-  },
-  "PS5 Pro": {
-   "mediana": 1150,
-   "anuncios": 4
+   "anuncios": 81
   },
   "PS5 Digital": {
    "mediana": 750,
    "anuncios": 23
+  },
+  "PS5 Pro": {
+   "mediana": 1050,
+   "anuncios": 4
   }
  },
  "anuncios": {
@@ -542,7 +542,8 @@
    "nota": null,
    "subido": 1796500724344,
    "segunda_mano": true,
-   "detectado": "2026-12-05T20:16:51.519954+00:00"
+   "detectado": "2026-12-05T20:16:51.519954+00:00",
+   "fuera": "2026-12-06T14:48:12.401819+00:00"
   },
   "nzxe34xkxe62": {
    "tienda": "Wallapop",
@@ -1222,6 +1223,51 @@
    "segunda_mano": true,
    "detectado": "2026-12-06T14:14:33.553223+00:00",
    "fuera": "2026-12-06T14:18:34.344519+00:00"
+  },
+  "x6qqrqx3xq6y": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "x6qqrqx3xq6y",
+   "titulo": "PlayStation 5 (PS5) Sony",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-sony-1331882718",
+   "ciudad": "Villacañas",
+   "valoraciones": 6,
+   "ventas": 5,
+   "nota": null,
+   "subido": 1796567728528,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T14:48:12.401819+00:00"
+  },
+  "3zlmomnx0njx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zlmomnx0njx",
+   "titulo": "Consola PS5 con mando y caja originales",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-ps5-con-mando-y-caja-originales-1331880369",
+   "ciudad": "Manises",
+   "valoraciones": 8,
+   "ventas": 5,
+   "nota": null,
+   "subido": 1796567278459,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T14:48:12.401819+00:00"
+  },
+  "nzxe3eq92e62": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nzxe3eq92e62",
+   "titulo": "Mini PC Gaming Retro i5 16GB + 2 Mandos PS5",
+   "precio": 349.0,
+   "url": "https://es.wallapop.com/item/mini-pc-gaming-retro-i5-16gb---2-mandos-ps5-1331880078",
+   "ciudad": "Málaga",
+   "valoraciones": 8,
+   "ventas": 3,
+   "nota": null,
+   "subido": 1796567224734,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T14:48:12.401819+00:00"
   }
  }
 }
