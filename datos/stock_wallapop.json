@@ -1,12 +1,12 @@
 {
- "cuando": "2026-12-06T15:33:15.067200+00:00",
+ "cuando": "2026-12-06T15:48:07.990177+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 76
+   "mediana": 720,
+   "anuncios": 77
   },
   "PS5 Digital": {
-   "mediana": 720,
+   "mediana": 700,
    "anuncios": 21
   },
   "PS5 Pro": {
@@ -1148,6 +1148,36 @@
    "subido": 1796567278459,
    "segunda_mano": true,
    "detectado": "2026-12-06T14:48:12.401819+00:00"
+  },
+  "3zlmom5kgnjx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zlmom5kgnjx",
+   "titulo": "PlayStation 5 Slim 1TB + 2 Mandos DualSense",
+   "precio": 690.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb---2-mandos-dualsense-1331905593",
+   "ciudad": "Valencia",
+   "valoraciones": 5,
+   "ventas": 15,
+   "nota": null,
+   "subido": 1796572005535,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T15:48:07.990177+00:00"
+  },
+  "p618x8d487z5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "p618x8d487z5",
+   "titulo": "PlayStation 5 (PS5) Slim Digital 1TB",
+   "precio": 580.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-slim-digital-1tb-1331903955",
+   "ciudad": "Legizamon",
+   "valoraciones": 7,
+   "ventas": 4,
+   "nota": null,
+   "subido": 1796571704689,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T15:48:07.990177+00:00"
   }
  }
 }
