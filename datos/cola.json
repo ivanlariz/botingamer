@@ -1,44 +1,6 @@
 [
  {
   "tienda": "Xtralife",
-  "id_tienda": "112491",
-  "titulo": "EA SPORTS FC 27",
-  "precio": 39.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-112491)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fea-sports-fc-27%2F112491)",
-  "precio_antes": 74.95,
-  "imagen": "https://static.xtralife.com/conversions/D9C7-34M0710749-fullhd_w1920_h1080_q75-ps4fc27bolsa-1784903580.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5030931125546",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c3bd778a",
-  "slug": "ea-sports-fc-27-c3bd778a",
-  "precio_ref": 74.95,
-  "ref": "pvp",
-  "descuento": 47,
-  "otras": [
-   [
-    "MediaMarkt",
-    45.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-06T20:33:21.004403+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    39.95
-   ]
-  ],
-  "ahorro": 35.0,
-  "puntos": 168.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "74471",
   "titulo": "F1 Manager 2022",
   "precio": 9.99,
@@ -36961,6 +36923,7 @@
   "clave": "939ef4ab",
   "slug": "cartucho-juego-retro-evercade-tomb-raider-collection-1-939ef4ab",
   "precio_ref": 26.95,
+  "ref": "tienda",
   "descuento": 22,
   "tienda_ref": "Xtralife",
   "otras": [
@@ -36970,7 +36933,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-06T09:33:13.933245+00:00",
+  "visto": "2026-12-06T21:33:31.814939+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -41013,44 +40976,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "105680",
-  "titulo": "Mando Inalámbrico Afterglow Wave - Negro",
-  "precio": 54.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105680)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-inalambrico-afterglow-wave-negro%2F105680)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/7DC7-KY7N683936-fullhd_w1920_h1080_q75-afterglow-negro-1769416000.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "0840454402322",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "dfadc316",
-  "slug": "mando-inalambrico-afterglow-wave-negro-dfadc316",
-  "precio_ref": 64.99,
-  "descuento": 15,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    64.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-06T09:24:27.794577+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    54.95
-   ]
-  ],
-  "ahorro": 10.04,
-  "puntos": 36.0
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "23909",
   "titulo": "I Am Setsuna",
   "precio": 54.95,
@@ -41360,6 +41285,45 @@
    ]
   ],
   "ahorro": 3.79,
+  "puntos": 36.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "105680",
+  "titulo": "Mando Inalámbrico Afterglow Wave - Negro",
+  "precio": 54.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105680)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-inalambrico-afterglow-wave-negro%2F105680)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/7DC7-KY7N683936-fullhd_w1920_h1080_q75-afterglow-negro-1769416000.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "0840454402322",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "dfadc316",
+  "slug": "mando-inalambrico-afterglow-wave-negro-dfadc316",
+  "precio_ref": 64.99,
+  "ref": "tienda",
+  "descuento": 15,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    64.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-06T21:33:31.801217+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    54.95
+   ]
+  ],
+  "ahorro": 10.04,
   "puntos": 36.0
  },
  {
@@ -46496,48 +46460,6 @@
   "puntos": 28.8
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1605664",
-  "titulo": "Nintendo Switch Assassin's Creed: Rebel Collection (AC IV: Black Flag + AC Rogue III Remastered Liberation) (Código en la caja)",
-  "precio": 26.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1605664)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-assassins-creed-rebel-collection-ac-iv-black-flag-ac-rogue-ac-iii-remastered-ac-liberation-codigo-en-la-caja-1605664.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_161088037/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "3307216307303",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "bf641f11",
-  "slug": "nintendo-switch-assassin-s-creed-rebel-collection-ac-iv-blac-bf641f11",
-  "precio_ref": 31.99,
-  "descuento": 16,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    31.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-06T09:24:27.809914+00:00",
-  "desde": "2026-12-05",
-  "historial": [
-   [
-    "2026-12-04",
-    28.99
-   ],
-   [
-    "2026-12-05",
-    26.99
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 28.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "26401",
   "titulo": "Hollow Knight",
@@ -46570,6 +46492,49 @@
   "historial": [
    [
     "2026-12-04",
+    26.99
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 28.7
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1605664",
+  "titulo": "Nintendo Switch Assassin's Creed: Rebel Collection (AC IV: Black Flag + AC Rogue III Remastered Liberation) (Código en la caja)",
+  "precio": 26.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1605664)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-assassins-creed-rebel-collection-ac-iv-black-flag-ac-rogue-ac-iii-remastered-ac-liberation-codigo-en-la-caja-1605664.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_161088037/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "3307216307303",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "bf641f11",
+  "slug": "nintendo-switch-assassin-s-creed-rebel-collection-ac-iv-blac-bf641f11",
+  "precio_ref": 31.99,
+  "ref": "tienda",
+  "descuento": 16,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    31.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-06T21:33:31.811992+00:00",
+  "desde": "2026-12-05",
+  "historial": [
+   [
+    "2026-12-04",
+    28.99
+   ],
+   [
+    "2026-12-05",
     26.99
    ]
   ],
@@ -47990,6 +47955,7 @@
   "clave": "c7618100",
   "slug": "mando-xbox-microsoft-ice-breaker-special-edition-bluetooth-p-c7618100",
   "precio_ref": 78.78,
+  "ref": "tienda",
   "descuento": 11,
   "tienda_ref": "PCbox",
   "otras": [
@@ -48003,7 +47969,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-06T09:24:27.809155+00:00",
+  "visto": "2026-12-06T21:33:31.811061+00:00",
   "desde": "2026-12-05",
   "historial": [
    [
@@ -48017,48 +47983,6 @@
   ],
   "ahorro": 8.79,
   "puntos": 25.1
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1672498",
-  "titulo": "PS5 Let's Sing 2027 + 2 Micros Bundle",
-  "precio": 52.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1672498)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-lets-sing-2027-2-micros-bundle-1672498.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_189091465/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "9120131604685",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "97ef3e34",
-  "slug": "ps5-let-s-sing-2027-2-micros-bundle-97ef3e34",
-  "precio_ref": 59.99,
-  "descuento": 12,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    59.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-06T09:24:27.805484+00:00",
-  "desde": "2026-12-05",
-  "historial": [
-   [
-    "2026-12-04",
-    54.99
-   ],
-   [
-    "2026-12-05",
-    52.99
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 25.0
  },
  {
   "tienda": "Xtralife",
@@ -48193,6 +48117,49 @@
    ]
   ],
   "ahorro": 3.0,
+  "puntos": 25.0
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1672498",
+  "titulo": "PS5 Let's Sing 2027 + 2 Micros Bundle",
+  "precio": 52.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1672498)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-lets-sing-2027-2-micros-bundle-1672498.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_189091465/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "9120131604685",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "97ef3e34",
+  "slug": "ps5-let-s-sing-2027-2-micros-bundle-97ef3e34",
+  "precio_ref": 59.99,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    59.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-06T21:33:31.814523+00:00",
+  "desde": "2026-12-05",
+  "historial": [
+   [
+    "2026-12-04",
+    54.99
+   ],
+   [
+    "2026-12-05",
+    52.99
+   ]
+  ],
+  "ahorro": 7.0,
   "puntos": 25.0
  },
  {
@@ -49952,22 +49919,23 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1621849",
-  "titulo": "Cartucho juego retro Evercade: Mega Cat Studios Collection 1",
+  "id_tienda": "1621851",
+  "titulo": "Cartucho juego retro Evercade: Mega Cat 2 Cartridge",
   "precio": 24.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1621849)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_cartucho-juego-retro-evercade-mega-cat-studios-collection-1-1621849.html)",
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1621851)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_cartucho-juego-retro-evercade-mega-cat-2-cartridge-1621851.html)",
   "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172216771/fee_1500_1500_png",
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172216783/fee_1500_1500_png",
   "categoria": "",
   "plataforma": "",
-  "ean": "5060690790785",
+  "ean": "5060690792604",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "9659afd2",
-  "slug": "cartucho-juego-retro-evercade-mega-cat-studios-collection-1-9659afd2",
+  "clave": "82c87b01",
+  "slug": "cartucho-juego-retro-evercade-mega-cat-2-cartridge-82c87b01",
   "precio_ref": 28.95,
+  "ref": "tienda",
   "descuento": 14,
   "tienda_ref": "Xtralife",
   "otras": [
@@ -49977,121 +49945,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-06T09:33:13.929034+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    24.99
-   ]
-  ],
-  "ahorro": 3.96,
-  "puntos": 22.4
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1621854",
-  "titulo": "Cartucho juego retro Evercade: Morphcat Collection 1",
-  "precio": 24.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1621854)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_cartucho-juego-retro-evercade-morphcat-collection-1-1621854.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172216814/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5060690795803",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "93527787",
-  "slug": "cartucho-juego-retro-evercade-morphcat-collection-1-93527787",
-  "precio_ref": 28.95,
-  "descuento": 14,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    28.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-06T09:33:13.929052+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    24.99
-   ]
-  ],
-  "ahorro": 3.96,
-  "puntos": 22.4
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1621855",
-  "titulo": "Cartucho juego retro Evercade: The C64 Collection 2",
-  "precio": 24.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1621855)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_cartucho-juego-retro-evercade-the-c64-collection-2-1621855.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172216825/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5060990240041",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8c0c6b05",
-  "slug": "cartucho-juego-retro-evercade-the-c64-collection-2-8c0c6b05",
-  "precio_ref": 28.95,
-  "descuento": 14,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    28.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-06T09:33:13.929070+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    24.99
-   ]
-  ],
-  "ahorro": 3.96,
-  "puntos": 22.4
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1627944",
-  "titulo": "Cartucho juego retro Evercade: Mega Cat Studios Collection 3",
-  "precio": 24.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1627944)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_cartucho-juego-retro-evercade-mega-cat-studios-collection-3-1627944.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_174904757/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5060990242175",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6725cb86",
-  "slug": "cartucho-juego-retro-evercade-mega-cat-studios-collection-3-6725cb86",
-  "precio_ref": 28.95,
-  "descuento": 14,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    28.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-06T09:33:13.929305+00:00",
+  "visto": "2026-12-06T21:33:31.811437+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -50120,6 +49974,7 @@
   "clave": "05f4c44e",
   "slug": "cartucho-juego-retro-evercade-intellivision-collection-2-05f4c44e",
   "precio_ref": 28.95,
+  "ref": "tienda",
   "descuento": 14,
   "tienda_ref": "Xtralife",
   "otras": [
@@ -50129,7 +49984,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-06T09:33:13.936467+00:00",
+  "visto": "2026-12-06T21:33:31.817750+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -50142,22 +49997,23 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1621851",
-  "titulo": "Cartucho juego retro Evercade: Mega Cat 2 Cartridge",
+  "id_tienda": "1621849",
+  "titulo": "Cartucho juego retro Evercade: Mega Cat Studios Collection 1",
   "precio": 24.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1621851)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_cartucho-juego-retro-evercade-mega-cat-2-cartridge-1621851.html)",
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1621849)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_cartucho-juego-retro-evercade-mega-cat-studios-collection-1-1621849.html)",
   "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172216783/fee_1500_1500_png",
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172216771/fee_1500_1500_png",
   "categoria": "",
   "plataforma": "",
-  "ean": "5060690792604",
+  "ean": "5060690790785",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "82c87b01",
-  "slug": "cartucho-juego-retro-evercade-mega-cat-2-cartridge-82c87b01",
+  "clave": "9659afd2",
+  "slug": "cartucho-juego-retro-evercade-mega-cat-studios-collection-1-9659afd2",
   "precio_ref": 28.95,
+  "ref": "tienda",
   "descuento": 14,
   "tienda_ref": "Xtralife",
   "otras": [
@@ -50167,7 +50023,124 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-06T09:33:13.938466+00:00",
+  "visto": "2026-12-06T21:33:31.819456+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    24.99
+   ]
+  ],
+  "ahorro": 3.96,
+  "puntos": 22.4
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1621854",
+  "titulo": "Cartucho juego retro Evercade: Morphcat Collection 1",
+  "precio": 24.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1621854)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_cartucho-juego-retro-evercade-morphcat-collection-1-1621854.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172216814/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "5060690795803",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "93527787",
+  "slug": "cartucho-juego-retro-evercade-morphcat-collection-1-93527787",
+  "precio_ref": 28.95,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    28.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-06T21:33:31.819470+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    24.99
+   ]
+  ],
+  "ahorro": 3.96,
+  "puntos": 22.4
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1621855",
+  "titulo": "Cartucho juego retro Evercade: The C64 Collection 2",
+  "precio": 24.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1621855)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_cartucho-juego-retro-evercade-the-c64-collection-2-1621855.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172216825/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "5060990240041",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8c0c6b05",
+  "slug": "cartucho-juego-retro-evercade-the-c64-collection-2-8c0c6b05",
+  "precio_ref": 28.95,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    28.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-06T21:33:31.819484+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    24.99
+   ]
+  ],
+  "ahorro": 3.96,
+  "puntos": 22.4
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1627944",
+  "titulo": "Cartucho juego retro Evercade: Mega Cat Studios Collection 3",
+  "precio": 24.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1627944)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_cartucho-juego-retro-evercade-mega-cat-studios-collection-3-1627944.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_174904757/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "5060990242175",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6725cb86",
+  "slug": "cartucho-juego-retro-evercade-mega-cat-studios-collection-3-6725cb86",
+  "precio_ref": 28.95,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    28.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-06T21:33:31.819679+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -51493,48 +51466,6 @@
   "puntos": 19.6
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1672499",
-  "titulo": "Nintendo Switch Let's Sing 2027 + 2 Micros Bundle",
-  "precio": 53.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1672499)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-lets-sing-2027-2-micros-bundle-1672499.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_182110796/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "9120131604562",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6f8b325f",
-  "slug": "nintendo-switch-let-s-sing-2027-2-micros-bundle-6f8b325f",
-  "precio_ref": 59.99,
-  "descuento": 10,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    59.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-06T09:24:27.805497+00:00",
-  "desde": "2026-12-05",
-  "historial": [
-   [
-    "2026-12-04",
-    56.99
-   ],
-   [
-    "2026-12-05",
-    53.99
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 19.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "104815",
   "titulo": "Hunter x Hunter Nen x Impact",
@@ -51610,6 +51541,49 @@
    ]
   ],
   "ahorro": 6.04,
+  "puntos": 19.5
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1672499",
+  "titulo": "Nintendo Switch Let's Sing 2027 + 2 Micros Bundle",
+  "precio": 53.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1672499)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-lets-sing-2027-2-micros-bundle-1672499.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_182110796/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "9120131604562",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6f8b325f",
+  "slug": "nintendo-switch-let-s-sing-2027-2-micros-bundle-6f8b325f",
+  "precio_ref": 59.99,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    59.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-06T21:33:31.814537+00:00",
+  "desde": "2026-12-05",
+  "historial": [
+   [
+    "2026-12-04",
+    56.99
+   ],
+   [
+    "2026-12-05",
+    53.99
+   ]
+  ],
+  "ahorro": 6.0,
   "puntos": 19.5
  },
  {
@@ -52977,48 +52951,6 @@
   "puntos": 16.6
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1599731",
-  "titulo": "Funda Nintendo Switch 2 - Ardistel Deluxe Travel Case NS212MKW, Para 2, y OLED, Multicolor",
-  "precio": 21.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1599731)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_funda-nintendo-switch-2-ardistel-deluxe-travel-case-ns212mkw-para-nintendo-switch-2-switch-y-oled-multicolor-1599731.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_158370703/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "8431305034537",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a6fe69e0",
-  "slug": "funda-nintendo-switch-2-ardistel-deluxe-travel-case-ns212mkw-a6fe69e0",
-  "precio_ref": 24.95,
-  "descuento": 12,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    24.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-06T09:24:27.804637+00:00",
-  "desde": "2026-12-05",
-  "historial": [
-   [
-    "2026-12-04",
-    22.99
-   ],
-   [
-    "2026-12-05",
-    21.99
-   ]
-  ],
-  "ahorro": 2.96,
-  "puntos": 16.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "65901",
   "titulo": "Valthirian Arc: Hero School Story (Código de Descarga)",
@@ -53115,6 +53047,49 @@
   "historial": [
    [
     "2026-12-04",
+    21.99
+   ]
+  ],
+  "ahorro": 2.96,
+  "puntos": 16.5
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1599731",
+  "titulo": "Funda Nintendo Switch 2 - Ardistel Deluxe Travel Case NS212MKW, Para 2, y OLED, Multicolor",
+  "precio": 21.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1599731)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_funda-nintendo-switch-2-ardistel-deluxe-travel-case-ns212mkw-para-nintendo-switch-2-switch-y-oled-multicolor-1599731.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_158370703/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "8431305034537",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a6fe69e0",
+  "slug": "funda-nintendo-switch-2-ardistel-deluxe-travel-case-ns212mkw-a6fe69e0",
+  "precio_ref": 24.95,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    24.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-06T21:33:31.813399+00:00",
+  "desde": "2026-12-05",
+  "historial": [
+   [
+    "2026-12-04",
+    22.99
+   ],
+   [
+    "2026-12-05",
     21.99
    ]
   ],
@@ -54348,158 +54323,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1666891",
-  "titulo": "Cartucho juego retro Evercade: Activision Collection 3",
-  "precio": 25.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1666891)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_cartucho-juego-retro-evercade-activision-collection-3-1666891.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_176240543/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5060990241956",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "355de3db",
-  "slug": "cartucho-juego-retro-evercade-activision-collection-3-355de3db",
-  "precio_ref": 28.95,
-  "descuento": 10,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    28.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-06T09:33:13.929437+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    25.99
-   ]
-  ],
-  "ahorro": 2.96,
-  "puntos": 13.8
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1621865",
-  "titulo": "Cartucho juego retro Evercade: Thalamus Collection 1",
-  "precio": 25.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1621865)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_cartucho-juego-retro-evercade-thalamus-collection-1-1621865.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172216997/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5060990240553",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3358c6a3",
-  "slug": "cartucho-juego-retro-evercade-thalamus-collection-1-3358c6a3",
-  "precio_ref": 28.95,
-  "descuento": 10,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    28.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-06T09:33:13.930133+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    25.99
-   ]
-  ],
-  "ahorro": 2.96,
-  "puntos": 13.8
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1621871",
-  "titulo": "Cartucho juego retro Evercade: Atari Arcade 2",
-  "precio": 25.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1621871)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_cartucho-juego-retro-evercade-atari-arcade-2-1621871.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172217174/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5060990240980",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f86ecd60",
-  "slug": "cartucho-juego-retro-evercade-atari-arcade-2-f86ecd60",
-  "precio_ref": 28.95,
-  "descuento": 10,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    28.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-06T09:33:13.933226+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    25.99
-   ]
-  ],
-  "ahorro": 2.96,
-  "puntos": 13.8
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1627943",
-  "titulo": "Cartucho juego retro Evercade: Activision Collection 2",
-  "precio": 25.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1627943)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_cartucho-juego-retro-evercade-activision-collection-2-1627943.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_174904746/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5060990241932",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f7a23c24",
-  "slug": "cartucho-juego-retro-evercade-activision-collection-2-f7a23c24",
-  "precio_ref": 28.95,
-  "descuento": 10,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    28.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-06T09:33:13.935727+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    25.99
-   ]
-  ],
-  "ahorro": 2.96,
-  "puntos": 13.8
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1545149",
   "titulo": "PS4 R-Type Tactics I - II Cosmos",
   "precio": 26.99,
@@ -54805,6 +54628,162 @@
    [
     "2026-12-04",
     26.99
+   ]
+  ],
+  "ahorro": 2.96,
+  "puntos": 13.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1621871",
+  "titulo": "Cartucho juego retro Evercade: Atari Arcade 2",
+  "precio": 25.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1621871)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_cartucho-juego-retro-evercade-atari-arcade-2-1621871.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172217174/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "5060990240980",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f86ecd60",
+  "slug": "cartucho-juego-retro-evercade-atari-arcade-2-f86ecd60",
+  "precio_ref": 28.95,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    28.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-06T21:33:31.814925+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    25.99
+   ]
+  ],
+  "ahorro": 2.96,
+  "puntos": 13.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1627943",
+  "titulo": "Cartucho juego retro Evercade: Activision Collection 2",
+  "precio": 25.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1627943)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_cartucho-juego-retro-evercade-activision-collection-2-1627943.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_174904746/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "5060990241932",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f7a23c24",
+  "slug": "cartucho-juego-retro-evercade-activision-collection-2-f7a23c24",
+  "precio_ref": 28.95,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    28.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-06T21:33:31.817041+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    25.99
+   ]
+  ],
+  "ahorro": 2.96,
+  "puntos": 13.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1666891",
+  "titulo": "Cartucho juego retro Evercade: Activision Collection 3",
+  "precio": 25.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1666891)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_cartucho-juego-retro-evercade-activision-collection-3-1666891.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_176240543/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "5060990241956",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "355de3db",
+  "slug": "cartucho-juego-retro-evercade-activision-collection-3-355de3db",
+  "precio_ref": 28.95,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    28.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-06T21:33:31.819787+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    25.99
+   ]
+  ],
+  "ahorro": 2.96,
+  "puntos": 13.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1621865",
+  "titulo": "Cartucho juego retro Evercade: Thalamus Collection 1",
+  "precio": 25.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1621865)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_cartucho-juego-retro-evercade-thalamus-collection-1-1621865.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172216997/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "5060990240553",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3358c6a3",
+  "slug": "cartucho-juego-retro-evercade-thalamus-collection-1-3358c6a3",
+  "precio_ref": 28.95,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    28.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-06T21:33:31.820398+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    25.99
    ]
   ],
   "ahorro": 2.96,
@@ -55127,90 +55106,6 @@
   "puntos": 11.3
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1611841",
-  "titulo": "Nintendo Switch Resident Evil 4 (Código en la caja)",
-  "precio": 17.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1611841)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-resident-evil-4-codigo-en-la-caja-1611841.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166122264/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "5055060981108",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "72dafdbb",
-  "slug": "nintendo-switch-resident-evil-4-codigo-en-la-caja-72dafdbb",
-  "precio_ref": 19.99,
-  "descuento": 10,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-06T09:24:27.802666+00:00",
-  "desde": "2026-12-05",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ],
-   [
-    "2026-12-05",
-    17.99
-   ]
-  ],
-  "ahorro": 2.0,
-  "puntos": 11.0
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1598716",
-  "titulo": "Funda Nintendo Switch 2 - Ardistel Blackfire Protection Pack 5in1, Para 2, Negro",
-  "precio": 17.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1598716)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_funda-nintendo-switch-2-ardistel-blackfire-protection-pack-5in1-para-nintendo-switch-2-negro-1598716.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_152496559/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "8431305034186",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ebcc517c",
-  "slug": "funda-nintendo-switch-2-ardistel-blackfire-protection-pack-5-ebcc517c",
-  "precio_ref": 19.99,
-  "descuento": 10,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-06T09:24:27.806744+00:00",
-  "desde": "2026-12-05",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ],
-   [
-    "2026-12-05",
-    17.99
-   ]
-  ],
-  "ahorro": 2.0,
-  "puntos": 11.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "61509",
   "titulo": "God of War III Remasterizado",
@@ -55407,45 +55302,89 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1542430",
-  "titulo": "PS5 Dragon Ball Z: Kakarot",
+  "id_tienda": "1598716",
+  "titulo": "Funda Nintendo Switch 2 - Ardistel Blackfire Protection Pack 5in1, Para 2, Negro",
   "precio": 17.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1542430)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-dragon-ball-z-kakarot-1542430.html)",
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1598716)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_funda-nintendo-switch-2-ardistel-blackfire-protection-pack-5in1-para-nintendo-switch-2-negro-1598716.html)",
   "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_98404643/fee_1500_1500_png",
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_152496559/fee_1500_1500_png",
   "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3391892024647",
+  "plataforma": "Switch 2",
+  "ean": "8431305034186",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "ac264986",
-  "slug": "ps5-dragon-ball-z-kakarot-ac264986",
-  "precio_ref": 19.95,
+  "clave": "ebcc517c",
+  "slug": "funda-nintendo-switch-2-ardistel-blackfire-protection-pack-5-ebcc517c",
+  "precio_ref": 19.99,
+  "ref": "tienda",
   "descuento": 10,
   "tienda_ref": "Xtralife",
   "otras": [
    [
     "Xtralife",
-    19.95
+    19.99
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-06T09:24:27.810145+00:00",
+  "visto": "2026-12-06T21:33:31.816091+00:00",
   "desde": "2026-12-05",
   "historial": [
    [
     "2026-12-04",
-    18.99
+    19.99
    ],
    [
     "2026-12-05",
     17.99
    ]
   ],
-  "ahorro": 1.96,
-  "puntos": 10.9
+  "ahorro": 2.0,
+  "puntos": 11.0
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1611841",
+  "titulo": "Nintendo Switch Resident Evil 4 (Código en la caja)",
+  "precio": 17.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1611841)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-resident-evil-4-codigo-en-la-caja-1611841.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166122264/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "5055060981108",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "72dafdbb",
+  "slug": "nintendo-switch-resident-evil-4-codigo-en-la-caja-72dafdbb",
+  "precio_ref": 19.99,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    19.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-06T21:33:31.819299+00:00",
+  "desde": "2026-12-05",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ],
+   [
+    "2026-12-05",
+    17.99
+   ]
+  ],
+  "ahorro": 2.0,
+  "puntos": 11.0
  },
  {
   "tienda": "MediaMarkt",
@@ -55488,6 +55427,49 @@
  },
  {
   "tienda": "MediaMarkt",
+  "id_tienda": "1542430",
+  "titulo": "PS5 Dragon Ball Z: Kakarot",
+  "precio": 17.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1542430)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-dragon-ball-z-kakarot-1542430.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_98404643/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "3391892024647",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ac264986",
+  "slug": "ps5-dragon-ball-z-kakarot-ac264986",
+  "precio_ref": 19.95,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    19.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-06T21:33:31.812303+00:00",
+  "desde": "2026-12-05",
+  "historial": [
+   [
+    "2026-12-04",
+    18.99
+   ],
+   [
+    "2026-12-05",
+    17.99
+   ]
+  ],
+  "ahorro": 1.96,
+  "puntos": 10.9
+ },
+ {
+  "tienda": "MediaMarkt",
   "id_tienda": "1598709",
   "titulo": "Protector Pantalla Nintendo Switch 2 - Ardistel Blackfire Tempered glass screen protector 9H, Transparente",
   "precio": 5.39,
@@ -55504,6 +55486,7 @@
   "clave": "1a34f1c0",
   "slug": "protector-pantalla-nintendo-switch-2-ardistel-blackfire-temp-1a34f1c0",
   "precio_ref": 5.99,
+  "ref": "tienda",
   "descuento": 10,
   "tienda_ref": "Xtralife",
   "otras": [
@@ -55513,7 +55496,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-06T09:24:27.808990+00:00",
+  "visto": "2026-12-06T21:33:31.810849+00:00",
   "desde": "2026-12-05",
   "historial": [
    [

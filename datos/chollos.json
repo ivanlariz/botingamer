@@ -1,6 +1,39 @@
 [
  {
   "tienda": "Xtralife",
+  "id_tienda": "112491",
+  "titulo": "EA SPORTS FC 27",
+  "precio": 39.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-112491)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fea-sports-fc-27%2F112491)",
+  "precio_antes": 74.95,
+  "imagen": "https://static.xtralife.com/conversions/D9C7-34M0710749-fullhd_w1920_h1080_q75-ps4fc27bolsa-1784903580.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5030931125546",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c3bd778a",
+  "slug": "ea-sports-fc-27-c3bd778a",
+  "precio_ref": 74.95,
+  "ref": "pvp",
+  "descuento": 47,
+  "otras": [
+   [
+    "MediaMarkt",
+    45.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-06T20:33:21.004403+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 35.0,
+  "puntos": 168.4,
+  "publicado": "2026-12-06T22:33:32.800154+01:00"
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "112490",
   "titulo": "EA SPORTS FC 27",
   "precio": 39.95,
