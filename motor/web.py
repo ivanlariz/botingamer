@@ -862,12 +862,15 @@ def pagina_telegram(actuales) -> str:
     ejemplos_html = (f'<section><h2 class="titulo-sec">🔥 Chollos que hemos encontrado hoy</h2><div class="rejilla">{ejemplos}</div></section>'
                      if ejemplos else "")
     canal, bot = f"https://t.me/{CANAL}", f"https://t.me/{BOT}?start=alertas"
+    # en el móvil se abre la app directamente (tg://): el navegador interno de Instagram/Facebook
+    # a menudo se queda en la página web de t.me y la gente no llega a unirse
+    canal_tg, bot_tg = f"tg://resolve?domain={CANAL}", f"tg://resolve?domain={BOT}&start=alertas"
     cuerpo = f"""<section class="heroe tg-heroe"><div class="ancho">
 <p class="sobretitulo">● Gratis · sin registro · sin email</p>
 <h1>Chollos gaming de verdad, <span>al momento en tu móvil.</span></h1>
 <p class="lead">Juegos, consolas y accesorios con rebaja real en tiendas españolas como Xtralife, MediaMarkt o Instant Gaming. Revisamos los precios cada 15 minutos, los comparamos con el precio anterior y te llegan por Telegram en cuanto aparecen. Y si buscas una PS5, te avisamos en cuanto repone.</p>
-<p class="tg-cta"><a class="btn-oro tg-unir" data-evento="canal" href="{canal}">📲 Unirme al canal gratis</a>
-<a class="btn-claro" data-evento="bot" href="{bot}">🔔 Crear una alerta de lo que busco</a></p>
+<p class="tg-cta"><a class="btn-oro tg-unir" data-evento="canal" data-tg="{canal_tg}" href="{canal}">📲 Unirme al canal gratis</a>
+<a class="btn-claro" data-evento="bot" data-tg="{bot_tg}" href="{bot}">🔔 Crear una alerta de lo que busco</a></p>
 <p class="tg-noticias">📱 ¿Telegram te muestra <b>«Añadir a Noticias»</b> en vez de «Unirse»? Tócalo: ya estás dentro. Para que los avisos te lleguen al momento, toca otra vez ese botón de abajo y pásalo a tus <b>Chats</b>.</p>
 <ul class="tg-ventajas"><li>✅ Solo rebajas de verdad, sin spam</li><li>🔕 Lo silencias o lo dejas cuando quieras</li><li>🔒 No vemos tu teléfono</li></ul>
 </div></section>
@@ -886,7 +889,7 @@ def pagina_telegram(actuales) -> str:
 <p>Es una app de mensajería gratuita, como WhatsApp. Instálala desde <a href="https://apps.apple.com/es/app/telegram-messenger/id686449807" rel="nofollow">App Store</a> o <a href="https://play.google.com/store/apps/details?id=org.telegram.messenger" rel="nofollow">Google Play</a>, vuelve a esta página y pulsa «Unirme al canal».</p>
 <p>Si al abrir el canal ves «Añadir a Noticias» (las versiones nuevas de Telegram lo ponen en lugar de «Unirse»), pulsa ese botón: te suscribe igual. Luego puedes moverlo a tus Chats desde ese mismo botón para que te lleguen las notificaciones.</p>
 <p>¿Prefieres no instalar nada? Todos los chollos están también en la web: <a href="/">ver los chollos de hoy</a> · <a href="/stock-ps5/">ver el stock de PS5</a>.</p>
-<p class="centro"><a class="btn-oro tg-unir" data-evento="canal" href="{canal}">📲 Unirme al canal gratis</a></p></section></div>
+<p class="centro"><a class="btn-oro tg-unir" data-evento="canal" data-tg="{canal_tg}" href="{canal}">📲 Unirme al canal gratis</a></p></section></div>
 <div class="tg-cookies" id="tg-cookies" hidden><p>Usamos la cookie de Meta (Facebook e Instagram) solo para medir si nuestros anuncios traen gente al canal. <a href="/cookies/">Más información</a></p>
 <p><button type="button" class="btn-claro" data-ck="no">Rechazar</button><button type="button" class="btn-claro" data-ck="si">Aceptar</button></p></div>
 <p class="centro tg-pref"><button type="button" class="enlace" id="tg-ck-cambiar">Cambiar mi elección de cookies</button></p>
@@ -902,10 +905,19 @@ caja.addEventListener("click",function(e){{var b=e.target.closest("[data-ck]");i
 try{{localStorage.setItem(K,b.dataset.ck)}}catch(_){{}}caja.hidden=true;if(b.dataset.ck==="si")cargar();}});
 document.getElementById("tg-ck-cambiar").addEventListener("click",function(){{
 try{{localStorage.removeItem(K)}}catch(_){{}}if(cargado){{location.reload();return}}caja.hidden=false;}});
+var movil=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+function ir(a){{
+if(!movil||!a.dataset.tg){{location.href=a.href;return}}
+// app de Telegram directamente; si en 1,5 s la página sigue a la vista (no hay app o el navegador no deja), t.me
+var t=setTimeout(function(){{if(!document.hidden)location.href=a.href}},1500);
+document.addEventListener("visibilitychange",function(){{if(document.hidden)clearTimeout(t)}},{{once:true}});
+location.href=a.dataset.tg;}}
 document.querySelectorAll("[data-evento]").forEach(function(a){{a.addEventListener("click",function(e){{
-if(!cargado||!window.fbq)return;e.preventDefault();
-fbq("track","Lead",{{content_name:a.dataset.evento==="bot"?"bot_alertas":"canal_telegram"}});
-setTimeout(function(){{location.href=a.href}},350);}});}});
+var lead=cargado&&window.fbq;
+if(!lead&&!movil)return;
+e.preventDefault();
+if(lead)fbq("track","Lead",{{content_name:a.dataset.evento==="bot"?"bot_alertas":"canal_telegram"}});
+setTimeout(function(){{ir(a)}},lead?350:0);}});}});
 }})();
 </script>"""
     estilo = """<meta name="robots" content="noindex,follow"><style>
