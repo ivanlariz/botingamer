@@ -836,6 +836,65 @@ def pagina_alertas() -> str:
                   "Crea alertas de precio gratis en Telegram: solo Switch 2, solo PS5 o el juego que buscas. Te avisamos por privado cuando baje.", "/alertas/")
 
 
+def pagina_telegram(actuales) -> str:
+    """/telegram/: página de llegada de los anuncios de Meta. Enseña lo que da el canal y lleva a unirse.
+    El píxel de Meta solo se carga si la persona acepta las cookies en el aviso de esta página (LSSI art. 22.2);
+    al pulsar «Unirme» o «Activar aviso» se manda el evento Lead para que Meta optimice por gente que se une."""
+    ejemplos = "".join(tarjeta(c) for c in actuales[:3])
+    ejemplos_html = (f'<section><h2 class="titulo-sec">Así son los avisos de hoy</h2><div class="rejilla">{ejemplos}</div></section>'
+                     if ejemplos else "")
+    canal, bot = f"https://t.me/{CANAL}", f"https://t.me/{BOT}?start=stock"
+    cuerpo = f"""<section class="heroe tg-heroe"><div class="ancho">
+<p class="sobretitulo">● Gratis · sin registro · sin email</p>
+<h1>La PS5 repone sin avisar. <span>Nosotros sí te avisamos.</span></h1>
+<p class="lead">Revisamos las tiendas españolas cada 15 minutos y te mandamos al momento por Telegram el stock de PS5 y los chollos de juegos, consolas y accesorios, comparados con su precio anterior.</p>
+<p class="tg-cta"><a class="btn-oro tg-unir" data-evento="canal" href="{canal}">📲 Unirme al canal gratis</a>
+<a class="btn-claro" data-evento="bot" href="{bot}">🔔 Solo avisarme del stock de PS5</a></p>
+<ul class="tg-ventajas"><li>✅ Solo rebajas de verdad, sin spam</li><li>🔕 Lo silencias o lo dejas cuando quieras</li><li>🔒 No vemos tu teléfono</li></ul>
+</div></section>
+<div class="ancho">{franja_stock_ps5()}
+{ejemplos_html}
+<section class="texto tg-sin"><h2>¿No tienes Telegram?</h2>
+<p>Es una app de mensajería gratuita, como WhatsApp. Instálala desde <a href="https://apps.apple.com/es/app/telegram-messenger/id686449807" rel="nofollow">App Store</a> o <a href="https://play.google.com/store/apps/details?id=org.telegram.messenger" rel="nofollow">Google Play</a>, vuelve a esta página y pulsa «Unirme al canal».</p>
+<p>¿Prefieres no instalar nada? Todos los chollos están también en la web: <a href="/">ver los chollos de hoy</a> · <a href="/stock-ps5/">ver el stock de PS5</a>.</p>
+<p class="centro"><a class="btn-oro tg-unir" data-evento="canal" href="{canal}">📲 Unirme al canal gratis</a></p></section></div>
+<div class="tg-cookies" id="tg-cookies" hidden><p>Usamos la cookie de Meta (Facebook e Instagram) solo para medir si nuestros anuncios traen gente al canal. <a href="/cookies/">Más información</a></p>
+<p><button type="button" class="btn-claro" data-ck="no">Rechazar</button><button type="button" class="btn-claro" data-ck="si">Aceptar</button></p></div>
+<p class="centro tg-pref"><button type="button" class="enlace" id="tg-ck-cambiar">Cambiar mi elección de cookies</button></p>
+<script>
+(function(){{
+var K="bg_ck_meta",P="{config.PIXEL_META}",caja=document.getElementById("tg-cookies"),cargado=false;
+function cargar(){{if(cargado)return;cargado=true;
+!function(f,b,e,v,n,t,s){{if(f.fbq)return;n=f.fbq=function(){{n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)}};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+fbq("init",P);fbq("track","PageView");}}
+var v=null;try{{v=localStorage.getItem(K)}}catch(e){{}}
+if(v==="si")cargar();else if(v!=="no")caja.hidden=false;
+caja.addEventListener("click",function(e){{var b=e.target.closest("[data-ck]");if(!b)return;
+try{{localStorage.setItem(K,b.dataset.ck)}}catch(_){{}}caja.hidden=true;if(b.dataset.ck==="si")cargar();}});
+document.getElementById("tg-ck-cambiar").addEventListener("click",function(){{
+try{{localStorage.removeItem(K)}}catch(_){{}}if(cargado){{location.reload();return}}caja.hidden=false;}});
+document.querySelectorAll("[data-evento]").forEach(function(a){{a.addEventListener("click",function(e){{
+if(!cargado||!window.fbq)return;e.preventDefault();
+fbq("track","Lead",{{content_name:a.dataset.evento==="bot"?"bot_stock_ps5":"canal_telegram"}});
+setTimeout(function(){{location.href=a.href}},350);}});}});
+}})();
+</script>"""
+    estilo = """<meta name="robots" content="noindex,follow"><style>
+.tg-heroe .ancho{max-width:760px;text-align:center}.tg-heroe h1 span{color:var(--oro)}
+.tg-cta{display:flex;flex-direction:column;gap:12px;align-items:center;margin:22px 0 10px}
+.tg-cta .tg-unir{font-size:1.25rem;padding:16px 30px}
+.tg-ventajas{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;color:#dfe6ef}
+.tg-sin{max-width:760px;margin:30px auto}
+.tg-cookies{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:560px;margin:0 auto;background:var(--azul-osc);color:#fff;border:2px solid var(--oro);border-radius:14px;padding:14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.tg-cookies a{color:var(--oro-claro)}.tg-cookies p{margin:0 0 10px}.tg-cookies p:last-child{display:flex;gap:10px;margin:0}
+.tg-cookies button{flex:1;cursor:pointer}
+.tg-pref .enlace{background:none;border:0;color:var(--azul);text-decoration:underline;cursor:pointer;font-size:.9rem}
+</style>"""
+    return pagina(f"Únete al canal de {config.MARCA}: stock de PS5 y chollos al momento", cuerpo,
+                  "Te avisamos por Telegram, gratis y al momento, del stock de PS5 y de los chollos gaming de tiendas españolas.",
+                  "/telegram/", extra_head=estilo)
+
+
 def pagina_afiliacion() -> str:
     cuerpo = f"""<div class="ancho estrecho"><nav class="migas"><a href="/">Inicio</a> › Cómo nos financiamos</nav>
 <section class="texto"><h1>Cómo nos financiamos</h1>
@@ -887,7 +946,7 @@ def pagina_privacidad() -> str:
 <h2>Responsable</h2>
 {_titular()}
 <h2>La web no te pide datos</h2>
-<p>Para usar botingamer.es no hace falta registrarse ni rellenar ningún formulario, y no usamos herramientas de analítica ni publicidad que te sigan. Nuestro proveedor de alojamiento y red (Cloudflare) registra datos técnicos de las visitas, como la dirección IP, para servir la web y protegerla de ataques.</p>
+<p>Para usar botingamer.es no hace falta registrarse ni rellenar ningún formulario, y no usamos herramientas de analítica ni publicidad que te sigan, salvo en la página <a href="/telegram/">/telegram/</a> y solo si lo aceptas: ahí, con tu consentimiento (art. 6.1.a RGPD), el píxel de Meta envía a Meta Platforms Ireland Ltd. que visitaste la página y si pulsaste «Unirme al canal», para medir nuestros anuncios. Detalles en la <a href="/cookies/">política de cookies</a>. Nuestro proveedor de alojamiento y red (Cloudflare) registra datos técnicos de las visitas, como la dirección IP, para servir la web y protegerla de ataques.</p>
 <h2>Canal y bot de Telegram</h2>
 <p>Si usas nuestro bot de Telegram para crear alertas de precio o votas en los botones de las publicaciones, guardamos tu identificador numérico de Telegram junto con tus alertas o tu voto. No vemos tu teléfono. Usamos esos datos solo para avisarte de las ofertas que has pedido y contar los votos.</p>
 <ul><li><b>Base legal:</b> tu consentimiento al usar el bot (art. 6.1.a RGPD).</li>
@@ -924,7 +983,9 @@ def pagina_terminos() -> str:
 def pagina_cookies() -> str:
     texto = f"""<p>Las cookies son pequeños archivos que una web guarda en tu navegador.</p>
 <h2>Qué cookies usa {config.MARCA}</h2>
-<p><b>No usamos cookies de analítica, publicidad ni redes sociales.</b> Por eso no te mostramos ningún aviso para aceptarlas.</p>
+<p><b>En casi toda la web no usamos cookies de analítica, publicidad ni redes sociales.</b> Por eso no te mostramos ningún aviso para aceptarlas.</p>
+<h2>Única excepción: la página del canal de Telegram</h2>
+<p>En <a href="/telegram/">botingamer.es/telegram</a>, la página a la que llevan nuestros anuncios de Facebook e Instagram, te preguntamos si aceptas el píxel de Meta. <b>Solo si pulsas «Aceptar»</b> se carga y guarda sus cookies (por ejemplo <code>_fbp</code>, hasta 90 días). Las usamos únicamente para medir si nuestros anuncios traen gente al canal: Meta Platforms Ireland Ltd. recibe que visitaste la página y si pulsaste «Unirme al canal». Si pulsas «Rechazar», no se carga nada. Puedes cambiar tu elección cuando quieras con el enlace «Cambiar mi elección de cookies» de esa página. Guardamos tu elección en tu propio navegador (almacenamiento local).</p>
 <p>Nuestro proveedor de red, Cloudflare, puede poner cookies técnicas (por ejemplo <code>__cf_bm</code>) para distinguir personas de robots y proteger la web. Son necesarias para que la web funcione y, según el artículo 22.2 de la LSSI, no requieren consentimiento.</p>
 <h2>Al salir a una tienda</h2>
 <p>Cuando pulsas un enlace de una oferta vas a la web de la tienda, que puede usar sus propias cookies, incluida la de afiliación que le indica que llegaste desde {config.MARCA}. Esas cookies son de la tienda y se rigen por su política de cookies.</p>
@@ -1368,6 +1429,7 @@ def generar():
 
     escribir("/", portada(actuales))
     escribir("/alertas/", pagina_alertas())
+    escribir("/telegram/", pagina_telegram(actuales))  # llegada de anuncios: noindex, fuera del sitemap
     try:
         juegos_gratis = gratis.actuales()
     except Exception as e:  # sin la página de gratis la web se publica igual

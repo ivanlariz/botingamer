@@ -14,6 +14,7 @@ ESTATICO = RAIZ / "estatico"
 DOMINIO = "https://botingamer.es"
 BOT_URL = "https://botingamer-bot.dosmediabilbao.workers.dev"  # Worker del bot (alertas y /amazon)
 MARCA = "Botín Gamer"
+PIXEL_META = "1195574399487349"  # conjunto de datos «Botín Gamer web»; solo en /telegram/ y con consentimiento
 
 # Titular de la web para el aviso legal y la privacidad (LSSI art. 10).
 # Datos tal como los publica Dosmedia en https://www.dosmedia.com/aviso-legal/
@@ -24,7 +25,7 @@ TITULAR = {
     "email": "ivan@dosmedia.com",
     "registro": "Registro Mercantil de Bizkaia, tomo BI-781, folio 176, hoja BI-10725-B",
 }
-LEGAL_FECHA = "4 de diciembre de 2026"
+LEGAL_FECHA = "6 de diciembre de 2026"
 
 # --- Telegram ---
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
