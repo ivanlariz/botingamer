@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-06T19:08:22.866918+00:00",
+ "cuando": "2026-12-06T19:18:14.165664+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 760,
-   "anuncios": 23
+  "PS5 Pro": {
+   "mediana": 1199,
+   "anuncios": 9
   },
   "PS5 con lector": {
    "mediana": 700,
    "anuncios": 78
   },
-  "PS5 Pro": {
-   "mediana": 1220,
-   "anuncios": 7
+  "PS5 Digital": {
+   "mediana": 750,
+   "anuncios": 21
   }
  },
  "anuncios": {
@@ -1383,6 +1383,21 @@
    "subido": 1796583490194,
    "segunda_mano": true,
    "detectado": "2026-12-06T19:05:07.815982+00:00"
+  },
+  "nz0878od0e6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nz0878od0e6o",
+   "titulo": "Consola PlayStation 5 (PS5) con un mando",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-un-mando-1331976499",
+   "ciudad": "Urbanizacion Cumbres de San Antonio",
+   "valoraciones": 38,
+   "ventas": 40,
+   "nota": null,
+   "subido": 1796583791266,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T19:18:14.165664+00:00"
   }
  }
 }
