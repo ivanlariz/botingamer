@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-06T23:33:06.975705+00:00",
+ "cuando": "2026-12-06T23:48:05.923497+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 67
-  },
-  "PS5 Digital": {
-   "mediana": 745,
-   "anuncios": 28
+   "anuncios": 69
   },
   "PS5 Pro": {
    "mediana": 1050,
-   "anuncios": 8
+   "anuncios": 10
+  },
+  "PS5 Digital": {
+   "mediana": 750,
+   "anuncios": 27
   }
  },
  "anuncios": {
@@ -1574,6 +1574,36 @@
    "subido": 1796599814529,
    "segunda_mano": true,
    "detectado": "2026-12-06T23:33:06.975705+00:00"
+  },
+  "v6gp8p998m6e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "v6gp8p998m6e",
+   "titulo": "Sony PlayStation 5 Pro (PS5 Pro)",
+   "precio": 880.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-pro-ps5-pro-1332051816",
+   "ciudad": "Elizondo",
+   "valoraciones": 30,
+   "ventas": 22,
+   "nota": null,
+   "subido": 1796600258200,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T23:48:05.923497+00:00"
+  },
+  "qjwrmrkkge6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrmrkkge6o",
+   "titulo": "Consola PlayStation 5 Slim",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-slim-1332051577",
+   "ciudad": "Carballo",
+   "valoraciones": 57,
+   "ventas": 69,
+   "nota": null,
+   "subido": 1796600127876,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T23:48:05.923497+00:00"
   }
  }
 }
