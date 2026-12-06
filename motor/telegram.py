@@ -1,6 +1,7 @@
 """Publica chollos en el canal de Telegram con el bot @BotinGamerBot."""
 import html
 import json
+import re
 
 import requests
 
@@ -77,11 +78,44 @@ def teclado(c: dict) -> dict:
     ]}
 
 
+# Canales temáticos: cada chollo sale en @BotinGamer y, además, en el canal de su nicho (6-dic-2026).
+_PC = re.compile(r"\b(teclado|rat[oó]n|monitor|gr[aá]fica|rtx|radeon|ssd|nvme|port[aá]til gaming|pc gaming|"
+                 r"alfombrilla|webcam|micr[oó]fono|silla gaming|torre|placa base|procesador|ryzen|intel core|steam deck)\b", re.I)
+
+
+def nichos(c: dict) -> list[str]:
+    """Canales temáticos donde también va este chollo (solo en producción)."""
+    if config.MODO != "produccion":
+        return []
+    from motor.web import plat_slug
+    p = plat_slug(c)
+    fuera = []
+    if p == "retro" and config.CANAL_RETRO:
+        fuera.append(config.CANAL_RETRO)
+    if p in ("switch", "switch-2") and config.CANAL_SWITCH:
+        fuera.append(config.CANAL_SWITCH)
+    if (p == "pc" or (not p and _PC.search(c.get("titulo", "")))) and config.CANAL_PC:
+        fuera.append(config.CANAL_PC)
+    return fuera
+
+
 def publicar(c: dict) -> bool:
     chat = destino()
     if not chat or not config.TOKEN:
         print(f"[telegram] sin destino (MODO={config.MODO}); no se publica: {c['titulo']}")
         return False
+    ok = enviar(c, chat)
+    if ok:
+        for extra in nichos(c):
+            try:
+                if not enviar(c, extra):
+                    print(f"[telegram] no salió en {extra}")
+            except Exception as e:
+                print(f"[telegram] {extra}: {type(e).__name__}")
+    return ok
+
+
+def enviar(c: dict, chat: str) -> bool:
     base = f"https://api.telegram.org/bot{config.TOKEN}"
     texto = texto_post(c)
     botones = json.dumps(teclado(c))

@@ -30,6 +30,10 @@ LEGAL_FECHA = "4 de diciembre de 2026"
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 CANAL = os.environ.get("TELEGRAM_CANAL", "@BotinGamer")
 CANAL_PRUEBAS = os.environ.get("TELEGRAM_CANAL_PRUEBAS", "")
+# canales temáticos (vacío = no se usa). El bot tiene que ser admin con permiso de publicar.
+CANAL_RETRO = os.environ.get("TELEGRAM_CANAL_RETRO", "@BotinGamerRetro")
+CANAL_SWITCH = os.environ.get("TELEGRAM_CANAL_SWITCH", "@BotinGamerSwitch")
+CANAL_PC = os.environ.get("TELEGRAM_CANAL_PC", "@BotinGamerPC")
 # "pruebas" publica en el canal privado; "produccion" en el público; "off" no publica.
 MODO = os.environ.get("MODO", "pruebas").strip().lower()
 # el workflow pone DESPLEGAR=1 cuando toca publicar la web (cada ~2 h)
