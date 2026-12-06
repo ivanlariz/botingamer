@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-06T18:51:29.337137+00:00",
+ "cuando": "2026-12-06T18:59:02.131002+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 76
+   "anuncios": 77
+  },
+  "PS5 Digital": {
+   "mediana": 760,
+   "anuncios": 23
   },
   "PS5 Pro": {
    "mediana": 1220,
    "anuncios": 7
-  },
-  "PS5 Digital": {
-   "mediana": 755,
-   "anuncios": 22
   }
  },
  "anuncios": {
@@ -873,7 +873,8 @@
    "nota": null,
    "subido": 1796552046389,
    "segunda_mano": true,
-   "detectado": "2026-12-06T10:19:37.555413+00:00"
+   "detectado": "2026-12-06T10:19:37.555413+00:00",
+   "fuera": "2026-12-06T18:59:02.131002+00:00"
   },
   "8j3838y048z9": {
    "tienda": "Wallapop",
@@ -1351,6 +1352,21 @@
    "segunda_mano": true,
    "detectado": "2026-12-06T18:33:17.827148+00:00",
    "fuera": "2026-12-06T18:48:15.891661+00:00"
+  },
+  "wzyrdrp5px65": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzyrdrp5px65",
+   "titulo": "Consola PlayStation 5 (PS5) Fat",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-fat-1331972744",
+   "ciudad": "Huétor Vega",
+   "valoraciones": 38,
+   "ventas": 39,
+   "nota": null,
+   "subido": 1796583147841,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T18:59:02.131002+00:00"
   }
  }
 }
