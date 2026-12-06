@@ -83,6 +83,19 @@ _PC = re.compile(r"\b(teclado|rat[oó]n|monitor|gr[aá]fica|rtx|radeon|ssd|nvme|
                  r"alfombrilla|webcam|micr[oó]fono|silla gaming|torre|placa base|procesador|ryzen|intel core|steam deck)\b", re.I)
 
 
+# Retro: consolitas y emuladores portátiles, mini consolas y todo lo de los 2000 para atrás (petición 6-dic-2026)
+_RETRO = re.compile(r"\b(retro|evercade|anbernic|miyoo|retroid|trimui|powkiddy|8bitdo|consolita|mini ?consola|"
+                    r"consola (port[aá]til )?(retro|cl[aá]sica)|emulador(es)?|arcade|recalbox|retropie|"
+                    r"nes|snes|super nintendo|nintendo 64|n64|gamecube|game ?boy|gba|"
+                    r"mega ?drive|master system|dreamcast|saturn|neo ?geo|atari|commodore|amiga|spectrum|"
+                    r"ps1|psone|playstation (1|one|classic|2)|ps2)\b", re.I)
+
+
+def es_retro(c: dict) -> bool:
+    from motor.web import plat_slug
+    return plat_slug(c) == "retro" or bool(_RETRO.search(c.get("titulo", "")))
+
+
 def nichos(c: dict) -> list[str]:
     """Canales temáticos donde también va este chollo (solo en producción)."""
     if config.MODO != "produccion":
@@ -90,7 +103,7 @@ def nichos(c: dict) -> list[str]:
     from motor.web import plat_slug
     p = plat_slug(c)
     fuera = []
-    if p == "retro" and config.CANAL_RETRO:
+    if es_retro(c) and config.CANAL_RETRO:
         fuera.append(config.CANAL_RETRO)
     if p in ("switch", "switch-2") and config.CANAL_SWITCH:
         fuera.append(config.CANAL_SWITCH)
