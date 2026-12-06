@@ -263,6 +263,14 @@ async function comando(env, chat, texto) {
       (desc.ok ? " Descripción actualizada." : ` Descripción sin cambiar: ${desc.description}.`));
   }
 
+  if (orden === "/tiktok") { // enlace de un solo uso para conectar la cuenta de TikTok (Content Posting API)
+    if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
+    if (!env.TIKTOK_CLIENT_KEY || !env.TIKTOK_CLIENT_SECRET) return responder(env, chat, "Falta configurar la app de TikTok (TIKTOK_CLIENT_KEY y TIKTOK_CLIENT_SECRET).");
+    const enlace = await enlaceTiktok(env, "https://botingamer-bot.dosmediabilbao.workers.dev");
+    return responder(env, chat, "Abre este enlace con la cuenta de TikTok de Botín Gamer (caduca en 15 min):", {
+      reply_markup: { inline_keyboard: [[{ text: "🎵 Conectar TikTok", url: enlace }]] } });
+  }
+
   if (orden === "/foto") { // pone el logo como foto del canal: /foto [@canal]
     if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
     const destino = arg.trim() || env.CANAL;
@@ -820,6 +828,58 @@ async function lanzarMotor(env) {
   if (!r.ok) console.log("lanzarMotor", r.status, await r.text());
 }
 
+// ---------- TikTok (Content Posting API oficial) ----------
+// /tiktok (solo admin) da un enlace de un solo uso para conectar la cuenta @botingamer.es; TikTok vuelve a
+// /tiktok/callback y el permiso (refresh token, 1 año) se guarda en KV. GitHub pide un token fresco a
+// /tiktok/token con una clave derivada del token del bot, que ya tiene, y sube el vídeo (motor/tiktok.py).
+const TT_SCOPES = "user.info.basic,video.publish,video.upload";
+
+async function claveTiktok(env) {
+  const h = await crypto.subtle.digest("SHA-256", new TextEncoder().encode("botingamer-tiktok:" + env.TELEGRAM_BOT_TOKEN));
+  return [...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 48);
+}
+
+async function enlaceTiktok(env, origen) {
+  const estado = crypto.randomUUID();
+  await env.ALERTAS.put("tt-estado:" + estado, "1", { expirationTtl: 900 });
+  const q = new URLSearchParams({ client_key: env.TIKTOK_CLIENT_KEY, scope: TT_SCOPES, response_type: "code",
+    redirect_uri: `${origen}/tiktok/callback`, state: estado });
+  return `https://www.tiktok.com/v2/auth/authorize/?${q}`;
+}
+
+async function tokenTiktok(env, params) {
+  const r = await fetch("https://open.tiktokapis.com/v2/oauth/token/", {
+    method: "POST", headers: { "content-type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({ client_key: env.TIKTOK_CLIENT_KEY, client_secret: env.TIKTOK_CLIENT_SECRET, ...params }),
+  });
+  const d = await r.json();
+  if (!d.access_token) throw new Error("TikTok: " + (d.error_description || d.error || r.status));
+  const guardado = { access_token: d.access_token, refresh_token: d.refresh_token, open_id: d.open_id,
+    expira: Date.now() + (d.expires_in - 600) * 1000 };
+  await env.ALERTAS.put("tiktok", JSON.stringify(guardado));
+  return guardado;
+}
+
+async function rutasTiktok(env, url, req) {
+  if (url.pathname === "/tiktok/callback") {
+    const estado = url.searchParams.get("state");
+    if (!estado || !(await env.ALERTAS.get("tt-estado:" + estado))) return new Response("Enlace caducado: pide otro con /tiktok", { status: 400 });
+    await env.ALERTAS.delete("tt-estado:" + estado);
+    if (url.searchParams.get("error")) return new Response("TikTok no dio permiso: " + url.searchParams.get("error_description"), { status: 400 });
+    await tokenTiktok(env, { code: url.searchParams.get("code"), grant_type: "authorization_code", redirect_uri: `${url.origin}/tiktok/callback` });
+    if (env.ADMIN_ID) await responder(env, env.ADMIN_ID, "✅ TikTok conectado: los vídeos se publicarán solos.");
+    return new Response("✅ TikTok conectado con Botín Gamer. Ya puedes cerrar esta pestaña.", { headers: { "content-type": "text/plain; charset=utf-8" } });
+  }
+  if (url.pathname === "/tiktok/token" && req.method === "POST") {
+    if (req.headers.get("X-Clave") !== (await claveTiktok(env))) return new Response("no", { status: 401 });
+    let t = await env.ALERTAS.get("tiktok", "json");
+    if (!t) return Response.json({ error: "sin conectar: manda /tiktok al bot" }, { status: 404 });
+    if (Date.now() > t.expira) t = await tokenTiktok(env, { grant_type: "refresh_token", refresh_token: t.refresh_token });
+    return Response.json({ access_token: t.access_token });
+  }
+  return null;
+}
+
 // ---------- entrada ----------
 
 export default {
@@ -839,6 +899,14 @@ export default {
       // nombre distinto del canal para encontrarlo fácil en el buscador de Telegram
       const n = await tg(env, "setMyName", { name: "Botín Gamer Bot 🔔 Alertas" });
       return Response.json({ webhook: w.ok, comandos: c.ok, nombre: n.ok || n.description, descripcion: w.description });
+    }
+    if (url.pathname.startsWith("/tiktok/")) {
+      try {
+        const r = await rutasTiktok(env, url, req);
+        if (r) return r;
+      } catch (e) {
+        return new Response(String(e.message || e), { status: 502 });
+      }
     }
     if (url.pathname === "/manuales.json") {
       return Response.json(await manualesVigentes(env), { headers: { "cache-control": "no-store" } });

@@ -236,7 +236,7 @@ def pie() -> str:
 <div><h3>Categorías</h3><ul>{cats}</ul></div>
 <div><h3>Botín Gamer</h3><ul><li><a href="/alertas/">Alertas de precio</a></li><li><a href="/precios/">Precio de consolas hoy</a></li><li><a href="/stock-ps5/">¿Hay stock de PS5?</a></li><li><a href="/juegos-gratis/">Juegos gratis hoy</a></li><li><a href="/mejores-chollos-semana/">Mejores chollos de la semana</a></li><li><a href="/blog/">Blog</a></li><li><a href="https://t.me/{CANAL}">Canal de Telegram</a></li>
 <li><a href="https://t.me/BotinGamerRetro">Canal retro</a></li><li><a href="https://t.me/BotinGamerSwitch">Canal Switch</a></li><li><a href="https://t.me/BotinGamerPC">Canal PC</a></li><li><a href="/afiliacion/">Cómo nos financiamos</a></li></ul></div>
-</div><div class="ancho pie-legal">Los enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. Los precios pueden cambiar en cualquier momento; manda el de la tienda.<br><a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · <a href="/cookies/">Cookies</a></div></footer>"""
+</div><div class="ancho pie-legal">Los enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. Los precios pueden cambiar en cualquier momento; manda el de la tienda.<br><a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · <a href="/terminos/">Términos</a> · <a href="/cookies/">Cookies</a></div></footer>"""
 
 
 def _version(nombre: str) -> str:
@@ -893,12 +893,32 @@ def pagina_privacidad() -> str:
 <ul><li><b>Base legal:</b> tu consentimiento al usar el bot (art. 6.1.a RGPD).</li>
 <li><b>Conservación:</b> las alertas, hasta que las borres con /borrar; los votos, 14 días.</li>
 <li><b>Dónde se guardan:</b> en los servidores de Cloudflare, que cumple el RGPD y las cláusulas contractuales tipo de la Comisión Europea para transferencias fuera de la UE. Telegram trata tus datos según su propia política de privacidad.</li></ul>
+<h2>Publicación en TikTok</h2>
+<p>Publicamos nuestros propios vídeos en nuestra cuenta de TikTok con la API oficial de TikTok (Content Posting API). La aplicación solo accede a la cuenta de {config.MARCA}: guarda el permiso de acceso que da TikTok en Cloudflare para poder subir los vídeos y no recoge datos de otros usuarios de TikTok.</p>
 <h2>Compras en las tiendas</h2>
 <p>Cuando pulsas un enlace y compras, la compra la gestiona la tienda: no recibimos tus datos personales ni de pago. La tienda o la red de afiliados solo nos informa de que hubo una venta y de la comisión.</p>
 <h2>Tus derechos</h2>
 <p>Puedes pedir acceso, rectificación, supresión, oposición, limitación y portabilidad de tus datos escribiendo a {E(t['email'])}. En el bot también puedes borrar tus alertas tú mismo con /borrar todo. Si crees que no hemos atendido bien tu petición, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
 <p>No vendemos ni cedemos tus datos a nadie, salvo obligación legal.</p>"""
     return _legal("privacidad", "Política de privacidad", texto, f"Qué datos trata {config.MARCA} y cómo ejercer tus derechos.")
+
+
+def pagina_terminos() -> str:
+    t = config.TITULAR
+    texto = f"""<p>Estas condiciones regulan el uso de la web, el canal y el bot de Telegram y las cuentas en redes sociales de {config.MARCA}, cuyo titular es {E(t['nombre'])} (más datos en el <a href="/aviso-legal/">aviso legal</a>).</p>
+<h2>El servicio</h2>
+<p>{config.MARCA} recopila y publica ofertas de videojuegos, consolas y accesorios, avisos de stock y vídeos informativos hechos con nuestros propios datos. Es gratuito y no requiere registro. No vendemos productos: la compra se hace siempre en la tienda, que es la responsable de la venta.</p>
+<h2>Uso permitido</h2>
+<p>Puedes usar el contenido para informarte y compartir los enlaces. No está permitido copiar de forma masiva los datos de la web ni usar el bot para enviar spam o automatizar peticiones abusivas.</p>
+<h2>Vídeos y redes sociales</h2>
+<p>Los vídeos que publicamos en TikTok, Instagram y otras redes se generan de forma automática a partir de nuestros datos de precios y stock. Los que incluyen personajes creados con inteligencia artificial van etiquetados como tales. Publicamos solo en nuestras propias cuentas, a través de las herramientas oficiales de cada red.</p>
+<h2>Exactitud de la información</h2>
+<p>Los precios y el stock se comprueban automáticamente y pueden cambiar en cualquier momento. El dato válido es siempre el de la tienda. No respondemos de errores en los datos que facilitan las tiendas.</p>
+<h2>Cambios y contacto</h2>
+<p>Podemos actualizar estas condiciones; la versión vigente es siempre la publicada aquí. Para cualquier consulta escribe a {E(t['email'])}.</p>
+<h2>Legislación aplicable</h2>
+<p>Estas condiciones se rigen por la legislación española.</p>"""
+    return _legal("terminos", "Términos y condiciones", texto, f"Condiciones de uso de {config.MARCA}.")
 
 
 def pagina_cookies() -> str:
@@ -1368,8 +1388,9 @@ def generar():
     escribir("/afiliacion/", pagina_afiliacion())
     escribir("/aviso-legal/", pagina_aviso_legal())
     escribir("/privacidad/", pagina_privacidad())
+    escribir("/terminos/", pagina_terminos())
     escribir("/cookies/", pagina_cookies())
-    urls = ["/", "/alertas/", "/juegos-gratis/", "/stock-ps5/", "/mejores-chollos-semana/", "/afiliacion/", "/aviso-legal/", "/privacidad/", "/cookies/"] + rutas_blog
+    urls = ["/", "/alertas/", "/juegos-gratis/", "/stock-ps5/", "/mejores-chollos-semana/", "/afiliacion/", "/aviso-legal/", "/privacidad/", "/terminos/", "/cookies/"] + rutas_blog
 
     modelos = cargar(CONSOLAS, {})
     if modelos:
