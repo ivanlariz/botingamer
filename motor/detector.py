@@ -39,8 +39,8 @@ def ahora() -> datetime:
 
 
 def excluido(tienda: str, titulo: str) -> bool:
-    patron = config.EXCLUIR.get(tienda)
-    return bool(patron and re.search(patron, titulo, re.I))
+    patrones = [config.EXCLUIR.get(tienda), config.EXCLUIR.get("*")]
+    return any(p and re.search(p, titulo, re.I) for p in patrones)
 
 
 def analizar(productos: list[Producto]) -> list[dict]:

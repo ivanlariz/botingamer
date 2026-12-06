@@ -71,8 +71,8 @@ DESCUENTO_MINIMO = 15        # % de rebaja respecto al precio de referencia
 DESCUENTO_ENTRE_TIENDAS = 10  # % más barato que la tienda más barata de las demás (mismo EAN)
 DESCUENTO_MAXIMO = 90        # por encima, casi siempre es un error del feed
 PRECIO_MINIMO = 5.0          # descarta baratijas
-# productos que no se publican (ni canal ni web): tienda -> regex del título
-EXCLUIR = {"ToysRus": r"funko"}   # el usuario no quiere los Funko de ToysRus (5-dic-2026)
+# productos que no se publican (ni canal ni web): tienda -> regex del título («*» = todas las tiendas)
+EXCLUIR = {"*": r"funko"}   # el usuario no quiere Funko de ninguna tienda (6-dic-2026)
 DIAS_SIN_REPETIR = 7         # no repetir producto salvo que baje más
 CADUCIDAD_COLA_HORAS = 12    # un chollo en cola más viejo que esto se descarta
 MAX_EN_WEB = 600             # chollos vigentes que se muestran en la web
