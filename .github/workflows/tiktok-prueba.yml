@@ -9,6 +9,10 @@ on:
         description: "Ruta del vídeo en el repo"
         type: string
         default: recursos/reservas-dic.mp4
+      publish_id:
+        description: "Solo consultar el estado de esta subida (vacío = subir el vídeo)"
+        type: string
+        default: ""
       modo:
         type: choice
         options: [borrador, directo]
@@ -30,4 +34,6 @@ jobs:
       - run: pip install -r requirements.txt
       - env:
           VIDEO: ${{ inputs.video }}
-        run: python -m motor.tiktok "$VIDEO"
+          PID: ${{ inputs.publish_id }}
+        run: |
+          if [ -n "$PID" ]; then python -m motor.tiktok --estado "$PID"; else python -m motor.tiktok "$VIDEO"; fi

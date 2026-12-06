@@ -79,9 +79,14 @@ def publicar(ruta: str, texto: str | None = None) -> str | None:
         raise RuntimeError(f"subida: {r.status_code} {r.text[:300]}")
 
     pid = d["publish_id"]
+    visto = None
     for _ in range(60):  # hasta 5 min
         time.sleep(5)
-        estado = _post(token, "/post/publish/status/fetch/", {"publish_id": pid}).get("status")
+        info = _post(token, "/post/publish/status/fetch/", {"publish_id": pid})
+        estado = info.get("status")
+        if estado != visto:
+            print(f"[tiktok] estado: {info}", flush=True)
+            visto = estado
         if estado in ("PUBLISH_COMPLETE", "SEND_TO_USER_INBOX"):
             print(f"[tiktok] {video.name}: {estado} ({modo})")
             if modo == "borrador":
@@ -93,6 +98,17 @@ def publicar(ruta: str, texto: str | None = None) -> str | None:
     return pid
 
 
+def estado(pid: str) -> None:
+    """Muestra lo que dice TikTok de una subida (estado y motivo de fallo)."""
+    token = _token()
+    if token:
+        print(f"[tiktok] {pid}: {_post(token, '/post/publish/status/fetch/', {'publish_id': pid})}")
+
+
 if __name__ == "__main__":
-    for ruta in sys.argv[1:]:
-        publicar(ruta)
+    if sys.argv[1:2] == ["--estado"]:
+        for pid in sys.argv[2:]:
+            estado(pid)
+    else:
+        for ruta in sys.argv[1:]:
+            publicar(ruta)
