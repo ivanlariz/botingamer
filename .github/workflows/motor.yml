@@ -52,8 +52,11 @@ jobs:
       MODO: ${{ vars.MODO || 'pruebas' }}
       DESPLEGAR: "1"   # GitHub Pages: la web se publica en cada pasada
     steps:
+      # siempre lo último de main: si la pasada la lanzó un push, github.sha puede ser anterior al commit
+      # de datos de la pasada previa y volvería a publicar chollos ya enviados (pasó el 6-dic)
       - uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 1
 
       - uses: actions/setup-python@v5
