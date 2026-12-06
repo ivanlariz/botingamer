@@ -1,22 +1,6 @@
 [
  {
   "tipo": "reserva",
-  "ean": "5060990242526",
-  "nombre": "NEOGEO Arcade 5 A25 Evercade (SP)",
-  "pvp": 29.99,
-  "imagen": "https://www.todoconsolas.com/466083-large_default/neogeo_arcade_5_a25_evercade_sp_285296.jpg",
-  "salida": "25/02/27",
-  "tiendas": [
-   {
-    "tienda": "TodoConsolas",
-    "precio": 27.95,
-    "url": "https://www.todoconsolas.com/juegos-evercade/218557-neogeo_arcade_5_a25_evercade_sp_285296-5060990242526.html"
-   }
-  ],
-  "detectado": "2026-12-06T20:03:14.540000+00:00"
- },
- {
-  "tipo": "reserva",
   "ean": "5060990242977",
   "nombre": "Indie Heroes 5 55 Evercade (SP)",
   "pvp": 29.95,
