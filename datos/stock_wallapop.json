@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-06T16:18:13.708044+00:00",
+ "cuando": "2026-12-06T16:33:14.946883+00:00",
  "mercado": {
   "PS5 Digital": {
-   "mediana": 730,
-   "anuncios": 20
+   "mediana": 720,
+   "anuncios": 19
   },
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 76
+   "anuncios": 77
   },
   "PS5 Pro": {
    "mediana": 1075,
@@ -1195,6 +1195,36 @@
    "subido": 1796572242988,
    "segunda_mano": true,
    "detectado": "2026-12-06T15:54:53.594993+00:00"
+  },
+  "w67vqv9v156x": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67vqv9v156x",
+   "titulo": "PlayStation 5 Slim con 2 mandos",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-con-2-mandos-1331918728",
+   "ciudad": "Valencia",
+   "valoraciones": 6,
+   "ventas": 16,
+   "nota": null,
+   "subido": 1796574332208,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T16:33:14.946883+00:00"
+  },
+  "ejkm1mw44yzx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "ejkm1mw44yzx",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1331915971",
+   "ciudad": "Badajoz",
+   "valoraciones": 45,
+   "ventas": 77,
+   "nota": null,
+   "subido": 1796573840272,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T16:33:14.946883+00:00"
   }
  }
 }
