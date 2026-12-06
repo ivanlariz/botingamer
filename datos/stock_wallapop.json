@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-06T20:33:15.690718+00:00",
+ "cuando": "2026-12-06T20:48:17.818553+00:00",
  "mercado": {
+  "PS5 Digital": {
+   "mediana": 710,
+   "anuncios": 22
+  },
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 72
-  },
-  "PS5 Digital": {
-   "mediana": 720,
-   "anuncios": 23
+   "anuncios": 73
   },
   "PS5 Pro": {
-   "mediana": 1270,
-   "anuncios": 8
+   "mediana": 1290,
+   "anuncios": 7
   }
  },
  "anuncios": {
@@ -1465,6 +1465,21 @@
    "subido": 1796588580672,
    "segunda_mano": true,
    "detectado": "2026-12-06T20:33:15.690718+00:00"
+  },
+  "mzn393x930jn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "mzn393x930jn",
+   "titulo": "Consola Sony PlayStation 5 (PS5) Horizon",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-horizon-1331955801",
+   "ciudad": "Granada",
+   "valoraciones": 11,
+   "ventas": 14,
+   "nota": null,
+   "subido": 1796580456603,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T20:48:17.818553+00:00"
   }
  }
 }
