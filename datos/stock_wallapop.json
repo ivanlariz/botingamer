@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-06T19:01:45.563453+00:00",
+ "cuando": "2026-12-06T19:05:07.815982+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 77
-  },
   "PS5 Digital": {
    "mediana": 760,
    "anuncios": 23
+  },
+  "PS5 con lector": {
+   "mediana": 700,
+   "anuncios": 78
   },
   "PS5 Pro": {
    "mediana": 1220,
@@ -1305,7 +1305,8 @@
    "nota": null,
    "subido": 1796580443777,
    "segunda_mano": true,
-   "detectado": "2026-12-06T18:18:11.841722+00:00"
+   "detectado": "2026-12-06T18:18:11.841722+00:00",
+   "fuera": "2026-12-06T19:05:07.815982+00:00"
   },
   "x6qqrqog2n6y": {
    "tienda": "Wallapop",
@@ -1367,6 +1368,21 @@
    "subido": 1796583147841,
    "segunda_mano": true,
    "detectado": "2026-12-06T18:59:02.131002+00:00"
+  },
+  "ejkm1m7e8yzx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "ejkm1m7e8yzx",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 565.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1331974795",
+   "ciudad": "Donostia-San Sebastián",
+   "valoraciones": 6,
+   "ventas": 2,
+   "nota": null,
+   "subido": 1796583490194,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T19:05:07.815982+00:00"
   }
  }
 }
