@@ -128,7 +128,35 @@ def _bloque_stock() -> str:
             'Al momento en <a href="/stock-ps5/">¿Hay stock de PS5?</a></p>')
 
 
+def enlace_afiliado(url: str) -> tuple[str, bool]:
+    """(enlace, es_afiliado): la URL de la tienda convertida al enlace de afiliado si tenemos programa."""
+    from urllib.parse import quote, urlparse
+    dominio = urlparse(url).netloc.lower().removeprefix("www.").removeprefix("es.")
+    if dominio in config.AFILIADOS_TD:
+        return (f"https://clk.tradedoubler.com/click?p={config.AFILIADOS_TD[dominio]}&a={config.TD_SITIO}"
+                f"&url={quote(url, safe='')}", True)
+    mid, aprobado = config.AFILIADOS_AWIN.get(dominio, (0, False))
+    if aprobado:
+        return f"https://www.awin1.com/cread.php?awinmid={mid}&awinaffid={config.AWIN_ID}&ued={quote(url, safe='')}", True
+    if dominio == "amazon.es":
+        return url + ("&" if "?" in url else "?") + f"tag={config.AMAZON_TAG}", True
+    if dominio == "instant-gaming.com":
+        return url + ("&" if "?" in url else "?") + f"igr={config.INSTANT_GAMING_REF}", True
+    if dominio in ("s.click.aliexpress.com", "click.aliexpress.com"):
+        return url, True
+    return url, False
+
+
+def _ir(m) -> str:
+    """{{ir:url|texto}} enlace en línea; {{boton:url|texto}} botón dorado."""
+    href, af = enlace_afiliado(m.group(2).strip())
+    rel = "sponsored nofollow noopener" if af else "nofollow noopener"
+    clase = ' class="btn-oro"' if m.group(1) == "boton" else ""
+    return f'<a{clase} href="{E(href)}" rel="{rel}" target="_blank">{m.group(3).strip()}</a>'
+
+
 def _rellenar(cuerpo: str) -> str:
+    cuerpo = re.sub(r"\{\{(ir|boton):([^|}]+)\|([^}]+)\}\}", _ir, cuerpo)
     def bloque(m):
         try:
             return _bloque_stock() if m.group(1) == "stock_ps5" else _bloque_precios(m.group(2))

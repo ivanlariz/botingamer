@@ -62,6 +62,22 @@ ALIEXPRESS_TRACKING_ID = os.environ.get("ALIEXPRESS_TRACKING_ID", "") or "defaul
 # Instant Gaming: código de afiliado (?igr=), el mismo que usa /ig en el bot
 INSTANT_GAMING_REF = "gamer-88710b"
 
+# Enlaces de afiliado del blog ({{ir:url|texto}}): dominio de la tienda -> programa.
+# TradeDoubler (sitio 3510234, todos aceptados dic-2026)
+AFILIADOS_TD = {
+    "xtralife.com": 360200, "mediamarkt.es": 336358, "pcbox.com": 341632, "toysrus.es": 211811,
+    "beep.es": 347347, "latiendadelaslicencias.com": 402535, "latostadora.com": 229716,
+}
+TD_SITIO = 3510234
+# Awin (publisher 1306523): True = aprobado. Al aprobar una tienda, pásala a True y todos los
+# enlaces del blog a esa tienda se convierten solos en enlaces de afiliado.
+AWIN_ID = 1306523
+AFILIADOS_AWIN = {
+    "game.es": (131155, False), "carrefour.es": (25399, False), "todoconsolas.com": (106903, False),
+    "pccomponentes.com": (20982, False), "fnac.es": (77630, False), "wakkap.com": (17091, False),
+}
+AMAZON_TAG = "botingamer-21"
+
 # --- Reglas de publicación ---
 ZONA = "Europe/Madrid"
 HORA_INICIO = 9      # primera hora en la que se publica
