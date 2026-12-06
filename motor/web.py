@@ -1463,6 +1463,24 @@ def generar():
         "tienda": c["tienda"], "tienda_ref": c.get("tienda_ref"), "url": f"{config.DOMINIO}/c/{c['slug']}/",
     } for c in actuales]
     (config.SITIO / "datos" / "chollos.json").write_text(json.dumps(ligeros, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    # índice para /precio del bot: todo lo que tiene ficha + las consolas tienda por tienda, con el
+    # mínimo que hemos visto (historial.json) para decir si está bien de precio
+    def minimo(clave, precio):
+        ps = [p for _, p in (historial.get(clave) or []) if p]
+        return min(ps + [precio])
+
+    def dias(clave):  # cuántos días de historial tenemos: con menos de 3 no decimos «el más bajo»
+        return len({d for d, _ in (historial.get(clave) or [])})
+    indice = [{
+        "t": c["titulo"], "ti": c["tienda"], "p": c["precio"], "m": minimo(c["clave"], c["precio"]), "n": dias(c["clave"]),
+        "v": c["clave"] in vigentes, "pl": plat_slug(c), "u": f"{config.DOMINIO}/c/{c['slug']}/",
+    } for c in todos.values() if c.get("precio")]
+    for m in modelos.values():
+        for o in m["ofertas"]:
+            if o.get("precio"):
+                indice.append({"t": o["titulo"], "ti": o["tienda"], "p": o["precio"], "m": minimo(o["clave"], o["precio"]), "n": dias(o["clave"]),
+                               "v": True, "pl": "", "u": f"{config.DOMINIO}/ir/{o['clave']}/"})
+    (config.SITIO / "datos" / "precios.json").write_text(json.dumps(indice, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     try:  # avisos de stock de PS5 de las últimas 48 h: el Worker los manda por privado a quien hizo /stock
         from motor import stock
         (config.SITIO / "datos" / "stock.json").write_text(json.dumps(stock.recientes(), ensure_ascii=False), encoding="utf-8")

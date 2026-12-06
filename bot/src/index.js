@@ -26,6 +26,8 @@ Dime qué buscas y te escribo cuando aparezca a buen precio:
 \`/alerta ps5\` — cualquier chollo de PS5
 \`/alerta switch 2 mario\` — Mario para Switch 2
 
+\`/precio dualsense\` — 💡 ¿está bien de precio? tienda por tienda
+
 \`/stock\` — 🚨 aviso cuando vuelva a haber stock de PS5 (otra vez para quitarlo)
 
 \`/misalertas\` — ver tus alertas
@@ -112,6 +114,35 @@ function textoAviso(c) {
 
 // ---------- comandos ----------
 
+// /precio: ¿está bien de precio? Lee datos/precios.json (lo genera motor/web.py) y compara con el mínimo visto.
+async function consultarPrecio(env, chat, arg) {
+  const limpio = (t) => (t || "").replace(/[*_`[\]]/g, "");
+  const pal = normaliza(arg).split(" ").filter((w) => w.length > 1);
+  if (!pal.length) return responder(env, chat, "Dime qué buscas, por ejemplo: `/precio dualsense` o `/precio ps5 digital`");
+  const r = await fetch(env.DATOS_URL.replace("chollos.json", "precios.json"), { cf: { cacheTtl: 600 } });
+  if (!r.ok) return responder(env, chat, "Ahora mismo no puedo mirar precios. Prueba en un rato.");
+  const todos = (await r.json()).filter((x) => { const t = normaliza(x.t); return pal.every((w) => t.includes(w)); });
+  if (!todos.length)
+    return responder(env, chat, `No tengo precios de «${limpio(arg)}» todavía. Crea una alerta y te aviso cuando salga: \`/alerta ${limpio(arg)}\``);
+  const vivos = todos.filter((x) => x.v).sort((a, b) => a.p - b.p);
+  const viejos = todos.filter((x) => !x.v).sort((a, b) => a.p - b.p);
+  const veredicto = (x) => (x.n || 0) < 3 && x.p <= x.m * 1.02 ? "⚪ aún sin historial para comparar"
+    : x.p <= x.m * 1.02 ? "🟢 el más bajo que hemos visto"
+    : x.p <= x.m * 1.1 ? `🟡 cerca del mínimo (${euros(x.m)})` : `🔴 lo hemos visto a ${euros(x.m)}`;
+  const corto = (t) => limpio(t.length > 70 ? t.slice(0, 68) + "…" : t);
+  let msg = `💡 *Precios de «${limpio(arg)}»*\n`;
+  if (vivos.length) {
+    msg += "\n*Ahora mismo, de más barato a más caro:*\n" +
+      vivos.slice(0, 6).map((x) => `• *${euros(x.p)}* en ${x.ti} — ${corto(x.t)}\n   ${veredicto(x)} · [ver](${x.u})`).join("\n");
+  } else msg += "\nAhora mismo no lo tenemos en oferta en ninguna de nuestras tiendas.";
+  if (viejos.length) {
+    const b = viejos[0];
+    msg += `\n\n📉 Lo más barato que lo hemos visto: *${euros(Math.min(b.p, b.m))}* en ${b.ti} (${corto(b.t)})`;
+  }
+  msg += `\n\n🔔 Que te avise si baja: \`/alerta ${limpio(arg)}\`\n_#publi · tiendas que vigilamos, Amazon no incluido_`;
+  return responder(env, chat, msg);
+}
+
 async function comando(env, chat, texto) {
   const [cmd, ...resto] = texto.trim().split("\n")[0].trim().split(/\s+/);
   const arg = resto.join(" ");
@@ -138,6 +169,8 @@ async function comando(env, chat, texto) {
     if (ahora.length) msg += "\n\n*Ahora mismo hay estos:*\n" + ahora.map((c) => `• ${c.titulo} — *${euros(c.precio)}* (-${c.descuento}%)\n${c.url}`).join("\n");
     return responder(env, chat, msg);
   }
+
+  if (orden === "/precio") return consultarPrecio(env, chat, arg);
 
   if (orden === "/stock") return apuntarStock(env, chat, normaliza(arg) === "no" ? false : null);
 
@@ -794,6 +827,7 @@ export default {
         url: `${url.origin}/webhook`, secret_token: await secretoWebhook(env), allowed_updates: ["message", "callback_query"], drop_pending_updates: true,
       });
       const c = await tg(env, "setMyCommands", { commands: [
+        { command: "precio", description: "¿Está bien de precio? /precio dualsense" },
         { command: "alerta", description: "Crear una alerta: /alerta zelda 30" },
         { command: "misalertas", description: "Ver tus alertas" },
         { command: "borrar", description: "Borrar una alerta: /borrar 1 o /borrar todo" },
@@ -814,6 +848,12 @@ export default {
         return new Response("ok");
       }
       const m = upd.message;
+      // en grupos (el chat del canal) solo responde a /precio; lo demás va por privado
+      const enGrupo = m && m.chat && (m.chat.type === "group" || m.chat.type === "supergroup");
+      if (enGrupo && /^\/precio(@\w+)?(\s|$)/i.test(m.text || "")) {
+        try { await consultarPrecio(env, m.chat.id, m.text.replace(/^\/precio(@\w+)?/i, "").trim()); } catch (e) { /* nada */ }
+        return new Response("ok");
+      }
       if (m && m.chat && m.chat.type === "private" && m.text) {
         try { await comando(env, m.chat.id, m.text); }
         catch (e) { await responder(env, m.chat.id, "Ups, algo ha fallado. Inténtalo de nuevo en un rato."); }
