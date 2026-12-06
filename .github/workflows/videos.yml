@@ -61,6 +61,20 @@ jobs:
             python -m motor.video reel "$f"
           done
 
+      # TikTok (API oficial): sin la cuenta conectada (/tiktok en el bot) no hace nada.
+      # TIKTOK_MODO: borrador (bandeja de la app) hasta que TikTok audite la app; luego directo.
+      - name: TikTok
+        if: ${{ inputs.formatos == '' || inputs.publicar }}
+        continue-on-error: true
+        env:
+          TIKTOK_MODO: ${{ vars.TIKTOK_MODO || 'borrador' }}
+          TIKTOK_PRIVACIDAD: ${{ vars.TIKTOK_PRIVACIDAD || 'SELF_ONLY' }}
+        run: |
+          for f in videos/*.mp4; do
+            [ -e "$f" ] || continue
+            python -m motor.tiktok "$f"
+          done
+
       # copia de seguridad: los vídeos se pueden descargar desde la ejecución durante 7 días
       - uses: actions/upload-artifact@v4
         if: always()
