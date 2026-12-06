@@ -13,7 +13,7 @@ from zoneinfo import ZoneInfo
 
 from collections import Counter
 
-from motor import config, consolas, detector, gratis, indexnow, facebook, stock, telegram, web, whatsapp
+from motor import config, consolas, detector, gratis, indexnow, facebook, retro, stock, telegram, web, whatsapp
 from motor.fuentes import aliexpress, instantgaming, manuales, stock_web, tradedoubler, wallapop
 
 COLA = config.DATOS / "cola.json"
@@ -132,6 +132,10 @@ def preparar(productos=None):
             stock.segunda_mano(*wallapop.buscar())
         except Exception as e:
             print(f"[wallapop] falló: {type(e).__name__}: {e}")
+    try:  # Evercade y retro para @BotinGamerRetro: reservas, de nuevo en stock y bajadas (una vez por hora)
+        retro.revisar(leidos)
+    except Exception as e:
+        print(f"[retro] falló: {type(e).__name__}: {e}")
     nuevos = detector.analizar(leidos)
     print(f"[detector] {len(nuevos)} chollos vigentes: {dict(Counter(c['tienda'] for c in nuevos))}")
     if nuevos or productos is not None:
@@ -140,7 +144,10 @@ def preparar(productos=None):
     cola = detector.cargar(COLA, [])
     limite = datetime.now(timezone.utc) - timedelta(hours=config.CADUCIDAD_COLA_HORAS)
     cola = [c for c in cola if datetime.fromisoformat(c["visto"]) > limite
-            and not detector.excluido(c["tienda"], c["titulo"])]
+            and not detector.excluido(c["tienda"], c["titulo"])
+            and not detector.modelo_repetido(c)   # otro anuncio del mismo producto ya salió hace poco
+            # los de AliExpress de antes del 6-dic llevaban su «antes» inflado (-50 % falsos): fuera
+            and not (c["tienda"] == "AliExpress" and "ref" not in c)]
     claves = {c["clave"] for c in cola}
     # los publicados a mano con /amazon o /ali ya salieron en Telegram: solo van a la web
     cola += [c for c in nuevos if c["clave"] not in claves and not c.get("manual") and not c.get("repetido")]
@@ -218,6 +225,11 @@ def publicar_segunda_mano():
 
 def publicar():
     publicar_stock()
+    if config.MODO != "off":
+        try:
+            retro.publicar(en_horario())
+        except Exception as e:
+            print(f"[retro] no se pudo publicar: {type(e).__name__}: {e}")
     # Wallapop ya no sale en el canal (decisión del usuario, 5-dic-2026): solo en la web /stock-ps5/.
     # El canal avisa solo del stock nuevo en tiendas. Se vacía la cola para que no se acumule.
     detector.guardar(stock.WALLAPOP_PENDIENTES, [])
@@ -285,6 +297,19 @@ def prueba():
         sys.exit(1)
 
 
+def prueba_retro():
+    """Manda al canal de PRUEBAS (nunca al público) un aviso retro de ejemplo con datos reales."""
+    estado = detector.cargar(retro.ESTADO, {})
+    reservas = [(k, e) for k, e in estado.items() if not k.startswith("_") and e.get("estado") == "reserva"]
+    ean, e = (reservas or [(k, e) for k, e in estado.items() if not k.startswith("_")])[0]
+    a = retro._aviso("reserva" if reservas else "bajada", ean, e, retro._sesion(), [])
+    ok = bool(config.CANAL_PRUEBAS and config.TOKEN) and retro.enviar(a, config.CANAL_PRUEBAS)
+    print(f"[prueba retro] {a['nombre']}: enviado {ok}")
+    if not ok:
+        sys.exit(1)
+
+
 if __name__ == "__main__":
     orden = sys.argv[1] if len(sys.argv) > 1 else "preparar"
-    {"preparar": preparar, "publicar": publicar, "web": web.generar, "prueba": prueba}[orden]()
+    {"preparar": preparar, "publicar": publicar, "web": web.generar, "prueba": prueba,
+     "prueba_retro": prueba_retro}[orden]()

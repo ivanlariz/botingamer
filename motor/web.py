@@ -868,6 +868,7 @@ def pagina_telegram(actuales) -> str:
 <p class="lead">Juegos, consolas y accesorios con rebaja real en tiendas españolas como Xtralife, MediaMarkt o Instant Gaming. Revisamos los precios cada 15 minutos, los comparamos con el precio anterior y te llegan por Telegram en cuanto aparecen. Y si buscas una PS5, te avisamos en cuanto repone.</p>
 <p class="tg-cta"><a class="btn-oro tg-unir" data-evento="canal" href="{canal}">📲 Unirme al canal gratis</a>
 <a class="btn-claro" data-evento="bot" href="{bot}">🔔 Crear una alerta de lo que busco</a></p>
+<p class="tg-noticias">📱 ¿Telegram te muestra <b>«Añadir a Noticias»</b> en vez de «Unirse»? Tócalo: ya estás dentro. Para que los avisos te lleguen al momento, toca otra vez ese botón de abajo y pásalo a tus <b>Chats</b>.</p>
 <ul class="tg-ventajas"><li>✅ Solo rebajas de verdad, sin spam</li><li>🔕 Lo silencias o lo dejas cuando quieras</li><li>🔒 No vemos tu teléfono</li></ul>
 </div></section>
 <div class="ancho tg-pagina">
@@ -883,6 +884,7 @@ def pagina_telegram(actuales) -> str:
 {_registro_tg()}
 <section class="texto tg-sin"><h2>¿No tienes Telegram?</h2>
 <p>Es una app de mensajería gratuita, como WhatsApp. Instálala desde <a href="https://apps.apple.com/es/app/telegram-messenger/id686449807" rel="nofollow">App Store</a> o <a href="https://play.google.com/store/apps/details?id=org.telegram.messenger" rel="nofollow">Google Play</a>, vuelve a esta página y pulsa «Unirme al canal».</p>
+<p>Si al abrir el canal ves «Añadir a Noticias» (las versiones nuevas de Telegram lo ponen en lugar de «Unirse»), pulsa ese botón: te suscribe igual. Luego puedes moverlo a tus Chats desde ese mismo botón para que te lleguen las notificaciones.</p>
 <p>¿Prefieres no instalar nada? Todos los chollos están también en la web: <a href="/">ver los chollos de hoy</a> · <a href="/stock-ps5/">ver el stock de PS5</a>.</p>
 <p class="centro"><a class="btn-oro tg-unir" data-evento="canal" href="{canal}">📲 Unirme al canal gratis</a></p></section></div>
 <div class="tg-cookies" id="tg-cookies" hidden><p>Usamos la cookie de Meta (Facebook e Instagram) solo para medir si nuestros anuncios traen gente al canal. <a href="/cookies/">Más información</a></p>
@@ -911,6 +913,7 @@ setTimeout(function(){{location.href=a.href}},350);}});}});
 .tg-heroe .lead{max-width:640px;margin-left:auto;margin-right:auto}
 .tg-cta{display:flex;flex-direction:column;gap:12px;align-items:center;margin:22px 0 10px}
 .tg-cta .tg-unir{font-size:1.25rem;padding:16px 30px}
+.tg-noticias{max-width:560px;margin:6px auto 14px;font-size:.9rem;opacity:.85;text-align:center}
 .tg-ventajas{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;color:#dfe6ef}
 .tg-sin{max-width:760px;margin:30px auto}
 .tg-pagina{padding-top:26px}.tg-pagina .franja-stock{margin:30px 0 10px}

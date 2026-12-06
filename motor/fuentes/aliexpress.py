@@ -75,7 +75,9 @@ def _producto(p: dict, rapido: bool = False) -> Producto | None:
         id_tienda=str(p.get("product_id")),
         titulo=titulo,
         precio=precio,
-        precio_antes=antes if antes and antes > precio else None,
+        # el «original» de AliExpress está inflado (de ahí los «-50 %» falsos): no se usa como «antes».
+        # La rebaja se mide con nuestro propio historial o comparando con otras tiendas (motor/detector.py)
+        precio_antes=None,
         url_afiliado=url,
         imagen=p.get("product_main_image_url", ""),
         categoria=p.get("second_level_category_name") or p.get("first_level_category_name") or "Accesorios",

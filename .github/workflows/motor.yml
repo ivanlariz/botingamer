@@ -19,6 +19,10 @@ on:
         description: "Publicar la web ya (sin esperar a las 2 h)"
         type: boolean
         default: false
+      prueba_retro:
+        description: "Solo enviar un aviso retro (Evercade) de ejemplo al canal de PRUEBAS"
+        type: boolean
+        default: false
 
 concurrency:
   group: motor
@@ -70,47 +74,51 @@ jobs:
         if: inputs.prueba
         run: python -m motor.main prueba
 
+      - name: Aviso retro de prueba (canal de pruebas)
+        if: inputs.prueba_retro
+        run: python -m motor.main prueba_retro
+
       - name: Detectar chollos y generar la web
-        if: ${{ !inputs.prueba }}
+        if: ${{ !inputs.prueba && !inputs.prueba_retro }}
         run: python -m motor.main preparar
 
       # la web va a GitHub Pages como artefacto (no se guarda en git); deploy-pages
       # espera a que esté publicada, así el post nunca enlaza a una ficha que aún no existe
       - uses: actions/upload-pages-artifact@v3
-        if: ${{ !inputs.prueba }}
+        if: ${{ !inputs.prueba && !inputs.prueba_retro }}
         with:
           path: sitio
 
       # GitHub falla a veces al leer el artefacto: se reintenta una vez y, si vuelve
       # a fallar, el canal se publica igual (la web se actualiza en la pasada siguiente)
       - id: pages
-        if: ${{ !inputs.prueba }}
+        if: ${{ !inputs.prueba && !inputs.prueba_retro }}
         continue-on-error: true
         uses: actions/deploy-pages@v4
 
       # el artefacto a veces tarda unos segundos en estar visible: se espera antes de reintentar
-      - if: ${{ !inputs.prueba && steps.pages.outcome == 'failure' }}
+      - if: ${{ !inputs.prueba && !inputs.prueba_retro && steps.pages.outcome == 'failure' }}
         run: sleep 20
 
       - id: pages2
-        if: ${{ !inputs.prueba && steps.pages.outcome == 'failure' }}
+        if: ${{ !inputs.prueba && !inputs.prueba_retro && steps.pages.outcome == 'failure' }}
         continue-on-error: true
         uses: actions/deploy-pages@v4
 
-      - if: ${{ !inputs.prueba && steps.pages2.outcome == 'failure' }}
+      - if: ${{ !inputs.prueba && !inputs.prueba_retro && steps.pages2.outcome == 'failure' }}
         run: sleep 45
 
       - id: pages3
-        if: ${{ !inputs.prueba && steps.pages2.outcome == 'failure' }}
+        if: ${{ !inputs.prueba && !inputs.prueba_retro && steps.pages2.outcome == 'failure' }}
         continue-on-error: true
         uses: actions/deploy-pages@v4
 
       - name: Publicar en Telegram
-        if: ${{ !inputs.prueba }}
+        if: ${{ !inputs.prueba && !inputs.prueba_retro }}
         run: python -m motor.main publicar
 
       - name: Guardar estado
-        if: ${{ always() && !inputs.prueba }}
+        if: ${{ always() && !inputs.prueba && !inputs.prueba_retro }}
         run: |
           git add datos
           git diff --cached --quiet || { git config user.name "botingamer-bot"; git config user.email "actions@users.noreply.github.com"; git commit -q -m "pasada $(date -u +%Y-%m-%dT%H:%MZ) [CF-Pages-Skip]"; git pull -q --rebase -X theirs; git push; }

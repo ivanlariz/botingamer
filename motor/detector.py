@@ -13,6 +13,7 @@ import json
 import re
 import math
 import statistics
+import unicodedata
 from datetime import datetime, timedelta, timezone
 
 from motor import config
@@ -36,6 +37,34 @@ def guardar(ruta, datos):
 
 def ahora() -> datetime:
     return datetime.now(timezone.utc)
+
+
+# Palabras de relleno que AliExpress mete delante del nombre del producto
+_RELLENO = {"consola", "consolas", "de", "del", "la", "el", "los", "las", "para", "con", "y", "en", "juego", "juegos",
+            "videojuegos", "video", "portatil", "retro", "nueva", "nuevo", "original", "oficial", "handheld", "game",
+            "games", "console", "the", "new", "mini", "pulgadas", "inch"}
+
+
+def modelo(c) -> str:
+    """Nombre normalizado del producto (3 primeras palabras con significado) para no repetir el mismo
+    artículo publicado desde anuncios distintos de AliExpress (p. ej. la Trimui Smart Pro salió 3 veces)."""
+    tienda = c["tienda"] if isinstance(c, dict) else c.tienda
+    titulo = c["titulo"] if isinstance(c, dict) else c.titulo
+    if tienda != "AliExpress":
+        return ""
+    t = unicodedata.normalize("NFKD", titulo.lower()).encode("ascii", "ignore").decode()
+    palabras = [w for w in re.findall(r"[a-z0-9]+", t) if w not in _RELLENO and not re.fullmatch(r"20\d\d|\d+", w)]
+    # con una sola palabra solo si es un código de modelo (R36S, RG35XX...): «Consola» sola no vale
+    vale = len(palabras) >= 2 or (palabras and re.search(r"[a-z]\d|\d[a-z]", palabras[0]))
+    return "m:" + " ".join(palabras[:3]) if vale else ""
+
+
+def modelo_repetido(c, publicados=None) -> bool:
+    m = modelo(c)
+    if not m:
+        return False
+    previo = (publicados if publicados is not None else cargar(PUBLICADOS, {})).get(m)
+    return bool(previo) and ahora() - datetime.fromisoformat(previo["cuando"]) < timedelta(days=config.DIAS_SIN_REPETIR)
 
 
 def excluido(tienda: str, titulo: str) -> bool:
@@ -93,11 +122,14 @@ def analizar(productos: list[Producto]) -> list[dict]:
         if previo:
             hace = ahora() - datetime.fromisoformat(previo["cuando"])
             repetido = hace < timedelta(days=config.DIAS_SIN_REPETIR) and p.precio >= previo["precio"]
+        if not repetido and modelo_repetido(p, publicados):
+            repetido = True   # el mismo producto, desde otro anuncio de AliExpress, ya salió esta semana
 
         d = p.a_dict()
         if repetido:
             d["repetido"] = True
         d["precio_ref"] = round(referencia, 2)
+        d["ref"] = "tienda" if tienda_ref else ("pvp" if p.precio_antes and referencia == p.precio_antes else "historial")
         d["descuento"] = descuento
         if tienda_ref:
             d["tienda_ref"] = tienda_ref   # precio_ref es lo que cuesta en esa tienda, no un «antes»
@@ -125,4 +157,7 @@ def analizar(productos: list[Producto]) -> list[dict]:
 def marcar_publicado(chollo: dict):
     publicados = cargar(PUBLICADOS, {})
     publicados[chollo["clave"]] = {"cuando": ahora().isoformat(), "precio": chollo["precio"]}
+    m = modelo(chollo)
+    if m:
+        publicados[m] = {"cuando": ahora().isoformat(), "precio": chollo["precio"]}
     guardar(PUBLICADOS, publicados)
