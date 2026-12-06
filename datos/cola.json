@@ -3868,6 +3868,51 @@
   "puntos": 159.1
  },
  {
+  "tienda": "Xtralife",
+  "id_tienda": "68888",
+  "titulo": "Marvel: Lobezno",
+  "precio": 39.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-68888)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmarvel-lobezno%2F68888)",
+  "precio_antes": 72.95,
+  "imagen": "https://static.xtralife.com/conversions/KXCM-N1P2705630-fullhd_w1920_h1080_q75-ps5marvellobezno-1780918040.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "0711719073338",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f449ab86",
+  "slug": "marvel-lobezno-f449ab86",
+  "precio_ref": 72.95,
+  "descuento": 45,
+  "otras": [
+   [
+    "MediaMarkt",
+    70.5
+   ],
+   [
+    "Beep",
+    79.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-06T17:10:30.800834+00:00",
+  "desde": "2026-12-06",
+  "historial": [
+   [
+    "2026-12-04",
+    72.95
+   ],
+   [
+    "2026-12-06",
+    39.95
+   ]
+  ],
+  "ahorro": 33.0,
+  "puntos": 158.7
+ },
+ {
   "tienda": "AliExpress",
   "id_tienda": "1005010232339591",
   "titulo": "Consola de videojuegos retro Anbernic RG DS con pantalla táctil dual IPS de 4 pulgadas, Android 14, reproductor de juegos plegable RGDS, ideal para regalo de Navidad.",
@@ -16297,44 +16342,6 @@
   ],
   "ahorro": 35.0,
   "puntos": 96.8
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1677787",
-  "titulo": "PS5 Asterix & Obelix XXL: Romastered",
-  "precio": 9.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1677787)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-asterix-and-obelix-xxl-romastered-1677787.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_186730086/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3701529504488",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "005c1143",
-  "slug": "ps5-asterix-obelix-xxl-romastered-005c1143",
-  "precio_ref": 17.99,
-  "descuento": 44,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    17.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-06T08:32:05.567075+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    9.99
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 96.7
  },
  {
   "tienda": "Xtralife",
@@ -55148,6 +55155,44 @@
    ]
   ],
   "ahorro": 5.04,
+  "puntos": 23.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "106482",
+  "titulo": "Starbites - Deluxe Edition",
+  "precio": 44.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-106482)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fstarbites-deluxe-edition%2F106482)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/4MC6-56W9661488-fullhd_w1920_h1080_q75-starbites-nsw-1756482059.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "0810100865924",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ebba4643",
+  "slug": "starbites-deluxe-edition-ebba4643",
+  "precio_ref": 50.99,
+  "descuento": 12,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    50.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-06T17:10:30.866512+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    44.95
+   ]
+  ],
+  "ahorro": 6.04,
   "puntos": 23.4
  },
  {
