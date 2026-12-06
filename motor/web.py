@@ -897,6 +897,7 @@ setTimeout(function(){{location.href=a.href}},350);}});}});
 </script>"""
     estilo = """<meta name="robots" content="noindex,follow"><style>
 .tg-heroe .ancho{max-width:760px;text-align:center}.tg-heroe h1 span{color:var(--oro)}
+.tg-heroe .lead{max-width:640px;margin-left:auto;margin-right:auto}
 .tg-cta{display:flex;flex-direction:column;gap:12px;align-items:center;margin:22px 0 10px}
 .tg-cta .tg-unir{font-size:1.25rem;padding:16px 30px}
 .tg-ventajas{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;color:#dfe6ef}
