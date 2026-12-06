@@ -5,9 +5,9 @@ on:
   workflow_dispatch:
     inputs:
       accion:
-        description: "publicar = mensaje nuevo y fijarlo · cambiar-imagen = solo cambia la foto del fijado actual"
+        description: "publicar = mensaje nuevo y fijarlo · cambiar-imagen = solo cambia la foto del fijado actual · canales = fija la lista de canales"
         type: choice
-        options: [publicar, cambiar-imagen]
+        options: [publicar, cambiar-imagen, canales]
         default: publicar
 
 jobs:
@@ -23,4 +23,4 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - run: python -m motor.fijado ${{ inputs.accion == 'cambiar-imagen' && '--cambiar-imagen' || '' }}
+      - run: python -m motor.fijado ${{ inputs.accion == 'publicar' && '' || format('--{0}', inputs.accion) }}

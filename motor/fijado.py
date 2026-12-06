@@ -46,6 +46,36 @@ def publicar() -> None:
     print(f"[fijado] mensaje {msg} publicado; fijar: {p.status_code} {p.json().get('description', 'ok')}")
 
 
+# segundo fijado: la lista de canales temáticos (como hace Chollo Consolas), 6-dic-2026
+CANALES = (
+    "📢 <b>NUESTROS CANALES</b>\n\n"
+    "Aquí, en Botín Gamer, sale todo. Si solo te interesa una plataforma, tienes canales específicos:\n\n"
+    "🔴 <b>Switch y Switch 2</b> → @BotinGamerSwitch\n"
+    "🖥️ <b>PC</b>, periféricos y juegos digitales → @BotinGamerPC\n"
+    "🕹️ <b>Retro</b>: Evercade, Anbernic, consolitas y clásicos → @BotinGamerRetro\n\n"
+    "🔔 Alertas de stock de PS5 y de precio, por privado: @BotinGamerBot\n"
+    "🌐 Stock de PS5 en directo: botingamer.es/stock-ps5"
+)
+BOTONES_CANALES = {"inline_keyboard": [
+    [{"text": "🔴 Switch", "url": "https://t.me/BotinGamerSwitch"},
+     {"text": "🖥️ PC", "url": "https://t.me/BotinGamerPC"},
+     {"text": "🕹️ Retro", "url": "https://t.me/BotinGamerRetro"}],
+    [{"text": "🔔 Mis alertas", "url": "https://t.me/BotinGamerBot?start=alertas"}],
+]}
+
+
+def canales() -> None:
+    api = f"https://api.telegram.org/bot{config.TOKEN}"
+    r = requests.post(f"{api}/sendMessage", data={
+        "chat_id": config.CANAL, "text": CANALES, "parse_mode": "HTML", "disable_web_page_preview": "true",
+        "disable_notification": "true", "reply_markup": json.dumps(BOTONES_CANALES)}, timeout=30)
+    r.raise_for_status()
+    msg = r.json()["result"]["message_id"]
+    p = requests.post(f"{api}/pinChatMessage", data={
+        "chat_id": config.CANAL, "message_id": msg, "disable_notification": "true"}, timeout=30)
+    print(f"[fijado] canales: mensaje {msg}; fijar: {p.status_code} {p.json().get('description', 'ok')}")
+
+
 def cambiar_imagen() -> None:
     """Sustituye la foto del fijado más reciente (el de las alertas) sin publicar otro mensaje."""
     api = f"https://api.telegram.org/bot{config.TOKEN}"
@@ -62,4 +92,9 @@ def cambiar_imagen() -> None:
 
 
 if __name__ == "__main__":
-    cambiar_imagen() if "--cambiar-imagen" in sys.argv else publicar()
+    if "--cambiar-imagen" in sys.argv:
+        cambiar_imagen()
+    elif "--canales" in sys.argv:
+        canales()
+    else:
+        publicar()
