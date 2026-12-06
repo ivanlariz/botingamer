@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-06T10:03:34.000463+00:00",
+ "cuando": "2026-12-06T10:19:37.555413+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 73
+   "anuncios": 72
   },
   "PS5 Digital": {
-   "mediana": 710,
-   "anuncios": 30
+   "mediana": 719,
+   "anuncios": 33
   },
   "PS5 Pro": {
-   "mediana": 970,
-   "anuncios": 6
+   "mediana": 1000,
+   "anuncios": 5
   }
  },
  "anuncios": {
@@ -569,7 +569,8 @@
    "nota": null,
    "subido": 1796502734671,
    "segunda_mano": true,
-   "detectado": "2026-12-05T20:40:58.209217+00:00"
+   "detectado": "2026-12-05T20:40:58.209217+00:00",
+   "fuera": "2026-12-06T10:19:37.555413+00:00"
   },
   "w67vq42rqw6x": {
    "tienda": "Wallapop",
@@ -844,7 +845,8 @@
    "nota": null,
    "subido": 1796544175386,
    "segunda_mano": true,
-   "detectado": "2026-12-06T08:16:42.715706+00:00"
+   "detectado": "2026-12-06T08:16:42.715706+00:00",
+   "fuera": "2026-12-06T10:19:37.555413+00:00"
   },
   "8j383470pyz9": {
    "tienda": "Wallapop",
@@ -906,6 +908,36 @@
    "subido": 1796551280123,
    "segunda_mano": true,
    "detectado": "2026-12-06T10:03:34.000463+00:00"
+  },
+  "qzmm2m49d1zv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "qzmm2m49d1zv",
+   "titulo": "Sony PlayStation 5 Digital Edition 1tb",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-digital-edition-1tb-1331777508",
+   "ciudad": "Oropesa/Oropesa del Mar",
+   "valoraciones": 31,
+   "ventas": 25,
+   "nota": null,
+   "subido": 1796552046389,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T10:19:37.555413+00:00"
+  },
+  "x6qqrqk0vo6y": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "x6qqrqk0vo6y",
+   "titulo": "Accesorio PS5 Vr II",
+   "precio": 299.9,
+   "url": "https://es.wallapop.com/item/accesorio-ps5-vr-ii-1331774390",
+   "ciudad": "Madrid",
+   "valoraciones": 405,
+   "ventas": 570,
+   "nota": null,
+   "subido": 1796551636488,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T10:19:37.555413+00:00"
   }
  }
 }
