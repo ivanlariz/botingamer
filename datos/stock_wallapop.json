@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-06T13:03:10.057690+00:00",
+ "cuando": "2026-12-06T13:06:01.159323+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 728,
-   "anuncios": 74
-  },
   "PS5 Digital": {
-   "mediana": 740,
-   "anuncios": 29
+   "mediana": 745,
+   "anuncios": 28
+  },
+  "PS5 con lector": {
+   "mediana": 730,
+   "anuncios": 75
   }
  },
  "anuncios": {
@@ -1061,6 +1061,36 @@
    "subido": 1796561015890,
    "segunda_mano": true,
    "detectado": "2026-12-06T12:48:10.281244+00:00"
+  },
+  "nzxe3erld162": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "nzxe3erld162",
+   "titulo": "PlayStation 5 Digital Edition con 2 Mandos",
+   "precio": 490.0,
+   "url": "https://es.wallapop.com/item/playstation-5-digital-edition-con-2-mandos-1331846230",
+   "ciudad": "Mengíbar",
+   "valoraciones": 14,
+   "ventas": 13,
+   "nota": null,
+   "subido": 1796561990422,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T13:06:01.159323+00:00"
+  },
+  "36e5q589ok6d": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "36e5q589ok6d",
+   "titulo": "Consola PlayStation 5 (PS5) 825GB",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-825gb-1331845887",
+   "ciudad": "Madrid",
+   "valoraciones": 26,
+   "ventas": 24,
+   "nota": null,
+   "subido": 1796561935160,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T13:06:01.159323+00:00"
   }
  }
 }
