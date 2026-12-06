@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-06T08:01:56.761741+00:00",
+ "cuando": "2026-12-06T08:16:42.715706+00:00",
  "mercado": {
+  "PS5 Pro": {
+   "mediana": 970,
+   "anuncios": 8
+  },
   "PS5 con lector": {
    "mediana": 700,
    "anuncios": 77
   },
   "PS5 Digital": {
-   "mediana": 725,
-   "anuncios": 28
-  },
-  "PS5 Pro": {
-   "mediana": 970,
-   "anuncios": 7
+   "mediana": 750,
+   "anuncios": 27
   }
  },
  "anuncios": {
@@ -827,6 +827,36 @@
    "subido": 1796538917907,
    "segunda_mano": true,
    "detectado": "2026-12-06T06:46:50.013427+00:00"
+  },
+  "p618x4pxkxz5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "p618x4pxkxz5",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 590.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1331734679",
+   "ciudad": "Alcalá de Henares",
+   "valoraciones": 8,
+   "ventas": 1,
+   "nota": null,
+   "subido": 1796544175386,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T08:16:42.715706+00:00"
+  },
+  "8j383470pyz9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8j383470pyz9",
+   "titulo": "PS5 (PlayStation 5) God of War Ragnarök PS5 825GB",
+   "precio": 680.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-god-of-war-ragnarok-ps5-825gb-1331733482",
+   "ciudad": "Cuatrovientos",
+   "valoraciones": 909,
+   "ventas": 788,
+   "nota": null,
+   "subido": 1796543629059,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T08:16:42.715706+00:00"
   }
  }
 }
