@@ -198,8 +198,6 @@ def marcar_agotados():
         if telegram.marcar_agotado(p, minutos):
             stock.marcar_agotado(p, det)
             print(f"[stock] post {p['msg']} marcado como agotado ({minutos} min)")
-            if stock.encolar_reel(p, det, minutos):  # motor.yml lanza videos.yml (formato radar-ps5)
-                print(f"[stock] reel «Radar PS5» en cola ({minutos} min)")
 
 
 def publicar_segunda_mano():

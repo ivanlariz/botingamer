@@ -6,6 +6,7 @@ name: Vídeos del día
 on:
   schedule:
     - cron: "15 7 * * *"   # 8:15 en invierno, 9:15 en verano (hora de Madrid)
+    - cron: "0 20 * * *"   # 21:00 en invierno (22:00 en verano): «Radar PS5», resumen del stock del día
   workflow_dispatch:
     inputs:
       formatos:
@@ -45,7 +46,7 @@ jobs:
 
       - name: Generar y enviar los vídeos
         env:
-          FORMATOS: ${{ inputs.formatos }}
+          FORMATOS: ${{ github.event.schedule == '0 20 * * *' && 'radar-ps5' || inputs.formatos }}
         run: python -m motor.video diario $FORMATOS
 
       - name: Reel a Instagram
@@ -55,6 +56,7 @@ jobs:
         run: |
           gh release view reels >/dev/null 2>&1 || gh release create reels --title "Reels" --notes "Vídeo diario para Instagram (enlace público para Make)."
           for f in videos/*.mp4; do
+            [ -e "$f" ] || continue   # día sin vídeo (p. ej. radar sin stock hoy)
             gh release upload reels "$f" --clobber
             python -m motor.video reel "$f"
           done

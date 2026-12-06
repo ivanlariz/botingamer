@@ -626,72 +626,108 @@ def guion_promo_stock() -> tuple[list, str]:
     return escenas, post
 
 
-# ── formato radar: «volvió la PS5 y duró X min» (automático, al marcarse agotado un aviso) ─
-RADAR = config.DATOS / "reel_radar.json"   # lo escribe stock.encolar_reel() desde el motor
-
-
+# ── formato radar: resumen del día del stock de PS5 (cada noche a las 21:00) ──────────────
 def _dura(minutos: int, voz: bool = False) -> str:
     if minutos < 90:
-        return f"menos de {minutos} minuto{'s' if minutos != 1 else ''}" if voz else f"MENOS DE {minutos} MIN"
+        return f"menos de {minutos} minuto{'s' if minutos != 1 else ''}" if voz else f"menos de {minutos} min"
     h = round(minutos / 60)
-    return f"unas {h} hora{'s' if h != 1 else ''}" if voz else f"UNAS {h} H"
+    return f"unas {h} hora{'s' if h != 1 else ''}" if voz else f"unas {h} h"
 
 
-def guion_radar_ps5() -> tuple[list, str]:
-    """Reel corto con nuestros datos: en qué tienda volvió la PS5, a qué hora, a qué precio y cuánto duró."""
-    import json
-    r = json.loads(RADAR.read_text(encoding="utf-8"))
+def _avisos_de_hoy() -> list[dict]:
+    """Los avisos de stock de hoy (hora de Madrid), del más antiguo al más nuevo, con hora y minutos."""
+    from motor import detector
     zona = ZoneInfo(config.ZONA)
-    ini = datetime.fromisoformat(r["cuando"]).astimezone(zona)
-    fin = datetime.fromisoformat(r["agotado"]).astimezone(zona)
-    m, tienda, precio, minutos = r["modelo"], r["tienda"], r["precio"], r["minutos"]
-    foto = FOTOS.get(m) or r.get("imagen") or FOTOS["PS5 con lector"]
-    dia = "hoy" if ini.date() == datetime.now(zona).date() else f"el {DIAS[ini.weekday()]}"
+    hoy = datetime.now(zona).date()
+    lista = []
+    for a in detector.cargar(stock.AVISOS, []):
+        ini = datetime.fromisoformat(a["cuando"]).astimezone(zona)
+        if ini.date() != hoy:
+            continue
+        fin = datetime.fromisoformat(a["agotado"]).astimezone(zona) if a.get("agotado") else None
+        minutos = max(1, int((fin - ini).total_seconds() // 60) + 1) if fin else None
+        lista.append({**a, "ini": ini, "fin": fin, "minutos": minutos})
+    return sorted(lista, key=lambda a: a["ini"])
+
+
+def guion_radar_dia() -> tuple[list, str]:
+    """Reel de la noche con nuestros datos: cada vez que ha vuelto la PS5 hoy, en qué tienda, a qué precio,
+    a qué hora la vimos y a qué hora ya estaba agotada. Sin avisos hoy, no hay vídeo."""
+    avisos = _avisos_de_hoy()
+    if not avisos:
+        raise RuntimeError("hoy no ha vuelto la PS5: no hay radar")
+    n, hoy = len(avisos), _hoy()
+    veces = "1 VEZ" if n == 1 else f"{n} VECES"
     escenas = []
 
-    # 1. gancho: el dato que sorprende
+    # 1. gancho
     im, d = _base()
     _pastilla(d, "RADAR PS5", 230, ORO, AZUL_OSC, 56)
-    y = _titulo(d, f"VOLVIÓ LA\n{m.upper()}", 390, 150)
-    _foto_en(im, foto, (210, y, W - 210, y + 560))
-    y += 600
-    d.text((W // 2, y), "…Y DURÓ", font=_f("Anton-Regular.ttf", 110), fill=BLANCO, anchor="mt")
-    _pastilla(d, _dura(minutos), y + 140, ROJO, BLANCO, 100)
-    escenas.append((im, f"{dia.capitalize()} a las {ini:%H:%M} volvió la {m} a {tienda}… y duró {_dura(minutos, True)}."))
+    y = _titulo(d, f"HOY LA PS5\nVOLVIÓ {veces}", 400, 150)
+    _pastilla(d, hoy.upper(), y + 10, AZUL, BLANCO, 54)
+    _foto_en(im, FOTOS["PS5 Digital" if avisos[0]["modelo"] == "PS5 Digital" else "PS5 con lector"], (210, y + 190, W - 210, y + 770))
+    escenas.append((im, f"Radar PS5 de hoy, {hoy}: la PS5 ha vuelto {'una vez' if n == 1 else f'{n} veces'} a las tiendas. "
+                        "Te contamos dónde, a qué precio y cuánto duró."))
 
-    # 2. la ficha: tienda, precio y la línea de tiempo
-    im, d = _base()
-    _pastilla(d, "RADAR PS5", 230, ORO, AZUL_OSC, 56)
-    x0, x1, yc = 90, W - 90, 400
-    d.rounded_rectangle((x0, yc, x1, yc + 520), radius=40, fill=AZUL, outline=ORO, width=4)
-    d.text((W // 2, yc + 60), tienda.upper(), font=_f("Anton-Regular.ttf", 110), fill=BLANCO, anchor="mt")
-    d.text((W // 2, yc + 210), m, font=_f("Barlow-Bold.ttf", 60), fill=GRIS, anchor="mt")
-    d.text((W // 2, yc + 310), _e(precio), font=_f("Anton-Regular.ttf", 160), fill=ORO, anchor="mt")
-    yt = yc + 640
-    for i, (hora, texto, color) in enumerate([(f"{ini:%H:%M}", "HAY STOCK", VERDE), (f"{fin:%H:%M}", "AGOTADA", ROJO)]):
-        yy = yt + i * 300
-        d.ellipse((150, yy, 230, yy + 80), fill=color)
-        d.text((280, yy + 40), hora, font=_f("Anton-Regular.ttf", 110), fill=BLANCO, anchor="lm")
-        d.text((W - 110, yy + 40), texto, font=_f("Anton-Regular.ttf", 76), fill=color, anchor="rm")
-    d.line((190, yt + 95, 190, yt + 285), fill=GRIS, width=8)
-    d.text((300, yt + 190), f"duró {_dura(minutos, True)}", font=_f("Barlow-Bold.ttf", 52), fill=ORO, anchor="lm")
-    escenas.append((im, f"{_num(precio)} euros en {tienda}. A las {ini:%H:%M} apareció y a las {fin:%H:%M} ya no quedaba ninguna."))
+    # 2. la lista, de 5 en 5
+    for k in range(0, n, 5):
+        tanda = avisos[k:k + 5]
+        im, d = _base()
+        _pastilla(d, "RADAR PS5", 230, ORO, AZUL_OSC, 56)
+        y = 390
+        if len(tanda) <= 3:  # con pocos avisos sobra sitio: título y tarjetas centradas
+            y = _titulo(d, "ASÍ HA IDO\nHOY", 400, 150)
+            y = max(y + 40, (y + 1720 - len(tanda) * 280) // 2)
+        for a in tanda:
+            d.rounded_rectangle((60, y, W - 60, y + 250), radius=30, fill=AZUL)
+            d.text((100, y + 30), a["tienda"], font=_f("Anton-Regular.ttf", 66), fill=BLANCO)
+            d.text((100, y + 140), f"{a['modelo']} · {_e(a['precio'])}", font=_f("Barlow-Bold.ttf", 46), fill=ORO)
+            horas = f"{a['ini']:%H:%M} – {a['fin']:%H:%M}" if a["fin"] else f"desde las {a['ini']:%H:%M}"
+            d.text((W - 100, y + 70), horas, font=_f("Anton-Regular.ttf", 60), fill=BLANCO, anchor="rm")
+            if a["fin"]:
+                d.text((W - 100, y + 170), f"duró {_dura(a['minutos'])}", font=_f("Barlow-Bold.ttf", 44), fill=(240, 110, 110), anchor="rm")
+            else:
+                d.text((W - 100, y + 170), "sin agotar aún", font=_f("Barlow-Bold.ttf", 44), fill=(90, 200, 140), anchor="rm")
+            y += 280
+        voz = []
+        for a in tanda[:3]:
+            v = f"En {a['tienda']}, la {a['modelo']} a {_num(a['precio'])} euros"
+            v += (f": la vimos a las {a['ini']:%H:%M} y a las {a['fin']:%H:%M} ya estaba agotada." if a["fin"]
+                  else f": la vimos a las {a['ini']:%H:%M} y aún queda.")
+            voz.append(v)
+        if len(tanda) > 3:
+            voz.append(f"Y {len(tanda) - 3} más en pantalla.")
+        escenas.append((im, " ".join(voz)))
 
-    # 3. cierre: la pregunta y el aviso
-    escenas.append(_cierre("LA PRÓXIMA,\nQUE NO SE TE\nESCAPE", "Te avisamos al momento en Telegram",
-                           "Nosotros la vimos y avisamos al instante en Telegram. ¿Tú llegaste a verla? "
-                           "La próxima, que no se te escape: el enlace está en el perfil."))
+    # 3. la que menos duró (si hay varias)
+    agotadas = [a for a in avisos if a["fin"]]
+    if n > 1 and agotadas:
+        r = min(agotadas, key=lambda a: a["minutos"])
+        im, d = _base()
+        _pastilla(d, "RADAR PS5", 230, ORO, AZUL_OSC, 56)
+        y = _titulo(d, "LA QUE\nMENOS DURÓ", 420, 170, ORO)
+        d.text((W // 2, y + 20), f"{r['tienda']} · {r['modelo']}", font=_f("Barlow-Bold.ttf", 60), fill=BLANCO, anchor="mt")
+        _pastilla(d, _dura(r["minutos"]).upper(), y + 160, ROJO, BLANCO, 110)
+        escenas.append((im, f"La que menos duró: la de {r['tienda']}, {_dura(r['minutos'], True)}."))
 
-    post = (f"📡 RADAR PS5 · La {m} volvió a {tienda} {dia} a las {ini:%H:%M} ({_e(precio)})… "
-            f"y a las {fin:%H:%M} ya estaba agotada. Duró {_dura(minutos, True)} ⏱️\n\n"
-            "¿Tú llegaste a verla? 👇\n\n"
-            "La próxima vez te avisamos al momento por Telegram: enlace en el perfil 👆\n\n"
+    # 4. cierre
+    escenas.append(_cierre("NO TE PIERDAS\nNINGUNA", "Únete gratis al canal de Telegram",
+                           "Para no perderte la próxima, únete gratis a nuestro canal de Telegram: te avisamos al momento. "
+                           "El enlace está en el perfil. ¿Tú llegaste a ver alguna?"))
+
+    lineas = "\n".join(f"📍 {a['tienda']} · {a['modelo']} · {_e(a['precio'])} · "
+                        + (f"{a['ini']:%H:%M} → {a['fin']:%H:%M} (duró {_dura(a['minutos'])})" if a["fin"]
+                           else f"desde las {a['ini']:%H:%M}, sin agotar aún")
+                        for a in avisos)
+    post = (f"📡 RADAR PS5 · {hoy}\n\nHoy la PS5 ha vuelto {'1 vez' if n == 1 else f'{n} veces'}:\n{lineas}\n\n"
+            "¿Llegaste a ver alguna? 👇\n\n"
+            "No te pierdas la próxima: únete gratis a nuestro canal de Telegram, enlace en el perfil 👆\n\n"
             "#ps5 #stockps5 #playstation5 #ps5slim #gaming #chollos")
     return escenas, post
 
 
 FORMATOS = {"parte-ps5": guion_parte_ps5, "promo-stock": guion_promo_stock, "top-chollos": guion_top_chollos,
-            "gratis": guion_gratis, "radar-ps5": guion_radar_ps5}
+            "gratis": guion_gratis, "radar-ps5": guion_radar_dia}
 
 # qué sale cada día (0 = lunes); el parte de PS5 solo a mano (python -m motor.video parte-ps5).
 # El viernes, juegos gratis: Epic cambia el suyo el jueves por la tarde.
@@ -708,9 +744,7 @@ def _guion(formato: str):
 def generar(formato: str) -> Path:
     escenas, post = _guion(formato)
     ahora = datetime.now(ZoneInfo(config.ZONA))
-    # el radar puede salir varias veces al día: con hora, para no pisar el de antes en la release
-    sello = f"{ahora:%Y-%m-%d-%H%M}" if formato == "radar-ps5" else ahora.date().isoformat()
-    destino = CARPETA / f"{formato}-{sello}.mp4"
+    destino = CARPETA / f"{formato}-{ahora.date().isoformat()}.mp4"
     montar(escenas, destino)
     destino.with_suffix(".txt").write_text(post, encoding="utf-8")
     print(f"[video] {destino} ({len(escenas)} escenas)")
