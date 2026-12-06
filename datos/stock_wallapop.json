@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-06T00:01:57.141408+00:00",
+ "cuando": "2026-12-06T00:16:56.778710+00:00",
  "mercado": {
+  "PS5 con lector": {
+   "mediana": 730,
+   "anuncios": 71
+  },
   "PS5 Digital": {
    "mediana": 750,
    "anuncios": 35
   },
-  "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 68
-  },
   "PS5 Pro": {
-   "mediana": 975,
-   "anuncios": 8
+   "mediana": 965,
+   "anuncios": 6
   }
  },
  "anuncios": {
@@ -677,6 +677,66 @@
    "subido": 1796500015425,
    "segunda_mano": true,
    "detectado": "2026-12-06T00:01:57.141408+00:00"
+  },
+  "pj948m1ng06e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pj948m1ng06e",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 620.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1331697685",
+   "ciudad": "Jerez de la Frontera",
+   "valoraciones": 53,
+   "ventas": 66,
+   "nota": null,
+   "subido": 1796515863268,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T00:16:56.778710+00:00"
+  },
+  "pzpkv2pkd5j3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pzpkv2pkd5j3",
+   "titulo": "PLAYSTATION 5 SLIM 1TB + F1 2023 INCLUIDO",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb---f1-2023-incluido-1331697202",
+   "ciudad": "San Cristóbal de La Laguna",
+   "valoraciones": 61,
+   "ventas": 219,
+   "nota": null,
+   "subido": 1796515489157,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T00:16:56.778710+00:00"
+  },
+  "wzyrd424d265": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzyrd424d265",
+   "titulo": "PLAYSTATION 5 FAT 825GB + CAJA ORIGINAL",
+   "precio": 610.0,
+   "url": "https://es.wallapop.com/item/playstation-5-fat-825gb---caja-original-1331697020",
+   "ciudad": "San Cristóbal de La Laguna",
+   "valoraciones": 61,
+   "ventas": 219,
+   "nota": null,
+   "subido": 1796515383466,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T00:16:56.778710+00:00"
+  },
+  "p618x4r40xz5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "p618x4r40xz5",
+   "titulo": "¡PLAYSTATION 5 FAT – 825GB EN MUY BUEN ESTADO",
+   "precio": 575.0,
+   "url": "https://es.wallapop.com/item/playstation-5-fat-825gb-en-muy-buen-estado-1331696879",
+   "ciudad": "San Cristóbal de La Laguna",
+   "valoraciones": 61,
+   "ventas": 219,
+   "nota": null,
+   "subido": 1796515284320,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T00:16:56.778710+00:00"
   }
  }
 }
