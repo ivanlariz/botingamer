@@ -840,20 +840,36 @@ def pagina_telegram(actuales) -> str:
     """/telegram/: página de llegada de los anuncios de Meta. Enseña lo que da el canal y lleva a unirse.
     El píxel de Meta solo se carga si la persona acepta las cookies en el aviso de esta página (LSSI art. 22.2);
     al pulsar «Unirme» o «Activar aviso» se manda el evento Lead para que Meta optimice por gente que se une."""
-    ejemplos = "".join(tarjeta(c) for c in actuales[:3])
-    ejemplos_html = (f'<section><h2 class="titulo-sec">Así son los avisos de hoy</h2><div class="rejilla">{ejemplos}</div></section>'
+    # mezcla de plataformas en los ejemplos: que no salgan seis juegos de PS5 seguidos
+    vistos, ejemplos_l = set(), []
+    for c in actuales:
+        if plat_slug(c) not in vistos:
+            vistos.add(plat_slug(c)); ejemplos_l.append(c)
+        if len(ejemplos_l) == 6:
+            break
+    ejemplos_l += [c for c in actuales if c not in ejemplos_l][:6 - len(ejemplos_l)]
+    ejemplos = "".join(tarjeta(c) for c in ejemplos_l)
+    ejemplos_html = (f'<section><h2 class="titulo-sec">🔥 Chollos que hemos encontrado hoy</h2><div class="rejilla">{ejemplos}</div></section>'
                      if ejemplos else "")
-    canal, bot = f"https://t.me/{CANAL}", f"https://t.me/{BOT}?start=stock"
+    canal, bot = f"https://t.me/{CANAL}", f"https://t.me/{BOT}?start=alertas"
     cuerpo = f"""<section class="heroe tg-heroe"><div class="ancho">
 <p class="sobretitulo">● Gratis · sin registro · sin email</p>
-<h1>La PS5 repone sin avisar. <span>Nosotros sí te avisamos.</span></h1>
-<p class="lead">Revisamos las tiendas españolas cada 15 minutos y te mandamos al momento por Telegram el stock de PS5 y los chollos de juegos, consolas y accesorios, comparados con su precio anterior.</p>
+<h1>Chollos gaming de verdad, <span>al momento en tu móvil.</span></h1>
+<p class="lead">Juegos, consolas y accesorios con rebaja real en tiendas españolas como Xtralife, MediaMarkt o Instant Gaming. Revisamos los precios cada 15 minutos, los comparamos con el precio anterior y te llegan por Telegram en cuanto aparecen. Y si buscas una PS5, te avisamos en cuanto repone.</p>
 <p class="tg-cta"><a class="btn-oro tg-unir" data-evento="canal" href="{canal}">📲 Unirme al canal gratis</a>
-<a class="btn-claro" data-evento="bot" href="{bot}">🔔 Solo avisarme del stock de PS5</a></p>
+<a class="btn-claro" data-evento="bot" href="{bot}">🔔 Crear una alerta de lo que busco</a></p>
 <ul class="tg-ventajas"><li>✅ Solo rebajas de verdad, sin spam</li><li>🔕 Lo silencias o lo dejas cuando quieras</li><li>🔒 No vemos tu teléfono</li></ul>
 </div></section>
-<div class="ancho">{franja_stock_ps5()}
+<div class="ancho tg-pagina">
+<section class="tg-que"><h2 class="titulo-sec">Qué te llega al canal</h2><div class="tg-que-rej">
+<div><b>🎮 Juegos rebajados</b><span>PS5, PS4, Switch 2, Switch, Xbox y PC, en físico y en clave digital</span></div>
+<div><b>🕹️ Consolas y accesorios</b><span>Mandos, auriculares, consolas retro portátiles y más, solo cuando bajan de verdad</span></div>
+<div><b>📉 Mínimos históricos</b><span>Te avisamos cuando algo marca su precio más bajo</span></div>
+<div><b>📦 Stock de PS5</b><span>En cuanto repone en alguna tienda, al precio oficial</span></div>
+<div><b>🎁 Juegos gratis</b><span>Los que regalan esta semana en Epic, Steam y otras tiendas</span></div>
+</div></section>
 {ejemplos_html}
+{franja_stock_ps5()}
 <section class="texto tg-sin"><h2>¿No tienes Telegram?</h2>
 <p>Es una app de mensajería gratuita, como WhatsApp. Instálala desde <a href="https://apps.apple.com/es/app/telegram-messenger/id686449807" rel="nofollow">App Store</a> o <a href="https://play.google.com/store/apps/details?id=org.telegram.messenger" rel="nofollow">Google Play</a>, vuelve a esta página y pulsa «Unirme al canal».</p>
 <p>¿Prefieres no instalar nada? Todos los chollos están también en la web: <a href="/">ver los chollos de hoy</a> · <a href="/stock-ps5/">ver el stock de PS5</a>.</p>
@@ -875,7 +891,7 @@ document.getElementById("tg-ck-cambiar").addEventListener("click",function(){{
 try{{localStorage.removeItem(K)}}catch(_){{}}if(cargado){{location.reload();return}}caja.hidden=false;}});
 document.querySelectorAll("[data-evento]").forEach(function(a){{a.addEventListener("click",function(e){{
 if(!cargado||!window.fbq)return;e.preventDefault();
-fbq("track","Lead",{{content_name:a.dataset.evento==="bot"?"bot_stock_ps5":"canal_telegram"}});
+fbq("track","Lead",{{content_name:a.dataset.evento==="bot"?"bot_alertas":"canal_telegram"}});
 setTimeout(function(){{location.href=a.href}},350);}});}});
 }})();
 </script>"""
@@ -885,6 +901,10 @@ setTimeout(function(){{location.href=a.href}},350);}});}});
 .tg-cta .tg-unir{font-size:1.25rem;padding:16px 30px}
 .tg-ventajas{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;color:#dfe6ef}
 .tg-sin{max-width:760px;margin:30px auto}
+.tg-pagina{padding-top:26px}.tg-pagina .franja-stock{margin:30px 0 10px}
+.tg-que-rej{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.tg-que-rej div{background:#fff;border:1px solid #e3e8ef;border-top:4px solid var(--oro);border-radius:12px;padding:14px 16px}
+.tg-que-rej b{display:block;color:var(--azul-osc);margin-bottom:4px}.tg-que-rej span{font-size:.92rem;color:#4a5568}
 .tg-cookies{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:560px;margin:0 auto;background:var(--azul-osc);color:#fff;border:2px solid var(--oro);border-radius:14px;padding:14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.35)}
 .tg-cookies a{color:var(--oro-claro)}.tg-cookies p{margin:0 0 10px}.tg-cookies p:last-child{display:flex;gap:10px;margin:0}
 .tg-cookies button{flex:1;cursor:pointer}
