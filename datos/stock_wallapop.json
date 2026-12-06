@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-06T12:18:10.231053+00:00",
+ "cuando": "2026-12-06T12:33:19.638629+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 720,
-   "anuncios": 74
+   "mediana": 725,
+   "anuncios": 73
   },
   "PS5 Digital": {
    "mediana": 730,
-   "anuncios": 29
+   "anuncios": 31
   }
  },
  "anuncios": {
@@ -1014,6 +1014,36 @@
    "subido": 1796557535577,
    "segunda_mano": true,
    "detectado": "2026-12-06T11:55:59.188723+00:00"
+  },
+  "pzpkvkk2glj3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pzpkvkk2glj3",
+   "titulo": "PS5 Slim 1TB con lector de discos",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-1tb-con-lector-de-discos-1331834902",
+   "ciudad": "El Puerto de Santa María",
+   "valoraciones": 6,
+   "ventas": 2,
+   "nota": null,
+   "subido": 1796560253875,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T12:33:19.638629+00:00"
+  },
+  "nz08784o336o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "nz08784o336o",
+   "titulo": "PS5 (PlayStation 5) Digital y 2 Mandos",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-digital-y-2-mandos-1331827575",
+   "ciudad": "Astorga",
+   "valoraciones": 19,
+   "ventas": 10,
+   "nota": null,
+   "subido": 1796559192947,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T12:33:19.638629+00:00"
   }
  }
 }
