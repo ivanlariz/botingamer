@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-06T13:06:01.159323+00:00",
+ "cuando": "2026-12-06T13:08:43.526405+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 745,
-   "anuncios": 28
-  },
   "PS5 con lector": {
-   "mediana": 730,
-   "anuncios": 75
+   "mediana": 720,
+   "anuncios": 77
+  },
+  "PS5 Digital": {
+   "mediana": 750,
+   "anuncios": 28
   }
  },
  "anuncios": {
@@ -1091,6 +1091,21 @@
    "subido": 1796561935160,
    "segunda_mano": true,
    "detectado": "2026-12-06T13:06:01.159323+00:00"
+  },
+  "qjwrmr2roq6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrmr2roq6o",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 660.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1331849577",
+   "ciudad": "Picassent",
+   "valoraciones": 40,
+   "ventas": 59,
+   "nota": null,
+   "subido": 1796562385091,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T13:08:43.526405+00:00"
   }
  }
 }
