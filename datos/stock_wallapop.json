@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-06T20:21:20.338867+00:00",
+ "cuando": "2026-12-06T20:33:15.690718+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 69
+   "anuncios": 72
   },
   "PS5 Digital": {
-   "mediana": 730,
-   "anuncios": 24
+   "mediana": 720,
+   "anuncios": 23
   },
   "PS5 Pro": {
-   "mediana": 1224,
-   "anuncios": 10
+   "mediana": 1270,
+   "anuncios": 8
   }
  },
  "anuncios": {
@@ -1435,6 +1435,36 @@
    "subido": 1796586429823,
    "segunda_mano": true,
    "detectado": "2026-12-06T20:01:27.617605+00:00"
+  },
+  "x6qqrqerpe6y": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "x6qqrqerpe6y",
+   "titulo": "PS5 (PlayStation 5) Slim con lector",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-slim-con-lector-1332011466",
+   "ciudad": "Gijón",
+   "valoraciones": 177,
+   "ventas": 197,
+   "nota": null,
+   "subido": 1796588983703,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T20:33:15.690718+00:00"
+  },
+  "vjrelegw38zk": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "vjrelegw38zk",
+   "titulo": "PlayStation 5 Slim 1TB con 2 mandos + Gran Turismo",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-con-2-mandos---gran-turismo-1332008991",
+   "ciudad": "Valencia",
+   "valoraciones": 5,
+   "ventas": 8,
+   "nota": null,
+   "subido": 1796588580672,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T20:33:15.690718+00:00"
   }
  }
 }
