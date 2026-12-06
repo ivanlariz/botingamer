@@ -274,7 +274,8 @@ async function comando(env, chat, texto) {
   if (orden === "/foto") { // pone el logo como foto del canal: /foto [@canal]
     if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
     const destino = arg.trim() || env.CANAL;
-    const img = await fetch("https://botingamer.es/img/perfil-telegram.jpg");
+    const variante = { "@botingamerswitch": "-switch", "@botingamerpc": "-pc" }[destino.toLowerCase()] || "";
+    const img = await fetch(`https://botingamer.es/img/perfil-telegram${variante}.jpg`);
     if (!img.ok) return responder(env, chat, `No encuentro la foto en la web (${img.status}). Prueba tras la próxima pasada.`);
     const form = new FormData();
     form.append("chat_id", destino);
