@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-06T13:18:11.022662+00:00",
+ "cuando": "2026-12-06T13:33:17.963774+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 725,
+   "mediana": 720,
    "anuncios": 79
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 25
+   "anuncios": 27
   }
  },
  "anuncios": {
@@ -769,7 +769,8 @@
    "nota": null,
    "subido": 1796519435050,
    "segunda_mano": true,
-   "detectado": "2026-12-06T01:17:33.164181+00:00"
+   "detectado": "2026-12-06T01:17:33.164181+00:00",
+   "fuera": "2026-12-06T13:33:17.963774+00:00"
   },
   "x6qqrmp45o6y": {
    "tienda": "Wallapop",
@@ -1091,7 +1092,8 @@
    "nota": null,
    "subido": 1796561935160,
    "segunda_mano": true,
-   "detectado": "2026-12-06T13:06:01.159323+00:00"
+   "detectado": "2026-12-06T13:06:01.159323+00:00",
+   "fuera": "2026-12-06T13:33:17.963774+00:00"
   },
   "qjwrmr2roq6o": {
    "tienda": "Wallapop",
@@ -1107,6 +1109,51 @@
    "subido": 1796562385091,
    "segunda_mano": true,
    "detectado": "2026-12-06T13:08:43.526405+00:00"
+  },
+  "8z88y85n28z3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8z88y85n28z3",
+   "titulo": "Consola PlayStation 5 (PS5) com Acessórios",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-com-acessorios-1331855070",
+   "ciudad": "Fuseta",
+   "valoraciones": 37,
+   "ventas": 27,
+   "nota": null,
+   "subido": 1796563073407,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T13:33:17.963774+00:00"
+  },
+  "0j28m8noqmjy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j28m8noqmjy",
+   "titulo": "PlayStation VR2 para PS5",
+   "precio": 350.0,
+   "url": "https://es.wallapop.com/item/playstation-vr2-para-ps5-1331853359",
+   "ciudad": "Moguer",
+   "valoraciones": 20,
+   "ventas": 12,
+   "nota": null,
+   "subido": 1796562857711,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T13:33:17.963774+00:00"
+  },
+  "nz0878rdqv6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nz0878rdqv6o",
+   "titulo": "UFO Robot Goldrake Collector's Edition PS5",
+   "precio": 400.0,
+   "url": "https://es.wallapop.com/item/ufo-robot-goldrake-collector-s-edition-ps5-1331852451",
+   "ciudad": "Grado",
+   "valoraciones": 714,
+   "ventas": 654,
+   "nota": null,
+   "subido": 1796562738332,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T13:33:17.963774+00:00"
   }
  }
 }
