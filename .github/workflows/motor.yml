@@ -27,6 +27,7 @@ concurrency:
 permissions:
   contents: write
   pages: write      # publicar la web en GitHub Pages
+  actions: write    # lanzar videos.yml con el reel «Radar PS5»
   id-token: write
 
 jobs:
@@ -113,4 +114,12 @@ jobs:
         if: ${{ always() && !inputs.prueba }}
         run: |
           git add datos
+          git diff --cached --name-only | grep -q reel_radar && echo "REEL=1" >> "$GITHUB_ENV"
           git diff --cached --quiet || { git config user.name "botingamer-bot"; git config user.email "actions@users.noreply.github.com"; git commit -q -m "pasada $(date -u +%Y-%m-%dT%H:%MZ) [CF-Pages-Skip]"; git pull -q --rebase -X theirs; git push; }
+
+      # un aviso de PS5 se ha agotado: reel «volvió y duró X min» a Instagram (y al canal de pruebas)
+      - name: Reel Radar PS5
+        if: ${{ env.REEL == '1' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run videos.yml -f formatos=radar-ps5 -f publicar=true

@@ -201,6 +201,25 @@ def marcar_agotado(post: dict, cuando: datetime):
     detector.guardar(AVISOS, avisos)
 
 
+REEL = config.DATOS / "reel_radar.json"  # el último aviso agotado que va a reel (videos.yml, formato radar-ps5)
+
+
+def encolar_reel(post: dict, agotado: datetime, minutos: int) -> bool:
+    """Deja los datos del reel «Radar PS5» de un aviso ya agotado. Como mucho uno cada 3 h, para no
+    llenar Instagram y TikTok si un día vuelve muchas veces. True si hay reel nuevo."""
+    previo = detector.cargar(REEL, {})
+    if previo.get("encolado") and _iso(previo["encolado"]) > datetime.now(timezone.utc) - timedelta(hours=3):
+        return False
+    claves = {_clave(*k.split("|", 1)) for k in post["claves"]}
+    aviso = next((a for a in detector.cargar(AVISOS, []) if a.get("clave") in claves and a.get("cuando") == post["cuando"]), None)
+    if not aviso:
+        return False
+    detector.guardar(REEL, {"tienda": aviso["tienda"], "modelo": aviso["modelo"], "precio": aviso["precio"],
+                            "imagen": aviso.get("imagen", ""), "cuando": post["cuando"], "agotado": agotado.isoformat(),
+                            "minutos": minutos, "encolado": datetime.now(timezone.utc).isoformat()})
+    return True
+
+
 def registro(dias: int = 7) -> list[dict]:
     """Para /stock-ps5/: cada aviso de los últimos días con su hora de agotado, lo más nuevo primero."""
     limite = datetime.now(timezone.utc) - timedelta(days=dias)

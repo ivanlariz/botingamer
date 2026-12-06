@@ -626,7 +626,72 @@ def guion_promo_stock() -> tuple[list, str]:
     return escenas, post
 
 
-FORMATOS = {"parte-ps5": guion_parte_ps5, "promo-stock": guion_promo_stock, "top-chollos": guion_top_chollos, "gratis": guion_gratis}
+# ── formato radar: «volvió la PS5 y duró X min» (automático, al marcarse agotado un aviso) ─
+RADAR = config.DATOS / "reel_radar.json"   # lo escribe stock.encolar_reel() desde el motor
+
+
+def _dura(minutos: int, voz: bool = False) -> str:
+    if minutos < 90:
+        return f"menos de {minutos} minuto{'s' if minutos != 1 else ''}" if voz else f"MENOS DE {minutos} MIN"
+    h = round(minutos / 60)
+    return f"unas {h} hora{'s' if h != 1 else ''}" if voz else f"UNAS {h} H"
+
+
+def guion_radar_ps5() -> tuple[list, str]:
+    """Reel corto con nuestros datos: en qué tienda volvió la PS5, a qué hora, a qué precio y cuánto duró."""
+    import json
+    r = json.loads(RADAR.read_text(encoding="utf-8"))
+    zona = ZoneInfo(config.ZONA)
+    ini = datetime.fromisoformat(r["cuando"]).astimezone(zona)
+    fin = datetime.fromisoformat(r["agotado"]).astimezone(zona)
+    m, tienda, precio, minutos = r["modelo"], r["tienda"], r["precio"], r["minutos"]
+    foto = FOTOS.get(m) or r.get("imagen") or FOTOS["PS5 con lector"]
+    dia = "hoy" if ini.date() == datetime.now(zona).date() else f"el {DIAS[ini.weekday()]}"
+    escenas = []
+
+    # 1. gancho: el dato que sorprende
+    im, d = _base()
+    _pastilla(d, "RADAR PS5", 230, ORO, AZUL_OSC, 56)
+    y = _titulo(d, f"VOLVIÓ LA\n{m.upper()}", 390, 150)
+    _foto_en(im, foto, (210, y, W - 210, y + 560))
+    y += 600
+    d.text((W // 2, y), "…Y DURÓ", font=_f("Anton-Regular.ttf", 110), fill=BLANCO, anchor="mt")
+    _pastilla(d, _dura(minutos), y + 140, ROJO, BLANCO, 100)
+    escenas.append((im, f"{dia.capitalize()} a las {ini:%H:%M} volvió la {m} a {tienda}… y duró {_dura(minutos, True)}."))
+
+    # 2. la ficha: tienda, precio y la línea de tiempo
+    im, d = _base()
+    _pastilla(d, "RADAR PS5", 230, ORO, AZUL_OSC, 56)
+    x0, x1, yc = 90, W - 90, 400
+    d.rounded_rectangle((x0, yc, x1, yc + 520), radius=40, fill=AZUL, outline=ORO, width=4)
+    d.text((W // 2, yc + 60), tienda.upper(), font=_f("Anton-Regular.ttf", 110), fill=BLANCO, anchor="mt")
+    d.text((W // 2, yc + 210), m, font=_f("Barlow-Bold.ttf", 60), fill=GRIS, anchor="mt")
+    d.text((W // 2, yc + 310), _e(precio), font=_f("Anton-Regular.ttf", 160), fill=ORO, anchor="mt")
+    yt = yc + 640
+    for i, (hora, texto, color) in enumerate([(f"{ini:%H:%M}", "HAY STOCK", VERDE), (f"{fin:%H:%M}", "AGOTADA", ROJO)]):
+        yy = yt + i * 300
+        d.ellipse((150, yy, 230, yy + 80), fill=color)
+        d.text((280, yy + 40), hora, font=_f("Anton-Regular.ttf", 110), fill=BLANCO, anchor="lm")
+        d.text((W - 110, yy + 40), texto, font=_f("Anton-Regular.ttf", 76), fill=color, anchor="rm")
+    d.line((190, yt + 95, 190, yt + 285), fill=GRIS, width=8)
+    d.text((300, yt + 190), f"duró {_dura(minutos, True)}", font=_f("Barlow-Bold.ttf", 52), fill=ORO, anchor="lm")
+    escenas.append((im, f"{_num(precio)} euros en {tienda}. A las {ini:%H:%M} apareció y a las {fin:%H:%M} ya no quedaba ninguna."))
+
+    # 3. cierre: la pregunta y el aviso
+    escenas.append(_cierre("LA PRÓXIMA,\nQUE NO SE TE\nESCAPE", "Te avisamos al momento en Telegram",
+                           "Nosotros la vimos y avisamos al instante en Telegram. ¿Tú llegaste a verla? "
+                           "La próxima, que no se te escape: el enlace está en el perfil."))
+
+    post = (f"📡 RADAR PS5 · La {m} volvió a {tienda} {dia} a las {ini:%H:%M} ({_e(precio)})… "
+            f"y a las {fin:%H:%M} ya estaba agotada. Duró {_dura(minutos, True)} ⏱️\n\n"
+            "¿Tú llegaste a verla? 👇\n\n"
+            "La próxima vez te avisamos al momento por Telegram: enlace en el perfil 👆\n\n"
+            "#ps5 #stockps5 #playstation5 #ps5slim #gaming #chollos")
+    return escenas, post
+
+
+FORMATOS = {"parte-ps5": guion_parte_ps5, "promo-stock": guion_promo_stock, "top-chollos": guion_top_chollos,
+            "gratis": guion_gratis, "radar-ps5": guion_radar_ps5}
 
 # qué sale cada día (0 = lunes); el parte de PS5 solo a mano (python -m motor.video parte-ps5).
 # El viernes, juegos gratis: Epic cambia el suyo el jueves por la tarde.
@@ -642,8 +707,10 @@ def _guion(formato: str):
 
 def generar(formato: str) -> Path:
     escenas, post = _guion(formato)
-    hoy = datetime.now(ZoneInfo(config.ZONA)).date().isoformat()
-    destino = CARPETA / f"{formato}-{hoy}.mp4"
+    ahora = datetime.now(ZoneInfo(config.ZONA))
+    # el radar puede salir varias veces al día: con hora, para no pisar el de antes en la release
+    sello = f"{ahora:%Y-%m-%d-%H%M}" if formato == "radar-ps5" else ahora.date().isoformat()
+    destino = CARPETA / f"{formato}-{sello}.mp4"
     montar(escenas, destino)
     destino.with_suffix(".txt").write_text(post, encoding="utf-8")
     print(f"[video] {destino} ({len(escenas)} escenas)")
