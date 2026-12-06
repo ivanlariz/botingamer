@@ -277,13 +277,18 @@ def texto(a: dict) -> str:
         l.append("⚠️ Las tiradas de Evercade suelen agotarse: si lo quieres, resérvalo pronto.")
     elif a["tipo"] == "stock":
         l.append("⚠️ Estaba agotado: suele durar poco.")
-    l += ["", "#publi #retro"]
+    # #publi solo si algún botón lleva enlace de afiliado (TodoConsolas aún no está aprobada en Awin)
+    afiliado = config.AFILIADOS_AWIN.get("todoconsolas.com", (0, False))[1]
+    if afiliado or any(t["tienda"] != "TodoConsolas" for t in a["tiendas"][:3]):
+        l += ["", "#publi #retro"]
+    else:
+        l += ["", "#retro"]
     return "\n".join(l)
 
 
 def botones(a: dict) -> dict:
     filas = [[{"text": f"🛒 {t['tienda']} · {_euros(t['precio'])}", "url": t["url"]}] for t in a["tiendas"][:3]]
-    filas.append([{"text": "🔔 Más avisos retro", "url": "https://t.me/BotinGamerRetro"}])
+    filas.append([{"text": "📢 Todos los chollos: @BotinGamer", "url": "https://t.me/BotinGamer"}])
     return {"inline_keyboard": filas}
 
 
