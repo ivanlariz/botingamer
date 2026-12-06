@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-06T05:46:51.582068+00:00",
+ "cuando": "2026-12-06T06:01:46.262797+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 77
-  },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 28
+   "anuncios": 29
+  },
+  "PS5 con lector": {
+   "mediana": 700,
+   "anuncios": 76
   },
   "PS5 Pro": {
    "mediana": 975,
@@ -782,6 +782,21 @@
    "subido": 1796525137682,
    "segunda_mano": true,
    "detectado": "2026-12-06T02:58:06.702165+00:00"
+  },
+  "v6gp8g9dyl6e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "v6gp8g9dyl6e",
+   "titulo": "PS5 Slim Digital + mando + caja original",
+   "precio": 580.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-digital-1tb---mando---caja-original-1331720540",
+   "ciudad": "Madrid",
+   "valoraciones": 23,
+   "ventas": 24,
+   "nota": null,
+   "subido": 1796536122041,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T06:01:46.262797+00:00"
   }
  }
 }
