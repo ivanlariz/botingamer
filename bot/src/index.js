@@ -85,7 +85,16 @@ function encaja(a, c) {
   if (a.plat && c.plataforma !== a.plat) return false;
   if (a.max != null && c.precio > a.max) return false;
   const titulo = normaliza(c.titulo);
-  return (a.q || "").split(" ").filter(Boolean).every((w) => titulo.includes(w));
+  const palabras = (a.q || "").split(" ").filter(Boolean);
+  // «consola»: solo consolas, no accesorios «de/para consola» (soportes, mandos, fundas…) (6-dic-2026)
+  if (palabras.some((w) => /^consolas?$/.test(w)) && !esConsola(titulo)) return false;
+  return palabras.every((w) => titulo.includes(w));
+}
+
+const ACCESORIO = /\b(mandos?|controlador(es)?|soportes?|mangos?|fundas?|carcasas?|cargador(es)?|cables?|base|dock|estuches?|bolsas?|protector(es)?|pegatinas?|skins?|grips?|adaptador(es)?|ventilador(es)?|repuestos?|almohadillas?|auriculares?|cascos?|volantes?|teclados?|raton(es)?|alfombrillas?|tapas?|botones?|estacion de carga)\b/;
+function esConsola(titulo) {
+  if (/\b(de|para|a|con) (la |tu )?consolas?\b/.test(titulo)) return false;   // «mango de consola», «soporte para consola»
+  return !ACCESORIO.test(titulo);
 }
 
 function describir(a) {
