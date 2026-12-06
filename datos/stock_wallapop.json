@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-06T11:48:10.994699+00:00",
+ "cuando": "2026-12-06T11:55:59.188723+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 720,
+   "mediana": 700,
    "anuncios": 74
+  },
+  "PS5 Digital": {
+   "mediana": 730,
+   "anuncios": 29
   },
   "PS5 Pro": {
    "mediana": 1175,
    "anuncios": 4
-  },
-  "PS5 Digital": {
-   "mediana": 730,
-   "anuncios": 31
   }
  },
  "anuncios": {
@@ -1002,6 +1002,21 @@
    "subido": 1796556266264,
    "segunda_mano": true,
    "detectado": "2026-12-06T11:33:14.418554+00:00"
+  },
+  "xzogegrng7j9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "xzogegrng7j9",
+   "titulo": "Consola PlayStation 5 (PS5) con juegos",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-juegos-1331815833",
+   "ciudad": "Bormujos",
+   "valoraciones": 8,
+   "ventas": 11,
+   "nota": null,
+   "subido": 1796557535577,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T11:55:59.188723+00:00"
   }
  }
 }
