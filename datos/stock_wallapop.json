@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-06T13:33:17.963774+00:00",
+ "cuando": "2026-12-06T13:48:13.640789+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 720,
-   "anuncios": 79
+   "mediana": 700,
+   "anuncios": 81
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 27
+   "anuncios": 24
   }
  },
  "anuncios": {
@@ -1154,6 +1154,51 @@
    "subido": 1796562738332,
    "segunda_mano": true,
    "detectado": "2026-12-06T13:33:17.963774+00:00"
+  },
+  "v6gp8p77nn6e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "v6gp8p77nn6e",
+   "titulo": "Consola PlayStation 5 (PS5) con 2 juegos",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-2-juegos-1331864364",
+   "ciudad": "Saladar",
+   "valoraciones": 116,
+   "ventas": 50,
+   "nota": null,
+   "subido": 1796564623788,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T13:48:13.640789+00:00"
+  },
+  "p618x8k8e7z5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "p618x8k8e7z5",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1331863155",
+   "ciudad": "Ayora",
+   "valoraciones": 12,
+   "ventas": 3,
+   "nota": null,
+   "subido": 1796564453111,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T13:48:13.640789+00:00"
+  },
+  "36e5q5pnw86d": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "36e5q5pnw86d",
+   "titulo": "PS5 Pro (PlayStation 5 Pro) Precintada",
+   "precio": 980.0,
+   "url": "https://es.wallapop.com/item/ps5-pro-playstation-5-pro-precintada-1331861239",
+   "ciudad": "Figueres",
+   "valoraciones": 14,
+   "ventas": 8,
+   "nota": null,
+   "subido": 1796564116197,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T13:48:13.640789+00:00"
   }
  }
 }
