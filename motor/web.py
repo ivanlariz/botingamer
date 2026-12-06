@@ -235,7 +235,7 @@ def pie() -> str:
 <div><h3>Plataformas</h3><ul>{plats}</ul></div>
 <div><h3>Categorías</h3><ul>{cats}</ul></div>
 <div><h3>Botín Gamer</h3><ul><li><a href="/alertas/">Alertas de precio</a></li><li><a href="/precios/">Precio de consolas hoy</a></li><li><a href="/stock-ps5/">¿Hay stock de PS5?</a></li><li><a href="/juegos-gratis/">Juegos gratis hoy</a></li><li><a href="/mejores-chollos-semana/">Mejores chollos de la semana</a></li><li><a href="/blog/">Blog</a></li><li><a href="https://t.me/{CANAL}">Canal de Telegram</a></li>
-<li><a href="https://t.me/BotinGamerRetro">Canal retro</a></li><li><a href="/afiliacion/">Cómo nos financiamos</a></li></ul></div>
+<li><a href="https://t.me/BotinGamerRetro">Canal retro</a></li><li><a href="https://t.me/BotinGamerSwitch">Canal Switch</a></li><li><a href="https://t.me/BotinGamerPC">Canal PC</a></li><li><a href="/afiliacion/">Cómo nos financiamos</a></li></ul></div>
 </div><div class="ancho pie-legal">Los enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. Los precios pueden cambiar en cualquier momento; manda el de la tienda.<br><a href="/aviso-legal/">Aviso legal</a> · <a href="/privacidad/">Privacidad</a> · <a href="/cookies/">Cookies</a></div></footer>"""
 
 
@@ -339,7 +339,8 @@ SEO = {
         "guia": """<h2>Cómo encontrar juegos de Switch 2 baratos</h2>
 <p>Los juegos de Nintendo bajan menos y más despacio que en otras plataformas, por eso cada rebaja cuenta. Los juegos de otras compañías y las ediciones físicas de tiendas españolas son los que primero bajan. La mayoría de juegos de Switch funcionan en Switch 2, así que muchos chollos de <a href="/plataforma/switch/">Switch</a> te sirven también.</p>
 <h2>Accesorios imprescindibles</h2>
-<p>Una funda rígida, un protector de pantalla, una tarjeta microSD Express para ampliar memoria y un mando Pro son las compras más habituales. Revisa siempre que el accesorio sea compatible con Switch 2, porque algunos de Switch no encajan.</p>""",
+<p>Una funda rígida, un protector de pantalla, una tarjeta microSD Express para ampliar memoria y un mando Pro son las compras más habituales. Revisa siempre que el accesorio sea compatible con Switch 2, porque algunos de Switch no encajan.</p>
+<p>Todos los chollos de Switch y Switch 2, sin nada más, en nuestro canal <a href="https://t.me/BotinGamerSwitch">@BotinGamerSwitch</a>.</p>""",
     },
     "switch": {
         "title": "Ofertas Nintendo Switch hoy: juegos, Joy-Con y amiibo | Botín Gamer",
@@ -348,7 +349,8 @@ SEO = {
         "guia": """<h2>Los mejores momentos para comprar juegos de Switch</h2>
 <p>Los juegos de Nintendo rara vez bajan mucho, pero en Black Friday, Navidad y rebajas aparecen descuentos del 15-30 %. Los de otras compañías bajan bastante más. Los juegos físicos se pueden revender y siguen funcionando en <a href="/plataforma/switch-2/">Switch 2</a>, así que comprar en físico es una buena inversión.</p>
 <h2>Accesorios y amiibo</h2>
-<p>Los Joy-Con y el mando Pro bajan en packs y colores especiales. Los amiibo y las fundas tienen descuentos frecuentes en tiendas como Xtralife y ToysRus.</p>""",
+<p>Los Joy-Con y el mando Pro bajan en packs y colores especiales. Los amiibo y las fundas tienen descuentos frecuentes en tiendas como Xtralife y ToysRus.</p>
+<p>¿Solo te interesa Nintendo? Tenemos un canal solo de Switch y Switch 2: <a href="https://t.me/BotinGamerSwitch">@BotinGamerSwitch</a>.</p>""",
     },
     "xbox": {
         "title": "Ofertas Xbox Series X|S y Xbox One hoy: juegos y mandos | Botín Gamer",
@@ -366,7 +368,8 @@ SEO = {
         "guia": """<h2>Claves de PC baratas</h2>
 <p>Las tiendas de claves como Instant Gaming venden juegos de PC muy por debajo de su precio en Steam, sobre todo lanzamientos recientes y juegos de algunos años. La clave se activa en tu cuenta de Steam, EA App o Ubisoft Connect, y el juego queda en tu biblioteca para siempre.</p>
 <h2>Periféricos gaming</h2>
-<p>Ratones, teclados mecánicos, auriculares y alfombrillas tienen rebajas constantes. Antes de comprar, fíjate en el tipo de interruptor del teclado, el peso y el sensor del ratón y si los auriculares son inalámbricos.</p>""",
+<p>Ratones, teclados mecánicos, auriculares y alfombrillas tienen rebajas constantes. Antes de comprar, fíjate en el tipo de interruptor del teclado, el peso y el sensor del ratón y si los auriculares son inalámbricos.</p>
+<p>Solo PC, periféricos y juegos digitales en nuestro canal <a href="https://t.me/BotinGamerPC">@BotinGamerPC</a>.</p>""",
     },
     "juegos": {
         "title": "Videojuegos en oferta hoy: PS5, Switch, Xbox y PC | Botín Gamer",
