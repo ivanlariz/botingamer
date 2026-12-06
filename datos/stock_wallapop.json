@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-06T23:18:15.747580+00:00",
+ "cuando": "2026-12-06T23:33:06.975705+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 750,
    "anuncios": 67
   },
   "PS5 Digital": {
-   "mediana": 730,
-   "anuncios": 27
+   "mediana": 745,
+   "anuncios": 28
   },
   "PS5 Pro": {
    "mediana": 1050,
@@ -1559,6 +1559,21 @@
    "subido": 1796598923455,
    "segunda_mano": true,
    "detectado": "2026-12-06T23:18:15.747580+00:00"
+  },
+  "qjwrmrko9e6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrmrko9e6o",
+   "titulo": "Consola PlayStation 5 (PS5) Slim",
+   "precio": 500.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-slim-1332050953",
+   "ciudad": "San Julian de Muskiz",
+   "valoraciones": 54,
+   "ventas": 9,
+   "nota": null,
+   "subido": 1796599814529,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T23:33:06.975705+00:00"
   }
  }
 }
