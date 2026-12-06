@@ -176,12 +176,28 @@ def preparar(productos=None):
 
 def publicar_stock():
     """Stock de PS5: sale al momento, a cualquier hora (es lo que la gente espera)."""
+    marcar_agotados()
     avisos = detector.cargar(stock.PENDIENTES, [])
     if not avisos or config.MODO == "off":
         return
-    if telegram.publicar_stock(avisos, silencioso=not en_horario()):
+    post = telegram.publicar_stock(avisos, silencioso=not en_horario())
+    if post:
+        stock.registrar_post(avisos, post)
         detector.guardar(stock.PENDIENTES, [])
         whatsapp.avisar_stock(avisos)  # aviso personal al dueño, si tiene CallMeBot configurado
+
+
+def marcar_agotados():
+    """Los avisos de stock que ya se han agotado se editan en el canal: «AGOTADO · duró…» y sin botón de compra
+    (las tiendas redirigen la ficha agotada a otra consola de un revendedor, más cara)."""
+    if config.MODO == "off":
+        return
+    for p in stock.por_agotar():
+        det = datetime.fromisoformat(p["detectado"])
+        minutos = max(1, int((det - datetime.fromisoformat(p["cuando"])).total_seconds() // 60) + 1)
+        if telegram.marcar_agotado(p, minutos):
+            stock.marcar_agotado(p, det)
+            print(f"[stock] post {p['msg']} marcado como agotado ({minutos} min)")
 
 
 def publicar_segunda_mano():

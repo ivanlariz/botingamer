@@ -156,10 +156,62 @@ def _historial(estado: dict, ahora: datetime):
     detector.guardar(HISTORIAL, h)
 
 
+POSTS = config.DATOS / "stock_posts.json"  # avisos publicados en el canal, para marcarlos «AGOTADO»
+
+
+def registrar_post(avisos: list[dict], post: dict):
+    posts = detector.cargar(POSTS, [])
+    posts.append({**post, "claves": [f"{a['tienda']}|{a['id']}" for a in avisos],
+                  "cuando": avisos[0]["cuando"], "agotado": None})
+    detector.guardar(POSTS, posts[-100:])
+
+
+def por_agotar() -> list[dict]:
+    """Posts de stock cuyo stock ya no está en ninguna de sus tiendas (comprobado después del aviso)."""
+    estado = detector.cargar(ESTADO, {})
+    limite = datetime.now(timezone.utc) - timedelta(days=7)
+    fuera = []
+    for p in detector.cargar(POSTS, []):
+        if p.get("agotado") or _iso(p["cuando"]) < limite:
+            continue
+        es = [estado.get(k) for k in p["claves"]]
+        cuando = _iso(p["cuando"])
+        # agotado = ya no está a precio de tienda (la ficha puede redirigir a un revendedor «disponible» y carísimo)
+        if all(e and not (e["disponible"] and a_precio_de_tienda(e)) and _iso(e["visto"]) > cuando for e in es):
+            if p.get("agotado_en"):  # hora apuntada a mano (avisos de antes de guardar los posts)
+                det = _iso(p["agotado_en"])
+            else:  # «fuera» si es posterior al aviso; si no, la pasada que lo comprobó
+                det = max(_iso(e["fuera"]) if e.get("fuera") and _iso(e["fuera"]) > cuando else _iso(e["visto"]) for e in es)
+            fuera.append({**p, "detectado": det.isoformat()})
+    return fuera
+
+
+def marcar_agotado(post: dict, cuando: datetime):
+    """Apunta la hora de agotado en el post y en sus avisos (la web la enseña en /stock-ps5/)."""
+    posts = detector.cargar(POSTS, [])
+    for p in posts:
+        if p["msg"] == post["msg"]:
+            p["agotado"] = cuando.isoformat()
+    detector.guardar(POSTS, posts)
+    claves = {_clave(*k.split("|", 1)) for k in post["claves"]}
+    avisos = detector.cargar(AVISOS, [])
+    for a in avisos:
+        if a.get("clave") in claves and a.get("cuando") == post["cuando"]:
+            a["agotado"] = cuando.isoformat()
+    detector.guardar(AVISOS, avisos)
+
+
+def registro(dias: int = 7) -> list[dict]:
+    """Para /stock-ps5/: cada aviso de los últimos días con su hora de agotado, lo más nuevo primero."""
+    limite = datetime.now(timezone.utc) - timedelta(days=dias)
+    lista = [a for a in detector.cargar(AVISOS, []) if _iso(a["cuando"]) > limite]
+    return sorted(lista, key=lambda a: a["cuando"], reverse=True)[:15]
+
+
 def recientes(horas: int = 48) -> list[dict]:
     """Para la web (datos/stock.json): lo que el Worker manda por privado."""
     limite = datetime.now(timezone.utc) - timedelta(hours=horas)
-    campos = ("clave", "modelo", "tienda", "titulo", "precio", "url_afiliado", "cuando")
+    campos = ("clave", "modelo", "tienda", "titulo", "precio", "url_afiliado", "cuando", "agotado")
     return [{k: a.get(k) for k in campos} for a in detector.cargar(AVISOS, []) if _iso(a["cuando"]) > limite]
 
 

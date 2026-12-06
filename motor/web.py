@@ -1192,6 +1192,30 @@ def _segunda_mano_html(d: dict, descr: dict) -> str:
             'intermedia en estas compras y no se hace responsable de ellas: el trato es entre comprador y vendedor.</p></section>')
 
 
+def _registro_stock_html(avisos: list[dict]) -> str:
+    """Bitácora de los últimos avisos: a qué hora apareció cada PS5, dónde, a qué precio y cuándo se agotó."""
+    if not avisos:
+        return ""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    filas = []
+    for a in avisos:
+        if a.get("agotado"):
+            ini, fin = (datetime.fromisoformat(x) for x in (a["cuando"], a["agotado"]))
+            mins = max(1, int((fin - ini).total_seconds() // 60) + 1)
+            dura = f"menos de {mins} min" if mins < 90 else f"unas {round(mins / 60)} h"
+            estado = (f'<span class="st-no">Agotada a las {fin.astimezone(ZoneInfo(config.ZONA)):%H:%M}</span>'
+                      f'<br><span class="sub">duró {dura}</span>')
+        else:
+            estado = '<span class="st-si">Sin agotar aún</span>'
+        filas.append(f'<tr><td>{fecha_hora(a["cuando"])}</td><td>{E(a["tienda"])}<br><span class="sub">{E(a["modelo"])}</span></td>'
+                     f'<td class="num">{euros(a["precio"])}</td><td>{estado}</td></tr>')
+    return ('<h2>Últimos avisos de stock</h2><p>Cada vez que una PS5 vuelve a una tienda a precio normal lo avisamos al momento. '
+            'Así de rápido se han agotado las últimas:</p>'
+            '<table class="comparador"><thead><tr><th>Visto</th><th>Tienda</th><th>Precio</th><th>Agotada</th></tr></thead>'
+            f'<tbody>{"".join(filas)}</tbody></table>')
+
+
 def pagina_stock() -> str:
     """/stock-ps5/: si hay PS5 (Digital, con lector y Pro) en cada tienda ahora mismo y cuántos días ha habido."""
     from motor import stock
@@ -1241,6 +1265,7 @@ def pagina_stock() -> str:
         historial = (f'<h2>¿Dónde vuelve más la PS5?</h2><p>Llevamos {dias or 1} día{"s" if dias != 1 else ""} vigilando y aún no ha vuelto a ninguna tienda. '
                      'Aquí verás cuántos días ha tenido stock cada una.</p>')
     segunda = _segunda_mano_html(stock.segunda_mano_web(), descr)
+    registro = _registro_stock_html(stock.registro())
     tiendas = ", ".join(r["revision"].get("tiendas") or [])
     preguntas = [
         ("¿Dónde hay stock de PS5 hoy?",
@@ -1262,6 +1287,7 @@ def pagina_stock() -> str:
 <p class="sub">Vigilamos cada 15 minutos, de día y de noche, si la PS5 Digital, la PS5 con lector y la PS5 Pro están disponibles en cada tienda. Última revisión: {cuando}.</p>
 <section class="banda"><div><h2>🚨 Aviso de stock de PS5</h2><p>Te escribimos por Telegram en cuanto vuelva a cualquier tienda. Gratis y sin registro.</p></div><a class="btn-oro" href="https://t.me/BotinGamerBot?start=stock">Avisarme por Telegram</a></section>
 {"".join(tarjetas)}
+{registro}
 {segunda}
 {historial}
 <section class="texto"><h2>Cómo lo vigilamos</h2>

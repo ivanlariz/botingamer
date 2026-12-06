@@ -246,11 +246,12 @@ def publicar_segunda_mano(nuevas: list[dict]) -> bool:
     return r.ok
 
 
-def publicar_stock(avisos: list[dict], silencioso: bool = False) -> bool:
+def publicar_stock(avisos: list[dict], silencioso: bool = False) -> dict | None:
+    """Devuelve el post enviado ({msg, foto, texto}) para poder marcarlo como agotado después."""
     chat = destino()
     if not chat or not config.TOKEN or not avisos:
         print(f"[telegram] sin destino (MODO={config.MODO}); stock sin publicar: {len(avisos)}")
-        return False
+        return None
     base = f"https://api.telegram.org/bot{config.TOKEN}"
     a = avisos[0]
     botones = json.dumps({"inline_keyboard": [
@@ -266,7 +267,7 @@ def publicar_stock(avisos: list[dict], silencioso: bool = False) -> bool:
             r = requests.post(f"{base}/sendPhoto", data={**comun, "caption": texto},
                               files={"photo": ("stock.png", png, "image/png")}, timeout=60)
             if r.ok:
-                return True
+                return {"msg": r.json()["result"]["message_id"], "foto": True, "texto": texto}
             print(f"[telegram] tarjeta de stock rechazada ({r.status_code}): {r.text[:150]}")
         except Exception as e:
             print(f"[telegram] no pude generar la tarjeta de stock: {type(e).__name__}: {e}")
@@ -274,4 +275,30 @@ def publicar_stock(avisos: list[dict], silencioso: bool = False) -> bool:
                                                    "link_preview_options": '{"is_disabled": true}'}, timeout=30)
     if not r.ok:
         print(f"[telegram] error stock {r.status_code}: {r.text[:200]}")
+        return None
+    return {"msg": r.json()["result"]["message_id"], "foto": False, "texto": texto}
+
+
+def marcar_agotado(post: dict, minutos: int) -> bool:
+    """Edita un aviso de stock ya publicado: «AGOTADO» arriba y fuera el botón de comprar
+    (la tienda redirige la ficha agotada a otra consola más cara: el enlace ya no sirve)."""
+    chat = destino()
+    if not chat or not config.TOKEN:
+        return False
+    dura = f"menos de {minutos} min" if minutos < 90 else f"unas {round(minutos / 60)} h"
+    cab = f"❌ <b>AGOTADO</b> · duró {dura}. Te avisamos de la próxima: t.me/{BOT}?start=stock\n\n"
+    texto = cab + post["texto"].replace("🚨 ", "", 1)
+    limite = 1024 if post.get("foto") else 4096
+    if len(texto) > limite:
+        texto = cab.rstrip()
+    botones = json.dumps({"inline_keyboard": [[{"text": "🔔 Avísame la próxima vez", "url": f"https://t.me/{BOT}?start=stock"}]]})
+    base = f"https://api.telegram.org/bot{config.TOKEN}"
+    datos = {"chat_id": chat, "message_id": post["msg"], "parse_mode": "HTML", "reply_markup": botones}
+    if post.get("foto"):
+        r = requests.post(f"{base}/editMessageCaption", data={**datos, "caption": texto}, timeout=30)
+    else:
+        r = requests.post(f"{base}/editMessageText", data={**datos, "text": texto,
+                          "link_preview_options": '{"is_disabled": true}'}, timeout=30)
+    if not r.ok:
+        print(f"[telegram] no pude marcar agotado el {post['msg']}: {r.status_code} {r.text[:150]}")
     return r.ok
