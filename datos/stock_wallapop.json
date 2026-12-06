@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-06T22:18:15.630765+00:00",
+ "cuando": "2026-12-06T22:33:15.501824+00:00",
  "mercado": {
+  "PS5 Pro": {
+   "mediana": 1075,
+   "anuncios": 8
+  },
   "PS5 con lector": {
-   "mediana": 710,
-   "anuncios": 68
+   "mediana": 735,
+   "anuncios": 66
   },
   "PS5 Digital": {
    "mediana": 720,
-   "anuncios": 23
-  },
-  "PS5 Pro": {
-   "mediana": 1200,
-   "anuncios": 9
+   "anuncios": 26
   }
  },
  "anuncios": {
@@ -1499,6 +1499,21 @@
    "segunda_mano": true,
    "detectado": "2026-12-06T21:18:18.538529+00:00",
    "fuera": "2026-12-06T21:33:25.845836+00:00"
+  },
+  "8j38380xlyz9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8j38380xlyz9",
+   "titulo": "PlayStation 5 (PS5) 1TB con Lector",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-1tb-con-lector-1332041234",
+   "ciudad": "Móstoles",
+   "valoraciones": 7,
+   "ventas": 17,
+   "nota": null,
+   "subido": 1796595778147,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T22:33:15.501824+00:00"
   }
  }
 }
