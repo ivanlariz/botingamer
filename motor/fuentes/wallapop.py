@@ -59,9 +59,16 @@ def _get(url: str):
         return None
 
 
+# el título tiene que EMPEZAR por la consola («Consola Sony PlayStation 5…», «PS5 Slim…»): si la PS5 sale después,
+# casi siempre es otra cosa «para PS5» o «cambio por PS5» (VR2, juegos, mini PC, coches RC…)
+EMPIEZA_CONSOLA = re.compile(r"^ (?:(?:consola|videoconsola|sony|nueva|nuevo|vendo|se vende) )*"
+                             r"(?:ps5|playstation 5|playstation5|play 5|play station 5) ")
+NO_CONSOLA = re.compile(r" (vr|vr2|vr 2|psvr|psvr2|cambio|accesorio|collector|collectors|mini pc|pc) ")
+
+
 def modelo(titulo: str) -> str | None:
     t = nn(titulo)
-    if not re.search(r" (ps5|playstation 5|playstation5|play 5|play station 5) ", t):
+    if not EMPIEZA_CONSOLA.match(t) or NO_CONSOLA.search(t):
         return None
     if " pro " in t:
         return PRO

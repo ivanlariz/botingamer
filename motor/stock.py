@@ -261,10 +261,11 @@ def segunda_mano(buenas: list[dict], mercado: dict) -> list[dict]:
             vistos[b["id"]] = {**b, "detectado": ahora.isoformat()}
             if not primera:
                 nuevas.append(vistos[b["id"]])
+    from motor.fuentes.wallapop import modelo, sigue_disponible
     limite = ahora - timedelta(days=7)
-    vistos = {k: v for k, v in vistos.items() if _iso(v["detectado"]) > limite}
+    # fuera también los que el filtro de ahora ya no da por consola (VR2, juegos, «cambio por PS5»…)
+    vistos = {k: v for k, v in vistos.items() if _iso(v["detectado"]) > limite and modelo(v["titulo"])}
     # los de las últimas 48 h se vuelven a mirar: si se ha reservado, vendido o subido de precio, fuera
-    from motor.fuentes.wallapop import sigue_disponible
     reciente = ahora - timedelta(hours=48)
     for v in vistos.values():
         if not v.get("fuera") and _iso(v["detectado"]) > reciente and sigue_disponible(v) is False:
