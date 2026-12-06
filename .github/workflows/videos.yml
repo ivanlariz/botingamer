@@ -61,10 +61,11 @@ jobs:
             python -m motor.video reel "$f"
           done
 
-      # TikTok (API oficial): sin la cuenta conectada (/tiktok en el bot) no hace nada.
-      # TIKTOK_MODO: borrador (bandeja de la app) hasta que TikTok audite la app; luego directo.
+      # TikTok (API oficial): apagado hasta que TikTok audite la app (sin auditar solo publica en cuentas
+      # privadas y los borradores se quedan en PROCESSING_UPLOAD). Para encenderlo: variable TIKTOK_ACTIVO=1.
+      # TIKTOK_MODO: borrador (bandeja de la app) o directo.
       - name: TikTok
-        if: ${{ inputs.formatos == '' || inputs.publicar }}
+        if: ${{ vars.TIKTOK_ACTIVO == '1' && (inputs.formatos == '' || inputs.publicar) }}
         continue-on-error: true
         env:
           TIKTOK_MODO: ${{ vars.TIKTOK_MODO || 'borrador' }}
