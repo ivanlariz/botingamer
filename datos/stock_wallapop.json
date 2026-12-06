@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-06T14:11:14.265114+00:00",
+ "cuando": "2026-12-06T14:14:33.553223+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 81
-  },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 23
+   "anuncios": 27
+  },
+  "PS5 con lector": {
+   "mediana": 700,
+   "anuncios": 78
   },
   "PS5 Pro": {
    "mediana": 1100,
@@ -1204,6 +1204,21 @@
    "subido": 1796564116197,
    "segunda_mano": true,
    "detectado": "2026-12-06T13:48:13.640789+00:00"
+  },
+  "vjrele1dn4zk": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "vjrele1dn4zk",
+   "titulo": "Consola PlayStation 5 (PS5) Slim",
+   "precio": 380.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-slim-1331874967",
+   "ciudad": "Viladecans",
+   "valoraciones": 18,
+   "ventas": 22,
+   "nota": null,
+   "subido": 1796566244134,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T14:14:33.553223+00:00"
   }
  }
 }
