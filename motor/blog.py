@@ -18,6 +18,11 @@ Un fichero con fecha futura no se publica hasta ese día. Salen en /blog/, /blog
 En el cuerpo se pueden poner bloques que se rellenan en cada pasada con los datos del día:
     {{precios:ps5}}   tabla de las ofertas más baratas de esa consola (slugs de datos/consolas.json)
     {{stock_ps5}}     estado del stock de PS5 por tienda ahora mismo
+    {{chollos:accesorios:30:6}}   los 6 mejores chollos vigentes de esa categoría/plataforma
+                                  («todo» = todas) hasta 30 €; un 5.º campo opcional filtra por regex
+    {{ir:https://tienda/producto|texto}}     enlace a la tienda, con afiliado si tenemos programa
+    {{boton:https://tienda/producto|texto}}  lo mismo, como botón dorado
+                                  (programas en config.AFILIADOS_TD / AFILIADOS_AWIN / Amazon / IG)
 """
 import html
 import re
@@ -128,6 +133,25 @@ def _bloque_stock() -> str:
             'Al momento en <a href="/stock-ps5/">¿Hay stock de PS5?</a></p>')
 
 
+def _bloque_chollos(seccion: str, maximo: str, n: str, filtro: str = "") -> str:
+    """{{chollos:accesorios:30:6[:regex]}}: chollos vigentes de una categoría o plataforma («todo» = todas)
+    por debajo de un precio, los mejores primero."""
+    from motor import web
+    excluir = re.compile(config.EXCLUIR.get("*", r"$^"), re.I)
+    patron = re.compile(filtro, re.I) if filtro else None
+    lista = [c for c in web.cargar(web.ACTUALES, [])
+             if (seccion == "todo" or seccion in (web.cat_slug(c), web.plat_slug(c)))
+             and c["precio"] <= float(maximo) and not excluir.search(c["titulo"])
+             and (not patron or patron.search(c["titulo"]))]
+    lista = sorted(lista, key=lambda c: -c.get("puntos", 0))[:int(n)]
+    ruta = next((f"/categoria/{s}/" for s, *_ in web.CATEGORIAS if s == seccion),
+                f"/plataforma/{seccion}/" if seccion != "todo" else "/")
+    if not lista:
+        return f'<p class="nota">Ahora mismo no hay chollos de este tipo por debajo de {maximo} €. <a href="{ruta}">Mira todos los vigentes</a>.</p>'
+    return ('<div class="rejilla">' + "\n".join(web.tarjeta(c) for c in lista) + '</div>'
+            f'<p class="nota">Chollos vigentes hoy, revisados cada 15 minutos. <a href="{ruta}">Ver todos</a>.</p>')
+
+
 def enlace_afiliado(url: str) -> tuple[str, bool]:
     """(enlace, es_afiliado): la URL de la tienda convertida al enlace de afiliado si tenemos programa."""
     from urllib.parse import quote, urlparse
@@ -157,6 +181,15 @@ def _ir(m) -> str:
 
 def _rellenar(cuerpo: str) -> str:
     cuerpo = re.sub(r"\{\{(ir|boton):([^|}]+)\|([^}]+)\}\}", _ir, cuerpo)
+
+    def chollos(m):
+        try:
+            return _bloque_chollos(*m.group(1).split(":", 3))
+        except Exception as e:
+            print(f"[blog] bloque {m.group(0)} falló: {type(e).__name__}: {e}")
+            return ""
+    cuerpo = re.sub(r"\{\{chollos:([^}]+)\}\}", chollos, cuerpo)
+
     def bloque(m):
         try:
             return _bloque_stock() if m.group(1) == "stock_ps5" else _bloque_precios(m.group(2))
