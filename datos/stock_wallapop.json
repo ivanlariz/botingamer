@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-06T23:03:17.480078+00:00",
+ "cuando": "2026-12-06T23:18:15.747580+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 65
+   "anuncios": 67
   },
   "PS5 Digital": {
-   "mediana": 720,
+   "mediana": 730,
    "anuncios": 27
   },
   "PS5 Pro": {
    "mediana": 1050,
-   "anuncios": 7
+   "anuncios": 8
   }
  },
  "anuncios": {
@@ -1544,6 +1544,21 @@
    "subido": 1796597315058,
    "segunda_mano": true,
    "detectado": "2026-12-06T22:55:25.676640+00:00"
+  },
+  "e65q4qw1706o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "e65q4qw1706o",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1332049148",
+   "ciudad": "Marbella",
+   "valoraciones": 5,
+   "ventas": 9,
+   "nota": null,
+   "subido": 1796598923455,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T23:18:15.747580+00:00"
   }
  }
 }
