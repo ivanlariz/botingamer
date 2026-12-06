@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-06T12:33:19.638629+00:00",
+ "cuando": "2026-12-06T12:48:10.281244+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 725,
-   "anuncios": 73
+   "mediana": 740,
+   "anuncios": 75
   },
   "PS5 Digital": {
-   "mediana": 730,
-   "anuncios": 31
+   "mediana": 735,
+   "anuncios": 28
   }
  },
  "anuncios": {
@@ -660,7 +660,8 @@
    "nota": null,
    "subido": 1796511584903,
    "segunda_mano": true,
-   "detectado": "2026-12-05T23:16:52.044804+00:00"
+   "detectado": "2026-12-05T23:16:52.044804+00:00",
+   "fuera": "2026-12-06T12:48:10.281244+00:00"
   },
   "qzmm2edg5yzv": {
    "tienda": "Wallapop",
@@ -1044,6 +1045,21 @@
    "subido": 1796559192947,
    "segunda_mano": true,
    "detectado": "2026-12-06T12:33:19.638629+00:00"
+  },
+  "vjrelee3ywzk": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "vjrelee3ywzk",
+   "titulo": "Consola PlayStation 5 y Mando Rosa",
+   "precio": 599.99,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-y-mando-rosa-1331839891",
+   "ciudad": "Valdemoro",
+   "valoraciones": 46,
+   "ventas": 77,
+   "nota": null,
+   "subido": 1796561015890,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T12:48:10.281244+00:00"
   }
  }
 }
