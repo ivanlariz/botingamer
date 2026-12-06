@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-06T15:48:07.990177+00:00",
+ "cuando": "2026-12-06T15:54:53.594993+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 720,
-   "anuncios": 77
+   "mediana": 722,
+   "anuncios": 74
   },
   "PS5 Digital": {
    "mediana": 700,
-   "anuncios": 21
+   "anuncios": 23
   },
   "PS5 Pro": {
    "mediana": 1050,
@@ -1178,6 +1178,21 @@
    "subido": 1796571704689,
    "segunda_mano": true,
    "detectado": "2026-12-06T15:48:07.990177+00:00"
+  },
+  "wzvgxg3kqdzl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzvgxg3kqdzl",
+   "titulo": "Consola PlayStation 5 Slim con auriculares",
+   "precio": 450.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-slim-con-auriculares-1331906917",
+   "ciudad": "Salamanca",
+   "valoraciones": 5,
+   "ventas": 2,
+   "nota": null,
+   "subido": 1796572242988,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T15:54:53.594993+00:00"
   }
  }
 }
