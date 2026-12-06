@@ -76,6 +76,35 @@ def canales() -> None:
     print(f"[fijado] canales: mensaje {msg}; fijar: {p.status_code} {p.json().get('description', 'ok')}")
 
 
+# post de reservas (vídeo «lo que sale este mes» + enlaces de afiliado de Xtralife), sin fijar. 6-dic-2026.
+# Precios y fechas vistos en xtralife.com el 6-dic-2026.
+_TD = "https://clk.tradedoubler.com/click?p=360200&a=3510234&url="
+RESERVAS = (
+    "🗓️ <b>LO QUE SALE ESTAS SEMANAS</b> #publi\n\n"
+    "⚔️ <b>Attack on Titan 3</b> · 10 dic · PS5 y Switch 2\n"
+    "💰 Reserva en Xtralife: <b>69,95 €</b> (señal desde 2 €)\n\n"
+    "🛸 <b>Metroid Ravenous</b> · 28 ene · Switch 2\n"
+    "💰 Reserva en Xtralife: <b>67,95 €</b> (señal de 2 €)\n\n"
+    "También salen El Profesor Layton y el Nuevo Mundo a Vapor (9 dic) y Riders Republic en Switch 2 (9 dic).\n\n"
+    "<i>Precios vistos el 6/12 en Xtralife; pueden cambiar.</i>"
+)
+BOTONES_RESERVAS = {"inline_keyboard": [
+    [{"text": "⚔️ Attack on Titan 3 · PS5", "url": _TD + "https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fattack-on-titan-3-ps5-edicion-estandar%2F112663"},
+     {"text": "⚔️ AoT 3 · Switch 2", "url": _TD + "https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fattack-on-titan-3-switch-2-edicion-estandar%2F112672"}],
+    [{"text": "🛸 Reservar Metroid Ravenous", "url": _TD + "https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmetroid-ravenous-switch-2-nintendo-switch-2-edition%2F113201"}],
+]}
+
+
+def reservas() -> None:
+    api = f"https://api.telegram.org/bot{config.TOKEN}"
+    with open(config.RAIZ / "recursos" / "reservas-dic.mp4", "rb") as f:
+        r = requests.post(f"{api}/sendVideo", data={
+            "chat_id": config.CANAL, "caption": RESERVAS, "parse_mode": "HTML", "supports_streaming": "true",
+            "width": 1080, "height": 1920, "reply_markup": json.dumps(BOTONES_RESERVAS)}, files={"video": f}, timeout=120)
+    print(f"[fijado] reservas: {r.status_code} {r.json().get('description', 'ok')}")
+    r.raise_for_status()
+
+
 def cambiar_imagen() -> None:
     """Sustituye la foto del fijado más reciente (el de las alertas) sin publicar otro mensaje."""
     api = f"https://api.telegram.org/bot{config.TOKEN}"
@@ -96,5 +125,7 @@ if __name__ == "__main__":
         cambiar_imagen()
     elif "--canales" in sys.argv:
         canales()
+    elif "--reservas" in sys.argv:
+        reservas()
     else:
         publicar()
