@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-06T20:47:45.468187+00:00",
+ "cuando": "2026-12-06T23:52:16.600775+00:00",
  "ofertas": [
   {
    "id": "1245",
@@ -16,22 +16,6 @@
    "precio": 2.99,
    "descuento": 85,
    "imagen": "https://gaming-cdn.com/images/products/22202/616x353/magin-the-rat-project-stories-pc-steam-cover.jpg?v=1777542268"
-  },
-  {
-   "id": "12962",
-   "url": "https://www.instant-gaming.com/es/12962-comprar-gotham-knights-xbox-series-x-s-juego-microsoft-store/",
-   "titulo": "Gotham Knights - XBOX Series X|S",
-   "precio": 9.99,
-   "descuento": 87,
-   "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180"
-  },
-  {
-   "id": "21989",
-   "url": "https://www.instant-gaming.com/es/21989-comprar-sprawl-zero-pc-steam/",
-   "titulo": "SPRAWL zero - PC (Steam)",
-   "precio": 13.49,
-   "descuento": 46,
-   "imagen": "https://gaming-cdn.com/images/products/21989/616x353/sprawl-zero-pc-steam-cover.jpg?v=1788936584"
   },
   {
    "id": "11341",
@@ -56,6 +40,14 @@
    "precio": 4.99,
    "descuento": 83,
    "imagen": "https://gaming-cdn.com/images/products/18024/616x353/avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1783932162"
+  },
+  {
+   "id": "12962",
+   "url": "https://www.instant-gaming.com/es/12962-comprar-gotham-knights-xbox-series-x-s-juego-microsoft-store/",
+   "titulo": "Gotham Knights - XBOX Series X|S",
+   "precio": 9.99,
+   "descuento": 87,
+   "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180"
   },
   {
    "id": "10495",
@@ -104,6 +96,14 @@
    "precio": 4.99,
    "descuento": 67,
    "imagen": "https://gaming-cdn.com/images/products/14655/616x353/mato-anomalies-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1738333511"
+  },
+  {
+   "id": "21989",
+   "url": "https://www.instant-gaming.com/es/21989-comprar-sprawl-zero-pc-steam/",
+   "titulo": "SPRAWL zero - PC (Steam)",
+   "precio": 13.49,
+   "descuento": 46,
+   "imagen": "https://gaming-cdn.com/images/products/21989/616x353/sprawl-zero-pc-steam-cover.jpg?v=1788936584"
   },
   {
    "id": "14057",
