@@ -19,9 +19,18 @@ TEXTO = (
     "   <code>/alerta switch 2 mario</code>\n"
     "   <code>/alerta ps5 consola 450</code> (con precio máximo)\n"
     "3️⃣ Listo: te avisamos cuando baje.\n\n"
-    "Gratis y sin spam: solo lo que tú pidas. 🏴‍☠️"
+    "Gratis y sin spam: solo lo que tú pidas. 🏴‍☠️\n\n"
+    "📢 <b>¿Solo te interesa una plataforma?</b> Tenemos canales por temas:\n"
+    "🕹️ Retro: @BotinGamerRetro\n"
+    "🔴 Switch y Switch 2: @BotinGamerSwitch\n"
+    "🖥️ PC, periféricos y juegos digitales: @BotinGamerPC"
 )
-BOTON = {"inline_keyboard": [[{"text": "🔔 Crear mi alerta", "url": "https://t.me/BotinGamerBot?start=alertas"}]]}
+BOTON = {"inline_keyboard": [
+    [{"text": "🔔 Crear mi alerta", "url": "https://t.me/BotinGamerBot?start=alertas"}],
+    [{"text": "🕹️ Retro", "url": "https://t.me/BotinGamerRetro"},
+     {"text": "🔴 Switch", "url": "https://t.me/BotinGamerSwitch"},
+     {"text": "🖥️ PC", "url": "https://t.me/BotinGamerPC"}],
+]}
 
 
 def publicar() -> None:

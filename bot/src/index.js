@@ -242,14 +242,6 @@ async function comando(env, chat, texto) {
 
   if (orden === "/bienvenida") { // publica y fija la bienvenida y pone la descripción del canal
     if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
-    if (/^editar/i.test(arg || "")) { // reescribe la bienvenida ya fijada sin publicar otra
-      const info = await tg(env, "getChat", { chat_id: env.CANAL });
-      const fijado = info.ok && info.result.pinned_message;
-      if (!fijado) return responder(env, chat, "No encuentro ningún mensaje fijado en el canal.");
-      const e = await tg(env, "editMessageText", { chat_id: env.CANAL, message_id: fijado.message_id, text: BIENVENIDA,
-        parse_mode: "HTML", link_preview_options: { is_disabled: true } });
-      return responder(env, chat, e.ok ? "✏️ Bienvenida fijada actualizada." : `No se pudo editar: ${e.description}`);
-    }
     const r = await tg(env, "sendMessage", { chat_id: env.CANAL, text: BIENVENIDA, parse_mode: "HTML",
       link_preview_options: { is_disabled: true } });
     if (!r.ok) return responder(env, chat, `No se pudo publicar: ${r.description}`);
