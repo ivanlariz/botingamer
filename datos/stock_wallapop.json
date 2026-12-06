@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-05T23:50:10.605900+00:00",
+ "cuando": "2026-12-06T00:01:57.141408+00:00",
  "mercado": {
   "PS5 Digital": {
    "mediana": 750,
@@ -7,7 +7,7 @@
   },
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 69
+   "anuncios": 68
   },
   "PS5 Pro": {
    "mediana": 975,
@@ -662,6 +662,21 @@
    "subido": 1796511584903,
    "segunda_mano": true,
    "detectado": "2026-12-05T23:16:52.044804+00:00"
+  },
+  "qzmm2edg5yzv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qzmm2edg5yzv",
+   "titulo": "PlayStation 5 (PS5) 825GB con 2 mandos",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-825gb-con-2-mandos-1331652556",
+   "ciudad": "Zaragoza",
+   "valoraciones": 49,
+   "ventas": 66,
+   "nota": null,
+   "subido": 1796500015425,
+   "segunda_mano": true,
+   "detectado": "2026-12-06T00:01:57.141408+00:00"
   }
  }
 }
