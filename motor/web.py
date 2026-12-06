@@ -836,6 +836,16 @@ def pagina_alertas() -> str:
                   "Crea alertas de precio gratis en Telegram: solo Switch 2, solo PS5 o el juego que buscas. Te avisamos por privado cuando baje.", "/alertas/")
 
 
+def _registro_tg() -> str:
+    """Últimos avisos de stock de PS5 en /telegram/: prueba de que la encontramos y de que vuela en minutos."""
+    try:
+        from motor import stock
+        return _registro_stock_html(stock.registro()[:3])
+    except Exception as e:  # sin registro la página sale igual
+        print(f"[web] registro en /telegram/: {type(e).__name__}: {e}")
+        return ""
+
+
 def pagina_telegram(actuales) -> str:
     """/telegram/: página de llegada de los anuncios de Meta. Enseña lo que da el canal y lleva a unirse.
     El píxel de Meta solo se carga si la persona acepta las cookies en el aviso de esta página (LSSI art. 22.2);
@@ -870,6 +880,7 @@ def pagina_telegram(actuales) -> str:
 </div></section>
 {ejemplos_html}
 {franja_stock_ps5()}
+{_registro_tg()}
 <section class="texto tg-sin"><h2>¿No tienes Telegram?</h2>
 <p>Es una app de mensajería gratuita, como WhatsApp. Instálala desde <a href="https://apps.apple.com/es/app/telegram-messenger/id686449807" rel="nofollow">App Store</a> o <a href="https://play.google.com/store/apps/details?id=org.telegram.messenger" rel="nofollow">Google Play</a>, vuelve a esta página y pulsa «Unirme al canal».</p>
 <p>¿Prefieres no instalar nada? Todos los chollos están también en la web: <a href="/">ver los chollos de hoy</a> · <a href="/stock-ps5/">ver el stock de PS5</a>.</p>
@@ -1387,9 +1398,9 @@ def pagina_stock() -> str:
 <h1>¿Hay stock de PS5? Dónde comprarla hoy</h1>
 <p class="precio-hoy">{resumen}</p>
 <p class="sub">Vigilamos cada 15 minutos, de día y de noche, si la PS5 Digital, la PS5 con lector y la PS5 Pro están disponibles en cada tienda. Última revisión: {cuando}.</p>
+{registro}
 <section class="banda"><div><h2>🚨 Aviso de stock de PS5</h2><p>Te escribimos por Telegram en cuanto vuelva a cualquier tienda. Gratis y sin registro.</p></div><a class="btn-oro" href="https://t.me/BotinGamerBot?start=stock">Avisarme por Telegram</a></section>
 {"".join(tarjetas)}
-{registro}
 {segunda}
 {historial}
 <section class="texto"><h2>Cómo lo vigilamos</h2>
