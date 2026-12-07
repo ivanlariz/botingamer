@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-07T09:18:13.410242+00:00",
+ "cuando": "2026-12-07T09:33:18.614099+00:00",
  "mercado": {
+  "PS5 Pro": {
+   "mediana": 1000,
+   "anuncios": 5
+  },
   "PS5 con lector": {
-   "mediana": 755,
-   "anuncios": 76
+   "mediana": 760,
+   "anuncios": 75
   },
   "PS5 Digital": {
    "mediana": 750,
    "anuncios": 28
-  },
-  "PS5 Pro": {
-   "mediana": 1050,
-   "anuncios": 4
   }
  },
  "anuncios": {
@@ -1733,6 +1733,21 @@
    "subido": 1796634161805,
    "segunda_mano": true,
    "detectado": "2026-12-07T09:18:13.410242+00:00"
+  },
+  "w67vqxd9l56x": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "w67vqxd9l56x",
+   "titulo": "PS5 Pro (PlayStation 5 Pro) Precintada",
+   "precio": 950.0,
+   "url": "https://es.wallapop.com/item/ps5-pro-playstation-5-pro-precintada-1332115552",
+   "ciudad": "Figueres",
+   "valoraciones": 14,
+   "ventas": 8,
+   "nota": null,
+   "subido": 1796635551583,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T09:33:18.614099+00:00"
   }
  }
 }
