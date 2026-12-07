@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-07T18:03:21.233207+00:00",
+ "cuando": "2026-12-07T18:18:30.220648+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 725,
-   "anuncios": 69
+   "mediana": 720,
+   "anuncios": 73
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 34
+   "anuncios": 31
   },
   "PS5 Pro": {
-   "mediana": 1100,
-   "anuncios": 8
+   "mediana": 1000,
+   "anuncios": 7
   }
  },
  "anuncios": {
@@ -2457,6 +2457,21 @@
    "subido": 1796666020536,
    "segunda_mano": true,
    "detectado": "2026-12-07T18:03:21.233207+00:00"
+  },
+  "xzogexmvplj9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "xzogexmvplj9",
+   "titulo": "PlayStation 5 (PS5) Digital Edition en su caja",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-digital-edition-1332304009",
+   "ciudad": "Alovera",
+   "valoraciones": 29,
+   "ventas": 29,
+   "nota": null,
+   "subido": 1796666987007,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T18:18:30.220648+00:00"
   }
  }
 }
