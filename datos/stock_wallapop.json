@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-07T09:48:06.135767+00:00",
+ "cuando": "2026-12-07T10:03:11.762416+00:00",
  "mercado": {
+  "PS5 Pro": {
+   "mediana": 1000,
+   "anuncios": 9
+  },
   "PS5 con lector": {
-   "mediana": 760,
-   "anuncios": 79
+   "mediana": 780,
+   "anuncios": 74
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 25
-  },
-  "PS5 Pro": {
-   "mediana": 1050,
-   "anuncios": 4
+   "anuncios": 26
   }
  },
  "anuncios": {
@@ -1577,7 +1577,8 @@
    "nota": null,
    "subido": 1796599814529,
    "segunda_mano": true,
-   "detectado": "2026-12-06T23:33:06.975705+00:00"
+   "detectado": "2026-12-06T23:33:06.975705+00:00",
+   "fuera": "2026-12-07T10:03:11.762416+00:00"
   },
   "v6gp8p998m6e": {
    "tienda": "Wallapop",
@@ -1778,7 +1779,38 @@
    "nota": null,
    "subido": 1796636207083,
    "segunda_mano": true,
-   "detectado": "2026-12-07T09:48:06.135767+00:00"
+   "detectado": "2026-12-07T09:48:06.135767+00:00",
+   "fuera": "2026-12-07T10:03:11.762416+00:00"
+  },
+  "qzmm273451zv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "qzmm273451zv",
+   "titulo": "PlayStation 5 Pro (PS5 Pro) Digital",
+   "precio": 950.0,
+   "url": "https://es.wallapop.com/item/playstation-5-pro-ps5-pro-1332123732",
+   "ciudad": "Barcelona",
+   "valoraciones": 116,
+   "ventas": 137,
+   "nota": null,
+   "subido": 1796637067919,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T10:03:11.762416+00:00"
+  },
+  "wzyrdy7ngp65": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzyrdy7ngp65",
+   "titulo": "Consola PlayStation 5 (PS5) Blanca",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-blanca-1332123592",
+   "ciudad": "Elx/Elche",
+   "valoraciones": 6,
+   "ventas": 5,
+   "nota": null,
+   "subido": 1796637040167,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T10:03:11.762416+00:00"
   }
  }
 }
