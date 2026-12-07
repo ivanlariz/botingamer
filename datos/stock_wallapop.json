@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-07T07:03:12.772590+00:00",
+ "cuando": "2026-12-07T07:18:17.677547+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 70
+   "anuncios": 72
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 28
+   "anuncios": 29
   },
   "PS5 Pro": {
    "mediana": 1025,
-   "anuncios": 8
+   "anuncios": 6
   }
  },
  "anuncios": {
@@ -1671,6 +1671,36 @@
    "subido": 1796625289558,
    "segunda_mano": true,
    "detectado": "2026-12-07T06:48:07.170453+00:00"
+  },
+  "nz087r9vw36o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nz087r9vw36o",
+   "titulo": "PlayStation 5 Slim 1TB con lector",
+   "precio": 548.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-con-lector-1332082575",
+   "ciudad": "Cartagena",
+   "valoraciones": 80,
+   "ventas": 112,
+   "nota": null,
+   "subido": 1796627290528,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T07:18:17.677547+00:00"
+  },
+  "pj948ndyw06e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pj948ndyw06e",
+   "titulo": "PlayStation 5 Slim 1TB con Lector",
+   "precio": 485.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-con-lector-1332082261",
+   "ciudad": "Collado Villalba",
+   "valoraciones": 43,
+   "ventas": 27,
+   "nota": null,
+   "subido": 1796627122288,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T07:18:17.677547+00:00"
   }
  }
 }
