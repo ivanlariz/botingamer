@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-07T18:33:20.447186+00:00",
+ "cuando": "2026-12-07T18:48:15.730884+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 720,
-   "anuncios": 72
+   "mediana": 750,
+   "anuncios": 75
   },
   "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 31
+   "mediana": 730,
+   "anuncios": 29
   },
   "PS5 Pro": {
-   "mediana": 1100,
-   "anuncios": 6
+   "mediana": 1000,
+   "anuncios": 5
   }
  },
  "anuncios": {
@@ -2518,6 +2518,36 @@
    "subido": 1796667633166,
    "segunda_mano": true,
    "detectado": "2026-12-07T18:33:20.447186+00:00"
+  },
+  "xzogexmymlj9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "xzogexmymlj9",
+   "titulo": "Console Sony PlayStation 5 Slim Disco 1TB Completa",
+   "precio": 699.99,
+   "url": "https://es.wallapop.com/item/console-sony-playstation-5-slim-disco-1tb-completa-1332314881",
+   "ciudad": "Napoli",
+   "valoraciones": 427,
+   "ventas": 608,
+   "nota": null,
+   "subido": 1796668836723,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T18:48:15.730884+00:00"
+  },
+  "vjrel42wpxzk": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "vjrel42wpxzk",
+   "titulo": "Consola Sony PlayStation 5 con lector (Sin mando)",
+   "precio": 420.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-con-lector-sin-mando-1332313019",
+   "ciudad": "Santa Marta de Tormes",
+   "valoraciones": 16,
+   "ventas": 27,
+   "nota": null,
+   "subido": 1796668492214,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T18:48:15.730884+00:00"
   }
  }
 }
