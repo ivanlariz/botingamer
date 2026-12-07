@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1680017",
+  "titulo": "PS5 Nioh 3",
+  "precio": 44.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1680017)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-nioh-3-1680017.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_189339437/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5060327538018",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a673f920",
+  "slug": "ps5-nioh-3-a673f920",
+  "precio_ref": 74.95,
+  "ref": "tienda",
+  "descuento": 40,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    74.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-07T11:18:48.192684+00:00",
+  "desde": "2026-12-07",
+  "ahorro": 29.96,
+  "puntos": 137.3,
+  "publicado": "2026-12-07T12:48:27.216110+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "64349",
   "titulo": "Kingdom Hearts III",

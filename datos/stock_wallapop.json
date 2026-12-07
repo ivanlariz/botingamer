@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-07T11:33:13.697907+00:00",
+ "cuando": "2026-12-07T11:48:17.934529+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 780,
-   "anuncios": 74
-  },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 28
+   "anuncios": 29
+  },
+  "PS5 con lector": {
+   "mediana": 765,
+   "anuncios": 76
   },
   "PS5 Pro": {
-   "mediana": 980,
-   "anuncios": 5
+   "mediana": 1140,
+   "anuncios": 4
   }
  },
  "anuncios": {
@@ -766,7 +766,8 @@
    "nota": null,
    "subido": 1796537965863,
    "segunda_mano": true,
-   "detectado": "2026-12-06T06:32:01.851229+00:00"
+   "detectado": "2026-12-06T06:32:01.851229+00:00",
+   "fuera": "2026-12-07T11:48:17.934529+00:00"
   },
   "ejkm18g9wqzx": {
    "tienda": "Wallapop",
@@ -1889,6 +1890,21 @@
    "subido": 1796642028734,
    "segunda_mano": true,
    "detectado": "2026-12-07T11:33:13.697907+00:00"
+  },
+  "v6gp8ogl4n6e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "v6gp8ogl4n6e",
+   "titulo": "PlayStation 5 (PS5) con lector 1 tera",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-lector-1332161340",
+   "ciudad": "Osuna",
+   "valoraciones": 12,
+   "ventas": 22,
+   "nota": null,
+   "subido": 1796643199471,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T11:48:17.934529+00:00"
   }
  }
 }
