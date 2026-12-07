@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-07T23:18:45.284805+00:00",
+ "cuando": "2026-12-07T23:21:38.659595+00:00",
  "mercado": {
+  "PS5 Pro": {
+   "mediana": 1265,
+   "anuncios": 6
+  },
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 74
+   "anuncios": 73
   },
   "PS5 Digital": {
    "mediana": 770,
    "anuncios": 26
-  },
-  "PS5 Pro": {
-   "mediana": 1280,
-   "anuncios": 5
   }
  },
  "anuncios": {
@@ -2770,6 +2770,51 @@
    "subido": 1796682987584,
    "segunda_mano": true,
    "detectado": "2026-12-07T22:48:06.112914+00:00"
+  },
+  "8z88y5ovv1z3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "8z88y5ovv1z3",
+   "titulo": "PS5 Pro",
+   "precio": 629.0,
+   "url": "https://es.wallapop.com/item/ps5-pro-1332384770",
+   "ciudad": "Las Palmas de Gran Canaria",
+   "valoraciones": 101,
+   "ventas": 121,
+   "nota": null,
+   "subido": 1796685342729,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T23:21:38.659595+00:00"
+  },
+  "8j383p03d8z9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8j383p03d8z9",
+   "titulo": "Ps5",
+   "precio": 500.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1332384582",
+   "ciudad": "Cartagena",
+   "valoraciones": 20,
+   "ventas": 24,
+   "nota": null,
+   "subido": 1796685262101,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T23:21:38.659595+00:00"
+  },
+  "3zlmo0qo72jx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "3zlmo0qo72jx",
+   "titulo": "PlayStation 5 Digital Edition",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/playstation-5-digital-edition-1332384545",
+   "ciudad": "Madrid",
+   "valoraciones": 99,
+   "ventas": 113,
+   "nota": null,
+   "subido": 1796685245665,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T23:21:38.659595+00:00"
   }
  }
 }
