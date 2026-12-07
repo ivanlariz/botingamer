@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-07T14:48:33.911242+00:00",
+ "cuando": "2026-12-07T15:03:21.822513+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 730,
-   "anuncios": 81
+   "mediana": 700,
+   "anuncios": 79
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 24
+   "anuncios": 25
   },
   "PS5 Pro": {
    "mediana": 1125,
@@ -1846,7 +1846,8 @@
    "nota": null,
    "subido": 1796612978241,
    "segunda_mano": true,
-   "detectado": "2026-12-07T10:48:17.011583+00:00"
+   "detectado": "2026-12-07T10:48:17.011583+00:00",
+   "fuera": "2026-12-07T15:03:21.822513+00:00"
   },
   "8j383p4k08z9": {
    "tienda": "Wallapop",
@@ -1969,7 +1970,8 @@
    "nota": null,
    "subido": 1796644955753,
    "segunda_mano": true,
-   "detectado": "2026-12-07T12:18:11.322441+00:00"
+   "detectado": "2026-12-07T12:18:11.322441+00:00",
+   "fuera": "2026-12-07T15:03:21.822513+00:00"
   },
   "36e5q88von6d": {
    "tienda": "Wallapop",
@@ -2106,6 +2108,21 @@
    "subido": 1796654055650,
    "segunda_mano": true,
    "detectado": "2026-12-07T14:48:33.911242+00:00"
+  },
+  "8j383pgm7yz9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "8j383pgm7yz9",
+   "titulo": "PlayStation 5 (PS5) Digital Edition",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-digital-edition-1332233810",
+   "ciudad": "Alicante/Alacant",
+   "valoraciones": 153,
+   "ventas": 362,
+   "nota": null,
+   "subido": 1796654979769,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T15:03:21.822513+00:00"
   }
  }
 }
