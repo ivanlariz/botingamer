@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1604318",
+  "titulo": "PS5 Battlefield 6",
+  "precio": 24.7,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1604318)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-battlefield-6-1604318.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_159404283/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5030934125406",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0584cd99",
+  "slug": "ps5-battlefield-6-0584cd99",
+  "precio_ref": 54.95,
+  "ref": "tienda",
+  "descuento": 55,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    54.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-07T13:18:54.792039+00:00",
+  "desde": "2026-12-07",
+  "ahorro": 30.25,
+  "puntos": 189.3,
+  "publicado": "2026-12-07T16:19:09.632991+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "68767",
   "titulo": "Mochila de Lona Parches Call of Duty: Vanguard",
