@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-07T23:33:18.087400+00:00",
+ "cuando": "2026-12-07T23:48:13.522487+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 74
-  },
   "PS5 Digital": {
    "mediana": 765,
-   "anuncios": 25
+   "anuncios": 29
+  },
+  "PS5 con lector": {
+   "mediana": 750,
+   "anuncios": 72
   },
   "PS5 Pro": {
-   "mediana": 1265,
-   "anuncios": 6
+   "mediana": 1250,
+   "anuncios": 7
   }
  },
  "anuncios": {
@@ -2799,7 +2799,8 @@
    "nota": null,
    "subido": 1796685262101,
    "segunda_mano": true,
-   "detectado": "2026-12-07T23:21:38.659595+00:00"
+   "detectado": "2026-12-07T23:21:38.659595+00:00",
+   "fuera": "2026-12-07T23:48:13.522487+00:00"
   },
   "3zlmo0qo72jx": {
    "tienda": "Wallapop",
@@ -2815,6 +2816,36 @@
    "subido": 1796685245665,
    "segunda_mano": true,
    "detectado": "2026-12-07T23:21:38.659595+00:00"
+  },
+  "0j28mn0remjy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "0j28mn0remjy",
+   "titulo": "Sony PlayStation 5 Pro (PS5 Pro) 2TB",
+   "precio": 880.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-pro-ps5-pro-2tb-1332386783",
+   "ciudad": "Utrera",
+   "valoraciones": 21,
+   "ventas": 7,
+   "nota": null,
+   "subido": 1796686348135,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T23:48:13.522487+00:00"
+  },
+  "qzmm27q3nlzv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qzmm27q3nlzv",
+   "titulo": "Consola Sony PlayStation 5 (PS5) sin mando",
+   "precio": 580.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-sin-mando-1332386780",
+   "ciudad": "Guadix",
+   "valoraciones": 5,
+   "ventas": 15,
+   "nota": null,
+   "subido": 1796686346368,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T23:48:13.522487+00:00"
   }
  }
 }
