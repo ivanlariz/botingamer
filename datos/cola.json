@@ -1,38 +1,6 @@
 [
  {
   "tienda": "Xtralife",
-  "id_tienda": "78674",
-  "titulo": "LEGO 2K Drive",
-  "precio": 11.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78674)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flego-2k-drive%2F78674)",
-  "precio_antes": 26.95,
-  "imagen": "https://static.xtralife.com/conversions/Y3C1-XRKN442733-fullhd_w1920_h1080_q75-ps4legodrive-1679651321.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5026555435147",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "bd16f9c7",
-  "slug": "lego-2k-drive-bd16f9c7",
-  "precio_ref": 26.95,
-  "ref": "pvp",
-  "descuento": 56,
-  "minimo_historico": false,
-  "visto": "2026-12-07T20:48:29.779638+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    11.99
-   ]
-  ],
-  "ahorro": 14.96,
-  "puntos": 155.1
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "81328",
   "titulo": "Paperman: Adventure Delivered",
   "precio": 11.99,
@@ -34666,6 +34634,45 @@
    ]
   ],
   "ahorro": 9.0,
+  "puntos": 43.7
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1672332",
+  "titulo": "PS5 Stupid Never Dies",
+  "precio": 37.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1672332)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-stupid-never-dies-1672332.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_181734523/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5056635630438",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "aef87cce",
+  "slug": "ps5-stupid-never-dies-aef87cce",
+  "precio_ref": 46.95,
+  "ref": "tienda",
+  "descuento": 19,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    46.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-07T21:06:42.031753+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-07",
+    37.99
+   ]
+  ],
+  "ahorro": 8.96,
   "puntos": 43.7
  },
  {
