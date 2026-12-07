@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1604115",
+  "titulo": "Nintendo Switch The Elf on the Shelf: Héroes de la Navidad",
+  "precio": 14.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1604115)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-the-elf-on-the-shelf-heroes-de-la-navidad-1604115.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_159122861/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "5061005356245",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ebc88452",
+  "slug": "nintendo-switch-the-elf-on-the-shelf-heroes-de-la-navidad-ebc88452",
+  "precio_ref": 36.95,
+  "ref": "tienda",
+  "descuento": 60,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    36.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-07T20:48:29.867864+00:00",
+  "desde": "2026-12-07",
+  "ahorro": 22.05,
+  "puntos": 188.3,
+  "publicado": "2026-12-07T21:48:31.491114+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "80083",
   "titulo": "Persona 3 Reload",
