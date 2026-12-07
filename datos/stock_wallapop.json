@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-07T06:33:08.374462+00:00",
+ "cuando": "2026-12-07T06:48:07.170453+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 745,
-   "anuncios": 70
+   "mediana": 700,
+   "anuncios": 71
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 28
+   "anuncios": 27
   },
   "PS5 Pro": {
    "mediana": 1025,
@@ -1656,6 +1656,21 @@
    "segunda_mano": true,
    "detectado": "2026-12-07T05:03:24.287196+00:00",
    "fuera": "2026-12-07T06:18:14.986105+00:00"
+  },
+  "wzvgxgxpe1zl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzvgxgxpe1zl",
+   "titulo": "Consola PlayStation 5 (PS5) Sony",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-sony-1332077589",
+   "ciudad": "Elda",
+   "valoraciones": 65,
+   "ventas": 154,
+   "nota": null,
+   "subido": 1796625289558,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T06:48:07.170453+00:00"
   }
  }
 }
