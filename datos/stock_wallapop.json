@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-07T15:19:02.308263+00:00",
+ "cuando": "2026-12-07T15:33:17.334865+00:00",
  "mercado": {
+  "PS5 con lector": {
+   "mediana": 710,
+   "anuncios": 80
+  },
+  "PS5 Digital": {
+   "mediana": 732,
+   "anuncios": 24
+  },
   "PS5 Pro": {
    "mediana": 1075,
    "anuncios": 5
-  },
-  "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 22
-  },
-  "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 79
   }
  },
  "anuncios": {
@@ -2169,6 +2169,51 @@
    "subido": 1796655644828,
    "segunda_mano": true,
    "detectado": "2026-12-07T15:14:43.121476+00:00"
+  },
+  "0j28mnk9dmjy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j28mnk9dmjy",
+   "titulo": "Consola PlayStation 5 Slim",
+   "precio": 680.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-slim-1332246911",
+   "ciudad": "Arahal",
+   "valoraciones": 6,
+   "ventas": 9,
+   "nota": null,
+   "subido": 1796657231992,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T15:33:17.334865+00:00"
+  },
+  "qzmm27ndnlzv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qzmm27ndnlzv",
+   "titulo": "PlayStation 5 con 2 mandos y 5 juegos",
+   "precio": 580.0,
+   "url": "https://es.wallapop.com/item/playstation-5-con-2-mandos-y-5-juegos-1332242780",
+   "ciudad": "La Puebla del Río",
+   "valoraciones": 35,
+   "ventas": 31,
+   "nota": null,
+   "subido": 1796656541839,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T15:33:17.334865+00:00"
+  },
+  "3zlmo05r32jx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "3zlmo05r32jx",
+   "titulo": "PlayStation 5 Digital Edition (FAT) 825GB",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/playstation-5-digital-edition-fat-825gb-1332241793",
+   "ciudad": "Tavernes de la Valldigna",
+   "valoraciones": 5,
+   "ventas": 8,
+   "nota": null,
+   "subido": 1796656374971,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T15:33:17.334865+00:00"
   }
  }
 }
