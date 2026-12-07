@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-07T22:33:17.507530+00:00",
+ "cuando": "2026-12-07T22:48:06.112914+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 65
-  },
   "PS5 Pro": {
-   "mediana": 1290,
-   "anuncios": 6
+   "mediana": 1280,
+   "anuncios": 7
   },
   "PS5 Digital": {
+   "mediana": 770,
+   "anuncios": 30
+  },
+  "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 33
+   "anuncios": 67
   }
  },
  "anuncios": {
@@ -2740,6 +2740,36 @@
    "subido": 1796678527852,
    "segunda_mano": true,
    "detectado": "2026-12-07T21:33:16.971381+00:00"
+  },
+  "pzpkvdnm05j3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "pzpkvdnm05j3",
+   "titulo": "PlayStation 5 (PS5) Digital Edition",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-digital-edition-1332379474",
+   "ciudad": "Madrid",
+   "valoraciones": 32,
+   "ventas": 31,
+   "nota": null,
+   "subido": 1796683295498,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T22:48:06.112914+00:00"
+  },
+  "3zlmo0qpm2jx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zlmo0qpm2jx",
+   "titulo": "Consola PlayStation 5",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-1332378593",
+   "ciudad": "Molina de Segura",
+   "valoraciones": 109,
+   "ventas": 397,
+   "nota": null,
+   "subido": 1796682987584,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T22:48:06.112914+00:00"
   }
  }
 }
