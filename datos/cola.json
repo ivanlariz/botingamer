@@ -1,38 +1,6 @@
 [
  {
   "tienda": "Xtralife",
-  "id_tienda": "18432",
-  "titulo": "KidzPLAY Mando Infantil Wireless Oficial L. Sony - Azul",
-  "precio": 7.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-18432)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fkidzplay-mando-infantil-wireless-oficial-l-sony-azul%2F18432)",
-  "precio_antes": 19.99,
-  "imagen": "https://static.xtralife.com/conversions/EWJC-5NJ862196-fullhd_w1920_h1080_q75-EWJC5NJ862196-original-portada18432-1537372803.png",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "5055269703495",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "50ac4989",
-  "slug": "kidzplay-mando-infantil-wireless-oficial-l-sony-azul-50ac4989",
-  "precio_ref": 19.99,
-  "ref": "pvp",
-  "descuento": 60,
-  "minimo_historico": false,
-  "visto": "2026-12-07T20:48:29.749455+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    7.99
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 153.9
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "18433",
   "titulo": "KidzPLAY Mando Infantil Wireless Oficial L. Sony - Rosa",
   "precio": 7.99,
@@ -15137,45 +15105,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "85100",
-  "titulo": "Elden Ring",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-85100)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Felden-ring%2F85100)",
-  "precio_antes": 22.99,
-  "imagen": "https://static.xtralife.com/conversions/3MC2-D78W652628-fullhd_w1920_h1080_q75-asset-mms-90763500-1751876101.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "3391892017250",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8163bde6",
-  "slug": "elden-ring-8163bde6",
-  "precio_ref": 29.99,
-  "ref": "tienda",
-  "descuento": 33,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    29.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-07T09:18:47.999561+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 79.1
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "9024",
   "titulo": "Call of Duty: Modern Warfare 3",
   "precio": 19.95,
@@ -21682,49 +21611,6 @@
   "puntos": 69.6
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1673035",
-  "titulo": "Auriculares gaming - Turtle Beach Recon 70, Multiplataforma, Con cable, Sonido espacial, Negro",
-  "precio": 24.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1673035)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-turtle-beach-recon-70-multiplataforma-con-cable-sonido-espacial-negro-1673035.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185311590/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0731855020003",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3fdca8d2",
-  "slug": "auriculares-gaming-turtle-beach-recon-70-multiplataforma-con-3fdca8d2",
-  "precio_ref": 34.99,
-  "ref": "tienda",
-  "descuento": 29,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    34.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-07T09:18:48.091083+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-04",
-    34.99
-   ],
-   [
-    "2026-12-07",
-    24.99
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 69.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "70329",
   "titulo": "Double Dragon IV",
@@ -22327,6 +22213,49 @@
    [
     "2026-12-04",
     24.95
+   ]
+  ],
+  "ahorro": 10.0,
+  "puntos": 69.5
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1673035",
+  "titulo": "Auriculares gaming - Turtle Beach Recon 70, Multiplataforma, Con cable, Sonido espacial, Negro",
+  "precio": 24.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1673035)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-turtle-beach-recon-70-multiplataforma-con-cable-sonido-espacial-negro-1673035.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185311590/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0731855020003",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3fdca8d2",
+  "slug": "auriculares-gaming-turtle-beach-recon-70-multiplataforma-con-3fdca8d2",
+  "precio_ref": 34.99,
+  "ref": "tienda",
+  "descuento": 29,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    34.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-07T21:33:48.069053+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    34.99
+   ],
+   [
+    "2026-12-07",
+    24.99
    ]
   ],
   "ahorro": 10.0,
@@ -23953,53 +23882,6 @@
   "puntos": 63.9
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1667938",
-  "titulo": "Monitor gaming - Asus XG27AQDNG, 26.5 \" WQHD, 360 Hz, 0.03 ms, Altura ajustable, QD-OLED, Negro",
-  "precio": 559.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1667938)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-asus-xg27aqdng-265-wqhd-360-hz-003-ms-altura-ajustable-qd-oled-negro-1667938.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180753378/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4711636206037",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fddd894c",
-  "slug": "monitor-gaming-asus-xg27aqdng-26-5-wqhd-360-hz-0-03-ms-altur-fddd894c",
-  "precio_ref": 653.04,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "Beep",
-    653.04
-   ],
-   [
-    "PCbox",
-    653.04
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-07T09:18:48.091470+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-04",
-    629.0
-   ],
-   [
-    "2026-12-07",
-    559.0
-   ]
-  ],
-  "ahorro": 94.04,
-  "puntos": 63.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "76955",
   "titulo": "The Crimson Flower that Divides: Lunar Coupling",
@@ -24093,6 +23975,53 @@
    ]
   ],
   "ahorro": 15.04,
+  "puntos": 63.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1667938",
+  "titulo": "Monitor gaming - Asus XG27AQDNG, 26.5 \" WQHD, 360 Hz, 0.03 ms, Altura ajustable, QD-OLED, Negro",
+  "precio": 559.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1667938)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-asus-xg27aqdng-265-wqhd-360-hz-003-ms-altura-ajustable-qd-oled-negro-1667938.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180753378/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "4711636206037",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fddd894c",
+  "slug": "monitor-gaming-asus-xg27aqdng-26-5-wqhd-360-hz-0-03-ms-altur-fddd894c",
+  "precio_ref": 653.04,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Beep",
+  "otras": [
+   [
+    "Beep",
+    653.04
+   ],
+   [
+    "PCbox",
+    680.72
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-07T21:33:48.069601+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    629.0
+   ],
+   [
+    "2026-12-07",
+    559.0
+   ]
+  ],
+  "ahorro": 94.04,
   "puntos": 63.8
  },
  {
@@ -27284,7 +27213,7 @@
   "precio_ref": 36.13,
   "ref": "tienda",
   "descuento": 25,
-  "tienda_ref": "PCbox",
+  "tienda_ref": "Beep",
   "otras": [
    [
     "Beep",
@@ -27292,11 +27221,11 @@
    ],
    [
     "PCbox",
-    36.13
+    36.22
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-07T09:18:48.077673+00:00",
+  "visto": "2026-12-07T21:33:48.078716+00:00",
   "desde": "2026-12-07",
   "historial": [
    [
@@ -28688,53 +28617,6 @@
   "puntos": 53.6
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1495065",
-  "titulo": "Tarjeta micro SDXC - SanDisk Licencia Nintendo®, 128 GB, Para Nintendo Switch 1, Lite, Oled, 100 MB/s, U3, Rojo",
-  "precio": 34.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1495065)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_tarjeta-micro-sdxc-sandisk-extreme-nintendo-switch-128-gb-hasta-100-mb-s-licencia-nintendo-switch-rojo-1495065.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_88858011/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "0619659171520",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8673bced",
-  "slug": "tarjeta-micro-sdxc-sandisk-licencia-nintendo-128-gb-para-nin-8673bced",
-  "precio_ref": 45.0,
-  "ref": "tienda",
-  "descuento": 22,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "Beep",
-    45.0
-   ],
-   [
-    "PCbox",
-    45.0
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-07T09:18:48.087170+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-04",
-    41.99
-   ],
-   [
-    "2026-12-07",
-    34.99
-   ]
-  ],
-  "ahorro": 10.01,
-  "puntos": 52.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "25648",
   "titulo": "Okami HD - Import - Japanese",
@@ -29449,6 +29331,53 @@
    ]
   ],
   "ahorro": 10.0,
+  "puntos": 52.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1495065",
+  "titulo": "Tarjeta micro SDXC - SanDisk Licencia Nintendo®, 128 GB, Para Nintendo Switch 1, Lite, Oled, 100 MB/s, U3, Rojo",
+  "precio": 34.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1495065)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_tarjeta-micro-sdxc-sandisk-extreme-nintendo-switch-128-gb-hasta-100-mb-s-licencia-nintendo-switch-rojo-1495065.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_88858011/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "0619659171520",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8673bced",
+  "slug": "tarjeta-micro-sdxc-sandisk-licencia-nintendo-128-gb-para-nin-8673bced",
+  "precio_ref": 45.0,
+  "ref": "tienda",
+  "descuento": 22,
+  "tienda_ref": "Beep",
+  "otras": [
+   [
+    "Beep",
+    45.0
+   ],
+   [
+    "PCbox",
+    45.08
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-07T21:33:48.063859+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    41.99
+   ],
+   [
+    "2026-12-07",
+    34.99
+   ]
+  ],
+  "ahorro": 10.01,
   "puntos": 52.8
  },
  {
@@ -42372,45 +42301,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "109731",
-  "titulo": "FZ: Formation Z Edición Deluxe",
-  "precio": 79.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-109731)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffz-formation-z-deluxe-edition%2F109731)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/60CN-Q87R690755-fullhd_w1920_h1080_q75-ps5formationzdeluxe-1772191380.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "7350002937808",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "61388b33",
-  "slug": "fz-formation-z-edicion-deluxe-61388b33",
-  "precio_ref": 91.99,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    91.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-07T09:18:48.068824+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    79.95
-   ]
-  ],
-  "ahorro": 12.04,
-  "puntos": 33.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "101475",
   "titulo": "Carmen Sandiego Edición 40º Aniversario",
   "precio": 37.95,
@@ -43686,45 +43576,6 @@
   ],
   "ahorro": 7.05,
   "puntos": 31.3
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "108683",
-  "titulo": "Long Gone Days Edición Coleccionista",
-  "precio": 69.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108683)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flong-gone-days-collectors-edition%2F108683)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/89CR-Z5N9683986-fullhd_w1920_h1080_q75-ps5longgonedarkcollector-1769421078.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "8436016712835",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a3d83be5",
-  "slug": "long-gone-days-edicion-coleccionista-a3d83be5",
-  "precio_ref": 79.99,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    79.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-07T09:18:48.066529+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    69.95
-   ]
-  ],
-  "ahorro": 10.04,
-  "puntos": 31.2
  },
  {
   "tienda": "Xtralife",
@@ -45741,53 +45592,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1495066",
-  "titulo": "Tarjeta micro SDXC - SanDisk Licencia Nintendo®, 256 GB, Para Nintendo Switch 1, Lite, Oled, 100 MB/s, U3, Amarillo",
-  "precio": 69.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1495066)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_tarjeta-micro-sdxc-sandisk-extreme-nintendo-switch-256gb-hasta-100mb-s-licencia-nintendo-switch-amarillo-1495066.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_88858012/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "0619659173869",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "bced9886",
-  "slug": "tarjeta-micro-sdxc-sandisk-licencia-nintendo-256-gb-para-nin-bced9886",
-  "precio_ref": 79.97,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "Beep",
-    79.97
-   ],
-   [
-    "PCbox",
-    79.97
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-07T09:18:48.076842+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-04",
-    74.99
-   ],
-   [
-    "2026-12-07",
-    69.99
-   ]
-  ],
-  "ahorro": 9.98,
-  "puntos": 28.8
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1365626",
   "titulo": "Dock Set - Nintendo 2511666 con base Switch",
   "precio": 74.9,
@@ -45823,6 +45627,53 @@
    ]
   ],
   "ahorro": 10.05,
+  "puntos": 28.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1495066",
+  "titulo": "Tarjeta micro SDXC - SanDisk Licencia Nintendo®, 256 GB, Para Nintendo Switch 1, Lite, Oled, 100 MB/s, U3, Amarillo",
+  "precio": 69.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1495066)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_tarjeta-micro-sdxc-sandisk-extreme-nintendo-switch-256gb-hasta-100mb-s-licencia-nintendo-switch-amarillo-1495066.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_88858012/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "0619659173869",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "bced9886",
+  "slug": "tarjeta-micro-sdxc-sandisk-licencia-nintendo-256-gb-para-nin-bced9886",
+  "precio_ref": 79.97,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "Beep",
+  "otras": [
+   [
+    "Beep",
+    79.97
+   ],
+   [
+    "PCbox",
+    80.15
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-07T21:33:48.077819+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    74.99
+   ],
+   [
+    "2026-12-07",
+    69.99
+   ]
+  ],
+  "ahorro": 9.98,
   "puntos": 28.8
  },
  {
@@ -46524,45 +46375,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "108203",
-  "titulo": "LEGO Batman: El Legado del Caballero Oscuro Deluxe Edition - GKC",
-  "precio": 79.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108203)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flego-batman-el-legado-del-caballero-oscuro-deluxe-edition-gkc%2F108203)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/WJCZ-QM8X721704-fullhd_w1920_h1080_q75-switch2batmandeluxe-1790584299.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "5051893244311",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6cd09251",
-  "slug": "lego-batman-el-legado-del-caballero-oscuro-deluxe-edition-gk-6cd09251",
-  "precio_ref": 89.99,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    89.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-07T09:18:48.065240+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    79.95
-   ]
-  ],
-  "ahorro": 10.04,
-  "puntos": 26.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "109730",
   "titulo": "FZ: Formation Z Edición Deluxe",
   "precio": 79.95,
@@ -47065,45 +46877,6 @@
   ],
   "ahorro": 2.05,
   "puntos": 25.6
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "111224",
-  "titulo": "The Axis Unseen",
-  "precio": 29.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-111224)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthe-axis-unseen%2F111224)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/98C1-ZZWZ702569-fullhd_w1920_h1080_q75-theaxisunseen-ps5-1778764681.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "8436016713290",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "989e9eab",
-  "slug": "the-axis-unseen-989e9eab",
-  "precio_ref": 34.99,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    34.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-07T09:18:48.072783+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    29.95
-   ]
-  ],
-  "ahorro": 5.04,
-  "puntos": 25.2
  },
  {
   "tienda": "MediaMarkt",
@@ -49078,45 +48851,6 @@
   "puntos": 23.5
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "110193",
-  "titulo": "Keylocker | Turn Based Cyberpunk Action",
-  "precio": 34.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-110193)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fkeylocker-turn-based-cyberpunk-action%2F110193)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/D9CQ-P685694475-fullhd_w1920_h1080_q75-switchkeylockerestandar-1774362474.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "8436016713184",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "44e4bcca",
-  "slug": "keylocker-turn-based-cyberpunk-action-44e4bcca",
-  "precio_ref": 39.99,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    39.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-07T09:18:48.070550+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    34.95
-   ]
-  ],
-  "ahorro": 5.04,
-  "puntos": 23.4
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1601775",
   "titulo": "Nintendo Switch Sonic Racing CrossWorlds",
@@ -49503,7 +49237,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-07T09:18:48.089796+00:00",
+  "visto": "2026-12-07T21:33:48.067209+00:00",
   "desde": "2026-12-07",
   "historial": [
    [
@@ -50584,45 +50318,6 @@
   "puntos": 21.5
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "109735",
-  "titulo": "Culdcept Begins",
-  "precio": 46.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-109735)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fculdcept-begins%2F109735)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/Y3C6-3XN0690789-fullhd_w1920_h1080_q75-switchculdcept-1772195479.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "7350002937860",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "537c9b7c",
-  "slug": "culdcept-begins-537c9b7c",
-  "precio_ref": 52.95,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    52.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-07T09:18:48.068853+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    46.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 21.4
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1623631",
   "titulo": "PS5 Formation Z",
@@ -50988,49 +50683,6 @@
   "puntos": 20.9
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1524105",
-  "titulo": "PS5 Forspoken",
-  "precio": 16.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1524105)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-forspoken-1524105.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_92541997/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "5021290092723",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3676f9d3",
-  "slug": "ps5-forspoken-3676f9d3",
-  "precio_ref": 19.99,
-  "ref": "tienda",
-  "descuento": 15,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-07T09:18:48.087378+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-04",
-    20.99
-   ],
-   [
-    "2026-12-07",
-    16.99
-   ]
-  ],
-  "ahorro": 3.0,
-  "puntos": 20.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "64367",
   "titulo": "Asterix & Obelix XXL - Romastered",
@@ -51318,6 +50970,49 @@
   "historial": [
    [
     "2026-12-04",
+    16.99
+   ]
+  ],
+  "ahorro": 3.0,
+  "puntos": 20.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1524105",
+  "titulo": "PS5 Forspoken",
+  "precio": 16.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1524105)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-forspoken-1524105.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_92541997/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5021290092723",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3676f9d3",
+  "slug": "ps5-forspoken-3676f9d3",
+  "precio_ref": 19.99,
+  "ref": "tienda",
+  "descuento": 15,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    19.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-07T21:33:48.064127+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    20.99
+   ],
+   [
+    "2026-12-07",
     16.99
    ]
   ],
@@ -51973,45 +51668,6 @@
   ],
   "ahorro": 6.04,
   "puntos": 19.5
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "104734",
-  "titulo": "Anno 117 Pax Romana",
-  "precio": 28.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104734)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fanno-117-pax-romana%2F104734)",
-  "precio_antes": 32.95,
-  "imagen": "https://static.xtralife.com/conversions/RJC8-99K5668955-fullhd_w1920_h1080_q75-anno-117-ps5-portada-2-1760439760.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "3307216304104",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7a132847",
-  "slug": "anno-117-pax-romana-7a132847",
-  "precio_ref": 32.99,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    32.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-07T09:18:48.055761+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    28.95
-   ]
-  ],
-  "ahorro": 4.04,
-  "puntos": 19.4
  },
  {
   "tienda": "MediaMarkt",
@@ -53085,45 +52741,6 @@
   "puntos": 18.0
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "109734",
-  "titulo": "FZ: Formation Z",
-  "precio": 42.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-109734)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffz-formation-z%2F109734)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/NMCQ-325X690757-fullhd_w1920_h1080_q75-ps5formationz-1772191380.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "7350002937815",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "98c4b035",
-  "slug": "fz-formation-z-98c4b035",
-  "precio_ref": 47.95,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    47.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-07T09:18:48.068880+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    42.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 17.9
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1604181",
   "titulo": "Nintendo Switch Grand Theft Auto: The Trilogy – Definitive Edition (Código de descarga)",
@@ -53948,45 +53565,6 @@
   "puntos": 16.2
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "110347",
-  "titulo": "Little Nightmares II Edición Enhanced",
-  "precio": 24.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-110347)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flittle-nightmares-ii-edicion-enhanced%2F110347)",
-  "precio_antes": 28.95,
-  "imagen": "https://static.xtralife.com/conversions/ZJCQ-JYP5696420-fullhd_w1920_h1080_q75-switch2littlenightmares-2-1775575217.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "3391892037609",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b659a126",
-  "slug": "little-nightmares-ii-edicion-enhanced-b659a126",
-  "precio_ref": 27.99,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    27.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-07T09:18:48.070984+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    24.95
-   ]
-  ],
-  "ahorro": 3.04,
-  "puntos": 15.4
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1668393",
   "titulo": "PS5 Tales of Eternia Remastered",
@@ -54419,45 +53997,6 @@
   ],
   "ahorro": 3.09,
   "puntos": 14.1
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "113393",
-  "titulo": "Deathless: The Hero Quest",
-  "precio": 26.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-113393)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdeathless-the-hero-quest%2F113393)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/5RC0-877Y720508-fullhd_w1920_h1080_q75-ps5deathless-1789547823.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5055957707385",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b5873d26",
-  "slug": "deathless-the-hero-quest-b5873d26",
-  "precio_ref": 29.99,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    29.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-07T09:18:48.076204+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    26.95
-   ]
-  ],
-  "ahorro": 3.04,
-  "puntos": 14.0
  },
  {
   "tienda": "MediaMarkt",
@@ -55116,6 +54655,45 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-07T20:48:29.862659+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    26.95
+   ]
+  ],
+  "ahorro": 3.04,
+  "puntos": 14.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "113393",
+  "titulo": "Deathless: The Hero Quest",
+  "precio": 26.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-113393)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdeathless-the-hero-quest%2F113393)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/5RC0-877Y720508-fullhd_w1920_h1080_q75-ps5deathless-1789547823.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5055957707385",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b5873d26",
+  "slug": "deathless-the-hero-quest-b5873d26",
+  "precio_ref": 29.99,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    29.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-07T21:33:48.063277+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -55897,49 +55475,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1575829",
-  "titulo": "PS5 Tomb Raider 1-2-3 Remastered (Lara Croft)",
-  "precio": 17.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1575829)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-tomb-raider-1-2-3-remastered-lara-croft-1575829.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_141368807/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "5056635609533",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f94cb5a3",
-  "slug": "ps5-tomb-raider-1-2-3-remastered-lara-croft-f94cb5a3",
-  "precio_ref": 19.99,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-07T09:18:48.081044+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ],
-   [
-    "2026-12-07",
-    17.99
-   ]
-  ],
-  "ahorro": 2.0,
-  "puntos": 11.0
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1598716",
   "titulo": "Funda Nintendo Switch 2 - Ardistel Blackfire Protection Pack 5in1, Para 2, Negro",
   "precio": 17.99,
@@ -56135,6 +55670,49 @@
   "historial": [
    [
     "2026-12-04",
+    17.99
+   ]
+  ],
+  "ahorro": 2.0,
+  "puntos": 11.0
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1575829",
+  "titulo": "PS5 Tomb Raider 1-2-3 Remastered (Lara Croft)",
+  "precio": 17.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1575829)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-tomb-raider-1-2-3-remastered-lara-croft-1575829.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_141368807/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5056635609533",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f94cb5a3",
+  "slug": "ps5-tomb-raider-1-2-3-remastered-lara-croft-f94cb5a3",
+  "precio_ref": 19.99,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    19.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-07T21:33:48.082864+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ],
+   [
+    "2026-12-07",
     17.99
    ]
   ],
