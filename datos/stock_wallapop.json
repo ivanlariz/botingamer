@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-07T12:48:18.687859+00:00",
+ "cuando": "2026-12-07T13:03:13.113064+00:00",
  "mercado": {
+  "PS5 con lector": {
+   "mediana": 799,
+   "anuncios": 77
+  },
+  "PS5 Digital": {
+   "mediana": 782,
+   "anuncios": 26
+  },
   "PS5 Pro": {
    "mediana": 1200,
    "anuncios": 6
-  },
-  "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 27
-  },
-  "PS5 con lector": {
-   "mediana": 770,
-   "anuncios": 75
   }
  },
  "anuncios": {
@@ -1984,6 +1984,36 @@
    "subido": 1796646613311,
    "segunda_mano": true,
    "detectado": "2026-12-07T12:48:18.687859+00:00"
+  },
+  "qjwrm27ppk6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrm27ppk6o",
+   "titulo": "Pack PlayStation 5 (PS5) con juegos y 2 mandos",
+   "precio": 669.0,
+   "url": "https://es.wallapop.com/item/pack-playstation-5-ps5-con-juegos-y-2-mandos-1332193653",
+   "ciudad": "Badajoz",
+   "valoraciones": 194,
+   "ventas": 47,
+   "nota": null,
+   "subido": 1796648139699,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T13:03:13.113064+00:00"
+  },
+  "0j28mnn03njy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j28mnn03njy",
+   "titulo": "PS5 (PlayStation 5) Ghost of Yotei Ed. Limitada",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-ghost-of-yotei-ed-limitada-1332190183",
+   "ciudad": "Tarajalejo",
+   "valoraciones": 211,
+   "ventas": 5,
+   "nota": null,
+   "subido": 1796647580694,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T13:03:13.113064+00:00"
   }
  }
 }

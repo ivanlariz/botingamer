@@ -1,5 +1,43 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1540521",
+  "titulo": "Alfombrilla gaming - Logitech G G240, Base antideslizante, Negro",
+  "precio": 9.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1540521)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_alfombrilla-gaming-logitech-g-g240-base-antideslizante-negro-1540521.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_97700771/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "5099206104334",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "73167773",
+  "slug": "alfombrilla-gaming-logitech-g-g240-base-antideslizante-negro-73167773",
+  "precio_ref": 16.95,
+  "ref": "tienda",
+  "descuento": 41,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "Beep",
+    16.95
+   ],
+   [
+    "PCbox",
+    16.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-07T08:48:18.133878+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 6.96,
+  "puntos": 85.1,
+  "publicado": "2026-12-07T14:03:19.677050+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "104325",
   "titulo": "Civilization VII CIAB",
