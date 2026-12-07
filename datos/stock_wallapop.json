@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-07T15:48:17.502045+00:00",
+ "cuando": "2026-12-07T16:03:26.928584+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 745,
-   "anuncios": 86
-  },
   "PS5 Digital": {
-   "mediana": 675,
-   "anuncios": 21
+   "mediana": 700,
+   "anuncios": 24
+  },
+  "PS5 con lector": {
+   "mediana": 700,
+   "anuncios": 81
   },
   "PS5 Pro": {
-   "mediana": 1075,
-   "anuncios": 5
+   "mediana": 1112,
+   "anuncios": 6
   }
  },
  "anuncios": {
@@ -1300,7 +1300,8 @@
    "nota": null,
    "subido": 1796579368289,
    "segunda_mano": true,
-   "detectado": "2026-12-06T17:53:11.802530+00:00"
+   "detectado": "2026-12-06T17:53:11.802530+00:00",
+   "fuera": "2026-12-07T16:03:26.928584+00:00"
   },
   "9jdwgwrg796k": {
    "tienda": "Wallapop",
@@ -2230,6 +2231,21 @@
    "subido": 1796658079479,
    "segunda_mano": true,
    "detectado": "2026-12-07T15:48:17.502045+00:00"
+  },
+  "3zlmo0xx0pjx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zlmo0xx0pjx",
+   "titulo": "Ps5 mas mando",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-mando-1332253621",
+   "ciudad": "Ciempozuelos",
+   "valoraciones": 55,
+   "ventas": 126,
+   "nota": null,
+   "subido": 1796658439174,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T16:03:26.928584+00:00"
   }
  }
 }
