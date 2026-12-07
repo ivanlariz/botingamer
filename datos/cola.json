@@ -5174,49 +5174,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1543752",
-  "titulo": "Auriculares gaming - SteelSeries Arctis Nova 1, Circumaurales, Controladores HI-FI, Cancelación de ruido, Negro",
-  "precio": 39.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1543752)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-steel-series-arctis-nova-1-circumaurales-controladores-hi-fi-negro-1543752.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_100445897/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5707119043571",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9723f783",
-  "slug": "auriculares-gaming-steelseries-arctis-nova-1-circumaurales-c-9723f783",
-  "precio_ref": 64.95,
-  "ref": "tienda",
-  "descuento": 38,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    64.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-07T02:19:02.991175+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-04",
-    42.99
-   ],
-   [
-    "2026-12-07",
-    39.99
-   ]
-  ],
-  "ahorro": 24.96,
-  "puntos": 123.7
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1543753",
   "titulo": "Auriculares gaming - SteelSeries Arctis Nova 1, Circumaurales, Controladores HI-FI, Cancelación de ruido, Blanco",
   "precio": 39.99,
@@ -22525,6 +22482,47 @@
   "puntos": 71.4
  },
  {
+  "tienda": "AliExpress",
+  "id_tienda": "1005013630453871",
+  "titulo": "Nintendo Switch 2 Pro Controller (The Legend of Zelda 40th Anniversary Edition) – Compatible with NS2; includes controller dock",
+  "precio": 122.58,
+  "url_afiliado": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kigmKU8F1XZ9lUXiRNWjaz6KLmRMPrGHLmPwOa8PTC4dUhi41kxvyTGCS3XcUS6YUKLZ7AVlufpSYIj72wEscoct6UkXHUpHWBWgqxEo2q641iPCb4Pp4S2faOvYjAnarQuXMDu0whJCXgxuajihtc19JXdq7lJSOHNT9RV9013GKHIgJpPkbNYNzsxdFLwfHwYc2XYrn8CG5YGqXzXFXkj3FavNgFvRw807OAkAU0GOdVDNX5OwrtuHlr98bq5UPlm4M9rP5RV7SnccKiMMlC666a1tLmoy5T0wWvJYZ8SvEzHsVThuxu21DjPo0APYSIQ6uE92vIIrT0NWyA3jwai1gcGn8Vd1OQ9YwwwAF2cR41kjnX6ZrrZz0gY8IqNA9ED8vHOuBtgnBdV27wrVz4qSjTu5ucCh14Xsn7pX5lQNyRZ5oQbaj0Z8nGV2XbwcsTF0wMje5q7UPP2Vaa6UKK0ljl9Bl0IEdZkypMeyN5tNqkgAn1ltL0I6HXZLEdsRIhaBFDYpZ2tWUGpLcywFBnQp4uxFa4lz5i1H013GKcYGVBawJBOrrJz1VlDlRnfTB1cKzqliUNSr3dsQkSyOEguYVqSiqp83l9zu6tvIA8bzOkiB3jp24dRVgdknDl9p6jKnIydNGQEi7bvp5GOZ5k53yam46IO74vhhzV7H859wgN6H80eST0MBceZRKpG4IiZYRbM7bByoX",
+  "precio_antes": null,
+  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/Sd5bb1382a1e549f6a89bbff3d34d25faV.jpg",
+  "categoria": "Juegos y accesorios",
+  "plataforma": "Switch 2",
+  "ean": "",
+  "cupon": "ESCS14",
+  "manual": false,
+  "envio_rapido": true,
+  "envio_espana": false,
+  "clave": "73398947",
+  "slug": "nintendo-switch-2-pro-controller-the-legend-of-zelda-40th-an-73398947",
+  "precio_sin_cupon": 136.58,
+  "precio_ref": 146.82,
+  "ref": "historial",
+  "descuento": 17,
+  "minimo_historico": true,
+  "visto": "2026-12-07T08:06:13.200358+00:00",
+  "desde": "2026-12-06",
+  "historial": [
+   [
+    "2026-12-06",
+    151.7
+   ],
+   [
+    "2026-12-06",
+    146.82
+   ],
+   [
+    "2026-12-06",
+    136.58
+   ]
+  ],
+  "ahorro": 24.24,
+  "puntos": 71.4
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "66354",
   "titulo": "Final Fantasy VII Remake Intergrade",
@@ -25529,6 +25527,47 @@
   ],
   "ahorro": 39.96,
   "puntos": 63.1
+ },
+ {
+  "tienda": "AliExpress",
+  "id_tienda": "1005012374544295",
+  "titulo": "Consola de Juegos Portátil Anbernic RG DS, Pantalla IPS Dual de 4 Pulgadas, Android, 4000 mAh, Reproductor de Videojuegos con Función Flip, Compatible con RixelHK, Transmisión por Wifi",
+  "precio": 139.39,
+  "url_afiliado": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4otyg1d5rrG4r1VlMrAg6DHGYk0vRMxiYQZ4A33wuKE26PxZkcB25FlE1Q2sQcW0Td5Iv2pPyq6kmtlEAhuWQjHKBY8XI7Vvm4L4JSCvcP2hTPPhpiRSS4ZntM59AM48LyBHEQCyJcCp2nM4mtmeHTRnSv5O5FYyPqLbbUtIXPGTxe7G2s1a1FUVdYeNXXKoulc2SWkBDgsQlZMJnflFQEYsXbv41aQr22EyOp1R1ef4AoxwG9zWej4LwPsUkU2ICRZ9ukHtYRIhzXs4uHiypI3zhDjRwW2DxET5IamcNjmpfMHNNWz7htiPqiAYFztJFKUHoHzhFj2t8FYGGVfaFKdXv58hh4jdiAEZC0HXrg5rpfbaWWT31JDQfMxXLBmRyOGQPoMWMOZk7sSZGx6gg7ek0eO1mAOUjjaPttdYGqMQxIwGk0TRncTeiXEZAW049wu8fkDvdz6J7ZGsIBYNzjxpDiCgVJCt5alEpUvRVs7qDtVd3774Y7DkBMo7dABbReT03ngwJ6aOx28Qpjws4uUsbkG4Q5jBcJsPhpKp9brYupSxZ0M6EkAtzDlGJ8PlH5JNShWe1k2JpqzSavKXEYpBxtVNdXXW3IVonHwi9bMXoMxcT9M2iA2q3M3WqtVCaJCtHCZ1oaxty6G7DzNP3INYC8UMw0zC39JKE26ghodxPMswSMJKToZM4KohHexFq32vY1vnNZNuFw",
+  "precio_antes": null,
+  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S9fb5a8e0e142412fb51b884a7c1f22d9b.jpg",
+  "categoria": "Juegos y accesorios",
+  "plataforma": "Retro",
+  "ean": "",
+  "cupon": "ESCS14",
+  "manual": false,
+  "envio_rapido": true,
+  "envio_espana": false,
+  "clave": "4459f4be",
+  "slug": "consola-de-juegos-portatil-anbernic-rg-ds-pantalla-ips-dual-4459f4be",
+  "precio_sin_cupon": 153.39,
+  "precio_ref": 163.39,
+  "ref": "historial",
+  "descuento": 15,
+  "minimo_historico": true,
+  "visto": "2026-12-07T08:06:13.198793+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-06",
+    180.39
+   ],
+   [
+    "2026-12-06",
+    163.39
+   ],
+   [
+    "2026-12-07",
+    153.39
+   ]
+  ],
+  "ahorro": 24.0,
+  "puntos": 62.8
  },
  {
   "tienda": "Xtralife",

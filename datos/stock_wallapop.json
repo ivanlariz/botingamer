@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-07T08:03:14.671169+00:00",
+ "cuando": "2026-12-07T08:06:09.258870+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
@@ -11,7 +11,7 @@
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 27
+   "anuncios": 26
   }
  },
  "anuncios": {
@@ -1701,6 +1701,21 @@
    "subido": 1796627122288,
    "segunda_mano": true,
    "detectado": "2026-12-07T07:18:17.677547+00:00"
+  },
+  "wzyrdye09e65": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzyrdye09e65",
+   "titulo": "Sony PlayStation 5 (PS5) 1TB",
+   "precio": 520.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-1tb-1332088968",
+   "ciudad": "Elizondo",
+   "valoraciones": 14,
+   "ventas": 65,
+   "nota": null,
+   "subido": 1796630503726,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T08:06:09.258870+00:00"
   }
  }
 }
