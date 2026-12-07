@@ -67,6 +67,14 @@ def modelo_repetido(c, publicados=None) -> bool:
     return bool(previo) and ahora() - datetime.fromisoformat(previo["cuando"]) < timedelta(days=config.DIAS_SIN_REPETIR)
 
 
+def cupon_aliexpress(precio: float) -> dict | None:
+    """El código de campaña de AliExpress que más descuenta para este precio (None si no hay ninguno vigente)."""
+    ya = ahora()
+    validos = [c for c in config.CUPONES_ALIEXPRESS
+               if precio >= c["minimo"] and datetime.fromisoformat(c["desde"]) <= ya < datetime.fromisoformat(c["hasta"])]
+    return max(validos, key=lambda c: c["descuento"], default=None)
+
+
 def excluido(tienda: str, titulo: str) -> bool:
     patrones = [config.EXCLUIR.get(tienda), config.EXCLUIR.get("*")]
     return any(p and re.search(p, titulo, re.I) for p in patrones)
@@ -98,10 +106,13 @@ def analizar(productos: list[Producto]) -> list[dict]:
             h.append([hoy, p.precio])
             historial[p.clave] = h[-MAX_PUNTOS:]
 
+        # AliExpress en campaña: el mejor código vigente que encaje con el precio (precio final real)
+        cup = cupon_aliexpress(p.precio) if p.tienda == "AliExpress" and not p.cupon else None
+        precio = round(p.precio - cup["descuento"], 2) if cup else p.precio
         referencia = p.precio_antes if p.precio_antes and p.precio_antes > p.precio else None
         if referencia is None and len(precios) >= 3:
             referencia = statistics.median(precios)
-        descuento = round((1 - p.precio / referencia) * 100) if referencia else 0
+        descuento = round((1 - precio / referencia) * 100) if referencia else 0
         tienda_ref = None
         if not (config.DESCUENTO_MINIMO <= descuento <= config.DESCUENTO_MAXIMO):
             # sin rebaja propia: chollo si es bastante más barato que en todas las demás tiendas
@@ -109,7 +120,7 @@ def analizar(productos: list[Producto]) -> list[dict]:
             if not otras:
                 continue
             tienda_ref, referencia = min(otras.items(), key=lambda x: x[1])
-            descuento = round((1 - p.precio / referencia) * 100)
+            descuento = round((1 - precio / referencia) * 100)
             if not (config.DESCUENTO_ENTRE_TIENDAS <= descuento <= 80):
                 continue  # >90 % suele ser un error del feed o un producto distinto con el mismo EAN
         if minimo_visto is not None and p.precio > minimo_visto:
@@ -121,11 +132,13 @@ def analizar(productos: list[Producto]) -> list[dict]:
         repetido = False
         if previo:
             hace = ahora() - datetime.fromisoformat(previo["cuando"])
-            repetido = hace < timedelta(days=config.DIAS_SIN_REPETIR) and p.precio >= previo["precio"]
+            repetido = hace < timedelta(days=config.DIAS_SIN_REPETIR) and precio >= previo["precio"]
         if not repetido and modelo_repetido(p, publicados):
             repetido = True   # el mismo producto, desde otro anuncio de AliExpress, ya salió esta semana
 
         d = p.a_dict()
+        if cup:
+            d["precio"], d["precio_sin_cupon"], d["cupon"] = precio, p.precio, cup["codigo"]
         if repetido:
             d["repetido"] = True
         d["precio_ref"] = round(referencia, 2)
@@ -135,7 +148,7 @@ def analizar(productos: list[Producto]) -> list[dict]:
             d["tienda_ref"] = tienda_ref   # precio_ref es lo que cuesta en esa tienda, no un «antes»
         # mismo producto (EAN) en otras tiendas, más caro: para el «compara» del post (las 2 más baratas)
         caras = sorted((pr, t) for t, pr in (por_ean.get(p.ean, {}) if p.ean else {}).items()
-                       if t != p.tienda and pr > p.precio)
+                       if t != p.tienda and pr > precio)
         if caras:
             d["otras"] = [[t, round(pr, 2)] for pr, t in caras[:2]]
         # solo es «mínimo histórico» si lo hemos visto más caro antes (un producto recién visto no lo es)
@@ -143,9 +156,9 @@ def analizar(productos: list[Producto]) -> list[dict]:
         d["visto"] = ahora().isoformat()
         d["desde"] = historial[p.clave][-1][0]          # día en que apareció este precio (estable entre pasadas)
         d["historial"] = historial[p.clave]
-        d["ahorro"] = round(referencia - p.precio, 2)
+        d["ahorro"] = round(referencia - precio, 2)
         # puntuación: rebaja % ponderada por el ahorro en euros (prima un juego a -40 % sobre una funda a -75 %)
-        d["puntos"] = round(descuento * math.log1p(referencia - p.precio), 1)
+        d["puntos"] = round(descuento * math.log1p(referencia - precio), 1)
         if d.get("envio_rapido"):
             d["puntos"] = round(d["puntos"] * 1.3, 1)  # prioridad a lo que se envía desde España/UE
         chollos.append(d)

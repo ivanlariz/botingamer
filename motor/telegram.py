@@ -52,6 +52,8 @@ def texto_post(c: dict) -> str:
         lineas.append("🚚 Envío rápido: llega en 5 días o menos")
     if c.get("cupon"):
         lineas.append(f"🗝️ Llave del cofre (cupón): <code>{html.escape(c['cupon'])}</code>  <i>(toca para copiar)</i>")
+        if c.get("precio_sin_cupon"):
+            lineas.append(f"   ↳ Precio con el código ya aplicado (sin código: {euros(c['precio_sin_cupon'])})")
     lineas.append("")
     if c.get("con_ficha", True):
         lineas.append(f"🗺️ <b>Mapa del tesoro:</b> {config.DOMINIO}/c/{c['slug']}/")

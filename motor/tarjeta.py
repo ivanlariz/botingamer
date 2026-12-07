@@ -190,7 +190,8 @@ def generar(c: dict) -> bytes:
     else:
         ft = _ajusta(d, c["tienda"].upper(), "Anton-Regular.ttf", 104, izq_w)
         d.text((60, 840), c["tienda"].upper(), font=ft, fill=BLANCO, anchor="lm")
-    extra = " · ".join(x for x in (c.get("plataforma"), c.get("categoria"),
+    extra = " · ".join(x for x in (f"CON CÓDIGO {c['cupon']}" if c.get("cupon") else "",
+                                   c.get("plataforma"), c.get("categoria"),
                                    "ENVÍO DESDE ESPAÑA" if c.get("envio_espana") else "") if x)
     if extra:
         fe = _ajusta(d, extra, "Barlow-SemiBold.ttf", 34, izq_w)

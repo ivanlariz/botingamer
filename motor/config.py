@@ -59,6 +59,15 @@ TRADEDOUBLER_FEEDS = {
 ALIEXPRESS_APP_KEY = os.environ.get("ALIEXPRESS_APP_KEY", "")
 ALIEXPRESS_APP_SECRET = os.environ.get("ALIEXPRESS_APP_SECRET", "")
 ALIEXPRESS_TRACKING_ID = os.environ.get("ALIEXPRESS_TRACKING_ID", "") or "default"
+# Códigos de campaña de AliExpress (públicos, se suman a nuestro enlace de afiliado). Se sacan de la
+# página de la campaña en AliExpress Portals → Centro de anuncios → Anuncio de campaña («for EU»).
+# Fechas en UTC (la campaña va en hora del Pacífico). Al caducar dejan de usarse solos.
+CUPONES_ALIEXPRESS = [
+    # Christmas Sale 7-13 dic 2026 PT
+    {"codigo": "ESCS14", "descuento": 14, "minimo": 130, "desde": "2026-12-07T08:00+00:00", "hasta": "2026-12-14T08:00+00:00"},
+    {"codigo": "ESCS28", "descuento": 28, "minimo": 225, "desde": "2026-12-07T08:00+00:00", "hasta": "2026-12-14T08:00+00:00"},
+    {"codigo": "ESCS50", "descuento": 50, "minimo": 460, "desde": "2026-12-07T08:00+00:00", "hasta": "2026-12-14T08:00+00:00"},
+]
 
 # Instant Gaming: código de afiliado (?igr=), el mismo que usa /ig en el bot
 INSTANT_GAMING_REF = "gamer-88710b"
