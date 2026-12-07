@@ -11522,38 +11522,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "103622",
-  "titulo": "Cyberpunk 2077: Ultimate Edition - Switch 2",
-  "precio": 44.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-103622)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcyberpunk-2077-ultimate-edition-switch-2%2F103622)",
-  "precio_antes": 64.95,
-  "imagen": "https://static.xtralife.com/conversions/KXCM-7PMP723182-fullhd_w1920_h1080_q75-switch2cp77f-1792588973.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "5902367649937",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "22bc031a",
-  "slug": "cyberpunk-2077-ultimate-edition-switch-2-22bc031a",
-  "precio_ref": 64.95,
-  "ref": "pvp",
-  "descuento": 31,
-  "minimo_historico": false,
-  "visto": "2026-12-07T11:18:48.163219+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    44.95
-   ]
-  ],
-  "ahorro": 20.0,
-  "puntos": 94.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "101496",
   "titulo": "DreadOut Remastered Collection - Imp - Asia",
   "precio": 44.95,
@@ -11574,6 +11542,44 @@
   "descuento": 31,
   "minimo_historico": false,
   "visto": "2026-12-07T20:48:29.838476+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    44.95
+   ]
+  ],
+  "ahorro": 20.0,
+  "puntos": 94.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "103622",
+  "titulo": "Cyberpunk 2077: Ultimate Edition - Switch 2",
+  "precio": 44.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-103622)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcyberpunk-2077-ultimate-edition-switch-2%2F103622)",
+  "precio_antes": 64.95,
+  "imagen": "https://static.xtralife.com/conversions/KXCM-7PMP723182-fullhd_w1920_h1080_q75-switch2cp77f-1792588973.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch 2",
+  "ean": "5902367649937",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "22bc031a",
+  "slug": "cyberpunk-2077-ultimate-edition-switch-2-22bc031a",
+  "precio_ref": 64.95,
+  "ref": "pvp",
+  "descuento": 31,
+  "otras": [
+   [
+    "MediaMarkt",
+    58.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-07T23:18:53.766601+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -20826,49 +20832,6 @@
   "puntos": 73.0
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1610405",
-  "titulo": "Monitor gaming - ASUS ROG Strix OLED XG27AQDPG, 26.5\" QHD, 500 Hz, 0.03 ms, QD-OLED, HDR10, Negro",
-  "precio": 699.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1610405)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-asus-rog-strix-oled-xg27aqdpg-265-qhd-500-hz-003-ms-qd-oled-hdr10-negro-1610405.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166041243/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4711636032605",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "29bdbd11",
-  "slug": "monitor-gaming-asus-rog-strix-oled-xg27aqdpg-26-5-qhd-500-hz-29bdbd11",
-  "precio_ref": 825.76,
-  "ref": "tienda",
-  "descuento": 15,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    825.76
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-07T11:18:48.196605+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-04",
-    749.0
-   ],
-   [
-    "2026-12-07",
-    699.0
-   ]
-  ],
-  "ahorro": 126.76,
-  "puntos": 72.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "61621",
   "titulo": "Forager",
@@ -21099,6 +21062,49 @@
   "puntos": 72.8
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1610405",
+  "titulo": "Monitor gaming - ASUS ROG Strix OLED XG27AQDPG, 26.5\" QHD, 500 Hz, 0.03 ms, QD-OLED, HDR10, Negro",
+  "precio": 699.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1610405)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-asus-rog-strix-oled-xg27aqdpg-265-qhd-500-hz-003-ms-qd-oled-hdr10-negro-1610405.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166041243/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "4711636032605",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "29bdbd11",
+  "slug": "monitor-gaming-asus-rog-strix-oled-xg27aqdpg-26-5-qhd-500-hz-29bdbd11",
+  "precio_ref": 825.76,
+  "ref": "tienda",
+  "descuento": 15,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    825.76
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-07T23:18:53.797618+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    749.0
+   ],
+   [
+    "2026-12-07",
+    699.0
+   ]
+  ],
+  "ahorro": 126.76,
+  "puntos": 72.8
+ },
+ {
   "tienda": "ToysRus",
   "id_tienda": "K1104511",
   "titulo": "LEGO Super Mario - Mario Kart: Luigi y Mach 8 - 72050",
@@ -21287,6 +21293,49 @@
  },
  {
   "tienda": "MediaMarkt",
+  "id_tienda": "1503354",
+  "titulo": "Monitor gaming - ASUS VG34VQL1B, 34\" UWQHD, VA, 1 ms, 165 Hz, AMD FreeSync™ Premium, Shadow Boost, Altavoces integrados, Negro",
+  "precio": 308.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1503354)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-asus-vg34vql1b-34-uwqhd-va-1-ms-165-hz-amd-freesync%E2%84%A2-premium-shadow-boost-negro-1503354.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_82708111/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "4718017927222",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0446aa2e",
+  "slug": "monitor-gaming-asus-vg34vql1b-34-uwqhd-va-1-ms-165-hz-amd-fr-0446aa2e",
+  "precio_ref": 371.31,
+  "ref": "tienda",
+  "descuento": 17,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    371.31
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-07T23:18:53.789756+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    309.0
+   ],
+   [
+    "2026-12-07",
+    308.0
+   ]
+  ],
+  "ahorro": 63.31,
+  "puntos": 70.8
+ },
+ {
+  "tienda": "MediaMarkt",
   "id_tienda": "1667904",
   "titulo": "PS5 Ace Combat 8. Wings of Theve",
   "precio": 56.9,
@@ -21331,45 +21380,6 @@
   ],
   "ahorro": 18.05,
   "puntos": 70.7
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1503354",
-  "titulo": "Monitor gaming - ASUS VG34VQL1B, 34\" UWQHD, VA, 1 ms, 165 Hz, AMD FreeSync™ Premium, Shadow Boost, Altavoces integrados, Negro",
-  "precio": 309.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1503354)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-asus-vg34vql1b-34-uwqhd-va-1-ms-165-hz-amd-freesync%E2%84%A2-premium-shadow-boost-negro-1503354.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_82708111/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4718017927222",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0446aa2e",
-  "slug": "monitor-gaming-asus-vg34vql1b-34-uwqhd-va-1-ms-165-hz-amd-fr-0446aa2e",
-  "precio_ref": 371.31,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    371.31
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-07T11:18:48.188718+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    309.0
-   ]
-  ],
-  "ahorro": 62.31,
-  "puntos": 70.5
  },
  {
   "tienda": "Xtralife",
@@ -22940,7 +22950,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-07T11:18:48.192635+00:00",
+  "visto": "2026-12-07T23:18:53.785192+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -28570,6 +28580,49 @@
   "puntos": 53.6
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1668229",
+  "titulo": "Nintendo Switch 2 Hot Wheels Infinite Rush (Game Key Card)",
+  "precio": 34.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668229)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-hot-wheels-infinite-rush-game-key-card-1668229.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178048931/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "4020628538163",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e202b3b1",
+  "slug": "nintendo-switch-2-hot-wheels-infinite-rush-game-key-card-e202b3b1",
+  "precio_ref": 44.95,
+  "ref": "tienda",
+  "descuento": 22,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    44.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-07T23:18:53.788361+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    37.99
+   ],
+   [
+    "2026-12-07",
+    34.9
+   ]
+  ],
+  "ahorro": 10.05,
+  "puntos": 52.9
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "25648",
   "titulo": "Okami HD - Import - Japanese",
@@ -29334,45 +29387,6 @@
   "puntos": 52.8
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1668227",
-  "titulo": "PS5 Hot Wheels Infinite Rush",
-  "precio": 34.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668227)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-hot-wheels-infinite-rush-1668227.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178048865/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "4020628538187",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "514a8efc",
-  "slug": "ps5-hot-wheels-infinite-rush-514a8efc",
-  "precio_ref": 44.95,
-  "ref": "tienda",
-  "descuento": 22,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    44.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-07T11:18:48.191750+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    34.99
-   ]
-  ],
-  "ahorro": 9.96,
-  "puntos": 52.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "22897",
   "titulo": "Figura Adam Jensen Deus Ex: Mankind Divided",
@@ -29594,6 +29608,45 @@
    ]
   ],
   "ahorro": 15.0,
+  "puntos": 52.7
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1668227",
+  "titulo": "PS5 Hot Wheels Infinite Rush",
+  "precio": 34.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668227)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-hot-wheels-infinite-rush-1668227.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178048865/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "4020628538187",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "514a8efc",
+  "slug": "ps5-hot-wheels-infinite-rush-514a8efc",
+  "precio_ref": 44.95,
+  "ref": "tienda",
+  "descuento": 22,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    44.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-07T23:18:53.784209+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    34.99
+   ]
+  ],
+  "ahorro": 9.96,
   "puntos": 52.7
  },
  {
@@ -34303,45 +34356,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "107131",
-  "titulo": "One Piece Custom Kit Fire",
-  "precio": 12.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-107131)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fone-piece-custom-kit-fire%2F107131)",
-  "precio_antes": 14.99,
-  "imagen": "https://static.xtralife.com/conversions/MYCX-17DJ668592-fullhd_w1920_h1080_q75-one-piece-custom-kit-fire-portada-1760354827.png",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "8436563094309",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b8669542",
-  "slug": "one-piece-custom-kit-fire-b8669542",
-  "precio_ref": 17.5,
-  "ref": "tienda",
-  "descuento": 26,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    17.5
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-07T11:18:48.170625+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    12.99
-   ]
-  ],
-  "ahorro": 4.51,
-  "puntos": 44.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "68095",
   "titulo": "NBA 2K22 Edición 75th Anniversary",
   "precio": 79.95,
@@ -34402,6 +34416,45 @@
    ]
   ],
   "ahorro": 15.0,
+  "puntos": 44.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "107131",
+  "titulo": "One Piece Custom Kit Fire",
+  "precio": 12.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-107131)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fone-piece-custom-kit-fire%2F107131)",
+  "precio_antes": 14.99,
+  "imagen": "https://static.xtralife.com/conversions/MYCX-17DJ668592-fullhd_w1920_h1080_q75-one-piece-custom-kit-fire-portada-1760354827.png",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "8436563094309",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b8669542",
+  "slug": "one-piece-custom-kit-fire-b8669542",
+  "precio_ref": 17.5,
+  "ref": "tienda",
+  "descuento": 26,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    17.5
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-07T23:18:53.772667+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    12.99
+   ]
+  ],
+  "ahorro": 4.51,
   "puntos": 44.4
  },
  {
@@ -41261,49 +41314,6 @@
   "puntos": 35.1
  },
  {
-  "tienda": "PCbox",
-  "id_tienda": "29078",
-  "titulo": "VENTILADOR ABYSM GAMING BREEZE BLANCO FAN 120MM 19dBA",
-  "precio": 7.93,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-29078)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2F831102-ventilador-abysm-gaming-breeze-blanco-fan-120mm-19dba)",
-  "precio_antes": 7.93,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/317165/831102_IMG_DEF.jpg?v=638234572249000000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "6940533542445",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a7283dc7",
-  "slug": "ventilador-abysm-gaming-breeze-blanco-fan-120mm-19dba-a7283dc7",
-  "precio_ref": 10.78,
-  "ref": "tienda",
-  "descuento": 26,
-  "tienda_ref": "Beep",
-  "otras": [
-   [
-    "Beep",
-    10.78
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-07T11:18:48.202938+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-04",
-    10.78
-   ],
-   [
-    "2026-12-07",
-    7.93
-   ]
-  ],
-  "ahorro": 2.85,
-  "puntos": 35.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "25299",
   "titulo": "Wild Guns Reloaded - Import USA -",
@@ -41365,6 +41375,49 @@
    ]
   ],
   "ahorro": 6.0,
+  "puntos": 35.0
+ },
+ {
+  "tienda": "PCbox",
+  "id_tienda": "29078",
+  "titulo": "VENTILADOR ABYSM GAMING BREEZE BLANCO FAN 120MM 19dBA",
+  "precio": 7.93,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-29078)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2F831102-ventilador-abysm-gaming-breeze-blanco-fan-120mm-19dba)",
+  "precio_antes": 7.93,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/317165/831102_IMG_DEF.jpg?v=638234572249000000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "6940533542445",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a7283dc7",
+  "slug": "ventilador-abysm-gaming-breeze-blanco-fan-120mm-19dba-a7283dc7",
+  "precio_ref": 10.78,
+  "ref": "tienda",
+  "descuento": 26,
+  "tienda_ref": "Beep",
+  "otras": [
+   [
+    "Beep",
+    10.78
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-07T23:18:53.803194+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    10.78
+   ],
+   [
+    "2026-12-07",
+    7.93
+   ]
+  ],
+  "ahorro": 2.85,
   "puntos": 35.0
  },
  {
@@ -43519,7 +43572,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-07T11:18:48.199914+00:00",
+  "visto": "2026-12-07T23:18:53.800619+00:00",
   "desde": "2026-12-07",
   "historial": [
    [
@@ -43740,45 +43793,6 @@
   ],
   "ahorro": 15.99,
   "puntos": 31.2
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1668229",
-  "titulo": "Nintendo Switch 2 Hot Wheels Infinite Rush (Game Key Card)",
-  "precio": 37.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668229)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-hot-wheels-infinite-rush-game-key-card-1668229.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178048931/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "4020628538163",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e202b3b1",
-  "slug": "nintendo-switch-2-hot-wheels-infinite-rush-game-key-card-e202b3b1",
-  "precio_ref": 44.95,
-  "ref": "tienda",
-  "descuento": 15,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    44.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-07T11:18:48.187494+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    37.99
-   ]
-  ],
-  "ahorro": 6.96,
-  "puntos": 31.1
  },
  {
   "tienda": "Xtralife",
@@ -45272,7 +45286,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-07T11:18:48.206053+00:00",
+  "visto": "2026-12-07T23:18:53.805884+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -48438,49 +48452,6 @@
   "puntos": 24.1
  },
  {
-  "tienda": "PCbox",
-  "id_tienda": "53051",
-  "titulo": "RATON GAMING FR-TEC BATMAN DC",
-  "precio": 17.81,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-53051)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fbatpcmou-raton-gaming-fr-tec-batman-dc)",
-  "precio_antes": 17.81,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2556833/BATPCMOU_IMG_DEF.jpg?v=638799191599770000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8436563094354",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "38405e49",
-  "slug": "raton-gaming-fr-tec-batman-dc-38405e49",
-  "precio_ref": 21.3,
-  "ref": "tienda",
-  "descuento": 16,
-  "tienda_ref": "Beep",
-  "otras": [
-   [
-    "Beep",
-    21.3
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-07T11:18:48.203059+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-04",
-    21.3
-   ],
-   [
-    "2026-12-07",
-    17.81
-   ]
-  ],
-  "ahorro": 3.49,
-  "puntos": 24.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "74869",
   "titulo": "Ziggurat II",
@@ -48510,6 +48481,49 @@
    ]
   ],
   "ahorro": 3.96,
+  "puntos": 24.0
+ },
+ {
+  "tienda": "PCbox",
+  "id_tienda": "53051",
+  "titulo": "RATON GAMING FR-TEC BATMAN DC",
+  "precio": 17.81,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-53051)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fbatpcmou-raton-gaming-fr-tec-batman-dc)",
+  "precio_antes": 17.81,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2556833/BATPCMOU_IMG_DEF.jpg?v=638799191599770000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8436563094354",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "38405e49",
+  "slug": "raton-gaming-fr-tec-batman-dc-38405e49",
+  "precio_ref": 21.3,
+  "ref": "tienda",
+  "descuento": 16,
+  "tienda_ref": "Beep",
+  "otras": [
+   [
+    "Beep",
+    21.3
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-07T23:18:53.803287+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    21.3
+   ],
+   [
+    "2026-12-07",
+    17.81
+   ]
+  ],
+  "ahorro": 3.49,
   "puntos": 24.0
  },
  {
@@ -52901,49 +52915,6 @@
   "puntos": 17.7
  },
  {
-  "tienda": "PCbox",
-  "id_tienda": "40213",
-  "titulo": "RATON GAMING FR-TEC DRAGON BALL SUPER",
-  "precio": 18.65,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-40213)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fdbpcmousego-pc-dragon-ball-super-mouse-goku-fr-tec-dragon-ba-ll)",
-  "precio_antes": 18.65,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/565060/DBPCMOUSEGO_IMG_DEF.jpg?v=638523774817470000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8436563093883",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a145b521",
-  "slug": "raton-gaming-fr-tec-dragon-ball-super-a145b521",
-  "precio_ref": 21.45,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "Beep",
-  "otras": [
-   [
-    "Beep",
-    21.45
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-07T11:18:48.199960+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-04",
-    21.45
-   ],
-   [
-    "2026-12-07",
-    18.65
-   ]
-  ],
-  "ahorro": 2.8,
-  "puntos": 17.4
- },
- {
   "tienda": "AliExpress",
   "id_tienda": "1005008644455506",
   "titulo": "HALLPI × AKNES TMR Joystick para PS5 Xbox Series Controlador Reparación Anti-Drift Sticks para Switch Pro PS4 Accesorios de juego",
@@ -53052,6 +53023,49 @@
   "puntos": 17.4
  },
  {
+  "tienda": "PCbox",
+  "id_tienda": "40213",
+  "titulo": "RATON GAMING FR-TEC DRAGON BALL SUPER",
+  "precio": 18.65,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-40213)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fdbpcmousego-pc-dragon-ball-super-mouse-goku-fr-tec-dragon-ba-ll)",
+  "precio_antes": 18.65,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/565060/DBPCMOUSEGO_IMG_DEF.jpg?v=638523774817470000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8436563093883",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a145b521",
+  "slug": "raton-gaming-fr-tec-dragon-ball-super-a145b521",
+  "precio_ref": 21.45,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "Beep",
+  "otras": [
+   [
+    "Beep",
+    21.45
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-07T23:18:53.800657+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    21.45
+   ],
+   [
+    "2026-12-07",
+    18.65
+   ]
+  ],
+  "ahorro": 2.8,
+  "puntos": 17.4
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "107108",
   "titulo": "Auriculares Gaming BATMAN",
@@ -53079,7 +53093,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-07T11:18:48.170648+00:00",
+  "visto": "2026-12-07T23:18:53.772688+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -55052,7 +55066,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-07T11:18:48.205508+00:00",
+  "visto": "2026-12-07T23:18:53.805401+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
