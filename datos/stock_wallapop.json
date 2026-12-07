@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-07T16:48:23.098278+00:00",
+ "cuando": "2026-12-07T17:03:25.449488+00:00",
  "mercado": {
-  "PS5 Pro": {
-   "mediana": 1038,
-   "anuncios": 8
-  },
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 74
+   "anuncios": 77
   },
   "PS5 Digital": {
    "mediana": 700,
-   "anuncios": 30
+   "anuncios": 28
+  },
+  "PS5 Pro": {
+   "mediana": 1038,
+   "anuncios": 8
   }
  },
  "anuncios": {
@@ -1612,7 +1612,8 @@
    "nota": null,
    "subido": 1796600127876,
    "segunda_mano": true,
-   "detectado": "2026-12-06T23:48:05.923497+00:00"
+   "detectado": "2026-12-06T23:48:05.923497+00:00",
+   "fuera": "2026-12-07T17:03:25.449488+00:00"
   },
   "36e5q53x0v6d": {
    "tienda": "Wallapop",
@@ -2371,6 +2372,36 @@
    "subido": 1796661340964,
    "segunda_mano": true,
    "detectado": "2026-12-07T16:48:23.098278+00:00"
+  },
+  "qjwrm2nrde6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrm2nrde6o",
+   "titulo": "Consola PlayStation 5 Slim (PS5)",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-slim-ps5-1332277705",
+   "ciudad": "Guadix",
+   "valoraciones": 13,
+   "ventas": 11,
+   "nota": null,
+   "subido": 1796662547954,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T17:03:25.449488+00:00"
+  },
+  "nzxe3rplmp62": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nzxe3rplmp62",
+   "titulo": "PlayStation 5",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/playstation-5-1332275006",
+   "ciudad": "Madrid",
+   "valoraciones": 24,
+   "ventas": 29,
+   "nota": null,
+   "subido": 1796662085159,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T17:03:25.449488+00:00"
   }
  }
 }
