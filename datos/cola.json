@@ -51166,6 +51166,45 @@
  },
  {
   "tienda": "MediaMarkt",
+  "id_tienda": "1597275",
+  "titulo": "Mando Xbox - Microsoft Xbox, Bluetooth, Shock Blue, Para Series X S, One, PC, Android, iOS",
+  "precio": 62.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1597275)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-xbox-microsoft-xbox-bluetooth-shock-blue-1597275.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175629075/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Xbox One",
+  "ean": "0196388518234",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c33ba0a5",
+  "slug": "mando-xbox-microsoft-xbox-bluetooth-shock-blue-para-series-x-c33ba0a5",
+  "precio_ref": 69.99,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    69.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-07T01:18:39.864288+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    62.99
+   ]
+  ],
+  "ahorro": 7.0,
+  "puntos": 20.8
+ },
+ {
+  "tienda": "MediaMarkt",
   "id_tienda": "1559998",
   "titulo": "Auriculares gaming - Trust GXT 415 Zirox, Con Cable, Circumaurales, Booster Black",
   "precio": 19.99,
