@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-07T14:03:31.960548+00:00",
+ "cuando": "2026-12-07T14:18:32.305439+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 76
+   "anuncios": 78
   },
   "PS5 Digital": {
    "mediana": 800,
-   "anuncios": 26
+   "anuncios": 28
   },
   "PS5 Pro": {
-   "mediana": 1200,
-   "anuncios": 6
+   "mediana": 1100,
+   "anuncios": 4
   }
  },
  "anuncios": {
@@ -2029,7 +2029,38 @@
    "nota": null,
    "subido": 1796651583538,
    "segunda_mano": true,
-   "detectado": "2026-12-07T14:03:31.960548+00:00"
+   "detectado": "2026-12-07T14:03:31.960548+00:00",
+   "fuera": "2026-12-07T14:18:32.305439+00:00"
+  },
+  "qzmm27vymyzv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "qzmm27vymyzv",
+   "titulo": "PlayStation 5 Digital Edition",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/playstation-5-digital-edition-1332221332",
+   "ciudad": "Málaga",
+   "valoraciones": 8,
+   "ventas": 0,
+   "nota": null,
+   "subido": 1796652630213,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T14:18:32.305439+00:00"
+  },
+  "8z88y52xw1z3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8z88y52xw1z3",
+   "titulo": "PS5 (PlayStation 5) con lector de discos",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-con-lector-de-discos-1332216770",
+   "ciudad": "Santiago de Compostela",
+   "valoraciones": 9,
+   "ventas": 8,
+   "nota": null,
+   "subido": 1796651890660,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T14:18:32.305439+00:00"
   }
  }
 }
