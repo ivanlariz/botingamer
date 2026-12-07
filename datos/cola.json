@@ -1,49 +1,6 @@
 [
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1596540",
-  "titulo": "PS5 Hell is us",
-  "precio": 19.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1596540)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-hell-is-us-1596540.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_151328840/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3665962030150",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1a559d7e",
-  "slug": "ps5-hell-is-us-1a559d7e",
-  "precio_ref": 49.95,
-  "ref": "tienda",
-  "descuento": 60,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    49.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-07T13:18:54.794594+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-04",
-    59.99
-   ],
-   [
-    "2026-12-07",
-    19.9
-   ]
-  ],
-  "ahorro": 30.05,
-  "puntos": 206.1
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1597841",
   "titulo": "PS5 Dragon Quest I & II HD-2D Remake",
   "precio": 29.9,
@@ -13001,6 +12958,46 @@
    ]
   ],
   "ahorro": 9.69,
+  "puntos": 95.4
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1583308",
+  "titulo": "PS5 Like A Dragon Pirate Yakuza in Hawai",
+  "precio": 20.8,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1583308)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-like-a-dragon-pirate-yakuza-in-hawai-1583308.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_145614876/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5055277054978",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "14b43657",
+  "slug": "ps5-like-a-dragon-pirate-yakuza-in-hawai-14b43657",
+  "precio_ref": 32.99,
+  "ref": "historial",
+  "descuento": 37,
+  "minimo_historico": true,
+  "visto": "2026-12-07T13:33:18.783467+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    32.99
+   ],
+   [
+    "2026-12-07",
+    59.99
+   ],
+   [
+    "2026-12-07",
+    20.8
+   ]
+  ],
+  "ahorro": 12.19,
   "puntos": 95.4
  },
  {
