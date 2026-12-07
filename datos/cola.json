@@ -1,53 +1,6 @@
 [
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1646854",
-  "titulo": "Volante - Thrustmaster T128 SimTask Farming Pack, + pedales palanca de cambios, Para PC, PS5 y PS4, Ángulo giro 270° a 900°, Negro",
-  "precio": 163.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1646854)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_volante-thrustmaster-t128-simtask-farming-pack-volante-pedales-palanca-de-cambios-para-pc-ps5-y-ps4-angulo-de-giro-de-270-a-900-negro-1646854.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175632761/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3362934113360",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "78ed553b",
-  "slug": "volante-thrustmaster-t128-simtask-farming-pack-pedales-palan-78ed553b",
-  "precio_ref": 370.38,
-  "ref": "tienda",
-  "descuento": 56,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "Beep",
-    370.38
-   ],
-   [
-    "PCbox",
-    370.38
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-07T17:03:32.073659+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-04",
-    349.0
-   ],
-   [
-    "2026-12-07",
-    163.0
-   ]
-  ],
-  "ahorro": 207.38,
-  "puntos": 299.0
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1604320",
   "titulo": "Xbox Series X Battlefield 6",
   "precio": 15.9,
@@ -352,52 +305,6 @@
   ],
   "ahorro": 48.0,
   "puntos": 159.6
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "68888",
-  "titulo": "Marvel: Lobezno",
-  "precio": 39.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-68888)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmarvel-lobezno%2F68888)",
-  "precio_antes": 72.95,
-  "imagen": "https://static.xtralife.com/conversions/KXCM-N1P2705630-fullhd_w1920_h1080_q75-ps5marvellobezno-1780918040.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "0711719073338",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f449ab86",
-  "slug": "marvel-lobezno-f449ab86",
-  "precio_ref": 72.95,
-  "ref": "pvp",
-  "descuento": 45,
-  "otras": [
-   [
-    "MediaMarkt",
-    72.99
-   ],
-   [
-    "Beep",
-    79.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-07T05:19:00.324075+00:00",
-  "desde": "2026-12-06",
-  "historial": [
-   [
-    "2026-12-04",
-    72.95
-   ],
-   [
-    "2026-12-06",
-    39.95
-   ]
-  ],
-  "ahorro": 33.0,
-  "puntos": 158.7
  },
  {
   "tienda": "Xtralife",
@@ -54823,45 +54730,6 @@
   ],
   "ahorro": 3.0,
   "puntos": 23.6
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "106482",
-  "titulo": "Starbites - Deluxe Edition",
-  "precio": 44.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-106482)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fstarbites-deluxe-edition%2F106482)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/4MC6-56W9661488-fullhd_w1920_h1080_q75-starbites-nsw-1756482059.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "0810100865924",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ebba4643",
-  "slug": "starbites-deluxe-edition-ebba4643",
-  "precio_ref": 50.99,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    50.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-07T05:19:00.410072+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    44.95
-   ]
-  ],
-  "ahorro": 6.04,
-  "puntos": 23.4
  },
  {
   "tienda": "Xtralife",
