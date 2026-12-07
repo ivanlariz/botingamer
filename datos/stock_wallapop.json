@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-07T15:33:17.334865+00:00",
+ "cuando": "2026-12-07T15:48:17.502045+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 710,
-   "anuncios": 80
+   "mediana": 745,
+   "anuncios": 86
   },
   "PS5 Digital": {
-   "mediana": 732,
-   "anuncios": 24
+   "mediana": 675,
+   "anuncios": 21
   },
   "PS5 Pro": {
    "mediana": 1075,
@@ -2063,7 +2063,8 @@
    "nota": null,
    "subido": 1796651890660,
    "segunda_mano": true,
-   "detectado": "2026-12-07T14:18:32.305439+00:00"
+   "detectado": "2026-12-07T14:18:32.305439+00:00",
+   "fuera": "2026-12-07T15:48:17.502045+00:00"
   },
   "qzmm27v0olzv": {
    "tienda": "Wallapop",
@@ -2214,6 +2215,21 @@
    "subido": 1796656374971,
    "segunda_mano": true,
    "detectado": "2026-12-07T15:33:17.334865+00:00"
+  },
+  "0j28mnk17djy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j28mnk17djy",
+   "titulo": "Consola PlayStation 5 (PS5) con 2 Mandos",
+   "precio": 450.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-2-mandos-1332251559",
+   "ciudad": "San Luis de Sabinillas",
+   "valoraciones": 5,
+   "ventas": 6,
+   "nota": null,
+   "subido": 1796658079479,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T15:48:17.502045+00:00"
   }
  }
 }
