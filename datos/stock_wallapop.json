@@ -1,16 +1,16 @@
 {
- "cuando": "2026-12-07T10:33:12.977669+00:00",
+ "cuando": "2026-12-07T10:48:17.011583+00:00",
  "mercado": {
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 27
+   "anuncios": 29
   },
   "PS5 con lector": {
-   "mediana": 799,
+   "mediana": 750,
    "anuncios": 72
   },
   "PS5 Pro": {
-   "mediana": 1050,
+   "mediana": 1025,
    "anuncios": 6
   }
  },
@@ -1811,7 +1811,38 @@
    "nota": null,
    "subido": 1796637040167,
    "segunda_mano": true,
-   "detectado": "2026-12-07T10:03:11.762416+00:00"
+   "detectado": "2026-12-07T10:03:11.762416+00:00",
+   "fuera": "2026-12-07T10:48:17.011583+00:00"
+  },
+  "vjrel4rkglzk": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "vjrel4rkglzk",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1332136967",
+   "ciudad": "Agost",
+   "valoraciones": 23,
+   "ventas": 23,
+   "nota": null,
+   "subido": 1796639309101,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T10:48:17.011583+00:00"
+  },
+  "9jdwgwg2o46k": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "9jdwgwg2o46k",
+   "titulo": "PlayStation 5 (PS5) Digital Edition",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-digital-edition-1332069660",
+   "ciudad": "Errenteria",
+   "valoraciones": 97,
+   "ventas": 71,
+   "nota": null,
+   "subido": 1796612978241,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T10:48:17.011583+00:00"
   }
  }
 }
