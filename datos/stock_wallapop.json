@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-07T15:03:21.822513+00:00",
+ "cuando": "2026-12-07T15:14:43.121476+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 79
+  "PS5 Pro": {
+   "mediana": 1075,
+   "anuncios": 5
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 25
+   "anuncios": 22
   },
-  "PS5 Pro": {
-   "mediana": 1125,
-   "anuncios": 4
+  "PS5 con lector": {
+   "mediana": 700,
+   "anuncios": 81
   }
  },
  "anuncios": {
@@ -2047,7 +2047,8 @@
    "nota": null,
    "subido": 1796652630213,
    "segunda_mano": true,
-   "detectado": "2026-12-07T14:18:32.305439+00:00"
+   "detectado": "2026-12-07T14:18:32.305439+00:00",
+   "fuera": "2026-12-07T15:14:43.121476+00:00"
   },
   "8z88y52xw1z3": {
    "tienda": "Wallapop",
@@ -2123,6 +2124,51 @@
    "subido": 1796654979769,
    "segunda_mano": true,
    "detectado": "2026-12-07T15:03:21.822513+00:00"
+  },
+  "wzvgx23vvdzl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "wzvgx23vvdzl",
+   "titulo": "Sony PlayStation 5 Pro (PS5 Pro) 2TB",
+   "precio": 980.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-pro-ps5-pro-2tb-1332239917",
+   "ciudad": "Utrera",
+   "valoraciones": 21,
+   "ventas": 7,
+   "nota": null,
+   "subido": 1796656055370,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T15:14:43.121476+00:00"
+  },
+  "pj948nev3o6e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pj948nev3o6e",
+   "titulo": "Consola Sony PlayStation 5 (PS5) 1TB",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1tb-1332238437",
+   "ciudad": "Arteixo",
+   "valoraciones": 41,
+   "ventas": 13,
+   "nota": null,
+   "subido": 1796655803280,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T15:14:43.121476+00:00"
+  },
+  "qzmm27nopyzv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qzmm27nopyzv",
+   "titulo": "Consola PlayStation 5 (PS5) con mando y 2 juegos",
+   "precio": 695.95,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-mando-y-2-juegos-1332237532",
+   "ciudad": "Garrucha",
+   "valoraciones": 6,
+   "ventas": 7,
+   "nota": null,
+   "subido": 1796655644828,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T15:14:43.121476+00:00"
   }
  }
 }
