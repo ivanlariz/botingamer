@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-07T13:48:16.023065+00:00",
+ "cuando": "2026-12-07T14:03:31.960548+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 774,
-   "anuncios": 72
+   "mediana": 750,
+   "anuncios": 76
   },
   "PS5 Digital": {
-   "mediana": 795,
-   "anuncios": 28
+   "mediana": 800,
+   "anuncios": 26
   },
   "PS5 Pro": {
    "mediana": 1200,
@@ -1877,7 +1877,8 @@
    "nota": null,
    "subido": 1796642204875,
    "segunda_mano": true,
-   "detectado": "2026-12-07T11:33:13.697907+00:00"
+   "detectado": "2026-12-07T11:33:13.697907+00:00",
+   "fuera": "2026-12-07T14:03:31.960548+00:00"
   },
   "0j28mn480djy": {
    "tienda": "Wallapop",
@@ -2014,6 +2015,21 @@
    "subido": 1796647580694,
    "segunda_mano": true,
    "detectado": "2026-12-07T13:03:13.113064+00:00"
+  },
+  "0j28mnq2wdjy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j28mnq2wdjy",
+   "titulo": "Consola PlayStation 5 (PS5) Fat con mando",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-fat-con-mando-1332214311",
+   "ciudad": "La Pobla de Vallbona",
+   "valoraciones": 115,
+   "ventas": 100,
+   "nota": null,
+   "subido": 1796651583538,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T14:03:31.960548+00:00"
   }
  }
 }
