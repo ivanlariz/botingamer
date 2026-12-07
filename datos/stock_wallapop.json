@@ -1,8 +1,8 @@
 {
- "cuando": "2026-12-07T11:18:14.251167+00:00",
+ "cuando": "2026-12-07T11:33:13.697907+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 755,
+   "mediana": 780,
    "anuncios": 74
   },
   "PS5 Digital": {
@@ -10,7 +10,7 @@
    "anuncios": 28
   },
   "PS5 Pro": {
-   "mediana": 1050,
+   "mediana": 980,
    "anuncios": 5
   }
  },
@@ -1749,7 +1749,8 @@
    "nota": null,
    "subido": 1796635551583,
    "segunda_mano": true,
-   "detectado": "2026-12-07T09:33:18.614099+00:00"
+   "detectado": "2026-12-07T09:33:18.614099+00:00",
+   "fuera": "2026-12-07T11:33:13.697907+00:00"
   },
   "pj948ngdp26e": {
    "tienda": "Wallapop",
@@ -1843,6 +1844,51 @@
    "subido": 1796612978241,
    "segunda_mano": true,
    "detectado": "2026-12-07T10:48:17.011583+00:00"
+  },
+  "8j383p4k08z9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "8j383p4k08z9",
+   "titulo": "PlayStation 5 Digital Edition",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/playstation-5-digital-edition-1332157758",
+   "ciudad": "Madrid",
+   "valoraciones": 19,
+   "ventas": 7,
+   "nota": null,
+   "subido": 1796642650731,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T11:33:13.697907+00:00"
+  },
+  "3zlmo08klqjx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zlmo08klqjx",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1332154869",
+   "ciudad": "Madrid",
+   "valoraciones": 16,
+   "ventas": 29,
+   "nota": null,
+   "subido": 1796642204875,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T11:33:13.697907+00:00"
+  },
+  "0j28mn480djy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j28mn480djy",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 590.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1332153759",
+   "ciudad": "Dos Hermanas",
+   "valoraciones": 38,
+   "ventas": 58,
+   "nota": null,
+   "subido": 1796642028734,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T11:33:13.697907+00:00"
   }
  }
 }
