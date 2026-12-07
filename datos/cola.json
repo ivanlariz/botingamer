@@ -643,11 +643,12 @@
   "clave": "f449ab86",
   "slug": "marvel-lobezno-f449ab86",
   "precio_ref": 72.95,
+  "ref": "pvp",
   "descuento": 45,
   "otras": [
    [
     "MediaMarkt",
-    70.5
+    72.99
    ],
    [
     "Beep",
@@ -655,7 +656,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-06T17:10:30.800834+00:00",
+  "visto": "2026-12-07T05:19:00.324075+00:00",
   "desde": "2026-12-06",
   "historial": [
    [
@@ -49661,44 +49662,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "106482",
-  "titulo": "Starbites - Deluxe Edition",
-  "precio": 44.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-106482)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fstarbites-deluxe-edition%2F106482)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/4MC6-56W9661488-fullhd_w1920_h1080_q75-starbites-nsw-1756482059.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "0810100865924",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ebba4643",
-  "slug": "starbites-deluxe-edition-ebba4643",
-  "precio_ref": 50.99,
-  "descuento": 12,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    50.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-06T17:10:30.866512+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    44.95
-   ]
-  ],
-  "ahorro": 6.04,
-  "puntos": 23.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "68182",
   "titulo": "Minecraft Dungeons Edición Ultimate",
   "precio": 34.95,
@@ -50207,6 +50170,45 @@
    ]
   ],
   "ahorro": 2.31,
+  "puntos": 23.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "106482",
+  "titulo": "Starbites - Deluxe Edition",
+  "precio": 44.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-106482)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fstarbites-deluxe-edition%2F106482)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/4MC6-56W9661488-fullhd_w1920_h1080_q75-starbites-nsw-1756482059.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "0810100865924",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ebba4643",
+  "slug": "starbites-deluxe-edition-ebba4643",
+  "precio_ref": 50.99,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    50.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-07T05:19:00.410072+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    44.95
+   ]
+  ],
+  "ahorro": 6.04,
   "puntos": 23.4
  },
  {
