@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-07T19:48:17.646509+00:00",
+ "cuando": "2026-12-07T20:03:17.182555+00:00",
  "mercado": {
   "PS5 Digital": {
    "mediana": 720,
-   "anuncios": 27
+   "anuncios": 33
   },
   "PS5 con lector": {
-   "mediana": 740,
-   "anuncios": 80
+   "mediana": 725,
+   "anuncios": 74
   },
   "PS5 Pro": {
    "mediana": 1000,
@@ -2195,7 +2195,8 @@
    "nota": null,
    "subido": 1796657231992,
    "segunda_mano": true,
-   "detectado": "2026-12-07T15:33:17.334865+00:00"
+   "detectado": "2026-12-07T15:33:17.334865+00:00",
+   "fuera": "2026-12-07T20:03:17.182555+00:00"
   },
   "qzmm27ndnlzv": {
    "tienda": "Wallapop",
@@ -2657,6 +2658,21 @@
    "subido": 1796672094729,
    "segunda_mano": true,
    "detectado": "2026-12-07T19:48:17.646509+00:00"
+  },
+  "vjrel4g894zk": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "vjrel4g894zk",
+   "titulo": "Console Sony PlayStation 5 Slim Digitale 1TB",
+   "precio": 649.99,
+   "url": "https://es.wallapop.com/item/console-sony-playstation-5-slim-digitale-1tb-1332338191",
+   "ciudad": "Napoli",
+   "valoraciones": 427,
+   "ventas": 608,
+   "nota": null,
+   "subido": 1796672643168,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T20:03:17.182555+00:00"
   }
  }
 }
