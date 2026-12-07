@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-07T12:03:10.699479+00:00",
+ "cuando": "2026-12-07T12:08:20.720661+00:00",
  "mercado": {
+  "PS5 con lector": {
+   "mediana": 750,
+   "anuncios": 72
+  },
   "PS5 Pro": {
-   "mediana": 1174,
-   "anuncios": 6
+   "mediana": 1299,
+   "anuncios": 7
   },
   "PS5 Digital": {
    "mediana": 750,
    "anuncios": 27
-  },
-  "PS5 con lector": {
-   "mediana": 755,
-   "anuncios": 74
   }
  },
  "anuncios": {
@@ -1253,7 +1253,8 @@
    "nota": null,
    "subido": 1796577337313,
    "segunda_mano": true,
-   "detectado": "2026-12-06T17:33:16.678453+00:00"
+   "detectado": "2026-12-06T17:33:16.678453+00:00",
+   "fuera": "2026-12-07T12:08:20.720661+00:00"
   },
   "xzogeg1v5lj9": {
    "tienda": "Wallapop",
@@ -1704,7 +1705,8 @@
    "nota": null,
    "subido": 1796627122288,
    "segunda_mano": true,
-   "detectado": "2026-12-07T07:18:17.677547+00:00"
+   "detectado": "2026-12-07T07:18:17.677547+00:00",
+   "fuera": "2026-12-07T12:08:20.720661+00:00"
   },
   "wzyrdye09e65": {
    "tienda": "Wallapop",
@@ -1905,6 +1907,21 @@
    "subido": 1796643199471,
    "segunda_mano": true,
    "detectado": "2026-12-07T11:48:17.934529+00:00"
+  },
+  "w67vqxvnmy6x": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67vqxvnmy6x",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 400.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1332171604",
+   "ciudad": "Barcelona",
+   "valoraciones": 53,
+   "ventas": 108,
+   "nota": null,
+   "subido": 1796644726220,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T12:08:20.720661+00:00"
   }
  }
 }
