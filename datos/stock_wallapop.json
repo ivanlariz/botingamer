@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-07T18:18:30.220648+00:00",
+ "cuando": "2026-12-07T18:33:20.447186+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 720,
-   "anuncios": 73
+   "anuncios": 72
   },
   "PS5 Digital": {
    "mediana": 750,
    "anuncios": 31
   },
   "PS5 Pro": {
-   "mediana": 1000,
-   "anuncios": 7
+   "mediana": 1100,
+   "anuncios": 6
   }
  },
  "anuncios": {
@@ -2471,7 +2471,53 @@
    "nota": null,
    "subido": 1796666987007,
    "segunda_mano": true,
-   "detectado": "2026-12-07T18:18:30.220648+00:00"
+   "detectado": "2026-12-07T18:18:30.220648+00:00",
+   "fuera": "2026-12-07T18:33:20.447186+00:00"
+  },
+  "0j28mn2l8rjy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j28mn2l8rjy",
+   "titulo": "Consola PlayStation 5 ediccion 30 años",
+   "precio": 500.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ediccion-30-anos-1332310035",
+   "ciudad": "Palma de Mallorca",
+   "valoraciones": 5,
+   "ventas": 0,
+   "nota": null,
+   "subido": 1796667982174,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T18:33:20.447186+00:00"
+  },
+  "v6gp8o5n176e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "v6gp8o5n176e",
+   "titulo": "Consola PlayStation 5 (PS5) con caja original",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-caja-original-1332308816",
+   "ciudad": "Guadix",
+   "valoraciones": 5,
+   "ventas": 14,
+   "nota": null,
+   "subido": 1796667774009,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T18:33:20.447186+00:00"
+  },
+  "p618x53e3dz5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "p618x53e3dz5",
+   "titulo": "Sony PlayStation 5 Digital Edition",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-digital-edition-1332307979",
+   "ciudad": "Tomelloso",
+   "valoraciones": 6,
+   "ventas": 10,
+   "nota": null,
+   "subido": 1796667633166,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T18:33:20.447186+00:00"
   }
  }
 }
