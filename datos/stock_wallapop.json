@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-07T19:36:50.441613+00:00",
+ "cuando": "2026-12-07T19:48:17.646509+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 80
-  },
   "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 26
+   "mediana": 720,
+   "anuncios": 27
+  },
+  "PS5 con lector": {
+   "mediana": 740,
+   "anuncios": 80
   },
   "PS5 Pro": {
    "mediana": 1000,
@@ -2642,6 +2642,21 @@
    "subido": 1796669942070,
    "segunda_mano": true,
    "detectado": "2026-12-07T19:36:50.441613+00:00"
+  },
+  "w67vqx2kg86x": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67vqx2kg86x",
+   "titulo": "Consola Sony PlayStation 5",
+   "precio": 670.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-1332334728",
+   "ciudad": "Villanueva de La Peña",
+   "valoraciones": 21,
+   "ventas": 27,
+   "nota": null,
+   "subido": 1796672094729,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T19:48:17.646509+00:00"
   }
  }
 }
