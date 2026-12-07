@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-07T14:18:32.305439+00:00",
+ "cuando": "2026-12-07T14:33:26.099546+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 78
-  },
-  "PS5 Digital": {
-   "mediana": 800,
-   "anuncios": 28
+   "mediana": 730,
+   "anuncios": 77
   },
   "PS5 Pro": {
    "mediana": 1100,
-   "anuncios": 4
+   "anuncios": 6
+  },
+  "PS5 Digital": {
+   "mediana": 750,
+   "anuncios": 26
   }
  },
  "anuncios": {
@@ -2061,6 +2061,36 @@
    "subido": 1796651890660,
    "segunda_mano": true,
    "detectado": "2026-12-07T14:18:32.305439+00:00"
+  },
+  "qzmm27v0olzv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qzmm27v0olzv",
+   "titulo": "PlayStation 5 (PS5) fat con lector y mando",
+   "precio": 690.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-fat-con-lector-y-mando-1332226580",
+   "ciudad": "Ciudad Real",
+   "valoraciones": 65,
+   "ventas": 48,
+   "nota": null,
+   "subido": 1796653618584,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T14:33:26.099546+00:00"
+  },
+  "4z48d0rn3rjy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "4z48d0rn3rjy",
+   "titulo": "PlayStation_5-disco",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/playstation_5-disco-1332223786",
+   "ciudad": "Barcelos",
+   "valoraciones": 243,
+   "ventas": 320,
+   "nota": null,
+   "subido": 1796653090114,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T14:33:26.099546+00:00"
   }
  }
 }
