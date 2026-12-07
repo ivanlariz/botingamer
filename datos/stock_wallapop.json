@@ -1,9 +1,9 @@
 {
- "cuando": "2026-12-07T12:08:20.720661+00:00",
+ "cuando": "2026-12-07T12:18:11.322441+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 72
+   "mediana": 740,
+   "anuncios": 77
   },
   "PS5 Pro": {
    "mediana": 1299,
@@ -11,7 +11,7 @@
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 27
+   "anuncios": 24
   }
  },
  "anuncios": {
@@ -1922,6 +1922,51 @@
    "subido": 1796644726220,
    "segunda_mano": true,
    "detectado": "2026-12-07T12:08:20.720661+00:00"
+  },
+  "3zlmo0mlmqjx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zlmo0mlmqjx",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1332175269",
+   "ciudad": "Granada",
+   "valoraciones": 10,
+   "ventas": 23,
+   "nota": null,
+   "subido": 1796645273894,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T12:18:11.322441+00:00"
+  },
+  "nzxe3re72162": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nzxe3re72162",
+   "titulo": "PlayStation 5 (PS5) con lector y mando",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-con-lector-y-mando-1332174430",
+   "ciudad": "Granada",
+   "valoraciones": 60,
+   "ventas": 103,
+   "nota": null,
+   "subido": 1796645152820,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T12:18:11.322441+00:00"
+  },
+  "wzvgx2gevrzl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzvgx2gevrzl",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1332173089",
+   "ciudad": "Zaragoza",
+   "valoraciones": 27,
+   "ventas": 23,
+   "nota": null,
+   "subido": 1796644955753,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T12:18:11.322441+00:00"
   }
  }
 }

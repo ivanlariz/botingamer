@@ -1,38 +1,6 @@
 [
  {
   "tienda": "Xtralife",
-  "id_tienda": "82537",
-  "titulo": "Contra: Operation Galuga (Código de descarga)",
-  "precio": 12.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-82537)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcontra-operation-galuga-codigo-de-descarga%2F82537)",
-  "precio_antes": 29.95,
-  "imagen": "https://static.xtralife.com/conversions/XJC8-9952468603-fullhd_w1920_h1080_q75-contraoperationsswitch-1700837329.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "4012927086551",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ffc239dc",
-  "slug": "contra-operation-galuga-codigo-de-descarga-ffc239dc",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 57,
-  "minimo_historico": false,
-  "visto": "2026-12-07T08:48:18.082900+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    12.99
-   ]
-  ],
-  "ahorro": 16.96,
-  "puntos": 164.6
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "104325",
   "titulo": "Civilization VII CIAB",
   "precio": 22.95,
@@ -22209,6 +22177,50 @@
   "puntos": 72.5
  },
  {
+  "tienda": "ToysRus",
+  "id_tienda": "K1104511",
+  "titulo": "LEGO Super Mario - Mario Kart: Luigi y Mach 8 - 72050",
+  "precio": 143.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1104511)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Super-Mario-Mario-Kart%3A-Luigi-y-Mach-8-72050%2Fp%2FK1104511%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "precio_antes": null,
+  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE1NTAyfGltYWdlL2pwZWd8YURCaUwyaGlOUzh5T1RVME1qSTVNVFl3TXpRNE5nfDViYWJkNzkwMTY5NmMzNTJlMjUyZjFiNjNkODIyNjA2MDBmYWMzM2E1ZjYzNjljODE3MzcwYzg2NjdmNjdmY2Y",
+  "categoria": "ToysRUs > Fantasía y Aventuras > Construcciones & Escenarios > Lego (core) > Lego Otras Lineas",
+  "plataforma": "",
+  "ean": "5702018067529",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9d694b56",
+  "slug": "lego-super-mario-mario-kart-luigi-y-mach-8-72050-9d694b56",
+  "precio_ref": 179.99,
+  "ref": "historial",
+  "descuento": 20,
+  "minimo_historico": true,
+  "visto": "2026-12-07T12:18:46.527426+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    179.99
+   ],
+   [
+    "2026-12-05",
+    153.99
+   ],
+   [
+    "2026-12-06",
+    179.99
+   ],
+   [
+    "2026-12-07",
+    143.99
+   ]
+  ],
+  "ahorro": 36.0,
+  "puntos": 72.2
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "78669",
   "titulo": "Joystick Drone 2 PS5/PS4/PC Qanba con Licencia Oficial Playstation",
@@ -40464,6 +40476,53 @@
   ],
   "ahorro": 6.42,
   "puntos": 38.1
+ },
+ {
+  "tienda": "ToysRus",
+  "id_tienda": "K1099199",
+  "titulo": "LEGO Super Mario - Game Boy - 72046",
+  "precio": 50.39,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1099199)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Super-Mario-Game-Boy-72046%2Fp%2FK1099199%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "precio_antes": null,
+  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDEyNzk5fGltYWdlL2pwZWd8YURka0wyZzBNQzh5TnpVeE56STNPREkxTnpFNE1nfDMwNmZlNDc0MmRkZDZkOTg2N2FjN2NkYWZhYzc3MWIyYWI0NDU2ZDQyZTc5Njc4OWIwYTFlN2JjODIxZjZkZDE",
+  "categoria": "ToysRUs > Fantasía y Aventuras > Construcciones & Escenarios > Lego (core) > Lego Otras Lineas",
+  "plataforma": "",
+  "ean": "5702017816616",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "359bc4ed",
+  "slug": "lego-super-mario-game-boy-72046-359bc4ed",
+  "precio_ref": 59.95,
+  "ref": "tienda",
+  "descuento": 16,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    59.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-07T12:18:46.527126+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    50.93
+   ],
+   [
+    "2026-12-05",
+    62.99
+   ],
+   [
+    "2026-12-07",
+    50.39
+   ]
+  ],
+  "ahorro": 9.56,
+  "puntos": 37.7
  },
  {
   "tienda": "Xtralife",
