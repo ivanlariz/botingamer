@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-07T12:33:20.560176+00:00",
+ "cuando": "2026-12-07T12:48:18.687859+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 784,
-   "anuncios": 76
+  "PS5 Pro": {
+   "mediana": 1200,
+   "anuncios": 6
   },
   "PS5 Digital": {
-   "mediana": 798,
-   "anuncios": 26
+   "mediana": 750,
+   "anuncios": 27
   },
-  "PS5 Pro": {
-   "mediana": 1299,
-   "anuncios": 5
+  "PS5 con lector": {
+   "mediana": 770,
+   "anuncios": 75
   }
  },
  "anuncios": {
@@ -1861,7 +1861,8 @@
    "nota": null,
    "subido": 1796642650731,
    "segunda_mano": true,
-   "detectado": "2026-12-07T11:33:13.697907+00:00"
+   "detectado": "2026-12-07T11:33:13.697907+00:00",
+   "fuera": "2026-12-07T12:48:18.687859+00:00"
   },
   "3zlmo08klqjx": {
    "tienda": "Wallapop",
@@ -1921,7 +1922,8 @@
    "nota": null,
    "subido": 1796644726220,
    "segunda_mano": true,
-   "detectado": "2026-12-07T12:08:20.720661+00:00"
+   "detectado": "2026-12-07T12:08:20.720661+00:00",
+   "fuera": "2026-12-07T12:48:18.687859+00:00"
   },
   "3zlmo0mlmqjx": {
    "tienda": "Wallapop",
@@ -1967,6 +1969,21 @@
    "subido": 1796644955753,
    "segunda_mano": true,
    "detectado": "2026-12-07T12:18:11.322441+00:00"
+  },
+  "36e5q88von6d": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "36e5q88von6d",
+   "titulo": "Sony PlayStation 5 Digital Edition",
+   "precio": 500.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-digital-edition-1332183987",
+   "ciudad": "Tomares",
+   "valoraciones": 42,
+   "ventas": 69,
+   "nota": null,
+   "subido": 1796646613311,
+   "segunda_mano": true,
+   "detectado": "2026-12-07T12:48:18.687859+00:00"
   }
  }
 }
