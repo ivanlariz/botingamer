@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T15:33:20.600596+00:00",
+ "cuando": "2026-12-08T15:48:24.364497+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 74
-  },
-  "PS5 Pro": {
-   "mediana": 1100,
-   "anuncios": 9
+   "anuncios": 79
   },
   "PS5 Digital": {
-   "mediana": 725,
-   "anuncios": 18
+   "mediana": 700,
+   "anuncios": 16
+  },
+  "PS5 Pro": {
+   "mediana": 1075,
+   "anuncios": 8
   }
  },
  "anuncios": {
@@ -3146,7 +3146,8 @@
    "nota": null,
    "subido": 1796725496772,
    "segunda_mano": true,
-   "detectado": "2026-12-08T10:33:14.333833+00:00"
+   "detectado": "2026-12-08T10:33:14.333833+00:00",
+   "fuera": "2026-12-08T15:48:24.364497+00:00"
   },
   "pj948x51x06e": {
    "tienda": "Wallapop",
@@ -3379,7 +3380,8 @@
    "nota": null,
    "subido": 1796734696712,
    "segunda_mano": true,
-   "detectado": "2026-12-08T13:18:16.877567+00:00"
+   "detectado": "2026-12-08T13:18:16.877567+00:00",
+   "fuera": "2026-12-08T15:48:24.364497+00:00"
   },
   "8j3835241lz9": {
    "tienda": "Wallapop",
@@ -3394,7 +3396,8 @@
    "nota": null,
    "subido": 1796734687190,
    "segunda_mano": true,
-   "detectado": "2026-12-08T13:18:16.877567+00:00"
+   "detectado": "2026-12-08T13:18:16.877567+00:00",
+   "fuera": "2026-12-08T15:48:24.364497+00:00"
   },
   "nz087wdv9e6o": {
    "tienda": "Wallapop",
@@ -3593,6 +3596,21 @@
    "subido": 1796742974536,
    "segunda_mano": true,
    "detectado": "2026-12-08T15:33:20.600596+00:00"
+  },
+  "wzyrdx010v65": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzyrdx010v65",
+   "titulo": "Consola PlayStation 5 (PS5) con accesorios",
+   "precio": 580.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-accesorios-1332616092",
+   "ciudad": "Elx/Elche",
+   "valoraciones": 11,
+   "ventas": 23,
+   "nota": null,
+   "subido": 1796743997792,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T15:48:24.364497+00:00"
   }
  }
 }
