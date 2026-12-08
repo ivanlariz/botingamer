@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T22:06:33.117485+00:00",
+ "cuando": "2026-12-08T22:18:16.350433+00:00",
  "mercado": {
+  "PS5 Pro": {
+   "mediana": 1200,
+   "anuncios": 7
+  },
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 67
+   "anuncios": 68
   },
   "PS5 Digital": {
    "mediana": 700,
    "anuncios": 26
-  },
-  "PS5 Pro": {
-   "mediana": 1200,
-   "anuncios": 7
   }
  },
  "anuncios": {
@@ -4050,6 +4050,21 @@
    "subido": 1796765910928,
    "segunda_mano": true,
    "detectado": "2026-12-08T21:48:24.883479+00:00"
+  },
+  "3zlmong4x2jx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zlmong4x2jx",
+   "titulo": "PS5 con lector + MANDO + astrobot +Fc26",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-mando-1332772721",
+   "ciudad": "Badajoz",
+   "valoraciones": 22,
+   "ventas": 27,
+   "nota": null,
+   "subido": 1796767530695,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T22:18:16.350433+00:00"
   }
  }
 }
