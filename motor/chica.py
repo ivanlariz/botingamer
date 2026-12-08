@@ -24,9 +24,13 @@ FOTO = config.RAIZ / "recursos" / "chica-setup.jpg"
 W, H = 1080, 1920
 ARRIBA = 1000            # alto de la mitad de los datos; el resto (920) es la chica
 PROMPT = ("A young woman gamer sits in a white gaming chair in her gaming setup with soft purple LED lights, navy t-shirt, "
-          "headphones around her neck. She talks straight to the camera like a TikTok creator: natural, warm and energetic, "
-          "relaxed natural hand gestures, small head movements, real blinking, steady camera, realistic skin. "
+          "headphones around her neck. She talks straight to the camera like a news presenter giving a quick update: "
+          "calm, confident and serious, neutral friendly expression, she never laughs, giggles or chuckles and does not "
+          "grin, no laughter sounds at all. Relaxed natural hand gestures, small head movements, real blinking, "
+          "steady camera, realistic skin. "
           "She speaks Spanish from Spain (Castilian accent), clearly and at a natural pace, and says exactly: \"{}\"")
+# el usuario no quiere la «risa tonta» que Omni le pone a veces (8-dic-2026)
+NEGATIVO = "subtitles, on-screen text, captions, logos, watermark, laughing, giggling, chuckling, laughter, big grin"
 
 
 def activo() -> bool:
@@ -60,7 +64,7 @@ def clips(frases: list[str], carpeta: Path) -> list[Path]:
     for frase in frases:
         cuerpo = {"model": "gemini-omni-1.2-flash-ext", "prompt": PROMPT.format(frase), "duration": 10,
                   "resolution": "720p", "aspect_ratio": "9:16", "first_frame_image": foto,
-                  "negative_prompt": "subtitles, on-screen text, captions, logos, watermark"}
+                  "negative_prompt": NEGATIVO}
         tareas.append(_pide("POST", "/videos/generations", json=cuerpo)["data"][0]["task_id"])
     salidas = [None] * len(tareas)
     for _ in range(150):  # hasta 25 min (a veces Omni va lento)

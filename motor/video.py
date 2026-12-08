@@ -752,7 +752,7 @@ def guion_radar_dia() -> tuple[list, str]:
          "Te cuento dónde, a qué precio y cuánto ha durado."),
         medio,
         # Omni rechaza en su filtro «únete… enlace en el perfil» (8-dic): esta forma sí pasa
-        "Para la próxima, yo te aviso al momento en nuestro canal, y también de PS5 de segunda mano baratas en Wallapop. ¡Nos vemos ahí!",
+        "Para la próxima, yo te aviso al momento en nuestro canal, y también de PS5 de segunda mano baratas en Wallapop. Nos vemos en el canal.",
     ]
 
     lineas = "\n".join(f"📍 {a['tienda']}" + (f" (Marketplace: {a['marketplace']})" if a.get("marketplace") else "")
