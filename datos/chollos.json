@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1668275",
+  "titulo": "PS5 Star Wars Zero Company™",
+  "precio": 34.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668275)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-star-wars-zero-companytm-1668275.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178048548/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5030942125474",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9f28e1d1",
+  "slug": "ps5-star-wars-zero-companytm-9f28e1d1",
+  "precio_ref": 54.95,
+  "ref": "tienda",
+  "descuento": 36,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    54.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-08T13:33:54.278697+00:00",
+  "desde": "2026-12-07",
+  "ahorro": 20.05,
+  "puntos": 109.7,
+  "publicado": "2026-12-08T18:19:30.652067+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "77342",
   "titulo": "Diablo IV",
