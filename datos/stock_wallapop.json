@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T16:03:17.413080+00:00",
+ "cuando": "2026-12-08T16:14:52.510266+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 75
-  },
-  "PS5 Pro": {
-   "mediana": 1100,
-   "anuncios": 10
+   "anuncios": 73
   },
   "PS5 Digital": {
    "mediana": 700,
-   "anuncios": 20
+   "anuncios": 23
+  },
+  "PS5 Pro": {
+   "mediana": 1124,
+   "anuncios": 8
   }
  },
  "anuncios": {
@@ -3611,6 +3611,36 @@
    "subido": 1796743997792,
    "segunda_mano": true,
    "detectado": "2026-12-08T15:48:24.364497+00:00"
+  },
+  "e65q4p55wg6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "e65q4p55wg6o",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 430.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1332628924",
+   "ciudad": "Motril",
+   "valoraciones": 8,
+   "ventas": 2,
+   "nota": null,
+   "subido": 1796745933061,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T16:14:52.510266+00:00"
+  },
+  "e65q4plk506o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "e65q4plk506o",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 490.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1332615548",
+   "ciudad": "Bustillo del Páramo de Carrión",
+   "valoraciones": 29,
+   "ventas": 5,
+   "nota": null,
+   "subido": 1796743915281,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T16:14:52.510266+00:00"
   }
  }
 }
