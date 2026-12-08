@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-08T15:18:44.874150+00:00",
+ "cuando": "2026-12-08T15:33:20.600596+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 73
+   "anuncios": 74
   },
   "PS5 Pro": {
-   "mediana": 1112,
-   "anuncios": 8
+   "mediana": 1100,
+   "anuncios": 9
   },
   "PS5 Digital": {
    "mediana": 725,
@@ -3501,7 +3501,8 @@
    "nota": null,
    "subido": 1796740965935,
    "segunda_mano": true,
-   "detectado": "2026-12-08T14:48:30.632368+00:00"
+   "detectado": "2026-12-08T14:48:30.632368+00:00",
+   "fuera": "2026-12-08T15:33:20.600596+00:00"
   },
   "mzn39o7olkjn": {
    "tienda": "Wallapop",
@@ -3562,6 +3563,36 @@
    "subido": 1796742374500,
    "segunda_mano": true,
    "detectado": "2026-12-08T15:18:44.874150+00:00"
+  },
+  "8z88ywl2n1z3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "8z88ywl2n1z3",
+   "titulo": "PlayStation 5 1TB PS5 Slim Digital con mando",
+   "precio": 475.0,
+   "url": "https://es.wallapop.com/item/playstation-5-1tb-ps5-slim-digital-con-mando-1332611522",
+   "ciudad": "Málaga",
+   "valoraciones": 696,
+   "ventas": 593,
+   "nota": null,
+   "subido": 1796743276516,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T15:33:20.600596+00:00"
+  },
+  "xzoge31g37j9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "xzoge31g37j9",
+   "titulo": "PlayStation 5 1TB NUEVA",
+   "precio": 679.0,
+   "url": "https://es.wallapop.com/item/playstation-5-1tb-nueva-1332609609",
+   "ciudad": "Valencia",
+   "valoraciones": 101,
+   "ventas": 220,
+   "nota": null,
+   "subido": 1796742974536,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T15:33:20.600596+00:00"
   }
  }
 }
