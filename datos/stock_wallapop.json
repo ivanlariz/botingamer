@@ -1,6 +1,10 @@
 {
- "cuando": "2026-12-08T02:48:11.789824+00:00",
+ "cuando": "2026-12-08T03:03:23.939523+00:00",
  "mercado": {
+  "PS5 Digital": {
+   "mediana": 780,
+   "anuncios": 29
+  },
   "PS5 con lector": {
    "mediana": 729,
    "anuncios": 81
@@ -8,10 +12,6 @@
   "PS5 Pro": {
    "mediana": 1150,
    "anuncios": 4
-  },
-  "PS5 Digital": {
-   "mediana": 780,
-   "anuncios": 29
   }
  },
  "anuncios": {
@@ -2893,6 +2893,21 @@
    "subido": 1796696511272,
    "segunda_mano": true,
    "detectado": "2026-12-08T02:33:08.298484+00:00"
+  },
+  "nz087r72976o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "nz087r72976o",
+   "titulo": "PS5 Slim Digital (PlayStation 5)",
+   "precio": 620.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-digital-playstation-5-1332404375",
+   "ciudad": "Casarrubuelos",
+   "valoraciones": 7,
+   "ventas": 10,
+   "nota": null,
+   "subido": 1796698423494,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T03:03:23.939523+00:00"
   }
  }
 }
