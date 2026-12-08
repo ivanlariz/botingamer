@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T14:03:27.647470+00:00",
+ "cuando": "2026-12-08T14:18:15.633380+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 75
-  },
-  "PS5 Pro": {
-   "mediana": 950,
-   "anuncios": 12
+   "anuncios": 78
   },
   "PS5 Digital": {
    "mediana": 700,
-   "anuncios": 20
+   "anuncios": 19
+  },
+  "PS5 Pro": {
+   "mediana": 900,
+   "anuncios": 11
   }
  },
  "anuncios": {
@@ -3435,7 +3435,8 @@
    "nota": null,
    "subido": 1796736507517,
    "segunda_mano": true,
-   "detectado": "2026-12-08T13:48:13.024372+00:00"
+   "detectado": "2026-12-08T13:48:13.024372+00:00",
+   "fuera": "2026-12-08T14:18:15.633380+00:00"
   },
   "qjwrm7vy746o": {
    "tienda": "Wallapop",
@@ -3466,6 +3467,21 @@
    "subido": 1796737517324,
    "segunda_mano": true,
    "detectado": "2026-12-08T14:03:27.647470+00:00"
+  },
+  "pzpkvg33g4j3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pzpkvg33g4j3",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1332585426",
+   "ciudad": "Motril",
+   "valoraciones": 7,
+   "ventas": 4,
+   "nota": null,
+   "subido": 1796739109150,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T14:18:15.633380+00:00"
   }
  }
 }
