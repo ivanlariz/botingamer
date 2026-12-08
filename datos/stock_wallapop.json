@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T12:18:19.720977+00:00",
+ "cuando": "2026-12-08T12:33:15.084873+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 720,
-   "anuncios": 74
+   "mediana": 700,
+   "anuncios": 75
   },
   "PS5 Pro": {
-   "mediana": 1060,
+   "mediana": 1100,
    "anuncios": 8
   },
   "PS5 Digital": {
-   "mediana": 700,
-   "anuncios": 21
+   "mediana": 725,
+   "anuncios": 19
   }
  },
  "anuncios": {
@@ -1428,7 +1428,8 @@
    "nota": null,
    "subido": 1796585148180,
    "segunda_mano": true,
-   "detectado": "2026-12-06T19:33:16.610114+00:00"
+   "detectado": "2026-12-06T19:33:16.610114+00:00",
+   "fuera": "2026-12-08T12:33:15.084873+00:00"
   },
   "3zlmom2y8njx": {
    "tienda": "Wallapop",
@@ -2119,7 +2120,8 @@
    "nota": null,
    "subido": 1796654055650,
    "segunda_mano": true,
-   "detectado": "2026-12-07T14:48:33.911242+00:00"
+   "detectado": "2026-12-07T14:48:33.911242+00:00",
+   "fuera": "2026-12-08T12:33:15.084873+00:00"
   },
   "8j383pgm7yz9": {
    "tienda": "Wallapop",
@@ -3279,6 +3281,36 @@
    "subido": 1796731339377,
    "segunda_mano": true,
    "detectado": "2026-12-08T12:05:30.250090+00:00"
+  },
+  "wzyrdxq77v65": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzyrdxq77v65",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 670.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1332538644",
+   "ciudad": "Córdoba",
+   "valoraciones": 38,
+   "ventas": 30,
+   "nota": null,
+   "subido": 1796732715654,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T12:33:15.084873+00:00"
+  },
+  "qzmm2oodqyzv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qzmm2oodqyzv",
+   "titulo": "Consola PlayStation 5 (PS5) con lector",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-lector-1332533332",
+   "ciudad": "Granada",
+   "valoraciones": 495,
+   "ventas": 476,
+   "nota": null,
+   "subido": 1796732064451,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T12:33:15.084873+00:00"
   }
  }
 }
