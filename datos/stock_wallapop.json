@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T21:03:16.830711+00:00",
+ "cuando": "2026-12-08T21:18:15.652504+00:00",
  "mercado": {
+  "PS5 Digital": {
+   "mediana": 710,
+   "anuncios": 22
+  },
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 71
-  },
-  "PS5 Digital": {
-   "mediana": 720,
-   "anuncios": 21
+   "anuncios": 68
   },
   "PS5 Pro": {
-   "mediana": 1220,
-   "anuncios": 8
+   "mediana": 1200,
+   "anuncios": 7
   }
  },
  "anuncios": {
@@ -4019,6 +4019,21 @@
    "subido": 1796762566298,
    "segunda_mano": true,
    "detectado": "2026-12-08T20:48:26.467746+00:00"
+  },
+  "9jdwgexxkd6k": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "9jdwgexxkd6k",
+   "titulo": "Consola Sony PlayStation 5 (PS5) Digital",
+   "precio": 630.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-digital-1332758712",
+   "ciudad": "Tíjola",
+   "valoraciones": 63,
+   "ventas": 77,
+   "nota": null,
+   "subido": 1796764339192,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T21:18:15.652504+00:00"
   }
  }
 }
