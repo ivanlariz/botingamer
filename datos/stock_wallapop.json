@@ -1,16 +1,16 @@
 {
- "cuando": "2026-12-08T08:48:17.540928+00:00",
+ "cuando": "2026-12-08T09:03:25.920065+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 79
+   "mediana": 710,
+   "anuncios": 80
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 29
+   "anuncios": 28
   },
   "PS5 Pro": {
-   "mediana": 1050,
+   "mediana": 1025,
    "anuncios": 6
   }
  },
@@ -2999,7 +2999,8 @@
    "nota": null,
    "subido": 1796718239111,
    "segunda_mano": true,
-   "detectado": "2026-12-08T08:37:05.824464+00:00"
+   "detectado": "2026-12-08T08:37:05.824464+00:00",
+   "fuera": "2026-12-08T09:03:25.920065+00:00"
   },
   "p618xkv707z5": {
    "tienda": "Wallapop",
@@ -3045,6 +3046,21 @@
    "subido": 1796719184321,
    "segunda_mano": true,
    "detectado": "2026-12-08T08:48:17.540928+00:00"
+  },
+  "mzn39ognoyjn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "mzn39ognoyjn",
+   "titulo": "Consola PlayStation 5 con un mando y auriculares",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-con-un-mando-y-auriculares-1332437397",
+   "ciudad": "Plasencia",
+   "valoraciones": 204,
+   "ventas": 157,
+   "nota": null,
+   "subido": 1796719648097,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T09:03:25.920065+00:00"
   }
  }
 }
