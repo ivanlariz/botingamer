@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-08T07:33:13.206705+00:00",
+ "cuando": "2026-12-08T07:48:24.668643+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 750,
+   "mediana": 740,
    "anuncios": 80
   },
   "PS5 Pro": {
-   "mediana": 1050,
-   "anuncios": 7
+   "mediana": 975,
+   "anuncios": 6
   },
   "PS5 Digital": {
    "mediana": 765,
@@ -2227,7 +2227,8 @@
    "nota": null,
    "subido": 1796656374971,
    "segunda_mano": true,
-   "detectado": "2026-12-07T15:33:17.334865+00:00"
+   "detectado": "2026-12-07T15:33:17.334865+00:00",
+   "fuera": "2026-12-08T07:48:24.668643+00:00"
   },
   "0j28mnk17djy": {
    "tienda": "Wallapop",
@@ -2924,6 +2925,36 @@
    "subido": 1796710596250,
    "segunda_mano": true,
    "detectado": "2026-12-08T06:33:33.889717+00:00"
+  },
+  "pj948xd0om6e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pj948xd0om6e",
+   "titulo": "PS5 Slim (PlayStation 5) + Mando nuevo + Juegos",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-playstation-5---mando-nuevo---juegos-1332420413",
+   "ciudad": "Alicante/Alacant",
+   "valoraciones": 17,
+   "ventas": 25,
+   "nota": null,
+   "subido": 1796715706469,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T07:48:24.668643+00:00"
+  },
+  "8z88ywv91dz3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8z88ywv91dz3",
+   "titulo": "PS5 (PlayStation 5) con 2 mandos 4 juegos + cascos",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-con-2-mandos-4-juegos---cascos-1332419394",
+   "ciudad": "Madrid",
+   "valoraciones": 6,
+   "ventas": 5,
+   "nota": null,
+   "subido": 1796715113984,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T07:48:24.668643+00:00"
   }
  }
 }
