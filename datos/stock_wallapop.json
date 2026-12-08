@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T14:33:09.927312+00:00",
+ "cuando": "2026-12-08T14:48:30.632368+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
    "anuncios": 79
   },
+  "PS5 Pro": {
+   "mediana": 1100,
+   "anuncios": 7
+  },
   "PS5 Digital": {
    "mediana": 700,
-   "anuncios": 19
-  },
-  "PS5 Pro": {
-   "mediana": 840,
-   "anuncios": 11
+   "anuncios": 21
   }
  },
  "anuncios": {
@@ -2991,7 +2991,8 @@
    "nota": null,
    "subido": 1796716973810,
    "segunda_mano": true,
-   "detectado": "2026-12-08T08:18:24.286958+00:00"
+   "detectado": "2026-12-08T08:18:24.286958+00:00",
+   "fuera": "2026-12-08T14:48:30.632368+00:00"
   },
   "wzyrdxl4kp65": {
    "tienda": "Wallapop",
@@ -3360,7 +3361,8 @@
    "nota": null,
    "subido": 1796734759113,
    "segunda_mano": true,
-   "detectado": "2026-12-08T13:18:16.877567+00:00"
+   "detectado": "2026-12-08T13:18:16.877567+00:00",
+   "fuera": "2026-12-08T14:48:30.632368+00:00"
   },
   "xzoge3d254j9": {
    "tienda": "Wallapop",
@@ -3420,7 +3422,8 @@
    "nota": null,
    "subido": 1796736679154,
    "segunda_mano": true,
-   "detectado": "2026-12-08T13:48:13.024372+00:00"
+   "detectado": "2026-12-08T13:48:13.024372+00:00",
+   "fuera": "2026-12-08T14:48:30.632368+00:00"
   },
   "3zlmok514pjx": {
    "tienda": "Wallapop",
@@ -3482,6 +3485,51 @@
    "subido": 1796739109150,
    "segunda_mano": true,
    "detectado": "2026-12-08T14:18:15.633380+00:00"
+  },
+  "wzvgx0d0qdzl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzvgx0d0qdzl",
+   "titulo": "Consola PlayStation 5 (PS5) con accesorios",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-accesorios-1332596965",
+   "ciudad": "San Fernando",
+   "valoraciones": 83,
+   "ventas": 82,
+   "nota": null,
+   "subido": 1796740965935,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T14:48:30.632368+00:00"
+  },
+  "mzn39o7olkjn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "mzn39o7olkjn",
+   "titulo": "PlayStation 5 Pro (PS5 Pro)",
+   "precio": 940.0,
+   "url": "https://es.wallapop.com/item/playstation-5-pro-ps5-pro-1332596801",
+   "ciudad": "Málaga",
+   "valoraciones": 62,
+   "ventas": 63,
+   "nota": null,
+   "subido": 1796740939289,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T14:48:30.632368+00:00"
+  },
+  "nz087w14wv6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nz087w14wv6o",
+   "titulo": "Consola PlayStation 5 (PS5) y Mando DualSense",
+   "precio": 630.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-y-mando-dualsense-1332595203",
+   "ciudad": "Bareyo",
+   "valoraciones": 61,
+   "ventas": 14,
+   "nota": null,
+   "subido": 1796740693090,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T14:48:30.632368+00:00"
   }
  }
 }
