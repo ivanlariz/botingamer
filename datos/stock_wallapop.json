@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T17:19:19.040157+00:00",
+ "cuando": "2026-12-08T17:33:25.364000+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 725,
-   "anuncios": 74
+   "mediana": 720,
+   "anuncios": 75
   },
   "PS5 Digital": {
-   "mediana": 735,
+   "mediana": 765,
    "anuncios": 24
   },
   "PS5 Pro": {
-   "mediana": 1100,
-   "anuncios": 8
+   "mediana": 1000,
+   "anuncios": 9
   }
  },
  "anuncios": {
@@ -3690,6 +3690,51 @@
    "subido": 1796748502241,
    "segunda_mano": true,
    "detectado": "2026-12-08T17:03:24.287301+00:00"
+  },
+  "qjwrm70yqg6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrm70yqg6o",
+   "titulo": "PS5 *NUEVA* Todo incluido",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/ps5-nueva-todo-incluido-1332662629",
+   "ciudad": "Valencia",
+   "valoraciones": 10,
+   "ventas": 5,
+   "nota": null,
+   "subido": 1796750605118,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T17:33:25.364000+00:00"
+  },
+  "pzpkvgepl9j3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pzpkvgepl9j3",
+   "titulo": "Consola PlayStation 5 slim (PS5) con lector de dis",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-lector-de-disco-1332659474",
+   "ciudad": "Moncofa",
+   "valoraciones": 294,
+   "ventas": 275,
+   "nota": null,
+   "subido": 1796750226017,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T17:33:25.364000+00:00"
+  },
+  "36e5qp7lon6d": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "36e5qp7lon6d",
+   "titulo": "PlayStation 5 Slim con lector de disco",
+   "precio": 639.99,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-con-lector-de-disco-1332659187",
+   "ciudad": "Salamanca",
+   "valoraciones": 33,
+   "ventas": 22,
+   "nota": null,
+   "subido": 1796750188002,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T17:33:25.364000+00:00"
   }
  }
 }
