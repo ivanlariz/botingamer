@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-08T23:18:11.847688+00:00",
+ "cuando": "2026-12-08T23:33:09.846917+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 758,
-   "anuncios": 72
-  },
   "PS5 Digital": {
-   "mediana": 700,
-   "anuncios": 26
+   "mediana": 710,
+   "anuncios": 24
+  },
+  "PS5 con lector": {
+   "mediana": 790,
+   "anuncios": 71
   },
   "PS5 Pro": {
    "mediana": 1200,
@@ -3743,7 +3743,8 @@
    "nota": null,
    "subido": 1796750188002,
    "segunda_mano": true,
-   "detectado": "2026-12-08T17:33:25.364000+00:00"
+   "detectado": "2026-12-08T17:33:25.364000+00:00",
+   "fuera": "2026-12-08T23:33:09.846917+00:00"
   },
   "4z48dnmlvvjy": {
    "tienda": "Wallapop",
@@ -4143,6 +4144,21 @@
    "segunda_mano": true,
    "detectado": "2026-12-08T23:03:18.604617+00:00",
    "fuera": "2026-12-08T23:07:51.517042+00:00"
+  },
+  "nzxe3qyl9562": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nzxe3qyl9562",
+   "titulo": "PlayStation 5 con lector y 2 mandos",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/playstation-5-con-lector-y-2-mandos-1332786506",
+   "ciudad": "Málaga",
+   "valoraciones": 6,
+   "ventas": 10,
+   "nota": null,
+   "subido": 1796771700412,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T23:33:09.846917+00:00"
   }
  }
 }
