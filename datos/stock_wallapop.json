@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-08T11:33:16.259453+00:00",
+ "cuando": "2026-12-08T11:48:14.067441+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 699,
-   "anuncios": 24
-  },
   "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 74
+   "mediana": 749,
+   "anuncios": 73
+  },
+  "PS5 Digital": {
+   "mediana": 700,
+   "anuncios": 21
   },
   "PS5 Pro": {
    "mediana": 1100,
@@ -3201,7 +3201,8 @@
    "nota": null,
    "subido": 1796727929668,
    "segunda_mano": true,
-   "detectado": "2026-12-08T11:11:41.157323+00:00"
+   "detectado": "2026-12-08T11:11:41.157323+00:00",
+   "fuera": "2026-12-08T11:48:14.067441+00:00"
   },
   "0j28m18w7djy": {
    "tienda": "Wallapop",
@@ -3216,7 +3217,8 @@
    "nota": null,
    "subido": 1796727570886,
    "segunda_mano": true,
-   "detectado": "2026-12-08T11:11:41.157323+00:00"
+   "detectado": "2026-12-08T11:11:41.157323+00:00",
+   "fuera": "2026-12-08T11:48:14.067441+00:00"
   },
   "p618xk8nwgz5": {
    "tienda": "Wallapop",
@@ -3232,6 +3234,21 @@
    "subido": 1796728961660,
    "segunda_mano": true,
    "detectado": "2026-12-08T11:24:46.724646+00:00"
+  },
+  "e65q4p73ng6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "e65q4p73ng6o",
+   "titulo": "Consola PlayStation 5 (PS5) CON CAJA",
+   "precio": 560.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1332511372",
+   "ciudad": "Rubí",
+   "valoraciones": 20,
+   "ventas": 41,
+   "nota": null,
+   "subido": 1796729385630,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T11:48:14.067441+00:00"
   }
  }
 }
