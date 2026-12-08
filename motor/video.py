@@ -774,6 +774,21 @@ def diario(formatos: list[str] | None = None) -> None:
         print(f"[video] {destino.name} al canal de pruebas: {r.status_code}")
 
 
+def datos_youtube(video: Path) -> dict:
+    """Título y descripción para YouTube Shorts (los usa el módulo de YouTube del escenario de Make).
+    YouTube no admite «<» ni «>» en el título y lo corta a 100 caracteres."""
+    post = video.with_suffix(".txt").read_text(encoding="utf-8").strip()
+    lineas = [l.strip() for l in post.splitlines() if l.strip() and not l.strip().startswith("#")]
+    titulo = re.sub(r"[<>]", "", lineas[0] if lineas else video.stem)
+    titulo = re.sub(r"\s*#\w+", "", titulo).strip()     # los hashtags van al final, no en mitad del título
+    if len(titulo) > 88:
+        titulo = titulo[:87].rsplit(" ", 1)[0] + "…"
+    descripcion = re.sub(r"[<>]", "", post)
+    descripcion += ("\n\n📲 Chollos y stock de PS5 al momento en Telegram: https://t.me/BotinGamer"
+                    "\n🌐 Todos los chollos: https://botingamer.es\n\n#shorts #chollos #videojuegos")
+    return {"yt_titulo": f"{titulo} #shorts", "yt_descripcion": descripcion[:4900]}
+
+
 def reel(ruta: str) -> None:
     """Manda a Make el vídeo (ya subido a la release «reels» de GitHub) para publicarlo como Reel."""
     import requests
@@ -784,7 +799,8 @@ def reel(ruta: str) -> None:
     texto = video.with_suffix(".txt").read_text(encoding="utf-8").strip()
     texto += "\n\n🔗 Enlace en la bio · Avisos al momento en Telegram: t.me/BotinGamer"
     publico = f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'ivanlariz/botingamer')}/releases/download/reels/{video.name}"
-    r = requests.post(url, json={"red": "reel", "video": publico, "mensaje": texto[:2200], "titulo": video.stem}, timeout=30)
+    r = requests.post(url, json={"red": "reel", "video": publico, "mensaje": texto[:2200], "titulo": video.stem,
+                                 **datos_youtube(video)}, timeout=30)
     print(f"[video] Reel {video.name} → Make: {r.status_code}")
 
 
