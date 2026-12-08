@@ -24,11 +24,12 @@ permissions:
 jobs:
   videos:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     env:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CANAL_PRUEBAS: ${{ secrets.TELEGRAM_CANAL_PRUEBAS }}
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      APIMART_API_KEY: ${{ secrets.APIMART_API_KEY }}   # chica de Omni en el radar (sin ella, reel normal)
       MAKE_WEBHOOK: ${{ secrets.MAKE_WEBHOOK }}
     steps:
       - uses: actions/checkout@v4

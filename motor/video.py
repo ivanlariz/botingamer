@@ -21,9 +21,11 @@ from zoneinfo import ZoneInfo
 
 from PIL import Image, ImageDraw
 
-from motor import config, stock
+from motor import chica, config, stock
 from motor.fuentes.stock_web import MODELOS, PVP
 from motor.tarjeta import AZUL, AZUL_OSC, BLANCO, GRIS, ORO, ROJO, VERDE, _ajusta, _euros, _f, _foto
+
+RADAR_CHICA: list[str] = []   # frases de la chica para el radar (las rellena guion_radar_dia)
 
 W, H = 1080, 1920
 VOZ = "es-ES-AlvaroNeural"
@@ -730,9 +732,28 @@ def guion_radar_dia() -> tuple[list, str]:
         escenas.append((im, f"La que menos duró: la de {r['tienda']}, {_dura(r['minutos'], True)}."))
 
     # 4. cierre
-    escenas.append(_cierre("NO TE PIERDAS\nNINGUNA", "Únete gratis al canal de Telegram",
+    escenas.append(_cierre("NO TE PIERDAS\nNINGUNA", "Stock de PS5 y chollos de segunda mano",
                            "Para no perderte la próxima, únete gratis a nuestro canal de Telegram: te avisamos al momento. "
+                           "Y también de las PS5 de segunda mano a buen precio en Wallapop. "
                            "El enlace está en el perfil. ¿Tú llegaste a ver alguna?"))
+
+    # lo que dice la chica en la versión de pantalla dividida (motor/chica.py): 3 frases de ≤ 10 s
+    agot = [a for a in avisos if a["fin"]]
+    corta = min(agot, key=lambda a: a["minutos"]) if agot else None
+    a0 = avisos[0]
+    medio = (f"{'La primera' if n > 1 else 'Fue'} en {a0['tienda']}: la {a0['modelo']} a {round(a0['precio'])} euros, "
+             + (f"y duró {_dura(a0['minutos'], True)}." if a0["fin"] else "y aún queda."))
+    if corta and corta is not a0:
+        medio += f" La que menos, en {corta['tienda']}: {_dura(corta['minutos'], True)}."
+    elif n > 1:
+        medio += " Las demás, en pantalla."
+    RADAR_CHICA[:] = [
+        (f"Radar PS5 de hoy: la PS5 ha vuelto {'una vez' if n == 1 else f'{n} veces'} a las tiendas. "
+         "Te cuento dónde, a qué precio y cuánto ha durado."),
+        medio,
+        # Omni rechaza en su filtro «únete… enlace en el perfil» (8-dic): esta forma sí pasa
+        "Para la próxima, yo te aviso al momento en nuestro canal, y también de PS5 de segunda mano baratas en Wallapop. ¡Nos vemos ahí!",
+    ]
 
     lineas = "\n".join(f"📍 {a['tienda']}" + (f" (Marketplace: {a['marketplace']})" if a.get("marketplace") else "")
                         + f" · {a['modelo']} · {_e(a['precio'])} · "
@@ -741,7 +762,8 @@ def guion_radar_dia() -> tuple[list, str]:
                         for a in avisos)
     post = (f"📡 RADAR PS5 · {hoy}\n\nHoy la PS5 ha vuelto {'1 vez' if n == 1 else f'{n} veces'}:\n{lineas}\n\n"
             "¿Llegaste a ver alguna? 👇\n\n"
-            "No te pierdas la próxima: únete gratis a nuestro canal de Telegram, enlace en el perfil 👆\n\n"
+            "No te pierdas la próxima: únete gratis a nuestro canal de Telegram, enlace en el perfil 👆 "
+            "También avisamos de PS5 de segunda mano a buen precio en Wallapop.\n\n"
             "#ps5 #stockps5 #playstation5 #ps5slim #gaming #chollos")
     return escenas, post
 
@@ -839,10 +861,26 @@ def _guion(formato: str):
 
 
 def generar(formato: str) -> Path:
+    RADAR_CHICA.clear()
     escenas, post = _guion(formato)
     ahora = datetime.now(ZoneInfo(config.ZONA))
     destino = CARPETA / f"{formato}-{ahora.date().isoformat()}.mp4"
-    montar(escenas, destino)
+    hecho = False
+    if formato == "radar-ps5" and RADAR_CHICA and chica.activo():
+        # pantalla dividida con la chica: gancho / la lista y la que menos duró / cierre
+        ims = [im for im, _ in escenas]
+        reparto = [[0], list(range(1, len(ims) - 1)) or [0], [len(ims) - 1]]
+        frases = list(RADAR_CHICA)
+        for marca, dicho in PRONUNCIA:
+            frases = [f.replace(marca, dicho) for f in frases]
+        try:
+            chica.montar(ims, reparto, frases, destino)
+            post += "\n\n🤖 Vídeo creado con IA."
+            hecho = True
+        except Exception as e:  # si Omni falla, sale el reel de siempre
+            print(f"[video] la versión con la chica ha fallado ({type(e).__name__}: {e}): reel normal")
+    if not hecho:
+        montar(escenas, destino)
     destino.with_suffix(".txt").write_text(post, encoding="utf-8")
     print(f"[video] {destino} ({len(escenas)} escenas)")
     return destino
