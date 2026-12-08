@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T09:33:28.847189+00:00",
+ "cuando": "2026-12-08T09:48:18.174346+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 700,
+   "mediana": 722,
    "anuncios": 84
   },
-  "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 22
-  },
   "PS5 Pro": {
-   "mediana": 1025,
-   "anuncios": 6
+   "mediana": 1000,
+   "anuncios": 7
+  },
+  "PS5 Digital": {
+   "mediana": 730,
+   "anuncios": 21
   }
  },
  "anuncios": {
@@ -2133,7 +2133,8 @@
    "nota": null,
    "subido": 1796654979769,
    "segunda_mano": true,
-   "detectado": "2026-12-07T15:03:21.822513+00:00"
+   "detectado": "2026-12-07T15:03:21.822513+00:00",
+   "fuera": "2026-12-08T09:48:18.174346+00:00"
   },
   "wzvgx23vvdzl": {
    "tienda": "Wallapop",
@@ -2633,7 +2634,8 @@
    "nota": null,
    "subido": 1796670704070,
    "segunda_mano": true,
-   "detectado": "2026-12-07T19:36:50.441613+00:00"
+   "detectado": "2026-12-07T19:36:50.441613+00:00",
+   "fuera": "2026-12-08T09:48:18.174346+00:00"
   },
   "qjwrm2w73w6o": {
    "tienda": "Wallapop",
@@ -3090,7 +3092,23 @@
    "nota": null,
    "subido": 1796721641225,
    "segunda_mano": true,
-   "detectado": "2026-12-08T09:33:28.847189+00:00"
+   "detectado": "2026-12-08T09:33:28.847189+00:00",
+   "fuera": "2026-12-08T09:48:18.174346+00:00"
+  },
+  "qzmm2o3321zv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qzmm2o3321zv",
+   "titulo": "PS5 (PlayStation 5) con 2 mandos y 2 juegos",
+   "precio": 624.95,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-con-2-mandos-y-2-juegos-1332456180",
+   "ciudad": "Guadalajara",
+   "valoraciones": 43,
+   "ventas": 50,
+   "nota": null,
+   "subido": 1796722294381,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T09:48:18.174346+00:00"
   }
  }
 }
