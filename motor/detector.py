@@ -102,6 +102,16 @@ def analizar(productos: list[Producto]) -> list[dict]:
         h = historial.setdefault(p.clave, [])
         precios = [x[1] for x in h]
         minimo_visto = min(precios) if precios else None
+        # AliExpress: precios de los 30 días anteriores al precio actual (sin contar el tramo vigente)
+        previos = h[:-1] if h and h[-1][1] == p.precio else h
+        hace_30 = (ahora() - timedelta(days=30)).strftime("%Y-%m-%d")
+        inicio_actual = h[-1][0] if h and h[-1][1] == p.precio else hoy   # desde cuándo está a este precio
+        # 30 días antes de la bajada; un tramo cuenta si seguía vigente dentro de esa ventana
+        ventana = (datetime.fromisoformat(inicio_actual) - timedelta(days=30)).strftime("%Y-%m-%d")
+        previos_30 = [x[1] for i, x in enumerate(previos)
+                      if x[0] >= ventana or i + 1 == len(previos) or previos[i + 1][0] >= ventana]
+        if inicio_actual < hace_30:
+            previos_30 = []   # la bajada fue hace más de 30 días: ya no es rebaja, es su precio
         if not h or h[-1][1] != p.precio:
             h.append([hoy, p.precio])
             historial[p.clave] = h[-MAX_PUNTOS:]
@@ -110,6 +120,10 @@ def analizar(productos: list[Producto]) -> list[dict]:
         cup = cupon_aliexpress(p.precio) if p.tienda == "AliExpress" and not p.cupon else None
         precio = round(p.precio - cup["descuento"], 2) if cup else p.precio
         referencia = p.precio_antes if p.precio_antes and p.precio_antes > p.precio else None
+        if referencia is None and p.tienda == "AliExpress" and previos_30:
+            # AliExpress no da un «antes» fiable: el más bajo que vimos en los 30 días anteriores (el «antes» legal)
+            minimo_30 = min(previos_30)
+            referencia = minimo_30 if minimo_30 > p.precio else None
         if referencia is None and len(precios) >= 3:
             referencia = statistics.median(precios)
         descuento = round((1 - precio / referencia) * 100) if referencia else 0

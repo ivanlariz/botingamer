@@ -59,9 +59,9 @@ def texto_post(c: dict) -> str:
         lineas.append(f"🗺️ <b>Mapa del tesoro:</b> {config.DOMINIO}/c/{c['slug']}/")
     else:  # publicado a mano sin ficha en la web: enlace directo a la tienda
         lineas.append(f"🏴‍☠️ <b><a href=\"{html.escape(c['url_afiliado'])}\">¡Al abordaje en {html.escape(c['tienda'])}!</a></b> 👈")
-    lineas.append("")
-    lineas.append("#publi")
-    return "\n".join(lineas)
+    if c["tienda"] not in config.SIN_AFILIACION:   # sin enlace de afiliado no es publicidad
+        lineas += ["", "#publi"]
+    return "\n".join(lineas).rstrip()
 
 
 def teclado(c: dict) -> dict:

@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 from collections import Counter
 
 from motor import config, consolas, detector, gratis, indexnow, facebook, retro, stock, telegram, web, whatsapp, youtube
-from motor.fuentes import aliexpress, instantgaming, manuales, stock_web, tradedoubler, wallapop
+from motor.fuentes import aliexpress, instantgaming, manuales, stock_web, tiendas_extra, tradedoubler, wallapop
 
 COLA = config.DATOS / "cola.json"
 ACTUALES = config.DATOS / "actuales.json"   # catálogo de chollos vigentes para la web (no se versiona)
@@ -67,6 +67,10 @@ def leer_fuentes():
         productos += instantgaming.leer()
     except Exception as e:
         print(f"[fuentes] Instant Gaming falló: {type(e).__name__}")
+    try:  # Amazon, Carrefour y TodoConsolas (cada ~2 h, con proxy)
+        productos += tiendas_extra.leer()
+    except Exception as e:
+        print(f"[fuentes] Amazon/Carrefour/TodoConsolas fallaron: {type(e).__name__}: {e}")
     try:
         productos += manuales.leer()
     except Exception as e:
@@ -94,7 +98,8 @@ def variados(chollos: list[dict], total: int) -> list[dict]:
 
 def elegir_variados(candidatos: list[dict], n: int) -> list[dict]:
     """Los mejores de la cola, pero sin que una tienda acapare el canal: nunca 2 posts seguidos
-    de la misma tienda ni más de 4 de los 10 últimos (si hay alternativa)."""
+    de la misma tienda ni más de 4 de los 10 últimos, y tras 2 seguidos de Xtralife/MediaMarkt el
+    siguiente es de otra tienda (Amazon, AliExpress, Carrefour...), siempre que haya alternativa."""
     ultimas = detector.cargar(ULTIMAS_TIENDAS, [])
     elegidos = []
     for _ in range(n):
@@ -104,7 +109,9 @@ def elegir_variados(candidatos: list[dict], n: int) -> list[dict]:
 
         def cabe(c):
             t = c["tienda"]
-            return ultimas[-1:] != [t] and ultimas[-10:].count(t) < 4
+            grandes = len(ultimas) >= 2 and all(u in config.TIENDAS_GRANDES for u in ultimas[-2:])
+            return (ultimas[-1:] != [t] and ultimas[-10:].count(t) < 4
+                    and not (grandes and t in config.TIENDAS_GRANDES))
 
         c = next((c for c in libres if cabe(c)), libres[0])
         elegidos.append(c)

@@ -32,7 +32,10 @@ def _texto(c: dict) -> str:
     t = re.sub(r"<[^>]+>", "", t)
     t = html.unescape(t)
     t = re.sub(r"🗺️ Mapa del tesoro: \S+\n?", "", t)  # el enlace va aparte (vista previa)
-    t = t.replace("#publi", "Aviso al momento en Telegram: t.me/BotinGamer\n\n#publi")
+    if "#publi" in t:
+        t = t.replace("#publi", "Aviso al momento en Telegram: t.me/BotinGamer\n\n#publi")
+    else:   # tienda sin afiliación: sin #publi
+        t += "\n\nAviso al momento en Telegram: t.me/BotinGamer"
     return re.sub(r"\n{3,}", "\n\n", t).strip()
 
 
@@ -49,9 +52,10 @@ def _activo() -> bool:
 
 def _texto_ig(c: dict) -> str:
     """En Instagram los enlaces del texto no se pueden pulsar: se manda a la bio y a Telegram."""
-    t = _texto(c).replace("Aviso al momento en Telegram: t.me/BotinGamer\n\n#publi", "").strip()
+    t = re.sub(r"Aviso al momento en Telegram: t\.me/BotinGamer(\n\n#publi)?", "", _texto(c)).strip()
+    publi = "" if c["tienda"] in config.SIN_AFILIACION else " #publi"
     return (t + "\n\n🔗 Enlace en la bio (botingamer.es) y avisos al momento en Telegram: t.me/BotinGamer"
-            "\n\n#chollos #videojuegos #ofertas #gaming #botingamer #publi")
+            "\n\n#chollos #videojuegos #ofertas #gaming #botingamer" + publi)
 
 
 def _texto_resumen(elegidos: list[dict]) -> str:

@@ -99,6 +99,10 @@ DESCUENTO_ENTRE_TIENDAS = 10  # % más barato que la tienda más barata de las d
 DESCUENTO_MAXIMO = 90        # por encima, casi siempre es un error del feed
 PRECIO_MINIMO = 5.0          # descarta baratijas
 # productos que no se publican (ni canal ni web): tienda -> regex del título («*» = todas las tiendas)
+# tiendas que salen sin enlace de afiliado (aún no aprobadas): su post no lleva #publi
+SIN_AFILIACION = {"Carrefour", "TodoConsolas"}
+# las que más chollos dan: en el canal, como mucho 2 seguidos entre las dos si hay de otras tiendas
+TIENDAS_GRANDES = {"Xtralife", "MediaMarkt"}
 EXCLUIR = {"*": r"funko"}   # el usuario no quiere Funko de ninguna tienda (6-dic-2026)
 DIAS_SIN_REPETIR = 7         # no repetir producto salvo que baje más
 CADUCIDAD_COLA_HORAS = 12    # un chollo en cola más viejo que esto se descarta
