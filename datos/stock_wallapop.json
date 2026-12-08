@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T19:03:18.305297+00:00",
+ "cuando": "2026-12-08T19:08:43.260056+00:00",
  "mercado": {
   "PS5 Digital": {
-   "mediana": 774,
+   "mediana": 764,
    "anuncios": 22
   },
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 77
+   "anuncios": 81
   },
   "PS5 Pro": {
-   "mediana": 1250,
-   "anuncios": 5
+   "mediana": 1225,
+   "anuncios": 4
   }
  },
  "anuncios": {
@@ -3862,6 +3862,21 @@
    "subido": 1796755291583,
    "segunda_mano": true,
    "detectado": "2026-12-08T18:48:13.917038+00:00"
+  },
+  "wzvgx01421zl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzvgx01421zl",
+   "titulo": "PLAYSTATION 5 FAT 825GB CON LECTOR DE DISCOS!",
+   "precio": 615.0,
+   "url": "https://es.wallapop.com/item/playstation-5-fat-825gb-con-lector-de-discos-1332705789",
+   "ciudad": "San Cristóbal de La Laguna",
+   "valoraciones": 61,
+   "ventas": 223,
+   "nota": null,
+   "subido": 1796756459762,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T19:08:43.260056+00:00"
   }
  }
 }
