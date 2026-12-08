@@ -1,10 +1,6 @@
 {
- "cuando": "2026-12-08T22:18:16.350433+00:00",
+ "cuando": "2026-12-08T22:33:50.094328+00:00",
  "mercado": {
-  "PS5 Pro": {
-   "mediana": 1200,
-   "anuncios": 7
-  },
   "PS5 con lector": {
    "mediana": 750,
    "anuncios": 68
@@ -12,6 +8,10 @@
   "PS5 Digital": {
    "mediana": 700,
    "anuncios": 26
+  },
+  "PS5 Pro": {
+   "mediana": 1200,
+   "anuncios": 8
   }
  },
  "anuncios": {
@@ -4065,6 +4065,36 @@
    "subido": 1796767530695,
    "segunda_mano": true,
    "detectado": "2026-12-08T22:18:16.350433+00:00"
+  },
+  "qzmm2p4mlyzv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "qzmm2p4mlyzv",
+   "titulo": "PlayStation 5 Slim Digital Edition 30 horas!!!",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-digital-edition-30-horas-1332775780",
+   "ciudad": "Vélez de Benaudalla",
+   "valoraciones": 12,
+   "ventas": 24,
+   "nota": null,
+   "subido": 1796768322115,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T22:33:50.094328+00:00"
+  },
+  "4z48dqve7ljy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "4z48dqve7ljy",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1332775238",
+   "ciudad": "La Alberca",
+   "valoraciones": 6,
+   "ventas": 8,
+   "nota": null,
+   "subido": 1796768175291,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T22:33:50.094328+00:00"
   }
  }
 }
