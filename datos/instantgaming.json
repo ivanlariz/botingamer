@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-08T16:47:37.936103+00:00",
+ "cuando": "2026-12-08T19:47:39.922772+00:00",
  "ofertas": [
   {
    "id": "12335",
@@ -26,12 +26,28 @@
    "imagen": "https://gaming-cdn.com/images/products/1245/616x353/syberia-2-pc-mac-juego-steam-cover.jpg?v=1649154325"
   },
   {
+   "id": "12962",
+   "url": "https://www.instant-gaming.com/es/12962-comprar-gotham-knights-xbox-series-x-s-juego-microsoft-store/",
+   "titulo": "Gotham Knights - XBOX Series X|S",
+   "precio": 9.99,
+   "descuento": 87,
+   "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180"
+  },
+  {
    "id": "8842",
    "url": "https://www.instant-gaming.com/es/8842-comprar-europa-universalis-iv-sounds-from-the-community-kairis-soundtrack-pc-mac-juego-steam/",
    "titulo": "Europa Universalis IV: Sounds from the community - Kairis Soundtrack - PC & Mac (Steam)",
    "precio": 0.99,
    "descuento": 60,
    "imagen": "https://gaming-cdn.com/images/products/8842/616x353/europa-universalis-iv-sounds-from-the-community-kairis-soundtrack-pc-mac-juego-steam-cover.jpg?v=1743430015"
+  },
+  {
+   "id": "20130",
+   "url": "https://www.instant-gaming.com/es/20130-comprar-little-big-adventure-twinsen-s-quest-digital-deluxe-edition-pc-steam/",
+   "titulo": "Little Big Adventure – Twinsen’s Quest Digital Deluxe Edition - PC (Steam)",
+   "precio": 15.99,
+   "descuento": 58,
+   "imagen": "https://gaming-cdn.com/images/products/20130/616x353/little-big-adventure-twinsen-s-quest-digital-deluxe-edition-pc-steam-cover.jpg?v=1755532080"
   },
   {
    "id": "18024",
@@ -130,14 +146,6 @@
    "imagen": "https://gaming-cdn.com/images/products/23128/616x353/gaucho-and-the-grassland-pc-steam-cover.jpg?v=1783075161"
   },
   {
-   "id": "12962",
-   "url": "https://www.instant-gaming.com/es/12962-comprar-gotham-knights-xbox-series-x-s-juego-microsoft-store/",
-   "titulo": "Gotham Knights - XBOX Series X|S",
-   "precio": 9.99,
-   "descuento": 87,
-   "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180"
-  },
-  {
    "id": "13400",
    "url": "https://www.instant-gaming.com/es/13400-comprar-dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store/",
    "titulo": "Dead Island 2 - XBOX One & XBOX Series X|S",
@@ -176,14 +184,6 @@
    "precio": 4.99,
    "descuento": 75,
    "imagen": "https://gaming-cdn.com/images/products/4507/616x353/yakuza-kiwami-2-pc-steam-cover.jpg?v=1770893177"
-  },
-  {
-   "id": "20130",
-   "url": "https://www.instant-gaming.com/es/20130-comprar-little-big-adventure-twinsen-s-quest-digital-deluxe-edition-pc-steam/",
-   "titulo": "Little Big Adventure – Twinsen’s Quest Digital Deluxe Edition - PC (Steam)",
-   "precio": 15.99,
-   "descuento": 58,
-   "imagen": "https://gaming-cdn.com/images/products/20130/616x353/little-big-adventure-twinsen-s-quest-digital-deluxe-edition-pc-steam-cover.jpg?v=1755532080"
   },
   {
    "id": "14682",
