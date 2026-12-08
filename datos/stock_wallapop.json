@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T17:48:15.551360+00:00",
+ "cuando": "2026-12-08T18:01:41.367942+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 725,
-   "anuncios": 74
+   "mediana": 730,
+   "anuncios": 77
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 25
+   "anuncios": 24
   },
   "PS5 Pro": {
    "mediana": 1000,
-   "anuncios": 8
+   "anuncios": 7
   }
  },
  "anuncios": {
@@ -3766,6 +3766,66 @@
    "subido": 1796751224546,
    "segunda_mano": true,
    "detectado": "2026-12-08T17:48:15.551360+00:00"
+  },
+  "p618xkg92xz5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "p618xkg92xz5",
+   "titulo": "Videoconsola PS5 Digital Sony Blanca",
+   "precio": 349.99,
+   "url": "https://es.wallapop.com/item/videoconsola-ps5-digital-sony-blanca-1332675455",
+   "ciudad": "Madrid",
+   "valoraciones": 8,
+   "ventas": 10,
+   "nota": null,
+   "subido": 1796752408768,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T18:01:41.367942+00:00"
+  },
+  "x6qqr47ld56y": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "x6qqr47ld56y",
+   "titulo": "Videoconsola PS5 con Lector de Discos Blanca",
+   "precio": 399.99,
+   "url": "https://es.wallapop.com/item/videoconsola-ps5-con-lector-de-discos-blanca-1332675190",
+   "ciudad": "Madrid",
+   "valoraciones": 8,
+   "ventas": 10,
+   "nota": null,
+   "subido": 1796752371901,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T18:01:41.367942+00:00"
+  },
+  "w67vq720v56x": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "w67vq720v56x",
+   "titulo": "PlayStation 5 Digital Edition + 2 Mandos",
+   "precio": 620.0,
+   "url": "https://es.wallapop.com/item/playstation-5-digital-edition---2-mandos-1332672352",
+   "ciudad": "Salamanca",
+   "valoraciones": 20,
+   "ventas": 3,
+   "nota": null,
+   "subido": 1796751962138,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T18:01:41.367942+00:00"
+  },
+  "x6qqr4gowo6y": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "x6qqr4gowo6y",
+   "titulo": "PlayStation 5 (PS5) con caja y firmware 13.60",
+   "precio": 690.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-con-caja-y-firmware-13-60-1332655766",
+   "ciudad": "Valencia",
+   "valoraciones": 18,
+   "ventas": 12,
+   "nota": null,
+   "subido": 1796749737043,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T18:01:41.367942+00:00"
   }
  }
 }
