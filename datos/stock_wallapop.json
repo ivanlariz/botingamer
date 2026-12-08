@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-08T00:03:11.282142+00:00",
+ "cuando": "2026-12-08T00:18:16.845899+00:00",
  "mercado": {
+  "PS5 Pro": {
+   "mediana": 1125,
+   "anuncios": 6
+  },
   "PS5 con lector": {
    "mediana": 750,
    "anuncios": 73
-  },
-  "PS5 Pro": {
-   "mediana": 1250,
-   "anuncios": 5
   },
   "PS5 Digital": {
    "mediana": 778,
@@ -2863,6 +2863,21 @@
    "subido": 1796687473557,
    "segunda_mano": true,
    "detectado": "2026-12-08T00:03:11.282142+00:00"
+  },
+  "pzpkvdlwn4j3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "pzpkvdlwn4j3",
+   "titulo": "PS5 pro",
+   "precio": 579.0,
+   "url": "https://es.wallapop.com/item/ps5-pro-1332390474",
+   "ciudad": "Las Palmas de Gran Canaria",
+   "valoraciones": 19,
+   "ventas": 33,
+   "nota": null,
+   "subido": 1796688709885,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T00:18:16.845899+00:00"
   }
  }
 }
