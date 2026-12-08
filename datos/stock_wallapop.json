@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T13:48:13.024372+00:00",
+ "cuando": "2026-12-08T14:03:27.647470+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 74
+   "anuncios": 75
+  },
+  "PS5 Pro": {
+   "mediana": 950,
+   "anuncios": 12
   },
   "PS5 Digital": {
    "mediana": 700,
    "anuncios": 20
-  },
-  "PS5 Pro": {
-   "mediana": 900,
-   "anuncios": 11
   }
  },
  "anuncios": {
@@ -3436,6 +3436,36 @@
    "subido": 1796736507517,
    "segunda_mano": true,
    "detectado": "2026-12-08T13:48:13.024372+00:00"
+  },
+  "qjwrm7vy746o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrm7vy746o",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1332579653",
+   "ciudad": "Las Rozas de Madrid",
+   "valoraciones": 6,
+   "ventas": 6,
+   "nota": null,
+   "subido": 1796738254100,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T14:03:27.647470+00:00"
+  },
+  "x6qqr4w3k56y": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "x6qqr4w3k56y",
+   "titulo": "PS5 (PlayStation 5) Edición Disco",
+   "precio": 540.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-edicion-disco-1332573742",
+   "ciudad": "Palma de Mallorca",
+   "valoraciones": 38,
+   "ventas": 54,
+   "nota": null,
+   "subido": 1796737517324,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T14:03:27.647470+00:00"
   }
  }
 }

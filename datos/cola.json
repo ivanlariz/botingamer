@@ -6052,53 +6052,6 @@
   "puntos": 111.1
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1595140",
-  "titulo": "PS4 Little Nightmares III",
-  "precio": 22.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1595140)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-little-nightmares-iii-1595140.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_150504676/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS4",
-  "ean": "3391892036084",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4e0cc49f",
-  "slug": "ps4-little-nightmares-iii-4e0cc49f",
-  "precio_ref": 37.95,
-  "ref": "tienda",
-  "descuento": 40,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    37.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-08T05:18:26.509087+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-04",
-    22.99
-   ],
-   [
-    "2026-12-07",
-    33.99
-   ],
-   [
-    "2026-12-07",
-    22.9
-   ]
-  ],
-  "ahorro": 15.05,
-  "puntos": 111.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "108579",
   "titulo": "PGA Tour 2K25 GKC",
@@ -42107,57 +42060,6 @@
   "puntos": 32.3
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1457645",
-  "titulo": "Nintendo Switch Dragon Ball Xenoverse 2 (Código en la caja)",
-  "precio": 15.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1457645)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-dragon-ball-xenoverse-2-c%C3%B3digo-de-descarga-1457645.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_106991396/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "3391892005295",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4618ee45",
-  "slug": "nintendo-switch-dragon-ball-xenoverse-2-codigo-en-la-caja-4618ee45",
-  "precio_ref": 19.99,
-  "ref": "tienda",
-  "descuento": 20,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-08T02:03:13.647340+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-04",
-    15.99
-   ],
-   [
-    "2026-12-06",
-    19.99
-   ],
-   [
-    "2026-12-07",
-    16.2
-   ],
-   [
-    "2026-12-08",
-    15.99
-   ]
-  ],
-  "ahorro": 4.0,
-  "puntos": 32.2
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "77819",
   "titulo": "The Bluecoats: North & South",
@@ -42343,6 +42245,57 @@
   "historial": [
    [
     "2026-12-04",
+    15.99
+   ]
+  ],
+  "ahorro": 4.0,
+  "puntos": 32.2
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1457645",
+  "titulo": "Nintendo Switch Dragon Ball Xenoverse 2 (Código en la caja)",
+  "precio": 15.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1457645)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-dragon-ball-xenoverse-2-c%25C3%25B3digo-de-descarga-1457645.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_106991396/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "3391892005295",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4618ee45",
+  "slug": "nintendo-switch-dragon-ball-xenoverse-2-codigo-en-la-caja-4618ee45",
+  "precio_ref": 19.99,
+  "ref": "tienda",
+  "descuento": 20,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    19.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-08T14:03:35.568577+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-04",
+    15.99
+   ],
+   [
+    "2026-12-06",
+    19.99
+   ],
+   [
+    "2026-12-07",
+    16.2
+   ],
+   [
+    "2026-12-08",
     15.99
    ]
   ],
@@ -42729,7 +42682,7 @@
   "ref": "historial",
   "descuento": 17,
   "minimo_historico": true,
-  "visto": "2026-12-08T02:03:13.664927+00:00",
+  "visto": "2026-12-08T14:03:35.581900+00:00",
   "desde": "2026-12-08",
   "historial": [
    [
@@ -51855,53 +51808,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1611590",
-  "titulo": "PS5 The Relic First Guardian",
-  "precio": 46.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1611590)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-the-relic-first-guardian-1611590.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_165976212/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "5061005782938",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "87d233e0",
-  "slug": "ps5-the-relic-first-guardian-87d233e0",
-  "precio_ref": 51.95,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    51.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-08T02:03:13.649167+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-04",
-    54.99
-   ],
-   [
-    "2026-12-07",
-    47.99
-   ],
-   [
-    "2026-12-08",
-    46.99
-   ]
-  ],
-  "ahorro": 4.96,
-  "puntos": 17.9
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1672783",
   "titulo": "Nintendo Switch Legacy of Kain: Defiance Remastered (Ed. Deluxe) (Código de descarga)",
   "precio": 44.99,
@@ -51937,6 +51843,53 @@
    ]
   ],
   "ahorro": 5.0,
+  "puntos": 17.9
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1611590",
+  "titulo": "PS5 The Relic First Guardian",
+  "precio": 46.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1611590)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-the-relic-first-guardian-1611590.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_165976212/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5061005782938",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "87d233e0",
+  "slug": "ps5-the-relic-first-guardian-87d233e0",
+  "precio_ref": 51.95,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    51.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-08T14:03:35.570361+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-04",
+    54.99
+   ],
+   [
+    "2026-12-07",
+    47.99
+   ],
+   [
+    "2026-12-08",
+    46.99
+   ]
+  ],
+  "ahorro": 4.96,
   "puntos": 17.9
  },
  {
