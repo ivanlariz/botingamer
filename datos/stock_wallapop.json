@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T02:18:12.045862+00:00",
+ "cuando": "2026-12-08T02:33:08.298484+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 78
+   "anuncios": 81
   },
   "PS5 Pro": {
-   "mediana": 1250,
-   "anuncios": 5
+   "mediana": 1150,
+   "anuncios": 4
   },
   "PS5 Digital": {
    "mediana": 780,
-   "anuncios": 30
+   "anuncios": 29
   }
  },
  "anuncios": {
@@ -2878,6 +2878,21 @@
    "subido": 1796688709885,
    "segunda_mano": true,
    "detectado": "2026-12-08T00:18:16.845899+00:00"
+  },
+  "36e5q8q83v6d": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "36e5q8q83v6d",
+   "titulo": "PS5 (PlayStation 5) con lector 825GB",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-con-lector-825gb-1332403163",
+   "ciudad": "Mislata",
+   "valoraciones": 5,
+   "ventas": 8,
+   "nota": null,
+   "subido": 1796696511272,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T02:33:08.298484+00:00"
   }
  }
 }
