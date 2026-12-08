@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T18:24:01.634692+00:00",
+ "cuando": "2026-12-08T18:33:15.665592+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 79
+   "anuncios": 78
+  },
+  "PS5 Pro": {
+   "mediana": 1200,
+   "anuncios": 5
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 25
-  },
-  "PS5 Pro": {
-   "mediana": 1100,
-   "anuncios": 4
+   "anuncios": 24
   }
  },
  "anuncios": {
@@ -3828,6 +3828,21 @@
    "subido": 1796749737043,
    "segunda_mano": true,
    "detectado": "2026-12-08T18:01:41.367942+00:00"
+  },
+  "pj948xwoo06e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pj948xwoo06e",
+   "titulo": "Consola PlayStation 5 (PS5) con lector de disco",
+   "precio": 620.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-lector-de-disco-1332687685",
+   "ciudad": "Algete",
+   "valoraciones": 13,
+   "ventas": 15,
+   "nota": null,
+   "subido": 1796754014531,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T18:33:15.665592+00:00"
   }
  }
 }
