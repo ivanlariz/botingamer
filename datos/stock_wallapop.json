@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T12:33:15.084873+00:00",
+ "cuando": "2026-12-08T12:48:19.783674+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 75
+   "anuncios": 79
   },
   "PS5 Pro": {
    "mediana": 1100,
-   "anuncios": 8
+   "anuncios": 7
   },
   "PS5 Digital": {
-   "mediana": 725,
-   "anuncios": 19
+   "mediana": 690,
+   "anuncios": 18
   }
  },
  "anuncios": {
@@ -3311,6 +3311,21 @@
    "subido": 1796732064451,
    "segunda_mano": true,
    "detectado": "2026-12-08T12:33:15.084873+00:00"
+  },
+  "8z88yw239rz3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8z88yw239rz3",
+   "titulo": "PlayStation 5",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/playstation-5-1332546922",
+   "ciudad": "Areeta",
+   "valoraciones": 58,
+   "ventas": 73,
+   "nota": null,
+   "subido": 1796733756686,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T12:48:19.783674+00:00"
   }
  }
 }
