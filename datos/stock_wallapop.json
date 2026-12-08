@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T20:33:47.755855+00:00",
+ "cuando": "2026-12-08T20:48:26.467746+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 74
+   "anuncios": 70
   },
   "PS5 Digital": {
-   "mediana": 740,
-   "anuncios": 23
+   "mediana": 732,
+   "anuncios": 24
   },
   "PS5 Pro": {
    "mediana": 1200,
-   "anuncios": 5
+   "anuncios": 7
   }
  },
  "anuncios": {
@@ -4003,6 +4003,21 @@
    "subido": 1796761379875,
    "segunda_mano": true,
    "detectado": "2026-12-08T20:33:47.755855+00:00"
+  },
+  "nz087y9yyr6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nz087y9yyr6o",
+   "titulo": "PlayStation 5 Slim",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1332749599",
+   "ciudad": "Torre-Pacheco",
+   "valoraciones": 5,
+   "ventas": 2,
+   "nota": null,
+   "subido": 1796762566298,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T20:48:26.467746+00:00"
   }
  }
 }
