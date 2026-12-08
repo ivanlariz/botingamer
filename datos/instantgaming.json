@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-08T04:32:37.302401+00:00",
+ "cuando": "2026-12-08T07:32:38.954024+00:00",
  "ofertas": [
   {
    "id": "12335",
@@ -18,20 +18,20 @@
    "imagen": "https://gaming-cdn.com/images/products/1245/616x353/syberia-2-pc-mac-juego-steam-cover.jpg?v=1649154325"
   },
   {
-   "id": "13905",
-   "url": "https://www.instant-gaming.com/es/13905-comprar-exoprimal-xbox-series-x-s-xbox-one-juego-microsoft-store/",
-   "titulo": "Exoprimal - XBOX One & XBOX Series X|S",
-   "precio": 14.99,
-   "descuento": 75,
-   "imagen": "https://gaming-cdn.com/images/products/13905/616x353/exoprimal-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739358080"
+   "id": "15004",
+   "url": "https://www.instant-gaming.com/es/15004-comprar-ea-sports-fc-24-5900-fc-points-5900-fc-pc-juego-ea-app/",
+   "titulo": "EA Sports FC 24 - 5900 FC Points - PC (EA App)",
+   "precio": 8.99,
+   "descuento": 82,
+   "imagen": "https://gaming-cdn.com/images/products/15004/616x353/ea-sports-fc-24-5900-fc-points-5900-fc-pc-juego-ea-app-cover.jpg?v=1718719089"
   },
   {
-   "id": "17983",
-   "url": "https://www.instant-gaming.com/es/17983-comprar-lego-horizon-adventures-digital-deluxe-edition-digital-deluxe-edition-pc-juego-steam-us-ca/",
-   "titulo": "LEGO Horizon Adventures - Digital Deluxe Edition - PC (Steam)",
-   "precio": 14.99,
-   "descuento": 70,
-   "imagen": "https://gaming-cdn.com/images/products/17983/616x353/lego-horizon-adventures-digital-deluxe-edition-digital-deluxe-edition-pc-juego-steam-us-ca-cover.jpg?v=1731918412"
+   "id": "18024",
+   "url": "https://www.instant-gaming.com/es/18024-comprar-avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store/",
+   "titulo": "Avowed Premium Upgrade Edition - PC & XBOX Series X|S (Microsoft Store)",
+   "precio": 4.99,
+   "descuento": 83,
+   "imagen": "https://gaming-cdn.com/images/products/18024/616x353/avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1783932162"
   },
   {
    "id": "10495",
@@ -66,14 +66,6 @@
    "imagen": "https://gaming-cdn.com/images/products/14275/616x353/arkanoid-eternal-battle-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1738596133"
   },
   {
-   "id": "15004",
-   "url": "https://www.instant-gaming.com/es/15004-comprar-ea-sports-fc-24-5900-fc-points-5900-fc-pc-juego-ea-app/",
-   "titulo": "EA Sports FC 24 - 5900 FC Points - PC (EA App)",
-   "precio": 8.99,
-   "descuento": 82,
-   "imagen": "https://gaming-cdn.com/images/products/15004/616x353/ea-sports-fc-24-5900-fc-points-5900-fc-pc-juego-ea-app-cover.jpg?v=1718719089"
-  },
-  {
    "id": "14383",
    "url": "https://www.instant-gaming.com/es/14383-comprar-lego-2k-drive-awesome-edition-awesome-edition-xbox-series-x-s-xbox-one-juego-microsoft-store-estados-unidos/",
    "titulo": "LEGO 2K Drive Awesome Edition - XBOX One & XBOX Series X|S",
@@ -96,6 +88,14 @@
    "precio": 7.99,
    "descuento": 65,
    "imagen": "https://gaming-cdn.com/images/products/20483/616x353/lumo-2-pc-steam-cover.jpg?v=1761026369"
+  },
+  {
+   "id": "13905",
+   "url": "https://www.instant-gaming.com/es/13905-comprar-exoprimal-xbox-series-x-s-xbox-one-juego-microsoft-store/",
+   "titulo": "Exoprimal - XBOX One & XBOX Series X|S",
+   "precio": 14.99,
+   "descuento": 75,
+   "imagen": "https://gaming-cdn.com/images/products/13905/616x353/exoprimal-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739358080"
   },
   {
    "id": "23128",
@@ -178,14 +178,6 @@
    "imagen": "https://gaming-cdn.com/images/products/14682/616x353/the-expanse-a-telltale-series-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1749408959"
   },
   {
-   "id": "18024",
-   "url": "https://www.instant-gaming.com/es/18024-comprar-avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store/",
-   "titulo": "Avowed Premium Upgrade Edition - PC & XBOX Series X|S (Microsoft Store)",
-   "precio": 4.99,
-   "descuento": 83,
-   "imagen": "https://gaming-cdn.com/images/products/18024/616x353/avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1783932162"
-  },
-  {
    "id": "14683",
    "url": "https://www.instant-gaming.com/es/14683-comprar-the-expanse-a-telltale-series-deluxe-edition-deluxe-edition-xbox-one-juego-microsoft-store-estados-unidos/",
    "titulo": "The Expanse: A Telltale Series - Deluxe Edition - XBOX One",
@@ -200,6 +192,14 @@
    "precio": 4.99,
    "descuento": 89,
    "imagen": "https://gaming-cdn.com/images/products/14618/616x353/the-settlers-new-allies-deluxe-edition-deluxe-edition-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1738333808"
+  },
+  {
+   "id": "17983",
+   "url": "https://www.instant-gaming.com/es/17983-comprar-lego-horizon-adventures-digital-deluxe-edition-digital-deluxe-edition-pc-juego-steam-us-ca/",
+   "titulo": "LEGO Horizon Adventures - Digital Deluxe Edition - PC (Steam)",
+   "precio": 14.99,
+   "descuento": 70,
+   "imagen": "https://gaming-cdn.com/images/products/17983/616x353/lego-horizon-adventures-digital-deluxe-edition-digital-deluxe-edition-pc-juego-steam-us-ca-cover.jpg?v=1731918412"
   },
   {
    "id": "5056",
