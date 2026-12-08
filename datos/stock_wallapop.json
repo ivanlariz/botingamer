@@ -1,12 +1,12 @@
 {
- "cuando": "2026-12-08T12:02:31.741456+00:00",
+ "cuando": "2026-12-08T12:05:30.250090+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 730,
    "anuncios": 73
   },
   "PS5 Digital": {
-   "mediana": 740,
+   "mediana": 725,
    "anuncios": 22
   },
   "PS5 Pro": {
@@ -3264,6 +3264,21 @@
    "subido": 1796730817196,
    "segunda_mano": true,
    "detectado": "2026-12-08T12:02:31.741456+00:00"
+  },
+  "e65q4pp7ng6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "e65q4pp7ng6o",
+   "titulo": "PS5 Sony PlayStation 5 Standard 825 GB con lector",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/ps5-sony-playstation-5-standard-825-gb-con-lector-1332527500",
+   "ciudad": "Almendralejo",
+   "valoraciones": 15,
+   "ventas": 24,
+   "nota": null,
+   "subido": 1796731339377,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T12:05:30.250090+00:00"
   }
  }
 }

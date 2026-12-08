@@ -5100,53 +5100,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1569110",
-  "titulo": "PS5 Elden Ring: Shadow Of The Erdtree",
-  "precio": 44.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1569110)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-elden-ring-shadow-of-the-erdtree-1569110.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_141086843/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3391892030983",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "eacc9080",
-  "slug": "ps5-elden-ring-shadow-of-the-erdtree-eacc9080",
-  "precio_ref": 69.95,
-  "ref": "tienda",
-  "descuento": 36,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    69.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-08T01:23:14.203582+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-04",
-    47.99
-   ],
-   [
-    "2026-12-07",
-    66.99
-   ],
-   [
-    "2026-12-07",
-    44.9
-   ]
-  ],
-  "ahorro": 25.05,
-  "puntos": 117.4
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1459054",
   "titulo": "PS4 Elden Ring (Ed. Standard)",
   "precio": 18.9,
