@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T11:18:11.591552+00:00",
+ "cuando": "2026-12-08T11:24:46.724646+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 699,
-   "anuncios": 23
-  },
   "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 74
+   "mediana": 749,
+   "anuncios": 76
+  },
+  "PS5 Digital": {
+   "mediana": 694,
+   "anuncios": 22
   },
   "PS5 Pro": {
    "mediana": 1100,
-   "anuncios": 10
+   "anuncios": 9
   }
  },
  "anuncios": {
@@ -3217,6 +3217,21 @@
    "subido": 1796727570886,
    "segunda_mano": true,
    "detectado": "2026-12-08T11:11:41.157323+00:00"
+  },
+  "p618xk8nwgz5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "p618xk8nwgz5",
+   "titulo": "PlayStation 5 (PS5) Edición Spider-Man",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-edicion-spider-man-1332507907",
+   "ciudad": "Las Casas",
+   "valoraciones": 23,
+   "ventas": 23,
+   "nota": null,
+   "subido": 1796728961660,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T11:24:46.724646+00:00"
   }
  }
 }
