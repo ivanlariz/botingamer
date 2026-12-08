@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-08T20:21:35.601583+00:00",
+ "cuando": "2026-12-08T20:33:47.755855+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 750,
    "anuncios": 74
   },
   "PS5 Digital": {
-   "mediana": 720,
-   "anuncios": 24
+   "mediana": 740,
+   "anuncios": 23
   },
   "PS5 Pro": {
    "mediana": 1200,
@@ -3988,6 +3988,21 @@
    "subido": 1796759223866,
    "segunda_mano": true,
    "detectado": "2026-12-08T20:03:14.558925+00:00"
+  },
+  "w67vq7qm2y6x": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67vq7qm2y6x",
+   "titulo": "PlayStation 5 (Con lector de discos)",
+   "precio": 625.0,
+   "url": "https://es.wallapop.com/item/playstation-5-con-lector-de-discos-1332743476",
+   "ciudad": "Torrejón de la Calzada",
+   "valoraciones": 30,
+   "ventas": 30,
+   "nota": null,
+   "subido": 1796761379875,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T20:33:47.755855+00:00"
   }
  }
 }
