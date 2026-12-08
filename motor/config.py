@@ -91,7 +91,7 @@ AMAZON_TAG = "botingamer-21"
 # --- Reglas de publicación ---
 ZONA = "Europe/Madrid"
 HORA_INICIO = 9      # primera hora en la que se publica
-HORA_FIN = 23        # a partir de esta hora no se publica
+HORA_FIN = 24        # se publica hasta medianoche; de 0 a 9 descansa
 MAX_POR_PASADA = 1   # la pasada es cada 15 min -> hasta 4 posts/hora (~56 al día)
 DESCUENTO_MINIMO = 15        # % de rebaja respecto al precio de referencia
 DESCUENTO_ENTRE_TIENDAS = 10  # % más barato que la tienda más barata de las demás (mismo EAN)

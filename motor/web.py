@@ -805,7 +805,7 @@ def pagina_alertas() -> str:
 
 <section class="texto"><h2>Dos formas de seguir Botín Gamer</h2>
 <table class="comparador"><thead><tr><th></th><th>Qué recibes</th><th>Para quién</th></tr></thead><tbody>
-<tr><td><b>📢 Canal de Telegram</b><br><a href="https://t.me/{CANAL}">@{CANAL}</a></td><td>Los mejores chollos de todo tipo, uno cada 15 minutos de 9:00 a 23:00. Igual para todos.</td><td>Quien quiere verlo todo.</td></tr>
+<tr><td><b>📢 Canal de Telegram</b><br><a href="https://t.me/{CANAL}">@{CANAL}</a></td><td>Los mejores chollos de todo tipo, uno cada 15 minutos de 9:00 a 0:00. Igual para todos.</td><td>Quien quiere verlo todo.</td></tr>
 <tr><td><b>🔔 Alertas personales</b><br><a href="https://t.me/{BOT}">@{BOT}</a></td><td>Solo lo que tú pides, por privado en Telegram: por ejemplo, solo Switch 2 o solo el DualSense por menos de 50 €.</td><td>Quien busca algo concreto.</td></tr>
 </tbody></table>
 <p>Puedes combinarlas: seguir el canal y además tener alertas. Si solo quieres tus alertas, silencia el canal (en Telegram: abre el canal › los tres puntos › <em>Silenciar</em>).</p></section>
@@ -830,7 +830,7 @@ def pagina_alertas() -> str:
 <h2>Desde cualquier ficha</h2><p>En cada chollo de la web y en cada post del canal tienes el botón <b>«🔔 Avísame si baja»</b>: abre el bot con ese producto ya elegido y te avisamos si baja todavía más.</p>
 <h2>Tus datos</h2><p>Solo guardamos tu identificador de Telegram y lo que nos pides vigilar, para poder escribirte. Puedes borrarlo todo cuando quieras con <code>/borrar todo</code>.</p></section>
 {faq_html(preguntas)}
-<section class="banda"><div><h2>¿Prefieres verlo todo?</h2><p>En el canal publicamos los mejores chollos del día, de 9:00 a 23:00.</p></div><a class="btn-oro" href="https://t.me/{CANAL}">Unirme en Telegram</a></section></div>
+<section class="banda"><div><h2>¿Prefieres verlo todo?</h2><p>En el canal publicamos los mejores chollos del día, de 9:00 a 0:00.</p></div><a class="btn-oro" href="https://t.me/{CANAL}">Unirme en Telegram</a></section></div>
 {migas_ld([("Inicio", "/"), ("Alertas", "/alertas/")])}"""
     return pagina(f"Alertas de precio de videojuegos y consolas en Telegram | {config.MARCA}", cuerpo,
                   "Crea alertas de precio gratis en Telegram: solo Switch 2, solo PS5 o el juego que buscas. Te avisamos por privado cuando baje.", "/alertas/")
