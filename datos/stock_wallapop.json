@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-08T08:03:19.996491+00:00",
+ "cuando": "2026-12-08T08:18:24.286958+00:00",
  "mercado": {
+  "PS5 con lector": {
+   "mediana": 710,
+   "anuncios": 80
+  },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 26
-  },
-  "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 78
+   "anuncios": 27
   },
   "PS5 Pro": {
    "mediana": 1050,
@@ -2955,6 +2955,36 @@
    "subido": 1796715113984,
    "segunda_mano": true,
    "detectado": "2026-12-08T07:48:24.668643+00:00"
+  },
+  "pzpkvg8p39j3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pzpkvg8p39j3",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 680.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1332424226",
+   "ciudad": "Pamplona/Iruña",
+   "valoraciones": 27,
+   "ventas": 22,
+   "nota": null,
+   "subido": 1796717195704,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T08:18:24.286958+00:00"
+  },
+  "wzvgx09pk7zl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzvgx09pk7zl",
+   "titulo": "PlayStation 5 Slim 1TB",
+   "precio": 585.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-1332423041",
+   "ciudad": "Fuente Alamo",
+   "valoraciones": 6,
+   "ventas": 0,
+   "nota": null,
+   "subido": 1796716973810,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T08:18:24.286958+00:00"
   }
  }
 }
