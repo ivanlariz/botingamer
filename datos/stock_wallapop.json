@@ -1,12 +1,12 @@
 {
- "cuando": "2026-12-08T19:36:59.822780+00:00",
+ "cuando": "2026-12-08T19:41:19.740942+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 81
+   "anuncios": 78
   },
   "PS5 Digital": {
-   "mediana": 764,
+   "mediana": 750,
    "anuncios": 22
   },
   "PS5 Pro": {
@@ -3910,6 +3910,36 @@
    "subido": 1796757478540,
    "segunda_mano": true,
    "detectado": "2026-12-08T19:33:16.877099+00:00"
+  },
+  "wzyrdxm91565": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzyrdxm91565",
+   "titulo": "PS5 (PlayStation 5) con caja original",
+   "precio": 500.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-con-caja-original-1332723292",
+   "ciudad": "Sant Boi de Llobregat",
+   "valoraciones": 24,
+   "ventas": 27,
+   "nota": null,
+   "subido": 1796758546364,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T19:41:19.740942+00:00"
+  },
+  "pzpkvglw04j3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "pzpkvglw04j3",
+   "titulo": "Ps5 digital edition",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-digital-edition-1332722202",
+   "ciudad": "Vitoria-Gasteiz",
+   "valoraciones": 9,
+   "ventas": 3,
+   "nota": null,
+   "subido": 1796758416701,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T19:41:19.740942+00:00"
   }
  }
 }
