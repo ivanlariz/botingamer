@@ -681,7 +681,8 @@ def guion_radar_dia() -> tuple[list, str]:
         for a in tanda:
             d.rounded_rectangle((60, y, W - 60, y + 250), radius=30, fill=AZUL)
             d.text((100, y + 30), a["tienda"], font=_f("Anton-Regular.ttf", 66), fill=BLANCO)
-            d.text((100, y + 140), f"{a['modelo']} · {_e(a['precio'])}", font=_f("Barlow-Bold.ttf", 46), fill=ORO)
+            d.text((100, y + 140), f"{a['modelo']} · {_e(a['precio'])}" + (" · vendedor externo" if a.get("marketplace") else ""),
+                   font=_f("Barlow-Bold.ttf", 46), fill=ORO)
             horas = f"{a['ini']:%H:%M} – {a['fin']:%H:%M}" if a["fin"] else f"desde las {a['ini']:%H:%M}"
             d.text((W - 100, y + 70), horas, font=_f("Anton-Regular.ttf", 60), fill=BLANCO, anchor="rm")
             if a["fin"]:
@@ -691,7 +692,8 @@ def guion_radar_dia() -> tuple[list, str]:
             y += 280
         voz = []
         for a in tanda[:3]:
-            v = f"En {a['tienda']}, la {a['modelo']} a {_num(a['precio'])} euros"
+            v = (f"En {a['tienda']}" + (", de un vendedor externo" if a.get("marketplace") else "")
+                 + f", la {a['modelo']} a {_num(a['precio'])} euros")
             v += (f": la vimos a las {a['ini']:%H:%M} y a las {a['fin']:%H:%M} ya estaba agotada." if a["fin"]
                   else f": la vimos a las {a['ini']:%H:%M} y aún queda.")
             voz.append(v)
@@ -715,7 +717,8 @@ def guion_radar_dia() -> tuple[list, str]:
                            "Para no perderte la próxima, únete gratis a nuestro canal de Telegram: te avisamos al momento. "
                            "El enlace está en el perfil. ¿Tú llegaste a ver alguna?"))
 
-    lineas = "\n".join(f"📍 {a['tienda']} · {a['modelo']} · {_e(a['precio'])} · "
+    lineas = "\n".join(f"📍 {a['tienda']}" + (f" (Marketplace: {a['marketplace']})" if a.get("marketplace") else "")
+                        + f" · {a['modelo']} · {_e(a['precio'])} · "
                         + (f"{a['ini']:%H:%M} → {a['fin']:%H:%M} (duró {_dura(a['minutos'])})" if a["fin"]
                            else f"desde las {a['ini']:%H:%M}, sin agotar aún")
                         for a in avisos)
