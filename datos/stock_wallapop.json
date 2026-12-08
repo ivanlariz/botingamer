@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T09:03:25.920065+00:00",
+ "cuando": "2026-12-08T09:18:08.919435+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 710,
-   "anuncios": 80
+   "mediana": 700,
+   "anuncios": 82
+  },
+  "PS5 Pro": {
+   "mediana": 1000,
+   "anuncios": 7
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 28
-  },
-  "PS5 Pro": {
-   "mediana": 1025,
-   "anuncios": 6
+   "anuncios": 26
   }
  },
  "anuncios": {
@@ -3061,6 +3061,21 @@
    "subido": 1796719648097,
    "segunda_mano": true,
    "detectado": "2026-12-08T09:03:25.920065+00:00"
+  },
+  "mzn39ol280jn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "mzn39ol280jn",
+   "titulo": "Consola Sony PlayStation 5 Pro (PS5 Pro)",
+   "precio": 920.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-pro-ps5-pro-1332443049",
+   "ciudad": "Sabadell",
+   "valoraciones": 13,
+   "ventas": 25,
+   "nota": null,
+   "subido": 1796720736704,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T09:18:08.919435+00:00"
   }
  }
 }
