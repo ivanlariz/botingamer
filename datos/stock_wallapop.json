@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-08T19:18:20.712568+00:00",
+ "cuando": "2026-12-08T19:33:16.877099+00:00",
  "mercado": {
+  "PS5 Digital": {
+   "mediana": 764,
+   "anuncios": 22
+  },
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 79
-  },
-  "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 21
+   "anuncios": 81
   },
   "PS5 Pro": {
    "mediana": 1200,
@@ -2762,7 +2762,8 @@
    "nota": null,
    "subido": 1796683295498,
    "segunda_mano": true,
-   "detectado": "2026-12-07T22:48:06.112914+00:00"
+   "detectado": "2026-12-07T22:48:06.112914+00:00",
+   "fuera": "2026-12-08T19:33:16.877099+00:00"
   },
   "3zlmo0qpm2jx": {
    "tienda": "Wallapop",
@@ -3304,7 +3305,8 @@
    "nota": null,
    "subido": 1796732715654,
    "segunda_mano": true,
-   "detectado": "2026-12-08T12:33:15.084873+00:00"
+   "detectado": "2026-12-08T12:33:15.084873+00:00",
+   "fuera": "2026-12-08T19:33:16.877099+00:00"
   },
   "qzmm2oodqyzv": {
    "tienda": "Wallapop",
@@ -3893,6 +3895,21 @@
    "subido": 1796757014704,
    "segunda_mano": true,
    "detectado": "2026-12-08T19:15:00.810970+00:00"
+  },
+  "x6qqr4p0xn6y": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "x6qqr4p0xn6y",
+   "titulo": "PS5 (PlayStation 5) Digital Edition",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-digital-edition-1332714466",
+   "ciudad": "Córdoba",
+   "valoraciones": 30,
+   "ventas": 34,
+   "nota": null,
+   "subido": 1796757478540,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T19:33:16.877099+00:00"
   }
  }
 }
