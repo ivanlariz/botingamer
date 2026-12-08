@@ -13,7 +13,7 @@ from zoneinfo import ZoneInfo
 
 from collections import Counter
 
-from motor import config, consolas, detector, gratis, indexnow, facebook, retro, stock, telegram, web, whatsapp
+from motor import config, consolas, detector, gratis, indexnow, facebook, retro, stock, telegram, web, whatsapp, youtube
 from motor.fuentes import aliexpress, instantgaming, manuales, stock_web, tradedoubler, wallapop
 
 COLA = config.DATOS / "cola.json"
@@ -257,6 +257,10 @@ def publicar():
             retro.publicar(en_horario())
         except Exception as e:
             print(f"[retro] no se pudo publicar: {type(e).__name__}: {e}")
+        try:
+            youtube.publicar(en_horario())
+        except Exception as e:
+            print(f"[youtube] no se pudo publicar: {type(e).__name__}: {e}")
     # Wallapop ya no sale en el canal (decisión del usuario, 5-dic-2026): solo en la web /stock-ps5/.
     # El canal avisa solo del stock nuevo en tiendas. Se vacía la cola para que no se acumule.
     detector.guardar(stock.WALLAPOP_PENDIENTES, [])
