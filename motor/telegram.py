@@ -84,6 +84,8 @@ def teclado(c: dict) -> dict:
 _PC = re.compile(r"\b(teclado|rat[oó]n|monitor|gr[aá]fica|rtx|radeon|ssd|nvme|port[aá]til gaming|pc gaming|"
                  r"alfombrilla|webcam|micr[oó]fono|silla gaming|torre|placa base|procesador|ryzen|intel core|steam deck)\b", re.I)
 
+CHOLLAZO_PC = 50  # % de descuento a partir del cual la informática sí sale también en el canal principal
+
 
 # Retro: consolitas y emuladores portátiles, mini consolas y todo lo de los 2000 para atrás (petición 6-dic-2026)
 _RETRO = re.compile(r"\b(retro|evercade|anbernic|miyoo|retroid|trimui|powkiddy|8bitdo|consolita|mini ?consola|"
@@ -114,7 +116,27 @@ def nichos(c: dict) -> list[str]:
     return fuera
 
 
+# Lo que, aunque suene a PC, interesa también a los de consola: juegos, Steam Deck y auriculares
+_NO_SOLO_PC = re.compile(r"\b(juego|steam deck|key|clave|steam|auriculares|cascos|headset)\b", re.I)
+
+
+def solo_pc(c: dict) -> bool:
+    """Informática (teclados, monitores, SSD, gráficas…): va solo a @BotinGamerPC, no al canal principal,
+    salvo que sea un chollazo (petición 8-dic-2026: «no metas tanto de informática»)."""
+    if config.MODO != "produccion" or not config.CANAL_PC or es_retro(c):
+        return False
+    from motor.web import plat_slug
+    if plat_slug(c) not in ("", "pc"):
+        return False
+    titulo = c.get("titulo", "")
+    if not _PC.search(titulo) or _NO_SOLO_PC.search(titulo):
+        return False
+    return (c.get("descuento") or 0) < CHOLLAZO_PC
+
+
 def publicar(c: dict) -> bool:
+    if solo_pc(c):
+        return enviar(c, config.CANAL_PC)
     chat = destino()
     if not chat or not config.TOKEN:
         print(f"[telegram] sin destino (MODO={config.MODO}); no se publica: {c['titulo']}")
