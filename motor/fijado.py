@@ -120,6 +120,33 @@ def cambiar_imagen() -> None:
     r.raise_for_status()
 
 
+# tercer fijado: aviso de stock de PS5 (campaña de stock, 8-dic-2026). Se fija el último, así sale arriba.
+STOCK = (
+    "🚨 <b>STOCK DE PS5: ACTIVA LAS NOTIFICACIONES</b>\n\n"
+    "Cuando la PS5 vuelve a una tienda a precio normal suele agotarse en minutos. "
+    "Vigilamos MediaMarkt, Xtralife, GAME, PS Direct y más cada pocos minutos, de día y de noche.\n\n"
+    "1️⃣ Pulsa <b>Avisarme por privado</b>: el bot te escribe en cuanto vuelva.\n"
+    "2️⃣ Y activa las notificaciones de este canal (🔔 arriba, en el nombre del canal).\n\n"
+    "🌐 Stock en directo y cuánto ha durado cada reposición: botingamer.es/stock-ps5"
+)
+BOTONES_STOCK = {"inline_keyboard": [
+    [{"text": "🔔 Avisarme por privado", "url": "https://t.me/BotinGamerBot?start=stock_fijado"}],
+    [{"text": "📦 Ver el stock ahora", "url": "https://botingamer.es/stock-ps5/?utm_source=telegram&utm_medium=fijado"}],
+]}
+
+
+def stock() -> None:
+    api = f"https://api.telegram.org/bot{config.TOKEN}"
+    r = requests.post(f"{api}/sendMessage", data={
+        "chat_id": config.CANAL, "text": STOCK, "parse_mode": "HTML", "disable_web_page_preview": "true",
+        "disable_notification": "true", "reply_markup": json.dumps(BOTONES_STOCK)}, timeout=30)
+    r.raise_for_status()
+    msg = r.json()["result"]["message_id"]
+    p = requests.post(f"{api}/pinChatMessage", data={
+        "chat_id": config.CANAL, "message_id": msg, "disable_notification": "true"}, timeout=30)
+    print(f"[fijado] stock: mensaje {msg}; fijar: {p.status_code} {p.json().get('description', 'ok')}")
+
+
 if __name__ == "__main__":
     if "--cambiar-imagen" in sys.argv:
         cambiar_imagen()
@@ -127,5 +154,7 @@ if __name__ == "__main__":
         canales()
     elif "--reservas" in sys.argv:
         reservas()
+    elif "--stock" in sys.argv:
+        stock()
     else:
         publicar()

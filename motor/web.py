@@ -746,7 +746,7 @@ def franja_stock_ps5() -> str:
                 '<b>.</b><b>.</b><b>.</b></span></span>')
     return (f'<section class="franja-stock"><div class="fs-txt"><p class="fs-tit">📦 ¿Hay stock de PS5? {buscando}</p>'
             f'<p class="fs-estado">{estado}</p></div><div class="fs-cta">'
-            f'<a class="btn-oro" href="https://t.me/BotinGamerBot?start=stock">🔔 Avísame cuando haya</a>'
+            f'<a class="btn-oro" href="https://t.me/BotinGamerBot?start=stock_web">🔔 Avísame cuando haya</a>'
             f'<a class="btn-claro" href="/stock-ps5/">Ver tiendas</a></div></section>')
 
 
@@ -1344,6 +1344,28 @@ def _registro_stock_html(avisos: list[dict]) -> str:
             f'<tbody>{"".join(filas)}</tbody></table>')
 
 
+def _contador_stock_html(avisos: list[dict]) -> str:
+    """Franja de arriba de /stock-ps5/: botón grande al bot y cuántas veces ha vuelto hoy y en la semana."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    zona = ZoneInfo(config.ZONA)
+    hoy = datetime.now(zona).date()
+    de_hoy = [a for a in avisos if datetime.fromisoformat(a["cuando"]).astimezone(zona).date() == hoy]
+    if de_hoy:
+        dato = f'Hoy ha vuelto <b>{len(de_hoy)} {"vez" if len(de_hoy) == 1 else "veces"}</b>'
+        duraciones = [(datetime.fromisoformat(a["agotado"]) - datetime.fromisoformat(a["cuando"])).total_seconds() // 60 + 1
+                      for a in de_hoy if a.get("agotado")]
+        if duraciones:
+            dato += f' · la más corta duró <b>{int(min(duraciones))} min</b>'
+    else:
+        dato = "Hoy aún no ha vuelto"
+    if avisos:
+        dato += f' · {len(avisos)} {"vez" if len(avisos) == 1 else "veces"} en los últimos 7 días'
+    return ('<section class="banda st-cta"><div><h2>🚨 Recibe el aviso en segundos por Telegram</h2>'
+            f'<p>{dato}. Cuando vuelve, suele agotarse en minutos: con el aviso llegas a tiempo. Gratis y sin registro.</p></div>'
+            '<a class="btn-oro" href="https://t.me/BotinGamerBot?start=stock_web">🔔 Avisarme por Telegram</a></section>')
+
+
 def pagina_stock() -> str:
     """/stock-ps5/: si hay PS5 (Digital, con lector y Pro) en cada tienda ahora mismo y cuántos días ha habido."""
     from motor import stock
@@ -1378,7 +1400,7 @@ def pagina_stock() -> str:
                  f'<tbody>{"".join(lineas)}</tbody></table>' if lineas else
                  '<p class="nota">Aún no tenemos datos de este modelo: los vamos recogiendo en cada pasada.</p>')
         tarjetas.append(f'<section class="st-modelo"><h2>{E(m)}</h2><p class="sub">{descr[m]} · precio oficial {euros(PVP[m])}</p>'
-                        f'{cab}{tabla}<p><a class="btn-oro" href="https://t.me/BotinGamerBot?start=stock">🔔 Avísame cuando vuelva</a></p></section>')
+                        f'{cab}{tabla}<p><a class="btn-oro" href="https://t.me/BotinGamerBot?start=stock_web">🔔 Avísame cuando vuelva</a></p></section>')
     if con_stock:
         resumen = f'Hoy, {cuando}: <b>hay stock de {E(" y ".join(con_stock))}</b> a precio de tienda. Corre, que vuela.'
     else:
@@ -1412,9 +1434,9 @@ def pagina_stock() -> str:
     cuerpo = f"""<div class="ancho estrecho"><nav class="migas"><a href="/">Inicio</a> › <a href="/precios/">Precios hoy</a> › Stock de PS5</nav>
 <h1>¿Hay stock de PS5? Dónde comprarla hoy</h1>
 <p class="precio-hoy">{resumen}</p>
+{_contador_stock_html(stock.registro())}
 <p class="sub">Vigilamos cada 15 minutos, de día y de noche, si la PS5 Digital, la PS5 con lector y la PS5 Pro están disponibles en cada tienda. Última revisión: {cuando}.</p>
 {registro}
-<section class="banda"><div><h2>🚨 Aviso de stock de PS5</h2><p>Te escribimos por Telegram en cuanto vuelva a cualquier tienda. Gratis y sin registro.</p></div><a class="btn-oro" href="https://t.me/BotinGamerBot?start=stock">Avisarme por Telegram</a></section>
 {"".join(tarjetas)}
 {segunda}
 {historial}

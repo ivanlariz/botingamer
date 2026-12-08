@@ -248,7 +248,7 @@ def texto_stock(avisos: list[dict]) -> str:
         lineas.append("")
     lineas += ["⚡ Estas unidades vuelan: si la quieres, entra ya.",
                f"📦 Stock en todas las tiendas: {config.DOMINIO}/stock-ps5/",
-               f"🔔 Aviso por privado la próxima vez: t.me/{BOT}?start=stock", "", "#stockPS5 #publi"]
+               f"🔔 Aviso por privado la próxima vez: t.me/{BOT}?start=stock_canal", "", "#stockPS5 #publi"]
     return "\n".join(lineas)
 
 
@@ -293,7 +293,7 @@ def publicar_stock(avisos: list[dict], silencioso: bool = False) -> dict | None:
     a = avisos[0]
     botones = json.dumps({"inline_keyboard": [
         [{"text": f"🛒 Comprar en {a['tienda']}", "url": a["url_afiliado"]}],
-        [{"text": "🔔 Avísame por privado", "url": f"https://t.me/{BOT}?start=stock"}]]})
+        [{"text": "🔔 Avísame por privado", "url": f"https://t.me/{BOT}?start=stock_canal"}]]})
     texto = texto_stock(avisos)
     comun = {"chat_id": chat, "parse_mode": "HTML", "reply_markup": botones,
              "disable_notification": "true" if silencioso else "false"}
@@ -323,12 +323,12 @@ def marcar_agotado(post: dict, minutos: int) -> bool:
     if not chat or not config.TOKEN:
         return False
     dura = f"menos de {minutos} min" if minutos < 90 else f"unas {round(minutos / 60)} h"
-    cab = f"❌ <b>AGOTADO</b> · duró {dura}. Te avisamos de la próxima: t.me/{BOT}?start=stock\n\n"
+    cab = f"❌ <b>AGOTADO</b> · duró {dura}. Te avisamos de la próxima: t.me/{BOT}?start=stock_canal\n\n"
     texto = cab + post["texto"].replace("🚨 ", "", 1)
     limite = 1024 if post.get("foto") else 4096
     if len(texto) > limite:
         texto = cab.rstrip()
-    botones = json.dumps({"inline_keyboard": [[{"text": "🔔 Avísame la próxima vez", "url": f"https://t.me/{BOT}?start=stock"}]]})
+    botones = json.dumps({"inline_keyboard": [[{"text": "🔔 Avísame la próxima vez", "url": f"https://t.me/{BOT}?start=stock_canal"}]]})
     base = f"https://api.telegram.org/bot{config.TOKEN}"
     datos = {"chat_id": chat, "message_id": post["msg"], "parse_mode": "HTML", "reply_markup": botones}
     if post.get("foto"):

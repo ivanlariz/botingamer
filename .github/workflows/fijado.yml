@@ -5,9 +5,9 @@ on:
   workflow_dispatch:
     inputs:
       accion:
-        description: "publicar = mensaje nuevo y fijarlo · cambiar-imagen = solo cambia la foto del fijado actual · canales = fija la lista de canales · reservas = post de reservas (vídeo + Xtralife), sin fijar"
+        description: "publicar = mensaje nuevo y fijarlo · cambiar-imagen = solo cambia la foto del fijado actual · canales = fija la lista de canales · reservas = post de reservas (vídeo + Xtralife), sin fijar · stock = fija el aviso de stock de PS5"
         type: choice
-        options: [publicar, cambiar-imagen, canales, reservas]
+        options: [publicar, cambiar-imagen, canales, reservas, stock]
         default: publicar
 
 jobs:

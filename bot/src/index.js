@@ -150,7 +150,13 @@ async function comando(env, chat, texto) {
 
   if (orden === "/start") {
     if (arg.startsWith("a_")) return alertaProducto(env, chat, arg.slice(2));
-    if (arg === "stock") return apuntarStock(env, chat, true);
+    if (arg === "stock" || arg.startsWith("stock_")) {
+      // stock_<origen> (ig, tt, yt, fb, web, canal…): cuenta de qué red llega la gente, sin guardar quién
+      const origen = (arg.slice(6) || "directo").replace(/[^a-z0-9]/g, "").slice(0, 12) || "directo";
+      const clave = "origen:stock:" + origen;
+      await env.ALERTAS.put(clave, String((parseInt(await env.ALERTAS.get(clave), 10) || 0) + 1));
+      return apuntarStock(env, chat, true);
+    }
     return responder(env, chat, AYUDA);
   }
   if (orden === "/ayuda" || orden === "/help") return responder(env, chat, AYUDA);
@@ -191,6 +197,14 @@ async function comando(env, chat, texto) {
     const [quitada] = u.alertas.splice(i, 1);
     await guardarUsuario(env, chat, u);
     return responder(env, chat, `🗑️ Alerta borrada: ${describir(quitada)}.`);
+  }
+
+  if (orden === "/origenes") {
+    if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
+    const l = await env.ALERTAS.list({ prefix: "origen:" });
+    const filas = await Promise.all(l.keys.map(async (k) => [k.name.slice(7), parseInt(await env.ALERTAS.get(k.name), 10) || 0]));
+    filas.sort((a, b) => b[1] - a[1]);
+    return responder(env, chat, filas.length ? "*Altas por origen:*\n" + filas.map(([n, v]) => `• ${n}: ${v}`).join("\n") : "Aún no hay altas con origen.");
   }
 
   if (orden === "/yo") return responder(env, chat, `Tu id de Telegram es \`${chat}\``);
