@@ -772,6 +772,21 @@ def diario(formatos: list[str] | None = None) -> None:
                                     "supports_streaming": "true", "width": W, "height": H},
                               files={"video": (destino.name, f, "video/mp4")}, timeout=300)
         print(f"[video] {destino.name} al canal de pruebas: {r.status_code}")
+        r = requests.post(f"https://api.telegram.org/bot{config.TOKEN}/sendMessage",
+                          data={"chat_id": config.CANAL_PRUEBAS, "parse_mode": "HTML",
+                                "text": texto_tiktok(post)}, timeout=30)
+        print(f"[video] texto TikTok de {destino.name}: {r.status_code}")
+
+
+def texto_tiktok(post: str) -> str:
+    """Mensaje para subir el vídeo a TikTok a mano desde el móvil: el texto en bloque de código (un toque lo
+    copia entero) y los pasos. La API de TikTok no audita apps que solo publican en cuentas propias."""
+    from html import escape
+    pasos = ("📲 <b>Para TikTok</b>: guarda el vídeo de arriba en la galería (⋮ → Guardar) y súbelo "
+             "en TikTok con el +. Toca el texto de abajo para copiarlo y pégalo como descripción.")
+    if "#publi" in post:
+        pasos += "\n💼 Lleva enlaces de afiliado: activa «Divulgación de contenido» → «Tu marca»."
+    return f"{pasos}\n\n<pre>{escape(post.strip()[:3500])}</pre>"
 
 
 def datos_youtube(video: Path) -> dict:
