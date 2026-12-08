@@ -1,38 +1,6 @@
 [
  {
   "tienda": "Xtralife",
-  "id_tienda": "70111",
-  "titulo": "Ever Forward",
-  "precio": 16.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-70111)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fever-forward%2F70111)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/D9C5-K562426500-fullhd_w1920_h1080_q75-ps4everforwardadviento-1670747529.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5056280445104",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8c8d9cff",
-  "slug": "ever-forward-8c8d9cff",
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 51,
-  "minimo_historico": false,
-  "visto": "2026-12-08T09:03:36.550748+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    16.99
-   ]
-  ],
-  "ahorro": 17.96,
-  "puntos": 150.1
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "74541",
   "titulo": "Arkanoid: Eternal Battle Edición Limitada",
   "precio": 16.99,
@@ -8879,6 +8847,46 @@
    ]
   ],
   "ahorro": 20.09,
+  "puntos": 100.6
+ },
+ {
+  "tienda": "PCbox",
+  "id_tienda": "99811",
+  "titulo": "Fuente Alimentación 1200W Asus TUF-GAMING-1200P 80 PLUS Platinum Negro",
+  "precio": 162.24,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-99811)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2F90ye0100-b0na00-fuente-alimentacion-1200w-asus--tuf-gaming-1200p-80-plus-platin)",
+  "precio_antes": 162.24,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4768520/90YE0100-B0NA00_IMG_DEF.jpg?v=639322487925500000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e9c22044",
+  "slug": "fuente-alimentacion-1200w-asus-tuf-gaming-1200p-80-plus-plat-e9c22044",
+  "precio_ref": 217.23,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2026-12-08T11:15:04.658672+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-05",
+    217.23
+   ],
+   [
+    "2026-12-07",
+    221.22
+   ],
+   [
+    "2026-12-08",
+    162.24
+   ]
+  ],
+  "ahorro": 54.99,
   "puntos": 100.6
  },
  {
