@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T17:33:25.364000+00:00",
+ "cuando": "2026-12-08T17:48:15.551360+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 720,
-   "anuncios": 75
+   "mediana": 725,
+   "anuncios": 74
   },
   "PS5 Digital": {
-   "mediana": 765,
-   "anuncios": 24
+   "mediana": 750,
+   "anuncios": 25
   },
   "PS5 Pro": {
    "mediana": 1000,
-   "anuncios": 9
+   "anuncios": 8
   }
  },
  "anuncios": {
@@ -3689,7 +3689,8 @@
    "nota": null,
    "subido": 1796748502241,
    "segunda_mano": true,
-   "detectado": "2026-12-08T17:03:24.287301+00:00"
+   "detectado": "2026-12-08T17:03:24.287301+00:00",
+   "fuera": "2026-12-08T17:48:15.551360+00:00"
   },
   "qjwrm70yqg6o": {
    "tienda": "Wallapop",
@@ -3735,6 +3736,36 @@
    "subido": 1796750188002,
    "segunda_mano": true,
    "detectado": "2026-12-08T17:33:25.364000+00:00"
+  },
+  "4z48dnmlvvjy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "4z48dnmlvvjy",
+   "titulo": "PlayStation 5 (PS5) Digital Edition",
+   "precio": 450.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-digital-edition-1332669362",
+   "ciudad": "Albacete",
+   "valoraciones": 9,
+   "ventas": 14,
+   "nota": null,
+   "subido": 1796751531705,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T17:48:15.551360+00:00"
+  },
+  "mzn39odewyjn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "mzn39odewyjn",
+   "titulo": "Consola PlayStation 5 (PS5) Slim Con muy poco uso",
+   "precio": 630.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-slim-con-muy-poco-uso-1332667197",
+   "ciudad": "Vilassar de Mar",
+   "valoraciones": 45,
+   "ventas": 41,
+   "nota": null,
+   "subido": 1796751224546,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T17:48:15.551360+00:00"
   }
  }
 }
