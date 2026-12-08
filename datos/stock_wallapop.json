@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T13:33:15.324653+00:00",
+ "cuando": "2026-12-08T13:48:13.024372+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 712,
-   "anuncios": 20
-  },
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 73
+   "anuncios": 74
+  },
+  "PS5 Digital": {
+   "mediana": 700,
+   "anuncios": 20
   },
   "PS5 Pro": {
-   "mediana": 950,
-   "anuncios": 10
+   "mediana": 900,
+   "anuncios": 11
   }
  },
  "anuncios": {
@@ -3406,6 +3406,36 @@
    "subido": 1796736414469,
    "segunda_mano": true,
    "detectado": "2026-12-08T13:33:15.324653+00:00"
+  },
+  "qjwrm794xw6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "qjwrm794xw6o",
+   "titulo": "Consola PlayStation 5 (PS5) Digital Edition",
+   "precio": 500.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-digital-edition-1332567905",
+   "ciudad": "El Pla de Sant Tirs",
+   "valoraciones": 18,
+   "ventas": 14,
+   "nota": null,
+   "subido": 1796736679154,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T13:48:13.024372+00:00"
+  },
+  "3zlmok514pjx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zlmok514pjx",
+   "titulo": "PlayStation 5 (PS5) Slim 1TB",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-slim-1tb-1332566821",
+   "ciudad": "Cova da Iria",
+   "valoraciones": 327,
+   "ventas": 482,
+   "nota": null,
+   "subido": 1796736507517,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T13:48:13.024372+00:00"
   }
  }
 }
