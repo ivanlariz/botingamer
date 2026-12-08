@@ -108,13 +108,26 @@ def guion_parte_ps5() -> tuple[list[tuple[Image.Image, str]], str]:
     hay = {m: [e for e in r["filas"].get(m, []) if e["disponible"] and stock.a_precio_de_tienda(e)] for m in MODELOS}
     con = [m for m in MODELOS if hay[m]]
 
-    # 1. gancho
+    # 1. gancho: con el dato del día si ha vuelto (es lo que engancha: «volvió 3 veces y duró 4 minutos»)
+    avisos = stock.registro(dias=1)
+    minutos = [int((datetime.fromisoformat(a["agotado"]) - datetime.fromisoformat(a["cuando"])).total_seconds() // 60) + 1
+               for a in avisos if a.get("agotado")]
     im, d = _base()
-    y = _titulo(d, "¿HAY PS5\nHOY?", 420, 230)
-    _pastilla(d, hoy.upper(), y + 40, ORO, AZUL_OSC, 58)
-    d.text((W // 2, y + 260), f"Hemos mirado {tiendas} tiendas", font=_f("Barlow-Bold.ttf", 58), fill=BLANCO, anchor="mm")
+    if avisos:
+        veces = f"{len(avisos)} {'VEZ' if len(avisos) == 1 else 'VECES'}"
+        y = _titulo(d, f"HOY HA VUELTO\n{veces}", 380, 190)
+        _pastilla(d, f"LA MÁS CORTA DURÓ {min(minutos)} MIN" if minutos else hoy.upper(), y + 40, ORO, AZUL_OSC, 58)
+        d.text((W // 2, y + 260), "¿Llegaste a tiempo?", font=_f("Barlow-Bold.ttf", 58), fill=BLANCO, anchor="mm")
+        voz = (f"Hoy la PS5 ha vuelto {'una vez' if len(avisos) == 1 else f'{len(avisos)} veces'}"
+               + (f", y la reposición más corta duró {min(minutos)} {'minuto' if min(minutos) == 1 else 'minutos'}." if minutos else ".")
+               + " ¿Llegaste a tiempo? Este es el parte.")
+    else:
+        y = _titulo(d, "¿HAY PS5\nHOY?", 420, 230)
+        _pastilla(d, hoy.upper(), y + 40, ORO, AZUL_OSC, 58)
+        d.text((W // 2, y + 260), f"Hemos mirado {tiendas} tiendas", font=_f("Barlow-Bold.ttf", 58), fill=BLANCO, anchor="mm")
+        voz = f"¿Hay PS5 hoy, {hoy}? Hemos mirado {tiendas} tiendas. Este es el parte."
     _foto_en(im, FOTOS["PS5 con lector"], (190, 1130, 890, 1700))
-    escenas.append((im, f"¿Hay PS5 hoy, {hoy}? Hemos mirado {tiendas} tiendas. Este es el parte."))
+    escenas.append((im, voz))
 
     # 2. los modelos con stock, uno a uno (es la noticia)
     for m in con:
@@ -197,15 +210,19 @@ def guion_parte_ps5() -> tuple[list[tuple[Image.Image, str]], str]:
 
     # 5. cierre
     im, d = _base()
-    y = _titulo(d, "TE AVISAMOS\nAL MOMENTO", 520, 160, ORO)
-    d.text((W // 2, y + 60), "Stock de PS5 cada 15 minutos", font=_f("Barlow-Bold.ttf", 58), fill=BLANCO, anchor="mt")
-    y = _pastilla(d, "ENLACE EN EL PERFIL", y + 220, ORO, AZUL_OSC, 72)
-    d.text((W // 2, y + 80), "Telegram: @BotinGamer", font=_f("Barlow-Bold.ttf", 56), fill=BLANCO, anchor="mt")
-    escenas.append((im, "¿Quieres enterarte la próxima vez que vuelva? Te avisamos al momento por Telegram. "
+    y = _titulo(d, "QUE NO SE\nTE ESCAPE\nLA PRÓXIMA", 400, 150, ORO)
+    d.text((W // 2, y + 60), "Aviso en segundos, gratis", font=_f("Barlow-Bold.ttf", 58), fill=BLANCO, anchor="mt")
+    y = _pastilla(d, "ÚNETE: t.me/BotinGamer", y + 220, ORO, AZUL_OSC, 72)
+    d.text((W // 2, y + 80), "enlace en el perfil", font=_f("Barlow-Bold.ttf", 56), fill=BLANCO, anchor="mt")
+    escenas.append((im, "La próxima no se te escapa: únete al canal de Telegram Botín Gamer y te avisamos en segundos, gratis. "
                         "El enlace está en el perfil. Y tú, ¿la buscas Digital, con lector o Pro?"))
 
     estado = (f"Hay stock de {' y '.join(con)}" if con else "Agotada en todas las tiendas a precio oficial")
+    if avisos:
+        estado = (f"Hoy ha vuelto {len(avisos)} {'vez' if len(avisos) == 1 else 'veces'}"
+                  + (f" y la más corta duró {min(minutos)} min" if minutos else "") + f". Ahora: {estado[0].lower()}{estado[1:]}")
     post = (f"¿Hay PS5 hoy? Parte del {hoy} 📦\n\n{estado}. Lo revisamos cada 15 minutos en {tiendas} tiendas.\n\n"
+            "🔔 Aviso en segundos, gratis: únete al Telegram t.me/BotinGamer\n\n"
             "¿La buscas Digital, con lector o Pro? 👇\n\n"
             "Stock en directo y aviso por Telegram: enlace en el perfil 👆\n\n"
             "#ps5 #stockps5 #playstation5 #chollos #gaming")
