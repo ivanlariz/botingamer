@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T09:48:18.174346+00:00",
+ "cuando": "2026-12-08T10:03:20.744883+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 722,
-   "anuncios": 84
+   "mediana": 730,
+   "anuncios": 82
+  },
+  "PS5 Digital": {
+   "mediana": 690,
+   "anuncios": 24
   },
   "PS5 Pro": {
    "mediana": 1000,
    "anuncios": 7
-  },
-  "PS5 Digital": {
-   "mediana": 730,
-   "anuncios": 21
   }
  },
  "anuncios": {
@@ -2956,7 +2956,8 @@
    "nota": null,
    "subido": 1796715113984,
    "segunda_mano": true,
-   "detectado": "2026-12-08T07:48:24.668643+00:00"
+   "detectado": "2026-12-08T07:48:24.668643+00:00",
+   "fuera": "2026-12-08T10:03:20.744883+00:00"
   },
   "pzpkvg8p39j3": {
    "tienda": "Wallapop",
@@ -3109,6 +3110,21 @@
    "subido": 1796722294381,
    "segunda_mano": true,
    "detectado": "2026-12-08T09:48:18.174346+00:00"
+  },
+  "8z88ywgnmlz3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "8z88ywgnmlz3",
+   "titulo": "Consola Sony PlayStation 5 (PS5) Digital",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-digital-1332463622",
+   "ciudad": "Baza",
+   "valoraciones": 11,
+   "ventas": 14,
+   "nota": null,
+   "subido": 1796723296904,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T10:03:20.744883+00:00"
   }
  }
 }
