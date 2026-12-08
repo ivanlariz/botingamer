@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T22:48:26.136408+00:00",
+ "cuando": "2026-12-08T23:03:18.604617+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 750,
+   "mediana": 758,
    "anuncios": 70
-  },
-  "PS5 Digital": {
-   "mediana": 700,
-   "anuncios": 27
   },
   "PS5 Pro": {
    "mediana": 1200,
-   "anuncios": 8
+   "anuncios": 9
+  },
+  "PS5 Digital": {
+   "mediana": 700,
+   "anuncios": 25
   }
  },
  "anuncios": {
@@ -4112,6 +4112,36 @@
    "subido": 1796769473380,
    "segunda_mano": true,
    "detectado": "2026-12-08T22:48:26.136408+00:00"
+  },
+  "p618xqogngz5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "p618xqogngz5",
+   "titulo": "PlayStation 5 (PS5) 1TB Blanca",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-1tb-blanca-1332783307",
+   "ciudad": "Arroyomolinos",
+   "valoraciones": 11,
+   "ventas": 11,
+   "nota": null,
+   "subido": 1796770504357,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T23:03:18.604617+00:00"
+  },
+  "3zlmongyxqjx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "3zlmongyxqjx",
+   "titulo": "PS5 Pro (PlayStation 5 Pro) 2TB + Lector de Disco",
+   "precio": 900.0,
+   "url": "https://es.wallapop.com/item/ps5-pro-playstation-5-pro-2tb---lector-de-disco-1332783093",
+   "ciudad": "Sant Carles de La Rapita",
+   "valoraciones": 64,
+   "ventas": 44,
+   "nota": null,
+   "subido": 1796770425650,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T23:03:18.604617+00:00"
   }
  }
 }
