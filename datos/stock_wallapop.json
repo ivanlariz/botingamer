@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T15:03:22.118390+00:00",
+ "cuando": "2026-12-08T15:18:44.874150+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 72
+   "anuncios": 73
   },
   "PS5 Pro": {
-   "mediana": 1050,
+   "mediana": 1112,
    "anuncios": 8
   },
   "PS5 Digital": {
-   "mediana": 700,
-   "anuncios": 21
+   "mediana": 725,
+   "anuncios": 18
   }
  },
  "anuncios": {
@@ -3083,7 +3083,8 @@
    "nota": null,
    "subido": 1796720736704,
    "segunda_mano": true,
-   "detectado": "2026-12-08T09:18:08.919435+00:00"
+   "detectado": "2026-12-08T09:18:08.919435+00:00",
+   "fuera": "2026-12-08T15:18:44.874150+00:00"
   },
   "ejkm1e43e1zx": {
    "tienda": "Wallapop",
@@ -3546,6 +3547,21 @@
    "subido": 1796741188463,
    "segunda_mano": true,
    "detectado": "2026-12-08T15:03:22.118390+00:00"
+  },
+  "qjwrm7gm8w6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrm7gm8w6o",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1332605753",
+   "ciudad": "Mieres del Camino",
+   "valoraciones": 44,
+   "ventas": 47,
+   "nota": null,
+   "subido": 1796742374500,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T15:18:44.874150+00:00"
   }
  }
 }
