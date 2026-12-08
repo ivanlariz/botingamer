@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-08T08:18:24.286958+00:00",
+ "cuando": "2026-12-08T08:37:05.824464+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 710,
-   "anuncios": 80
+   "mediana": 700,
+   "anuncios": 79
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 27
+   "anuncios": 28
   },
   "PS5 Pro": {
    "mediana": 1050,
@@ -2985,6 +2985,51 @@
    "subido": 1796716973810,
    "segunda_mano": true,
    "detectado": "2026-12-08T08:18:24.286958+00:00"
+  },
+  "wzyrdxl4kp65": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "wzyrdxl4kp65",
+   "titulo": "PlayStation 5 Digital 1TB + Mando DualSense",
+   "precio": 490.0,
+   "url": "https://es.wallapop.com/item/playstation-5-digital-1tb---mando-dualsense-1332429592",
+   "ciudad": "Albacete",
+   "valoraciones": 22,
+   "ventas": 35,
+   "nota": null,
+   "subido": 1796718239111,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T08:37:05.824464+00:00"
+  },
+  "p618xkv707z5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "p618xkv707z5",
+   "titulo": "PlayStation 5 (PS5) con 2 mandos y 6 juegos",
+   "precio": 699.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-con-2-mandos-y-6-juegos-1332428379",
+   "ciudad": "Sant Andreu de la Barca",
+   "valoraciones": 8,
+   "ventas": 27,
+   "nota": null,
+   "subido": 1796717998936,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T08:37:05.824464+00:00"
+  },
+  "4z48dnygr8jy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "4z48dnygr8jy",
+   "titulo": "Consola ps5 5 Slim con lector chasis E 2026 1TB",
+   "precio": 690.0,
+   "url": "https://es.wallapop.com/item/consola-ps5-5-slim-con-lector-chasis-e-2026-1tb-1332428214",
+   "ciudad": "Valladolid",
+   "valoraciones": 25,
+   "ventas": 20,
+   "nota": null,
+   "subido": 1796717965053,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T08:37:05.824464+00:00"
   }
  }
 }
