@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-08T19:48:12.001580+00:00",
+ "cuando": "2026-12-08T20:03:14.558925+00:00",
  "mercado": {
   "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 24
+   "mediana": 700,
+   "anuncios": 26
   },
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 77
+   "anuncios": 72
   },
   "PS5 Pro": {
    "mediana": 1200,
@@ -3864,7 +3864,8 @@
    "nota": null,
    "subido": 1796755291583,
    "segunda_mano": true,
-   "detectado": "2026-12-08T18:48:13.917038+00:00"
+   "detectado": "2026-12-08T18:48:13.917038+00:00",
+   "fuera": "2026-12-08T20:03:14.558925+00:00"
   },
   "wzvgx01421zl": {
    "tienda": "Wallapop",
@@ -3941,6 +3942,51 @@
    "subido": 1796758416701,
    "segunda_mano": true,
    "detectado": "2026-12-08T19:41:19.740942+00:00"
+  },
+  "36e5qpqnvn6d": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "36e5qpqnvn6d",
+   "titulo": "Consola PlayStation 5 (PS5) con juego",
+   "precio": 649.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-juego-1332732363",
+   "ciudad": "Castelldefels",
+   "valoraciones": 71,
+   "ventas": 29,
+   "nota": null,
+   "subido": 1796759661661,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T20:03:14.558925+00:00"
+  },
+  "9jdwgnogdl6k": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "9jdwgnogdl6k",
+   "titulo": "PlayStation 5 Digital Edition 825GB",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/playstation-5-digital-edition-825gb-1332729812",
+   "ciudad": "Beniparrell",
+   "valoraciones": 12,
+   "ventas": 8,
+   "nota": null,
+   "subido": 1796759344849,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T20:03:14.558925+00:00"
+  },
+  "ejkm1egv5qzx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "ejkm1egv5qzx",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 675.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1332728871",
+   "ciudad": "Rubí",
+   "valoraciones": 91,
+   "ventas": 139,
+   "nota": null,
+   "subido": 1796759223866,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T20:03:14.558925+00:00"
   }
  }
 }
