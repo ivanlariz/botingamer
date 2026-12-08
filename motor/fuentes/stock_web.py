@@ -207,6 +207,10 @@ def leer() -> list[dict]:
         previo = resumen.get(tienda, "")
         resumen[tienda] = (previo + " · " if previo.startswith("ok") else "ok · ") + f"{modelo}: {estado}"
         print(f"[stock_web] {tienda} {modelo}: {estado} a {info['precio']}€")
-        enlace = f"{url}?tag={AMAZON_TAG}" if tienda == "Amazon" else (r.url or url)
+        if tienda == "Amazon":
+            enlace = f"{url}?tag={AMAZON_TAG}"
+        else:  # MediaMarkt, Xtralife… por TradeDoubler; GAME y cía. cuando Awin las apruebe
+            from motor.blog import enlace_afiliado
+            enlace = enlace_afiliado(url)[0]
         catalogo.append({"tienda": tienda, "modelo": modelo, "id": url, "url": enlace, **info})
     return catalogo
