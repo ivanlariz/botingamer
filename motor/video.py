@@ -726,6 +726,80 @@ def guion_radar_dia() -> tuple[list, str]:
     return escenas, post
 
 
+# ── formato especial: regalos gamer por menos de X € (Navidad) ───────────────────────────
+def guion_regalos(claves: list[str] | None = None, tope: float = 20, n: int = 5) -> tuple[list, str]:
+    """Regalos que parecen caros y no llegan a `tope` €. Con `claves` (regalos:clave1,clave2…) salen esos
+    chollos en ese orden; si no, los mejores vistos en las últimas 36 h (precios recientes, no de hace días)."""
+    import json
+    from datetime import timedelta, timezone
+    chollos = json.loads((config.DATOS / "chollos.json").read_text(encoding="utf-8"))
+    if claves:
+        por_clave = {c["clave"]: c for c in chollos}
+        elegidos = [por_clave[k] for k in claves if k in por_clave]
+    else:
+        desde = (datetime.now(timezone.utc) - timedelta(hours=36)).isoformat()
+        elegidos, vistos = [], set()
+        for c in sorted(chollos, key=lambda c: -c.get("puntos", 0)):
+            nombre = _para_voz(c["titulo"]).lower()
+            if (c["precio"] < tope and c.get("imagen") and c.get("visto", "") >= desde and c.get("descuento", 0) >= 40
+                    and c["tienda"] not in ("Instant Gaming", "AliExpress") and nombre not in vistos
+                    and not re.search(r"funko|figura|peluche|camiseta|taza|points|dlc|pack de", c["titulo"], re.I)):
+                elegidos.append(c)
+                vistos.add(nombre)
+            if len(elegidos) == n:
+                break
+    n = len(elegidos)
+    hoy = _hoy()
+    escenas = []
+    im, d = _base()
+    y = _titulo(d, f"{n} REGALOS\nGAMER", 380, 230)
+    y = _parrafo(d, "que parecen caros…", y + 40, "Barlow-Bold.ttf", 76, BLANCO)
+    y = _pastilla(d, f"Y NINGUNO LLEGA A {int(tope)} €", y + 50, ORO, AZUL_OSC, 72)
+    lado, hueco = 180, 20                     # miniaturas de los regalos para enganchar desde el primer segundo
+    x0 = (W - n * lado - (n - 1) * hueco) // 2
+    for i, c in enumerate(elegidos):
+        x = x0 + i * (lado + hueco)
+        _foto_en(im, c["imagen"], (x, y + 120, x + lado, y + 120 + int(lado * 1.3)))
+    escenas.append((im, f"{n} regalos gamer que parecen caros… y ninguno llega a {int(tope)} euros."))
+    for i, c in enumerate(elegidos, 1):
+        im, d = _base()
+        d.text((W // 2, 230), f"REGALO {i}/{n}", font=_f("Anton-Regular.ttf", 110), fill=ORO, anchor="mt")
+        _foto_en(im, c["imagen"], (110, 420, 970, 1000))
+        y = _parrafo(d, _nombre_regalo(c), 1050, "Barlow-Bold.ttf", 56, BLANCO, max_lineas=2)
+        antes = c.get("precio_ref") or c.get("precio_antes")
+        y += 30
+        d.text((W // 2, y), _e(c["precio"]), font=_f("Anton-Regular.ttf", 170), fill=ORO, anchor="mt")
+        y += 210
+        if antes and antes > c["precio"]:
+            fa = _f("Barlow-Bold.ttf", 60)
+            txt = f"antes {_e(antes)}"
+            ancho = d.textlength(txt, font=fa)
+            d.text((W // 2, y), txt, font=fa, fill=GRIS, anchor="mt")
+            d.line((W // 2 - ancho / 2, y + 36, W // 2 + ancho / 2, y + 36), fill=ROJO, width=6)
+            y += 100
+        _pastilla(d, c["tienda"].upper(), y, ROJO, BLANCO, 60)
+        solo = _nombre_regalo(c).rsplit(" (", 1)[0] if c.get("plataforma") else _nombre_regalo(c)
+        voz = f"{solo}, a {_num(c['precio'])} euros en {c['tienda']}"
+        voz += f". Antes costaba {_num(round(antes))}." if antes and antes > c["precio"] else "."
+        escenas.append((im, voz))
+    escenas.append(_cierre("LOS PRECIOS\nCAMBIAN CADA DÍA", "Te aviso gratis de cada bajada",
+                           "Los precios cambian cada día. En nuestro canal de Telegram te avisamos gratis de cada bajada. "
+                           "El enlace está en el perfil. ¿Cuál regalarías?"))
+    post = (f"🎁 {n} regalos gamer que parecen caros (y ninguno llega a {int(tope)} €)\n\n"
+            + "\n".join(f"{i}. {_nombre_regalo(c)} — {_e(c['precio'])} en {c['tienda']}" for i, c in enumerate(elegidos, 1))
+            + f"\n\nPrecios del {hoy}: pueden cambiar.\n¿Cuál regalarías? 👇\n\n"
+            "Avisos de chollos gratis en Telegram: enlace en el perfil 👆\n\n"
+            "#regalosgamer #regalosnavidad #videojuegos #chollos #gaming #publi")
+    return escenas, post
+
+
+def _nombre_regalo(c: dict) -> str:
+    """«Battlefield 6 (Xbox Series)»: sin el prefijo de plataforma de MediaMarkt y con la plataforma al final."""
+    t = re.sub(r"^(PS[45]|Nintendo Switch(?: 2)?|Xbox Series X|Xbox One)\s+", "", c["titulo"])
+    t = _para_voz(t)[:60]
+    return f"{t} ({c['plataforma']})" if c.get("plataforma") else t
+
+
 FORMATOS = {"parte-ps5": guion_parte_ps5, "promo-stock": guion_promo_stock, "top-chollos": guion_top_chollos,
             "gratis": guion_gratis, "radar-ps5": guion_radar_dia}
 
@@ -738,6 +812,9 @@ SEMANA = {0: "top-chollos", 1: "precio-ps5", 2: "top-chollos", 3: "precio-switch
 def _guion(formato: str):
     if formato.startswith("precio-"):
         return guion_precio_consola(formato.removeprefix("precio-"))
+    if formato.startswith("regalos"):   # «regalos» o «regalos:clave1,clave2,…»
+        claves = formato.partition(":")[2]
+        return guion_regalos(claves.split(",") if claves else None)
     return FORMATOS[formato]()
 
 
