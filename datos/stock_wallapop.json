@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-07T23:48:13.522487+00:00",
+ "cuando": "2026-12-08T00:03:11.282142+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 765,
-   "anuncios": 29
-  },
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 72
+   "anuncios": 73
   },
   "PS5 Pro": {
    "mediana": 1250,
-   "anuncios": 7
+   "anuncios": 5
+  },
+  "PS5 Digital": {
+   "mediana": 778,
+   "anuncios": 30
   }
  },
  "anuncios": {
@@ -2784,7 +2784,8 @@
    "nota": null,
    "subido": 1796685342729,
    "segunda_mano": true,
-   "detectado": "2026-12-07T23:21:38.659595+00:00"
+   "detectado": "2026-12-07T23:21:38.659595+00:00",
+   "fuera": "2026-12-08T00:03:11.282142+00:00"
   },
   "8j383p03d8z9": {
    "tienda": "Wallapop",
@@ -2830,7 +2831,8 @@
    "nota": null,
    "subido": 1796686348135,
    "segunda_mano": true,
-   "detectado": "2026-12-07T23:48:13.522487+00:00"
+   "detectado": "2026-12-07T23:48:13.522487+00:00",
+   "fuera": "2026-12-08T00:03:11.282142+00:00"
   },
   "qzmm27q3nlzv": {
    "tienda": "Wallapop",
@@ -2846,6 +2848,21 @@
    "subido": 1796686346368,
    "segunda_mano": true,
    "detectado": "2026-12-07T23:48:13.522487+00:00"
+  },
+  "x6qqrv5qen6y": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "x6qqrv5qen6y",
+   "titulo": "PlayStation 5 Slim 1TB",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-1332388666",
+   "ciudad": "La Puebla de Cazalla",
+   "valoraciones": 31,
+   "ventas": 27,
+   "nota": null,
+   "subido": 1796687473557,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T00:03:11.282142+00:00"
   }
  }
 }
