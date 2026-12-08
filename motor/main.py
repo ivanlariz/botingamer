@@ -22,12 +22,35 @@ EN_WEB = config.DATOS / "en_web.json"       # claves con ficha en la última web
 PENDIENTES = config.DATOS / "pendientes.json"
 ULTIMAS_TIENDAS = config.DATOS / "ultimas_tiendas.json"   # tiendas de los ultimos posts, para variar
 SEMANAS = config.DATOS / "semanas_publicadas.json"   # semanas cuyo top ya salio en el canal
-GRATIS_PUBLICADOS = config.DATOS / "gratis_publicados.json"  # id del juego gratis -> cuándo salió en el canal
+GRATIS_PUBLICADOS = config.DATOS / "gratis_publicados.json"
+RITMO = config.DATOS / "ritmo.json"  # {"fecha": "AAAA-MM-DD", "n": chollos del día en el canal principal}  # id del juego gratis -> cuándo salió en el canal
 
 
 def en_horario() -> bool:
     hora = datetime.now(ZoneInfo(config.ZONA)).hour
     return config.HORA_INICIO <= hora < config.HORA_FIN
+
+
+def _ritmo_hoy() -> dict:
+    hoy = datetime.now(ZoneInfo(config.ZONA)).date().isoformat()
+    r = detector.cargar(RITMO, {})
+    return r if r.get("fecha") == hoy else {"fecha": hoy, "n": 0}
+
+
+def hay_cupo() -> bool:
+    """Reparte CHOLLOS_DIA a lo largo del horario: no deja adelantarse al ritmo (petición 8-dic-2026)."""
+    ahora = datetime.now(ZoneInfo(config.ZONA))
+    horas = (ahora.hour + ahora.minute / 60) - config.HORA_INICIO
+    tramo = max(0.0, min(1.0, horas / (config.HORA_FIN - config.HORA_INICIO)))
+    return _ritmo_hoy()["n"] < config.CHOLLOS_DIA * tramo + 1
+
+
+def contar_principal(c: dict) -> None:
+    if c.get("manual") or telegram.solo_pc(c):
+        return
+    r = _ritmo_hoy()
+    r["n"] += 1
+    detector.guardar(RITMO, r)
 
 
 def leer_fuentes():
@@ -163,7 +186,11 @@ def preparar(productos=None):
     elegidos = []
     if en_horario() and config.MODO != "off":
         # solo chollos cuya ficha ya está (o va a estar) publicada, para no enlazar a un 404
-        elegidos = elegir_variados([c for c in cola if c["clave"] in en_web], config.MAX_POR_PASADA)
+        candidatos = [c for c in cola if c["clave"] in en_web]
+        if not hay_cupo():  # el principal va por delante de su ritmo diario: solo lo que va al canal de PC
+            print(f"[cola] canal principal al día ({_ritmo_hoy()['n']} de {config.CHOLLOS_DIA}): espero")
+            candidatos = [c for c in candidatos if telegram.solo_pc(c)]
+        elegidos = elegir_variados(candidatos, config.MAX_POR_PASADA)
         fuera = {c["clave"] for c in elegidos}
         cola = [c for c in cola if c["clave"] not in fuera]
         for c in elegidos:
@@ -238,6 +265,7 @@ def publicar():
     for c in pendientes:
         if telegram.publicar(c):
             detector.marcar_publicado(c)
+            contar_principal(c)
             hechos += 1
             facebook.publicar(c)
             if c.get("con_ficha", True):
