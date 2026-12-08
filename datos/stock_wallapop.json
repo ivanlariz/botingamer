@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T13:18:16.877567+00:00",
+ "cuando": "2026-12-08T13:33:15.324653+00:00",
  "mercado": {
-  "PS5 Pro": {
-   "mediana": 950,
-   "anuncios": 10
+  "PS5 Digital": {
+   "mediana": 712,
+   "anuncios": 20
   },
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 75
+   "anuncios": 73
   },
-  "PS5 Digital": {
-   "mediana": 700,
-   "anuncios": 19
+  "PS5 Pro": {
+   "mediana": 950,
+   "anuncios": 10
   }
  },
  "anuncios": {
@@ -2668,7 +2668,8 @@
    "nota": null,
    "subido": 1796672094729,
    "segunda_mano": true,
-   "detectado": "2026-12-07T19:48:17.646509+00:00"
+   "detectado": "2026-12-07T19:48:17.646509+00:00",
+   "fuera": "2026-12-08T13:33:15.324653+00:00"
   },
   "vjrel4g894zk": {
    "tienda": "Wallapop",
@@ -3188,7 +3189,8 @@
    "nota": null,
    "subido": 1796727302910,
    "segunda_mano": true,
-   "detectado": "2026-12-08T11:03:09.483597+00:00"
+   "detectado": "2026-12-08T11:03:09.483597+00:00",
+   "fuera": "2026-12-08T13:33:15.324653+00:00"
   },
   "4z48dn887mjy": {
    "tienda": "Wallapop",
@@ -3389,6 +3391,21 @@
    "subido": 1796734687190,
    "segunda_mano": true,
    "detectado": "2026-12-08T13:18:16.877567+00:00"
+  },
+  "nz087wdv9e6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nz087wdv9e6o",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1332566227",
+   "ciudad": "Valdemoro",
+   "valoraciones": 52,
+   "ventas": 76,
+   "nota": null,
+   "subido": 1796736414469,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T13:33:15.324653+00:00"
   }
  }
 }
