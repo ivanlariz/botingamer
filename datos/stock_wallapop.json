@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T21:33:18.576279+00:00",
+ "cuando": "2026-12-08T21:48:24.883479+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 67
-  },
   "PS5 Digital": {
-   "mediana": 700,
-   "anuncios": 23
+   "mediana": 710,
+   "anuncios": 26
+  },
+  "PS5 con lector": {
+   "mediana": 782,
+   "anuncios": 64
   },
   "PS5 Pro": {
    "mediana": 1200,
-   "anuncios": 7
+   "anuncios": 8
   }
  },
  "anuncios": {
@@ -4035,6 +4035,21 @@
    "subido": 1796764339192,
    "segunda_mano": true,
    "detectado": "2026-12-08T21:18:15.652504+00:00"
+  },
+  "nzxe3qlpl562": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "nzxe3qlpl562",
+   "titulo": "PS5 Slim Digital (PlayStation 5) con mando",
+   "precio": 585.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-digital-playstation-5-con-mando-1332766106",
+   "ciudad": "Poligono Industrial Parque Industrial de Elche",
+   "valoraciones": 138,
+   "ventas": 171,
+   "nota": null,
+   "subido": 1796765910928,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T21:48:24.883479+00:00"
   }
  }
 }
