@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-08T18:36:44.137817+00:00",
+ "cuando": "2026-12-08T18:48:13.917038+00:00",
  "mercado": {
-  "PS5 Pro": {
-   "mediana": 1225,
-   "anuncios": 6
-  },
   "PS5 con lector": {
-   "mediana": 750,
+   "mediana": 740,
    "anuncios": 78
+  },
+  "PS5 Pro": {
+   "mediana": 1250,
+   "anuncios": 5
   },
   "PS5 Digital": {
    "mediana": 750,
@@ -1963,7 +1963,8 @@
    "nota": null,
    "subido": 1796645152820,
    "segunda_mano": true,
-   "detectado": "2026-12-07T12:18:11.322441+00:00"
+   "detectado": "2026-12-07T12:18:11.322441+00:00",
+   "fuera": "2026-12-08T18:48:13.917038+00:00"
   },
   "wzvgx2gevrzl": {
    "tienda": "Wallapop",
@@ -2869,7 +2870,8 @@
    "nota": null,
    "subido": 1796687473557,
    "segunda_mano": true,
-   "detectado": "2026-12-08T00:03:11.282142+00:00"
+   "detectado": "2026-12-08T00:03:11.282142+00:00",
+   "fuera": "2026-12-08T18:48:13.917038+00:00"
   },
   "pzpkvdlwn4j3": {
    "tienda": "Wallapop",
@@ -3843,6 +3845,21 @@
    "subido": 1796754014531,
    "segunda_mano": true,
    "detectado": "2026-12-08T18:33:15.665592+00:00"
+  },
+  "nz087wqldv6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nz087wqldv6o",
+   "titulo": "Consola PlayStation 5 (PS5) con lector de disco",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-lector-de-disco-1332697227",
+   "ciudad": "Santa Maria de Palautordera",
+   "valoraciones": 64,
+   "ventas": 14,
+   "nota": null,
+   "subido": 1796755291583,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T18:48:13.917038+00:00"
   }
  }
 }
