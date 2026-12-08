@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-08T06:18:04.494252+00:00",
+ "cuando": "2026-12-08T06:33:33.889717+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 729,
-   "anuncios": 79
-  },
   "PS5 Digital": {
    "mediana": 780,
-   "anuncios": 30
+   "anuncios": 29
   },
   "PS5 Pro": {
-   "mediana": 1050,
-   "anuncios": 5
+   "mediana": 975,
+   "anuncios": 6
+  },
+  "PS5 con lector": {
+   "mediana": 720,
+   "anuncios": 79
   }
  },
  "anuncios": {
@@ -2909,6 +2909,21 @@
    "subido": 1796698423494,
    "segunda_mano": true,
    "detectado": "2026-12-08T03:03:23.939523+00:00"
+  },
+  "vjrel4l0exzk": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "vjrel4l0exzk",
+   "titulo": "Lotto 16 Giochi PS5 (PlayStation 5)",
+   "precio": 250.0,
+   "url": "https://es.wallapop.com/item/lotto-16-giochi-ps5-playstation-5-1332410843",
+   "ciudad": "Villa Raverio",
+   "valoraciones": 48,
+   "ventas": 41,
+   "nota": null,
+   "subido": 1796710596250,
+   "segunda_mano": true,
+   "detectado": "2026-12-08T06:33:33.889717+00:00"
   }
  }
 }
