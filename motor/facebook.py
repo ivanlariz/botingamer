@@ -162,9 +162,15 @@ def publicar_instagram() -> None:
     detector.guardar(IG_PENDIENTES, [])
 
 
+# Meta pide verificar la identidad para publicar en la página (error 368, 9-dic-2026; tardan hasta 48 h).
+# Mientras, los chollos no van a Facebook (fallarían todos). Instagram, reels y YouTube siguen igual.
+# Quitar la pausa (False) cuando Meta confirme la verificación.
+PAUSA_FACEBOOK = True
+
+
 def publicar(c: dict) -> bool:
     url = os.environ.get("MAKE_WEBHOOK")
-    if not url or config.MODO != "produccion" or not c.get("con_ficha", True):
+    if not url or config.MODO != "produccion" or not c.get("con_ficha", True) or PAUSA_FACEBOOK:
         return False
     hoy = datetime.now(ZoneInfo(config.ZONA)).date().isoformat()
     cuenta = detector.cargar(CUENTA, {})
