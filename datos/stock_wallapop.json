@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T15:03:13.514969+00:00",
+ "cuando": "2026-12-09T15:18:15.182202+00:00",
  "mercado": {
-  "PS5 Pro": {
-   "mediana": 1200,
-   "anuncios": 5
-  },
   "PS5 con lector": {
-   "mediana": 713,
-   "anuncios": 74
+   "mediana": 720,
+   "anuncios": 75
   },
   "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 21
+   "mediana": 745,
+   "anuncios": 22
+  },
+  "PS5 Pro": {
+   "mediana": 1200,
+   "anuncios": 7
   }
  },
  "anuncios": {
@@ -4725,6 +4725,36 @@
    "subido": 1796827562516,
    "segunda_mano": true,
    "detectado": "2026-12-09T15:03:13.514969+00:00"
+  },
+  "v6gp8eq3g26e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "v6gp8eq3g26e",
+   "titulo": "Consola PlayStation 5 (PS5) con lector",
+   "precio": 599.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-lector-1332959164",
+   "ciudad": "Pinseque",
+   "valoraciones": 28,
+   "ventas": 14,
+   "nota": null,
+   "subido": 1796829030686,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T15:18:15.182202+00:00"
+  },
+  "e65q4952d06o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "e65q4952d06o",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1332958796",
+   "ciudad": "Alcalá de Henares",
+   "valoraciones": 246,
+   "ventas": 268,
+   "nota": null,
+   "subido": 1796828960384,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T15:18:15.182202+00:00"
   }
  }
 }
