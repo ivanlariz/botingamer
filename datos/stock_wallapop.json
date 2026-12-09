@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T16:03:23.394870+00:00",
+ "cuando": "2026-12-09T16:18:27.888136+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 734,
-   "anuncios": 24
-  },
   "PS5 con lector": {
    "mediana": 720,
-   "anuncios": 74
+   "anuncios": 77
   },
   "PS5 Pro": {
-   "mediana": 1190,
-   "anuncios": 6
+   "mediana": 1180,
+   "anuncios": 5
+  },
+  "PS5 Digital": {
+   "mediana": 739,
+   "anuncios": 22
   }
  },
  "anuncios": {
@@ -4789,6 +4789,21 @@
    "subido": 1796831762145,
    "segunda_mano": true,
    "detectado": "2026-12-09T16:03:23.394870+00:00"
+  },
+  "pzpkvwoomlj3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pzpkvwoomlj3",
+   "titulo": "Consola PlayStation 5 con lector y GTA 6",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-con-lector-y-gta-6-1332974950",
+   "ciudad": "Bormujos",
+   "valoraciones": 314,
+   "ventas": 324,
+   "nota": null,
+   "subido": 1796832063877,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T16:18:27.888136+00:00"
   }
  }
 }
