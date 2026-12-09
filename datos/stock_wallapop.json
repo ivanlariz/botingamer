@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T19:41:51.143733+00:00",
+ "cuando": "2026-12-09T19:44:38.827469+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 720,
-   "anuncios": 65
+   "anuncios": 67
+  },
+  "PS5 Digital": {
+   "mediana": 732,
+   "anuncios": 32
   },
   "PS5 Pro": {
    "mediana": 1200,
    "anuncios": 8
-  },
-  "PS5 Digital": {
-   "mediana": 715,
-   "anuncios": 31
   }
  },
  "anuncios": {
@@ -5087,6 +5087,21 @@
    "subido": 1796844597156,
    "segunda_mano": true,
    "detectado": "2026-12-09T19:35:20.531782+00:00"
+  },
+  "8j383r7pqyz9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8j383r7pqyz9",
+   "titulo": "Consola PlayStation 5 (PS5) + GTA VI",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5---gta-vi-1333052810",
+   "ciudad": "Bailén",
+   "valoraciones": 11,
+   "ventas": 12,
+   "nota": null,
+   "subido": 1796845226722,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T19:44:38.827469+00:00"
   }
  }
 }
