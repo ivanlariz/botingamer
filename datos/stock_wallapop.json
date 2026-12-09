@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-09T08:18:11.599390+00:00",
+ "cuando": "2026-12-09T08:33:27.467659+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 77
-  },
   "PS5 Digital": {
    "mediana": 720,
-   "anuncios": 27
+   "anuncios": 29
+  },
+  "PS5 con lector": {
+   "mediana": 750,
+   "anuncios": 74
   },
   "PS5 Pro": {
    "mediana": 1150,
@@ -4254,6 +4254,21 @@
    "subido": 1796799166606,
    "segunda_mano": true,
    "detectado": "2026-12-09T07:03:25.092730+00:00"
+  },
+  "8j383r8poyz9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8j383r8poyz9",
+   "titulo": "PlayStation 5 (PS5) Sony",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-sony-1332831458",
+   "ciudad": "Tomelloso",
+   "valoraciones": 7,
+   "ventas": 6,
+   "nota": null,
+   "subido": 1796804057579,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T08:33:27.467659+00:00"
   }
  }
 }
