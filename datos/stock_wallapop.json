@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T12:18:10.729353+00:00",
+ "cuando": "2026-12-09T12:33:33.671827+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 75
+   "anuncios": 72
   },
   "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 24
+   "mediana": 700,
+   "anuncios": 27
   },
   "PS5 Pro": {
    "mediana": 1200,
-   "anuncios": 8
+   "anuncios": 9
   }
  },
  "anuncios": {
@@ -4132,7 +4132,8 @@
    "nota": null,
    "subido": 1796770504357,
    "segunda_mano": true,
-   "detectado": "2026-12-08T23:03:18.604617+00:00"
+   "detectado": "2026-12-08T23:03:18.604617+00:00",
+   "fuera": "2026-12-09T12:33:33.671827+00:00"
   },
   "3zlmongyxqjx": {
    "tienda": "Wallapop",
@@ -4504,6 +4505,66 @@
    "subido": 1796817751412,
    "segunda_mano": true,
    "detectado": "2026-12-09T12:18:10.729353+00:00"
+  },
+  "8z88y2e30lz3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8z88y2e30lz3",
+   "titulo": "PS5 Slim 825GB con Mando",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-825gb-con-mando-1332906422",
+   "ciudad": "Llaranes",
+   "valoraciones": 228,
+   "ventas": 0,
+   "nota": null,
+   "subido": 1796818835154,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T12:33:33.671827+00:00"
+  },
+  "vjrel1x8lwzk": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "vjrel1x8lwzk",
+   "titulo": "PlayStation 5 (PS5) Edición Digital + caja origina",
+   "precio": 630.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-edicion-digital-1332905467",
+   "ciudad": "Santiago y Zaraiche",
+   "valoraciones": 59,
+   "ventas": 66,
+   "nota": null,
+   "subido": 1796818651166,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T12:33:33.671827+00:00"
+  },
+  "ejkm15rq5rzx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "ejkm15rq5rzx",
+   "titulo": "Consola PlayStation 5 (PS5) con Lector",
+   "precio": 580.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-lector-1332905123",
+   "ciudad": "Fuensaldaña",
+   "valoraciones": 11,
+   "ventas": 15,
+   "nota": null,
+   "subido": 1796818581367,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T12:33:33.671827+00:00"
+  },
+  "0j28mqed9djy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j28mqed9djy",
+   "titulo": "Sony PlayStation 5 (PS5) God of War Pack",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-god-of-war-pack-1332904911",
+   "ciudad": "Madrid",
+   "valoraciones": 5,
+   "ventas": 2,
+   "nota": null,
+   "subido": 1796818543574,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T12:33:33.671827+00:00"
   }
  }
 }
