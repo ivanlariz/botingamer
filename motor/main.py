@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 
 from collections import Counter
 
-from motor import config, consolas, detector, gratis, indexnow, facebook, retro, stock, telegram, web, whatsapp, youtube
+from motor import config, consolas, detector, gratis, indexnow, facebook, joyas, retro, stock, telegram, web, whatsapp, youtube
 from motor.fuentes import aliexpress, awin, instantgaming, manuales, stock_web, tiendas_extra, tradedoubler, wallapop
 
 COLA = config.DATOS / "cola.json"
@@ -208,6 +208,10 @@ def preparar(productos=None):
         retro.revisar(leidos)
     except Exception as e:
         print(f"[retro] falló: {type(e).__name__}: {e}")
+    try:  # ediciones de coleccionista de Wakkap (Limited Run, importación...): nuevas, vuelta a stock y bajadas
+        joyas.revisar(awin.FILAS.get("Wakkap"))
+    except Exception as e:
+        print(f"[joyas] falló: {type(e).__name__}: {e}")
     nuevos = detector.analizar(leidos)
     print(f"[detector] {len(nuevos)} chollos vigentes: {dict(Counter(c['tienda'] for c in nuevos))}")
     if nuevos or productos is not None:
@@ -306,6 +310,10 @@ def publicar():
             retro.publicar(en_horario())
         except Exception as e:
             print(f"[retro] no se pudo publicar: {type(e).__name__}: {e}")
+        try:
+            joyas.publicar(en_horario())
+        except Exception as e:
+            print(f"[joyas] no se pudo publicar: {type(e).__name__}: {e}")
         try:
             youtube.publicar(en_horario())
         except Exception as e:
