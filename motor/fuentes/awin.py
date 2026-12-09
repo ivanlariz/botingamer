@@ -9,6 +9,7 @@ Wakkap (aprobado el 9-dic-2026): feed 39575, ~16.000 productos (juegos, cómic, 
 import csv
 import gzip
 import io
+import re
 from collections import Counter
 
 import requests
@@ -17,8 +18,9 @@ from motor import config
 from motor.fuentes.tradedoubler import GAMING, PLAT_TITULO
 from motor.modelo import Producto
 
-COLUMNAS = ("aw_product_id,aw_deep_link,aw_image_url,merchant_image_url,category_name,merchant_category,"
-            "ean,product_name,search_price,rrp_price,store_price,in_stock,condition,merchant_product_id")
+COLUMNAS = ("aw_product_id,aw_deep_link,aw_image_url,merchant_image_url,category_name,merchant_category,product_type,"
+            "ean,product_name,search_price,rrp_price,store_price,in_stock,condition,merchant_product_id,"
+            "custom_1,custom_2,custom_3,is_for_sale,stock_quantity,valid_from,launch_date,product_short_description")
 URL = ("https://productdata.awin.com/datafeed/download/apikey/{clave}/fid/{fid}/format/csv/language/es/"
        "delimiter/%2C/compression/gzip/columns/" + COLUMNAS.replace(",", "%2C") + "/")
 
@@ -77,7 +79,28 @@ def leer_feed(fid: int, tienda: str, clave: str) -> list[Producto]:
           f"{sum(1 for p in productos if p.precio_antes)} con PVP más alto, {sum(1 for p in productos if p.ean)} con EAN; "
           f"estado: {Counter((f.get('condition') or '?') for f in filas).most_common(4)}; "
           f"categorías: {Counter(p.categoria for p in productos).most_common(6)}")
+    _muestras(filas)  # TEMPORAL (9-dic): ver reservas, importación y ediciones limitadas
     return productos
+
+
+_ESPECIAL = re.compile(r"limited run|strictly limited|super rare|red art|special reserve|signature edition|"
+                       r"play-?asia|import|asia|jap[oó]n|\bjp\b|\busa\b|reserva|preventa|pre-?order|"
+                       r"coleccionista|collector|limitada|limited", re.I)
+
+
+def _muestras(filas: list[dict]) -> None:
+    hits = Counter()
+    ejemplos = {}
+    for f in filas:
+        texto = f"{f.get('product_name', '')} | {f.get('merchant_category', '')} | {f.get('category_name', '')}"
+        for m in {m.lower() for m in _ESPECIAL.findall(texto)}:
+            hits[m] += 1
+            ejemplos.setdefault(m, []).append(f"{f.get('product_name', '')[:70]} | {f.get('search_price')}€ | "
+                                              f"{f.get('in_stock')} | {f.get('merchant_category', '')[:30]}")
+    print(f"[awin] especiales: {hits.most_common(25)}")
+    for m, ej in ejemplos.items():
+        print(f"[awin] ej {m}: {ej[:6]}")
+    print(f"[awin] columnas: {list(filas[0].keys()) if filas else []}")
 
 
 def leer() -> list[Producto]:
