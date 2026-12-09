@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-09T13:48:12.494876+00:00",
+ "cuando": "2026-12-09T14:03:14.024912+00:00",
  "mercado": {
   "PS5 Digital": {
    "mediana": 700,
@@ -7,11 +7,11 @@
   },
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 76
+   "anuncios": 73
   },
   "PS5 Pro": {
-   "mediana": 1250,
-   "anuncios": 4
+   "mediana": 1000,
+   "anuncios": 5
   }
  },
  "anuncios": {
@@ -4461,7 +4461,8 @@
    "nota": null,
    "subido": 1796817348811,
    "segunda_mano": true,
-   "detectado": "2026-12-09T12:03:28.509192+00:00"
+   "detectado": "2026-12-09T12:03:28.509192+00:00",
+   "fuera": "2026-12-09T14:03:14.024912+00:00"
   },
   "v6gp8evkv76e": {
    "tienda": "Wallapop",
@@ -4647,6 +4648,21 @@
    "subido": 1796822666591,
    "segunda_mano": true,
    "detectado": "2026-12-09T13:33:14.443862+00:00"
+  },
+  "pzpkvwxno4j3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pzpkvwxno4j3",
+   "titulo": "PS5 (PlayStation 5) FAT",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-fat-1332936402",
+   "ciudad": "La Línea de la Concepción",
+   "valoraciones": 6,
+   "ventas": 3,
+   "nota": null,
+   "subido": 1796824616787,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T14:03:14.024912+00:00"
   }
  }
 }
