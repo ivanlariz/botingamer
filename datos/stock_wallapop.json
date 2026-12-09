@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-09T06:33:31.796001+00:00",
+ "cuando": "2026-12-09T06:48:10.879874+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 75
+   "anuncios": 74
   },
   "PS5 Digital": {
    "mediana": 700,
-   "anuncios": 28
+   "anuncios": 29
   },
   "PS5 Pro": {
    "mediana": 1200,
@@ -4237,7 +4237,8 @@
    "nota": null,
    "subido": 1796796630500,
    "segunda_mano": true,
-   "detectado": "2026-12-09T06:18:09.338649+00:00"
+   "detectado": "2026-12-09T06:18:09.338649+00:00",
+   "fuera": "2026-12-09T06:48:10.879874+00:00"
   }
  }
 }
