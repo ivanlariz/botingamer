@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-09T15:37:05.674817+00:00",
+ "cuando": "2026-12-09T15:48:14.278335+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 720,
-   "anuncios": 75
-  },
   "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 26
+   "mediana": 740,
+   "anuncios": 23
+  },
+  "PS5 con lector": {
+   "mediana": 725,
+   "anuncios": 73
   },
   "PS5 Pro": {
    "mediana": 1180,
@@ -4695,7 +4695,8 @@
    "nota": null,
    "subido": 1796825767325,
    "segunda_mano": true,
-   "detectado": "2026-12-09T14:33:36.005964+00:00"
+   "detectado": "2026-12-09T14:33:36.005964+00:00",
+   "fuera": "2026-12-09T15:48:14.278335+00:00"
   },
   "v6gp8erq726e": {
    "tienda": "Wallapop",
@@ -4758,6 +4759,21 @@
    "subido": 1796828960384,
    "segunda_mano": true,
    "detectado": "2026-12-09T15:18:15.182202+00:00"
+  },
+  "vjrel12rw4zk": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "vjrel12rw4zk",
+   "titulo": "PS5 (PlayStation 5) Slim Digital",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-slim-digital-1332968143",
+   "ciudad": "Murcia",
+   "valoraciones": 17,
+   "ventas": 28,
+   "nota": null,
+   "subido": 1796830745071,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T15:48:14.278335+00:00"
   }
  }
 }
