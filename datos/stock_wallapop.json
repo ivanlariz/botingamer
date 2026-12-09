@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-09T04:33:33.045376+00:00",
+ "cuando": "2026-12-09T04:39:38.478816+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 72
-  },
   "PS5 Digital": {
    "mediana": 700,
-   "anuncios": 27
+   "anuncios": 28
+  },
+  "PS5 con lector": {
+   "mediana": 750,
+   "anuncios": 71
   },
   "PS5 Pro": {
    "mediana": 1200,
@@ -4208,6 +4208,21 @@
    "subido": 1796779448692,
    "segunda_mano": true,
    "detectado": "2026-12-09T01:33:17.325867+00:00"
+  },
+  "pzpkvwr4rlj3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "pzpkvwr4rlj3",
+   "titulo": "PS5 Slim Digital (PlayStation 5)",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-digital-playstation-5-1332809974",
+   "ciudad": "Coslada",
+   "valoraciones": 5,
+   "ventas": 9,
+   "nota": null,
+   "subido": 1796790632162,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T04:39:38.478816+00:00"
   }
  }
 }
