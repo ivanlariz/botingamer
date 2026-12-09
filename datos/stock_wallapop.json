@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T18:33:18.778967+00:00",
+ "cuando": "2026-12-09T18:47:56.712894+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 710,
-   "anuncios": 66
-  },
   "PS5 Digital": {
    "mediana": 700,
-   "anuncios": 27
+   "anuncios": 26
+  },
+  "PS5 con lector": {
+   "mediana": 700,
+   "anuncios": 69
   },
   "PS5 Pro": {
-   "mediana": 1150,
-   "anuncios": 7
+   "mediana": 1125,
+   "anuncios": 8
   }
  },
  "anuncios": {
@@ -3903,7 +3903,8 @@
    "nota": null,
    "subido": 1796757014704,
    "segunda_mano": true,
-   "detectado": "2026-12-08T19:15:00.810970+00:00"
+   "detectado": "2026-12-08T19:15:00.810970+00:00",
+   "fuera": "2026-12-09T18:47:56.712894+00:00"
   },
   "x6qqr4p0xn6y": {
    "tienda": "Wallapop",
@@ -5005,6 +5006,36 @@
    "subido": 1796840317272,
    "segunda_mano": true,
    "detectado": "2026-12-09T18:33:18.778967+00:00"
+  },
+  "x6qqrx02we6y": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "x6qqrx02we6y",
+   "titulo": "Consola PlayStation 5 (PS5) con 2 mandos",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-2-mandos-1333027866",
+   "ciudad": "Yecla",
+   "valoraciones": 157,
+   "ventas": 177,
+   "nota": null,
+   "subido": 1796841309080,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T18:47:56.712894+00:00"
+  },
+  "w67vqkwr3w6x": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67vqkwr3w6x",
+   "titulo": "Consola PlayStation 5 (PS5) Blanca",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-blanca-1333026476",
+   "ciudad": "Salamanca",
+   "valoraciones": 38,
+   "ventas": 62,
+   "nota": null,
+   "subido": 1796841074574,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T18:47:56.712894+00:00"
   }
  }
 }
