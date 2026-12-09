@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T10:33:29.190204+00:00",
+ "cuando": "2026-12-09T10:48:21.400514+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 740,
-   "anuncios": 73
+   "mediana": 700,
+   "anuncios": 80
   },
   "PS5 Digital": {
-   "mediana": 735,
-   "anuncios": 24
+   "mediana": 744,
+   "anuncios": 22
   },
   "PS5 Pro": {
    "mediana": 1200,
-   "anuncios": 5
+   "anuncios": 4
   }
  },
  "anuncios": {
@@ -4366,6 +4366,51 @@
    "subido": 1796809125371,
    "segunda_mano": true,
    "detectado": "2026-12-09T10:03:11.962547+00:00"
+  },
+  "36e5qeee7k6d": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "36e5qeee7k6d",
+   "titulo": "Consola PlayStation 5 (PS5) Slim con disco",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-slim-con-disco-1332874215",
+   "ciudad": "Toledo",
+   "valoraciones": 21,
+   "ventas": 23,
+   "nota": null,
+   "subido": 1796812756538,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T10:48:21.400514+00:00"
+  },
+  "qjwrmqq22k6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrmqq22k6o",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1332872829",
+   "ciudad": "Alhama de Granada",
+   "valoraciones": 36,
+   "ventas": 19,
+   "nota": null,
+   "subido": 1796812469781,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T10:48:21.400514+00:00"
+  },
+  "x6qqrxxd1e6y": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "x6qqrxxd1e6y",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1332871242",
+   "ciudad": "Oviedo",
+   "valoraciones": 118,
+   "ventas": 2,
+   "nota": null,
+   "subido": 1796812159594,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T10:48:21.400514+00:00"
   }
  }
 }
