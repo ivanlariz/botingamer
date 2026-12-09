@@ -1,9 +1,9 @@
 {
- "cuando": "2026-12-08T23:48:20.411775+00:00",
+ "cuando": "2026-12-09T00:03:10.038272+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 790,
-   "anuncios": 71
+   "mediana": 750,
+   "anuncios": 73
   },
   "PS5 Digital": {
    "mediana": 720,
@@ -4097,7 +4097,8 @@
    "nota": null,
    "subido": 1796768175291,
    "segunda_mano": true,
-   "detectado": "2026-12-08T22:33:50.094328+00:00"
+   "detectado": "2026-12-08T22:33:50.094328+00:00",
+   "fuera": "2026-12-09T00:03:10.038272+00:00"
   },
   "9jdwge7r846k": {
    "tienda": "Wallapop",
@@ -4159,6 +4160,36 @@
    "subido": 1796771700412,
    "segunda_mano": true,
    "detectado": "2026-12-08T23:33:09.846917+00:00"
+  },
+  "v6gp8e1k2l6e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "v6gp8e1k2l6e",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1332791540",
+   "ciudad": "Carabaña",
+   "valoraciones": 6,
+   "ventas": 4,
+   "nota": null,
+   "subido": 1796774199115,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T00:03:10.038272+00:00"
+  },
+  "xzoge7vxy7j9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "xzoge7vxy7j9",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 683.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1332790233",
+   "ciudad": "Málaga",
+   "valoraciones": 16,
+   "ventas": 25,
+   "nota": null,
+   "subido": 1796773491794,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T00:03:10.038272+00:00"
   }
  }
 }
