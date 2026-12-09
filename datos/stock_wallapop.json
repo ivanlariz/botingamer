@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T21:48:03.126398+00:00",
+ "cuando": "2026-12-09T22:03:01.602710+00:00",
  "mercado": {
-  "PS5 Pro": {
-   "mediana": 1200,
-   "anuncios": 5
+  "PS5 Digital": {
+   "mediana": 750,
+   "anuncios": 30
   },
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 69
+   "anuncios": 78
   },
-  "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 34
+  "PS5 Pro": {
+   "mediana": 1200,
+   "anuncios": 5
   }
  },
  "anuncios": {
@@ -5275,6 +5275,36 @@
    "subido": 1796849199163,
    "segunda_mano": true,
    "detectado": "2026-12-09T21:03:13.810213+00:00"
+  },
+  "x6qqrnkywn6y": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "x6qqrnkywn6y",
+   "titulo": "PS5 Slim con Lector de Discos",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-con-lector-de-discos-1333091218",
+   "ciudad": "Talavera de la Reina",
+   "valoraciones": 75,
+   "ventas": 199,
+   "nota": null,
+   "subido": 1796853455189,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T22:03:01.602710+00:00"
+  },
+  "3zlmod4enpjx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zlmod4enpjx",
+   "titulo": "Consola PlayStation 5 (PS5) Blanca 500gb y lector",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-blanca-500gb-y-lector-1333090021",
+   "ciudad": "Madrid",
+   "valoraciones": 67,
+   "ventas": 32,
+   "nota": null,
+   "subido": 1796853130487,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T22:03:01.602710+00:00"
   }
  }
 }
