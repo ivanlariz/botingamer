@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T17:03:07.510722+00:00",
+ "cuando": "2026-12-09T17:18:04.227986+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 722,
-   "anuncios": 76
+   "mediana": 718,
+   "anuncios": 70
+  },
+  "PS5 Pro": {
+   "mediana": 999,
+   "anuncios": 7
   },
   "PS5 Digital": {
    "mediana": 739,
-   "anuncios": 27
-  },
-  "PS5 Pro": {
-   "mediana": 1050,
-   "anuncios": 4
+   "anuncios": 29
   }
  },
  "anuncios": {
@@ -4849,6 +4849,21 @@
    "subido": 1796834759146,
    "segunda_mano": true,
    "detectado": "2026-12-09T17:03:07.510722+00:00"
+  },
+  "p618xqwvn7z5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "p618xqwvn7z5",
+   "titulo": "Consola Sony PlayStation 5 Slim",
+   "precio": 595.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-slim-1332994107",
+   "ciudad": "Málaga",
+   "valoraciones": 208,
+   "ventas": 418,
+   "nota": null,
+   "subido": 1796835507051,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T17:18:04.227986+00:00"
   }
  }
 }
