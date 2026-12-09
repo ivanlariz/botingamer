@@ -9786,6 +9786,38 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "101496",
+  "titulo": "DreadOut Remastered Collection - Imp - Asia",
+  "precio": 44.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-101496)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdreadout-remastered-collection-imp-asia%2F101496)",
+  "precio_antes": 64.95,
+  "imagen": "https://static.xtralife.com/conversions/QJCW-7X1J628507-fullhd_w1920_h1080_q75-switchdreadoutremasteredcollection-1736770275.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "8885021400181",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e3341c1e",
+  "slug": "dreadout-remastered-collection-imp-asia-e3341c1e",
+  "precio_ref": 64.95,
+  "ref": "pvp",
+  "descuento": 31,
+  "minimo_historico": false,
+  "visto": "2026-12-09T09:33:48.914345+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    44.95
+   ]
+  ],
+  "ahorro": 20.0,
+  "puntos": 94.4
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "103622",
   "titulo": "Cyberpunk 2077: Ultimate Edition - Switch 2",
   "precio": 44.95,
@@ -9807,43 +9839,11 @@
   "otras": [
    [
     "MediaMarkt",
-    58.9
+    70.99
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-08T23:33:43.554283+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    44.95
-   ]
-  ],
-  "ahorro": 20.0,
-  "puntos": 94.4
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "101496",
-  "titulo": "DreadOut Remastered Collection - Imp - Asia",
-  "precio": 44.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-101496)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdreadout-remastered-collection-imp-asia%2F101496)",
-  "precio_antes": 64.95,
-  "imagen": "https://static.xtralife.com/conversions/QJCW-7X1J628507-fullhd_w1920_h1080_q75-switchdreadoutremasteredcollection-1736770275.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "8885021400181",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e3341c1e",
-  "slug": "dreadout-remastered-collection-imp-asia-e3341c1e",
-  "precio_ref": 64.95,
-  "ref": "pvp",
-  "descuento": 31,
-  "minimo_historico": false,
-  "visto": "2026-12-09T09:33:48.914345+00:00",
+  "visto": "2026-12-09T11:33:53.259786+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -21199,7 +21199,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-08T23:33:43.613294+00:00",
+  "visto": "2026-12-09T11:33:53.362577+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -32627,49 +32627,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "107131",
-  "titulo": "One Piece Custom Kit Fire",
-  "precio": 12.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-107131)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fone-piece-custom-kit-fire%2F107131)",
-  "precio_antes": 14.99,
-  "imagen": "https://static.xtralife.com/conversions/MYCX-17DJ668592-fullhd_w1920_h1080_q75-one-piece-custom-kit-fire-portada-1760354827.png",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "8436563094309",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b8669542",
-  "slug": "one-piece-custom-kit-fire-b8669542",
-  "precio_ref": 17.5,
-  "ref": "tienda",
-  "descuento": 26,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "Beep",
-    17.5
-   ],
-   [
-    "PCbox",
-    17.5
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-08T23:33:43.571371+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    12.99
-   ]
-  ],
-  "ahorro": 4.51,
-  "puntos": 44.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "68095",
   "titulo": "NBA 2K22 Edición 75th Anniversary",
   "precio": 79.95,
@@ -32730,6 +32687,45 @@
    ]
   ],
   "ahorro": 15.0,
+  "puntos": 44.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "107131",
+  "titulo": "One Piece Custom Kit Fire",
+  "precio": 12.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-107131)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fone-piece-custom-kit-fire%2F107131)",
+  "precio_antes": 14.99,
+  "imagen": "https://static.xtralife.com/conversions/MYCX-17DJ668592-fullhd_w1920_h1080_q75-one-piece-custom-kit-fire-portada-1760354827.png",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "8436563094309",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b8669542",
+  "slug": "one-piece-custom-kit-fire-b8669542",
+  "precio_ref": 17.5,
+  "ref": "tienda",
+  "descuento": 26,
+  "tienda_ref": "Beep",
+  "otras": [
+   [
+    "Beep",
+    17.5
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-09T11:33:53.283435+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    12.99
+   ]
+  ],
+  "ahorro": 4.51,
   "puntos": 44.4
  },
  {
@@ -37114,49 +37110,6 @@
    ]
   ],
   "ahorro": 22.95,
-  "puntos": 38.1
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1540525",
-  "titulo": "Alfombrilla gaming - Logitech G G640, Base de goma antideslizante, Negro",
-  "precio": 27.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1540525)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_alfombrilla-gaming-logitech-g-g640-base-de-goma-antideslizante-negro-1540525.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_97663665/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5099206104358",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a79a2dbd",
-  "slug": "alfombrilla-gaming-logitech-g-g640-base-de-goma-antideslizan-a79a2dbd",
-  "precio_ref": 34.41,
-  "ref": "tienda",
-  "descuento": 19,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "Beep",
-    34.41
-   ],
-   [
-    "PCbox",
-    34.41
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T09:33:48.997593+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    27.99
-   ]
-  ],
-  "ahorro": 6.42,
   "puntos": 38.1
  },
  {
@@ -51746,7 +51699,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-08T23:33:43.571412+00:00",
+  "visto": "2026-12-09T11:33:53.283493+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
