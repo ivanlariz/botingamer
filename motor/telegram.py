@@ -82,7 +82,9 @@ def teclado(c: dict) -> dict:
 
 # Canales temáticos: cada chollo sale en @BotinGamer y, además, en el canal de su nicho (6-dic-2026).
 _PC = re.compile(r"\b(teclado|rat[oó]n|monitor|gr[aá]fica|rtx|radeon|ssd|nvme|port[aá]til gaming|pc gaming|"
-                 r"alfombrilla|webcam|micr[oó]fono|silla gaming|torre|placa base|procesador|ryzen|intel core|steam deck)\b", re.I)
+                 r"alfombrilla|webcam|micr[oó]fono|silla gaming|torre|placa base|procesador|ryzen|intel core|steam deck|"
+                 r"fuente( de)? alimentaci[oó]n|refrigeraci[oó]n|disipador|ventilador(es)?|socket|am4|am5|lga ?\d{4}|"
+                 r"ddr[45]|memoria ram|disco duro|hdd|caja atx|semitorre|router|wifi 7|tarjeta de red)\b", re.I)
 
 CHOLLAZO_PC = 50  # % de descuento a partir del cual la informática sí sale también en el canal principal
 
