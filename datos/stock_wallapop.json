@@ -1,9 +1,9 @@
 {
- "cuando": "2026-12-09T12:54:17.772253+00:00",
+ "cuando": "2026-12-09T13:03:20.806371+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 69
+   "anuncios": 67
   },
   "PS5 Digital": {
    "mediana": 700,
@@ -4597,6 +4597,21 @@
    "subido": 1796819306924,
    "segunda_mano": true,
    "detectado": "2026-12-09T12:48:20.109104+00:00"
+  },
+  "mzn390mmdgjn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "mzn390mmdgjn",
+   "titulo": "Consola PlayStation 5 (PS5) con mandos",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-mandos-1332917425",
+   "ciudad": "Tolosa",
+   "valoraciones": 39,
+   "ventas": 5,
+   "nota": null,
+   "subido": 1796821043620,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T13:03:20.806371+00:00"
   }
  }
 }
