@@ -29,6 +29,19 @@
  ],
  "gamerpower": [
   {
+   "id": "gp-1302",
+   "titulo": "Call of Juarez: Gunslinger",
+   "tienda": "Steam",
+   "plataforma": "PC",
+   "imagen": "https://www.gamerpower.com/offers/1b/61b24798b4c85.jpg",
+   "url": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
+   "valor": 14.99,
+   "desde": "2026-12-09T13:10:38Z",
+   "hasta": "2026-12-11T23:59:00Z",
+   "estado": "ahora",
+   "desc": ""
+  },
+  {
    "id": "gp-3716",
    "titulo": "Dwarven Realms",
    "tienda": "Steam",
@@ -42,5 +55,5 @@
    "desc": ""
   }
  ],
- "leido": "2026-12-09T16:49:05.572052+00:00"
+ "leido": "2026-12-09T19:51:19.285059+00:00"
 }
