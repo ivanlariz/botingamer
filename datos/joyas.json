@@ -11638,6 +11638,46 @@
  "_dia": {
   "dia": "2026-12-09",
   "principal": 1,
-  "retro": 1
+  "retro": 2
+ },
+ "pv_6318672b7b52150018d59e6c": {
+  "min": 159.9,
+  "stock": false,
+  "aviso": ""
+ },
+ "pv_67a4d04d674d7d00107e7010": {
+  "min": 89.9,
+  "stock": true,
+  "aviso": "2026-12-09"
+ },
+ "pv_67a4d14ac203ef145af46ad0": {
+  "min": 119.9,
+  "stock": true,
+  "aviso": "2026-12-09"
+ },
+ "pv_67a4d16c674d7d00107e7025": {
+  "min": 139.9,
+  "stock": true,
+  "aviso": "2026-12-09"
+ },
+ "pv_68f2414076b6e93f505beb0d": {
+  "min": 114.9,
+  "stock": true,
+  "aviso": "2026-12-09"
+ },
+ "pv_6a86bc6ba59a7d565cae31f9": {
+  "min": 139.9,
+  "stock": true,
+  "aviso": "2026-12-09"
+ },
+ "variant_01M8S4QZAVQVM5501PJGFV9KZ4": {
+  "min": 119.9,
+  "stock": true,
+  "aviso": "2026-12-09"
+ },
+ "variant_01M8V26MEAMG5Y41JDZAZGG8QB": {
+  "min": 119.9,
+  "stock": true,
+  "aviso": "2026-12-09"
  }
 }
