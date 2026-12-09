@@ -165,7 +165,7 @@ def publicar_instagram() -> None:
 # Meta pide verificar la identidad para publicar en la página (error 368, 9-dic-2026; tardan hasta 48 h).
 # Mientras, los chollos no van a Facebook (fallarían todos). Instagram, reels y YouTube siguen igual.
 # Quitar la pausa (False) cuando Meta confirme la verificación.
-PAUSA_FACEBOOK = True
+PAUSA_FACEBOOK = False  # probando de nuevo tras la verificación (9-dic)
 
 
 def publicar(c: dict) -> bool:

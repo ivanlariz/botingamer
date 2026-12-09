@@ -126,9 +126,14 @@ def solo_pc(c: dict) -> bool:
     if config.MODO != "produccion" or not config.CANAL_PC or es_retro(c):
         return False
     from motor.web import plat_slug
-    if plat_slug(c) not in ("", "pc"):
+    p = plat_slug(c)
+    if p not in ("", "pc"):
         return False
     titulo = c.get("titulo", "")
+    # Juegos y claves de PC (Steam, EA App, puntos…) también solo al canal de PC (petición 9-dic-2026:
+    # «no me metas tanto de pc en el principal»). Steam Deck sigue en el principal.
+    if p == "pc" and not re.search(r"steam deck", titulo, re.I):
+        return True
     if not _PC.search(titulo) or _NO_SOLO_PC.search(titulo):
         return False
     return (c.get("descuento") or 0) < CHOLLAZO_PC
