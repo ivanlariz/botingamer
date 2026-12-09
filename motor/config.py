@@ -84,7 +84,7 @@ TD_SITIO = 3510234
 AWIN_ID = 1306523
 AFILIADOS_AWIN = {
     "game.es": (131155, False), "carrefour.es": (25399, False), "todoconsolas.com": (106903, False),
-    "pccomponentes.com": (20982, False), "fnac.es": (77630, False), "wakkap.com": (17091, False),
+    "pccomponentes.com": (20982, False), "fnac.es": (77630, False), "wakkap.com": (17091, True),
 }
 AMAZON_TAG = "botingamer-21"
 
