@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T18:47:56.712894+00:00",
+ "cuando": "2026-12-09T19:03:00.908563+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 700,
-   "anuncios": 26
-  },
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 69
+   "anuncios": 67
   },
   "PS5 Pro": {
-   "mediana": 1125,
+   "mediana": 1200,
    "anuncios": 8
+  },
+  "PS5 Digital": {
+   "mediana": 700,
+   "anuncios": 28
   }
  },
  "anuncios": {
@@ -3341,7 +3341,8 @@
    "nota": null,
    "subido": 1796733756686,
    "segunda_mano": true,
-   "detectado": "2026-12-08T12:48:19.783674+00:00"
+   "detectado": "2026-12-08T12:48:19.783674+00:00",
+   "fuera": "2026-12-09T19:03:00.908563+00:00"
   },
   "9jdwgneo0d6k": {
    "tienda": "Wallapop",
@@ -4372,7 +4373,8 @@
    "nota": null,
    "subido": 1796809125371,
    "segunda_mano": true,
-   "detectado": "2026-12-09T10:03:11.962547+00:00"
+   "detectado": "2026-12-09T10:03:11.962547+00:00",
+   "fuera": "2026-12-09T19:03:00.908563+00:00"
   },
   "36e5qeee7k6d": {
    "tienda": "Wallapop",
@@ -4763,7 +4765,8 @@
    "nota": null,
    "subido": 1796828960384,
    "segunda_mano": true,
-   "detectado": "2026-12-09T15:18:15.182202+00:00"
+   "detectado": "2026-12-09T15:18:15.182202+00:00",
+   "fuera": "2026-12-09T19:03:00.908563+00:00"
   },
   "vjrel12rw4zk": {
    "tienda": "Wallapop",
@@ -4975,7 +4978,8 @@
    "nota": null,
    "subido": 1796839171641,
    "segunda_mano": true,
-   "detectado": "2026-12-09T18:18:04.342718+00:00"
+   "detectado": "2026-12-09T18:18:04.342718+00:00",
+   "fuera": "2026-12-09T19:03:00.908563+00:00"
   },
   "36e5qel80n6d": {
    "tienda": "Wallapop",
@@ -5036,6 +5040,21 @@
    "subido": 1796841074574,
    "segunda_mano": true,
    "detectado": "2026-12-09T18:47:56.712894+00:00"
+  },
+  "wzvgxq1yl1zl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzvgxq1yl1zl",
+   "titulo": "Consola PlayStation 5 (PS5) 1TB",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1tb-1333035741",
+   "ciudad": "Reus",
+   "valoraciones": 37,
+   "ventas": 62,
+   "nota": null,
+   "subido": 1796842692065,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T19:03:00.908563+00:00"
   }
  }
 }

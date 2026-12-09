@@ -6841,38 +6841,6 @@
   "puntos": 100.7
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0DXQ8X9GT",
-  "titulo": "HyperX Cloud Jet - Auriculares Gaming inalámbricos, Dual Bluetooth + dongle USB, Mic Monitoring/sidetone Siempre Activo, 25h de batería, para PC/PS5/Nintendo Switch/Móvil, Negro",
-  "precio": 39.99,
-  "url_afiliado": "https://www.amazon.es/dp/B0DXQ8X9GT?tag=botingamer-21",
-  "precio_antes": 59.99,
-  "imagen": "https://m.media-amazon.com/images/I/71thzs9zowL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c5763d47",
-  "slug": "hyperx-cloud-jet-auriculares-gaming-inalambricos-dual-blueto-c5763d47",
-  "precio_ref": 59.99,
-  "ref": "pvp",
-  "descuento": 33,
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038567+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    39.99
-   ]
-  ],
-  "ahorro": 20.0,
-  "puntos": 100.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "65584",
   "titulo": "Mando Gaming C.A.T. 7 con Cable",
@@ -7187,6 +7155,38 @@
    [
     "2026-12-04",
     39.95
+   ]
+  ],
+  "ahorro": 20.0,
+  "puntos": 100.5
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0DXQ8X9GT",
+  "titulo": "HyperX Cloud Jet - Auriculares Gaming inalámbricos, Dual Bluetooth + dongle USB, Mic Monitoring/sidetone Siempre Activo, 25h de batería, para PC/PS5/Nintendo Switch/Móvil, Negro",
+  "precio": 39.99,
+  "url_afiliado": "https://www.amazon.es/dp/B0DXQ8X9GT?tag=botingamer-21",
+  "precio_antes": 59.99,
+  "imagen": "https://m.media-amazon.com/images/I/71thzs9zowL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Switch",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c5763d47",
+  "slug": "hyperx-cloud-jet-auriculares-gaming-inalambricos-dual-blueto-c5763d47",
+  "precio_ref": 59.99,
+  "ref": "pvp",
+  "descuento": 33,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.401298+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    39.99
    ]
   ],
   "ahorro": 20.0,
@@ -8051,38 +8051,6 @@
   "puntos": 96.0
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0FDTLRZSH",
-  "titulo": "Turtle Beach Airlite Fit Cascos con cable para Nintendo Switch 2",
-  "precio": 14.99,
-  "url_afiliado": "https://www.amazon.es/dp/B0FDTLRZSH?tag=botingamer-21",
-  "precio_antes": 24.99,
-  "imagen": "https://m.media-amazon.com/images/I/71AQO1Vfl-L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "43dcfc69",
-  "slug": "turtle-beach-airlite-fit-cascos-con-cable-para-nintendo-swit-43dcfc69",
-  "precio_ref": 24.99,
-  "ref": "pvp",
-  "descuento": 40,
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038073+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    14.99
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 95.9
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "65581",
   "titulo": "Alfombrilla Gaming G.L.I.D.E. 19",
@@ -8332,6 +8300,38 @@
   "historial": [
    [
     "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 10.0,
+  "puntos": 95.9
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0FDTLRZSH",
+  "titulo": "Turtle Beach Airlite Fit Cascos con cable para Nintendo Switch 2",
+  "precio": 14.99,
+  "url_afiliado": "https://www.amazon.es/dp/B0FDTLRZSH?tag=botingamer-21",
+  "precio_antes": 24.99,
+  "imagen": "https://m.media-amazon.com/images/I/71AQO1Vfl-L._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "43dcfc69",
+  "slug": "turtle-beach-airlite-fit-cascos-con-cable-para-nintendo-swit-43dcfc69",
+  "precio_ref": 24.99,
+  "ref": "pvp",
+  "descuento": 40,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.400771+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
     14.99
    ]
   ],
@@ -11318,158 +11318,6 @@
   "puntos": 82.2
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555439596",
-  "titulo": "WWE 2K26 PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/193598-wwe_2k26_ps5_sp_258539-5026555439596.html",
-  "precio_antes": 36.95,
-  "imagen": "https://www.todoconsolas.com/384565-large_default/wwe_2k26_ps5_sp_258539.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5026555439596",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "bc9ddc86",
-  "slug": "wwe-2k26-ps5-sp-bc9ddc86",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 32,
-  "otras": [
-   [
-    "Xtralife",
-    27.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038673+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 82.1
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "8424365724463",
-  "titulo": "Masterchef El Videojuego Oficial Switch (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/113102-masterchef_el_videojuego_oficial_switch_sp_177754-8424365724463.html",
-  "precio_antes": 36.95,
-  "imagen": "https://www.todoconsolas.com/400229-large_default/masterchef_el_videojuego_oficial_switch_sp_177754.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "8424365724463",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c6dc8c8d",
-  "slug": "masterchef-el-videojuego-oficial-switch-sp-c6dc8c8d",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 32,
-  "otras": [
-   [
-    "Xtralife",
-    44.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038695+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 82.1
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "8424365724456",
-  "titulo": "Masterchef El Videojuego Oficial PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/113104-masterchef_el_videojuego_oficial_ps5_sp_177756-8424365724456.html",
-  "precio_antes": 36.95,
-  "imagen": "https://www.todoconsolas.com/400228-large_default/masterchef_el_videojuego_oficial_ps5_sp_177756.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "8424365724456",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "af16cf74",
-  "slug": "masterchef-el-videojuego-oficial-ps5-sp-af16cf74",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 32,
-  "otras": [
-   [
-    "Xtralife",
-    44.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038941+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 82.1
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555073219",
-  "titulo": "WWE 2K26 KC Switch 2 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/193599-wwe_2k26_kc_switch_2_sp_258540-5026555073219.html",
-  "precio_antes": 36.95,
-  "imagen": "https://www.todoconsolas.com/384568-large_default/wwe_2k26_kc_switch_2_sp_258540.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5026555073219",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b2069ac7",
-  "slug": "wwe-2k26-kc-switch-2-sp-b2069ac7",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 32,
-  "otras": [
-   [
-    "Xtralife",
-    27.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.039253+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 82.1
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "106992",
   "titulo": "Avatar Frontiers Of Pandora From The Ashes Edition",
@@ -11501,6 +11349,134 @@
   "historial": [
    [
     "2026-12-04",
+    24.95
+   ]
+  ],
+  "ahorro": 12.0,
+  "puntos": 82.1
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555439596",
+  "titulo": "WWE 2K26 PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/193598-wwe_2k26_ps5_sp_258539-5026555439596.html",
+  "precio_antes": 36.95,
+  "imagen": "https://www.todoconsolas.com/384565-large_default/wwe_2k26_ps5_sp_258539.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5026555439596",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "bc9ddc86",
+  "slug": "wwe-2k26-ps5-sp-bc9ddc86",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 32,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.401442+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 12.0,
+  "puntos": 82.1
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8424365724456",
+  "titulo": "Masterchef El Videojuego Oficial PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/113104-masterchef_el_videojuego_oficial_ps5_sp_177756-8424365724456.html",
+  "precio_antes": 36.95,
+  "imagen": "https://www.todoconsolas.com/400228-large_default/masterchef_el_videojuego_oficial_ps5_sp_177756.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8424365724456",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "af16cf74",
+  "slug": "masterchef-el-videojuego-oficial-ps5-sp-af16cf74",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 32,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.401491+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 12.0,
+  "puntos": 82.1
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8424365724463",
+  "titulo": "Masterchef El Videojuego Oficial Switch (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/113102-masterchef_el_videojuego_oficial_switch_sp_177754-8424365724463.html",
+  "precio_antes": 36.95,
+  "imagen": "https://www.todoconsolas.com/400229-large_default/masterchef_el_videojuego_oficial_switch_sp_177754.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "8424365724463",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c6dc8c8d",
+  "slug": "masterchef-el-videojuego-oficial-switch-sp-c6dc8c8d",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 32,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.401539+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 12.0,
+  "puntos": 82.1
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555073219",
+  "titulo": "WWE 2K26 KC Switch 2 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/193599-wwe_2k26_kc_switch_2_sp_258540-5026555073219.html",
+  "precio_antes": 36.95,
+  "imagen": "https://www.todoconsolas.com/384568-large_default/wwe_2k26_kc_switch_2_sp_258540.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5026555073219",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b2069ac7",
+  "slug": "wwe-2k26-kc-switch-2-sp-b2069ac7",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 32,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.402090+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
     24.95
    ]
   ],
@@ -11592,7 +11568,7 @@
   "ref": "pvp",
   "descuento": 28,
   "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038242+00:00",
+  "visto": "2026-12-09T19:03:13.401085+00:00",
   "desde": "2026-12-08",
   "historial": [
    [
@@ -11730,7 +11706,7 @@
   "ref": "pvp",
   "descuento": 30,
   "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.039292+00:00",
+  "visto": "2026-12-09T19:03:13.402135+00:00",
   "desde": "2026-12-08",
   "historial": [
    [
@@ -11740,82 +11716,6 @@
   ],
   "ahorro": 13.0,
   "puntos": 79.2
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3307216311409",
-  "titulo": "Monopoly Star Wars Heroes Vs Villains Switch (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/197513-monopoly_star_wars_heroes_vs_villains_switch_sp_262759-3307216311409.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/406541-large_default/monopoly_star_wars_heroes_vs_villains_switch_sp_262759.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "3307216311409",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e664a3af",
-  "slug": "monopoly-star-wars-heroes-vs-villains-switch-sp-e664a3af",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038919+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    19.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 79.1
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3307216311669",
-  "titulo": "Monopoly Star Wars Heroes Vs Villains PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/197522-monopoly_star_wars_heroes_vs_villains_ps5_sp_262757-3307216311669.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/406540-large_default/monopoly_star_wars_heroes_vs_villains_ps5_sp_262757.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3307216311669",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fabeb4e4",
-  "slug": "monopoly-star-wars-heroes-vs-villains-ps5-sp-fabeb4e4",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.039006+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    19.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 79.1
  },
  {
   "tienda": "Xtralife",
@@ -12067,6 +11967,70 @@
   "historial": [
    [
     "2026-12-04",
+    19.95
+   ]
+  ],
+  "ahorro": 10.0,
+  "puntos": 79.1
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3307216311409",
+  "titulo": "Monopoly Star Wars Heroes Vs Villains Switch (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/197513-monopoly_star_wars_heroes_vs_villains_switch_sp_262759-3307216311409.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/406541-large_default/monopoly_star_wars_heroes_vs_villains_switch_sp_262759.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "3307216311409",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e664a3af",
+  "slug": "monopoly-star-wars-heroes-vs-villains-switch-sp-e664a3af",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.401800+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    19.95
+   ]
+  ],
+  "ahorro": 10.0,
+  "puntos": 79.1
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3307216311669",
+  "titulo": "Monopoly Star Wars Heroes Vs Villains PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/197522-monopoly_star_wars_heroes_vs_villains_ps5_sp_262757-3307216311669.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/406540-large_default/monopoly_star_wars_heroes_vs_villains_ps5_sp_262757.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "3307216311669",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fabeb4e4",
+  "slug": "monopoly-star-wars-heroes-vs-villains-ps5-sp-fabeb4e4",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.401869+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
     19.95
    ]
   ],
@@ -13247,38 +13211,6 @@
   "puntos": 78.5
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "8424365730860",
-  "titulo": "Tadeo Jones 3 La Tabla Esmeralda + El Legado del Sol de Occidente Switch (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/188175-tadeo_jones_3_la_tabla_esmeralda___el_legado_del_sol_de_occidente_switch_sp_253014-8424365730860.html",
-  "precio_antes": 35.95,
-  "imagen": "https://www.todoconsolas.com/368352-large_default/tadeo_jones_3_la_tabla_esmeralda___el_legado_del_sol_de_occidente_switch_sp_253014.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "8424365730860",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b073a30a",
-  "slug": "tadeo-jones-3-la-tabla-esmeralda-el-legado-del-sol-de-occide-b073a30a",
-  "precio_ref": 35.95,
-  "ref": "pvp",
-  "descuento": 31,
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038759+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 11.0,
-  "puntos": 77.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "83195",
   "titulo": "Class of Heroes 1 & 2 Complete Edition",
@@ -13311,36 +13243,36 @@
   "puntos": 77.0
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0HDD2GT9N",
-  "titulo": "GXTrust Muta Mando Inalámbrico Nintendo Switch 2 / PC / Android, Negro",
-  "precio": 27.99,
-  "url_afiliado": "https://www.amazon.es/dp/B0HDD2GT9N?tag=botingamer-21",
-  "precio_antes": 39.99,
-  "imagen": "https://m.media-amazon.com/images/I/718ZbR1mF1L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "",
+  "tienda": "TodoConsolas",
+  "id_tienda": "8424365730860",
+  "titulo": "Tadeo Jones 3 La Tabla Esmeralda + El Legado del Sol de Occidente Switch (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/188175-tadeo_jones_3_la_tabla_esmeralda___el_legado_del_sol_de_occidente_switch_sp_253014-8424365730860.html",
+  "precio_antes": 35.95,
+  "imagen": "https://www.todoconsolas.com/368352-large_default/tadeo_jones_3_la_tabla_esmeralda___el_legado_del_sol_de_occidente_switch_sp_253014.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "8424365730860",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "9ca72883",
-  "slug": "gxtrust-muta-mando-inalambrico-nintendo-switch-2-pc-android-9ca72883",
-  "precio_ref": 39.99,
+  "clave": "b073a30a",
+  "slug": "tadeo-jones-3-la-tabla-esmeralda-el-legado-del-sol-de-occide-b073a30a",
+  "precio_ref": 35.95,
   "ref": "pvp",
-  "descuento": 30,
+  "descuento": 31,
   "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038417+00:00",
+  "visto": "2026-12-09T19:03:13.401621+00:00",
   "desde": "2026-12-08",
   "historial": [
    [
     "2026-12-08",
-    27.99
+    24.95
    ]
   ],
-  "ahorro": 12.0,
-  "puntos": 76.9
+  "ahorro": 11.0,
+  "puntos": 77.0
  },
  {
   "tienda": "Xtralife",
@@ -17664,38 +17596,6 @@
   "puntos": 72.8
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0H7K1XGBS",
-  "titulo": "EA SPORTS FC™ 27 - Edición Estándar Nintendo Switch 2 Llave de Juego",
-  "precio": 52.76,
-  "url_afiliado": "https://www.amazon.es/dp/B0H7K1XGBS?tag=botingamer-21",
-  "precio_antes": 69.99,
-  "imagen": "https://m.media-amazon.com/images/I/81UiDRcFDaL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c8249c56",
-  "slug": "ea-sports-fctm-27-edicion-estandar-nintendo-switch-2-llave-d-c8249c56",
-  "precio_ref": 69.99,
-  "ref": "pvp",
-  "descuento": 25,
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.037612+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    52.76
-   ]
-  ],
-  "ahorro": 17.23,
-  "puntos": 72.6
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "78669",
   "titulo": "Joystick Drone 2 PS5/PS4/PC Qanba con Licencia Oficial Playstation",
@@ -20405,120 +20305,6 @@
   "puntos": 63.8
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555430845",
-  "titulo": "GTA The Trilogy The Definitive Edition PS4 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps4/73773-gta_the_trilogy_the_definitive_edition_ps4_sp_142059-5026555430845.html",
-  "precio_antes": 27.95,
-  "imagen": "https://www.todoconsolas.com/395532-large_default/gta_the_trilogy_the_definitive_edition_ps4_sp_142059.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "5026555430845",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c46b3d39",
-  "slug": "gta-the-trilogy-the-definitive-edition-ps4-sp-c46b3d39",
-  "precio_ref": 27.95,
-  "ref": "pvp",
-  "descuento": 29,
-  "otras": [
-   [
-    "Xtralife",
-    20.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038737+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    19.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 63.7
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3307216258285",
-  "titulo": "Assassins Creed Mirage PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/95659-assassins_creed_mirage_ps5_sp_161860-3307216258285.html",
-  "precio_antes": 27.95,
-  "imagen": "https://www.todoconsolas.com/458153-large_default/assassins_creed_mirage_ps5_sp_161860.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3307216258285",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "461ccfad",
-  "slug": "assassins-creed-mirage-ps5-sp-461ccfad",
-  "precio_ref": 27.95,
-  "ref": "pvp",
-  "descuento": 29,
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038780+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    19.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 63.7
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555438865",
-  "titulo": "Borderlands 4 PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/173788-borderlands_4_ps5_sp_238095-5026555438865.html",
-  "precio_antes": 27.95,
-  "imagen": "https://www.todoconsolas.com/369795-large_default/borderlands_4_ps5_sp_238095.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5026555438865",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "dff37a70",
-  "slug": "borderlands-4-ps5-sp-dff37a70",
-  "precio_ref": 27.95,
-  "ref": "pvp",
-  "descuento": 29,
-  "otras": [
-   [
-    "Xtralife",
-    24.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.039272+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    19.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 63.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "91258",
   "titulo": "Figura Inuyasha New Moon y Shippo Nendoroid",
@@ -20608,6 +20394,102 @@
   "historial": [
    [
     "2026-12-04",
+    19.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 63.7
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555430845",
+  "titulo": "GTA The Trilogy The Definitive Edition PS4 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps4/73773-gta_the_trilogy_the_definitive_edition_ps4_sp_142059-5026555430845.html",
+  "precio_antes": 27.95,
+  "imagen": "https://www.todoconsolas.com/395532-large_default/gta_the_trilogy_the_definitive_edition_ps4_sp_142059.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "5026555430845",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c46b3d39",
+  "slug": "gta-the-trilogy-the-definitive-edition-ps4-sp-c46b3d39",
+  "precio_ref": 27.95,
+  "ref": "pvp",
+  "descuento": 29,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.401587+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    19.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 63.7
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3307216258285",
+  "titulo": "Assassins Creed Mirage PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/95659-assassins_creed_mirage_ps5_sp_161860-3307216258285.html",
+  "precio_antes": 27.95,
+  "imagen": "https://www.todoconsolas.com/458153-large_default/assassins_creed_mirage_ps5_sp_161860.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "3307216258285",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "461ccfad",
+  "slug": "assassins-creed-mirage-ps5-sp-461ccfad",
+  "precio_ref": 27.95,
+  "ref": "pvp",
+  "descuento": 29,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.401644+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    19.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 63.7
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555438865",
+  "titulo": "Borderlands 4 PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/173788-borderlands_4_ps5_sp_238095-5026555438865.html",
+  "precio_antes": 27.95,
+  "imagen": "https://www.todoconsolas.com/369795-large_default/borderlands_4_ps5_sp_238095.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5026555438865",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "dff37a70",
+  "slug": "borderlands-4-ps5-sp-dff37a70",
+  "precio_ref": 27.95,
+  "ref": "pvp",
+  "descuento": 29,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.402112+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
     19.95
    ]
   ],
@@ -20722,38 +20604,6 @@
   "puntos": 63.1
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3307216307785",
-  "titulo": "Avatar Frontiers of Pandora From The Ashes Edition KD PS5 (SP)",
-  "precio": 27.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/182680-avatar_frontiers_of_pandora_from_the_ashes_edition_kd_ps5_sp_246856-3307216307785.html",
-  "precio_antes": 37.95,
-  "imagen": "https://www.todoconsolas.com/370577-large_default/avatar_frontiers_of_pandora_from_the_ashes_edition_kd_ps5_sp_246856.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3307216307785",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b5b5cac0",
-  "slug": "avatar-frontiers-of-pandora-from-the-ashes-edition-kd-ps5-sp-b5b5cac0",
-  "precio_ref": 37.95,
-  "ref": "pvp",
-  "descuento": 26,
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038963+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    27.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 62.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "77942",
   "titulo": "Figura POP! Addams Miércoles 9cm",
@@ -20783,6 +20633,38 @@
    ]
   ],
   "ahorro": 6.0,
+  "puntos": 62.3
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3307216307785",
+  "titulo": "Avatar Frontiers of Pandora From The Ashes Edition KD PS5 (SP)",
+  "precio": 27.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/182680-avatar_frontiers_of_pandora_from_the_ashes_edition_kd_ps5_sp_246856-3307216307785.html",
+  "precio_antes": 37.95,
+  "imagen": "https://www.todoconsolas.com/370577-large_default/avatar_frontiers_of_pandora_from_the_ashes_edition_kd_ps5_sp_246856.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "3307216307785",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b5b5cac0",
+  "slug": "avatar-frontiers-of-pandora-from-the-ashes-edition-kd-ps5-sp-b5b5cac0",
+  "precio_ref": 37.95,
+  "ref": "pvp",
+  "descuento": 26,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.401824+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    27.95
+   ]
+  ],
+  "ahorro": 10.0,
   "puntos": 62.3
  },
  {
@@ -21175,38 +21057,6 @@
   ],
   "ahorro": 10.04,
   "puntos": 60.0
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3307216314370",
-  "titulo": "Just Dance Decades of Hits CODE Switch (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/206723-just_dance_decades_of_hits_code_switch_sp_272496-3307216314370.html",
-  "precio_antes": 39.95,
-  "imagen": "https://www.todoconsolas.com/444577-large_default/just_dance_decades_of_hits_code_switch_sp_272496.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "3307216314370",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2c3a0d43",
-  "slug": "just-dance-decades-of-hits-code-switch-sp-2c3a0d43",
-  "precio_ref": 39.95,
-  "ref": "pvp",
-  "descuento": 25,
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038985+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    29.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 59.9
  },
  {
   "tienda": "Xtralife",
@@ -22656,6 +22506,38 @@
   "puntos": 59.9
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3307216314370",
+  "titulo": "Just Dance Decades of Hits CODE Switch (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/206723-just_dance_decades_of_hits_code_switch_sp_272496-3307216314370.html",
+  "precio_antes": 39.95,
+  "imagen": "https://www.todoconsolas.com/444577-large_default/just_dance_decades_of_hits_code_switch_sp_272496.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "3307216314370",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2c3a0d43",
+  "slug": "just-dance-decades-of-hits-code-switch-sp-2c3a0d43",
+  "precio_ref": 39.95,
+  "ref": "pvp",
+  "descuento": 25,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.401847+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    29.95
+   ]
+  ],
+  "ahorro": 10.0,
+  "puntos": 59.9
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0FKN5F96V",
   "titulo": "Logitech G G29 SE Driving Force, Volante de Carreras PS5, PS4 y PC, Negro",
@@ -23906,38 +23788,6 @@
   "puntos": 57.1
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0BNLL8GKR",
-  "titulo": "Mars Gaming MGP-24, Gamepad Inalámbrico 2.4GPRO, Diseño Translúcido Neon RGB, Vibración Háptica Dual, Joysticks Analógicos, Mando para PC, PS3, PS4, XBOX360, Raspberry Pi, Mac, Android, Transparente",
-  "precio": 21.99,
-  "url_afiliado": "https://www.amazon.es/dp/B0BNLL8GKR?tag=botingamer-21",
-  "precio_antes": 29.9,
-  "imagen": "https://m.media-amazon.com/images/I/81NDRGmvwGL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "PS4",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "61674c3a",
-  "slug": "mars-gaming-mgp-24-gamepad-inalambrico-2-4gpro-diseno-transl-61674c3a",
-  "precio_ref": 29.9,
-  "ref": "pvp",
-  "descuento": 26,
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038443+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    21.99
-   ]
-  ],
-  "ahorro": 7.91,
-  "puntos": 56.9
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "78282",
   "titulo": "UnMetal Edición Coleccionista",
@@ -24098,48 +23948,6 @@
   "puntos": 55.5
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "0196388518166",
-  "titulo": "Mando Microsoft Wireless Carbon Black Xbox Series/One/PC",
-  "precio": 49.95,
-  "url_afiliado": "https://www.todoconsolas.com/accesorios-xbox-one/216851-mando_microsoft_wireless_carbon_black_xbox_series_one_pc_283594-0196388518166.html",
-  "precio_antes": 62.95,
-  "imagen": "https://www.todoconsolas.com/458858-large_default/mando_microsoft_wireless_carbon_black_xbox_series_one_pc_283594.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0196388518166",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "af6204e7",
-  "slug": "mando-microsoft-wireless-carbon-black-xbox-series-one-pc-af6204e7",
-  "precio_ref": 62.95,
-  "ref": "pvp",
-  "descuento": 21,
-  "otras": [
-   [
-    "MediaMarkt",
-    54.99
-   ],
-   [
-    "Xtralife",
-    64.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038650+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    49.95
-   ]
-  ],
-  "ahorro": 13.0,
-  "puntos": 55.4
- },
- {
   "tienda": "Amazon",
   "id_tienda": "B0DFHMDS3Y",
   "titulo": "Empire Gaming – 2024 – Icarus S17 Auriculares para Juegos RGB – para PS5, PS4, Xbox One/Series, PC, Mac, Smartphones, tabletas – Mando a Distancia - Micrófono felxible – Blanco",
@@ -24172,36 +23980,36 @@
   "puntos": 55.4
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0DW8WQ8L2",
-  "titulo": "JSAUX Protector Pantalla Ultra HD para Nintendo Switch 2, Pack de 3",
-  "precio": 7.13,
-  "url_afiliado": "https://www.amazon.es/dp/B0DW8WQ8L2?tag=botingamer-21",
-  "precio_antes": 10.99,
-  "imagen": "https://m.media-amazon.com/images/I/71rcKnfiVLL._AC_UY218_.jpg",
+  "tienda": "TodoConsolas",
+  "id_tienda": "0196388518166",
+  "titulo": "Mando Microsoft Wireless Carbon Black Xbox Series/One/PC",
+  "precio": 49.95,
+  "url_afiliado": "https://www.todoconsolas.com/accesorios-xbox-one/216851-mando_microsoft_wireless_carbon_black_xbox_series_one_pc_283594-0196388518166.html",
+  "precio_antes": 62.95,
+  "imagen": "https://www.todoconsolas.com/458858-large_default/mando_microsoft_wireless_carbon_black_xbox_series_one_pc_283594.jpg",
   "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "",
+  "plataforma": "Xbox Series",
+  "ean": "0196388518166",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "d2f2eb97",
-  "slug": "jsaux-protector-pantalla-ultra-hd-para-nintendo-switch-2-pac-d2f2eb97",
-  "precio_ref": 10.99,
+  "clave": "af6204e7",
+  "slug": "mando-microsoft-wireless-carbon-black-xbox-series-one-pc-af6204e7",
+  "precio_ref": 62.95,
   "ref": "pvp",
-  "descuento": 35,
+  "descuento": 21,
   "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.037844+00:00",
+  "visto": "2026-12-09T19:03:13.401467+00:00",
   "desde": "2026-12-08",
   "historial": [
    [
     "2026-12-08",
-    7.13
+    49.95
    ]
   ],
-  "ahorro": 3.86,
-  "puntos": 55.3
+  "ahorro": 13.0,
+  "puntos": 55.4
  },
  {
   "tienda": "Xtralife",
@@ -24233,6 +24041,38 @@
    ]
   ],
   "ahorro": 9.0,
+  "puntos": 55.3
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0DW8WQ8L2",
+  "titulo": "JSAUX Protector Pantalla Ultra HD para Nintendo Switch 2, Pack de 3",
+  "precio": 7.13,
+  "url_afiliado": "https://www.amazon.es/dp/B0DW8WQ8L2?tag=botingamer-21",
+  "precio_antes": 10.99,
+  "imagen": "https://m.media-amazon.com/images/I/71rcKnfiVLL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d2f2eb97",
+  "slug": "jsaux-protector-pantalla-ultra-hd-para-nintendo-switch-2-pac-d2f2eb97",
+  "precio_ref": 10.99,
+  "ref": "pvp",
+  "descuento": 35,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.400562+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    7.13
+   ]
+  ],
+  "ahorro": 3.86,
   "puntos": 55.3
  },
  {
@@ -25817,38 +25657,6 @@
   "puntos": 52.8
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0F49DHSHJ",
-  "titulo": "Orzly Funda para Nintendo Switch 2 2026 Consola con Acolchado de Pantalla",
-  "precio": 18.32,
-  "url_afiliado": "https://www.amazon.es/dp/B0F49DHSHJ?tag=botingamer-21",
-  "precio_antes": 24.91,
-  "imagen": "https://m.media-amazon.com/images/I/710-G9UKs4L._AC_UY218_.jpg",
-  "categoria": "Consolas",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4aae2bba",
-  "slug": "orzly-funda-para-nintendo-switch-2-2026-consola-con-acolchad-4aae2bba",
-  "precio_ref": 24.91,
-  "ref": "pvp",
-  "descuento": 26,
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.037938+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    18.32
-   ]
-  ],
-  "ahorro": 6.59,
-  "puntos": 52.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "22897",
   "titulo": "Figura Adam Jensen Deus Ex: Mankind Divided",
@@ -26109,6 +25917,38 @@
    ]
   ],
   "ahorro": 15.04,
+  "puntos": 52.7
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0F49DHSHJ",
+  "titulo": "Orzly Funda para Nintendo Switch 2 2026 Consola con Acolchado de Pantalla",
+  "precio": 18.32,
+  "url_afiliado": "https://www.amazon.es/dp/B0F49DHSHJ?tag=botingamer-21",
+  "precio_antes": 24.91,
+  "imagen": "https://m.media-amazon.com/images/I/710-G9UKs4L._AC_UY218_.jpg",
+  "categoria": "Consolas",
+  "plataforma": "Switch 2",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4aae2bba",
+  "slug": "orzly-funda-para-nintendo-switch-2-2026-consola-con-acolchad-4aae2bba",
+  "precio_ref": 24.91,
+  "ref": "pvp",
+  "descuento": 26,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.400537+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    18.32
+   ]
+  ],
+  "ahorro": 6.59,
   "puntos": 52.7
  },
  {
@@ -27164,38 +27004,6 @@
   ],
   "ahorro": 8.0,
   "puntos": 48.3
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0FLJ8CJVS",
-  "titulo": "QRD FERROX M5 Controlador Inalámbrico para Xbox Series X|S, Xbox One,Nintendo Switch,PC,Controlador Xbox con Dongle USB de 2.4Ghz,Grabación Macro Flexible,Turbo",
-  "precio": 39.99,
-  "url_afiliado": "https://www.amazon.es/dp/B0FLJ8CJVS?tag=botingamer-21",
-  "precio_antes": 49.99,
-  "imagen": "https://m.media-amazon.com/images/I/61FH3x9rzFL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "675fb995",
-  "slug": "qrd-ferrox-m5-controlador-inalambrico-para-xbox-series-x-s-x-675fb995",
-  "precio_ref": 49.99,
-  "ref": "pvp",
-  "descuento": 20,
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038468+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    39.99
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 48.0
  },
  {
   "tienda": "Xtralife",
@@ -28680,38 +28488,6 @@
   "puntos": 46.4
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B07PLLZD78",
-  "titulo": "HEYSTOP Carcasa para Nintendo Switch 2 Dockable PC Funda Transparente",
-  "precio": 9.79,
-  "url_afiliado": "https://www.amazon.es/dp/B07PLLZD78?tag=botingamer-21",
-  "precio_antes": 13.71,
-  "imagen": "https://m.media-amazon.com/images/I/71TPNkYhpgL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "409e2158",
-  "slug": "heystop-carcasa-para-nintendo-switch-2-dockable-pc-funda-tra-409e2158",
-  "precio_ref": 13.71,
-  "ref": "pvp",
-  "descuento": 29,
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038146+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    9.79
-   ]
-  ],
-  "ahorro": 3.92,
-  "puntos": 46.2
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "79300",
   "titulo": "Creature in the Well Edicion coleccionista",
@@ -28783,36 +28559,36 @@
   "puntos": 46.2
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3307216314677",
-  "titulo": "Just Dance Decades of Hits CODE Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/210386-just_dance_decades_of_hits_code_switch_2_sp_276461-3307216314677.html",
-  "precio_antes": 37.95,
-  "imagen": "https://www.todoconsolas.com/444578-large_default/just_dance_decades_of_hits_code_switch_2_sp_276461.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "3307216314677",
+  "tienda": "Amazon",
+  "id_tienda": "B07PLLZD78",
+  "titulo": "HEYSTOP Carcasa para Nintendo Switch 2 Dockable PC Funda Transparente",
+  "precio": 9.79,
+  "url_afiliado": "https://www.amazon.es/dp/B07PLLZD78?tag=botingamer-21",
+  "precio_antes": 13.71,
+  "imagen": "https://m.media-amazon.com/images/I/71TPNkYhpgL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "4bb62d5e",
-  "slug": "just-dance-decades-of-hits-code-switch-2-sp-4bb62d5e",
-  "precio_ref": 37.95,
+  "clave": "409e2158",
+  "slug": "heystop-carcasa-para-nintendo-switch-2-dockable-pc-funda-tra-409e2158",
+  "precio_ref": 13.71,
   "ref": "pvp",
-  "descuento": 21,
+  "descuento": 29,
   "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038875+00:00",
+  "visto": "2026-12-09T19:03:13.400923+00:00",
   "desde": "2026-12-08",
   "historial": [
    [
     "2026-12-08",
-    29.95
+    9.79
    ]
   ],
-  "ahorro": 8.0,
-  "puntos": 46.1
+  "ahorro": 3.92,
+  "puntos": 46.2
  },
  {
   "tienda": "ToysRus",
@@ -28864,6 +28640,38 @@
    ]
   ],
   "ahorro": 4.89,
+  "puntos": 46.1
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3307216314677",
+  "titulo": "Just Dance Decades of Hits CODE Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/210386-just_dance_decades_of_hits_code_switch_2_sp_276461-3307216314677.html",
+  "precio_antes": 37.95,
+  "imagen": "https://www.todoconsolas.com/444578-large_default/just_dance_decades_of_hits_code_switch_2_sp_276461.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "3307216314677",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4bb62d5e",
+  "slug": "just-dance-decades-of-hits-code-switch-2-sp-4bb62d5e",
+  "precio_ref": 37.95,
+  "ref": "pvp",
+  "descuento": 21,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.401750+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    29.95
+   ]
+  ],
+  "ahorro": 8.0,
   "puntos": 46.1
  },
  {
@@ -31551,118 +31359,6 @@
   "puntos": 41.8
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B07KXQX3S3",
-  "titulo": "SANDISK Tarjeta microSD 128 GB, lectura hasta 100 MB/s, Super Mario",
-  "precio": 34.99,
-  "url_afiliado": "https://www.amazon.es/dp/B07KXQX3S3?tag=botingamer-21",
-  "precio_antes": 42.99,
-  "imagen": "https://m.media-amazon.com/images/I/810o-i5jpiL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "cfef9a6d",
-  "slug": "sandisk-tarjeta-microsd-128-gb-lectura-hasta-100-mb-s-super-cfef9a6d",
-  "precio_ref": 42.99,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.037959+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    34.99
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 41.7
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "4020628538187",
-  "titulo": "Hot Wheels Infinite Rush PS5 (SP)",
-  "precio": 34.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/205255-hot_wheels_infinite_rush_ps5_sp_269644-4020628538187.html",
-  "precio_antes": 42.95,
-  "imagen": "https://www.todoconsolas.com/417868-large_default/hot_wheels_infinite_rush_ps5_sp_269644.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "4020628538187",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a8543035",
-  "slug": "hot-wheels-infinite-rush-ps5-sp-a8543035",
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "otras": [
-   [
-    "MediaMarkt",
-    34.99
-   ],
-   [
-    "Xtralife",
-    44.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038813+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    34.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 41.7
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "4020628538170",
-  "titulo": "Hot Wheels Infinite Rush Xbox Series (SP)",
-  "precio": 34.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-xbox-series/205303-hot_wheels_infinite_rush_xbox_series_sp_269645-4020628538170.html",
-  "precio_antes": 42.95,
-  "imagen": "https://www.todoconsolas.com/417968-large_default/hot_wheels_infinite_rush_xbox_series_sp_269645.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Xbox Series",
-  "ean": "4020628538170",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8ed1d1bd",
-  "slug": "hot-wheels-infinite-rush-xbox-series-sp-8ed1d1bd",
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "otras": [
-   [
-    "Xtralife",
-    44.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.039211+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    34.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 41.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "75859",
   "titulo": "Redout 2 Edición Deluxe",
@@ -31820,6 +31516,102 @@
    ]
   ],
   "ahorro": 7.04,
+  "puntos": 41.7
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B07KXQX3S3",
+  "titulo": "SANDISK Tarjeta microSD 128 GB, lectura hasta 100 MB/s, Super Mario",
+  "precio": 34.99,
+  "url_afiliado": "https://www.amazon.es/dp/B07KXQX3S3?tag=botingamer-21",
+  "precio_antes": 42.99,
+  "imagen": "https://m.media-amazon.com/images/I/810o-i5jpiL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "cfef9a6d",
+  "slug": "sandisk-tarjeta-microsd-128-gb-lectura-hasta-100-mb-s-super-cfef9a6d",
+  "precio_ref": 42.99,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.400747+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    34.99
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 41.7
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4020628538187",
+  "titulo": "Hot Wheels Infinite Rush PS5 (SP)",
+  "precio": 34.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/205255-hot_wheels_infinite_rush_ps5_sp_269644-4020628538187.html",
+  "precio_antes": 42.95,
+  "imagen": "https://www.todoconsolas.com/417868-large_default/hot_wheels_infinite_rush_ps5_sp_269644.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "4020628538187",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a8543035",
+  "slug": "hot-wheels-infinite-rush-ps5-sp-a8543035",
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.401679+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    34.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 41.7
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4020628538170",
+  "titulo": "Hot Wheels Infinite Rush Xbox Series (SP)",
+  "precio": 34.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-xbox-series/205303-hot_wheels_infinite_rush_xbox_series_sp_269645-4020628538170.html",
+  "precio_antes": 42.95,
+  "imagen": "https://www.todoconsolas.com/417968-large_default/hot_wheels_infinite_rush_xbox_series_sp_269645.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "4020628538170",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8ed1d1bd",
+  "slug": "hot-wheels-infinite-rush-xbox-series-sp-8ed1d1bd",
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.402068+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    34.95
+   ]
+  ],
+  "ahorro": 8.0,
   "puntos": 41.7
  },
  {
@@ -33459,44 +33251,6 @@
   "puntos": 40.7
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "4020628538163",
-  "titulo": "Hot Wheels Infinite Rush KC Switch 2 (SP)",
-  "precio": 36.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/205305-hot_wheels_infinite_rush_kc_switch_2_sp_269646-4020628538163.html",
-  "precio_antes": 44.95,
-  "imagen": "https://www.todoconsolas.com/417972-large_default/hot_wheels_infinite_rush_kc_switch_2_sp_269646.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "4020628538163",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "74fe61f0",
-  "slug": "hot-wheels-infinite-rush-kc-switch-2-sp-74fe61f0",
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 18,
-  "otras": [
-   [
-    "Xtralife",
-    44.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.039170+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    36.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 39.6
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "62759",
   "titulo": "Code Realize: Guardian of Rebirth",
@@ -33690,67 +33444,35 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "3307216307501",
-  "titulo": "Assassins Creed Shadows KC Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/185070-assassins_creed_shadows_kc_switch_2_sp_249690-3307216307501.html",
-  "precio_antes": 36.95,
-  "imagen": "https://www.todoconsolas.com/369784-large_default/assassins_creed_shadows_kc_switch_2_sp_249690.jpg",
+  "id_tienda": "4020628538163",
+  "titulo": "Hot Wheels Infinite Rush KC Switch 2 (SP)",
+  "precio": 36.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/205305-hot_wheels_infinite_rush_kc_switch_2_sp_269646-4020628538163.html",
+  "precio_antes": 44.95,
+  "imagen": "https://www.todoconsolas.com/417972-large_default/hot_wheels_infinite_rush_kc_switch_2_sp_269646.jpg",
   "categoria": "Videojuegos",
   "plataforma": "",
-  "ean": "3307216307501",
+  "ean": "4020628538163",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "de362799",
-  "slug": "assassins-creed-shadows-kc-switch-2-sp-de362799",
-  "precio_ref": 36.95,
+  "clave": "74fe61f0",
+  "slug": "hot-wheels-infinite-rush-kc-switch-2-sp-74fe61f0",
+  "precio_ref": 44.95,
   "ref": "pvp",
-  "descuento": 19,
+  "descuento": 18,
   "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.039056+00:00",
+  "visto": "2026-12-09T19:03:13.402018+00:00",
   "desde": "2026-12-08",
   "historial": [
    [
     "2026-12-08",
-    29.95
+    36.95
    ]
   ],
-  "ahorro": 7.0,
-  "puntos": 39.5
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3307216304845",
-  "titulo": "Star Wars Outlaws Gold Edition KC Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/169991-star_wars_outlaws_gold_edition_kc_switch_2_sp_234053-3307216304845.html",
-  "precio_antes": 36.95,
-  "imagen": "https://www.todoconsolas.com/423555-large_default/star_wars_outlaws_gold_edition_kc_switch_2_sp_234053.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "3307216304845",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "15ceaba4",
-  "slug": "star-wars-outlaws-gold-edition-kc-switch-2-sp-15ceaba4",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.039077+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    29.95
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 39.5
+  "ahorro": 8.0,
+  "puntos": 39.6
  },
  {
   "tienda": "Xtralife",
@@ -33874,6 +33596,70 @@
   "historial": [
    [
     "2026-12-04",
+    29.95
+   ]
+  ],
+  "ahorro": 7.0,
+  "puntos": 39.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3307216307501",
+  "titulo": "Assassins Creed Shadows KC Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/185070-assassins_creed_shadows_kc_switch_2_sp_249690-3307216307501.html",
+  "precio_antes": 36.95,
+  "imagen": "https://www.todoconsolas.com/369784-large_default/assassins_creed_shadows_kc_switch_2_sp_249690.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "3307216307501",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "de362799",
+  "slug": "assassins-creed-shadows-kc-switch-2-sp-de362799",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.401515+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    29.95
+   ]
+  ],
+  "ahorro": 7.0,
+  "puntos": 39.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3307216304845",
+  "titulo": "Star Wars Outlaws Gold Edition KC Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/169991-star_wars_outlaws_gold_edition_kc_switch_2_sp_234053-3307216304845.html",
+  "precio_antes": 36.95,
+  "imagen": "https://www.todoconsolas.com/423555-large_default/star_wars_outlaws_gold_edition_kc_switch_2_sp_234053.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "3307216304845",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "15ceaba4",
+  "slug": "star-wars-outlaws-gold-edition-kc-switch-2-sp-15ceaba4",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.401916+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
     29.95
    ]
   ],
@@ -34591,7 +34377,7 @@
   "ref": "pvp",
   "descuento": 21,
   "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038268+00:00",
+  "visto": "2026-12-09T19:03:13.401184+00:00",
   "desde": "2026-12-08",
   "historial": [
    [
@@ -35860,44 +35646,6 @@
   "puntos": 35.9
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555073073",
-  "titulo": "PGA Tour 2K25 KC Switch 2 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/187634-pga_tour_2k25_kc_switch_2_sp_252520-5026555073073.html",
-  "precio_antes": 24.95,
-  "imagen": "https://www.todoconsolas.com/367004-large_default/pga_tour_2k25_kc_switch_2_sp_252520.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5026555073073",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c8ef6407",
-  "slug": "pga-tour-2k25-kc-switch-2-sp-c8ef6407",
-  "precio_ref": 24.95,
-  "ref": "pvp",
-  "descuento": 20,
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.039312+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    19.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 35.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "19100",
   "titulo": "Final Fantasy VII Remake",
@@ -36504,6 +36252,38 @@
    [
     "2026-12-04",
     19.99
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 35.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555073073",
+  "titulo": "PGA Tour 2K25 KC Switch 2 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/187634-pga_tour_2k25_kc_switch_2_sp_252520-5026555073073.html",
+  "precio_antes": 24.95,
+  "imagen": "https://www.todoconsolas.com/367004-large_default/pga_tour_2k25_kc_switch_2_sp_252520.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5026555073073",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c8ef6407",
+  "slug": "pga-tour-2k25-kc-switch-2-sp-c8ef6407",
+  "precio_ref": 24.95,
+  "ref": "pvp",
+  "descuento": 20,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.402157+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    19.95
    ]
   ],
   "ahorro": 5.0,
@@ -39419,38 +39199,6 @@
   "puntos": 30.7
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B086RJMTD9",
-  "titulo": "Razer Gigantus V2 Medium - Alfombrilla Suave Gaming para Ratón, óptima rapidez y Control - Medidas 360 x 270 x 3 mm Grosor - Goma Antideslizante - Tela Texturizada de microtejidos, Negro",
-  "precio": 9.19,
-  "url_afiliado": "https://www.amazon.es/dp/B086RJMTD9?tag=botingamer-21",
-  "precio_antes": 11.99,
-  "imagen": "https://m.media-amazon.com/images/I/71uv19CE5ML._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "73d9ee6f",
-  "slug": "razer-gigantus-v2-medium-alfombrilla-suave-gaming-para-raton-73d9ee6f",
-  "precio_ref": 11.99,
-  "ref": "pvp",
-  "descuento": 23,
-  "minimo_historico": false,
-  "visto": "2026-12-09T18:33:52.777755+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    9.19
-   ]
-  ],
-  "ahorro": 2.8,
-  "puntos": 30.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "102773",
   "titulo": "Figura Mega Man Luminasta SEGA 19cm",
@@ -39481,114 +39229,6 @@
   ],
   "ahorro": 5.04,
   "puntos": 30.6
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "8424365730877",
-  "titulo": "Tadeo Jones 3 La Tabla Esmeralda + El Legado del Sol de Occidente PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/188176-tadeo_jones_3_la_tabla_esmeralda___el_legado_del_sol_de_occidente_ps5_sp_253015-8424365730877.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/368355-large_default/tadeo_jones_3_la_tabla_esmeralda___el_legado_del_sol_de_occidente_ps5_sp_253015.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "8424365730877",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "96406f04",
-  "slug": "tadeo-jones-3-la-tabla-esmeralda-el-legado-del-sol-de-occide-96406f04",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038898+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 30.5
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "8424365731041",
-  "titulo": "Polloliebre y El Tesoro de Barbapico Switch (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/189779-polloliebre_y_el_tesoro_de_barbapico_switch_sp_254617-8424365731041.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/373070-large_default/polloliebre_y_el_tesoro_de_barbapico_switch_sp_254617.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "8424365731041",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "bb4c6056",
-  "slug": "polloliebre-y-el-tesoro-de-barbapico-switch-sp-bb4c6056",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "Xtralife",
-    39.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.039129+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 30.5
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "8424365731003",
-  "titulo": "Polloliebre y El Tesoro de Barbapico PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/189774-polloliebre_y_el_tesoro_de_barbapico_ps5_sp_254616-8424365731003.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/373057-large_default/polloliebre_y_el_tesoro_de_barbapico_ps5_sp_254616.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "8424365731003",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0996ff2b",
-  "slug": "polloliebre-y-el-tesoro-de-barbapico-ps5-sp-0996ff2b",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "Xtralife",
-    39.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.039150+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 30.5
  },
  {
   "tienda": "Xtralife",
@@ -40462,6 +40102,102 @@
    [
     "2026-12-07",
     24.99
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 30.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8424365730877",
+  "titulo": "Tadeo Jones 3 La Tabla Esmeralda + El Legado del Sol de Occidente PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/188176-tadeo_jones_3_la_tabla_esmeralda___el_legado_del_sol_de_occidente_ps5_sp_253015-8424365730877.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/368355-large_default/tadeo_jones_3_la_tabla_esmeralda___el_legado_del_sol_de_occidente_ps5_sp_253015.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8424365730877",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "96406f04",
+  "slug": "tadeo-jones-3-la-tabla-esmeralda-el-legado-del-sol-de-occide-96406f04",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.401777+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 30.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8424365731041",
+  "titulo": "Polloliebre y El Tesoro de Barbapico Switch (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/189779-polloliebre_y_el_tesoro_de_barbapico_switch_sp_254617-8424365731041.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/373070-large_default/polloliebre_y_el_tesoro_de_barbapico_switch_sp_254617.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "8424365731041",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "bb4c6056",
+  "slug": "polloliebre-y-el-tesoro-de-barbapico-switch-sp-bb4c6056",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.401972+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 30.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8424365731003",
+  "titulo": "Polloliebre y El Tesoro de Barbapico PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/189774-polloliebre_y_el_tesoro_de_barbapico_ps5_sp_254616-8424365731003.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/373057-large_default/polloliebre_y_el_tesoro_de_barbapico_ps5_sp_254616.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8424365731003",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0996ff2b",
+  "slug": "polloliebre-y-el-tesoro-de-barbapico-ps5-sp-0996ff2b",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": false,
+  "visto": "2026-12-09T19:03:13.401995+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
    ]
   ],
   "ahorro": 5.0,
@@ -42023,7 +41759,7 @@
   "ref": "pvp",
   "descuento": 16,
   "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.037864+00:00",
+  "visto": "2026-12-09T19:03:13.400512+00:00",
   "desde": "2026-12-08",
   "historial": [
    [
@@ -43550,38 +43286,6 @@
   "puntos": 23.6
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B09DPR2LZW",
-  "titulo": "Ozeino Cascos Gaming, Auriculares Gaming con Micrófono Rotatorio, Luz RGB, Premium Stereo, Orejeras Ligero Cómodo, para Ps4 Ps5 Xbox PC Switch Tableta Laptop",
-  "precio": 21.24,
-  "url_afiliado": "https://www.amazon.es/dp/B09DPR2LZW?tag=botingamer-21",
-  "precio_antes": 24.99,
-  "imagen": "https://m.media-amazon.com/images/I/61jmLD3hYaL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3d719287",
-  "slug": "ozeino-cascos-gaming-auriculares-gaming-con-microfono-rotato-3d719287",
-  "precio_ref": 24.99,
-  "ref": "pvp",
-  "descuento": 15,
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.037670+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    21.24
-   ]
-  ],
-  "ahorro": 3.75,
-  "puntos": 23.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "71621",
   "titulo": "Hogwarts Legacy",
@@ -44944,7 +44648,7 @@
   "ref": "pvp",
   "descuento": 15,
   "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038395+00:00",
+  "visto": "2026-12-09T19:03:13.401114+00:00",
   "desde": "2026-12-08",
   "historial": [
    [
