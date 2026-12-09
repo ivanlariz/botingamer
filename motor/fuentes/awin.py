@@ -45,7 +45,10 @@ def _producto(f: dict, tienda: str) -> Producto | None:
         return None  # Wakkap también vende cómic y manga: solo lo gamer
     if (f.get("condition") or "").strip().lower() in ("used", "refurbished", "usado", "segunda mano"):
         titulo += " (segunda mano)"
-    antes = _num(f.get("rrp_price"))
+    # El rrp_price de Wakkap es el PVP de lanzamiento (FC 24 «antes 69,90»), no un precio que haya tenido:
+    # no vale como «antes» (ley: el más bajo de 30 días). Wakkap es chollo solo frente a otras tiendas
+    # (mismo EAN) o frente a nuestro propio historial.
+    antes = None if tienda == "Wakkap" else _num(f.get("rrp_price"))
     cifras = "".join(ch for ch in (f.get("ean") or "") if ch.isdigit())
     return Producto(
         tienda=tienda,
