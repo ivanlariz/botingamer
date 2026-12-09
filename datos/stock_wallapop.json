@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T10:48:21.400514+00:00",
+ "cuando": "2026-12-09T11:03:12.295683+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 80
-  },
-  "PS5 Digital": {
-   "mediana": 744,
-   "anuncios": 22
+   "mediana": 720,
+   "anuncios": 81
   },
   "PS5 Pro": {
-   "mediana": 1200,
-   "anuncios": 4
+   "mediana": 1175,
+   "anuncios": 6
+  },
+  "PS5 Digital": {
+   "mediana": 740,
+   "anuncios": 23
   }
  },
  "anuncios": {
@@ -4163,7 +4163,8 @@
    "nota": null,
    "subido": 1796771700412,
    "segunda_mano": true,
-   "detectado": "2026-12-08T23:33:09.846917+00:00"
+   "detectado": "2026-12-08T23:33:09.846917+00:00",
+   "fuera": "2026-12-09T11:03:12.295683+00:00"
   },
   "v6gp8e1k2l6e": {
    "tienda": "Wallapop",
@@ -4411,6 +4412,21 @@
    "subido": 1796812159594,
    "segunda_mano": true,
    "detectado": "2026-12-09T10:48:21.400514+00:00"
+  },
+  "w67vqkklw86x": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67vqkklw86x",
+   "titulo": "PlayStation 5 Slim",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1332877152",
+   "ciudad": "Rubí",
+   "valoraciones": 5,
+   "ventas": 2,
+   "nota": null,
+   "subido": 1796813375047,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T11:03:12.295683+00:00"
   }
  }
 }
