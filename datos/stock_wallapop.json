@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-09T09:33:14.258848+00:00",
+ "cuando": "2026-12-09T09:48:09.754829+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 740,
+   "mediana": 750,
    "anuncios": 79
   },
   "PS5 Digital": {
    "mediana": 720,
-   "anuncios": 27
+   "anuncios": 26
   },
   "PS5 Pro": {
    "mediana": 1200,
@@ -4333,6 +4333,21 @@
    "segunda_mano": true,
    "detectado": "2026-12-09T09:14:17.455405+00:00",
    "fuera": "2026-12-09T09:18:13.586774+00:00"
+  },
+  "p618xqkvq7z5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "p618xqkvq7z5",
+   "titulo": "PlayStation 5 (PS5) 1TB con 2 mandos y cascos",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-1tb-con-2-mandos-y-cascos-1332855579",
+   "ciudad": "Vic",
+   "valoraciones": 12,
+   "ventas": 13,
+   "nota": null,
+   "subido": 1796808959514,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T09:48:09.754829+00:00"
   }
  }
 }
