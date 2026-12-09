@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T08:33:27.467659+00:00",
+ "cuando": "2026-12-09T08:48:13.939381+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 720,
-   "anuncios": 29
-  },
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 74
+   "anuncios": 75
   },
   "PS5 Pro": {
-   "mediana": 1150,
-   "anuncios": 5
+   "mediana": 1200,
+   "anuncios": 7
+  },
+  "PS5 Digital": {
+   "mediana": 720,
+   "anuncios": 27
   }
  },
  "anuncios": {
@@ -4269,6 +4269,36 @@
    "subido": 1796804057579,
    "segunda_mano": true,
    "detectado": "2026-12-09T08:33:27.467659+00:00"
+  },
+  "qzmm2pmrxxzv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qzmm2pmrxxzv",
+   "titulo": "Sony PlayStation 5 (PS5) Fortnite Edition",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-fortnite-edition-1332839632",
+   "ciudad": "Santa Eulalia de Ronçana",
+   "valoraciones": 37,
+   "ventas": 27,
+   "nota": null,
+   "subido": 1796805729855,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T08:48:13.939381+00:00"
+  },
+  "nzxe3qexrm62": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nzxe3qexrm62",
+   "titulo": "PlayStation 5 Slim 1TB",
+   "precio": 548.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-1332837106",
+   "ciudad": "Sada",
+   "valoraciones": 20,
+   "ventas": 18,
+   "nota": null,
+   "subido": 1796805276939,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T08:48:13.939381+00:00"
   }
  }
 }
