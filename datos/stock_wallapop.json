@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T16:48:05.538339+00:00",
+ "cuando": "2026-12-09T17:03:07.510722+00:00",
  "mercado": {
+  "PS5 con lector": {
+   "mediana": 722,
+   "anuncios": 76
+  },
   "PS5 Digital": {
    "mediana": 739,
-   "anuncios": 25
+   "anuncios": 27
   },
   "PS5 Pro": {
-   "mediana": 1100,
-   "anuncios": 5
-  },
-  "PS5 con lector": {
-   "mediana": 706,
-   "anuncios": 79
+   "mediana": 1050,
+   "anuncios": 4
   }
  },
  "anuncios": {
@@ -4819,6 +4819,36 @@
    "subido": 1796833592960,
    "segunda_mano": true,
    "detectado": "2026-12-09T16:33:40.311067+00:00"
+  },
+  "pzpkvwepr5j3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "pzpkvwepr5j3",
+   "titulo": "PS5 Slim Digital",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-digital-1332990826",
+   "ciudad": "Sant Vicent del Raspeig",
+   "valoraciones": 5,
+   "ventas": 4,
+   "nota": null,
+   "subido": 1796834908566,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T17:03:07.510722+00:00"
+  },
+  "qjwrmqw05e6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrmqw05e6o",
+   "titulo": "PS5 con lector de discos",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/ps5-con-lector-de-discos-1332989953",
+   "ciudad": "Sevilla",
+   "valoraciones": 73,
+   "ventas": 51,
+   "nota": null,
+   "subido": 1796834759146,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T17:03:07.510722+00:00"
   }
  }
 }
