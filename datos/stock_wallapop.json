@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T17:18:04.227986+00:00",
+ "cuando": "2026-12-09T17:32:58.482153+00:00",
  "mercado": {
+  "PS5 Digital": {
+   "mediana": 745,
+   "anuncios": 30
+  },
   "PS5 con lector": {
-   "mediana": 718,
-   "anuncios": 70
+   "mediana": 740,
+   "anuncios": 68
   },
   "PS5 Pro": {
-   "mediana": 999,
-   "anuncios": 7
-  },
-  "PS5 Digital": {
-   "mediana": 739,
-   "anuncios": 29
+   "mediana": 950,
+   "anuncios": 8
   }
  },
  "anuncios": {
@@ -3981,7 +3981,8 @@
    "nota": null,
    "subido": 1796759344849,
    "segunda_mano": true,
-   "detectado": "2026-12-08T20:03:14.558925+00:00"
+   "detectado": "2026-12-08T20:03:14.558925+00:00",
+   "fuera": "2026-12-09T17:32:58.482153+00:00"
   },
   "ejkm1egv5qzx": {
    "tienda": "Wallapop",
@@ -4863,7 +4864,23 @@
    "nota": null,
    "subido": 1796835507051,
    "segunda_mano": true,
-   "detectado": "2026-12-09T17:18:04.227986+00:00"
+   "detectado": "2026-12-09T17:18:04.227986+00:00",
+   "fuera": "2026-12-09T17:32:58.482153+00:00"
+  },
+  "pzpkvw47l5j3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "pzpkvw47l5j3",
+   "titulo": "Playstation PS5 Pro como nueva.",
+   "precio": 900.0,
+   "url": "https://es.wallapop.com/item/playstation-ps5-pro-como-nueva-1332999898",
+   "ciudad": "Viladecans",
+   "valoraciones": 21,
+   "ventas": 28,
+   "nota": null,
+   "subido": 1796836454443,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T17:32:58.482153+00:00"
   }
  }
 }
