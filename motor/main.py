@@ -7,6 +7,7 @@
   python -m motor.main web        solo regenerar la web
   python -m motor.main prueba     enviar un post de ejemplo (comprobar el bot)
 """
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -21,6 +22,7 @@ ACTUALES = config.DATOS / "actuales.json"   # catálogo de chollos vigentes para
 EN_WEB = config.DATOS / "en_web.json"       # claves con ficha en la última web publicada
 PENDIENTES = config.DATOS / "pendientes.json"
 ULTIMAS_TIENDAS = config.DATOS / "ultimas_tiendas.json"   # tiendas de los ultimos posts, para variar
+ULTIMOS_TIPOS = config.DATOS / "ultimos_tipos.json"   # tipo de producto de los ultimos posts del principal
 SEMANAS = config.DATOS / "semanas_publicadas.json"   # semanas cuyo top ya salio en el canal
 GRATIS_PUBLICADOS = config.DATOS / "gratis_publicados.json"
 RITMO = config.DATOS / "ritmo.json"  # {"fecha": "AAAA-MM-DD", "n": chollos del día en el canal principal}  # id del juego gratis -> cuándo salió en el canal
@@ -101,11 +103,17 @@ def elegir_variados(candidatos: list[dict], n: int) -> list[dict]:
     de la misma tienda ni más de 4 de los 10 últimos, y tras 2 seguidos de Xtralife/MediaMarkt el
     siguiente es de otra tienda (Amazon, AliExpress, Carrefour...), siempre que haya alternativa."""
     ultimas = detector.cargar(ULTIMAS_TIENDAS, [])
+    tipos = detector.cargar(ULTIMOS_TIPOS, [])
     elegidos = []
     for _ in range(n):
         libres = [c for c in candidatos if c not in elegidos]
         if not libres:
             break
+        # Variedad de producto (petición 9-dic-2026: «4 o 5 auriculares seguidos»): en el canal
+        # principal no se repite tipo (auriculares, ratón, volante…) en los 3 últimos posts ni más de 2 de cada 10.
+        distinto = [c for c in libres if telegram.solo_pc(c) or not tipo(c) or (tipo(c) not in tipos[-3:] and tipos[-10:].count(tipo(c)) < 2)]
+        if distinto:
+            libres = distinto
 
         def cabe(c):
             t = c["tienda"]
@@ -122,8 +130,32 @@ def elegir_variados(candidatos: list[dict], n: int) -> list[dict]:
             c = next((c for c in libres if cabe(c)), libres[0])
         elegidos.append(c)
         ultimas.append(c["tienda"])
+        if not telegram.solo_pc(c):
+            tipos.append(tipo(c) or "")
     detector.guardar(ULTIMAS_TIENDAS, ultimas[-10:])
+    detector.guardar(ULTIMOS_TIPOS, tipos[-10:])
     return elegidos
+
+
+_TIPOS = [
+    ("auriculares", r"auricular|cascos|headset|arctis|cloud (ii|iii|alpha|jet|stinger)"),
+    ("volante", r"volante|race kit|pedales|wheel"),
+    ("mando", r"\bmando\b|controlador|controller|gamepad|dualsense|joy-?con"),
+    ("raton", r"rat[oó]n|mouse"),
+    ("teclado", r"teclado|keyboard"),
+    ("alfombrilla", r"alfombrilla"),
+    ("silla", r"\bsilla\b"),
+    ("monitor", r"monitor"),
+    ("figura", r"funko|figura|amiibo"),
+    ("tarjeta", r"tarjeta (regalo|prepago)|psn|fc points|v-bucks|monedas"),
+    ("consola", r"^(consola|pack consola)|\bconsola (ps5|playstation|xbox|nintendo|switch)"),
+]
+
+
+def tipo(c: dict) -> str | None:
+    """Tipo de producto para no repetir seguidos; los juegos no tienen tipo (pueden ir seguidos)."""
+    t = c.get("titulo", "").lower()
+    return next((n for n, r in _TIPOS if re.search(r, t)), None)
 
 
 def _fecha(iso: str) -> datetime:
