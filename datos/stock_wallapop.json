@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T17:39:04.104237+00:00",
+ "cuando": "2026-12-09T17:48:14.207117+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 740,
-   "anuncios": 68
+  "PS5 Pro": {
+   "mediana": 999,
+   "anuncios": 11
   },
   "PS5 Digital": {
-   "mediana": 745,
+   "mediana": 708,
    "anuncios": 30
   },
-  "PS5 Pro": {
-   "mediana": 950,
-   "anuncios": 8
+  "PS5 con lector": {
+   "mediana": 725,
+   "anuncios": 66
   }
  },
  "anuncios": {
@@ -4681,7 +4681,8 @@
    "nota": null,
    "subido": 1796826119997,
    "segunda_mano": true,
-   "detectado": "2026-12-09T14:33:36.005964+00:00"
+   "detectado": "2026-12-09T14:33:36.005964+00:00",
+   "fuera": "2026-12-09T17:48:14.207117+00:00"
   },
   "pj948vlxl06e": {
    "tienda": "Wallapop",
@@ -4896,6 +4897,21 @@
    "subido": 1796837295064,
    "segunda_mano": true,
    "detectado": "2026-12-09T17:39:04.104237+00:00"
+  },
+  "xzoge79eqlj9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "xzoge79eqlj9",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 630.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1333006633",
+   "ciudad": "Gandía",
+   "valoraciones": 7,
+   "ventas": 11,
+   "nota": null,
+   "subido": 1796837648986,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T17:48:14.207117+00:00"
   }
  }
 }
