@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T11:33:16.988715+00:00",
+ "cuando": "2026-12-09T11:47:47.963651+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 720,
-   "anuncios": 75
-  },
   "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 26
+   "mediana": 774,
+   "anuncios": 28
+  },
+  "PS5 con lector": {
+   "mediana": 710,
+   "anuncios": 72
   },
   "PS5 Pro": {
    "mediana": 1200,
-   "anuncios": 7
+   "anuncios": 8
   }
  },
  "anuncios": {
@@ -4428,6 +4428,21 @@
    "segunda_mano": true,
    "detectado": "2026-12-09T11:03:12.295683+00:00",
    "fuera": "2026-12-09T11:18:11.688210+00:00"
+  },
+  "w67vqkr0dy6x": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67vqkr0dy6x",
+   "titulo": "PS5 Slim con lector de disco y 2 mandos",
+   "precio": 465.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-con-lector-de-disco-y-2-mandos-1332893428",
+   "ciudad": "Telde",
+   "valoraciones": 8,
+   "ventas": 6,
+   "nota": null,
+   "subido": 1796816432122,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T11:47:47.963651+00:00"
   }
  }
 }
