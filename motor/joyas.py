@@ -74,7 +74,7 @@ def candidatos(filas: list[dict]) -> dict[str, dict]:
             continue
         tags = etiquetas(nombre)
         # consolas y accesorios retro nuevos (Mega 95, mini consolas...): también son joya (petición 9-dic)
-        hardware_retro = cat == "hardware" and bool(RETRO.search(nombre) or telegram._RETRO.search(nombre))
+        hardware_retro = (cat == "hardware" or "consola" in nombre.lower()) and bool(RETRO.search(nombre) or telegram._RETRO.search(nombre))
         if hardware_retro:
             tags = ["Consola retro" if "consol" in nombre.lower() else "Retro"] + tags
         precio = _num(f.get("search_price"))
