@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T18:03:06.424628+00:00",
+ "cuando": "2026-12-09T18:18:04.342718+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 710,
-   "anuncios": 66
-  },
-  "PS5 Digital": {
-   "mediana": 708,
-   "anuncios": 28
+   "mediana": 725,
+   "anuncios": 68
   },
   "PS5 Pro": {
    "mediana": 1125,
    "anuncios": 8
+  },
+  "PS5 Digital": {
+   "mediana": 700,
+   "anuncios": 27
   }
  },
  "anuncios": {
@@ -4914,6 +4914,66 @@
    "subido": 1796837648986,
    "segunda_mano": true,
    "detectado": "2026-12-09T17:48:14.207117+00:00"
+  },
+  "qjwrmq38546o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrmq38546o",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1333015877",
+   "ciudad": "Guadix",
+   "valoraciones": 5,
+   "ventas": 16,
+   "nota": null,
+   "subido": 1796839306032,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T18:18:04.342718+00:00"
+  },
+  "p618xqglp2z5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "p618xqglp2z5",
+   "titulo": "PlayStation 5 Slim Disco 1 TB Blanca",
+   "precio": 699.99,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-disco-1-tb-blanca-1333015455",
+   "ciudad": "Alicante/Alacant",
+   "valoraciones": 10124,
+   "ventas": 33941,
+   "nota": null,
+   "subido": 1796839233617,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T18:18:04.342718+00:00"
+  },
+  "0j28mqvlqnjy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "0j28mqvlqnjy",
+   "titulo": "PlayStation 5 Slim Digital",
+   "precio": 580.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-digital-1333015135",
+   "ciudad": "La Cueva",
+   "valoraciones": 56,
+   "ventas": 67,
+   "nota": null,
+   "subido": 1796839179056,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T18:18:04.342718+00:00"
+  },
+  "x6qqrx7ovn6y": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "x6qqrx7ovn6y",
+   "titulo": "PS5 (PlayStation 5) Slim",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-slim-1333015090",
+   "ciudad": "La Cueva",
+   "valoraciones": 128,
+   "ventas": 70,
+   "nota": null,
+   "subido": 1796839171641,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T18:18:04.342718+00:00"
   }
  }
 }
