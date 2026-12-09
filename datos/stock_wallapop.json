@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T22:17:57.184014+00:00",
+ "cuando": "2026-12-09T22:33:39.801512+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 708,
-   "anuncios": 80
+   "mediana": 722,
+   "anuncios": 82
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 28
+   "anuncios": 26
   },
   "PS5 Pro": {
-   "mediana": 1200,
-   "anuncios": 5
+   "mediana": 1100,
+   "anuncios": 4
   }
  },
  "anuncios": {
@@ -2949,7 +2949,8 @@
    "nota": null,
    "subido": 1796715706469,
    "segunda_mano": true,
-   "detectado": "2026-12-08T07:48:24.668643+00:00"
+   "detectado": "2026-12-08T07:48:24.668643+00:00",
+   "fuera": "2026-12-09T22:33:39.801512+00:00"
   },
   "8z88ywv91dz3": {
    "tienda": "Wallapop",
@@ -4919,7 +4920,8 @@
    "nota": null,
    "subido": 1796837648986,
    "segunda_mano": true,
-   "detectado": "2026-12-09T17:48:14.207117+00:00"
+   "detectado": "2026-12-09T17:48:14.207117+00:00",
+   "fuera": "2026-12-09T22:33:39.801512+00:00"
   },
   "qjwrmq38546o": {
    "tienda": "Wallapop",
@@ -5307,6 +5309,21 @@
    "subido": 1796853130487,
    "segunda_mano": true,
    "detectado": "2026-12-09T22:03:01.602710+00:00"
+  },
+  "w67vqr3r776x": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67vqr3r776x",
+   "titulo": "Consola PlayStation 5 (PS5) Chasis C",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-chasis-c-1333095752",
+   "ciudad": "Hostalric",
+   "valoraciones": 8,
+   "ventas": 7,
+   "nota": null,
+   "subido": 1796854730216,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T22:33:39.801512+00:00"
   }
  }
 }

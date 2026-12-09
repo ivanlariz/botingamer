@@ -3247,7 +3247,7 @@
   "ref": "pvp",
   "descuento": 16,
   "minimo_historico": false,
-  "visto": "2026-12-09T10:34:19.328652+00:00",
+  "visto": "2026-12-09T22:34:23.355932+00:00",
   "desde": "2026-12-09",
   "historial": [
    [
@@ -7218,38 +7218,6 @@
   ],
   "ahorro": 5.0,
   "puntos": 35.8
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0FN3W8JQS",
-  "titulo": "elago Estuche Portacartuchos para Nintendo Switch 2/OLED/Lite (NW5)",
-  "precio": 12.26,
-  "url_afiliado": "https://www.amazon.es/dp/B0FN3W8JQS?tag=botingamer-21",
-  "precio_antes": 15.99,
-  "imagen": "https://m.media-amazon.com/images/I/61Tu3KtDeLL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "374b24ec",
-  "slug": "elago-estuche-portacartuchos-para-nintendo-switch-2-oled-lit-374b24ec",
-  "precio_ref": 15.99,
-  "ref": "pvp",
-  "descuento": 23,
-  "minimo_historico": false,
-  "visto": "2026-12-09T10:34:19.328593+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    12.26
-   ]
-  ],
-  "ahorro": 3.73,
-  "puntos": 35.7
  },
  {
   "tienda": "MediaMarkt",
