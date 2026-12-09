@@ -1,10 +1,6 @@
 {
- "cuando": "2026-12-09T20:03:19.452926+00:00",
+ "cuando": "2026-12-09T20:07:51.871835+00:00",
  "mercado": {
-  "PS5 Pro": {
-   "mediana": 1200,
-   "anuncios": 6
-  },
   "PS5 Digital": {
    "mediana": 750,
    "anuncios": 34
@@ -12,6 +8,10 @@
   "PS5 con lector": {
    "mediana": 720,
    "anuncios": 69
+  },
+  "PS5 Pro": {
+   "mediana": 1200,
+   "anuncios": 6
   }
  },
  "anuncios": {
@@ -5119,6 +5119,36 @@
    "subido": 1796846199170,
    "segunda_mano": true,
    "detectado": "2026-12-09T20:00:36.857352+00:00"
+  },
+  "3zlmonvqe8jx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zlmonvqe8jx",
+   "titulo": "PlayStation 5 (PS5) con lector de discos y mando",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-mando-1333060421",
+   "ciudad": "Barcelona",
+   "valoraciones": 242,
+   "ventas": 223,
+   "nota": null,
+   "subido": 1796846376361,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T20:07:51.871835+00:00"
+  },
+  "pj948v31206e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pj948v31206e",
+   "titulo": "Consola Sony PlayStation 5 (PS5) con mando",
+   "precio": 660.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-con-mando-1333060261",
+   "ciudad": "Urbanizacion La Granjilla",
+   "valoraciones": 9,
+   "ventas": 14,
+   "nota": null,
+   "subido": 1796846351467,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T20:07:51.871835+00:00"
   }
  }
 }
