@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T12:33:33.671827+00:00",
+ "cuando": "2026-12-09T12:48:20.109104+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 72
-  },
   "PS5 Digital": {
    "mediana": 700,
-   "anuncios": 27
+   "anuncios": 31
+  },
+  "PS5 con lector": {
+   "mediana": 700,
+   "anuncios": 68
   },
   "PS5 Pro": {
-   "mediana": 1200,
-   "anuncios": 9
+   "mediana": 1175,
+   "anuncios": 10
   }
  },
  "anuncios": {
@@ -4474,7 +4474,8 @@
    "nota": null,
    "subido": 1796818062181,
    "segunda_mano": true,
-   "detectado": "2026-12-09T12:18:10.729353+00:00"
+   "detectado": "2026-12-09T12:18:10.729353+00:00",
+   "fuera": "2026-12-09T12:48:20.109104+00:00"
   },
   "nz087ydy036o": {
    "tienda": "Wallapop",
@@ -4565,6 +4566,36 @@
    "subido": 1796818543574,
    "segunda_mano": true,
    "detectado": "2026-12-09T12:33:33.671827+00:00"
+  },
+  "nzxe3qvypm62": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nzxe3qvypm62",
+   "titulo": "PlayStation 5 con Mando soporte y ventilacion",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/playstation-5-con-mando-soporte-y-ventilacion-1332912154",
+   "ciudad": "Móstoles",
+   "valoraciones": 21,
+   "ventas": 4,
+   "nota": null,
+   "subido": 1796819981355,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T12:48:20.109104+00:00"
+  },
+  "ejkm15rvyqzx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "ejkm15rvyqzx",
+   "titulo": "PlayStation 5 Slim con Lector",
+   "precio": 699.99,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-con-lector-1332908823",
+   "ciudad": "Urbanizacion La Granjilla",
+   "valoraciones": 685,
+   "ventas": 950,
+   "nota": null,
+   "subido": 1796819306924,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T12:48:20.109104+00:00"
   }
  }
 }
