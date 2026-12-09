@@ -54,6 +54,11 @@ TRADEDOUBLER_FEEDS = {
     21529: ("ToysRus", True),
     258932: ("La Tienda de las Licencias", True),
 }
+# Awin: clave de Crea-un-feed (secret AWIN_FEED_KEY) y feeds de las tiendas aprobadas (id del feed -> tienda)
+AWIN_FEED_KEY = os.environ.get("AWIN_FEED_KEY", "")
+AWIN_FEEDS = {
+    39575: "Wakkap",   # aprobado 9-dic-2026
+}
 
 # AliExpress Affiliates (Open Platform). Sin claves, la fuente no se lee.
 ALIEXPRESS_APP_KEY = os.environ.get("ALIEXPRESS_APP_KEY", "")

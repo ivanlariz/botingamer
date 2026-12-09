@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 from collections import Counter
 
 from motor import config, consolas, detector, gratis, indexnow, facebook, retro, stock, telegram, web, whatsapp, youtube
-from motor.fuentes import aliexpress, instantgaming, manuales, stock_web, tiendas_extra, tradedoubler, wallapop
+from motor.fuentes import aliexpress, awin, instantgaming, manuales, stock_web, tiendas_extra, tradedoubler, wallapop
 
 COLA = config.DATOS / "cola.json"
 ACTUALES = config.DATOS / "actuales.json"   # catálogo de chollos vigentes para la web (no se versiona)
@@ -61,6 +61,10 @@ def leer_fuentes():
         productos += tradedoubler.leer()
     except Exception as e:  # una fuente caída no para el resto
         print(f"[fuentes] TradeDoubler falló: {e}")
+    try:
+        productos += awin.leer()
+    except Exception as e:
+        print(f"[fuentes] Awin falló: {type(e).__name__}")
     try:
         productos += aliexpress.leer()
     except Exception as e:
