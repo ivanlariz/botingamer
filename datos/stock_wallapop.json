@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T20:47:57.193975+00:00",
+ "cuando": "2026-12-09T21:03:13.810213+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 73
+   "anuncios": 70
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 33
+   "anuncios": 35
   },
   "PS5 Pro": {
-   "mediana": 1200,
-   "anuncios": 5
+   "mediana": 1138,
+   "anuncios": 6
   }
  },
  "anuncios": {
@@ -5225,6 +5225,51 @@
    "subido": 1796848119133,
    "segunda_mano": true,
    "detectado": "2026-12-09T20:47:57.193975+00:00"
+  },
+  "w67vqkqwn86x": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67vqkqwn86x",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 580.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1333073976",
+   "ciudad": "Torrelavega",
+   "valoraciones": 49,
+   "ventas": 60,
+   "nota": null,
+   "subido": 1796849303228,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T21:03:13.810213+00:00"
+  },
+  "nzxe3q32xm62": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "nzxe3q32xm62",
+   "titulo": "PS5 Pro",
+   "precio": 629.0,
+   "url": "https://es.wallapop.com/item/ps5-pro-1333073506",
+   "ciudad": "La Vegueta",
+   "valoraciones": 89,
+   "ventas": 97,
+   "nota": null,
+   "subido": 1796849204191,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T21:03:13.810213+00:00"
+  },
+  "nzxe3q32ne62": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nzxe3q32ne62",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1333073478",
+   "ciudad": "Hostalric",
+   "valoraciones": 8,
+   "ventas": 7,
+   "nota": null,
+   "subido": 1796849199163,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T21:03:13.810213+00:00"
   }
  }
 }
