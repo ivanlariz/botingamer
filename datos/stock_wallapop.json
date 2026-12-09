@@ -1,10 +1,6 @@
 {
- "cuando": "2026-12-09T02:03:18.445569+00:00",
+ "cuando": "2026-12-09T02:18:10.851449+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 710,
-   "anuncios": 26
-  },
   "PS5 con lector": {
    "mediana": 778,
    "anuncios": 70
@@ -12,6 +8,10 @@
   "PS5 Pro": {
    "mediana": 1200,
    "anuncios": 7
+  },
+  "PS5 Digital": {
+   "mediana": 710,
+   "anuncios": 26
   }
  },
  "anuncios": {
