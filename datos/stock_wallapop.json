@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T23:32:58.265905+00:00",
+ "cuando": "2026-12-09T23:48:04.642461+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 86
-  },
-  "PS5 Digital": {
-   "mediana": 725,
-   "anuncios": 22
+   "anuncios": 85
   },
   "PS5 Pro": {
-   "mediana": 1062,
+   "mediana": 1138,
    "anuncios": 4
+  },
+  "PS5 Digital": {
+   "mediana": 720,
+   "anuncios": 23
   }
  },
  "anuncios": {
@@ -4062,7 +4062,8 @@
    "nota": null,
    "subido": 1796765910928,
    "segunda_mano": true,
-   "detectado": "2026-12-08T21:48:24.883479+00:00"
+   "detectado": "2026-12-08T21:48:24.883479+00:00",
+   "fuera": "2026-12-09T23:48:04.642461+00:00"
   },
   "3zlmong4x2jx": {
    "tienda": "Wallapop",
@@ -5357,6 +5358,21 @@
    "subido": 1796858187511,
    "segunda_mano": true,
    "detectado": "2026-12-09T23:32:58.265905+00:00"
+  },
+  "nz0872m0p76o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "nz0872m0p76o",
+   "titulo": "PS5 (PlayStation 5) Digital Edition",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-digital-edition-1333106351",
+   "ciudad": "Gandía",
+   "valoraciones": 14,
+   "ventas": 17,
+   "nota": null,
+   "subido": 1796858917617,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T23:48:04.642461+00:00"
   }
  }
 }
