@@ -25,6 +25,7 @@ BAJADA_MINIMA = 10      # % bajo el mínimo que le hemos visto
 DIAS_SIN_REPETIR = 7    # no volver a avisar del mismo producto en una semana
 MAX_PENDIENTES = 30
 MAX_DIA = {"principal": 3, "retro": 4}
+VERSION = 2              # súbelo al cambiar los criterios: la siguiente pasada vuelve a apuntar sin avisar
 
 # etiqueta -> patrón (el orden es el de importancia en el post)
 ETIQUETAS = [
@@ -66,18 +67,24 @@ def candidatos(filas: list[dict]) -> dict[str, dict]:
     out = {}
     for f in filas:
         nombre = (f.get("product_name") or "").strip()
-        if not nombre or (f.get("category_name") or "").lower() not in ("game", "hardware", "merchandise"):
+        cat = (f.get("merchant_category") or f.get("category_name") or "").lower()
+        if not nombre or cat not in ("game", "hardware", "merchandise"):
             continue
         if USADO.search(nombre) or (f.get("condition") or "").lower() == "used":
             continue
         tags = etiquetas(nombre)
+        # consolas y accesorios retro nuevos (Mega 95, mini consolas...): también son joya (petición 9-dic)
+        hardware_retro = cat == "hardware" and bool(RETRO.search(nombre) or telegram._RETRO.search(nombre))
+        if hardware_retro:
+            tags = ["Consola retro" if "consol" in nombre.lower() else "Retro"] + tags
         precio = _num(f.get("search_price"))
         if not tags or not precio or not f.get("aw_deep_link"):
             continue
         out[str(f.get("merchant_product_id") or f.get("aw_product_id"))] = {
             "nombre": re.sub(r"\s*-\s*Standard\b", "", nombre), "precio": precio, "stock": str(f.get("in_stock", "")).strip() not in ("0", "false", ""),
             "url": f["aw_deep_link"], "imagen": f.get("merchant_image_url") or f.get("aw_image_url") or "",
-            "etiquetas": tags, "retro": bool(RETRO.search(nombre)),
+            "etiquetas": tags, "retro": hardware_retro or bool(RETRO.search(nombre)),
+            "principal_tambien": hardware_retro and "consol" in nombre.lower(),
         }
     return out
 
@@ -87,7 +94,9 @@ def revisar(filas: list[dict] | None) -> int:
     if not filas:
         return 0
     estado = detector.cargar(ESTADO, {})
-    primera = not estado
+    if estado.get("_v") != VERSION:   # criterios nuevos: se vuelve a apuntar todo sin avisar
+        estado = {"_v": VERSION, **({"_dia": estado["_dia"]} if "_dia" in estado else {})}
+    primera = len(estado) <= 2
     hoy = detector.ahora().strftime("%Y-%m-%d")
     pend = detector.cargar(PENDIENTES, [])
     en_cola = {a["id"] for a in pend}
@@ -107,16 +116,23 @@ def revisar(filas: list[dict] | None) -> int:
                 d["antes"] = e["min"]   # el más bajo que le habíamos visto (no un PVP)
             e["stock"] = d["stock"]
             e["min"] = min(e["min"], d["precio"])
-        if primera or not tipo or pid in en_cola:
+        # la primera vez solo se apunta lo que hay, salvo las consolas retro en stock (se publican poco a poco)
+        if primera and not (tipo == "nueva" and d.get("principal_tambien")):
+            continue
+        if not tipo or pid in en_cola:
             continue
         if e.get("aviso") and e["aviso"] > (detector.ahora() - timedelta(days=DIAS_SIN_REPETIR)).strftime("%Y-%m-%d"):
             continue
         e["aviso"] = hoy
-        pend.append({"id": pid, "tipo": tipo, **d})
-        nuevos += 1
+        canales = ["retro"] if d["retro"] and config.CANAL_RETRO else ["principal"]
+        if d.get("principal_tambien") and "principal" not in canales:
+            canales.append("principal")   # las consolas retro también van al canal principal
+        for canal in canales:
+            pend.append({"id": pid, "tipo": tipo, "canal": canal, **d})
+            nuevos += 1
     detector.guardar(ESTADO, estado)
     detector.guardar(PENDIENTES, pend[-MAX_PENDIENTES:])
-    print(f"[joyas] {len(estado)} ediciones vigiladas{' (primera vez: solo se apuntan)' if primera else ''}, "
+    print(f"[joyas] {sum(not k.startswith("_") for k in estado)} ediciones vigiladas{' (primera vez: solo se apuntan)' if primera else ''}, "
           f"{nuevos} avisos nuevos, {len(pend[-MAX_PENDIENTES:])} en cola")
     return nuevos
 
@@ -138,6 +154,8 @@ def texto(a: dict) -> str:
         l.append("⚠️ Tirada limitada: cuando se acaba no se reedita.")
     elif any(t.startswith("Importación") for t in a["etiquetas"]):
         l.append("✈️ Edición de importación: difícil de encontrar en tiendas de aquí.")
+    if "Consola retro" in a["etiquetas"] or "Retro" in a["etiquetas"]:
+        l.append("🕹️ Para coleccionistas retro: Wakkap trae estas consolas en pocas unidades.")
     l += ["", "#publi #coleccionista" + (" #retro" if a.get("retro") else "")]
     return "\n".join(l)
 
@@ -184,7 +202,7 @@ def publicar(en_horario: bool) -> int:
     orden = {"stock": 0, "nueva": 1, "bajada": 2}
     pend.sort(key=lambda a: orden[a["tipo"]])
     for a in pend:
-        canal = "retro" if a.get("retro") and config.CANAL_RETRO else "principal"
+        canal = a.get("canal") or ("retro" if a.get("retro") and config.CANAL_RETRO else "principal")
         if cuenta[canal] >= MAX_DIA[canal]:
             continue
         chat = _destino(canal == "retro")
