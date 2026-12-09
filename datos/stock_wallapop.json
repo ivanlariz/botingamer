@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T13:18:17.813218+00:00",
+ "cuando": "2026-12-09T13:33:14.443862+00:00",
  "mercado": {
+  "PS5 Pro": {
+   "mediana": 1225,
+   "anuncios": 8
+  },
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 69
-  },
-  "PS5 Pro": {
-   "mediana": 1175,
-   "anuncios": 10
+   "anuncios": 73
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 29
+   "anuncios": 25
   }
  },
  "anuncios": {
@@ -4352,7 +4352,8 @@
    "nota": null,
    "subido": 1796808959514,
    "segunda_mano": true,
-   "detectado": "2026-12-09T09:48:09.754829+00:00"
+   "detectado": "2026-12-09T09:48:09.754829+00:00",
+   "fuera": "2026-12-09T13:33:14.443862+00:00"
   },
   "mzn390olmgjn": {
    "tienda": "Wallapop",
@@ -4537,7 +4538,8 @@
    "nota": null,
    "subido": 1796818651166,
    "segunda_mano": true,
-   "detectado": "2026-12-09T12:33:33.671827+00:00"
+   "detectado": "2026-12-09T12:33:33.671827+00:00",
+   "fuera": "2026-12-09T13:33:14.443862+00:00"
   },
   "ejkm15rq5rzx": {
    "tienda": "Wallapop",
@@ -4614,6 +4616,36 @@
    "subido": 1796821043620,
    "segunda_mano": true,
    "detectado": "2026-12-09T13:03:20.806371+00:00"
+  },
+  "qjwrmqgdxw6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "qjwrmqgdxw6o",
+   "titulo": "Sony PlayStation 5 Pro 2TB",
+   "precio": 800.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-pro-2tb-1332926177",
+   "ciudad": "Zaragoza",
+   "valoraciones": 40,
+   "ventas": 58,
+   "nota": null,
+   "subido": 1796822850826,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T13:33:14.443862+00:00"
+  },
+  "v6gp8e34kl6e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "v6gp8e34kl6e",
+   "titulo": "Sony PlayStation 5 (PS5) non funzionante",
+   "precio": 250.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-non-funzionante-1332925316",
+   "ciudad": "Zero Branco",
+   "valoraciones": 82,
+   "ventas": 70,
+   "nota": null,
+   "subido": 1796822666591,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T13:33:14.443862+00:00"
   }
  }
 }
