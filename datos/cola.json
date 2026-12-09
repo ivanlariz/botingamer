@@ -99,38 +99,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "79277",
-  "titulo": "Los Pitufos 2: El Prisionero de la Piedra Verde",
-  "precio": 23.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79277)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flos-pitufos-2-el-prisionero-de-la-piedra-verde%2F79277)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/89CX-QX6D458756-fullhd_w1920_h1080_q75-switchlospitufos-1690284025.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "3701529508806",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "92c190eb",
-  "slug": "los-pitufos-2-el-prisionero-de-la-piedra-verde-92c190eb",
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 47,
-  "minimo_historico": false,
-  "visto": "2026-12-09T09:33:48.819046+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    23.95
-   ]
-  ],
-  "ahorro": 21.0,
-  "puntos": 145.3
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "85124",
   "titulo": "SINce Memories Off - The Starry Sky",
   "precio": 23.95,
@@ -2250,6 +2218,44 @@
   ],
   "ahorro": 16.0,
   "puntos": 124.7
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3760328374746",
+  "titulo": "Broken Sword La Leyenda de Los Templarios Reforged Xbox One (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-xbox-one/149269-broken_sword_la_leyenda_de_los_templarios_reforged_xbox_one_sp_213045-3760328374746.html",
+  "precio_antes": 27.95,
+  "imagen": "https://www.todoconsolas.com/466998-large_default/broken_sword_la_leyenda_de_los_templarios_reforged_xbox_one_sp_213045.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox One",
+  "ean": "3760328374746",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "74de5b12",
+  "slug": "broken-sword-la-leyenda-de-los-templarios-reforged-xbox-one-74de5b12",
+  "precio_ref": 27.95,
+  "ref": "pvp",
+  "descuento": 47,
+  "otras": [
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-09T10:34:19.329156+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    14.95
+   ]
+  ],
+  "ahorro": 13.0,
+  "puntos": 124.0
  },
  {
   "tienda": "Amazon",
@@ -24598,6 +24604,38 @@
   "puntos": 59.9
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0FKN5F96V",
+  "titulo": "Logitech G G29 SE Driving Force, Volante de Carreras PS5, PS4 y PC, Negro",
+  "precio": 209.0,
+  "url_afiliado": "https://www.amazon.es/dp/B0FKN5F96V?tag=botingamer-21",
+  "precio_antes": 249.99,
+  "imagen": "https://m.media-amazon.com/images/I/71+2ayyCN7L._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2185bff8",
+  "slug": "logitech-g-g29-se-driving-force-volante-de-carreras-ps5-ps4-2185bff8",
+  "precio_ref": 249.99,
+  "ref": "pvp",
+  "descuento": 16,
+  "minimo_historico": false,
+  "visto": "2026-12-09T10:34:19.328652+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    209.0
+   ]
+  ],
+  "ahorro": 40.99,
+  "puntos": 59.8
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "81399",
   "titulo": "The Walking Dead: Destinies",
@@ -34691,6 +34729,38 @@
   "puntos": 41.0
  },
  {
+  "tienda": "Carrefour",
+  "id_tienda": "VC4A-33940276",
+  "titulo": "Nintendo Switch Sports Resort para Switch 2",
+  "precio": 49.9,
+  "url_afiliado": "https://www.carrefour.es/nintendo-switch-sports-resort-para-switch-2/VC4A-33940276/p",
+  "precio_antes": 59.99,
+  "imagen": "https://static.carrefour.es/hd_350x_/crs/cdn_static/catalog/hd/747090_00_1.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "78dc4424",
+  "slug": "nintendo-switch-sports-resort-para-switch-2-78dc4424",
+  "precio_ref": 59.99,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": false,
+  "visto": "2026-12-09T10:34:19.329103+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    49.9
+   ]
+  ],
+  "ahorro": 10.09,
+  "puntos": 40.9
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "102410",
   "titulo": "Hell is Us",
@@ -39811,6 +39881,38 @@
    ]
   ],
   "ahorro": 4.96,
+  "puntos": 35.7
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0FN3W8JQS",
+  "titulo": "elago Estuche Portacartuchos para Nintendo Switch 2/OLED/Lite (NW5)",
+  "precio": 12.26,
+  "url_afiliado": "https://www.amazon.es/dp/B0FN3W8JQS?tag=botingamer-21",
+  "precio_antes": 15.99,
+  "imagen": "https://m.media-amazon.com/images/I/61Tu3KtDeLL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch 2",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "374b24ec",
+  "slug": "elago-estuche-portacartuchos-para-nintendo-switch-2-oled-lit-374b24ec",
+  "precio_ref": 15.99,
+  "ref": "pvp",
+  "descuento": 23,
+  "minimo_historico": false,
+  "visto": "2026-12-09T10:34:19.328593+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    12.26
+   ]
+  ],
+  "ahorro": 3.73,
   "puntos": 35.7
  },
  {
