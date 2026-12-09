@@ -113,7 +113,13 @@ def elegir_variados(candidatos: list[dict], n: int) -> list[dict]:
             return (ultimas[-1:] != [t] and ultimas[-10:].count(t) < 4
                     and not (grandes and t in config.TIENDAS_GRANDES))
 
-        c = next((c for c in libres if cabe(c)), libres[0])
+        # Prioridad Amazon (petición 9-dic-2026: llegar a 3 ventas para la Creators API):
+        # si en los 3 últimos posts no ha salido Amazon y hay uno en la cola, sale el mejor de Amazon.
+        amazon = next((c for c in libres if c["tienda"] == "Amazon"), None)
+        if amazon and "Amazon" not in ultimas[-3:]:
+            c = amazon
+        else:
+            c = next((c for c in libres if cabe(c)), libres[0])
         elegidos.append(c)
         ultimas.append(c["tienda"])
     detector.guardar(ULTIMAS_TIENDAS, ultimas[-10:])
