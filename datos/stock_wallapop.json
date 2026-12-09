@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T19:57:26.058047+00:00",
+ "cuando": "2026-12-09T20:00:36.857352+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 720,
-   "anuncios": 69
+  "PS5 Pro": {
+   "mediana": 1200,
+   "anuncios": 6
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 33
+   "anuncios": 34
   },
-  "PS5 Pro": {
-   "mediana": 1200,
-   "anuncios": 5
+  "PS5 con lector": {
+   "mediana": 720,
+   "anuncios": 69
   }
  },
  "anuncios": {
@@ -5104,6 +5104,21 @@
    "subido": 1796845226722,
    "segunda_mano": true,
    "detectado": "2026-12-09T19:44:38.827469+00:00"
+  },
+  "nzxe3q12l762": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "nzxe3q12l762",
+   "titulo": "Consola PlayStation 5 Pro 1TB",
+   "precio": 850.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-pro-1tb-1333059306",
+   "ciudad": "Oviedo",
+   "valoraciones": 168,
+   "ventas": 412,
+   "nota": null,
+   "subido": 1796846199170,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T20:00:36.857352+00:00"
   }
  }
 }
