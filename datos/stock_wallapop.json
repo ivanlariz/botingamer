@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T18:18:04.342718+00:00",
+ "cuando": "2026-12-09T18:33:18.778967+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 725,
-   "anuncios": 68
-  },
-  "PS5 Pro": {
-   "mediana": 1125,
-   "anuncios": 8
+   "mediana": 710,
+   "anuncios": 66
   },
   "PS5 Digital": {
    "mediana": 700,
    "anuncios": 27
+  },
+  "PS5 Pro": {
+   "mediana": 1150,
+   "anuncios": 7
   }
  },
  "anuncios": {
@@ -3997,7 +3997,8 @@
    "nota": null,
    "subido": 1796759223866,
    "segunda_mano": true,
-   "detectado": "2026-12-08T20:03:14.558925+00:00"
+   "detectado": "2026-12-08T20:03:14.558925+00:00",
+   "fuera": "2026-12-09T18:33:18.778967+00:00"
   },
   "w67vq7qm2y6x": {
    "tienda": "Wallapop",
@@ -4974,6 +4975,36 @@
    "subido": 1796839171641,
    "segunda_mano": true,
    "detectado": "2026-12-09T18:18:04.342718+00:00"
+  },
+  "36e5qel80n6d": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "36e5qel80n6d",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1333025139",
+   "ciudad": "Bailén",
+   "valoraciones": 11,
+   "ventas": 12,
+   "nota": null,
+   "subido": 1796840841320,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T18:33:18.778967+00:00"
+  },
+  "w67vqkwd476x": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67vqkwd476x",
+   "titulo": "Consola PlayStation 5 (PS5) menos de 1 año",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-menos-de-1-ano-1333021952",
+   "ciudad": "Urbanizacion La Granjilla",
+   "valoraciones": 9,
+   "ventas": 14,
+   "nota": null,
+   "subido": 1796840317272,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T18:33:18.778967+00:00"
   }
  }
 }

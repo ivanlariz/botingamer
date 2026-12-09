@@ -8115,38 +8115,6 @@
   "puntos": 95.9
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3307216250128",
-  "titulo": "Skull & Bones PS5 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/129170-skull___bones_ps5_sp_194027-3307216250128.html",
-  "precio_antes": 24.95,
-  "imagen": "https://www.todoconsolas.com/375334-large_default/skull___bones_ps5_sp_194027.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3307216250128",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "31ce1100",
-  "slug": "skull-bones-ps5-sp-31ce1100",
-  "precio_ref": 24.95,
-  "ref": "pvp",
-  "descuento": 40,
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.039107+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    14.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 95.9
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "65581",
   "titulo": "Alfombrilla Gaming G.L.I.D.E. 19",
@@ -39512,6 +39480,38 @@
    ]
   ],
   "ahorro": 5.09,
+  "puntos": 30.7
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B086RJMTD9",
+  "titulo": "Razer Gigantus V2 Medium - Alfombrilla Suave Gaming para Ratón, óptima rapidez y Control - Medidas 360 x 270 x 3 mm Grosor - Goma Antideslizante - Tela Texturizada de microtejidos, Negro",
+  "precio": 9.19,
+  "url_afiliado": "https://www.amazon.es/dp/B086RJMTD9?tag=botingamer-21",
+  "precio_antes": 11.99,
+  "imagen": "https://m.media-amazon.com/images/I/71uv19CE5ML._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "73d9ee6f",
+  "slug": "razer-gigantus-v2-medium-alfombrilla-suave-gaming-para-raton-73d9ee6f",
+  "precio_ref": 11.99,
+  "ref": "pvp",
+  "descuento": 23,
+  "minimo_historico": false,
+  "visto": "2026-12-09T18:33:52.777755+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    9.19
+   ]
+  ],
+  "ahorro": 2.8,
   "puntos": 30.7
  },
  {
