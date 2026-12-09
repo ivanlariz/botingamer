@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T08:48:13.939381+00:00",
+ "cuando": "2026-12-09T09:03:13.167108+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 75
-  },
-  "PS5 Pro": {
-   "mediana": 1200,
-   "anuncios": 7
+   "mediana": 735,
+   "anuncios": 78
   },
   "PS5 Digital": {
    "mediana": 720,
    "anuncios": 27
+  },
+  "PS5 Pro": {
+   "mediana": 1200,
+   "anuncios": 4
   }
  },
  "anuncios": {
@@ -4299,6 +4299,21 @@
    "subido": 1796805276939,
    "segunda_mano": true,
    "detectado": "2026-12-09T08:48:13.939381+00:00"
+  },
+  "pj948vnm8o6e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pj948vnm8o6e",
+   "titulo": "Consola PlayStation 5 (PS5) con lector 1Tb",
+   "precio": 675.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-lector-1332844413",
+   "ciudad": "Dos Hermanas",
+   "valoraciones": 127,
+   "ventas": 158,
+   "nota": null,
+   "subido": 1796806669536,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T09:03:13.167108+00:00"
   }
  }
 }
