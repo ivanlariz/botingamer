@@ -88,24 +88,6 @@
   "ofertas": [
    {
     "tienda": "MediaMarkt",
-    "id_tienda": "1671189",
-    "titulo": "Consola - Nintendo Switch 2, 7.9” Full HD HDR 120 Hz, 256 GB, Magnetic Joy-Con 2 con modo ratón, Batería extraíble, Azul y Rojo Neón",
-    "precio": 499.0,
-    "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1671189)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_consola-nintendo-switch-2-79-full-hd-hdr-120-hz-256-gb-magnetic-joy-con-2-con-modo-raton-azul-y-rojo-neon-1671189.html)",
-    "precio_antes": null,
-    "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_181216018/fee_1500_1500_png",
-    "categoria": "",
-    "plataforma": "Switch 2",
-    "ean": "0045496337414",
-    "cupon": "",
-    "manual": false,
-    "envio_rapido": false,
-    "envio_espana": false,
-    "clave": "bb898d7e",
-    "slug": "consola-nintendo-switch-2-7-9-full-hd-hdr-120-hz-256-gb-magn-bb898d7e"
-   },
-   {
-    "tienda": "MediaMarkt",
     "id_tienda": "1678541",
     "titulo": "Consola - Nintendo Switch 2, 7.9” FHD HDR 120Hz, 256GB, Magnetic Joy-Con 2+Juego Sports Resort (Digital)+Suscripción 3 meses NSO, Bat extraíble",
     "precio": 499.0,
@@ -121,6 +103,24 @@
     "envio_espana": false,
     "clave": "47516d94",
     "slug": "consola-nintendo-switch-2-7-9-fhd-hdr-120hz-256gb-magnetic-j-47516d94"
+   },
+   {
+    "tienda": "MediaMarkt",
+    "id_tienda": "1671189",
+    "titulo": "Consola - Nintendo Switch 2, 7.9” Full HD HDR 120 Hz, 256 GB, Magnetic Joy-Con 2 con modo ratón, Batería extraíble, Azul y Rojo Neón",
+    "precio": 499.0,
+    "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1671189)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_consola-nintendo-switch-2-79-full-hd-hdr-120-hz-256-gb-magnetic-joy-con-2-con-modo-raton-azul-y-rojo-neon-1671189.html)",
+    "precio_antes": null,
+    "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_181216018/fee_1500_1500_png",
+    "categoria": "",
+    "plataforma": "Switch 2",
+    "ean": "0045496337414",
+    "cupon": "",
+    "manual": false,
+    "envio_rapido": false,
+    "envio_espana": false,
+    "clave": "bb898d7e",
+    "slug": "consola-nintendo-switch-2-7-9-full-hd-hdr-120-hz-256-gb-magn-bb898d7e"
    },
    {
     "tienda": "Xtralife",

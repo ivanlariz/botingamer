@@ -28409,6 +28409,45 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "65416",
+  "titulo": "Nioh Collection",
+  "precio": 64.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-65416)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fnioh-collection%2F65416)",
+  "precio_antes": 69.95,
+  "imagen": "https://static.xtralife.com/conversions/PJCN-KJ3M303529-fullhd_w1920_h1080_q75-ps5niohcollection-1609843469.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "0711719816294",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "cad19f08",
+  "slug": "nioh-collection-cad19f08",
+  "precio_ref": 79.99,
+  "ref": "tienda",
+  "descuento": 19,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    79.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-09T02:03:27.484682+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    64.95
+   ]
+  ],
+  "ahorro": 15.04,
+  "puntos": 52.7
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "104660",
   "titulo": "Libro Super Nintendo Legends Gamepress (Tapa Dura)",
   "precio": 24.99,
@@ -44948,6 +44987,57 @@
   "puntos": 30.0
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1597275",
+  "titulo": "Mando Xbox - Microsoft Xbox, Bluetooth, Shock Blue, Para Series X S, One, PC, Android, iOS",
+  "precio": 60.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1597275)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-xbox-microsoft-xbox-bluetooth-shock-blue-1597275.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175629075/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Xbox One",
+  "ean": "0196388518234",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c33ba0a5",
+  "slug": "mando-xbox-microsoft-xbox-bluetooth-shock-blue-para-series-x-c33ba0a5",
+  "precio_ref": 69.99,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    69.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-09T02:03:27.799729+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-04",
+    62.99
+   ],
+   [
+    "2026-12-07",
+    60.99
+   ],
+   [
+    "2026-12-08",
+    61.99
+   ],
+   [
+    "2026-12-09",
+    60.99
+   ]
+  ],
+  "ahorro": 9.0,
+  "puntos": 29.9
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "83184",
   "titulo": "Touhou Mystia’s Izakaya - Multi-Language - Import",
@@ -45817,6 +45907,57 @@
  },
  {
   "tienda": "MediaMarkt",
+  "id_tienda": "1640261",
+  "titulo": "Funda Nintendo Switch 2 - Ardistel Deluxe Travel Peach, Compatible con Nintendo, Peach",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1640261)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_funda-nintendo-switch-2-ardistel-deluxe-travel-peach-compatible-con-nintendo-peach-1640261.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175894554/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "8431305035503",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "98362985",
+  "slug": "funda-nintendo-switch-2-ardistel-deluxe-travel-peach-compati-98362985",
+  "precio_ref": 23.95,
+  "ref": "tienda",
+  "descuento": 17,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    23.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-09T02:03:27.816132+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-04",
+    20.99
+   ],
+   [
+    "2026-12-05",
+    19.99
+   ],
+   [
+    "2026-12-08",
+    20.99
+   ],
+   [
+    "2026-12-09",
+    19.99
+   ]
+  ],
+  "ahorro": 3.96,
+  "puntos": 27.2
+ },
+ {
+  "tienda": "MediaMarkt",
   "id_tienda": "1619561",
   "titulo": "PS5 Cthulhu: The Cosmic Abyss",
   "precio": 29.9,
@@ -46185,6 +46326,45 @@
    ]
   ],
   "ahorro": 8.0,
+  "puntos": 26.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "109731",
+  "titulo": "FZ: Formation Z Edición Deluxe",
+  "precio": 79.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-109731)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffz-formation-z-deluxe-edition%2F109731)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/60CN-Q87R690755-fullhd_w1920_h1080_q75-ps5formationzdeluxe-1772191380.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "7350002937808",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "61388b33",
+  "slug": "fz-formation-z-edicion-deluxe-61388b33",
+  "precio_ref": 89.99,
+  "ref": "tienda",
+  "descuento": 11,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    89.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-09T02:03:27.779703+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    79.95
+   ]
+  ],
+  "ahorro": 10.04,
   "puntos": 26.4
  },
  {
@@ -49003,6 +49183,84 @@
   "puntos": 23.4
  },
  {
+  "tienda": "Xtralife",
+  "id_tienda": "108681",
+  "titulo": "Long Gone Days",
+  "precio": 34.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108681)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flong-gone-days%2F108681)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/QJCW-6P3Y683833-fullhd_w1920_h1080_q75-ps4longgonedays-1769184086.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "8436016712804",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1559285a",
+  "slug": "long-gone-days-1559285a",
+  "precio_ref": 39.99,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    39.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-09T02:03:27.773997+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    34.95
+   ]
+  ],
+  "ahorro": 5.04,
+  "puntos": 23.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "108684",
+  "titulo": "Long Gone Days",
+  "precio": 34.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108684)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flong-gone-days%2F108684)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/NMCQ-3529683832-fullhd_w1920_h1080_q75-switchlonggonedays-1769184086.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "8436016712781",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "307f9580",
+  "slug": "long-gone-days-307f9580",
+  "precio_ref": 39.99,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    39.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-09T02:03:27.774054+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    34.95
+   ]
+  ],
+  "ahorro": 5.04,
+  "puntos": 23.4
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1514552",
   "titulo": "Mando Xbox - PDP Afterglow Wired Controller, Con cable, Micro USB, Compatible con PC/Xbox Series X/S, Transparente",
@@ -49858,6 +50116,45 @@
    ]
   ],
   "ahorro": 2.0,
+  "puntos": 22.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "94055",
+  "titulo": "Final Fantasy I-VI Anniversary Edition",
+  "precio": 69.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-94055)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffinal-fantasy-i-vi-anniversary-edition%2F94055)",
+  "precio_antes": 74.95,
+  "imagen": "https://static.xtralife.com/conversions/60CN-PD76527640-fullhd_w1920_h1080_q75-ffcoll-nsw-portada-1723463926.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5021290098978",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f4985309",
+  "slug": "final-fantasy-i-vi-anniversary-edition-f4985309",
+  "precio_ref": 77.99,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    77.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-09T02:03:27.648842+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    69.99
+   ]
+  ],
+  "ahorro": 8.0,
   "puntos": 22.0
  },
  {
@@ -53116,6 +53413,84 @@
    ]
   ],
   "ahorro": 4.05,
+  "puntos": 16.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "61537",
+  "titulo": "El Misterioso Viaje de Layton",
+  "precio": 34.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-61537)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fel-misterioso-viaje-de-layton%2F61537)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/0MCD-5214237326-fullhd_w1920_h1080_q75-laytonsw-1562152820.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "0045496425555",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d6801f9d",
+  "slug": "el-misterioso-viaje-de-layton-d6801f9d",
+  "precio_ref": 38.99,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    38.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-09T02:03:27.475126+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    34.95
+   ]
+  ],
+  "ahorro": 4.04,
+  "puntos": 16.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "78093",
+  "titulo": "Metroid Prime Remastered",
+  "precio": 34.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78093)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmetroid-prime-remastered%2F78093)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/PJCN-0810436366-fullhd_w1920_h1080_q75-switchmetroidprimeremastered-1675898373.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "0045496478964",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fb219aa2",
+  "slug": "metroid-prime-remastered-fb219aa2",
+  "precio_ref": 38.99,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    38.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-09T02:03:27.549199+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    34.95
+   ]
+  ],
+  "ahorro": 4.04,
   "puntos": 16.2
  },
  {
