@@ -12,7 +12,26 @@
  "switch-2": {
   "nombre": "Nintendo Switch 2",
   "texto": "la Nintendo Switch 2, sola o en pack con juego",
-  "ofertas": []
+  "ofertas": [
+   {
+    "tienda": "AliExpress",
+    "id_tienda": "1005011661977541",
+    "titulo": "Consola Nintendo Switch 2 100% Original con Pantalla de 7.9'', Controles Joy‑Con, Audio Mejorado y Ajustable NS2",
+    "precio": 547.07,
+    "url_afiliado": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4FkssxCC6OJwX2TpEgGBFaalqc1MTRtG165VYxGOWjlBBsgx8B6nQWSoRmuB45R50Q7DWEsEhcnoc2cuGo25s8om4W7wUg7It0b2oYw8MuBN6euvewuBv0J7C3pACUnvgBfUyWVFj5b3rYUw0EJTEiK3zYAcM7FhkdY0b0fVKcfMjjpay4P6PIN8QGc0dCS9AAloqYhNyI1tZK0xezLuYrtCOevcd1vw9vfLUngvheY3PNEMbYs43mb8VzHiirS1hxg2CzhZUkBHZwOaS7dzDFMilniuTRAZYTK5J4JOAuDE88ybcSot9LgpfUEp5pnGbDkqhw2KVYYznvMM0H8EFcVOs2iO8TQIY6wj0posxAEn3drLa10SkocwjrqPMiIAQcmckBpP9RJizYZPuUDKrA7fiyiV3IFZzxipEdOBPWPpQBqDtfePvVc4itxPovSz5oAp5PilhS7S66fUdWRiWd2QOzUBigSIwumAZWyZJjMvgdfEoC44IGoSTmMsUWqkBM2k7nJzmXba5TQL6kyqKgjhgyFJyPefvSgJA1mPqz6OhynsooBGnJ2kJ8IyeZN4t84QL33TCiEyruL9EyCfD7vT6DOYOjlmzqQLImOzzvAj3naWFSGOEH9iGth2uOUgH7j2XSSMvr2ootZSNvOT3VK4yu8BKmKMiwj8MpS3Dd0zsS0Uuvmg5EmdGY41JhjBstbAiifVc7No39",
+    "precio_antes": null,
+    "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S1f568c755ecd426293d7eeff01d0d3ebU.png",
+    "categoria": "Juegos y accesorios",
+    "plataforma": "Switch 2",
+    "ean": "",
+    "cupon": "",
+    "manual": false,
+    "envio_rapido": true,
+    "envio_espana": false,
+    "clave": "daf2f6b7",
+    "slug": "consola-nintendo-switch-2-100-original-con-pantalla-de-7-9-c-daf2f6b7"
+   }
+  ]
  },
  "switch-oled": {
   "nombre": "Nintendo Switch OLED",

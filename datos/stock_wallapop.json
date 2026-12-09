@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T19:28:10.436828+00:00",
+ "cuando": "2026-12-09T19:32:14.509643+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 63
-  },
-  "PS5 Digital": {
-   "mediana": 700,
-   "anuncios": 35
+   "mediana": 715,
+   "anuncios": 67
   },
   "PS5 Pro": {
    "mediana": 1200,
    "anuncios": 8
+  },
+  "PS5 Digital": {
+   "mediana": 700,
+   "anuncios": 30
   }
  },
  "anuncios": {
@@ -5056,6 +5056,21 @@
    "subido": 1796842692065,
    "segunda_mano": true,
    "detectado": "2026-12-09T19:03:00.908563+00:00"
+  },
+  "nzxe3qo1w762": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nzxe3qo1w762",
+   "titulo": "Consola PlayStation 5 (PS5) 825GB",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-825gb-1333047378",
+   "ciudad": "Murcia",
+   "valoraciones": 25,
+   "ventas": 14,
+   "nota": null,
+   "subido": 1796844435956,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T19:32:14.509643+00:00"
   }
  }
 }
