@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-09T09:48:09.754829+00:00",
+ "cuando": "2026-12-09T10:03:11.962547+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 79
-  },
   "PS5 Digital": {
    "mediana": 720,
-   "anuncios": 26
+   "anuncios": 25
+  },
+  "PS5 con lector": {
+   "mediana": 740,
+   "anuncios": 81
   },
   "PS5 Pro": {
    "mediana": 1200,
@@ -3262,7 +3262,8 @@
    "nota": null,
    "subido": 1796729385630,
    "segunda_mano": true,
-   "detectado": "2026-12-08T11:48:14.067441+00:00"
+   "detectado": "2026-12-08T11:48:14.067441+00:00",
+   "fuera": "2026-12-09T10:03:11.962547+00:00"
   },
   "qzmm2oogpozv": {
    "tienda": "Wallapop",
@@ -3558,7 +3559,8 @@
    "nota": null,
    "subido": 1796741188463,
    "segunda_mano": true,
-   "detectado": "2026-12-08T15:03:22.118390+00:00"
+   "detectado": "2026-12-08T15:03:22.118390+00:00",
+   "fuera": "2026-12-09T10:03:11.962547+00:00"
   },
   "qjwrm7gm8w6o": {
    "tienda": "Wallapop",
@@ -4348,6 +4350,21 @@
    "subido": 1796808959514,
    "segunda_mano": true,
    "detectado": "2026-12-09T09:48:09.754829+00:00"
+  },
+  "mzn390olmgjn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "mzn390olmgjn",
+   "titulo": "Consola PlayStation 5 (PS5) Fat + Accesorios",
+   "precio": 629.9,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-fat---accesorios-1332856225",
+   "ciudad": "L'Hospitalet de Llobregat",
+   "valoraciones": 161,
+   "ventas": 216,
+   "nota": null,
+   "subido": 1796809125371,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T10:03:11.962547+00:00"
   }
  }
 }
