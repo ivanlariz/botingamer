@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-09T14:33:36.005964+00:00",
+ "cuando": "2026-12-09T14:48:06.221257+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 69
-  },
-  "PS5 Digital": {
-   "mediana": 720,
-   "anuncios": 29
+   "anuncios": 66
   },
   "PS5 Pro": {
-   "mediana": 1005,
-   "anuncios": 4
+   "mediana": 1000,
+   "anuncios": 7
+  },
+  "PS5 Digital": {
+   "mediana": 750,
+   "anuncios": 27
   }
  },
  "anuncios": {
@@ -4694,6 +4694,21 @@
    "subido": 1796825767325,
    "segunda_mano": true,
    "detectado": "2026-12-09T14:33:36.005964+00:00"
+  },
+  "v6gp8erq726e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "v6gp8erq726e",
+   "titulo": "Sony PlayStation 5 (PS5) 825GB Disc Edition",
+   "precio": 590.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-825gb-disc-edition-1332946564",
+   "ciudad": "Novi Ligure",
+   "valoraciones": 55,
+   "ventas": 52,
+   "nota": null,
+   "subido": 1796826560649,
+   "segunda_mano": true,
+   "detectado": "2026-12-09T14:48:06.221257+00:00"
   }
  }
 }
