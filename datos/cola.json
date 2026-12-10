@@ -39193,45 +39193,6 @@
   "puntos": 55.6
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_67d4279f0e6410d646306f72",
-  "titulo": "Silent Hill f - PS5 - Standard",
-  "precio": 59.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998486221&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/67d4279f0e6410d646306f71/2d-shf-ps5-packshot-pegi-v2.png",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "4012927151556",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1c38e087",
-  "slug": "silent-hill-f-ps5-standard-1c38e087",
-  "precio_ref": 74.95,
-  "ref": "tienda",
-  "descuento": 20,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    74.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-10T11:18:27.627383+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    59.9
-   ]
-  ],
-  "ahorro": 15.05,
-  "puntos": 55.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "66868",
   "titulo": "Figura Revali The Legend of Zelda Breath of the Wild 26 cm",
@@ -39591,6 +39552,45 @@
    ]
   ],
   "ahorro": 13.05,
+  "puntos": 55.5
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_67d4279f0e6410d646306f72",
+  "titulo": "Silent Hill f - PS5 - Standard",
+  "precio": 59.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998486221&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/67d4279f0e6410d646306f71/2d-shf-ps5-packshot-pegi-v2.png",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "4012927151556",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1c38e087",
+  "slug": "silent-hill-f-ps5-standard-1c38e087",
+  "precio_ref": 74.95,
+  "ref": "tienda",
+  "descuento": 20,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    74.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-10T23:33:07.212320+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    59.9
+   ]
+  ],
+  "ahorro": 15.05,
   "puntos": 55.5
  },
  {
@@ -73810,45 +73810,6 @@
   "puntos": 25.5
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_69de12a83088b75bb74a643d",
-  "titulo": "MARVEL MaXimum Collection - PS5 - Standard",
-  "precio": 29.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488231&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/69de1282313705bb4ecdf670/juego-marvel-maximum-collection-para-nintendo-switch-preventa.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "7350002937655",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4bf138eb",
-  "slug": "marvel-maximum-collection-ps5-standard-4bf138eb",
-  "precio_ref": 34.95,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    34.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-10T11:18:27.641487+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    29.9
-   ]
-  ],
-  "ahorro": 5.05,
-  "puntos": 25.2
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "104033",
   "titulo": "Duck, Quack Shoot 2 Gun version",
@@ -75129,6 +75090,45 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-10T23:18:02.998475+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    29.9
+   ]
+  ],
+  "ahorro": 5.05,
+  "puntos": 25.2
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_69de12a83088b75bb74a643d",
+  "titulo": "MARVEL MaXimum Collection - PS5 - Standard",
+  "precio": 29.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488231&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/69de1282313705bb4ecdf670/juego-marvel-maximum-collection-para-nintendo-switch-preventa.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "7350002937655",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4bf138eb",
+  "slug": "marvel-maximum-collection-ps5-standard-4bf138eb",
+  "precio_ref": 34.95,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-10T23:33:07.222020+00:00",
   "desde": "2026-12-09",
   "historial": [
    [
