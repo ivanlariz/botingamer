@@ -983,8 +983,71 @@ def guion_joyas(n: int = 4) -> tuple[list, str]:
     return escenas, post
 
 
+# ── sorteo (config.SORTEO): anuncio con la chica en pantalla dividida ───────────────────
+def guion_sorteo() -> tuple[list, str]:
+    so = config.SORTEO
+    if not so:
+        raise RuntimeError("no hay sorteo en config.SORTEO")
+    escenas = []
+    # 1) gancho
+    im, d = _base()
+    y = _titulo(d, "SORTEO", 420, 230, ORO)
+    _parrafo(d, so["premio_corto"].upper(), y + 40, "Anton-Regular.ttf", 110, BLANCO, max_lineas=2)
+    _pastilla(d, "GRATIS · SIN COMPRAR NADA", y + 330, ROJO, BLANCO, 56)
+    escenas.append((im, f"Sorteamos una {so['premio_corto']}."))
+    # 2) el premio: una tarjeta dibujada (sin logos de marca)
+    im, d = _base()
+    d.rounded_rectangle((170, 520, 910, 990), radius=48, fill=(228, 0, 15))
+    d.rounded_rectangle((170, 520, 910, 990), radius=48, outline=BLANCO, width=6)
+    d.text((W // 2, 640), "eShop", font=_f("Anton-Regular.ttf", 150), fill=BLANCO, anchor="mm")
+    d.text((W // 2, 840), "50 €", font=_f("Anton-Regular.ttf", 210), fill=BLANCO, anchor="mm")
+    _parrafo(d, "Código digital para la eShop de España", 1060, "Barlow-Bold.ttf", 60, BLANCO, max_lineas=2)
+    _pastilla(d, "TE LLEGA EL CÓDIGO AL MÓVIL", 1250, ORO, AZUL_OSC, 58)
+    escenas.append((im, "Código digital para la eShop de España."))
+    # 3) cómo participar
+    im, d = _base()
+    y = _titulo(d, "PARA\nPARTICIPAR", 260, 150, ORO)
+    pasos = [("1", "ÚNETE AL TELEGRAM", f"t.me/{so['telegram']}"),
+             ("2", "SÍGUENOS EN INSTAGRAM", f"@{so['instagram']}"),
+             ("3", "COMENTA EL POST", "mencionando a un amigo")]
+    yy = y + 90
+    for num, titulo, sub in pasos:
+        d.ellipse((90, yy, 230, yy + 140), fill=ORO)
+        d.text((160, yy + 70), num, font=_f("Anton-Regular.ttf", 100), fill=AZUL_OSC, anchor="mm")
+        d.text((270, yy + 18), titulo, font=_f("Anton-Regular.ttf", 72), fill=BLANCO, anchor="lt")
+        d.text((270, yy + 102), sub, font=_f("Barlow-Bold.ttf", 46), fill=GRIS, anchor="lt")
+        yy += 230
+    escenas.append((im, "Únete a nuestro canal de Telegram, síguenos en Instagram y comenta mencionando a un amigo."))
+    # 4) fechas
+    im, d = _base()
+    y = _titulo(d, "HASTA EL\nJUEVES 17", 480, 170, BLANCO)
+    _pastilla(d, "GANADOR EL VIERNES 18", y + 40, ORO, AZUL_OSC, 66)
+    d.text((W // 2, y + 230), "Bases en botingamer.es/sorteo", font=_f("Barlow-Bold.ttf", 54), fill=BLANCO, anchor="mt")
+    escenas.append((im, "Tienes hasta el jueves diecisiete. El viernes dieciocho elegimos al ganador."))
+    # 5) cierre
+    escenas.append(_cierre("¡MUCHA\nSUERTE!", "Telegram: t.me/" + so["telegram"],
+                           "Las bases están en botingamer punto es barra sorteo. Mucha suerte."))
+    RADAR_CHICA[:] = [
+        "Sorteamos una tarjeta de la eShop de Nintendo de cincuenta euros, gratis y sin comprar nada.",
+        "Para participar, únete a nuestro canal de Telegram, síguenos en Instagram y comenta el post "
+        "mencionando a un amigo. Tienes hasta el jueves diecisiete.",
+        "El viernes dieciocho elegimos al ganador. Las bases están en la web. Mucha suerte.",
+    ]
+    post = (f"🎁 SORTEO: {so['premio_corto']} 🎮\n\n"
+            "Para participar:\n"
+            f"1️⃣ Únete a nuestro canal de Telegram: t.me/{so['telegram']}\n"
+            f"2️⃣ Síguenos en Instagram: @{so['instagram']}\n"
+            "3️⃣ Comenta el post de Instagram mencionando a un amigo\n\n"
+            "📅 Hasta el jueves 17 de diciembre a las 23:59. Ganador el viernes 18.\n"
+            "Mayores de 18 años residentes en España. Bases: botingamer.es/sorteo\n\n"
+            "Instagram y Meta no patrocinan ni administran este sorteo.\n\n"
+            "#sorteo #nintendoswitch #eshop #regalo #videojuegos")
+    return escenas, post
+
+
 FORMATOS = {"parte-ps5": guion_parte_ps5, "promo-stock": guion_promo_stock, "top-chollos": guion_top_chollos,
-            "gratis": guion_gratis, "radar-ps5": guion_radar_dia, "joyas": guion_joyas}
+            "gratis": guion_gratis, "radar-ps5": guion_radar_dia, "joyas": guion_joyas,
+            "sorteo": guion_sorteo}
 
 # qué sale cada día (0 = lunes); el parte de PS5 solo a mano (python -m motor.video parte-ps5).
 # El viernes, juegos gratis: Epic cambia el suyo el jueves por la tarde.
@@ -1020,7 +1083,7 @@ def generar(formato: str) -> Path:
         formato = "top:" + TOPS_SEMANA[ahora.weekday()]
     destino = CARPETA / f"{formato.replace(':', '-')}-{ahora.date().isoformat()}.mp4"
     hecho = False
-    if formato in ("radar-ps5", "joyas") and RADAR_CHICA and chica.activo():
+    if formato in ("radar-ps5", "joyas", "sorteo") and RADAR_CHICA and chica.activo():
         # pantalla dividida con la chica: gancho / la lista y la que menos duró / cierre
         ims = [im for im, _ in escenas]
         reparto = [[0], list(range(1, len(ims) - 1)) or [0], [len(ims) - 1]]
@@ -1035,9 +1098,7 @@ def generar(formato: str) -> Path:
             print(f"[video] la versión con la chica ha fallado ({type(e).__name__}: {e}): reel normal")
     if not hecho:
         montar(escenas, destino)
-        post += "
-
-🤖 Voz creada con IA."   # la locución es el clon de la chica
+        post += "\n\n🤖 Voz creada con IA."   # la locución es el clon de la chica
     destino.with_suffix(".txt").write_text(post, encoding="utf-8")
     print(f"[video] {destino} ({len(escenas)} escenas)")
     return destino
