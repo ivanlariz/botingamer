@@ -28,7 +28,11 @@ PROMPT = ("A young woman gamer sits in a white gaming chair in her gaming setup 
           "calm, confident and serious, neutral friendly expression, she never laughs, giggles or chuckles and does not "
           "grin, no laughter sounds at all. Relaxed natural hand gestures, small head movements, real blinking, "
           "steady camera, realistic skin. "
-          "She speaks Spanish from Spain (Castilian accent), clearly and at a natural pace, and says exactly: \"{}\"")
+          "She is a native speaker from Madrid, Spain, with a standard Castilian Spanish accent (never Latin American): "
+          "she pronounces every 'z' and every 'c' before 'e' or 'i' as the 'th' sound of 'think' (distinción, no seseo), "
+          "e.g. 'cincuenta' = 'thinkuenta', 'mencionando' = 'menthionando'. "
+          "She speaks clearly and at a natural pace, and says exactly: \"{}\"")
+# 10-dic-2026: en el sorteo se le escapó «mensionando» (seseo); el usuario quiere acento de España
 # el usuario no quiere la «risa tonta» que Omni le pone a veces (8-dic-2026)
 NEGATIVO = "subtitles, on-screen text, captions, logos, watermark, laughing, giggling, chuckling, laughter, big grin"
 
