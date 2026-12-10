@@ -67921,45 +67921,6 @@
   "puntos": 30.5
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555439091",
-  "titulo": "Mafia The Old Country PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/170648-mafia_the_old_country_ps5_sp_234676-5026555439091.html",
-  "precio_antes": 27.95,
-  "imagen": "https://www.todoconsolas.com/409680-large_default/mafia_the_old_country_ps5_sp_234676.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5026555439091",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5504e738",
-  "slug": "mafia-the-old-country-ps5-sp-5504e738",
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-10T07:48:51.242061+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 4.95,
-  "puntos": 30.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "62276",
   "titulo": "Consola Micro Player Retro Arcade Burger Time",
@@ -75107,6 +75068,45 @@
    ]
   ],
   "ahorro": 8.0,
+  "puntos": 24.2
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555439091",
+  "titulo": "Mafia The Old Country PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/170648-mafia_the_old_country_ps5_sp_234676-5026555439091.html",
+  "precio_antes": 27.95,
+  "imagen": "https://www.todoconsolas.com/409680-large_default/mafia_the_old_country_ps5_sp_234676.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5026555439091",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5504e738",
+  "slug": "mafia-the-old-country-ps5-sp-5504e738",
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 17,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-10T20:02:58.932665+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 4.95,
   "puntos": 24.2
  },
  {
