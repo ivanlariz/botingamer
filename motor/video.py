@@ -1035,6 +1035,9 @@ def generar(formato: str) -> Path:
             print(f"[video] la versión con la chica ha fallado ({type(e).__name__}: {e}): reel normal")
     if not hecho:
         montar(escenas, destino)
+        post += "
+
+🤖 Voz creada con IA."   # la locución es el clon de la chica
     destino.with_suffix(".txt").write_text(post, encoding="utf-8")
     print(f"[video] {destino} ({len(escenas)} escenas)")
     return destino
