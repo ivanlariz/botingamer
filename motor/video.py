@@ -366,24 +366,63 @@ def _para_voz(titulo: str) -> str:
 
 
 # ── formato 2: los 3 mejores botines del día ─────────────────────────────────────────────
-def guion_top_chollos(n: int = 3) -> tuple[list, str]:
+def _tipo(c: dict) -> str | None:
+    from motor import main
+    return main.tipo(c)
+
+
+def _es_juego(c: dict) -> bool:
+    return not _tipo(c) and not re.search(r"funko|figura|peluche|camiseta|taza|lego|tarjeta|suscripci|membres|estuche|funda|kit de|cargador|protector|soporte|cable|base de carga|bolsa", c["titulo"], re.I)
+
+
+# tops temáticos: clave → (filtro, rótulo en pantalla, cómo lo dice la voz, título del post, hashtags)
+TEMAS = {
+    "ps5": (lambda c: c.get("plataforma") == "PS5" and _es_juego(c), "JUEGOS PS5\nREBAJADOS",
+            "juegos de PS5 más rebajados", "Los juegos de PS5 más rebajados de hoy", "#ps5 #playstation5"),
+    "switch": (lambda c: c.get("plataforma") in ("Switch", "Switch 2") and _es_juego(c), "JUEGOS SWITCH\nREBAJADOS",
+               "juegos de Switch más rebajados", "Los juegos de Switch más rebajados de hoy", "#nintendoswitch #switch2"),
+    "xbox": (lambda c: c.get("plataforma") in ("Xbox Series", "Xbox One") and _es_juego(c), "JUEGOS XBOX\nREBAJADOS",
+             "juegos de Xbox más rebajados", "Los juegos de Xbox más rebajados de hoy", "#xbox #xboxseriesx"),
+    "menos-10": (lambda c: c["precio"] < 10, "POR MENOS\nDE 10 €", "botines gamer por menos de 10 euros",
+                 "Botines gamer por menos de 10 € hoy", "#chollos10euros"),
+    "minimos": (lambda c: bool(c.get("minimo_historico")), "PRECIO MÁS\nBAJO EVER",
+                "chollos en su precio más bajo de siempre", "Hoy en su precio más bajo de siempre", "#minimohistorico"),
+    "perifericos": (lambda c: _tipo(c) in ("auriculares", "mando", "raton", "teclado", "volante", "alfombrilla"),
+                    "PERIFÉRICOS\nREBAJADOS", "periféricos gaming más rebajados",
+                    "Periféricos gaming rebajados hoy", "#setupgamer #perifericos"),
+    "retro": (lambda c: c.get("plataforma") == "Retro", "RETRO\nREBAJADO", "chollos retro",
+              "Chollos retro de hoy", "#retrogaming #retro"),
+}
+# tops de las 14:00, uno distinto cada día (0 = lunes)
+TOPS_SEMANA = {0: "ps5", 1: "menos-10", 2: "switch", 3: "minimos", 4: "perifericos", 5: "xbox", 6: "retro"}
+
+
+def guion_top_chollos(n: int = 3, tema: str = "") -> tuple[list, str]:
     import json
     chollos = json.loads((config.DATOS / "chollos.json").read_text(encoding="utf-8"))
+    filtro, rotulo, dicho, titulo_post, tags = TEMAS[tema] if tema else (lambda c: True, "", "", "", "")
     elegidos, tiendas = [], set()
     for c in sorted(chollos, key=lambda c: -c.get("puntos", 0)):
-        if c.get("imagen") and c.get("descuento", 0) >= 20 and not re.search(r"funko|figura|peluche|camiseta|taza", c["titulo"], re.I) and (c["tienda"] not in tiendas or len(tiendas) >= n):
+        if c.get("imagen") and c.get("descuento", 0) >= 20 and not re.search(r"funko|figura|peluche|camiseta|taza", c["titulo"], re.I) and filtro(c) and (c["tienda"] not in tiendas or len(tiendas) >= n):
             elegidos.append(c)
             tiendas.add(c["tienda"])
         if len(elegidos) == n:
             break
+    if tema and len(elegidos) < n:   # en un tema hay pocos: se repite tienda antes que quedarse corto
+        validos = [c for c in sorted(chollos, key=lambda c: -c.get("puntos", 0)) if c not in elegidos and c.get("imagen")
+                   and c.get("descuento", 0) >= 20 and filtro(c) and not re.search(r"funko|figura|peluche|camiseta|taza", c["titulo"], re.I)]
+        elegidos += validos[:n - len(elegidos)]
+    if len(elegidos) < n:
+        raise RuntimeError(f"top {tema or 'chollos'}: solo {len(elegidos)} chollos que valgan")
     hoy = _hoy()
     escenas = []
     im, d = _base()
-    y = _titulo(d, f"{n} BOTINES\nDE HOY", 460, 220)
-    _pastilla(d, hoy.upper(), y + 30, ORO, AZUL_OSC, 58)
+    y = _titulo(d, rotulo or f"{n} BOTINES\nDE HOY", 460, 190 if rotulo else 220)
+    _pastilla(d, f"TOP {n} · {hoy.upper()}" if rotulo else hoy.upper(), y + 30, ORO, AZUL_OSC, 58)
     ahorro = sum((c.get("precio_ref") or c["precio"]) - c["precio"] for c in elegidos)
     d.text((W // 2, y + 250), f"Te ahorras {_e(round(ahorro))} entre los {n}", font=_f("Barlow-Bold.ttf", 58), fill=BLANCO, anchor="mm")
-    escenas.append((im, f"Los {n} mejores botines gamer de hoy, {hoy}. Atento al número {n}."))
+    intro = f"Top {n} de {dicho} hoy, {hoy}." if tema else f"Los {n} mejores botines gamer de hoy, {hoy}."
+    escenas.append((im, f"{intro} Atento al número {n}."))
     for i, c in enumerate(elegidos, 1):
         im, d = _base()
         d.text((W // 2, 250), f"#{i}", font=_f("Anton-Regular.ttf", 140), fill=ORO, anchor="mt")
@@ -407,10 +446,11 @@ def guion_top_chollos(n: int = 3) -> tuple[list, str]:
     escenas.append(_cierre("CADA DÍA,\nMÁS BOTINES", "Chollos gamer cada 15 minutos",
                            "Cada día publicamos los mejores chollos gamer en cuanto salen. El enlace está en el perfil. "
                            "¿Con cuál te quedas?"))
-    post = (f"Los {n} mejores botines gamer de hoy ({hoy}) 🏴‍☠️\n\n"
+    post = ((f"{titulo_post} ({hoy}) 🏴‍☠️\n\n" if tema else f"Los {n} mejores botines gamer de hoy ({hoy}) 🏴‍☠️\n\n")
             + "\n".join(f"{i}. {c['titulo'][:60]} — {_e(c['precio'])} en {c['tienda']} (-{c['descuento']} %)"
                         for i, c in enumerate(elegidos, 1))
-            + "\n\n¿Con cuál te quedas? 👇\n\nTodos los chollos: enlace en el perfil 👆\n\n#chollos #videojuegos #gaming #ofertas #publi")
+            + "\n\n¿Con cuál te quedas? 👇\n\nTodos los chollos: enlace en el perfil 👆\n\n"
+            + (f"{tags} " if tags else "") + "#chollos #videojuegos #gaming #ofertas #publi")
     return escenas, post
 
 
@@ -955,6 +995,17 @@ SEMANA = {0: "top-chollos", 1: "precio-ps5", 2: "top-chollos", 3: "precio-switch
 def _guion(formato: str):
     if formato.startswith("precio-"):
         return guion_precio_consola(formato.removeprefix("precio-"))
+    if formato == "top-tema":   # el de las 14:00: el tema del día
+        formato = "top:" + TOPS_SEMANA[datetime.now(ZoneInfo(config.ZONA)).weekday()]
+    if formato.startswith("top:"):   # «top:ps5», «top:menos-10»…; si no hay 3 buenos, el siguiente tema
+        tema = formato.partition(":")[2]
+        orden = list(TOPS_SEMANA.values())
+        for t in [tema] + orden[orden.index(tema) + 1:] + orden[:orden.index(tema)] if tema in orden else [tema]:
+            try:
+                return guion_top_chollos(tema=t)
+            except RuntimeError as e:
+                print(f"[video] {e}: pruebo otro tema")
+        return guion_top_chollos()
     if formato.startswith("regalos"):   # «regalos» o «regalos:clave1,clave2,…»
         claves = formato.partition(":")[2]
         return guion_regalos(claves.split(",") if claves else None)
@@ -965,7 +1016,9 @@ def generar(formato: str) -> Path:
     RADAR_CHICA.clear()
     escenas, post = _guion(formato)
     ahora = datetime.now(ZoneInfo(config.ZONA))
-    destino = CARPETA / f"{formato}-{ahora.date().isoformat()}.mp4"
+    if formato == "top-tema":
+        formato = "top:" + TOPS_SEMANA[ahora.weekday()]
+    destino = CARPETA / f"{formato.replace(':', '-')}-{ahora.date().isoformat()}.mp4"
     hecho = False
     if formato in ("radar-ps5", "joyas") and RADAR_CHICA and chica.activo():
         # pantalla dividida con la chica: gancho / la lista y la que menos duró / cierre

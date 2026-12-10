@@ -6,6 +6,7 @@ name: Vídeos del día
 on:
   schedule:
     - cron: "15 7 * * *"   # 8:15 en invierno, 9:15 en verano (hora de Madrid)
+    - cron: "0 13 * * *"   # 14:00 en invierno: top temático del día (PS5, menos de 10 €, Switch…)
     - cron: "0 20 * * *"   # 21:00 en invierno (22:00 en verano): «Radar PS5», resumen del stock del día
   workflow_dispatch:
     inputs:
@@ -47,7 +48,7 @@ jobs:
 
       - name: Generar y enviar los vídeos
         env:
-          FORMATOS: ${{ github.event.schedule == '0 20 * * *' && 'radar-ps5' || inputs.formatos }}
+          FORMATOS: ${{ github.event.schedule == '0 20 * * *' && 'radar-ps5' || github.event.schedule == '0 13 * * *' && 'top-tema' || inputs.formatos }}
         run: python -m motor.video diario $FORMATOS
 
       - name: Reel a Instagram
