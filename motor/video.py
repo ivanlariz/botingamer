@@ -897,7 +897,16 @@ def guion_joyas(n: int = 4) -> tuple[list, str]:
     lista = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else []
     if len(lista) < 3:   # sin escaparate (feed caído): el top de chollos de siempre
         return guion_top_chollos()
-    elegidas = lista[:n]
+    # variedad: una de cada tipo (consola retro, Limited Run, importación…) antes de repetir tipo
+    elegidas, tipos = [], set()
+    for j in lista:
+        t = next((t for t in joyas.PRIORIDAD if t in j["etiquetas"]), "")
+        if t not in tipos:
+            elegidas.append(j)
+            tipos.add(t)
+        if len(elegidas) == n:
+            break
+    elegidas += [j for j in lista if j not in elegidas][:n - len(elegidas)]
     escenas = []
     im, d = _base()
     y = _titulo(d, "JOYAS DE\nCOLECCIONISTA", 440, 170, ORO)

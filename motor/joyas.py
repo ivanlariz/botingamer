@@ -157,12 +157,14 @@ def _escaparate(lista: list[dict], n: int = 40) -> list[dict]:
         rango = min((PRIORIDAD.index(t) for t in d["etiquetas"] if t in PRIORIDAD), default=99)
         return (0 if d.get("desde", "") >= hace_7 else 1, rango, -d["precio"])
 
-    vistos, out = set(), []
+    vistos, out, por_tipo = set(), [], {}
     for d in sorted(lista, key=orden):
         base = re.split(r"\s+-\s+", d["nombre"])[0].lower()
-        if base in vistos or not d.get("imagen"):
+        tipo = orden(d)[1]
+        if base in vistos or not d.get("imagen") or por_tipo.get(tipo, 0) >= 8:  # variedad: 8 por tipo
             continue
         vistos.add(base)
+        por_tipo[tipo] = por_tipo.get(tipo, 0) + 1
         out.append(d)
         if len(out) == n:
             break

@@ -147,7 +147,11 @@ def montar(escenas: list[Image.Image], reparto: list[list[int]], frases: list[st
             partes.append(mp4)
         lista = tmp / "lista.txt"
         lista.write_text("".join(f"file '{p.as_posix()}'\n" for p in partes), encoding="utf-8")
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lista),
-                        "-c", "copy", "-movflags", "+faststart", str(destino)], check=True)
+        # en GitHub la carpeta videos/ aún no existe a estas alturas (fallo del 9-dic: salía el reel con Daniel)
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lista),
+                            "-c", "copy", "-movflags", "+faststart", str(destino)], capture_output=True, text=True)
+        if r.returncode:
+            raise RuntimeError(f"ffmpeg concat: {r.stderr.strip()[-300:]}")
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
