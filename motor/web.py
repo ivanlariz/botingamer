@@ -566,8 +566,26 @@ def filtros(plat_fija="", cat_fija="") -> str:
 <p class="contador"><span id="f-n"></span></p></div>"""
 
 
-def rejilla(lista) -> str:
-    return '<div class="rejilla" id="rejilla">' + "\n".join(tarjeta(c) for c in lista) + '</div><p class="mas"><button id="ver-mas" class="btn-sec">Ver más chollos</button></p><p class="vacio" id="vacio" hidden>No hay chollos con esos filtros ahora mismo. Prueba con otros o <a href="/alertas/">crea una alerta</a>.</p>'
+def tarjeta_joya(j: dict, plat="") -> str:
+    """Producto en stock sin descuento (joyas de Wakkap): rellena la rejilla para que no quede a medias."""
+    img = f'<img src="{E(j["imagen"])}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' if j.get("imagen") else ""
+    ir = f'href="{E(j["url"])}" rel="sponsored nofollow noopener" target="_blank"'
+    return (f'<article class="tarjeta t-joya" data-p="{plat}" data-c="" data-precio="{j["precio"]}" data-dto="0" data-ahorro="0" data-pts="0" data-t="{E(j["nombre"].lower())}">'
+            f'<a class="t-img" {ir}>{img}<span class="t-dto t-stock">En stock</span></a>'
+            f'<div class="t-cuerpo"><div class="t-meta"><span class="tienda">Wakkap</span>'
+            + "".join(f'<span class="chapa">{E(e)}</span>' for e in (j.get("etiquetas") or [])[:1])
+            + f'</div><h3><a {ir}>{E(j["nombre"])}</a></h3><div class="t-precio"><b>{euros(j["precio"])}</b></div>'
+            f'<div class="t-pie"><span class="ahorro">Joya en stock</span><a class="t-ir" {ir}>Ver oferta</a></div></div></article>')
+
+
+def relleno(n_lista: int, joyas: list, plat="") -> str:
+    """Las joyas justas para que la rejilla tenga al menos 8 tarjetas y filas completas de 4."""
+    falta = max(8 - n_lista, (-n_lista) % 4) if n_lista < 8 else (-n_lista) % 4
+    return "".join(tarjeta_joya(j, plat) for j in joyas[:falta])
+
+
+def rejilla(lista, extra="") -> str:
+    return '<div class="rejilla" id="rejilla">' + "\n".join(tarjeta(c) for c in lista) + extra + '</div><p class="mas"><button id="ver-mas" class="btn-sec">Ver más chollos</button></p><p class="vacio" id="vacio" hidden>No hay chollos con esos filtros ahora mismo. Prueba con otros o <a href="/alertas/">crea una alerta</a>.</p>'
 
 
 def banda_alertas() -> str:
@@ -696,7 +714,7 @@ def vistos_html(vistos, vivas, juego_de, nombre) -> str:
 
 
 def listado(titulo, intro, lista, canonica, plat="", cat="", seo=None, migas=(), subs=(),
-            vistos=(), vivas=frozenset(), juego_de=None, juegos=()) -> str:
+            vistos=(), vivas=frozenset(), juego_de=None, juegos=(), joyas=()) -> str:
     """Página de plataforma, categoría o subcategoría.
 
     seo: dict opcional con title, h1, desc, texto, faq y guia (HTML con <h2>) para afinar la página.
@@ -730,7 +748,7 @@ def listado(titulo, intro, lista, canonica, plat="", cat="", seo=None, migas=(),
             if seo.get("guia") else "")
     cuerpo = f"""<div class="ancho"><nav class="migas">{migas_html}</nav>
 <section class="cabecera-lista"><h1>{E(h1)}</h1><p>{E(texto)}</p>{estado}</section>
-{subs_html}{filtros(plat, cat)}{rejilla(lista)}{vistos_html(vistos, vivas, juego_de or {}, titulo)}{juegos_html}{banda_alertas()}{guia}{faq_html(preguntas) if preguntas else ""}</div>
+{subs_html}{filtros(plat, cat)}{rejilla(lista, relleno(len(lista), list(joyas), plat))}{vistos_html(vistos, vivas, juego_de or {}, titulo)}{juegos_html}{banda_alertas()}{guia}{faq_html(preguntas) if preguntas else ""}</div>
 {migas_ld(pasos)}{itemlist_ld(lista) if lista else ""}"""
     return pagina(seo.get("title", f"{titulo}: ofertas de hoy | {config.MARCA}"), cuerpo, seo.get("desc", intro), canonica)
 
@@ -1634,6 +1652,16 @@ def generar():
         sale.sort(key=lambda x: (bool(x[2]), x[3]), reverse=True)
         return [x[:3] for x in sale]
 
+    escaparate = [j for j in cargar(config.DATOS / "joyas_escaparate.json", []) if j.get("stock") and j.get("url")]
+
+    def joyas_de(plat, tipo=None):
+        sale = []
+        for j in escaparate:
+            c = {"titulo": j["nombre"], "plataforma": "retro" if j.get("retro") else ""}
+            if plat_slug(c) == plat and (tipo is None or tipo(c)):
+                sale.append(j)
+        return sale
+
     por_tipo = {}  # juegos/accesorios/consolas -> subpáginas creadas, para enlazarlas desde las categorías
     for s, n, largo in PLATAFORMAS:
         lista = [c for c in actuales if plat_slug(c) == s]
@@ -1652,14 +1680,15 @@ def generar():
             for ss, sn, sseo, sruta, sub_lista, sub_vistos in hechas_subs:
                 escribir(sruta, listado(sn, sseo["texto"], sub_lista, sruta, plat=s, seo=sseo, migas=[(f"Chollos {n}", ruta)],
                                         subs=[(x[1], x[3], 0) for x in hechas_subs if x[0] != ss],
-                                        vistos=sub_vistos, vivas=vivas, juego_de=juego_de))
+                                        vistos=sub_vistos, vivas=vivas, juego_de=juego_de,
+                                        joyas=joyas_de(s, lambda c, ss=ss, tipo=tipo: tipo(c) == ss)))
                 urls.append(sruta)
                 subs.append((sn, sruta, len(sub_lista)))
                 por_tipo.setdefault(ss, []).append((n, sruta, len(sub_lista)))
         escribir(ruta, listado(f"Chollos {n}", f"Ofertas de {largo} revisadas cada 15 minutos: juegos, consolas y accesorios con descuento.",
                                lista, ruta, plat=s, seo=SEO.get(s), subs=subs,
                                vistos=seccion(s, [c for c in todos.values() if plat_slug(c) == s]), vivas=vivas, juego_de=juego_de,
-                               juegos=juegos_de(lambda o, s=s: plat_slug(o) == s)))
+                               juegos=juegos_de(lambda o, s=s: plat_slug(o) == s), joyas=joyas_de(s)))
         urls.append(ruta)
     for s, n, txt in CATEGORIAS:
         lista = [c for c in actuales if cat_slug(c) == s]

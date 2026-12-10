@@ -353,3 +353,5 @@ details.plegable[open]>summary{margin-bottom:4px}
 .c-nombre{position:absolute;inset:8px;display:grid;place-items:center;border-radius:10px;background:linear-gradient(135deg,var(--azul),var(--azul-osc));color:#fff;font-weight:800;font-size:1.2rem;text-align:center;padding:8px}
 .c-img:has(.c-nombre)::before{content:none}
 .cab-btns{margin:12px 0 0}
+.t-stock{background:var(--verde);color:#fff}
+.t-joya .ahorro{color:var(--azul)}
