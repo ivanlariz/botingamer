@@ -1009,7 +1009,7 @@ def guion_sorteo() -> tuple[list, str]:
     y = _titulo(d, "PARA\nPARTICIPAR", 260, 150, ORO)
     pasos = [("1", "ÚNETE AL TELEGRAM", f"t.me/{so['telegram']}"),
              ("2", "SÍGUENOS EN INSTAGRAM", f"@{so['instagram']}"),
-             ("3", "COMENTA EL POST", "mencionando a un amigo")]
+             ("3", "COMENTA EL POST", "mencionando a 2 amigos")]
     yy = y + 90
     for num, titulo, sub in pasos:
         d.ellipse((90, yy, 230, yy + 140), fill=ORO)
@@ -1017,7 +1017,7 @@ def guion_sorteo() -> tuple[list, str]:
         d.text((270, yy + 18), titulo, font=_f("Anton-Regular.ttf", 72), fill=BLANCO, anchor="lt")
         d.text((270, yy + 102), sub, font=_f("Barlow-Bold.ttf", 46), fill=GRIS, anchor="lt")
         yy += 230
-    escenas.append((im, "Únete a nuestro canal de Telegram, síguenos en Instagram y comenta mencionando a un amigo."))
+    escenas.append((im, "Únete a nuestro canal de Telegram, síguenos en Instagram y comenta mencionando a dos amigos."))
     # 4) fechas
     im, d = _base()
     y = _titulo(d, "HASTA EL\nJUEVES 17", 480, 170, BLANCO)
@@ -1028,16 +1028,16 @@ def guion_sorteo() -> tuple[list, str]:
     escenas.append(_cierre("¡MUCHA\nSUERTE!", "Telegram: t.me/" + so["telegram"],
                            "Las bases están en botingamer punto es barra sorteo. Mucha suerte."))
     RADAR_CHICA[:] = [
-        "Sorteamos una tarjeta de la eShop de Nintendo de cincuenta euros, gratis y sin comprar nada.",
+        "Arrancamos el sorteo de Navidad de Botín Gamer. El premio: cincuenta euros en juegos de Switch.",
         "Para participar, únete a nuestro canal de Telegram, síguenos en Instagram y comenta el post "
-        "mencionando a un amigo. Tienes hasta el jueves diecisiete.",
+        "mencionando a dos amigos. Tienes hasta el jueves diecisiete.",
         "El viernes dieciocho elegimos al ganador. Las bases están en la web. Mucha suerte.",
     ]
     post = (f"🎁 SORTEO: {so['premio_corto']} 🎮\n\n"
             "Para participar:\n"
             f"1️⃣ Únete a nuestro canal de Telegram: t.me/{so['telegram']}\n"
             f"2️⃣ Síguenos en Instagram: @{so['instagram']}\n"
-            "3️⃣ Comenta el post de Instagram mencionando a un amigo\n\n"
+            "3️⃣ Comenta el post de Instagram mencionando a 2 amigos\n\n"
             "📅 Hasta el jueves 17 de diciembre a las 23:59. Ganador el viernes 18.\n"
             "Mayores de 18 años residentes en España. Bases: botingamer.es/sorteo\n\n"
             "Instagram y Meta no patrocinan ni administran este sorteo.\n\n"
