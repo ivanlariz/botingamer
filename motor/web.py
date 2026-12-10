@@ -1159,7 +1159,7 @@ def pagina_juego(slug: str, nombre: str, ofertas: list, vigentes: set, historial
                 f'<td>{producto}</td><td class="num">{euros(c["precio"])}</td><td>{enlace}</td></tr>')
     tabla = ""
     if hoy:
-        tabla = f'<h2>Ofertas activas</h2>{rejilla(hoy)}'
+        tabla = '<h2>Ofertas activas</h2><div class="rejilla">' + "".join(tarjeta(c) for c in hoy) + '</div>'
     if pasadas:
         tabla += ('<h2>Ofertas anteriores</h2><div class="minis">'
                   + "".join(mini(c, vivas) for c in pasadas[:12]) + "</div>")
