@@ -128,8 +128,15 @@ def _bloque_stock() -> str:
                          f'<td class="num">{euros(e["precio"])}</td></tr>')
     if not filas:
         return ""
-    return ('<table class="comparador"><thead><tr><th>Modelo</th><th>Tienda</th><th>Stock</th><th>Precio</th></tr></thead>'
-            f'<tbody>{"".join(filas)}</tbody></table><p class="nota">Estado de hoy, revisado cada 15 minutos. '
+    r = stock.resumen_web()["filas"]
+    chapas = "".join(
+        f'<span class="st-chapa {"st-si" if any(e["disponible"] and stock.a_precio_de_tienda(e) for e in l) else "st-no"}">'
+        f'<b>{E(m)}</b> {"✅ hay stock" if any(e["disponible"] and stock.a_precio_de_tienda(e) for e in l) else "❌ agotada"}'
+        f' · desde {euros(min(e["precio"] for e in l))}</span>' for m, l in r.items() if l)
+    return (f'<div class="st-chapas">{chapas}</div>'
+            f'<details class="plegable"><summary>Ver tienda por tienda ({len(filas)})</summary>'
+            '<table class="comparador"><thead><tr><th>Modelo</th><th>Tienda</th><th>Stock</th><th>Precio</th></tr></thead>'
+            f'<tbody>{"".join(filas)}</tbody></table></details><p class="nota">Estado de hoy, revisado cada 15 minutos. '
             'Al momento en <a href="/stock-ps5/">¿Hay stock de PS5?</a></p>')
 
 
@@ -231,8 +238,11 @@ def pagina_articulo(a: Articulo, otros: list[Articulo]) -> str:
                   "author": {"@type": "Organization", "name": config.MARCA, "url": config.DOMINIO},
                   "publisher": {"@type": "Organization", "name": config.MARCA,
                                 "logo": {"@type": "ImageObject", "url": config.DOMINIO + "/img/logo-512.png"}}})
-    mas = "".join(f'<li><a href="{o.ruta}">{E(o.titulo)}</a></li>' for o in otros[:4])
-    mas = f'<section class="bl-mas"><h2>Más del blog</h2><ul>{mas}</ul></section>' if mas else ""
+    mas = "".join(
+        f'<a class="bl-mini" href="{o.ruta}">'
+        + (f'<img src="{o.imagen.replace(config.DOMINIO, "")}" alt="" loading="lazy">' if o.imagen else "")
+        + f'<b>{E(o.titulo)}</b></a>' for o in otros[:4])
+    mas = f'<section class="bl-mas"><h2>Más del blog</h2><div class="bl-minis">{mas}</div></section>' if mas else ""
     cuerpo = f"""<div class="ancho estrecho"><nav class="migas"><a href="/">Inicio</a> › <a href="/blog/">Blog</a> › {E(a.titulo)}</nav>
 <article class="bl-articulo"><h1>{E(a.titulo)}</h1>
 {f'<img class="bl-portada" src="{a.imagen.replace(config.DOMINIO, "")}" alt="{E(a.titulo)}" width="1200" height="630">' if a.imagen else ""}

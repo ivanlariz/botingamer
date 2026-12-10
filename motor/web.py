@@ -538,7 +538,7 @@ def antes_txt(c: dict) -> str:
 
 def tarjeta(c: dict) -> str:
     ps, cs = plat_slug(c), cat_slug(c)
-    img = f'<img src="{E(c["imagen"])}" alt="" loading="lazy" referrerpolicy="no-referrer">' if c.get("imagen") else '<span class="sinimg">🎮</span>'
+    img = f'<img src="{E(c["imagen"])}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' if c.get("imagen") else ""
     chapas = ""
     if ps:
         chapas += f'<span class="chapa chapa-{ps}">{nombre_plat(ps)}</span>'
@@ -667,24 +667,32 @@ def itemlist_ld(lista) -> str:
         for i, c in enumerate(lista[:30], 1)]})
 
 
+def mini(o: dict, vivas=frozenset(), juego_de=None, etiqueta="Terminada") -> str:
+    """Tarjeta pequeña de una oferta que ya no está activa: imagen, nombre y el precio al que la vimos."""
+    img = (f'<img src="{E(o["imagen"])}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">'
+           if o.get("imagen") else "")
+    if o.get("slug") in vivas:
+        href = f'/c/{o["slug"]}/'
+    elif juego_de and o.get("clave") in juego_de:
+        href = f'/juego/{juego_de[o["clave"]][0]}/'
+    else:
+        href = ""
+    fecha = fecha_corta(o["visto"][:10]) if o.get("visto") else ""
+    dto = f' <small>-{o["descuento"]}%</small>' if o.get("descuento") else ""
+    dentro = (f'<span class="m-img">{img}<span class="m-fin">{etiqueta}{" · " + fecha if fecha else ""}</span></span>'
+              f'<span class="m-cuerpo"><span class="tienda">{E(o.get("tienda") or "")}</span>'
+              f'<b class="m-tit">{E(o["titulo"])}</b><span class="m-precio">{euros(o["precio"])}{dto}</span></span>')
+    return f'<a class="mini" href="{href}">{dentro}</a>' if href else f'<div class="mini">{dentro}</div>'
+
+
 def vistos_html(vistos, vivas, juego_de, nombre) -> str:
     """Botines de esta sección que ya caducaron: así la página nunca se queda vacía."""
     if not vistos:
         return ""
-    filas = []
-    for o in vistos:
-        if o["slug"] in vivas:
-            prod = f'<a href="/c/{o["slug"]}/">{E(o["titulo"])}</a>'
-        elif o["clave"] in juego_de:
-            prod = f'<a href="/juego/{juego_de[o["clave"]][0]}/">{E(o["titulo"])}</a>'
-        else:
-            prod = E(o["titulo"])
-        filas.append(f'<tr><td>{prod}</td><td>{E(o["tienda"])}</td><td class="num">{euros(o["precio"])} '
-                     f'<small>(-{o["descuento"]}%)</small></td><td>{fecha_corta(o["visto"][:10]) if o.get("visto") else ""}</td></tr>')
-    return (f'<section class="vistos"><h2>Últimos botines de {E(nombre)} que hemos visto</h2>'
-            '<p>Precios a los que los vimos: sirven de referencia para saber cuándo una oferta es buena de verdad.</p>'
-            '<table class="comparador"><thead><tr><th>Producto</th><th>Tienda</th><th>Precio visto</th><th>Fecha</th></tr></thead><tbody>'
-            + "".join(filas) + "</tbody></table></section>")
+    return ('<section class="vistos"><h2>Ofertas que ya han terminado</h2>'
+            '<p class="sub">Los precios a los que las vimos: así sabes qué es un buen precio si vuelven. '
+            '<a href="/alertas/">Crea una alerta</a> y te avisamos.</p>'
+            '<div class="minis">' + "".join(mini(o, vivas, juego_de) for o in vistos[:12]) + "</div></section>")
 
 
 def listado(titulo, intro, lista, canonica, plat="", cat="", seo=None, migas=(), subs=(),
@@ -693,7 +701,7 @@ def listado(titulo, intro, lista, canonica, plat="", cat="", seo=None, migas=(),
 
     seo: dict opcional con title, h1, desc, texto, faq y guia (HTML con <h2>) para afinar la página.
     migas: pasos intermedios [(nombre, ruta)] entre Inicio y esta página.
-    subs: [(nombre, ruta, n)] subpáginas; vistos: ofertas ya caducadas; juegos: [(nombre, slug)].
+    subs: [(nombre, ruta, n)] subpáginas; vistos: ofertas ya caducadas; juegos: [(nombre, slug, imagen)].
     """
     texto, preguntas = TEXTOS.get(plat or cat, (intro, []))
     seo = seo or {}
@@ -711,11 +719,15 @@ def listado(titulo, intro, lista, canonica, plat="", cat="", seo=None, migas=(),
               f'Abajo tienes los últimos botines que hemos visto; <a href="/alertas/">crea una alerta</a> y te avisamos del próximo.</p>')
     juegos_html = ""
     # solo juegos de verdad y con nombre corto: nada de consolas, mandos o fundas con título de Amazon
-    juegos = [(nj, s) for nj, s in juegos if len(nj) <= 45 and not _NO_ES_JUEGO.search(nj)][:20]
+    juegos = [j for j in juegos if len(j[0]) <= 45 and not _NO_ES_JUEGO.search(j[0])][:12]
     if len(juegos) >= 3:
-        juegos_html = ('<section class="juegos-rel"><h2>Juegos que seguimos</h2><ul class="lista-juegos">' + "".join(
-            f'<li><a href="/juego/{s}/">{E(nj)}</a></li>' for nj, s in juegos) + "</ul></section>")
-    guia = f'<section class="guia">{seo["guia"]}</section>' if seo.get("guia") else ""
+        juegos_html = ('<section class="juegos-rel"><h2>Juegos que seguimos</h2>'
+                       '<p class="sub">Su precio más bajo, tienda por tienda.</p><div class="juegos">' + "".join(
+            f'<a class="juego" href="/juego/{s}/"><span class="j-img">'
+            + (f'<img src="{E(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' if img else "")
+            + f'</span><b>{E(nj)}</b></a>' for nj, s, img in juegos) + "</div></section>")
+    guia = (f'<details class="guia"><summary>📘 Guía de compra y consejos</summary><div class="guia-texto">{seo["guia"]}</div></details>'
+            if seo.get("guia") else "")
     cuerpo = f"""<div class="ancho"><nav class="migas">{migas_html}</nav>
 <section class="cabecera-lista"><h1>{E(h1)}</h1><p>{E(texto)}</p>{estado}</section>
 {subs_html}{filtros(plat, cat)}{rejilla(lista)}{vistos_html(vistos, vivas, juego_de or {}, titulo)}{juegos_html}{banda_alertas()}{guia}{faq_html(preguntas) if preguntas else ""}</div>
@@ -1060,24 +1072,24 @@ def pagina_precio(slug: str, m: dict, otros: dict) -> str:
         mejor = ofertas[0]
         resumen = (f'<p class="precio-hoy">El precio más bajo de <b>{E(m["nombre"])}</b> hoy es '
                    f'<b class="verde">{euros(mejor["precio"])}</b> en <b>{E(mejor["tienda"])}</b>.</p>')
-        filas = "".join(
-            f'<tr{" class=mejor" if i == 0 else ""}><td>{E(o["tienda"])}</td><td>{E(o["titulo"])}</td>'
-            f'<td class="num">{euros(o["precio"])}</td>'
-            f'<td><a class="t-ir" href="/ir/{o["clave"]}" rel="sponsored nofollow noopener" target="_blank">Ver</a></td></tr>'
-            for i, o in enumerate(ofertas))
-        tabla = f'<table class="comparador"><thead><tr><th>Tienda</th><th>Producto</th><th>Precio</th><th></th></tr></thead><tbody>{filas}</tbody></table>'
+        tabla = '<div class="rejilla">' + "".join(tarjeta_tienda(o, i == 0) for i, o in enumerate(ofertas)) + "</div>"
     else:
         resumen = f'<p class="precio-hoy">Ahora mismo no tenemos stock de {E(m["nombre"])} en las tiendas que seguimos. Crea una alerta y te avisamos.</p>'
         tabla = ""
-    enlaces = " · ".join(f'<a href="/precio/{s2}/">{E(o["nombre"])}</a>' for s2, o in otros.items() if s2 != slug)
-    cuerpo = f"""<div class="ancho estrecho"><nav class="migas"><a href="/">Inicio</a> › <a href="/precios/">Precios hoy</a> › {E(m["nombre"])}</nav>
+    if m.get("foto"):
+        resumen = (f'<div class="juego-cab"><span class="j-img"><img src="{E(m["foto"])}" alt="{E(m["nombre"])}" '
+                   f'referrerpolicy="no-referrer" onerror="this.remove()"></span><div>{resumen}'
+                   + (f'<p class="cab-btns"><a class="btn-oro" href="/stock-ps5/">📦 Ver stock de PS5 ahora</a></p>' if slug.startswith("ps5") and not ofertas else "")
+                   + '</div></div>')
+    enlaces = "".join(f'<a href="/precio/{s2}/">{E(o["nombre"])}</a>' for s2, o in otros.items() if s2 != slug)
+    cuerpo = f"""<div class="ancho"><nav class="migas"><a href="/">Inicio</a> › <a href="/precios/">Precios hoy</a> › {E(m["nombre"])}</nav>
 <h1>Precio de {E(m["nombre"])} hoy</h1>
 <p class="sub">Comparamos el precio de {E(m["texto"])} en las tiendas españolas que seguimos. Actualizado el {fecha}; revisamos los precios cada 15 minutos.</p>
 {resumen}{tabla}
-{'<p class="precio-hoy">📦 ¿Está agotada? Mira <a href="/stock-ps5/">dónde hay stock de PS5 ahora mismo</a> y pide el aviso por Telegram.</p>' if slug.startswith("ps5") else ""}
+{'<p class="precio-hoy">📦 ¿Está agotada? Mira <a href="/stock-ps5/">dónde hay stock de PS5 ahora mismo</a> y pide el aviso por Telegram.</p>' if slug.startswith("ps5") and (ofertas or not m.get("foto")) else ""}
 <p><a class="btn-oro" href="https://t.me/BotinGamerBot?start=alertas">🔔 Avísame si baja de precio</a></p>
 <p class="nota">Los enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. Manda el precio de la tienda.</p>
-<h2>Otras consolas</h2><p>{enlaces}</p></div>"""
+<h2>Otras consolas</h2><nav class="subs">{enlaces}</nav></div>"""
     titulo = f"Precio de {m['nombre']} hoy: dónde comprarla más barata"
     desc = f"Precio de {m['nombre']} hoy en tiendas españolas, de más barata a más cara. Actualizado cada 15 minutos."
     if ofertas:
@@ -1085,15 +1097,38 @@ def pagina_precio(slug: str, m: dict, otros: dict) -> str:
     return pagina(titulo, cuerpo, desc, f"/precio/{slug}/")
 
 
+# fotos de partida (luego se quedan las de las ofertas que vamos viendo)
+FOTOS_CONSOLAS = {
+    "ps5": "https://m.media-amazon.com/images/I/41yRAPi7UOL._AC_SL1100_.jpg",
+    "ps5-pro": "https://m.media-amazon.com/images/I/51dfg52K-cL._AC_SL1500_.jpg",
+}
+
+
+def tarjeta_tienda(o: dict, mejor=False) -> str:
+    """Una tienda que vende la consola (páginas /precio/): imagen, tienda, precio y botón."""
+    img = (f'<img src="{E(o["imagen"])}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">'
+           if o.get("imagen") else "")
+    return (f'<article class="tarjeta{" t-mejor" if mejor else ""}"><a class="t-img" href="/ir/{o["clave"]}" rel="sponsored nofollow noopener" target="_blank">{img}'
+            f'{"<span class=t-dto>Más barata</span>" if mejor else ""}</a>'
+            f'<div class="t-cuerpo"><div class="t-meta"><span class="tienda">{E(o["tienda"])}</span></div>'
+            f'<h3><a href="/ir/{o["clave"]}" rel="sponsored nofollow noopener" target="_blank">{E(o["titulo"])}</a></h3>'
+            f'<div class="t-precio"><b>{euros(o["precio"])}</b></div>'
+            f'<div class="t-pie"><span></span><a class="t-ir" href="/ir/{o["clave"]}" rel="sponsored nofollow noopener" target="_blank">Ver oferta</a></div></div></article>')
+
+
 def pagina_precios(modelos: dict) -> str:
+    def foto(m):
+        img = m.get("foto") or next((o.get("imagen") for o in m["ofertas"] if o.get("imagen")), "")
+        return (f'<img src="{E(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' if img
+                else f'<span class="c-nombre">{E(m["nombre"])}</span>')
     filas = "".join(
-        f'<a class="acceso" href="/precio/{s}/"><b>{E(m["nombre"])}</b>'
-        f'<span>{"desde " + euros(m["ofertas"][0]["precio"]) if m["ofertas"] else "sin stock ahora"}</span></a>'
+        f'<a class="consola" href="/precio/{s}/"><span class="c-img">{foto(m)}</span><b>{E(m["nombre"])}</b>'
+        f'<span class="{"c-desde" if m["ofertas"] else "c-sin"}">{"desde " + euros(m["ofertas"][0]["precio"]) if m["ofertas"] else "Sin stock ahora"}</span></a>'
         for s, m in modelos.items())
     cuerpo = f"""<div class="ancho"><nav class="migas"><a href="/">Inicio</a> › Precios hoy</nav>
 <h1>Precio de las consolas hoy</h1>
 <p class="sub">El precio más bajo de cada consola en las tiendas españolas que seguimos, revisado cada 15 minutos.</p>
-<div class="accesos accesos-lista">{filas}</div></div>"""
+<div class="consolas">{filas}</div></div>"""
     return pagina("Precio de las consolas hoy: PS5, Switch 2, Xbox y Steam Deck", cuerpo,
                   "Precio de PS5, Nintendo Switch 2, Xbox Series y Steam Deck hoy en tiendas españolas.", "/precios/")
 
@@ -1115,7 +1150,7 @@ def pagina_juego(slug: str, nombre: str, ofertas: list, vigentes: set, historial
         resumen = (f'<p class="precio-hoy">Ahora mismo no hay ninguna oferta activa de <b>{E(nombre)}</b>. '
                    f'Crea una alerta y te avisamos en cuanto vuelva a bajar.</p>')
 
-    def fila(c, activa):
+    def _fila_vieja(c, activa):
         viva = c["clave"] in vivas  # la ficha existe todavía (si no, no se enlaza: redirigiría aquí mismo)
         enlace = (f'<a class="t-ir" href="/ir/{c["clave"]}" rel="sponsored nofollow noopener" target="_blank">Ver</a>' if activa
                   else f'<a href="/c/{c["slug"]}/">Ficha</a>' if viva else (fecha_corta(c["visto"]) if c.get("visto") else ""))
@@ -1124,11 +1159,14 @@ def pagina_juego(slug: str, nombre: str, ofertas: list, vigentes: set, historial
                 f'<td>{producto}</td><td class="num">{euros(c["precio"])}</td><td>{enlace}</td></tr>')
     tabla = ""
     if hoy:
-        tabla = ('<h2>Ofertas activas</h2><table class="comparador"><thead><tr><th>Tienda</th><th>Plataforma</th><th>Producto</th>'
-                 '<th>Precio</th><th></th></tr></thead><tbody>' + "".join(fila(c, True) for c in hoy) + "</tbody></table>")
+        tabla = f'<h2>Ofertas activas</h2>{rejilla(hoy)}'
     if pasadas:
-        tabla += ('<h2>Ofertas anteriores</h2><table class="comparador"><thead><tr><th>Tienda</th><th>Plataforma</th><th>Producto</th>'
-                  '<th>Precio visto</th><th></th></tr></thead><tbody>' + "".join(fila(c, False) for c in pasadas[:10]) + "</tbody></table>")
+        tabla += ('<h2>Ofertas anteriores</h2><div class="minis">'
+                  + "".join(mini(c, vivas) for c in pasadas[:12]) + "</div>")
+    portada_img = next((c.get("imagen") for c in hoy + pasadas if c.get("imagen")), "")
+    if portada_img:
+        resumen = (f'<div class="juego-cab"><span class="j-img"><img src="{E(portada_img)}" alt="{E(nombre)}" '
+                   f'referrerpolicy="no-referrer" onerror="this.remove()"></span>{resumen}</div>')
     preguntas = [
         (f"¿Cuál es el precio más bajo de {nombre}?",
          f"El precio más bajo que hemos visto de {nombre} es {euros(minimo)} en {de['tienda']}"
@@ -1141,7 +1179,7 @@ def pagina_juego(slug: str, nombre: str, ofertas: list, vigentes: set, historial
     if plats_txt:
         preguntas.append((f"¿Para qué plataformas hemos visto ofertas de {nombre}?", f"Hemos visto ofertas de {nombre} para {plats_txt}."))
     alerta = f"https://t.me/{BOT}?start=" + (f"a_{hoy[0]['clave']}" if hoy else "alertas")
-    cuerpo = f"""<div class="ancho estrecho"><nav class="migas"><a href="/">Inicio</a> › <a href="/categoria/juegos/">Juegos</a> › {E(nombre)}</nav>
+    cuerpo = f"""<div class="ancho"><nav class="migas"><a href="/">Inicio</a> › <a href="/categoria/juegos/">Juegos</a> › {E(nombre)}</nav>
 <h1>{E(nombre)}: precio más barato hoy</h1>
 <p class="sub">Todas las ofertas de {E(nombre)}{" para " + E(plats_txt) if plats_txt else ""} en las tiendas españolas que seguimos, revisadas cada 15 minutos. Mínimo visto: <b>{euros(minimo)}</b>.</p>
 {resumen}{tabla}
@@ -1198,8 +1236,8 @@ def pagina_semana(actuales: list[dict]) -> str:
     cuerpo = f"""<div class="ancho"><nav class="migas"><a href="/">Inicio</a> › Mejores chollos de la semana</nav>
 <section class="cabecera-lista"><h1>🏆 Los mejores chollos gaming de la semana</h1>
 <p>Los botines más gordos de los últimos 7 días que siguen activos: juegos, consolas y accesorios con rebaja de verdad en tiendas españolas. Actualizado el {hoy_largo()}.</p></section>
-<section class="texto"><h2>Top 10 de la semana</h2><ol class="top-semana">{filas}</ol></section>
-<div class="rejilla">{"".join(tarjeta(c) for c in top)}</div>
+<h2 class="titulo-sec">Top 10 de la semana</h2>
+<div class="rejilla top10">{"".join(tarjeta(c) for c in top)}</div>
 {bloques}
 {banda_alertas()}
 {faq_html(preguntas)}
@@ -1403,8 +1441,9 @@ def pagina_stock() -> str:
             mk = (f'<br><span class="sub">* Marketplace: {E(e["marketplace"])}</span>' if e.get("marketplace") else "")
             lineas.append(f'<tr{" class=mejor" if ok else ""}><td>{E(e["tienda"])}{"*" if mk else ""}{mk}</td><td>{estado}</td>'
                           f'<td class="num">{euros(e["precio"])}</td><td>{boton}</td></tr>')
-        tabla = (f'<table class="comparador"><thead><tr><th>Tienda</th><th>Stock</th><th>Precio</th><th></th></tr></thead>'
-                 f'<tbody>{"".join(lineas)}</tbody></table>' if lineas else
+        tabla = (f'<details class="plegable"{" open" if hay else ""}><summary>Ver las {len(lineas)} tiendas que vigilamos</summary>'
+                 f'<table class="comparador"><thead><tr><th>Tienda</th><th>Stock</th><th>Precio</th><th></th></tr></thead>'
+                 f'<tbody>{"".join(lineas)}</tbody></table></details>' if lineas else
                  '<p class="nota">Aún no tenemos datos de este modelo: los vamos recogiendo en cada pasada.</p>')
         tarjetas.append(f'<section class="st-modelo"><h2>{E(m)}</h2><p class="sub">{descr[m]} · precio oficial {euros(PVP[m])}</p>'
                         f'{cab}{tabla}<p><a class="btn-oro" href="https://t.me/BotinGamerBot?start=stock_web">🔔 Avísame cuando vuelva</a></p></section>')
@@ -1531,7 +1570,14 @@ def generar():
     urls = ["/", "/alertas/", "/juegos-gratis/", "/stock-ps5/", "/mejores-chollos-semana/", "/afiliacion/", "/aviso-legal/", "/privacidad/", "/terminos/", "/cookies/"] + rutas_blog
 
     modelos = cargar(CONSOLAS, {})
+    fotos = cargar(config.DATOS / "consolas_fotos.json", dict(FOTOS_CONSOLAS))
+    for slug, m in modelos.items():
+        img = next((o.get("imagen") for o in m.get("ofertas", []) if o.get("imagen")), "")
+        if img:
+            fotos[slug] = img
+        m["foto"] = fotos.get(slug, "")
     if modelos:
+        guardar(config.DATOS / "consolas_fotos.json", fotos)
         escribir("/precios/", pagina_precios(modelos))
         urls.append("/precios/")
         for slug, m in modelos.items():
@@ -1577,7 +1623,16 @@ def generar():
         return [o for o in recientes if o["clave"] not in vigentes][:15]
 
     def juegos_de(filtro):
-        return sorted({(j["nombre"], sj) for sj, j in archivo.items() if any(filtro(o) for o in j["ofertas"].values())})
+        """[(nombre, slug, imagen)]: primero los que tienen portada y oferta más reciente."""
+        sale = []
+        for sj, j in archivo.items():
+            os_ = [o for o in j["ofertas"].values() if filtro(o)]
+            if os_:
+                o = max(os_, key=lambda o: (bool(o.get("imagen")), o.get("visto") or ""))
+                sale.append((j["nombre"], sj, o.get("imagen") or "", o.get("visto") or ""))
+        sale.sort(key=lambda x: (not x[2], x[3]), reverse=False)
+        sale.sort(key=lambda x: (bool(x[2]), x[3]), reverse=True)
+        return [x[:3] for x in sale]
 
     por_tipo = {}  # juegos/accesorios/consolas -> subpáginas creadas, para enlazarlas desde las categorías
     for s, n, largo in PLATAFORMAS:
