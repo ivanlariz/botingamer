@@ -143,10 +143,35 @@ async function consultarPrecio(env, chat, arg) {
   return responder(env, chat, msg);
 }
 
+// ---------- sorteo ----------
+// El ganador (o un suplente) manda «/sorteo su_usuario_de_instagram»: el bot mira si está en el canal
+// y avisa al admin con el resultado. No se guarda nada en KV.
+async function comprobarSorteo(env, chat, arg) {
+  const ig = (arg || "").replace(/^@/, "").replace(/[^A-Za-z0-9._]/g, "").slice(0, 30);
+  const canal = env.CANAL || "@BotinGamer";
+  const r = await tg(env, "getChatMember", { chat_id: canal, user_id: chat });
+  const estado = r.ok ? r.result.status : "error";
+  const dentro = ["creator", "administrator", "member"].includes(estado) || (estado === "restricted" && r.result.is_member);
+  if (env.ADMIN_ID) {
+    const quien = r.ok && r.result.user ? (r.result.user.username ? "@" + r.result.user.username : r.result.user.first_name || "") : "";
+    await tg(env, "sendMessage", {
+      chat_id: env.ADMIN_ID,
+      text: `🎁 Comprobación del sorteo\nInstagram: ${ig ? "@" + ig : "(no lo ha dicho)"}\nTelegram: ${quien} (id ${chat})\nCanal: ${dentro ? "✅ está dentro" : "❌ no está (" + estado + ")"}\n\nFalta mirar a mano que sigue a @botingamer en Instagram.`,
+    });
+  }
+  if (!r.ok) return responder(env, chat, "Ahora mismo no puedo comprobarlo. Prueba otra vez en un rato, por favor.");
+  if (!dentro)
+    return responder(env, chat, "❌ No te veo en el canal @BotinGamer. Únete aquí y vuelve a mandar /sorteo: https://t.me/BotinGamer");
+  return responder(env, chat, `✅ ¡Cumples! Estás en el canal @BotinGamer${ig ? " y nos has dicho que tu Instagram es @" + ig : ""}.\n\nEn breve te escribimos para darte el premio.` +
+    (ig ? "" : "\n\nSi aún no nos lo has dicho, manda `/sorteo tu_usuario_de_instagram` para que te encontremos."));
+}
+
 async function comando(env, chat, texto) {
   const [cmd, ...resto] = texto.trim().split("\n")[0].trim().split(/\s+/);
   const arg = resto.join(" ");
   const orden = cmd.toLowerCase().replace(/@\w+$/, "");
+
+  if (orden === "/sorteo" || (orden === "/start" && arg === "sorteo")) return comprobarSorteo(env, chat, orden === "/sorteo" ? arg : "");
 
   if (orden === "/start") {
     if (arg.startsWith("a_")) return alertaProducto(env, chat, arg.slice(2));
