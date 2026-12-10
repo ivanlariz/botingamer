@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-10T00:18:14.980420+00:00",
+ "cuando": "2026-12-10T00:33:16.471926+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 86
+   "anuncios": 84
   },
   "PS5 Digital": {
-   "mediana": 720,
+   "mediana": 700,
    "anuncios": 21
   },
   "PS5 Pro": {
-   "mediana": 1138,
-   "anuncios": 4
+   "mediana": 1150,
+   "anuncios": 5
   }
  },
  "anuncios": {
@@ -5388,6 +5388,21 @@
    "subido": 1796860477733,
    "segunda_mano": true,
    "detectado": "2026-12-10T00:03:00.815455+00:00"
+  },
+  "vjrelpdv0xzk": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "vjrelpdv0xzk",
+   "titulo": "PlayStation 5 (PS5) con GTA V y GTA VI",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-con-gta-v-y-gta-vi-1333111043",
+   "ciudad": "Pozuelo de Alarcón",
+   "valoraciones": 7,
+   "ventas": 6,
+   "nota": null,
+   "subido": 1796862108947,
+   "segunda_mano": true,
+   "detectado": "2026-12-10T00:33:16.471926+00:00"
   }
  }
 }
