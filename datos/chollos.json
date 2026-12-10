@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1542509",
+  "titulo": "PS5 Need For Speed: Unbound",
+  "precio": 17.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1542509)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-need-for-speed-unbound-1542509.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_98404661/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5030940124936",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "de14d5e8",
+  "slug": "ps5-need-for-speed-unbound-de14d5e8",
+  "precio_ref": 39.9,
+  "ref": "tienda",
+  "descuento": 55,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-10T21:48:38.578925+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 22.0,
+  "puntos": 172.5,
+  "publicado": "2026-12-10T22:48:40.587395+01:00"
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_5f648514a1016700186d65e4",
   "titulo": "Sackboy Una Aventura a lo Grande - PS5 - Standard",
