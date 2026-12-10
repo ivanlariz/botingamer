@@ -238,8 +238,9 @@ PRONUNCIA = [("Xtralife", "Extraláif"), ("Instant Gaming", "Instant Guéiming")
 
 
 # ElevenLabs (más natural): la cuenta de Dosmedia, plan Starter, 40.000 caracteres al mes compartidos
-# con otros proyectos. Voz «Dani», chico joven de España. Sin clave se usa la de Edge.
-ELEVEN_VOZ = os.environ.get("ELEVENLABS_VOZ", "7QQzpAyzlKTVrRzQJmTE")
+# con otros proyectos. Voz: el clon de la chica de Omni («Chica Botín Gamer (Omni)», ajustes «versión A»).
+# Petición 10-dic-2026: nunca más la voz de Daniel (7QQzpAyzlKTVrRzQJmTE), siempre la de la chica.
+ELEVEN_VOZ = os.environ.get("ELEVENLABS_VOZ", "k3IdadIRD32ExQ96WTfQ")
 
 
 def _voz_eleven(texto: str, destino: Path) -> bool:
@@ -251,7 +252,8 @@ def _voz_eleven(texto: str, destino: Path) -> bool:
         r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{ELEVEN_VOZ}?output_format=mp3_44100_128",
                           headers={"xi-api-key": clave},
                           json={"text": texto, "model_id": "eleven_multilingual_v2", "language_code": "es",
-                                "voice_settings": {"stability": 0.45, "similarity_boost": 0.8, "speed": 1.1}},
+                                "voice_settings": {"stability": 0.30, "similarity_boost": 1.0, "style": 0,
+                                                     "use_speaker_boost": True, "speed": 1.05}},
                           timeout=120)
     except requests.RequestException as e:
         print(f"[video] ElevenLabs no responde ({type(e).__name__}): voz de Edge")
