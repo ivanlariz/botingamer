@@ -992,8 +992,8 @@ def guion_sorteo() -> tuple[list, str]:
     # 1) gancho
     im, d = _base()
     y = _titulo(d, "SORTEO", 420, 230, ORO)
-    _parrafo(d, so["premio_corto"].upper(), y + 40, "Anton-Regular.ttf", 110, BLANCO, max_lineas=2)
-    _pastilla(d, "GRATIS · SIN COMPRAR NADA", y + 330, ROJO, BLANCO, 56)
+    y2 = _titulo(d, so["premio_corto"].upper().replace(" DE ", "\nDE ", 1), y + 40, 120, BLANCO)
+    _pastilla(d, "GRATIS · SIN COMPRAR NADA", y2 + 50, ROJO, BLANCO, 56)
     escenas.append((im, f"Sorteamos una {so['premio_corto']}."))
     # 2) el premio: una tarjeta dibujada (sin logos de marca)
     im, d = _base()
