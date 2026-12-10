@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_5f648514a1016700186d65e4",
+  "titulo": "Sackboy Una Aventura a lo Grande - PS5 - Standard",
+  "precio": 29.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998479547&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/606139c9a19e3719726bea99/sackboy-ps5.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "0711719826927",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6f8c9e5f",
+  "slug": "sackboy-una-aventura-a-lo-grande-ps5-standard-6f8c9e5f",
+  "precio_ref": 64.99,
+  "ref": "tienda",
+  "descuento": 54,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    64.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-10T09:34:54.747396+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 35.09,
+  "puntos": 193.6,
+  "publicado": "2026-12-10T22:18:25.752893+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "4020628538187",
   "titulo": "Hot Wheels Infinite Rush PS5 (SP)",

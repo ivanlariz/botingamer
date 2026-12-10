@@ -741,45 +741,6 @@
   "puntos": 197.3
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_5f648514a1016700186d65e4",
-  "titulo": "Sackboy Una Aventura a lo Grande - PS5 - Standard",
-  "precio": 29.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998479547&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/606139c9a19e3719726bea99/sackboy-ps5.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "0711719826927",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6f8c9e5f",
-  "slug": "sackboy-una-aventura-a-lo-grande-ps5-standard-6f8c9e5f",
-  "precio_ref": 64.99,
-  "ref": "tienda",
-  "descuento": 54,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    64.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-10T09:34:54.747396+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    29.9
-   ]
-  ],
-  "ahorro": 35.09,
-  "puntos": 193.6
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "70182",
   "titulo": "DC Liga de Supermascotas: Aventuras de Krypto & Ace",
@@ -16228,6 +16189,46 @@
   ],
   "ahorro": 14.0,
   "puntos": 94.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1581354",
+  "titulo": "Auriculares gaming - Logitech G ASTRO A50 Gen 5 + Estación base PlaySync Audio, Inalámbrico, Micrófono 48kHz, PC-PS-Nintendo-Xbox, Lightspeed, Blanco",
+  "precio": 199.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1581354)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-logitech-g-astro-a50-gen-5-estacion-base-playsync-audio-inalambrico-microfono-48khz-pc-ps-nintendo-xbox-lightspeed-blanco-1581354.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_145138692/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Xbox One",
+  "ean": "5099206127333",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "09fdaf8c",
+  "slug": "auriculares-gaming-logitech-g-astro-a50-gen-5-estacion-base-09fdaf8c",
+  "precio_ref": 259.0,
+  "ref": "historial",
+  "descuento": 23,
+  "minimo_historico": true,
+  "visto": "2026-12-10T21:18:24.230559+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    259.0
+   ],
+   [
+    "2026-12-07",
+    259.99
+   ],
+   [
+    "2026-12-07",
+    199.0
+   ]
+  ],
+  "ahorro": 60.0,
+  "puntos": 94.6
  },
  {
   "tienda": "Xtralife",
@@ -32432,6 +32433,56 @@
   "puntos": 67.0
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1619360",
+  "titulo": "PS5 Long Gone Days Ed. Coleccionista",
+  "precio": 39.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1619360)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-long-gone-days-ed-coleccionista-1619360.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_169841735/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "8436016712835",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "54a1c2e1",
+  "slug": "ps5-long-gone-days-ed-coleccionista-54a1c2e1",
+  "precio_ref": 53.59,
+  "ref": "historial",
+  "descuento": 25,
+  "otras": [
+   [
+    "Wakkap",
+    69.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-10T21:18:24.246785+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-04",
+    63.99
+   ],
+   [
+    "2026-12-07",
+    79.99
+   ],
+   [
+    "2026-12-07",
+    43.2
+   ],
+   [
+    "2026-12-09",
+    39.99
+   ]
+  ],
+  "ahorro": 13.6,
+  "puntos": 67.0
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "106541",
   "titulo": "Thrustmaster T248R",
@@ -37699,6 +37750,49 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-10T17:20:55.650903+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    9.99
+   ]
+  ],
+  "ahorro": 4.91,
+  "puntos": 58.6
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1536730",
+  "titulo": "PS5 Skull and Bones",
+  "precio": 9.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1536730)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-skull-and-bones-1536730.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_100938054/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "3307216250128",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "96a02f11",
+  "slug": "ps5-skull-and-bones-96a02f11",
+  "precio_ref": 14.9,
+  "ref": "tienda",
+  "descuento": 33,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    14.9
+   ],
+   [
+    "TodoConsolas",
+    14.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-10T21:18:24.256708+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -55460,42 +55554,6 @@
   "puntos": 40.8
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0D669NGW7",
-  "titulo": "Alan Wake 2 Deluxe Edition - PS5",
-  "precio": 22.95,
-  "url_afiliado": "https://www.amazon.es/dp/B0D669NGW7?tag=botingamer-21",
-  "precio_antes": 28.9,
-  "imagen": "https://m.media-amazon.com/images/I/81g+jALGr-L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "aedbcfa8",
-  "slug": "alan-wake-2-deluxe-edition-ps5-aedbcfa8",
-  "precio_ref": 28.9,
-  "ref": "pvp",
-  "descuento": 21,
-  "minimo_historico": true,
-  "visto": "2026-12-10T09:18:16.733371+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.99
-   ],
-   [
-    "2026-12-08",
-    22.95
-   ]
-  ],
-  "ahorro": 5.95,
-  "puntos": 40.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "66368",
   "titulo": "Pokémon Diamante Brillante",
@@ -55848,6 +55906,42 @@
    ]
   ],
   "ahorro": 9.96,
+  "puntos": 40.7
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0D669NGW7",
+  "titulo": "Alan Wake 2 Deluxe Edition - PS5",
+  "precio": 22.95,
+  "url_afiliado": "https://www.amazon.es/dp/B0D669NGW7?tag=botingamer-21",
+  "precio_antes": 28.9,
+  "imagen": "https://m.media-amazon.com/images/I/81g+jALGr-L._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "aedbcfa8",
+  "slug": "alan-wake-2-deluxe-edition-ps5-aedbcfa8",
+  "precio_ref": 28.9,
+  "ref": "pvp",
+  "descuento": 21,
+  "minimo_historico": true,
+  "visto": "2026-12-10T21:18:24.311465+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.99
+   ],
+   [
+    "2026-12-08",
+    22.95
+   ]
+  ],
+  "ahorro": 5.95,
   "puntos": 40.7
  },
  {
@@ -59157,6 +59251,49 @@
    ]
   ],
   "ahorro": 9.0,
+  "puntos": 36.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1604488",
+  "titulo": "Consola retro portátil - Evercade EXP-R Solo, 4.3\" IPS, WiFi, Autonomía 5 horas, Gris",
+  "precio": 104.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1604488)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_consola-retro-portatil-evercade-exp-r-solo-43-ips-wifi-autonomia-5-horas-gris-1604488.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_160227101/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "5060990241819",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "74699e60",
+  "slug": "consola-retro-portatil-evercade-exp-r-solo-4-3-ips-wifi-auto-74699e60",
+  "precio_ref": 119.9,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    119.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-10T21:18:24.245872+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    119.0
+   ],
+   [
+    "2026-12-07",
+    104.0
+   ]
+  ],
+  "ahorro": 15.9,
   "puntos": 36.8
  },
  {
@@ -62584,6 +62721,50 @@
    ]
   ],
   "ahorro": 5.05,
+  "puntos": 34.2
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1668359",
+  "titulo": "Nintendo Switch 2 Minecraft Dungeons II Deluxe Edition (Game Key Card)",
+  "precio": 38.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668359)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-minecraft-dungeons-ii-deluxe-edition-game-key-card-1668359.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178979697/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "0045496314781",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e4ec1600",
+  "slug": "nintendo-switch-2-minecraft-dungeons-ii-deluxe-edition-game-e4ec1600",
+  "precio_ref": 46.49,
+  "ref": "historial",
+  "descuento": 16,
+  "minimo_historico": true,
+  "visto": "2026-12-10T21:18:24.233996+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    49.99
+   ],
+   [
+    "2026-12-05",
+    44.99
+   ],
+   [
+    "2026-12-05",
+    47.99
+   ],
+   [
+    "2026-12-07",
+    38.99
+   ]
+  ],
+  "ahorro": 7.5,
   "puntos": 34.2
  },
  {
@@ -76527,6 +76708,96 @@
  },
  {
   "tienda": "MediaMarkt",
+  "id_tienda": "1671201",
+  "titulo": "Nintendo Switch 2 NBA 2K27 (Código de descarga)",
+  "precio": 34.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1671201)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-nba-2k27-1671201.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180986351/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "5026555073479",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "59a9d399",
+  "slug": "nintendo-switch-2-nba-2k27-codigo-de-descarga-59a9d399",
+  "precio_ref": 39.95,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    39.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-10T21:18:24.234356+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    37.99
+   ],
+   [
+    "2026-12-07",
+    34.9
+   ]
+  ],
+  "ahorro": 5.05,
+  "puntos": 23.4
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1671199",
+  "titulo": "PS5 NBA 2K27",
+  "precio": 34.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1671199)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-nba-2k27-1671199.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180751316/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5026555439732",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e4ea1c73",
+  "slug": "ps5-nba-2k27-e4ea1c73",
+  "precio_ref": 39.95,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    39.95
+   ],
+   [
+    "Wakkap",
+    49.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-10T21:18:24.255305+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    37.99
+   ],
+   [
+    "2026-12-07",
+    34.9
+   ]
+  ],
+  "ahorro": 5.05,
+  "puntos": 23.4
+ },
+ {
+  "tienda": "MediaMarkt",
   "id_tienda": "1617037",
   "titulo": "Nintendo Switch Outbound",
   "precio": 34.99,
@@ -76891,6 +77162,49 @@
    [
     "2026-12-09",
     24.9
+   ]
+  ],
+  "ahorro": 4.05,
+  "puntos": 22.7
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1670202",
+  "titulo": "Nintendo Switch Just Dance Decades of Hits (Código de descarga)",
+  "precio": 25.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1670202)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-just-dance-decades-of-hits-codigo-de-descarga-1670202.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185064552/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "3307216314370",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6f1c9447",
+  "slug": "nintendo-switch-just-dance-decades-of-hits-codigo-de-descarg-6f1c9447",
+  "precio_ref": 29.95,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    29.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-10T21:18:24.241234+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    26.99
+   ],
+   [
+    "2026-12-07",
+    25.9
    ]
   ],
   "ahorro": 4.05,
@@ -86659,6 +86973,84 @@
   "puntos": 13.8
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1599915",
+  "titulo": "Nintendo Switch 2 Star Wars Outlaws (Ed. Gold) (Game Key Card)",
+  "precio": 26.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1599915)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-star-wars-outlaws-ed-gold-1599915.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_154114362/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "3307216304845",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7aa13c03",
+  "slug": "nintendo-switch-2-star-wars-outlaws-ed-gold-game-key-card-7aa13c03",
+  "precio_ref": 29.95,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    29.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-10T21:18:24.243080+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-07",
+    26.99
+   ]
+  ],
+  "ahorro": 2.96,
+  "puntos": 13.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1609709",
+  "titulo": "Nintendo Switch 2 Assassin’s Creed Shadows (Game Key Card)",
+  "precio": 26.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1609709)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-assassins-creed-shadows-game-key-card-1609709.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_164418311/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "3307216307501",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a15a310a",
+  "slug": "nintendo-switch-2-assassins-creed-shadows-game-key-card-a15a310a",
+  "precio_ref": 29.95,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    29.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-10T21:18:24.256220+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    26.99
+   ]
+  ],
+  "ahorro": 2.96,
+  "puntos": 13.8
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "21470",
   "titulo": "Pack 2 Figuras Amiibo Mar y Tina (Serie Splatoon)",
@@ -89180,45 +89572,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1470700",
-  "titulo": "PS4 Resident Evil 3 (Remake)",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1470700)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-resident-evil-3-remake-1470700.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_73317053/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS4",
-  "ean": "5055060949658",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fe9f1c4b",
-  "slug": "ps4-resident-evil-3-remake-fe9f1c4b",
-  "precio_ref": 16.9,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    16.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-10T09:18:16.691251+00:00",
-  "desde": "2026-12-10",
-  "historial": [
-   [
-    "2026-12-10",
-    14.99
-   ]
-  ],
-  "ahorro": 1.91,
-  "puntos": 11.7
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1220586",
   "titulo": "PS4 The LEGO: Movie Videogame",
   "precio": 14.99,
@@ -89679,6 +90032,45 @@
   "historial": [
    [
     "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 1.91,
+  "puntos": 11.7
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1470700",
+  "titulo": "PS4 Resident Evil 3 (Remake)",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1470700)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-resident-evil-3-remake-1470700.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_73317053/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS4",
+  "ean": "5055060949658",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fe9f1c4b",
+  "slug": "ps4-resident-evil-3-remake-fe9f1c4b",
+  "precio_ref": 16.9,
+  "ref": "tienda",
+  "descuento": 11,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    16.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-10T21:18:24.257466+00:00",
+  "desde": "2026-12-10",
+  "historial": [
+   [
+    "2026-12-10",
     14.99
    ]
   ],
