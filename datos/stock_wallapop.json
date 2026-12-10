@@ -1,13 +1,17 @@
 {
- "cuando": "2026-12-10T19:17:54.220363+00:00",
+ "cuando": "2026-12-10T19:33:02.968772+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 84
+   "mediana": 735,
+   "anuncios": 85
   },
   "PS5 Digital": {
    "mediana": 725,
-   "anuncios": 23
+   "anuncios": 19
+  },
+  "PS5 Pro": {
+   "mediana": 1100,
+   "anuncios": 4
   }
  },
  "anuncios": {
@@ -6143,6 +6147,36 @@
    "subido": 1796923357659,
    "segunda_mano": true,
    "detectado": "2026-12-10T18:48:17.652470+00:00"
+  },
+  "ejkm1dgpm1zx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "ejkm1dgpm1zx",
+   "titulo": "Ps5 play station 5 digital caja y garantía",
+   "precio": 590.0,
+   "url": "https://es.wallapop.com/item/ps5-play-station-5-digital-caja-y-garantia-1333384295",
+   "ciudad": "Carral",
+   "valoraciones": 152,
+   "ventas": 147,
+   "nota": null,
+   "subido": 1796929327537,
+   "segunda_mano": true,
+   "detectado": "2026-12-10T19:33:02.968772+00:00"
+  },
+  "xzoged55dlj9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "xzoged55dlj9",
+   "titulo": "Play station 5",
+   "precio": 500.0,
+   "url": "https://es.wallapop.com/item/play-station-5-1333378609",
+   "ciudad": "Jerez de la Frontera",
+   "valoraciones": 451,
+   "ventas": 473,
+   "nota": null,
+   "subido": 1796928232361,
+   "segunda_mano": true,
+   "detectado": "2026-12-10T19:33:02.968772+00:00"
   }
  }
 }
