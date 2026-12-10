@@ -22414,44 +22414,6 @@
   "puntos": 79.1
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3307216311669",
-  "titulo": "Monopoly Star Wars Heroes Vs Villains PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/197522-monopoly_star_wars_heroes_vs_villains_ps5_sp_262757-3307216311669.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/406540-large_default/monopoly_star_wars_heroes_vs_villains_ps5_sp_262757.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3307216311669",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fabeb4e4",
-  "slug": "monopoly-star-wars-heroes-vs-villains-ps5-sp-fabeb4e4",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-10T07:03:38.282008+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    19.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 79.1
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "19974",
   "titulo": "GameBand Minecraft (Talla L)",
@@ -39123,6 +39085,38 @@
    ]
   ],
   "ahorro": 14.95,
+  "puntos": 58.2
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0FNN72KLL",
+  "titulo": "Hell is us (Standard, Playstation 5)",
+  "precio": 17.9,
+  "url_afiliado": "https://www.amazon.es/dp/B0FNN72KLL?tag=botingamer-21",
+  "precio_antes": 24.9,
+  "imagen": "https://m.media-amazon.com/images/I/61ua8Z3mSBL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "bfdec961",
+  "slug": "hell-is-us-standard-playstation-5-bfdec961",
+  "precio_ref": 24.9,
+  "ref": "pvp",
+  "descuento": 28,
+  "minimo_historico": false,
+  "visto": "2026-12-10T08:32:54.414014+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    17.9
+   ]
+  ],
+  "ahorro": 7.0,
   "puntos": 58.2
  },
  {
