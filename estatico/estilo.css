@@ -84,8 +84,9 @@ code{background:var(--azul-claro);padding:1px 6px;border-radius:4px;font-size:.9
 .tarjeta{background:var(--blanco);border:1px solid var(--borde);border-radius:var(--radio);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--sombra);transition:transform .12s,box-shadow .12s}
 .tarjeta:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(15,31,54,.12)}
 .tarjeta[hidden]{display:none}
-.t-img{position:relative;display:block;aspect-ratio:1;background:#fff;padding:14px}
-.t-img img{width:100%;height:100%;object-fit:contain}
+.t-img{position:relative;display:block;aspect-ratio:1;min-height:0;overflow:hidden;background:#fff}
+.t-img img{position:absolute;inset:14px;width:calc(100% - 28px);height:calc(100% - 28px);object-fit:contain}
+.t-img .sinimg{position:absolute;inset:14px;width:auto;height:auto}
 .sinimg{display:flex;align-items:center;justify-content:center;width:100%;height:100%;font-size:3rem;background:var(--azul-claro);border-radius:8px}
 .t-dto{position:absolute;top:10px;left:10px;background:var(--oro);color:var(--azul-osc);font-weight:800;font-size:.85rem;padding:3px 8px;border-radius:6px}
 .t-dto.en-linea{position:static;margin-left:8px}
@@ -95,7 +96,7 @@ code{background:var(--azul-claro);padding:1px 6px;border-radius:4px;font-size:.9
 .chapa{font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--azul-claro);color:var(--azul);text-decoration:none}
 .chapa-min{background:#e3f3ea;color:var(--verde)}
 .tarjeta h3{font-size:.95rem;font-weight:600;margin:0 0 10px;flex:1}
-.tarjeta h3 a{color:var(--texto);text-decoration:none}
+.tarjeta h3 a{color:var(--texto);text-decoration:none;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .tarjeta h3 a:hover{color:var(--azul)}
 .t-precio b{font-size:1.35rem;color:var(--azul-osc)}
 .t-precio s{color:var(--gris);margin-left:8px;font-size:.9rem}
@@ -226,7 +227,7 @@ code{background:var(--azul-claro);padding:1px 6px;border-radius:4px;font-size:.9
 .guia{max-width:780px;line-height:1.65}.guia h2{margin-top:28px}.guia li{margin:6px 0}
 /* juegos gratis */
 .tarjeta.gratis .t-img{aspect-ratio:16/9;padding:0;background:var(--azul-osc)}
-.tarjeta.gratis .t-img img{object-fit:cover}
+.tarjeta.gratis .t-img img{object-fit:cover;inset:0;width:100%;height:100%}
 .tarjeta.gratis .t-pie{flex-wrap:wrap}
 .tarjeta.gratis .ahorro{color:var(--azul);flex:1 1 100%}
 .t-desc{font-size:.85rem;color:var(--gris);margin:-4px 0 10px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
