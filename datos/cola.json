@@ -1638,6 +1638,44 @@
   "puntos": 179.0
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4020628559113",
+  "titulo": "Killing Floor 3 Day One Edition PS5 (SP)",
+  "precio": 11.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/159203-killing_floor_3_day_one_edition_ps5_sp_223008-4020628559113.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/367994-large_default/killing_floor_3_day_one_edition_ps5_sp_223008.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "4020628559113",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "591d2741",
+  "slug": "killing-floor-3-day-one-edition-ps5-sp-591d2741",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 60,
+  "otras": [
+   [
+    "Wakkap",
+    42.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-10T12:33:27.287714+00:00",
+  "desde": "2026-12-10",
+  "historial": [
+   [
+    "2026-12-10",
+    11.95
+   ]
+  ],
+  "ahorro": 18.0,
+  "puntos": 176.7
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_64edf4c0ed65fc0016f9ca5e",
   "titulo": "Assassins Creed Mirage - PS5 - Standard - UK",
@@ -4031,6 +4069,38 @@
   ],
   "ahorro": 34.95,
   "puntos": 139.7
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0H4GPPKLD",
+  "titulo": "Gears of War: E-Day – XBOX Series X | Disco físico + descarga de contenido requerida",
+  "precio": 40.99,
+  "url_afiliado": "https://www.amazon.es/dp/B0H4GPPKLD?tag=botingamer-21",
+  "precio_antes": 69.99,
+  "imagen": "https://m.media-amazon.com/images/I/81dIUCsGh7L._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ee6f063b",
+  "slug": "gears-of-war-e-day-xbox-series-x-disco-fisico-descarga-de-co-ee6f063b",
+  "precio_ref": 69.99,
+  "ref": "pvp",
+  "descuento": 41,
+  "minimo_historico": false,
+  "visto": "2026-12-10T12:33:27.287204+00:00",
+  "desde": "2026-12-10",
+  "historial": [
+   [
+    "2026-12-10",
+    40.99
+   ]
+  ],
+  "ahorro": 29.0,
+  "puntos": 139.4
  },
  {
   "tienda": "Wakkap",
@@ -35421,6 +35491,38 @@
    ]
   ],
   "ahorro": 5.0,
+  "puntos": 60.9
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0GD7CFFVT",
+  "titulo": "GameSir G7 Pro Mando 1000Hz con Estación de Carga para Xbox Series X|S, Xbox One, Windows 10/11 & Android – Joysticks TMR, Gatillos Ajustables & 4 Botones Programables – Oro",
+  "precio": 79.99,
+  "url_afiliado": "https://www.amazon.es/dp/B0GD7CFFVT?tag=botingamer-21",
+  "precio_antes": 99.99,
+  "imagen": "https://m.media-amazon.com/images/I/71svKYpuyeL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6653c781",
+  "slug": "gamesir-g7-pro-mando-1000hz-con-estacion-de-carga-para-xbox-6653c781",
+  "precio_ref": 99.99,
+  "ref": "pvp",
+  "descuento": 20,
+  "minimo_historico": false,
+  "visto": "2026-12-10T12:33:27.287540+00:00",
+  "desde": "2026-12-10",
+  "historial": [
+   [
+    "2026-12-10",
+    79.99
+   ]
+  ],
+  "ahorro": 20.0,
   "puntos": 60.9
  },
  {
