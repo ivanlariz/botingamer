@@ -113,6 +113,7 @@ def amazon(s) -> list[Producto]:
 
 
 def carrefour(s) -> list[Producto]:
+    from motor.blog import enlace_afiliado
     productos, vistos = [], set()
     for url in CARREFOUR:
         t = _get(s, "Carrefour", url)
@@ -136,7 +137,7 @@ def carrefour(s) -> list[Producto]:
             productos.append(Producto(
                 tienda="Carrefour", id_tienda=u.group(2), titulo=titulo,
                 precio=_num(ahora.group(1)), precio_antes=_num(antes.group(1)),
-                url_afiliado="https://www.carrefour.es" + u.group(1),
+                url_afiliado=enlace_afiliado("https://www.carrefour.es" + u.group(1))[0],   # Awin (aprobado 10-dic)
                 imagen=img.group(1) if img else "", categoria=_categoria(titulo), plataforma=_plataforma(titulo),
             ))
     return productos

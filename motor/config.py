@@ -99,7 +99,7 @@ TD_SITIO = 3510234
 # enlaces del blog a esa tienda se convierten solos en enlaces de afiliado.
 AWIN_ID = 1306523
 AFILIADOS_AWIN = {
-    "game.es": (131155, False), "carrefour.es": (25399, False), "todoconsolas.com": (106903, False),
+    "game.es": (131155, False), "carrefour.es": (25399, True), "todoconsolas.com": (106903, False),
     "pccomponentes.com": (20982, False), "fnac.es": (77630, False), "wakkap.com": (17091, True),
 }
 AMAZON_TAG = "botingamer-21"
@@ -116,7 +116,7 @@ DESCUENTO_MAXIMO = 90        # por encima, casi siempre es un error del feed
 PRECIO_MINIMO = 5.0          # descarta baratijas
 # productos que no se publican (ni canal ni web): tienda -> regex del título («*» = todas las tiendas)
 # tiendas que salen sin enlace de afiliado (aún no aprobadas): su post no lleva #publi
-SIN_AFILIACION = {"Carrefour", "TodoConsolas"}
+SIN_AFILIACION = {"TodoConsolas"}   # Carrefour aprobado en Awin el 10-dic-2026
 # las que más chollos dan: en el canal, como mucho 2 seguidos entre las dos si hay de otras tiendas
 TIENDAS_GRANDES = {"Xtralife", "MediaMarkt"}
 EXCLUIR = {"*": r"funko"}   # el usuario no quiere Funko de ninguna tienda (6-dic-2026)
