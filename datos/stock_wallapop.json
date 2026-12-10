@@ -1,16 +1,16 @@
 {
- "cuando": "2026-12-10T00:48:01.913375+00:00",
+ "cuando": "2026-12-10T01:02:56.764768+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 84
+   "anuncios": 83
   },
   "PS5 Digital": {
-   "mediana": 700,
-   "anuncios": 21
+   "mediana": 710,
+   "anuncios": 22
   },
   "PS5 Pro": {
-   "mediana": 1138,
+   "mediana": 1062,
    "anuncios": 6
   }
  },
@@ -5403,6 +5403,51 @@
    "subido": 1796862108947,
    "segunda_mano": true,
    "detectado": "2026-12-10T00:33:16.471926+00:00"
+  },
+  "pj948ry77o6e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pj948ry77o6e",
+   "titulo": "Consola PlayStation 5 1tby Juego UFC 6 con caja",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-1tby-juego-ufc-6-con-caja-1333112637",
+   "ciudad": "Cambrils",
+   "valoraciones": 6,
+   "ventas": 31,
+   "nota": null,
+   "subido": 1796863819165,
+   "segunda_mano": true,
+   "detectado": "2026-12-10T01:02:56.764768+00:00"
+  },
+  "qzmm2v488xzv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qzmm2v488xzv",
+   "titulo": "PS5 Slim (PlayStation 5) con lector de disco",
+   "precio": 690.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-playstation-5-con-lector-de-disco-1333112632",
+   "ciudad": "Torre del Mar",
+   "valoraciones": 6,
+   "ventas": 3,
+   "nota": null,
+   "subido": 1796863807558,
+   "segunda_mano": true,
+   "detectado": "2026-12-10T01:02:56.764768+00:00"
+  },
+  "nzxe3m5p3162": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nzxe3m5p3162",
+   "titulo": "Consola Sony PlayStation 5 (PS5) 1TB",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1tb-1333112254",
+   "ciudad": "Granada",
+   "valoraciones": 10,
+   "ventas": 23,
+   "nota": null,
+   "subido": 1796863418806,
+   "segunda_mano": true,
+   "detectado": "2026-12-10T01:02:56.764768+00:00"
   }
  }
 }
