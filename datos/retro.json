@@ -425,7 +425,7 @@
   "imagen": "https://www.todoconsolas.com/430550-large_default/starter_bundle_super_pocket_neogeo_edition_evercade_275571.jpg",
   "estado": "agotado",
   "salida": "",
-  "revisado": "2026-12-10T11:49:07.886436+00:00",
+  "revisado": "2026-12-10T16:47:18.455959+00:00",
   "avisado": {}
  },
  "5060690792383": {
@@ -469,7 +469,7 @@
   "imagen": "https://www.todoconsolas.com/371532-large_default/toaplan_arcade_2_a09_evercade_sp_173166.jpg",
   "estado": "agotado",
   "salida": "",
-  "revisado": "2026-12-10T11:49:13.420762+00:00",
+  "revisado": "2026-12-10T16:47:24.176304+00:00",
   "avisado": {}
  },
  "5060990240799": {
@@ -491,7 +491,7 @@
   "imagen": "https://www.todoconsolas.com/264028-large_default/evercade_alpha_mega_man_bartop_arcade_207362.jpg",
   "estado": "agotado",
   "salida": "",
-  "revisado": "2026-12-10T12:48:51.233409+00:00",
+  "revisado": "2026-12-10T16:47:28.507149+00:00",
   "avisado": {}
  },
  "5060990242045": {
@@ -557,7 +557,7 @@
   "imagen": "https://www.todoconsolas.com/466083-large_default/neogeo_arcade_5_a25_evercade_sp_285296.jpg",
   "estado": "reserva",
   "salida": "25/02/27",
-  "revisado": "2026-12-10T12:48:55.736715+00:00",
+  "revisado": "2026-12-10T16:47:33.101712+00:00",
   "avisado": {
    "reserva": "2026-12-06T20:03:14.540008+00:00"
   }
@@ -828,6 +828,28 @@
   "revisado": "2026-12-10T10:49:02.138799+00:00",
   "avisado": {}
  },
- "_ultima": "2026-12-10T15:48:25.758298+00:00",
- "_base": "2026-12-06T20:12:17.151214+00:00"
+ "_ultima": "2026-12-10T16:47:37.512791+00:00",
+ "_base": "2026-12-06T20:12:17.151214+00:00",
+ "5060690796343": {
+  "nombre": "IREM Arcade 1 A07 Legacy Evercade (SP)",
+  "url": "https://www.todoconsolas.com/juegos-evercade/102626-irem_arcade_1_a07_legacy_evercade_sp_po147575-5060690796343.html",
+  "precio": 34.95,
+  "pvp": null,
+  "imagen": "https://www.todoconsolas.com/172380-large_default/irem_arcade_1_a07_legacy_evercade_sp_po147575.jpg",
+  "estado": "stock",
+  "salida": "",
+  "revisado": "2026-12-10T16:47:07.572486+00:00",
+  "avisado": {}
+ },
+ "5060690790778": {
+  "nombre": "Piko Interactive Collection 1 09 Legacy Evercade (SP)",
+  "url": "https://www.todoconsolas.com/juegos-evercade/91370-piko_interactive_collection_1_09_legacy_evercade_sp_po137579-5060690790778.html",
+  "precio": 99.95,
+  "pvp": null,
+  "imagen": "https://www.todoconsolas.com/146872-large_default/piko_interactive_collection_1_09_legacy_evercade_sp_po137579.jpg",
+  "estado": "stock",
+  "salida": "",
+  "revisado": "2026-12-10T16:47:12.108521+00:00",
+  "avisado": {}
+ }
 }
