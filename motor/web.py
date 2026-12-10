@@ -1304,8 +1304,8 @@ def pagina_gratis(juegos: list[dict]) -> str:
     resumen = (f"Ahora mismo hay <b>{len(ahora_)} juego{'s' if len(ahora_) != 1 else ''} gratis</b>"
                + (f", que valen {euros(total)} en total" if total else "") + "." if ahora_ else
                "Ahora mismo no hay juegos gratis para quedarse: vuelve en unos días o únete al canal y te avisamos.")
-    bloque_ahora = f'<div class="rejilla">{"".join(tarjeta_gratis(j) for j in ahora_)}</div>' if ahora_ else ""
-    bloque_pronto = (f'<h2 class="titulo-sec">⏳ Próximamente gratis</h2><div class="rejilla">{"".join(tarjeta_gratis(j) for j in pronto)}</div>'
+    bloque_ahora = f'<div class="rejilla rejilla-gratis">{"".join(tarjeta_gratis(j) for j in ahora_)}</div>' if ahora_ else ""
+    bloque_pronto = (f'<h2 class="titulo-sec">⏳ Próximamente gratis</h2><div class="rejilla rejilla-gratis prox">{"".join(tarjeta_gratis(j) for j in pronto)}</div>'
                      if pronto else "")
     preguntas = [
         ("¿Los juegos gratis de Epic Games son para siempre?",
@@ -1463,7 +1463,11 @@ def pagina_stock() -> str:
                  f'<table class="comparador"><thead><tr><th>Tienda</th><th>Stock</th><th>Precio</th><th></th></tr></thead>'
                  f'<tbody>{"".join(lineas)}</tbody></table></details>' if lineas else
                  '<p class="nota">Aún no tenemos datos de este modelo: los vamos recogiendo en cada pasada.</p>')
-        tarjetas.append(f'<section class="st-modelo"><h2>{E(m)}</h2><p class="sub">{descr[m]} · precio oficial {euros(PVP[m])}</p>'
+        foto = next((e["imagen"] for t in ("PlayStation Direct", "Amazon") for e in filas if e["tienda"] == t and e.get("imagen")),
+                    next((e["imagen"] for e in filas if e.get("imagen")), ""))
+        foto = (f'<span class="st-foto"><img src="{E(foto)}" alt="{E(m)}" loading="lazy" referrerpolicy="no-referrer" '
+                f'onerror="this.remove()"></span>' if foto else "")
+        tarjetas.append(f'<section class="st-modelo">{foto}<h2>{E(m)}</h2><p class="sub">{descr[m]} · precio oficial {euros(PVP[m])}</p>'
                         f'{cab}{tabla}<p><a class="btn-oro" href="https://t.me/BotinGamerBot?start=stock_web">🔔 Avísame cuando vuelva</a></p></section>')
     if con_stock:
         resumen = f'Hoy, {cuando}: <b>hay stock de {E(" y ".join(con_stock))}</b> a precio de tienda. Corre, que vuela.'
@@ -1501,7 +1505,7 @@ def pagina_stock() -> str:
 {_contador_stock_html(stock.registro())}
 <p class="sub">Vigilamos cada 15 minutos, de día y de noche, si la PS5 Digital, la PS5 con lector y la PS5 Pro están disponibles en cada tienda. Última revisión: {cuando}.</p>
 {registro}
-{"".join(tarjetas)}
+<div class="st-modelos">{"".join(tarjetas)}</div>
 {segunda}
 {historial}
 <section class="texto"><h2>Cómo lo vigilamos</h2>

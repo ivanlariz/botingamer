@@ -355,3 +355,23 @@ details.plegable[open]>summary{margin-bottom:4px}
 .cab-btns{margin:12px 0 0}
 .t-stock{background:var(--verde);color:#fff}
 .t-joya .ahorro{color:var(--azul)}
+/* stock PS5: los 3 modelos en columnas con foto */
+.st-modelos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:24px 0;align-items:start}
+.st-modelos .st-modelo{margin:0;background:var(--blanco);border:1px solid var(--borde);border-radius:var(--radio);box-shadow:var(--sombra);padding:16px;display:flex;flex-direction:column;gap:8px}
+.st-modelos .st-modelo h2{margin:4px 0 0;font-size:1.3rem}
+.st-modelos .st-modelo .sub{margin:0;font-size:.88rem}
+.st-modelos .st-modelo p{margin:0}
+.st-modelos .btn-oro{display:block;text-align:center}
+.st-foto{position:relative;display:block;aspect-ratio:1;background:#fff;border-radius:10px}
+.st-foto img{position:absolute;inset:6%;width:88%;height:88%;object-fit:contain}
+.st-modelos .comparador{font-size:.82rem;margin:8px 0 0}
+.st-modelos .comparador th,.st-modelos .comparador td{padding:7px 8px}
+@media (max-width:900px){.st-modelos{grid-template-columns:1fr}.st-foto{max-width:260px;margin:0 auto;width:100%}}
+/* juegos gratis: a todo el ancho; los «próximamente», en horizontal */
+.rejilla-gratis{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.rejilla-gratis.prox{grid-template-columns:repeat(auto-fit,minmax(420px,1fr))}
+.rejilla-gratis.prox .tarjeta{flex-direction:row}
+.rejilla-gratis.prox .t-img{flex:0 0 45%;aspect-ratio:16/9}
+.rejilla-gratis.prox .t-cuerpo{border-top:0;border-left:1px solid var(--borde)}
+@media (max-width:700px){.rejilla-gratis.prox{grid-template-columns:1fr}.rejilla-gratis.prox .tarjeta{flex-direction:column}}
+.rejilla + .texto,.rejilla + section.texto,.titulo-sec + .rejilla + *{margin-top:28px}
