@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-10T08:31:57.377006+00:00",
+ "cuando": "2026-12-10T10:32:17.664311+00:00",
  "productos": [
   {
    "tienda": "Amazon",
@@ -779,6 +779,22 @@
    "imagen": "https://static.carrefour.es/hd_350x_/crs/cdn_static/catalog/hd/798746_00_1.jpg",
    "categoria": "Videojuegos",
    "plataforma": "PS5",
+   "ean": "",
+   "cupon": "",
+   "manual": false,
+   "envio_rapido": false,
+   "envio_espana": false
+  },
+  {
+   "tienda": "Carrefour",
+   "id_tienda": "VC4A-33932159",
+   "titulo": "Rayman Legends Retold para Switch 2",
+   "precio": 36.9,
+   "url_afiliado": "https://www.carrefour.es/rayman-legends-retold-para-switch-2/VC4A-33932159/p",
+   "precio_antes": 41.99,
+   "imagen": "https://static.carrefour.es/hd_350x_/crs/cdn_static/catalog/hd/742716_00_1.jpg",
+   "categoria": "Videojuegos",
+   "plataforma": "",
    "ean": "",
    "cupon": "",
    "manual": false,
