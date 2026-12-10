@@ -223,7 +223,9 @@ code{background:var(--azul-claro);padding:1px 6px;border-radius:4px;font-size:.9
 .subs a{border:1px solid #d6dde8;border-radius:999px;padding:6px 14px;background:#fff;font-weight:600;text-decoration:none}
 .subs a:hover{border-color:var(--oro)}.subs small{color:var(--gris);font-weight:400}
 .vistos,.juegos-rel,.guia{margin:32px 0}.vistos p{color:var(--gris)}
-.lista-juegos{columns:3 220px;padding-left:18px}.lista-juegos li{margin:4px 0}
+.lista-juegos{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.lista-juegos a{display:inline-block;padding:6px 14px;border:1px solid var(--borde);border-radius:999px;background:var(--blanco);color:var(--azul-osc);font-size:.9rem;font-weight:600;text-decoration:none}
+.lista-juegos a:hover{border-color:var(--azul);color:var(--azul)}
 .guia{max-width:780px;line-height:1.65}.guia h2{margin-top:28px}.guia li{margin:6px 0}
 /* juegos gratis */
 .tarjeta.gratis .t-img{aspect-ratio:16/9;padding:0;background:var(--azul-osc)}

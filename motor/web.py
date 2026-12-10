@@ -204,6 +204,11 @@ def slug_juego(nombre: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")[:70]
 
 
+_NO_ES_JUEGO = re.compile(r"consola|port[aá]til|anbernic|trimui|retroid|miyoo|powkiddy|8bitdo|mando|controlador|"
+                          r"funda|carcasa|protector|clip|pantalla|bater[ií]a|cable|adaptador|soporte|estuche|bolsa|"
+                          r"auricular|cargador|tarjeta|memoria", re.I)
+
+
 def es_juego(c: dict) -> bool:
     return cat_slug(c) == "juegos" or c.get("tienda") == "Instant Gaming"
 
@@ -705,9 +710,11 @@ def listado(titulo, intro, lista, canonica, plat="", cat="", seo=None, migas=(),
               f'<p class="actualizado">Ahora mismo no hay ofertas activas aquí (actualizado el {hoy_largo()}). '
               f'Abajo tienes los últimos botines que hemos visto; <a href="/alertas/">crea una alerta</a> y te avisamos del próximo.</p>')
     juegos_html = ""
-    if juegos:
+    # solo juegos de verdad y con nombre corto: nada de consolas, mandos o fundas con título de Amazon
+    juegos = [(nj, s) for nj, s in juegos if len(nj) <= 45 and not _NO_ES_JUEGO.search(nj)][:20]
+    if len(juegos) >= 3:
         juegos_html = ('<section class="juegos-rel"><h2>Juegos que seguimos</h2><ul class="lista-juegos">' + "".join(
-            f'<li><a href="/juego/{s}/">{E(nj)}</a></li>' for nj, s in juegos[:24]) + "</ul></section>")
+            f'<li><a href="/juego/{s}/">{E(nj)}</a></li>' for nj, s in juegos) + "</ul></section>")
     guia = f'<section class="guia">{seo["guia"]}</section>' if seo.get("guia") else ""
     cuerpo = f"""<div class="ancho"><nav class="migas">{migas_html}</nav>
 <section class="cabecera-lista"><h1>{E(h1)}</h1><p>{E(texto)}</p>{estado}</section>
