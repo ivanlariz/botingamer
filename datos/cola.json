@@ -13440,8 +13440,14 @@
   "precio_ref": 46.95,
   "ref": "pvp",
   "descuento": 36,
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
   "minimo_historico": true,
-  "visto": "2026-12-09T17:48:27.024365+00:00",
+  "visto": "2026-12-10T05:52:14.309234+00:00",
   "desde": "2026-12-09",
   "historial": [
    [
@@ -22073,42 +22079,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "108653",
-  "titulo": "Talking Flower - Nintendo",
-  "precio": 19.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108653)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ftalking-flower-nintendo%2F108653)",
-  "precio_antes": 29.99,
-  "imagen": "https://static.xtralife.com/conversions/7DC7-K038683791-fullhd_w1920_h1080_q75-metalkinflower-1769179301.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "0045496510909",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f72b920d",
-  "slug": "talking-flower-nintendo-f72b920d",
-  "precio_ref": 29.99,
-  "ref": "pvp",
-  "descuento": 33,
-  "minimo_historico": true,
-  "visto": "2026-12-09T17:48:27.074444+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-04",
-    29.99
-   ],
-   [
-    "2026-12-09",
-    19.95
-   ]
-  ],
-  "ahorro": 10.04,
-  "puntos": 79.3
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "68724",
   "titulo": "Gungrave G.O.R.E Edición Day One",
   "precio": 19.95,
@@ -22139,6 +22109,48 @@
   "historial": [
    [
     "2026-12-04",
+    19.95
+   ]
+  ],
+  "ahorro": 10.04,
+  "puntos": 79.3
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "108653",
+  "titulo": "Talking Flower - Nintendo",
+  "precio": 19.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108653)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ftalking-flower-nintendo%2F108653)",
+  "precio_antes": 29.99,
+  "imagen": "https://static.xtralife.com/conversions/7DC7-K038683791-fullhd_w1920_h1080_q75-metalkinflower-1769179301.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "0045496510909",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f72b920d",
+  "slug": "talking-flower-nintendo-f72b920d",
+  "precio_ref": 29.99,
+  "ref": "pvp",
+  "descuento": 33,
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-10T05:52:14.391339+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-04",
+    29.99
+   ],
+   [
+    "2026-12-09",
     19.95
    ]
   ],
@@ -33004,45 +33016,6 @@
   "puntos": 67.6
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "107089",
-  "titulo": "Funda de silicona para PS5 Slim Dragon Ball Z",
-  "precio": 29.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-107089)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffunda-de-silicona-para-ps5-slim-dragon-ball-z%2F107089)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/PJC3-00M5669272-fullhd_w1920_h1080_q75-funda-de-silicona-para-ps5-slim-dragon-ball-z-portada-1760535909.png",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "8436563094842",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "049cd0ad",
-  "slug": "funda-de-silicona-para-ps5-slim-dragon-ball-z-049cd0ad",
-  "precio_ref": 40.95,
-  "ref": "tienda",
-  "descuento": 27,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    40.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T17:48:27.068980+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    29.99
-   ]
-  ],
-  "ahorro": 10.96,
-  "puntos": 67.0
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1619360",
   "titulo": "PS5 Long Gone Days Ed. Coleccionista",
@@ -39115,45 +39088,6 @@
   ],
   "ahorro": 6.95,
   "puntos": 58.0
- },
- {
-  "tienda": "PCbox",
-  "id_tienda": "78242",
-  "titulo": "ACCESORIO GAMEPAD KONTROLFREEK BY STEELSERIES Sports - Clutch Wht/Blk PS5 5100-PS5",
-  "precio": 10.84,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-78242)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2F5100-ps5-accesorio-gamepad-kontrolfreek-by-steelseries-sports---clutch-wht-blk-)",
-  "precio_antes": 10.84,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3569100/5100-PS5_IMG_DEF.jpg?v=639131258965930000",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "0810052985367",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ea116201",
-  "slug": "accesorio-gamepad-kontrolfreek-by-steelseries-sports-clutch-ea116201",
-  "precio_ref": 15.95,
-  "ref": "tienda",
-  "descuento": 32,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    15.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T17:48:27.091321+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    10.84
-   ]
-  ],
-  "ahorro": 5.11,
-  "puntos": 57.9
  },
  {
   "tienda": "Beep",
@@ -49813,45 +49747,6 @@
   ],
   "ahorro": 11.39,
   "puntos": 45.3
- },
- {
-  "tienda": "PCbox",
-  "id_tienda": "66171",
-  "titulo": "ACCESORIO GAMEPAD KONTROLFREEK BY STEELSERIES Grips XT Extra Thin PS5 XT-4777-PS5",
-  "precio": 14.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-66171)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fxt-4777-ps5-accesorio-gamepad-kontrolfreek-by-steelseries-grips-xt-extra-thin-p)",
-  "precio_antes": 14.9,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2528867/XT-4777-PS5_IMG_DEF.jpg?v=639131691892430000",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "0850007079956",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8795fb03",
-  "slug": "accesorio-gamepad-kontrolfreek-by-steelseries-grips-xt-extra-8795fb03",
-  "precio_ref": 19.99,
-  "ref": "tienda",
-  "descuento": 25,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T17:48:27.094820+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.9
-   ]
-  ],
-  "ahorro": 5.09,
-  "puntos": 45.2
  },
  {
   "tienda": "Wakkap",
@@ -66294,45 +66189,6 @@
   ],
   "ahorro": 10.04,
   "puntos": 33.6
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "95010",
-  "titulo": "Ghost of Yotei",
-  "precio": 59.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-95010)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fghost-of-yotei%2F95010)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/QJCW-DNW4666518-fullhd_w1920_h1080_q75-ghost-of-yotei-ps5-portada-def-1759243891.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "0711719020356",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0ef470e6",
-  "slug": "ghost-of-yotei-0ef470e6",
-  "precio_ref": 69.9,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    69.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T17:48:27.013164+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    59.95
-   ]
-  ],
-  "ahorro": 9.95,
-  "puntos": 33.5
  },
  {
   "tienda": "Xtralife",
@@ -84946,45 +84802,6 @@
   ],
   "ahorro": 2.95,
   "puntos": 16.5
- },
- {
-  "tienda": "PCbox",
-  "id_tienda": "47199",
-  "titulo": "PS5 DC CUSTOM KIT BATMAN FR-TEC SILICONA + GRIPS + STICKER P S5",
-  "precio": 11.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-47199)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fbatps5ck-ps5-dc-custom-kit-batman-fr-tec-silicona---grips---sticker-p-s5)",
-  "precio_antes": 11.0,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/1966193/BATPS5CK_IMG_DEF.jpg?v=638684890533000000",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "8436563094125",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a84dc84f",
-  "slug": "ps5-dc-custom-kit-batman-fr-tec-silicona-grips-sticker-p-s5-a84dc84f",
-  "precio_ref": 12.99,
-  "ref": "tienda",
-  "descuento": 15,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    12.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T17:48:27.086990+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    11.0
-   ]
-  ],
-  "ahorro": 1.99,
-  "puntos": 16.4
  },
  {
   "tienda": "Beep",
