@@ -20,6 +20,7 @@ from motor import config, detector, telegram
 
 ESTADO = config.DATOS / "joyas.json"
 PENDIENTES = config.DATOS / "joyas_pendientes.json"
+ESCAPARATE = config.DATOS / "joyas_escaparate.json"   # lo mejor en stock, para el vídeo semanal de los sábados
 
 BAJADA_MINIMA = 10      # % bajo el mínimo que le hemos visto
 DIAS_SIN_REPETIR = 7    # no volver a avisar del mismo producto en una semana
@@ -101,12 +102,13 @@ def revisar(filas: list[dict] | None) -> int:
     pend = detector.cargar(PENDIENTES, [])
     en_cola = {a["id"] for a in pend}
     nuevos = 0
+    escaparate = []
     for pid, d in candidatos(filas).items():
         e = estado.get(pid)
         tipo = None
         if e is None:
             tipo = "nueva" if d["stock"] else None
-            e = estado[pid] = {"min": d["precio"], "stock": d["stock"], "aviso": ""}
+            e = estado[pid] = {"min": d["precio"], "stock": d["stock"], "aviso": "", "desde": "" if primera else hoy}
         else:
             if d["stock"] and not e["stock"]:
                 tipo = "stock"
@@ -116,6 +118,8 @@ def revisar(filas: list[dict] | None) -> int:
                 d["antes"] = e["min"]   # el más bajo que le habíamos visto (no un PVP)
             e["stock"] = d["stock"]
             e["min"] = min(e["min"], d["precio"])
+        if d["stock"]:
+            escaparate.append({"id": pid, "desde": e.get("desde", ""), **d})
         # la primera vez solo se apunta lo que hay, salvo las consolas retro en stock (se publican poco a poco)
         if primera and not (tipo == "nueva" and d.get("principal_tambien")):
             continue
@@ -132,9 +136,37 @@ def revisar(filas: list[dict] | None) -> int:
             nuevos += 1
     detector.guardar(ESTADO, estado)
     detector.guardar(PENDIENTES, pend[-MAX_PENDIENTES:])
-    print(f"[joyas] {sum(not k.startswith("_") for k in estado)} ediciones vigiladas{' (primera vez: solo se apuntan)' if primera else ''}, "
+    detector.guardar(ESCAPARATE, _escaparate(escaparate))
+    print(f"[joyas] {sum(not k.startswith('_') for k in estado)} ediciones vigiladas{' (primera vez: solo se apuntan)' if primera else ''}, "
           f"{nuevos} avisos nuevos, {len(pend[-MAX_PENDIENTES:])} en cola")
     return nuevos
+
+
+# para el escaparate: lo más llamativo primero
+PRIORIDAD = ["Consola retro", "Limited Run", "Strictly Limited", "Super Rare Games", "Red Art Games", "Special Reserve",
+             "Signature Edition", "Reserva", "Importación Japón", "Importación Asia", "Edición coleccionista",
+             "Importación USA", "Importación", "Edición limitada", "Retro"]
+
+
+def _escaparate(lista: list[dict], n: int = 40) -> list[dict]:
+    """Lo que hay en stock: primero lo que ha llegado esta semana, luego por tipo de edición; sin repetir
+    el mismo juego en varias plataformas."""
+    hace_7 = (detector.ahora() - timedelta(days=7)).strftime("%Y-%m-%d")
+
+    def orden(d):
+        rango = min((PRIORIDAD.index(t) for t in d["etiquetas"] if t in PRIORIDAD), default=99)
+        return (0 if d.get("desde", "") >= hace_7 else 1, rango, -d["precio"])
+
+    vistos, out = set(), []
+    for d in sorted(lista, key=orden):
+        base = re.split(r"\s+-\s+", d["nombre"])[0].lower()
+        if base in vistos or not d.get("imagen"):
+            continue
+        vistos.add(base)
+        out.append(d)
+        if len(out) == n:
+            break
+    return out
 
 
 CABECERA = {"nueva": "💎 <b>JOYA DE COLECCIONISTA</b>", "stock": "🔄 <b>DE NUEVO EN STOCK</b>",

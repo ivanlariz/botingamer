@@ -768,6 +768,43 @@ def guion_radar_dia() -> tuple[list, str]:
     return escenas, post
 
 
+EXPRES_MIN = 5   # una reposición que se agota en menos de esto merece su propio reel al momento
+
+
+def guion_expres() -> tuple[list, str]:
+    """Reel exprés: la PS5 volvió y en menos de EXPRES_MIN minutos ya no quedaba. Lo lanza el motor al marcarla
+    agotada (como mucho uno al día); también se puede pedir a mano con el formato «expres-ps5»."""
+    rapidas = [a for a in _avisos_de_hoy() if a["fin"] and a["minutos"] < EXPRES_MIN]
+    if not rapidas:
+        raise RuntimeError(f"hoy ninguna reposición se ha agotado en menos de {EXPRES_MIN} min")
+    a = rapidas[-1]
+    escenas = []
+
+    im, d = _base()
+    _pastilla(d, "RADAR PS5", 230, ORO, AZUL_OSC, 56)
+    y = _titulo(d, f"SE AGOTÓ EN\n{a['minutos']} MIN", 390, 190, ROJO)
+    y = _pastilla(d, f"{a['tienda'].upper()} · {_e(a['precio'])}", y + 10, AZUL, BLANCO, 60)
+    d.text((W // 2, y + 40), f"{a['modelo']} · {a['ini']:%H:%M} → {a['fin']:%H:%M}", font=_f("Barlow-Bold.ttf", 56),
+           fill=BLANCO, anchor="mt")
+    _foto_en(im, FOTOS["PS5 Digital" if a["modelo"] == "PS5 Digital" else "PS5 con lector"], (230, y + 150, W - 230, y + 700))
+    escenas.append((im, f"La PS5 {a['modelo'].removeprefix('PS5 ')} volvió a {a['tienda']} a {_num(a['precio'])} euros "
+                        f"a las {a['ini']:%H:%M}. A las {a['fin']:%H:%M} ya no quedaba: {_dura(a['minutos'], True)}."))
+    escenas.append(_cierre("LA PRÓXIMA\nES TUYA", "Aviso en segundos por Telegram",
+                           "La próxima te avisamos al momento en nuestro canal de Telegram, gratis. "
+                           "Y también de PS5 de segunda mano a buen precio en Wallapop. El enlace está en el perfil."))
+    RADAR_CHICA[:] = [
+        (f"La PS5 volvió a {a['tienda']} a {round(a['precio'])} euros, y en {_dura(a['minutos'], True)} "
+         "ya estaba agotada. Así de rápido va."),
+        "Para la próxima, yo te aviso al momento en nuestro canal, y también de PS5 de segunda mano baratas en Wallapop. Nos vemos en el canal.",
+    ]
+    post = (f"⚡ La PS5 se agotó en {_dura(a['minutos'])}\n\n📍 {a['tienda']} · {a['modelo']} · {_e(a['precio'])} · "
+            f"{a['ini']:%H:%M} → {a['fin']:%H:%M}\n\n¿Llegaste a tiempo? 👇\n\n"
+            "Aviso en segundos, gratis: únete a nuestro canal de Telegram, enlace en el perfil 👆 "
+            "También avisamos de PS5 de segunda mano a buen precio en Wallapop.\n\n"
+            "#ps5 #stockps5 #playstation5 #gaming #chollos")
+    return escenas, post
+
+
 # ── formato especial: regalos gamer por menos de X € (Navidad) ───────────────────────────
 def guion_regalos(claves: list[str] | None = None, tope: float = 20, n: int = 5) -> tuple[list, str]:
     """Regalos que parecen caros y no llegan a `tope` €. Con `claves` (regalos:clave1,clave2…) salen esos
@@ -842,13 +879,66 @@ def _nombre_regalo(c: dict) -> str:
     return f"{t} ({c['plataforma']})" if c.get("plataforma") else t
 
 
+# ── formato: joyas de coleccionista de la semana (Wakkap; sábados, con la chica) ─────────
+def _nombre_joya(nombre: str, corto: bool = False) -> str:
+    """«Consola Mega 95 Handheld … - Retro» → «Mega 95 Handheld…»; para la voz, todavía más corto."""
+    t = re.split(r"\s+-\s+", nombre)[0]
+    t = re.sub(r"^(consola( port[aá]til)?)\s+", "", t, flags=re.I)
+    if corto:
+        t = re.split(r"\s+(?:con|para|\+)\s+", t, flags=re.I)[0]
+        t = " ".join(t.split()[:6])
+    return t.strip()
+
+
+def guion_joyas(n: int = 4) -> tuple[list, str]:
+    import json
+    from motor import joyas
+    ruta = config.DATOS / "joyas_escaparate.json"
+    lista = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else []
+    if len(lista) < 3:   # sin escaparate (feed caído): el top de chollos de siempre
+        return guion_top_chollos()
+    elegidas = lista[:n]
+    escenas = []
+    im, d = _base()
+    y = _titulo(d, "JOYAS DE\nCOLECCIONISTA", 440, 170, ORO)
+    d.text((W // 2, y + 20), "de esta semana", font=_f("Barlow-Bold.ttf", 64), fill=BLANCO, anchor="mt")
+    _pastilla(d, "LIMITED RUN · IMPORTACIÓN · RETRO", y + 150, AZUL, BLANCO, 50)
+    escenas.append((im, "Joyas de coleccionista de esta semana."))
+    for j in elegidas:
+        im, d = _base()
+        etiqueta = next((t for t in joyas.PRIORIDAD if t in j["etiquetas"]), j["etiquetas"][0])
+        _pastilla(d, etiqueta.upper(), 250, ORO, AZUL_OSC, 60)
+        _foto_en(im, j["imagen"], (90, 400, 990, 1000))
+        y = _parrafo(d, _nombre_joya(j["nombre"]), 1050, "Anton-Regular.ttf", 84, BLANCO, max_lineas=2)
+        d.text((W // 2, y + 40), _e(j["precio"]), font=_f("Anton-Regular.ttf", 160), fill=ORO, anchor="mt")
+        _pastilla(d, "EN WAKKAP", y + 250, AZUL, BLANCO, 54)
+        escenas.append((im, f"{_nombre_joya(j['nombre'], True)}, a {_num(j['precio'])} euros."))
+    escenas.append(_cierre("QUE NO SE TE\nESCAPE NINGUNA", "Avisamos cuando vuelven a stock",
+                           "Cuando una de estas vuelve a estar en stock, lo avisamos al momento. ¿Cuál te llevarías?"))
+    a, b = elegidas[0], elegidas[1]
+    RADAR_CHICA[:] = [
+        "Joyas de coleccionista de esta semana: ediciones limitadas, importaciones y consolas retro "
+        "que no vas a ver en cualquier tienda.",
+        f"Por ejemplo, {_nombre_joya(a['nombre'], True)} a {round(a['precio'])} euros, "
+        f"o {_nombre_joya(b['nombre'], True)}. Las demás, en pantalla.",
+        "Estas tiradas se agotan rápido. Cuando vuelven a estar en stock, yo te aviso al momento "
+        "en nuestro canal retro. Nos vemos allí.",
+    ]
+    post = ("💎 Joyas de coleccionista de esta semana\n\n"
+            + "\n".join(f"• {_nombre_joya(j['nombre'])} ({', '.join(j['etiquetas'][:2])}) — {_e(j['precio'])} en Wakkap"
+                        for j in elegidas)
+            + "\n\n¿Cuál te llevarías? 👇\n\nAvisos de ediciones limitadas y retro: t.me/BotinGamerRetro\n\n"
+              "#coleccionista #retrogaming #limitedrun #videojuegos #publi")
+    return escenas, post
+
+
 FORMATOS = {"parte-ps5": guion_parte_ps5, "promo-stock": guion_promo_stock, "top-chollos": guion_top_chollos,
-            "gratis": guion_gratis, "radar-ps5": guion_radar_dia}
+            "gratis": guion_gratis, "radar-ps5": guion_radar_dia, "joyas": guion_joyas}
 
 # qué sale cada día (0 = lunes); el parte de PS5 solo a mano (python -m motor.video parte-ps5).
 # El viernes, juegos gratis: Epic cambia el suyo el jueves por la tarde.
 SEMANA = {0: "top-chollos", 1: "precio-ps5", 2: "top-chollos", 3: "precio-switch-2",
-          4: "gratis", 5: "top-chollos", 6: "precio-xbox-series-x"}
+          4: "gratis", 5: "joyas", 6: "precio-xbox-series-x"}
 
 
 def _guion(formato: str):
@@ -866,7 +956,7 @@ def generar(formato: str) -> Path:
     ahora = datetime.now(ZoneInfo(config.ZONA))
     destino = CARPETA / f"{formato}-{ahora.date().isoformat()}.mp4"
     hecho = False
-    if formato == "radar-ps5" and RADAR_CHICA and chica.activo():
+    if formato in ("radar-ps5", "joyas") and RADAR_CHICA and chica.activo():
         # pantalla dividida con la chica: gancho / la lista y la que menos duró / cierre
         ims = [im for im, _ in escenas]
         reparto = [[0], list(range(1, len(ims) - 1)) or [0], [len(ims) - 1]]
