@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_6009549c3157d357bae925e0",
+  "titulo": "Nioh Collection - PS5 - Standard",
+  "precio": 34.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998479883&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/606144c0a19e3719726bef1b/nioh-collection-ps5.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "0711719816294",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e2aa7fbb",
+  "slug": "nioh-collection-ps5-standard-e2aa7fbb",
+  "precio_ref": 79.99,
+  "ref": "tienda",
+  "descuento": 56,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    79.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-10T09:34:54.747901+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 45.09,
+  "puntos": 214.5,
+  "publicado": "2026-12-10T10:48:41.298212+01:00"
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1504417",
   "titulo": "PS5 Tennis World Tour 2 Complete Edition",

@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-10T09:34:45.869958+00:00",
+ "cuando": "2026-12-10T09:48:05.300973+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 83
-  },
-  "PS5 Digital": {
-   "mediana": 742,
-   "anuncios": 20
+   "anuncios": 82
   },
   "PS5 Pro": {
-   "mediana": 965,
+   "mediana": 1075,
    "anuncios": 8
+  },
+  "PS5 Digital": {
+   "mediana": 700,
+   "anuncios": 21
   }
  },
  "anuncios": {
@@ -5592,6 +5592,21 @@
    "segunda_mano": true,
    "detectado": "2026-12-10T09:02:59.639448+00:00",
    "fuera": "2026-12-10T09:18:10.962655+00:00"
+  },
+  "nzxe3mr1o762": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "nzxe3mr1o762",
+   "titulo": "PS5 Digital + Mando DualSense",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-digital---mando-dualsense-1333185930",
+   "ciudad": "Tarragona",
+   "valoraciones": 11,
+   "ventas": 13,
+   "nota": null,
+   "subido": 1796895150820,
+   "segunda_mano": true,
+   "detectado": "2026-12-10T09:48:05.300973+00:00"
   }
  }
 }
