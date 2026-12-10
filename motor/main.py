@@ -128,8 +128,13 @@ def elegir_variados(candidatos: list[dict], n: int) -> list[dict]:
         # Prioridad Amazon (petición 9-dic-2026: llegar a 3 ventas para la Creators API):
         # si en los 3 últimos posts no ha salido Amazon y hay uno en la cola, sale el mejor de Amazon.
         amazon = next((c for c in libres if c["tienda"] == "Amazon"), None)
+        # Igual con Carrefour (aprobado en Awin el 10-dic-2026): si hay uno en la cola, sale pronto.
+        prioritaria = next((c for c in libres if c["tienda"] in config.TIENDAS_PRIORITARIAS
+                            and c["tienda"] not in ultimas[-3:]), None)
         if amazon and "Amazon" not in ultimas[-3:]:
             c = amazon
+        elif prioritaria:
+            c = prioritaria
         else:
             c = next((c for c in libres if cabe(c)), libres[0])
         elegidos.append(c)
@@ -265,6 +270,8 @@ def publicar_stock():
     """Stock de PS5: sale al momento, a cualquier hora (es lo que la gente espera)."""
     marcar_agotados()
     avisos = detector.cargar(stock.PENDIENTES, [])
+    # el botón de compra va a la primera tienda: Carrefour antes que las que aún no nos pagan comisión
+    avisos.sort(key=lambda a: config.rango_tienda(a["tienda"]))
     if not avisos or config.MODO == "off":
         return
     post = telegram.publicar_stock(avisos, silencioso=not en_horario())

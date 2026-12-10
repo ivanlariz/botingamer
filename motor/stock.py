@@ -227,7 +227,8 @@ def resumen_web() -> dict:
         mejor = (not e["disponible"], e["precio"])
         if actual is None or mejor < (not actual["disponible"], actual["precio"]):
             por_modelo[e["modelo"]][e["tienda"]] = e
-    filas = {m: sorted(t.values(), key=lambda e: (not (e["disponible"] and a_precio_de_tienda(e)), e["precio"]))
+    filas = {m: sorted(t.values(), key=lambda e: (not (e["disponible"] and a_precio_de_tienda(e)),
+                                                   config.rango_tienda(e["tienda"]), e["precio"]))
              for m, t in por_modelo.items()}
     h = detector.cargar(HISTORIAL, {})
     dias = sorted(h)[-30:]

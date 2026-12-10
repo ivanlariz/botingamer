@@ -117,6 +117,15 @@ PRECIO_MINIMO = 5.0          # descarta baratijas
 # productos que no se publican (ni canal ni web): tienda -> regex del título («*» = todas las tiendas)
 # tiendas que salen sin enlace de afiliado (aún no aprobadas): su post no lleva #publi
 SIN_AFILIACION = {"TodoConsolas"}   # Carrefour aprobado en Awin el 10-dic-2026
+# Orden entre tiendas (petición 10-dic-2026): primero Carrefour (afiliado ya aprobado) y al final las
+# que aún no nos han aceptado en Awin. Al aprobar una, sácala de TIENDAS_SIN_APROBAR.
+TIENDAS_PRIORITARIAS = {"Carrefour"}
+TIENDAS_SIN_APROBAR = {"GAME", "TodoConsolas", "PcComponentes", "Fnac"}
+
+
+def rango_tienda(tienda: str) -> int:
+    """0 = prioritaria, 1 = normal, 2 = aún sin afiliación aprobada (para ordenar de menor a mayor)."""
+    return 0 if tienda in TIENDAS_PRIORITARIAS else 2 if tienda in TIENDAS_SIN_APROBAR else 1
 # las que más chollos dan: en el canal, como mucho 2 seguidos entre las dos si hay de otras tiendas
 TIENDAS_GRANDES = {"Xtralife", "MediaMarkt"}
 EXCLUIR = {"*": r"funko"}   # el usuario no quiere Funko de ninguna tienda (6-dic-2026)

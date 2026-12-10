@@ -175,6 +175,8 @@ def analizar(productos: list[Producto]) -> list[dict]:
         d["puntos"] = round(descuento * math.log1p(referencia - precio), 1)
         if d.get("envio_rapido"):
             d["puntos"] = round(d["puntos"] * 1.3, 1)  # prioridad a lo que se envía desde España/UE
+        # Carrefour (afiliado aprobado) por delante de las tiendas que aún no nos han aceptado
+        d["puntos"] = round(d["puntos"] * (1.3, 1, 0.8)[config.rango_tienda(p.tienda)], 1)
         chollos.append(d)
 
     guardar(HISTORIAL, historial)
