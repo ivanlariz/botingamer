@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-10T08:51:31.121901+00:00",
+ "cuando": "2026-12-10T09:02:59.639448+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 690,
-   "anuncios": 84
+   "anuncios": 82
   },
   "PS5 Digital": {
    "mediana": 699,
-   "anuncios": 19
+   "anuncios": 21
   },
   "PS5 Pro": {
    "mediana": 950,
@@ -4940,7 +4940,8 @@
    "nota": null,
    "subido": 1796839306032,
    "segunda_mano": true,
-   "detectado": "2026-12-09T18:18:04.342718+00:00"
+   "detectado": "2026-12-09T18:18:04.342718+00:00",
+   "fuera": "2026-12-10T09:02:59.639448+00:00"
   },
   "p618xqglp2z5": {
    "tienda": "Wallapop",
@@ -5298,7 +5299,8 @@
    "nota": null,
    "subido": 1796853455189,
    "segunda_mano": true,
-   "detectado": "2026-12-09T22:03:01.602710+00:00"
+   "detectado": "2026-12-09T22:03:01.602710+00:00",
+   "fuera": "2026-12-10T09:02:59.639448+00:00"
   },
   "3zlmod4enpjx": {
    "tienda": "Wallapop",
@@ -5541,7 +5543,8 @@
    "nota": null,
    "subido": 1796890506587,
    "segunda_mano": true,
-   "detectado": "2026-12-10T08:32:47.898524+00:00"
+   "detectado": "2026-12-10T08:32:47.898524+00:00",
+   "fuera": "2026-12-10T09:02:59.639448+00:00"
   },
   "w67vqrdnvy6x": {
    "tienda": "Wallapop",
@@ -5572,6 +5575,21 @@
    "subido": 1796891874440,
    "segunda_mano": true,
    "detectado": "2026-12-10T08:40:53.496991+00:00"
+  },
+  "xzogedg5llj9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "xzogedg5llj9",
+   "titulo": "PS5 Slim Disc 1TB con 2 mandos",
+   "precio": 475.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-1tb-con-2-mandos-1333171033",
+   "ciudad": "Telde",
+   "valoraciones": 9,
+   "ventas": 3,
+   "nota": null,
+   "subido": 1796892848526,
+   "segunda_mano": true,
+   "detectado": "2026-12-10T09:02:59.639448+00:00"
   }
  }
 }
