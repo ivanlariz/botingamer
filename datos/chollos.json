@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1558441",
+  "titulo": "Nintendo Switch Vampire: The Masquerade - Swansong (Código en la caja)",
+  "precio": 19.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1558441)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-vampire-the-masquerade-swansong-1558441.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_108687515/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "3665962012385",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "dab53e5c",
+  "slug": "nintendo-switch-vampire-the-masquerade-swansong-codigo-en-la-dab53e5c",
+  "precio_ref": 54.95,
+  "ref": "tienda",
+  "descuento": 64,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    54.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-11T17:18:36.308039+00:00",
+  "desde": "2026-12-11",
+  "ahorro": 35.05,
+  "puntos": 229.4,
+  "publicado": "2026-12-11T19:48:36.113928+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "65696",
   "titulo": "Back 4 Blood",
@@ -12899,28 +12933,6 @@
   "desde": "2026-12-05",
   "ahorro": 83.95,
   "puntos": 373.1
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1558441",
-  "titulo": "Nintendo Switch Vampire: The Masquerade - Swansong (Código en la caja)",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1558441)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-vampire-the-masquerade-swansong-1558441.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_108687515/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "3665962012385",
-  "clave": "dab53e5c",
-  "slug": "nintendo-switch-vampire-the-masquerade-swansong-codigo-en-la-dab53e5c",
-  "precio_ref": 54.95,
-  "descuento": 64,
-  "tienda_ref": "Xtralife",
-  "minimo_historico": true,
-  "visto": "2026-12-04T17:50:25.413371+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 34.96,
-  "puntos": 229.3
  },
  {
   "tienda": "Xtralife",
