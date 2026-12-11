@@ -425,7 +425,7 @@
   "imagen": "https://www.todoconsolas.com/430550-large_default/starter_bundle_super_pocket_neogeo_edition_evercade_275571.jpg",
   "estado": "agotado",
   "salida": "",
-  "revisado": "2026-12-10T20:48:20.344830+00:00",
+  "revisado": "2026-12-11T01:48:26.718092+00:00",
   "avisado": {}
  },
  "5060690792383": {
@@ -469,7 +469,7 @@
   "imagen": "https://www.todoconsolas.com/371532-large_default/toaplan_arcade_2_a09_evercade_sp_173166.jpg",
   "estado": "agotado",
   "salida": "",
-  "revisado": "2026-12-10T20:48:25.689087+00:00",
+  "revisado": "2026-12-11T01:48:31.930376+00:00",
   "avisado": {}
  },
  "5060990240799": {
@@ -491,7 +491,7 @@
   "imagen": "https://www.todoconsolas.com/264028-large_default/evercade_alpha_mega_man_bartop_arcade_207362.jpg",
   "estado": "agotado",
   "salida": "",
-  "revisado": "2026-12-10T21:48:10.220997+00:00",
+  "revisado": "2026-12-11T01:48:37.261226+00:00",
   "avisado": {}
  },
  "5060990242045": {
@@ -828,7 +828,7 @@
   "revisado": "2026-12-10T10:49:02.138799+00:00",
   "avisado": {}
  },
- "_ultima": "2026-12-11T00:48:18.729361+00:00",
+ "_ultima": "2026-12-11T01:48:41.575624+00:00",
  "_base": "2026-12-06T20:12:17.151214+00:00",
  "5060690796343": {
   "nombre": "IREM Arcade 1 A07 Legacy Evercade (SP)",
@@ -850,6 +850,28 @@
   "estado": "stock",
   "salida": "",
   "revisado": "2026-12-10T16:47:12.108521+00:00",
+  "avisado": {}
+ },
+ "5060690790099": {
+  "nombre": "Consola Portatil Evercade Premium Pack",
+  "url": "https://www.todoconsolas.com/consolas-evercade/218955-consola_portatil_evercade_premium_pack_po255249-5060690790099.html",
+  "precio": 219.95,
+  "pvp": null,
+  "imagen": "https://www.todoconsolas.com/468785-large_default/consola_portatil_evercade_premium_pack_po255249.jpg",
+  "estado": "stock",
+  "salida": "",
+  "revisado": "2026-12-11T01:48:15.689801+00:00",
+  "avisado": {}
+ },
+ "5060990241093": {
+  "nombre": "Super Pocket NEOGEO Edition Evercade",
+  "url": "https://www.todoconsolas.com/consolas-evercade/218959-super_pocket_neogeo_edition_evercade_po255248-5060990241093.html",
+  "precio": 69.95,
+  "pvp": null,
+  "imagen": "https://www.todoconsolas.com/468797-large_default/super_pocket_neogeo_edition_evercade_po255248.jpg",
+  "estado": "stock",
+  "salida": "",
+  "revisado": "2026-12-11T01:48:21.176936+00:00",
   "avisado": {}
  }
 }
