@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-11T21:47:52.591312+00:00",
+ "cuando": "2026-12-11T22:03:05.321639+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 708,
-   "anuncios": 82
-  },
-  "PS5 Pro": {
-   "mediana": 975,
-   "anuncios": 4
-  },
   "PS5 Digital": {
    "mediana": 700,
-   "anuncios": 28
+   "anuncios": 26
+  },
+  "PS5 con lector": {
+   "mediana": 705,
+   "anuncios": 78
+  },
+  "PS5 Pro": {
+   "mediana": 1300,
+   "anuncios": 3
   }
  },
  "anuncios": {
@@ -5467,7 +5467,8 @@
    "nota": null,
    "subido": 1796863418806,
    "segunda_mano": true,
-   "detectado": "2026-12-10T01:02:56.764768+00:00"
+   "detectado": "2026-12-10T01:02:56.764768+00:00",
+   "fuera": "2026-12-11T22:03:05.321639+00:00"
   },
   "0j28mgro2mjy": {
    "tienda": "Wallapop",
@@ -6638,6 +6639,111 @@
    "subido": 1797000711117,
    "segunda_mano": true,
    "detectado": "2026-12-11T17:18:28.444486+00:00"
+  },
+  "v6gp8v8w0m6e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "v6gp8v8w0m6e",
+   "titulo": "Sony PlayStation 5 (PS5)",
+   "precio": 500.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-1333736088",
+   "ciudad": "Badajoz",
+   "valoraciones": 13,
+   "ventas": 11,
+   "nota": null,
+   "subido": 1797025222462,
+   "segunda_mano": true,
+   "detectado": "2026-12-11T22:03:05.321639+00:00"
+  },
+  "pzpkv7vgemj3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pzpkv7vgemj3",
+   "titulo": "Consola PlayStation 5 (PS5) con lector y mando",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-lector-y-mando-1333730726",
+   "ciudad": "Lleida",
+   "valoraciones": 11,
+   "ventas": 15,
+   "nota": null,
+   "subido": 1797023495141,
+   "segunda_mano": true,
+   "detectado": "2026-12-11T22:03:05.321639+00:00"
+  },
+  "e65q4ex5wp6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "e65q4ex5wp6o",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1333721024",
+   "ciudad": "Almería",
+   "valoraciones": 44,
+   "ventas": 35,
+   "nota": null,
+   "subido": 1797020614472,
+   "segunda_mano": true,
+   "detectado": "2026-12-11T22:03:05.321639+00:00"
+  },
+  "x6qqrwpp3o6y": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "x6qqrwpp3o6y",
+   "titulo": "PlayStation 5 (PS5) Digital Edition NEGOCIABLE",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-digital-edition-1333710542",
+   "ciudad": "Taraguilla",
+   "valoraciones": 8,
+   "ventas": 6,
+   "nota": null,
+   "subido": 1797018454257,
+   "segunda_mano": true,
+   "detectado": "2026-12-11T22:03:05.321639+00:00"
+  },
+  "ejkm1rvqwyzx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "ejkm1rvqwyzx",
+   "titulo": "Consola PlayStation 5 (PS5) 825G",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-825g-1333706995",
+   "ciudad": "Mogente/Moixent",
+   "valoraciones": 20,
+   "ventas": 49,
+   "nota": null,
+   "subido": 1797017862416,
+   "segunda_mano": true,
+   "detectado": "2026-12-11T22:03:05.321639+00:00"
+  },
+  "wzvgx3mx8qzl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzvgx3mx8qzl",
+   "titulo": "Consola PlayStation 5 (PS5) con lector",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-lector-1333697841",
+   "ciudad": "Donostia-San Sebastián",
+   "valoraciones": 267,
+   "ventas": 319,
+   "nota": null,
+   "subido": 1797016316628,
+   "segunda_mano": true,
+   "detectado": "2026-12-11T22:03:05.321639+00:00"
+  },
+  "9jdwgvl0y46k": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "9jdwgvl0y46k",
+   "titulo": "Consola PlayStation 5 Digital",
+   "precio": 595.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-digital-1333694484",
+   "ciudad": "Majadahonda",
+   "valoraciones": 20,
+   "ventas": 16,
+   "nota": null,
+   "subido": 1797015802374,
+   "segunda_mano": true,
+   "detectado": "2026-12-11T22:03:05.321639+00:00"
   }
  }
 }
