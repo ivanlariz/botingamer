@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-11T06:18:15.427450+00:00",
+ "cuando": "2026-12-11T06:33:34.374865+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 71
-  },
-  "PS5 Pro": {
-   "mediana": 1150,
-   "anuncios": 11
+   "mediana": 730,
+   "anuncios": 77
   },
   "PS5 Digital": {
-   "mediana": 660,
-   "anuncios": 26
+   "mediana": 650,
+   "anuncios": 22
+  },
+  "PS5 Pro": {
+   "mediana": 1135,
+   "anuncios": 10
   }
  },
  "anuncios": {
@@ -6382,6 +6382,36 @@
    "subido": 1796954279631,
    "segunda_mano": true,
    "detectado": "2026-12-11T02:03:14.228619+00:00"
+  },
+  "w67vqeylp96x": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "w67vqeylp96x",
+   "titulo": "PS5 (PlayStation 5) Digital Edition 825GB",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-digital-edition-825gb-1333471476",
+   "ciudad": "Sant Joan d'Alacant",
+   "valoraciones": 12,
+   "ventas": 13,
+   "nota": null,
+   "subido": 1796961842031,
+   "segunda_mano": true,
+   "detectado": "2026-12-11T06:33:34.374865+00:00"
+  },
+  "qzmm2nyp31zv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qzmm2nyp31zv",
+   "titulo": "PS5 SLIM",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-1333468308",
+   "ciudad": "Motilla del Palancar",
+   "valoraciones": 7,
+   "ventas": 9,
+   "nota": null,
+   "subido": 1796957703990,
+   "segunda_mano": true,
+   "detectado": "2026-12-11T06:33:34.374865+00:00"
   }
  }
 }
