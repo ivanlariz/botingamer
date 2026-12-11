@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1543781",
+  "titulo": "PS5 My Fantastic Ranch",
+  "precio": 6.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1543781)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_playstation-5-my-fantastic-ranch-1543781.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_98854320/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "3665962017984",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b8065167",
+  "slug": "ps5-my-fantastic-ranch-b8065167",
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 77,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-11T09:07:01.476756+00:00",
+  "desde": "2026-12-11",
+  "ahorro": 22.91,
+  "puntos": 244.4,
+  "publicado": "2026-12-11T11:18:00.003541+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "4020628538163",
   "titulo": "Hot Wheels Infinite Rush KC Switch 2 (SP)",
@@ -1651,40 +1685,6 @@
   "ahorro": 13.0,
   "puntos": 79.2,
   "publicado": "2026-12-09T23:03:09.602101+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1543781",
-  "titulo": "PS5 My Fantastic Ranch",
-  "precio": 7.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1543781)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_playstation-5-my-fantastic-ranch-1543781.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_98854320/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3665962017984",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b8065167",
-  "slug": "ps5-my-fantastic-ranch-b8065167",
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 73,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T21:20:48.522431+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 21.91,
-  "puntos": 228.6,
-  "publicado": "2026-12-09T22:48:12.129895+01:00"
  },
  {
   "tienda": "TodoConsolas",
