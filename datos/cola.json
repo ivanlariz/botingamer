@@ -13352,6 +13352,45 @@
   "puntos": 102.9
  },
  {
+  "tienda": "Beep",
+  "id_tienda": "27883",
+  "titulo": "THRUSTMASTER VOLANTE + PEDALES T248 PARA XBOX / PC",
+  "precio": 293.47,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-27883)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2F4460182-thrustmaster-volante---pedales-t248-para-xbox---pc)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2983576/4460182_IMG_DEF.jpg?v=638806405236930000",
+  "categoria": "",
+  "plataforma": "Xbox One",
+  "ean": "3362934402754",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8d4ac778",
+  "slug": "thrustmaster-volante-pedales-t248-para-xbox-pc-8d4ac778",
+  "precio_ref": 379.99,
+  "ref": "tienda",
+  "descuento": 23,
+  "tienda_ref": "ToysRus",
+  "otras": [
+   [
+    "ToysRus",
+    379.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-11T01:32:58.725795+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    293.47
+   ]
+  ],
+  "ahorro": 86.52,
+  "puntos": 102.9
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "66858",
   "titulo": "Disco Duro SSD Externo Seagate Xbox One Negro 1TB",
@@ -67564,6 +67603,46 @@
   ],
   "ahorro": 7.0,
   "puntos": 31.6
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "70571",
+  "titulo": "Hiditec Auricular Gaming Vortex ARGB",
+  "precio": 26.69,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-70571)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fghe010004-hiditec-auricular-gaming-vortex-argb)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2749892/GHE010004-IMG-DEF.jpg?v=638707728260130000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8436545693773",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fc924ac2",
+  "slug": "hiditec-auricular-gaming-vortex-argb-fc924ac2",
+  "precio_ref": 32.05,
+  "ref": "historial",
+  "descuento": 17,
+  "minimo_historico": true,
+  "visto": "2026-12-11T01:32:58.720036+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-04",
+    40.45
+   ],
+   [
+    "2026-12-05",
+    32.05
+   ],
+   [
+    "2026-12-08",
+    26.69
+   ]
+  ],
+  "ahorro": 5.36,
+  "puntos": 31.5
  },
  {
   "tienda": "Wakkap",
