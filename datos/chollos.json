@@ -1,5 +1,38 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1487494",
+  "titulo": "PS5 Sackboy: A Big Adventure",
+  "precio": 23.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1487494)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-sackboy-a-big-adventure-1487494.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_77467814/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0711719826927",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b8b47d64",
+  "slug": "ps5-sackboy-a-big-adventure-b8b47d64",
+  "precio_ref": 64.99,
+  "ref": "historial",
+  "descuento": 63,
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-11T09:07:01.488595+00:00",
+  "desde": "2026-12-11",
+  "ahorro": 41.09,
+  "puntos": 235.6,
+  "publicado": "2026-12-11T14:48:29.020095+01:00"
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "variant_01M8C530JKV8PSM6W88R0JXNPZ",
   "titulo": "Nioh 3 - PS5 - Standard",
