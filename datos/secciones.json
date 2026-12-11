@@ -9,7 +9,7 @@
    "precio": 19.95,
    "descuento": 47,
    "imagen": "https://www.todoconsolas.com/375307-large_default/sid_meiers_civilization_vii_ps5_sp_215253.jpg",
-   "visto": "2026-12-11T12:18:03.338752+00:00"
+   "visto": "2026-12-11T12:33:28.840084+00:00"
   },
   "dff37a70": {
    "clave": "dff37a70",
@@ -20,7 +20,7 @@
    "precio": 19.95,
    "descuento": 29,
    "imagen": "https://www.todoconsolas.com/369795-large_default/borderlands_4_ps5_sp_238095.jpg",
-   "visto": "2026-12-11T12:18:03.338670+00:00"
+   "visto": "2026-12-11T12:33:28.840030+00:00"
   },
   "0996ff2b": {
    "clave": "0996ff2b",
@@ -31,7 +31,7 @@
    "precio": 24.95,
    "descuento": 17,
    "imagen": "https://www.todoconsolas.com/373057-large_default/polloliebre_y_el_tesoro_de_barbapico_ps5_sp_254616.jpg",
-   "visto": "2026-12-11T12:18:03.338497+00:00"
+   "visto": "2026-12-11T12:33:28.839920+00:00"
   },
   "31ce1100": {
    "clave": "31ce1100",
@@ -42,7 +42,7 @@
    "precio": 14.95,
    "descuento": 40,
    "imagen": "https://www.todoconsolas.com/375334-large_default/skull___bones_ps5_sp_194027.jpg",
-   "visto": "2026-12-11T12:18:03.338412+00:00"
+   "visto": "2026-12-11T12:33:28.839865+00:00"
   },
   "44090adb": {
    "clave": "44090adb",
@@ -53,7 +53,7 @@
    "precio": 14.95,
    "descuento": 25,
    "imagen": "https://www.todoconsolas.com/341278-large_default/rainbow_six_siege_x_elite_edition_ps5_sp_241162.jpg",
-   "visto": "2026-12-11T12:18:03.338353+00:00"
+   "visto": "2026-12-11T12:33:28.839837+00:00"
   },
   "d61bb3e3": {
    "clave": "d61bb3e3",
@@ -64,29 +64,183 @@
    "precio": 29.95,
    "descuento": 35,
    "imagen": "https://www.todoconsolas.com/458144-large_default/assassins_creed_shadows_kd_ps5_sp_205935.jpg",
-   "visto": "2026-12-11T12:18:03.338265+00:00"
+   "visto": "2026-12-11T12:33:28.839777+00:00"
   },
-  "fabeb4e4": {
-   "clave": "fabeb4e4",
-   "slug": "monopoly-star-wars-heroes-vs-villains-ps5-sp-fabeb4e4",
-   "titulo": "Monopoly Star Wars Heroes Vs Villains PS5 (SP)",
+  "a8543035": {
+   "clave": "a8543035",
+   "slug": "hot-wheels-infinite-rush-ps5-sp-a8543035",
+   "titulo": "Hot Wheels Infinite Rush PS5 (SP)",
+   "tienda": "TodoConsolas",
+   "plataforma": "PS5",
+   "precio": 34.95,
+   "descuento": 19,
+   "imagen": "https://www.todoconsolas.com/417868-large_default/hot_wheels_infinite_rush_ps5_sp_269644.jpg",
+   "visto": "2026-12-11T12:33:28.839721+00:00"
+  },
+  "461ccfad": {
+   "clave": "461ccfad",
+   "slug": "assassins-creed-mirage-ps5-sp-461ccfad",
+   "titulo": "Assassins Creed Mirage PS5 (SP)",
    "tienda": "TodoConsolas",
    "plataforma": "PS5",
    "precio": 19.95,
-   "descuento": 33,
-   "imagen": "https://www.todoconsolas.com/406540-large_default/monopoly_star_wars_heroes_vs_villains_ps5_sp_262757.jpg",
-   "visto": "2026-12-11T12:18:03.338222+00:00"
+   "descuento": 29,
+   "imagen": "https://www.todoconsolas.com/458153-large_default/assassins_creed_mirage_ps5_sp_161860.jpg",
+   "visto": "2026-12-11T12:33:28.839694+00:00"
   },
-  "b5b5cac0": {
-   "clave": "b5b5cac0",
-   "slug": "avatar-frontiers-of-pandora-from-the-ashes-edition-kd-ps5-sp-b5b5cac0",
-   "titulo": "Avatar Frontiers of Pandora From The Ashes Edition KD PS5 (SP)",
+  "70b037fb": {
+   "clave": "70b037fb",
+   "slug": "star-wars-outlaws-kd-ps5-sp-70b037fb",
+   "titulo": "Star Wars Outlaws KD PS5 (SP)",
    "tienda": "TodoConsolas",
    "plataforma": "PS5",
-   "precio": 27.95,
-   "descuento": 26,
-   "imagen": "https://www.todoconsolas.com/370577-large_default/avatar_frontiers_of_pandora_from_the_ashes_edition_kd_ps5_sp_246856.jpg",
-   "visto": "2026-12-11T12:18:03.338136+00:00"
+   "precio": 15.95,
+   "descuento": 47,
+   "imagen": "https://www.todoconsolas.com/376180-large_default/star_wars_outlaws_kd_ps5_sp_203334.jpg",
+   "visto": "2026-12-11T12:33:28.839667+00:00"
+  },
+  "af16cf74": {
+   "clave": "af16cf74",
+   "slug": "masterchef-el-videojuego-oficial-ps5-sp-af16cf74",
+   "titulo": "Masterchef El Videojuego Oficial PS5 (SP)",
+   "tienda": "TodoConsolas",
+   "plataforma": "PS5",
+   "precio": 24.95,
+   "descuento": 32,
+   "imagen": "https://www.todoconsolas.com/400228-large_default/masterchef_el_videojuego_oficial_ps5_sp_177756.jpg",
+   "visto": "2026-12-11T12:33:28.839640+00:00"
+  },
+  "bc9ddc86": {
+   "clave": "bc9ddc86",
+   "slug": "wwe-2k26-ps5-sp-bc9ddc86",
+   "titulo": "WWE 2K26 PS5 (SP)",
+   "tienda": "TodoConsolas",
+   "plataforma": "PS5",
+   "precio": 24.95,
+   "descuento": 32,
+   "imagen": "https://www.todoconsolas.com/384565-large_default/wwe_2k26_ps5_sp_258539.jpg",
+   "visto": "2026-12-11T12:33:28.839434+00:00"
+  },
+  "5504e738": {
+   "clave": "5504e738",
+   "slug": "mafia-the-old-country-ps5-sp-5504e738",
+   "titulo": "Mafia The Old Country PS5 (SP)",
+   "tienda": "TodoConsolas",
+   "plataforma": "PS5",
+   "precio": 24.95,
+   "descuento": 17,
+   "imagen": "https://www.todoconsolas.com/409680-large_default/mafia_the_old_country_ps5_sp_234676.jpg",
+   "visto": "2026-12-11T12:33:28.839373+00:00"
+  },
+  "5224f47f": {
+   "clave": "5224f47f",
+   "slug": "wuchang-fallen-feathers-ps5-sp-5224f47f",
+   "titulo": "Wuchang Fallen Feathers PS5 (SP)",
+   "tienda": "TodoConsolas",
+   "plataforma": "PS5",
+   "precio": 29.95,
+   "descuento": 19,
+   "imagen": "https://www.todoconsolas.com/400141-large_default/wuchang_fallen_feathers_ps5_sp_264157.jpg",
+   "visto": "2026-12-11T12:33:28.839340+00:00"
+  },
+  "aa7d6704": {
+   "clave": "aa7d6704",
+   "slug": "empire-gaming-2024-icarus-s17-auriculares-para-juegos-rgb-pa-aa7d6704",
+   "titulo": "Empire Gaming – 2024 – Icarus S17 Auriculares para Juegos RGB – para PS5, PS4, Xbox One/Series, PC, Mac, Smartphones, tabletas – Mando a Distancia - Micrófono felxible – Blanco",
+   "tienda": "Amazon",
+   "plataforma": "PS5",
+   "precio": 14.24,
+   "descuento": 29,
+   "imagen": "https://m.media-amazon.com/images/I/61pFUXceR9L._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838994+00:00"
+  },
+  "2d80bbaf": {
+   "clave": "2d80bbaf",
+   "slug": "turtle-beach-recon-70-negro-xbox-auriculares-multiplataforma-2d80bbaf",
+   "titulo": "Turtle Beach Recon 70 Negro Xbox Auriculares Multiplataforma para Juegos for Xbox Series X o S, Xbox One, PS5, PS4, PC y Mobile",
+   "tienda": "Amazon",
+   "plataforma": "PS5",
+   "precio": 24.99,
+   "descuento": 29,
+   "imagen": "https://m.media-amazon.com/images/I/71vqZp7tdAL._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838940+00:00"
+  },
+  "26e68cfe": {
+   "clave": "26e68cfe",
+   "slug": "avatar-frontiers-of-pandora-from-the-ashes-edition-ps5-26e68cfe",
+   "titulo": "Avatar: Frontiers of Pandora From the Ashes Edition (PS5)",
+   "tienda": "Amazon",
+   "plataforma": "PS5",
+   "precio": 19.9,
+   "descuento": 50,
+   "imagen": "https://m.media-amazon.com/images/I/81h4+SKWShL._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838576+00:00"
+  },
+  "4de87a21": {
+   "clave": "4de87a21",
+   "slug": "stupid-never-dies-ps5-4de87a21",
+   "titulo": "Stupid Never Dies - PS5",
+   "tienda": "Amazon",
+   "plataforma": "PS5",
+   "precio": 32.8,
+   "descuento": 34,
+   "imagen": "https://m.media-amazon.com/images/I/81jkh3PNYGL._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838534+00:00"
+  },
+  "c6c9e2b0": {
+   "clave": "c6c9e2b0",
+   "slug": "logitech-g-g29-volante-y-pedales-de-carrera-force-feedback-p-c6c9e2b0",
+   "titulo": "Logitech G G29 Volante y Pedales de Carrera, Force Feedback, para PS5, PS4, PC y MAC y Palanca de Cambio para Volante, 6 Velocidades, Marcha Atrás a Presion, Acero y Cuero auténtico",
+   "tienda": "Amazon",
+   "plataforma": "PS5",
+   "precio": 219.35,
+   "descuento": 45,
+   "imagen": "https://m.media-amazon.com/images/I/5102Tgj1J-L._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838503+00:00"
+  },
+  "2185bff8": {
+   "clave": "2185bff8",
+   "slug": "logitech-g-g29-se-driving-force-volante-de-carreras-ps5-ps4-2185bff8",
+   "titulo": "Logitech G G29 SE Driving Force, Volante de Carreras PS5, PS4 y PC, Negro",
+   "tienda": "Amazon",
+   "plataforma": "PS5",
+   "precio": 209.0,
+   "descuento": 16,
+   "imagen": "https://m.media-amazon.com/images/I/71+2ayyCN7L._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838461+00:00"
+  },
+  "c62388e1": {
+   "clave": "c62388e1",
+   "slug": "steelseries-arctis-nova-5-cascos-gaming-inalambricos-pc-ps5-c62388e1",
+   "titulo": "SteelSeries Arctis Nova 5 Cascos gaming inalámbricos PC, PS5, Switch 2, móvil - Controladores magnéticos de neodimio - Más de 100 preajustes de audio - Batería de 60h - 2,4 GHz o BT - Micro Gen2.X",
+   "tienda": "Amazon",
+   "plataforma": "PS5",
+   "precio": 95.83,
+   "descuento": 32,
+   "imagen": "https://m.media-amazon.com/images/I/61Z0RvmmCSL._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838251+00:00"
+  },
+  "a7ad5d3b": {
+   "clave": "a7ad5d3b",
+   "slug": "gxtrust-forta-cascos-ps5-licencia-oficial-para-playstation-5-a7ad5d3b",
+   "titulo": "GXTrust Forta Cascos PS5 Licencia Oficial para PlayStation 5, Azul",
+   "tienda": "Amazon",
+   "plataforma": "PS5",
+   "precio": 30.49,
+   "descuento": 39,
+   "imagen": "https://m.media-amazon.com/images/I/71olwHwXn3L._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.837966+00:00"
+  },
+  "aedbcfa8": {
+   "clave": "aedbcfa8",
+   "slug": "alan-wake-2-deluxe-edition-ps5-aedbcfa8",
+   "titulo": "Alan Wake 2 Deluxe Edition - PS5",
+   "tienda": "Amazon",
+   "plataforma": "PS5",
+   "precio": 22.95,
+   "descuento": 21,
+   "imagen": "https://m.media-amazon.com/images/I/81g+jALGr-L._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.837935+00:00"
   },
   "96406f04": {
    "clave": "96406f04",
@@ -98,193 +252,6 @@
    "descuento": 17,
    "imagen": "https://www.todoconsolas.com/368355-large_default/tadeo_jones_3_la_tabla_esmeralda___el_legado_del_sol_de_occidente_ps5_sp_253015.jpg",
    "visto": "2026-12-11T12:18:03.338048+00:00"
-  },
-  "d08abaa3": {
-   "clave": "d08abaa3",
-   "slug": "nba-2k27-ps5-sp-d08abaa3",
-   "titulo": "NBA 2K27 PS5 (SP)",
-   "tienda": "TodoConsolas",
-   "plataforma": "PS5",
-   "precio": 39.95,
-   "descuento": 43,
-   "imagen": "https://www.todoconsolas.com/425171-large_default/nba_2k27_ps5_sp_273695.jpg",
-   "visto": "2026-12-11T12:18:03.337961+00:00"
-  },
-  "a8543035": {
-   "clave": "a8543035",
-   "slug": "hot-wheels-infinite-rush-ps5-sp-a8543035",
-   "titulo": "Hot Wheels Infinite Rush PS5 (SP)",
-   "tienda": "TodoConsolas",
-   "plataforma": "PS5",
-   "precio": 34.95,
-   "descuento": 19,
-   "imagen": "https://www.todoconsolas.com/417868-large_default/hot_wheels_infinite_rush_ps5_sp_269644.jpg",
-   "visto": "2026-12-11T12:18:03.337876+00:00"
-  },
-  "461ccfad": {
-   "clave": "461ccfad",
-   "slug": "assassins-creed-mirage-ps5-sp-461ccfad",
-   "titulo": "Assassins Creed Mirage PS5 (SP)",
-   "tienda": "TodoConsolas",
-   "plataforma": "PS5",
-   "precio": 19.95,
-   "descuento": 29,
-   "imagen": "https://www.todoconsolas.com/458153-large_default/assassins_creed_mirage_ps5_sp_161860.jpg",
-   "visto": "2026-12-11T12:18:03.337832+00:00"
-  },
-  "70b037fb": {
-   "clave": "70b037fb",
-   "slug": "star-wars-outlaws-kd-ps5-sp-70b037fb",
-   "titulo": "Star Wars Outlaws KD PS5 (SP)",
-   "tienda": "TodoConsolas",
-   "plataforma": "PS5",
-   "precio": 15.95,
-   "descuento": 47,
-   "imagen": "https://www.todoconsolas.com/376180-large_default/star_wars_outlaws_kd_ps5_sp_203334.jpg",
-   "visto": "2026-12-11T12:18:03.337747+00:00"
-  },
-  "af16cf74": {
-   "clave": "af16cf74",
-   "slug": "masterchef-el-videojuego-oficial-ps5-sp-af16cf74",
-   "titulo": "Masterchef El Videojuego Oficial PS5 (SP)",
-   "tienda": "TodoConsolas",
-   "plataforma": "PS5",
-   "precio": 24.95,
-   "descuento": 32,
-   "imagen": "https://www.todoconsolas.com/400228-large_default/masterchef_el_videojuego_oficial_ps5_sp_177756.jpg",
-   "visto": "2026-12-11T12:18:03.337704+00:00"
-  },
-  "5504e738": {
-   "clave": "5504e738",
-   "slug": "mafia-the-old-country-ps5-sp-5504e738",
-   "titulo": "Mafia The Old Country PS5 (SP)",
-   "tienda": "TodoConsolas",
-   "plataforma": "PS5",
-   "precio": 24.95,
-   "descuento": 17,
-   "imagen": "https://www.todoconsolas.com/409680-large_default/mafia_the_old_country_ps5_sp_234676.jpg",
-   "visto": "2026-12-11T12:18:03.337532+00:00"
-  },
-  "bc9ddc86": {
-   "clave": "bc9ddc86",
-   "slug": "wwe-2k26-ps5-sp-bc9ddc86",
-   "titulo": "WWE 2K26 PS5 (SP)",
-   "tienda": "TodoConsolas",
-   "plataforma": "PS5",
-   "precio": 24.95,
-   "descuento": 32,
-   "imagen": "https://www.todoconsolas.com/384565-large_default/wwe_2k26_ps5_sp_258539.jpg",
-   "visto": "2026-12-11T12:18:03.337392+00:00"
-  },
-  "591d2741": {
-   "clave": "591d2741",
-   "slug": "killing-floor-3-day-one-edition-ps5-sp-591d2741",
-   "titulo": "Killing Floor 3 Day One Edition PS5 (SP)",
-   "tienda": "TodoConsolas",
-   "plataforma": "PS5",
-   "precio": 11.95,
-   "descuento": 60,
-   "imagen": "https://www.todoconsolas.com/367994-large_default/killing_floor_3_day_one_edition_ps5_sp_223008.jpg",
-   "visto": "2026-12-11T12:18:03.337332+00:00"
-  },
-  "aa7d6704": {
-   "clave": "aa7d6704",
-   "slug": "empire-gaming-2024-icarus-s17-auriculares-para-juegos-rgb-pa-aa7d6704",
-   "titulo": "Empire Gaming – 2024 – Icarus S17 Auriculares para Juegos RGB – para PS5, PS4, Xbox One/Series, PC, Mac, Smartphones, tabletas – Mando a Distancia - Micrófono felxible – Blanco",
-   "tienda": "Amazon",
-   "plataforma": "PS5",
-   "precio": 14.24,
-   "descuento": 29,
-   "imagen": "https://m.media-amazon.com/images/I/61pFUXceR9L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.337076+00:00"
-  },
-  "2d80bbaf": {
-   "clave": "2d80bbaf",
-   "slug": "turtle-beach-recon-70-negro-xbox-auriculares-multiplataforma-2d80bbaf",
-   "titulo": "Turtle Beach Recon 70 Negro Xbox Auriculares Multiplataforma para Juegos for Xbox Series X o S, Xbox One, PS5, PS4, PC y Mobile",
-   "tienda": "Amazon",
-   "plataforma": "PS5",
-   "precio": 24.99,
-   "descuento": 29,
-   "imagen": "https://m.media-amazon.com/images/I/71vqZp7tdAL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.337027+00:00"
-  },
-  "4de87a21": {
-   "clave": "4de87a21",
-   "slug": "stupid-never-dies-ps5-4de87a21",
-   "titulo": "Stupid Never Dies - PS5",
-   "tienda": "Amazon",
-   "plataforma": "PS5",
-   "precio": 32.8,
-   "descuento": 34,
-   "imagen": "https://m.media-amazon.com/images/I/81jkh3PNYGL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336569+00:00"
-  },
-  "26e68cfe": {
-   "clave": "26e68cfe",
-   "slug": "avatar-frontiers-of-pandora-from-the-ashes-edition-ps5-26e68cfe",
-   "titulo": "Avatar: Frontiers of Pandora From the Ashes Edition (PS5)",
-   "tienda": "Amazon",
-   "plataforma": "PS5",
-   "precio": 19.9,
-   "descuento": 50,
-   "imagen": "https://m.media-amazon.com/images/I/81h4+SKWShL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336529+00:00"
-  },
-  "2185bff8": {
-   "clave": "2185bff8",
-   "slug": "logitech-g-g29-se-driving-force-volante-de-carreras-ps5-ps4-2185bff8",
-   "titulo": "Logitech G G29 SE Driving Force, Volante de Carreras PS5, PS4 y PC, Negro",
-   "tienda": "Amazon",
-   "plataforma": "PS5",
-   "precio": 209.0,
-   "descuento": 16,
-   "imagen": "https://m.media-amazon.com/images/I/71+2ayyCN7L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336470+00:00"
-  },
-  "c6c9e2b0": {
-   "clave": "c6c9e2b0",
-   "slug": "logitech-g-g29-volante-y-pedales-de-carrera-force-feedback-p-c6c9e2b0",
-   "titulo": "Logitech G G29 Volante y Pedales de Carrera, Force Feedback, para PS5, PS4, PC y MAC y Palanca de Cambio para Volante, 6 Velocidades, Marcha Atrás a Presion, Acero y Cuero auténtico",
-   "tienda": "Amazon",
-   "plataforma": "PS5",
-   "precio": 219.98,
-   "descuento": 45,
-   "imagen": "https://m.media-amazon.com/images/I/5102Tgj1J-L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336425+00:00"
-  },
-  "c62388e1": {
-   "clave": "c62388e1",
-   "slug": "steelseries-arctis-nova-5-cascos-gaming-inalambricos-pc-ps5-c62388e1",
-   "titulo": "SteelSeries Arctis Nova 5 Cascos gaming inalámbricos PC, PS5, Switch 2, móvil - Controladores magnéticos de neodimio - Más de 100 preajustes de audio - Batería de 60h - 2,4 GHz o BT - Micro Gen2.X",
-   "tienda": "Amazon",
-   "plataforma": "PS5",
-   "precio": 95.83,
-   "descuento": 32,
-   "imagen": "https://m.media-amazon.com/images/I/61Z0RvmmCSL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336170+00:00"
-  },
-  "a7ad5d3b": {
-   "clave": "a7ad5d3b",
-   "slug": "gxtrust-forta-cascos-ps5-licencia-oficial-para-playstation-5-a7ad5d3b",
-   "titulo": "GXTrust Forta Cascos PS5 Licencia Oficial para PlayStation 5, Azul",
-   "tienda": "Amazon",
-   "plataforma": "PS5",
-   "precio": 30.49,
-   "descuento": 39,
-   "imagen": "https://m.media-amazon.com/images/I/71olwHwXn3L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335755+00:00"
-  },
-  "aedbcfa8": {
-   "clave": "aedbcfa8",
-   "slug": "alan-wake-2-deluxe-edition-ps5-aedbcfa8",
-   "titulo": "Alan Wake 2 Deluxe Edition - PS5",
-   "tienda": "Amazon",
-   "plataforma": "PS5",
-   "precio": 22.95,
-   "descuento": 21,
-   "imagen": "https://m.media-amazon.com/images/I/81g+jALGr-L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335554+00:00"
   },
   "680d4cd3": {
    "clave": "680d4cd3",
@@ -329,6 +296,39 @@
    "descuento": 41,
    "imagen": "https://assets.wakkap.com/image/6a4b69ae56edf60011520348/s-l1600-7.webp",
    "visto": "2026-12-11T11:48:25.392483+00:00"
+  },
+  "7c0d5b3a": {
+   "clave": "7c0d5b3a",
+   "slug": "ps5-final-fantasy-tactics-the-ivalice-chronicles-7c0d5b3a",
+   "titulo": "PS5 Final Fantasy Tactics - The Ivalice Chronicles",
+   "tienda": "MediaMarkt",
+   "plataforma": "PS5",
+   "precio": 24.9,
+   "descuento": 44,
+   "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_156001616/fee_1500_1500_png",
+   "visto": "2026-12-11T09:07:01.484265+00:00"
+  },
+  "b8065167": {
+   "clave": "b8065167",
+   "slug": "ps5-my-fantastic-ranch-b8065167",
+   "titulo": "PS5 My Fantastic Ranch",
+   "tienda": "MediaMarkt",
+   "plataforma": "PS5",
+   "precio": 6.99,
+   "descuento": 77,
+   "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_98854320/fee_1500_1500_png",
+   "visto": "2026-12-11T09:07:01.476756+00:00"
+  },
+  "8f23d272": {
+   "clave": "8f23d272",
+   "slug": "ps5-nioh-collection-1-2-8f23d272",
+   "titulo": "PS5 Nioh Collection 1 + 2",
+   "tienda": "MediaMarkt",
+   "plataforma": "PS5",
+   "precio": 29.9,
+   "descuento": 63,
+   "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_99704816/fee_1500_1500_png",
+   "visto": "2026-12-11T09:07:01.469292+00:00"
   }
  },
  "ps4": {
@@ -341,7 +341,7 @@
    "precio": 29.95,
    "descuento": 30,
    "imagen": "https://www.todoconsolas.com/423148-large_default/red_dead_redemption_ps4_sp_183782.jpg",
-   "visto": "2026-12-11T12:18:03.337576+00:00"
+   "visto": "2026-12-11T12:33:28.839556+00:00"
   },
   "c46b3d39": {
    "clave": "c46b3d39",
@@ -352,7 +352,7 @@
    "precio": 19.95,
    "descuento": 29,
    "imagen": "https://www.todoconsolas.com/395532-large_default/gta_the_trilogy_the_definitive_edition_ps4_sp_142059.jpg",
-   "visto": "2026-12-11T12:18:03.337486+00:00"
+   "visto": "2026-12-11T12:33:28.839526+00:00"
   },
   "e7ff5d5d": {
    "clave": "e7ff5d5d",
@@ -363,7 +363,7 @@
    "precio": 19.9,
    "descuento": 62,
    "imagen": "https://assets.wakkap.com/image/6181589ed079e3000e1b272d/2107231631-n-ps4sj22.jpeg",
-   "visto": "2026-12-11T12:18:03.285771+00:00"
+   "visto": "2026-12-11T12:33:28.799091+00:00"
   },
   "9a3980f7": {
    "clave": "9a3980f7",
@@ -664,17 +664,6 @@
   }
  },
  "switch-2": {
-  "9ca72883": {
-   "clave": "9ca72883",
-   "slug": "gxtrust-muta-mando-inalambrico-nintendo-switch-2-pc-android-9ca72883",
-   "titulo": "GXTrust Muta Mando Inalámbrico Nintendo Switch 2 / PC / Android, Negro",
-   "tienda": "Amazon",
-   "plataforma": "Switch 2",
-   "precio": 27.99,
-   "descuento": 30,
-   "imagen": "https://m.media-amazon.com/images/I/718ZbR1mF1L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336849+00:00"
-  },
   "2274ca2b": {
    "clave": "2274ca2b",
    "slug": "turtle-beach-rematch-mando-inalambrico-mario-luigi-nintendo-2274ca2b",
@@ -684,18 +673,18 @@
    "precio": 39.99,
    "descuento": 38,
    "imagen": "https://m.media-amazon.com/images/I/61sP0xyyhKL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336760+00:00"
+   "visto": "2026-12-11T12:33:28.838804+00:00"
   },
-  "374b24ec": {
-   "clave": "374b24ec",
-   "slug": "elago-estuche-portacartuchos-para-nintendo-switch-2-oled-lit-374b24ec",
-   "titulo": "elago Estuche Portacartuchos para Nintendo Switch 2/OLED/Lite (NW5)",
+  "9ca72883": {
+   "clave": "9ca72883",
+   "slug": "gxtrust-muta-mando-inalambrico-nintendo-switch-2-pc-android-9ca72883",
+   "titulo": "GXTrust Muta Mando Inalámbrico Nintendo Switch 2 / PC / Android, Negro",
    "tienda": "Amazon",
    "plataforma": "Switch 2",
-   "precio": 12.26,
-   "descuento": 23,
-   "imagen": "https://m.media-amazon.com/images/I/61Tu3KtDeLL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336354+00:00"
+   "precio": 27.99,
+   "descuento": 30,
+   "imagen": "https://m.media-amazon.com/images/I/718ZbR1mF1L._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838703+00:00"
   },
   "409e2158": {
    "clave": "409e2158",
@@ -706,7 +695,18 @@
    "precio": 9.79,
    "descuento": 29,
    "imagen": "https://m.media-amazon.com/images/I/71TPNkYhpgL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336312+00:00"
+   "visto": "2026-12-11T12:33:28.838429+00:00"
+  },
+  "374b24ec": {
+   "clave": "374b24ec",
+   "slug": "elago-estuche-portacartuchos-para-nintendo-switch-2-oled-lit-374b24ec",
+   "titulo": "elago Estuche Portacartuchos para Nintendo Switch 2/OLED/Lite (NW5)",
+   "tienda": "Amazon",
+   "plataforma": "Switch 2",
+   "precio": 12.26,
+   "descuento": 23,
+   "imagen": "https://m.media-amazon.com/images/I/61Tu3KtDeLL._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838398+00:00"
   },
   "678f9fba": {
    "clave": "678f9fba",
@@ -717,7 +717,7 @@
    "precio": 13.29,
    "descuento": 22,
    "imagen": "https://m.media-amazon.com/images/I/81t1YAoLl9L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336266+00:00"
+   "visto": "2026-12-11T12:33:28.838366+00:00"
   },
   "43dcfc69": {
    "clave": "43dcfc69",
@@ -728,7 +728,7 @@
    "precio": 14.99,
    "descuento": 40,
    "imagen": "https://m.media-amazon.com/images/I/71AQO1Vfl-L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336099+00:00"
+   "visto": "2026-12-11T12:33:28.838036+00:00"
   },
   "4aae2bba": {
    "clave": "4aae2bba",
@@ -739,7 +739,7 @@
    "precio": 18.32,
    "descuento": 26,
    "imagen": "https://m.media-amazon.com/images/I/710-G9UKs4L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335713+00:00"
+   "visto": "2026-12-11T12:33:28.838007+00:00"
   },
   "d2f2eb97": {
    "clave": "d2f2eb97",
@@ -750,7 +750,7 @@
    "precio": 7.13,
    "descuento": 35,
    "imagen": "https://m.media-amazon.com/images/I/71rcKnfiVLL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335641+00:00"
+   "visto": "2026-12-11T12:33:28.837904+00:00"
   },
   "c73758d8": {
    "clave": "c73758d8",
@@ -761,7 +761,18 @@
    "precio": 9.99,
    "descuento": 29,
    "imagen": "https://m.media-amazon.com/images/I/81IpHIn8fBL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335510+00:00"
+   "visto": "2026-12-11T12:33:28.837796+00:00"
+  },
+  "c8249c56": {
+   "clave": "c8249c56",
+   "slug": "ea-sports-fctm-27-edicion-estandar-nintendo-switch-2-llave-d-c8249c56",
+   "titulo": "EA SPORTS FC™ 27 - Edición Estándar Nintendo Switch 2 Llave de Juego",
+   "tienda": "Amazon",
+   "plataforma": "Switch 2",
+   "precio": 52.76,
+   "descuento": 25,
+   "imagen": "https://m.media-amazon.com/images/I/81UiDRcFDaL._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.837621+00:00"
   },
   "b6220fae": {
    "clave": "b6220fae",
@@ -982,17 +993,6 @@
    "descuento": 25,
    "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178772739/fee_1500_1500_png",
    "visto": "2026-12-11T09:32:53.592924+00:00"
-  },
-  "e202b3b1": {
-   "clave": "e202b3b1",
-   "slug": "nintendo-switch-2-hot-wheels-infinite-rush-game-key-card-e202b3b1",
-   "titulo": "Nintendo Switch 2 Hot Wheels Infinite Rush (Game Key Card)",
-   "tienda": "MediaMarkt",
-   "plataforma": "Switch 2",
-   "precio": 30.9,
-   "descuento": 16,
-   "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178048931/fee_1500_1500_png",
-   "visto": "2026-12-11T09:32:53.592806+00:00"
   }
  },
  "switch": {
@@ -1005,7 +1005,7 @@
    "precio": 49.9,
    "descuento": 17,
    "imagen": "https://static.carrefour.es/hd_350x_/crs/cdn_static/catalog/hd/747090_00_1.jpg",
-   "visto": "2026-12-11T12:18:03.337168+00:00"
+   "visto": "2026-12-11T12:33:28.839036+00:00"
   },
   "0b25a28f": {
    "clave": "0b25a28f",
@@ -1016,7 +1016,7 @@
    "precio": 18.99,
    "descuento": 21,
    "imagen": "https://m.media-amazon.com/images/I/71Q3g7PU9BL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336619+00:00"
+   "visto": "2026-12-11T12:33:28.838667+00:00"
   },
   "8b0cd48d": {
    "clave": "8b0cd48d",
@@ -1027,7 +1027,7 @@
    "precio": 7.12,
    "descuento": 40,
    "imagen": "https://m.media-amazon.com/images/I/71GdvFeKavL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335969+00:00"
+   "visto": "2026-12-11T12:33:28.838067+00:00"
   },
   "f1f965a5": {
    "clave": "f1f965a5",
@@ -1337,7 +1337,7 @@
    "precio": 34.95,
    "descuento": 19,
    "imagen": "https://www.todoconsolas.com/417968-large_default/hot_wheels_infinite_rush_xbox_series_sp_269645.jpg",
-   "visto": "2026-12-11T12:18:03.338582+00:00"
+   "visto": "2026-12-11T12:33:28.839975+00:00"
   },
   "cbd003ad": {
    "clave": "cbd003ad",
@@ -1348,7 +1348,7 @@
    "precio": 39.95,
    "descuento": 43,
    "imagen": "https://www.todoconsolas.com/425172-large_default/nba_2k27_xbox_series_sp_273696.jpg",
-   "visto": "2026-12-11T12:18:03.337919+00:00"
+   "visto": "2026-12-11T12:33:28.839749+00:00"
   },
   "af6204e7": {
    "clave": "af6204e7",
@@ -1359,7 +1359,18 @@
    "precio": 49.95,
    "descuento": 21,
    "imagen": "https://www.todoconsolas.com/458858-large_default/mando_microsoft_wireless_carbon_black_xbox_series_one_pc_283594.jpg",
-   "visto": "2026-12-11T12:18:03.337286+00:00"
+   "visto": "2026-12-11T12:33:28.839464+00:00"
+  },
+  "cd19fe09": {
+   "clave": "cd19fe09",
+   "slug": "gamesir-g7-se-mando-con-cable-para-xbox-series-x-s-xbox-one-cd19fe09",
+   "titulo": "GameSir G7 SE Mando con Cable para Xbox Series X|S, Xbox One & Windows 10/11, Plug and Play Gamepad para Juegos con Joysticks de Efecto Hall, Conector de Audio de 3,5 mm (Blanco)",
+   "tienda": "Amazon",
+   "plataforma": "Xbox Series",
+   "precio": 47.99,
+   "descuento": 20,
+   "imagen": "https://m.media-amazon.com/images/I/51KL3KdKLkL._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838738+00:00"
   },
   "be9ec4f4": {
    "clave": "be9ec4f4",
@@ -1370,18 +1381,18 @@
    "precio": 43.31,
    "descuento": 28,
    "imagen": "https://m.media-amazon.com/images/I/61edl5QGq4L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336717+00:00"
+   "visto": "2026-12-11T12:33:28.838623+00:00"
   },
-  "c4377b85": {
-   "clave": "c4377b85",
-   "slug": "gamesir-g7-se-mando-con-cable-para-xbox-series-x-s-xbox-one-c4377b85",
-   "titulo": "GameSir G7 SE Mando con Cable para Xbox Series X|S, Xbox One & Windows 10/11, Plug and Play Gamepad para Juegos con Joysticks de Efecto Hall, Conector de Audio de 3,5 mm (Azul)",
+  "ee6f063b": {
+   "clave": "ee6f063b",
+   "slug": "gears-of-war-e-day-xbox-series-x-disco-fisico-descarga-de-co-ee6f063b",
+   "titulo": "Gears of War: E-Day – XBOX Series X | Disco físico + descarga de contenido requerida",
    "tienda": "Amazon",
    "plataforma": "Xbox Series",
-   "precio": 47.99,
-   "descuento": 20,
-   "imagen": "https://m.media-amazon.com/images/I/61L7REgitEL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336668+00:00"
+   "precio": 40.99,
+   "descuento": 41,
+   "imagen": "https://m.media-amazon.com/images/I/81dIUCsGh7L._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.837582+00:00"
   },
   "2de83596": {
    "clave": "2de83596",
@@ -1392,7 +1403,7 @@
    "precio": 9.99,
    "descuento": 50,
    "imagen": "https://gaming-cdn.com/images/products/14275/616x353/arkanoid-eternal-battle-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1738596133",
-   "visto": "2026-12-11T12:18:03.335196+00:00"
+   "visto": "2026-12-11T12:33:28.837547+00:00"
   },
   "94a2bf1d": {
    "clave": "94a2bf1d",
@@ -1403,7 +1414,7 @@
    "precio": 16.99,
    "descuento": 74,
    "imagen": "https://gaming-cdn.com/images/products/14383/616x353/lego-2k-drive-awesome-edition-awesome-edition-xbox-series-x-s-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1738595099",
-   "visto": "2026-12-11T12:18:03.335156+00:00"
+   "visto": "2026-12-11T12:33:28.837520+00:00"
   },
   "04ce86cd": {
    "clave": "04ce86cd",
@@ -1414,7 +1425,7 @@
    "precio": 9.99,
    "descuento": 60,
    "imagen": "https://gaming-cdn.com/images/products/15963/616x353/survivor-castaway-island-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739354224",
-   "visto": "2026-12-11T12:18:03.335115+00:00"
+   "visto": "2026-12-11T12:33:28.837491+00:00"
   },
   "d41abe33": {
    "clave": "d41abe33",
@@ -1425,7 +1436,7 @@
    "precio": 9.99,
    "descuento": 50,
    "imagen": "https://gaming-cdn.com/images/products/10495/616x353/olliolli-world-xbox-one-xbox-series-x-s-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739378249",
-   "visto": "2026-12-11T12:18:03.335072+00:00"
+   "visto": "2026-12-11T12:33:28.837461+00:00"
   },
   "093bcdda": {
    "clave": "093bcdda",
@@ -1436,7 +1447,7 @@
    "precio": 9.99,
    "descuento": 88,
    "imagen": "https://gaming-cdn.com/images/products/9901/616x353/battlefield-2042-cross-gen-ultimate-cross-gen-ultimate-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739373913",
-   "visto": "2026-12-11T12:18:03.334818+00:00"
+   "visto": "2026-12-11T12:33:28.837277+00:00"
   },
   "2bdd0d68": {
    "clave": "2bdd0d68",
@@ -1570,6 +1581,17 @@
    "imagen": "https://static.xtralife.com/conversions/MYC3-44MM345875-fullhd_w1920_h1080_q75-xboxbeyondskyutopia2-1630656546.png",
    "visto": "2026-12-11T11:48:25.170769+00:00"
   },
+  "c4377b85": {
+   "clave": "c4377b85",
+   "slug": "gamesir-g7-se-mando-con-cable-para-xbox-series-x-s-xbox-one-c4377b85",
+   "titulo": "GameSir G7 SE Mando con Cable para Xbox Series X|S, Xbox One & Windows 10/11, Plug and Play Gamepad para Juegos con Joysticks de Efecto Hall, Conector de Audio de 3,5 mm (Azul)",
+   "tienda": "Amazon",
+   "plataforma": "Xbox Series",
+   "precio": 47.99,
+   "descuento": 20,
+   "imagen": "https://m.media-amazon.com/images/I/61L7REgitEL._AC_UY218_.jpg",
+   "visto": "2026-12-11T04:33:11.818903+00:00"
+  },
   "a6c3e454": {
    "clave": "a6c3e454",
    "slug": "gamesir-g7-se-mando-con-cable-para-xbox-series-x-s-xbox-one-a6c3e454",
@@ -1591,17 +1613,6 @@
    "descuento": 20,
    "imagen": "https://m.media-amazon.com/images/I/71svKYpuyeL._AC_UY218_.jpg",
    "visto": "2026-12-10T12:33:27.287540+00:00"
-  },
-  "ee6f063b": {
-   "clave": "ee6f063b",
-   "slug": "gears-of-war-e-day-xbox-series-x-disco-fisico-descarga-de-co-ee6f063b",
-   "titulo": "Gears of War: E-Day – XBOX Series X | Disco físico + descarga de contenido requerida",
-   "tienda": "Amazon",
-   "plataforma": "Xbox Series",
-   "precio": 40.99,
-   "descuento": 41,
-   "imagen": "https://m.media-amazon.com/images/I/81dIUCsGh7L._AC_UY218_.jpg",
-   "visto": "2026-12-10T12:33:27.287204+00:00"
   },
   "74de5b12": {
    "clave": "74de5b12",
@@ -1646,17 +1657,6 @@
    "descuento": 51,
    "imagen": "https://static.xtralife.com/conversions/5RCJ-470X475359-fullhd_w1920_h1080_q75-xboxduskborn-1706001579.png",
    "visto": "2026-12-08T09:03:36.581234+00:00"
-  },
-  "4fe800b3": {
-   "clave": "4fe800b3",
-   "slug": "call-of-duty-modern-warfare-iii-4fe800b3",
-   "titulo": "Call of Duty: Modern Warfare III",
-   "tienda": "Xtralife",
-   "plataforma": "Xbox Series",
-   "precio": 39.95,
-   "descuento": 43,
-   "imagen": "https://static.xtralife.com/conversions/0MCD-MNP2460356-fullhd_w1920_h1080_q75-codmw3xx-1692344933.png",
-   "visto": "2026-12-08T09:03:36.574271+00:00"
   }
  },
  "pc": {
@@ -1669,7 +1669,7 @@
    "precio": 13.49,
    "descuento": 46,
    "imagen": "https://gaming-cdn.com/images/products/21989/616x353/sprawl-zero-pc-steam-cover.jpg?v=1788936584",
-   "visto": "2026-12-11T12:18:03.335030+00:00"
+   "visto": "2026-12-11T12:33:28.837432+00:00"
   },
   "1c2b9442": {
    "clave": "1c2b9442",
@@ -1680,7 +1680,7 @@
    "precio": 9.49,
    "descuento": 51,
    "imagen": "https://gaming-cdn.com/images/products/23128/616x353/gaucho-and-the-grassland-pc-steam-cover.jpg?v=1783075161",
-   "visto": "2026-12-11T12:18:03.334989+00:00"
+   "visto": "2026-12-11T12:33:28.837404+00:00"
   },
   "a41fbf10": {
    "clave": "a41fbf10",
@@ -1691,7 +1691,7 @@
    "precio": 14.99,
    "descuento": 79,
    "imagen": "https://gaming-cdn.com/images/products/21925/616x353/spellcasters-chronicles-architect-pack-pc-steam-cover.jpg?v=1772191078",
-   "visto": "2026-12-11T12:18:03.334947+00:00"
+   "visto": "2026-12-11T12:33:28.837374+00:00"
   },
   "33ace37e": {
    "clave": "33ace37e",
@@ -1702,7 +1702,7 @@
    "precio": 14.99,
    "descuento": 63,
    "imagen": "https://gaming-cdn.com/images/products/14238/616x353/hot-wheels-unleashed-2-turbocharged-pc-juego-steam-cover.jpg?v=1697807166",
-   "visto": "2026-12-11T12:18:03.334906+00:00"
+   "visto": "2026-12-11T12:33:28.837345+00:00"
   },
   "8563d277": {
    "clave": "8563d277",
@@ -1713,7 +1713,7 @@
    "precio": 15.99,
    "descuento": 58,
    "imagen": "https://gaming-cdn.com/images/products/20130/616x353/little-big-adventure-twinsen-s-quest-digital-deluxe-edition-pc-steam-cover.jpg?v=1755532080",
-   "visto": "2026-12-11T12:18:03.334863+00:00"
+   "visto": "2026-12-11T12:33:28.837313+00:00"
   },
   "2fca734a": {
    "clave": "2fca734a",
@@ -1724,7 +1724,7 @@
    "precio": 15.99,
    "descuento": 84,
    "imagen": "https://gaming-cdn.com/images/products/15005/616x353/ea-sports-fc-24-12000-fc-points-12000-fc-pc-juego-ea-app-cover.jpg?v=1718719093",
-   "visto": "2026-12-11T12:18:03.334771+00:00"
+   "visto": "2026-12-11T12:33:28.837243+00:00"
   },
   "5bf08bb5": {
    "clave": "5bf08bb5",
@@ -1735,7 +1735,7 @@
    "precio": 29.99,
    "descuento": 57,
    "imagen": "https://gaming-cdn.com/images/products/6358/616x353/vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-cover.jpg?v=1780989267",
-   "visto": "2026-12-11T12:18:03.334724+00:00"
+   "visto": "2026-12-11T12:33:28.837203+00:00"
   },
   "55f5e28f": {
    "clave": "55f5e28f",
@@ -1746,7 +1746,7 @@
    "precio": 8.99,
    "descuento": 82,
    "imagen": "https://gaming-cdn.com/images/products/15004/616x353/ea-sports-fc-24-5900-fc-points-5900-fc-pc-juego-ea-app-cover.jpg?v=1718719089",
-   "visto": "2026-12-11T12:18:03.334676+00:00"
+   "visto": "2026-12-11T12:33:28.837153+00:00"
   },
   "d9a72a0d": {
    "clave": "d9a72a0d",
@@ -1757,7 +1757,7 @@
    "precio": 11.99,
    "descuento": 59,
    "imagen": "https://gaming-cdn.com/images/products/12335/616x353/no-more-room-in-hell-2-pc-steam-cover.jpg?v=1787643061",
-   "visto": "2026-12-11T12:18:03.334616+00:00"
+   "visto": "2026-12-11T12:33:28.837100+00:00"
   },
   "1abf01db": {
    "clave": "1abf01db",
@@ -2192,6 +2192,39 @@
   }
  },
  "retro/mini-consolas": {
+  "4058dc89": {
+   "clave": "4058dc89",
+   "slug": "atari-2600-pac-man-edition-4058dc89",
+   "titulo": "Atari 2600+ Pac-Man Edition",
+   "tienda": "TodoConsolas",
+   "plataforma": "",
+   "precio": 109.95,
+   "descuento": 21,
+   "imagen": "https://www.todoconsolas.com/468828-large_default/atari_2600__pac_man_edition_240754.jpg",
+   "visto": "2026-12-11T12:33:28.839310+00:00"
+  },
+  "24b82199": {
+   "clave": "24b82199",
+   "slug": "pac-man-double-feature-atari-7800-sp-24b82199",
+   "titulo": "Pac-Man Double Feature Atari 7800 (SP)",
+   "tienda": "TodoConsolas",
+   "plataforma": "",
+   "precio": 14.95,
+   "descuento": 50,
+   "imagen": "https://www.todoconsolas.com/355535-large_default/pac_man_double_feature_atari_7800_sp_247468.jpg",
+   "visto": "2026-12-11T12:33:28.839281+00:00"
+  },
+  "326ab36e": {
+   "clave": "326ab36e",
+   "slug": "food-fight-atari-7800-sp-326ab36e",
+   "titulo": "Food Fight Atari 7800 (SP)",
+   "tienda": "TodoConsolas",
+   "plataforma": "",
+   "precio": 14.95,
+   "descuento": 50,
+   "imagen": "https://www.todoconsolas.com/359022-large_default/food_fight_atari_7800_sp_205383.jpg",
+   "visto": "2026-12-11T12:33:28.839249+00:00"
+  },
   "b4685bce": {
    "clave": "b4685bce",
    "slug": "nintendo-world-championships-nes-edition-deluxe-edition-nsw-b4685bce",
@@ -2403,6 +2436,28 @@
   }
  },
  "retro/mandos": {
+  "6d82fdde": {
+   "clave": "6d82fdde",
+   "slug": "mando-8bitdo-ultimate-2c-verde-pc-6d82fdde",
+   "titulo": "Mando 8Bitdo Ultimate 2C Verde PC",
+   "tienda": "TodoConsolas",
+   "plataforma": "",
+   "precio": 17.95,
+   "descuento": 36,
+   "imagen": "https://www.todoconsolas.com/383581-large_default/mando_8bitdo_ultimate_2c_verde_pc_258080.jpg",
+   "visto": "2026-12-11T12:33:28.839155+00:00"
+  },
+  "f6a24822": {
+   "clave": "f6a24822",
+   "slug": "mando-8bitdo-ultimate-2c-melocoton-pc-f6a24822",
+   "titulo": "Mando 8Bitdo Ultimate 2C Melocoton PC",
+   "tienda": "TodoConsolas",
+   "plataforma": "",
+   "precio": 17.95,
+   "descuento": 36,
+   "imagen": "https://www.todoconsolas.com/383584-large_default/mando_8bitdo_ultimate_2c_melocoton_pc_258081.jpg",
+   "visto": "2026-12-11T12:33:28.839117+00:00"
+  },
   "b883dbf4": {
    "clave": "b883dbf4",
    "slug": "gamesir-tegenaria-lite-mando-con-cable-1000hz-latencia-ultra-b883dbf4",
@@ -2412,7 +2467,7 @@
    "precio": 23.99,
    "descuento": 20,
    "imagen": "https://m.media-amazon.com/images/I/51iZ2hj9orL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336805+00:00"
+   "visto": "2026-12-11T12:33:28.838772+00:00"
   },
   "4eede236": {
    "clave": "4eede236",
@@ -2770,6 +2825,61 @@
   }
  },
  "retro": {
+  "4058dc89": {
+   "clave": "4058dc89",
+   "slug": "atari-2600-pac-man-edition-4058dc89",
+   "titulo": "Atari 2600+ Pac-Man Edition",
+   "tienda": "TodoConsolas",
+   "plataforma": "",
+   "precio": 109.95,
+   "descuento": 21,
+   "imagen": "https://www.todoconsolas.com/468828-large_default/atari_2600__pac_man_edition_240754.jpg",
+   "visto": "2026-12-11T12:33:28.839310+00:00"
+  },
+  "24b82199": {
+   "clave": "24b82199",
+   "slug": "pac-man-double-feature-atari-7800-sp-24b82199",
+   "titulo": "Pac-Man Double Feature Atari 7800 (SP)",
+   "tienda": "TodoConsolas",
+   "plataforma": "",
+   "precio": 14.95,
+   "descuento": 50,
+   "imagen": "https://www.todoconsolas.com/355535-large_default/pac_man_double_feature_atari_7800_sp_247468.jpg",
+   "visto": "2026-12-11T12:33:28.839281+00:00"
+  },
+  "326ab36e": {
+   "clave": "326ab36e",
+   "slug": "food-fight-atari-7800-sp-326ab36e",
+   "titulo": "Food Fight Atari 7800 (SP)",
+   "tienda": "TodoConsolas",
+   "plataforma": "",
+   "precio": 14.95,
+   "descuento": 50,
+   "imagen": "https://www.todoconsolas.com/359022-large_default/food_fight_atari_7800_sp_205383.jpg",
+   "visto": "2026-12-11T12:33:28.839249+00:00"
+  },
+  "6d82fdde": {
+   "clave": "6d82fdde",
+   "slug": "mando-8bitdo-ultimate-2c-verde-pc-6d82fdde",
+   "titulo": "Mando 8Bitdo Ultimate 2C Verde PC",
+   "tienda": "TodoConsolas",
+   "plataforma": "",
+   "precio": 17.95,
+   "descuento": 36,
+   "imagen": "https://www.todoconsolas.com/383581-large_default/mando_8bitdo_ultimate_2c_verde_pc_258080.jpg",
+   "visto": "2026-12-11T12:33:28.839155+00:00"
+  },
+  "f6a24822": {
+   "clave": "f6a24822",
+   "slug": "mando-8bitdo-ultimate-2c-melocoton-pc-f6a24822",
+   "titulo": "Mando 8Bitdo Ultimate 2C Melocoton PC",
+   "tienda": "TodoConsolas",
+   "plataforma": "",
+   "precio": 17.95,
+   "descuento": 36,
+   "imagen": "https://www.todoconsolas.com/383584-large_default/mando_8bitdo_ultimate_2c_melocoton_pc_258081.jpg",
+   "visto": "2026-12-11T12:33:28.839117+00:00"
+  },
   "b883dbf4": {
    "clave": "b883dbf4",
    "slug": "gamesir-tegenaria-lite-mando-con-cable-1000hz-latencia-ultra-b883dbf4",
@@ -2779,7 +2889,7 @@
    "precio": 23.99,
    "descuento": 20,
    "imagen": "https://m.media-amazon.com/images/I/51iZ2hj9orL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336805+00:00"
+   "visto": "2026-12-11T12:33:28.838772+00:00"
   },
   "e0c61a76": {
    "clave": "e0c61a76",
@@ -3044,61 +3154,6 @@
    "descuento": 22,
    "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/Sc0ec91750658494eb534b23c7b1d3f9eC.jpg",
    "visto": "2026-12-11T08:48:32.045740+00:00"
-  },
-  "ac348eef": {
-   "clave": "ac348eef",
-   "slug": "toy-story-retro-roundup-toy-story-3-complete-edition-double-ac348eef",
-   "titulo": "Toy Story Retro Roundup + Toy Story 3 Complete Edition Double Pack - NS2 - Complete Edition Double Pack",
-   "tienda": "Wakkap",
-   "plataforma": "",
-   "precio": 39.9,
-   "descuento": 11,
-   "imagen": "https://assets.wakkap.com/image/6a1ff70f3353871e8980032b/nsw-toystory-3d-pegi-es-1.png",
-   "visto": "2026-12-11T06:46:04.450234+00:00"
-  },
-  "84bae0e2": {
-   "clave": "84bae0e2",
-   "slug": "toy-story-retro-roundup-toy-story-3-complete-edition-double-84bae0e2",
-   "titulo": "Toy Story Retro Roundup + Toy Story 3 Complete Edition Double Pack - NSW - Complete Edition Double Pack",
-   "tienda": "Wakkap",
-   "plataforma": "",
-   "precio": 32.9,
-   "descuento": 27,
-   "imagen": "https://assets.wakkap.com/image/6a1ff70f3353871e8980032b/nsw-toystory-3d-pegi-es-1.png",
-   "visto": "2026-12-11T06:46:04.450212+00:00"
-  },
-  "853505a8": {
-   "clave": "853505a8",
-   "slug": "microondas-con-grill-cecotec-proclean-3110-retro-700-w-6-niv-853505a8",
-   "titulo": "Microondas con grill - Cecotec ProClean 3110 Retro, 700 W, 6 niveles, Luz interior, 20 l, Rojo",
-   "tienda": "MediaMarkt",
-   "plataforma": "",
-   "precio": 65.99,
-   "descuento": 18,
-   "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_125271539/fee_1500_1500_png",
-   "visto": "2026-12-11T02:03:18.872182+00:00"
-  },
-  "f4263b41": {
-   "clave": "f4263b41",
-   "slug": "consola-retro-portatil-my-arcade-pixel-pocket-pro-pac-man-2-f4263b41",
-   "titulo": "Consola retro portátil - My Arcade Pixel Pocket Pro Pac-Man, 2 juegos, Llavero",
-   "tienda": "MediaMarkt",
-   "plataforma": "",
-   "precio": 17.9,
-   "descuento": 34,
-   "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_167383647/fee_1500_1500_png",
-   "visto": "2026-12-10T17:48:50.639131+00:00"
-  },
-  "fea18355": {
-   "clave": "fea18355",
-   "slug": "anbernic-consola-de-juegos-portatil-retro-rg406v-pantalla-mu-fea18355",
-   "titulo": "ANBERNIC-consola de juegos portátil Retro RG406V, pantalla multitáctil IPS de 4 \", Android, Joystick Hall 3D, reproductor de vídeo de 5500mAh, salida DP de 1080p",
-   "tienda": "AliExpress",
-   "plataforma": "Retro",
-   "precio": 119.7,
-   "descuento": 16,
-   "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/Sc0ec91750658494eb534b23c7b1d3f9eC.jpg",
-   "visto": "2026-12-07T18:19:17.301435+00:00"
   }
  },
  "c/juegos": {
@@ -3111,7 +3166,7 @@
    "precio": 9.99,
    "descuento": 50,
    "imagen": "https://gaming-cdn.com/images/products/14275/616x353/arkanoid-eternal-battle-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1738596133",
-   "visto": "2026-12-11T12:18:03.335196+00:00"
+   "visto": "2026-12-11T12:33:28.837547+00:00"
   },
   "94a2bf1d": {
    "clave": "94a2bf1d",
@@ -3122,7 +3177,7 @@
    "precio": 16.99,
    "descuento": 74,
    "imagen": "https://gaming-cdn.com/images/products/14383/616x353/lego-2k-drive-awesome-edition-awesome-edition-xbox-series-x-s-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1738595099",
-   "visto": "2026-12-11T12:18:03.335156+00:00"
+   "visto": "2026-12-11T12:33:28.837520+00:00"
   },
   "04ce86cd": {
    "clave": "04ce86cd",
@@ -3133,7 +3188,7 @@
    "precio": 9.99,
    "descuento": 60,
    "imagen": "https://gaming-cdn.com/images/products/15963/616x353/survivor-castaway-island-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739354224",
-   "visto": "2026-12-11T12:18:03.335115+00:00"
+   "visto": "2026-12-11T12:33:28.837491+00:00"
   },
   "d41abe33": {
    "clave": "d41abe33",
@@ -3144,7 +3199,7 @@
    "precio": 9.99,
    "descuento": 50,
    "imagen": "https://gaming-cdn.com/images/products/10495/616x353/olliolli-world-xbox-one-xbox-series-x-s-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739378249",
-   "visto": "2026-12-11T12:18:03.335072+00:00"
+   "visto": "2026-12-11T12:33:28.837461+00:00"
   },
   "39c14cc1": {
    "clave": "39c14cc1",
@@ -3155,7 +3210,7 @@
    "precio": 13.49,
    "descuento": 46,
    "imagen": "https://gaming-cdn.com/images/products/21989/616x353/sprawl-zero-pc-steam-cover.jpg?v=1788936584",
-   "visto": "2026-12-11T12:18:03.335030+00:00"
+   "visto": "2026-12-11T12:33:28.837432+00:00"
   },
   "1c2b9442": {
    "clave": "1c2b9442",
@@ -3166,7 +3221,7 @@
    "precio": 9.49,
    "descuento": 51,
    "imagen": "https://gaming-cdn.com/images/products/23128/616x353/gaucho-and-the-grassland-pc-steam-cover.jpg?v=1783075161",
-   "visto": "2026-12-11T12:18:03.334989+00:00"
+   "visto": "2026-12-11T12:33:28.837404+00:00"
   },
   "a41fbf10": {
    "clave": "a41fbf10",
@@ -3177,7 +3232,7 @@
    "precio": 14.99,
    "descuento": 79,
    "imagen": "https://gaming-cdn.com/images/products/21925/616x353/spellcasters-chronicles-architect-pack-pc-steam-cover.jpg?v=1772191078",
-   "visto": "2026-12-11T12:18:03.334947+00:00"
+   "visto": "2026-12-11T12:33:28.837374+00:00"
   },
   "33ace37e": {
    "clave": "33ace37e",
@@ -3188,7 +3243,7 @@
    "precio": 14.99,
    "descuento": 63,
    "imagen": "https://gaming-cdn.com/images/products/14238/616x353/hot-wheels-unleashed-2-turbocharged-pc-juego-steam-cover.jpg?v=1697807166",
-   "visto": "2026-12-11T12:18:03.334906+00:00"
+   "visto": "2026-12-11T12:33:28.837345+00:00"
   },
   "8563d277": {
    "clave": "8563d277",
@@ -3199,7 +3254,7 @@
    "precio": 15.99,
    "descuento": 58,
    "imagen": "https://gaming-cdn.com/images/products/20130/616x353/little-big-adventure-twinsen-s-quest-digital-deluxe-edition-pc-steam-cover.jpg?v=1755532080",
-   "visto": "2026-12-11T12:18:03.334863+00:00"
+   "visto": "2026-12-11T12:33:28.837313+00:00"
   },
   "093bcdda": {
    "clave": "093bcdda",
@@ -3210,7 +3265,7 @@
    "precio": 9.99,
    "descuento": 88,
    "imagen": "https://gaming-cdn.com/images/products/9901/616x353/battlefield-2042-cross-gen-ultimate-cross-gen-ultimate-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739373913",
-   "visto": "2026-12-11T12:18:03.334818+00:00"
+   "visto": "2026-12-11T12:33:28.837277+00:00"
   },
   "2fca734a": {
    "clave": "2fca734a",
@@ -3221,7 +3276,7 @@
    "precio": 15.99,
    "descuento": 84,
    "imagen": "https://gaming-cdn.com/images/products/15005/616x353/ea-sports-fc-24-12000-fc-points-12000-fc-pc-juego-ea-app-cover.jpg?v=1718719093",
-   "visto": "2026-12-11T12:18:03.334771+00:00"
+   "visto": "2026-12-11T12:33:28.837243+00:00"
   },
   "5bf08bb5": {
    "clave": "5bf08bb5",
@@ -3232,7 +3287,7 @@
    "precio": 29.99,
    "descuento": 57,
    "imagen": "https://gaming-cdn.com/images/products/6358/616x353/vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-cover.jpg?v=1780989267",
-   "visto": "2026-12-11T12:18:03.334724+00:00"
+   "visto": "2026-12-11T12:33:28.837203+00:00"
   },
   "55f5e28f": {
    "clave": "55f5e28f",
@@ -3243,7 +3298,7 @@
    "precio": 8.99,
    "descuento": 82,
    "imagen": "https://gaming-cdn.com/images/products/15004/616x353/ea-sports-fc-24-5900-fc-points-5900-fc-pc-juego-ea-app-cover.jpg?v=1718719089",
-   "visto": "2026-12-11T12:18:03.334676+00:00"
+   "visto": "2026-12-11T12:33:28.837153+00:00"
   },
   "d9a72a0d": {
    "clave": "d9a72a0d",
@@ -3254,7 +3309,7 @@
    "precio": 11.99,
    "descuento": 59,
    "imagen": "https://gaming-cdn.com/images/products/12335/616x353/no-more-room-in-hell-2-pc-steam-cover.jpg?v=1787643061",
-   "visto": "2026-12-11T12:18:03.334616+00:00"
+   "visto": "2026-12-11T12:33:28.837100+00:00"
   },
   "18084ef8": {
    "clave": "18084ef8",
@@ -3443,7 +3498,7 @@
    "precio": 19.56,
    "descuento": 15,
    "imagen": "https://m.media-amazon.com/images/I/71ddjmXymHL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336894+00:00"
+   "visto": "2026-12-11T12:33:28.838839+00:00"
   },
   "4aae2bba": {
    "clave": "4aae2bba",
@@ -3454,7 +3509,7 @@
    "precio": 18.32,
    "descuento": 26,
    "imagen": "https://m.media-amazon.com/images/I/710-G9UKs4L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335713+00:00"
+   "visto": "2026-12-11T12:33:28.838007+00:00"
   },
   "ded0853b": {
    "clave": "ded0853b",
@@ -3500,18 +3555,29 @@
    "precio": 49.95,
    "descuento": 21,
    "imagen": "https://www.todoconsolas.com/458858-large_default/mando_microsoft_wireless_carbon_black_xbox_series_one_pc_283594.jpg",
-   "visto": "2026-12-11T12:18:03.337286+00:00"
+   "visto": "2026-12-11T12:33:28.839464+00:00"
   },
-  "8b801ebf": {
-   "clave": "8b801ebf",
-   "slug": "jbl-quantum-360-auriculares-inalambricos-circumaurales-para-8b801ebf",
-   "titulo": "JBL Quantum 360 Auriculares inalámbricos circumaurales para gaming, conexión inalámbrica dual de 2,4 GHz y Bluetooth, JBL QuantumSURROUND Signature, batería de 22 h, micrófono desmontable, negro",
-   "tienda": "Amazon",
+  "6d82fdde": {
+   "clave": "6d82fdde",
+   "slug": "mando-8bitdo-ultimate-2c-verde-pc-6d82fdde",
+   "titulo": "Mando 8Bitdo Ultimate 2C Verde PC",
+   "tienda": "TodoConsolas",
    "plataforma": "",
-   "precio": 69.99,
-   "descuento": 30,
-   "imagen": "https://m.media-amazon.com/images/I/619S-amD2VL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.337126+00:00"
+   "precio": 17.95,
+   "descuento": 36,
+   "imagen": "https://www.todoconsolas.com/383581-large_default/mando_8bitdo_ultimate_2c_verde_pc_258080.jpg",
+   "visto": "2026-12-11T12:33:28.839155+00:00"
+  },
+  "f6a24822": {
+   "clave": "f6a24822",
+   "slug": "mando-8bitdo-ultimate-2c-melocoton-pc-f6a24822",
+   "titulo": "Mando 8Bitdo Ultimate 2C Melocoton PC",
+   "tienda": "TodoConsolas",
+   "plataforma": "",
+   "precio": 17.95,
+   "descuento": 36,
+   "imagen": "https://www.todoconsolas.com/383584-large_default/mando_8bitdo_ultimate_2c_melocoton_pc_258081.jpg",
+   "visto": "2026-12-11T12:33:28.839117+00:00"
   },
   "aa7d6704": {
    "clave": "aa7d6704",
@@ -3522,7 +3588,7 @@
    "precio": 14.24,
    "descuento": 29,
    "imagen": "https://m.media-amazon.com/images/I/61pFUXceR9L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.337076+00:00"
+   "visto": "2026-12-11T12:33:28.838994+00:00"
   },
   "2d80bbaf": {
    "clave": "2d80bbaf",
@@ -3533,7 +3599,7 @@
    "precio": 24.99,
    "descuento": 29,
    "imagen": "https://m.media-amazon.com/images/I/71vqZp7tdAL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.337027+00:00"
+   "visto": "2026-12-11T12:33:28.838940+00:00"
   },
   "32bc55dc": {
    "clave": "32bc55dc",
@@ -3544,7 +3610,7 @@
    "precio": 40.9,
    "descuento": 32,
    "imagen": "https://m.media-amazon.com/images/I/71QEWj+ioXS._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336979+00:00"
+   "visto": "2026-12-11T12:33:28.838907+00:00"
   },
   "ea637922": {
    "clave": "ea637922",
@@ -3552,32 +3618,10 @@
    "titulo": "Logitech G Pro X SE Auriculares Gaming con Cable Micrófono, Negro",
    "tienda": "Amazon",
    "plataforma": "",
-   "precio": 59.99,
+   "precio": 59.97,
    "descuento": 40,
    "imagen": "https://m.media-amazon.com/images/I/61F+2N2jbsL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336938+00:00"
-  },
-  "9ca72883": {
-   "clave": "9ca72883",
-   "slug": "gxtrust-muta-mando-inalambrico-nintendo-switch-2-pc-android-9ca72883",
-   "titulo": "GXTrust Muta Mando Inalámbrico Nintendo Switch 2 / PC / Android, Negro",
-   "tienda": "Amazon",
-   "plataforma": "Switch 2",
-   "precio": 27.99,
-   "descuento": 30,
-   "imagen": "https://m.media-amazon.com/images/I/718ZbR1mF1L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336849+00:00"
-  },
-  "b883dbf4": {
-   "clave": "b883dbf4",
-   "slug": "gamesir-tegenaria-lite-mando-con-cable-1000hz-latencia-ultra-b883dbf4",
-   "titulo": "GameSir Tegenaria Lite Mando con Cable – 1000Hz, Latencia Ultra Baja, Joysticks con Efecto Hall, 2 Botones Traseros – Compatible con Switch/PC/Android/iOS – Gris Retro",
-   "tienda": "Amazon",
-   "plataforma": "",
-   "precio": 23.99,
-   "descuento": 20,
-   "imagen": "https://m.media-amazon.com/images/I/51iZ2hj9orL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336805+00:00"
+   "visto": "2026-12-11T12:33:28.838875+00:00"
   },
   "2274ca2b": {
    "clave": "2274ca2b",
@@ -3588,29 +3632,40 @@
    "precio": 39.99,
    "descuento": 38,
    "imagen": "https://m.media-amazon.com/images/I/61sP0xyyhKL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336760+00:00"
+   "visto": "2026-12-11T12:33:28.838804+00:00"
   },
-  "be9ec4f4": {
-   "clave": "be9ec4f4",
-   "slug": "gamesir-g7-se-controlador-con-cable-para-xbox-series-x-s-con-be9ec4f4",
-   "titulo": "GameSir G7 SE Controlador con Cable para Xbox Series X|S, Controlador Xbox con Joystick con Sensor de Efecto Hall, Funciona con Xbox One y Windows 10/11, con Licencia Oficial para Xbox",
+  "b883dbf4": {
+   "clave": "b883dbf4",
+   "slug": "gamesir-tegenaria-lite-mando-con-cable-1000hz-latencia-ultra-b883dbf4",
+   "titulo": "GameSir Tegenaria Lite Mando con Cable – 1000Hz, Latencia Ultra Baja, Joysticks con Efecto Hall, 2 Botones Traseros – Compatible con Switch/PC/Android/iOS – Gris Retro",
    "tienda": "Amazon",
-   "plataforma": "Xbox Series",
-   "precio": 43.31,
-   "descuento": 28,
-   "imagen": "https://m.media-amazon.com/images/I/61edl5QGq4L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336717+00:00"
+   "plataforma": "",
+   "precio": 23.99,
+   "descuento": 20,
+   "imagen": "https://m.media-amazon.com/images/I/51iZ2hj9orL._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838772+00:00"
   },
-  "c4377b85": {
-   "clave": "c4377b85",
-   "slug": "gamesir-g7-se-mando-con-cable-para-xbox-series-x-s-xbox-one-c4377b85",
-   "titulo": "GameSir G7 SE Mando con Cable para Xbox Series X|S, Xbox One & Windows 10/11, Plug and Play Gamepad para Juegos con Joysticks de Efecto Hall, Conector de Audio de 3,5 mm (Azul)",
+  "cd19fe09": {
+   "clave": "cd19fe09",
+   "slug": "gamesir-g7-se-mando-con-cable-para-xbox-series-x-s-xbox-one-cd19fe09",
+   "titulo": "GameSir G7 SE Mando con Cable para Xbox Series X|S, Xbox One & Windows 10/11, Plug and Play Gamepad para Juegos con Joysticks de Efecto Hall, Conector de Audio de 3,5 mm (Blanco)",
    "tienda": "Amazon",
    "plataforma": "Xbox Series",
    "precio": 47.99,
    "descuento": 20,
-   "imagen": "https://m.media-amazon.com/images/I/61L7REgitEL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336668+00:00"
+   "imagen": "https://m.media-amazon.com/images/I/51KL3KdKLkL._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838738+00:00"
+  },
+  "9ca72883": {
+   "clave": "9ca72883",
+   "slug": "gxtrust-muta-mando-inalambrico-nintendo-switch-2-pc-android-9ca72883",
+   "titulo": "GXTrust Muta Mando Inalámbrico Nintendo Switch 2 / PC / Android, Negro",
+   "tienda": "Amazon",
+   "plataforma": "Switch 2",
+   "precio": 27.99,
+   "descuento": 30,
+   "imagen": "https://m.media-amazon.com/images/I/718ZbR1mF1L._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838703+00:00"
   },
   "0b25a28f": {
    "clave": "0b25a28f",
@@ -3621,7 +3676,29 @@
    "precio": 18.99,
    "descuento": 21,
    "imagen": "https://m.media-amazon.com/images/I/71Q3g7PU9BL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336619+00:00"
+   "visto": "2026-12-11T12:33:28.838667+00:00"
+  },
+  "be9ec4f4": {
+   "clave": "be9ec4f4",
+   "slug": "gamesir-g7-se-controlador-con-cable-para-xbox-series-x-s-con-be9ec4f4",
+   "titulo": "GameSir G7 SE Controlador con Cable para Xbox Series X|S, Controlador Xbox con Joystick con Sensor de Efecto Hall, Funciona con Xbox One y Windows 10/11, con Licencia Oficial para Xbox",
+   "tienda": "Amazon",
+   "plataforma": "Xbox Series",
+   "precio": 43.31,
+   "descuento": 28,
+   "imagen": "https://m.media-amazon.com/images/I/61edl5QGq4L._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838623+00:00"
+  },
+  "c6c9e2b0": {
+   "clave": "c6c9e2b0",
+   "slug": "logitech-g-g29-volante-y-pedales-de-carrera-force-feedback-p-c6c9e2b0",
+   "titulo": "Logitech G G29 Volante y Pedales de Carrera, Force Feedback, para PS5, PS4, PC y MAC y Palanca de Cambio para Volante, 6 Velocidades, Marcha Atrás a Presion, Acero y Cuero auténtico",
+   "tienda": "Amazon",
+   "plataforma": "PS5",
+   "precio": 219.35,
+   "descuento": 45,
+   "imagen": "https://m.media-amazon.com/images/I/5102Tgj1J-L._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838503+00:00"
   },
   "2185bff8": {
    "clave": "2185bff8",
@@ -3632,18 +3709,7 @@
    "precio": 209.0,
    "descuento": 16,
    "imagen": "https://m.media-amazon.com/images/I/71+2ayyCN7L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336470+00:00"
-  },
-  "c6c9e2b0": {
-   "clave": "c6c9e2b0",
-   "slug": "logitech-g-g29-volante-y-pedales-de-carrera-force-feedback-p-c6c9e2b0",
-   "titulo": "Logitech G G29 Volante y Pedales de Carrera, Force Feedback, para PS5, PS4, PC y MAC y Palanca de Cambio para Volante, 6 Velocidades, Marcha Atrás a Presion, Acero y Cuero auténtico",
-   "tienda": "Amazon",
-   "plataforma": "PS5",
-   "precio": 219.98,
-   "descuento": 45,
-   "imagen": "https://m.media-amazon.com/images/I/5102Tgj1J-L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336425+00:00"
+   "visto": "2026-12-11T12:33:28.838461+00:00"
   },
   "409e2158": {
    "clave": "409e2158",
@@ -3654,7 +3720,7 @@
    "precio": 9.79,
    "descuento": 29,
    "imagen": "https://m.media-amazon.com/images/I/71TPNkYhpgL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336312+00:00"
+   "visto": "2026-12-11T12:33:28.838429+00:00"
   },
   "678f9fba": {
    "clave": "678f9fba",
@@ -3665,7 +3731,7 @@
    "precio": 13.29,
    "descuento": 22,
    "imagen": "https://m.media-amazon.com/images/I/81t1YAoLl9L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336266+00:00"
+   "visto": "2026-12-11T12:33:28.838366+00:00"
   },
   "73d9ee6f": {
    "clave": "73d9ee6f",
@@ -3676,40 +3742,7 @@
    "precio": 9.19,
    "descuento": 23,
    "imagen": "https://m.media-amazon.com/images/I/71uv19CE5ML._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336222+00:00"
-  },
-  "c62388e1": {
-   "clave": "c62388e1",
-   "slug": "steelseries-arctis-nova-5-cascos-gaming-inalambricos-pc-ps5-c62388e1",
-   "titulo": "SteelSeries Arctis Nova 5 Cascos gaming inalámbricos PC, PS5, Switch 2, móvil - Controladores magnéticos de neodimio - Más de 100 preajustes de audio - Batería de 60h - 2,4 GHz o BT - Micro Gen2.X",
-   "tienda": "Amazon",
-   "plataforma": "PS5",
-   "precio": 95.83,
-   "descuento": 32,
-   "imagen": "https://m.media-amazon.com/images/I/61Z0RvmmCSL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336170+00:00"
-  },
-  "43dcfc69": {
-   "clave": "43dcfc69",
-   "slug": "turtle-beach-airlite-fit-cascos-con-cable-para-nintendo-swit-43dcfc69",
-   "titulo": "Turtle Beach Airlite Fit Cascos con cable para Nintendo Switch 2",
-   "tienda": "Amazon",
-   "plataforma": "Switch 2",
-   "precio": 14.99,
-   "descuento": 40,
-   "imagen": "https://m.media-amazon.com/images/I/71AQO1Vfl-L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336099+00:00"
-  },
-  "997d6bba": {
-   "clave": "997d6bba",
-   "slug": "logitech-g-pro-x-superlight-2-raton-inalambrico-para-gaming-997d6bba",
-   "titulo": "Logitech G Pro X Superlight 2, Ratón inalámbrico para Gaming - Negro",
-   "tienda": "Amazon",
-   "plataforma": "",
-   "precio": 99.99,
-   "descuento": 38,
-   "imagen": "https://m.media-amazon.com/images/I/51q9s7lvdpL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336058+00:00"
+   "visto": "2026-12-11T12:33:28.838336+00:00"
   },
   "7e52ea60": {
    "clave": "7e52ea60",
@@ -3720,18 +3753,18 @@
    "precio": 32.99,
    "descuento": 53,
    "imagen": "https://m.media-amazon.com/images/I/71sCfhPJSjL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336014+00:00"
+   "visto": "2026-12-11T12:33:28.838297+00:00"
   },
-  "8b0cd48d": {
-   "clave": "8b0cd48d",
-   "slug": "orzly-protector-de-pantalla-para-nintendo-switch-switch-2-20-8b0cd48d",
-   "titulo": "Orzly Protector de pantalla para Nintendo Switch (Switch 2 2025 (7.9 pulgadas)",
+  "c62388e1": {
+   "clave": "c62388e1",
+   "slug": "steelseries-arctis-nova-5-cascos-gaming-inalambricos-pc-ps5-c62388e1",
+   "titulo": "SteelSeries Arctis Nova 5 Cascos gaming inalámbricos PC, PS5, Switch 2, móvil - Controladores magnéticos de neodimio - Más de 100 preajustes de audio - Batería de 60h - 2,4 GHz o BT - Micro Gen2.X",
    "tienda": "Amazon",
-   "plataforma": "Switch",
-   "precio": 7.12,
-   "descuento": 40,
-   "imagen": "https://m.media-amazon.com/images/I/71GdvFeKavL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335969+00:00"
+   "plataforma": "PS5",
+   "precio": 95.83,
+   "descuento": 32,
+   "imagen": "https://m.media-amazon.com/images/I/61Z0RvmmCSL._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838251+00:00"
   },
   "cfef9a6d": {
    "clave": "cfef9a6d",
@@ -3742,7 +3775,7 @@
    "precio": 34.99,
    "descuento": 19,
    "imagen": "https://m.media-amazon.com/images/I/810o-i5jpiL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335909+00:00"
+   "visto": "2026-12-11T12:33:28.838203+00:00"
   },
   "25a8f3fa": {
    "clave": "25a8f3fa",
@@ -3753,7 +3786,7 @@
    "precio": 84.99,
    "descuento": 43,
    "imagen": "https://m.media-amazon.com/images/I/611N3puwGTL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335867+00:00"
+   "visto": "2026-12-11T12:33:28.838141+00:00"
   },
   "5ec08a3b": {
    "clave": "5ec08a3b",
@@ -3764,7 +3797,29 @@
    "precio": 199.0,
    "descuento": 34,
    "imagen": "https://m.media-amazon.com/images/I/71UGadI3LoL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335822+00:00"
+   "visto": "2026-12-11T12:33:28.838109+00:00"
+  },
+  "8b0cd48d": {
+   "clave": "8b0cd48d",
+   "slug": "orzly-protector-de-pantalla-para-nintendo-switch-switch-2-20-8b0cd48d",
+   "titulo": "Orzly Protector de pantalla para Nintendo Switch (Switch 2 2025 (7.9 pulgadas)",
+   "tienda": "Amazon",
+   "plataforma": "Switch",
+   "precio": 7.12,
+   "descuento": 40,
+   "imagen": "https://m.media-amazon.com/images/I/71GdvFeKavL._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838067+00:00"
+  },
+  "43dcfc69": {
+   "clave": "43dcfc69",
+   "slug": "turtle-beach-airlite-fit-cascos-con-cable-para-nintendo-swit-43dcfc69",
+   "titulo": "Turtle Beach Airlite Fit Cascos con cable para Nintendo Switch 2",
+   "tienda": "Amazon",
+   "plataforma": "Switch 2",
+   "precio": 14.99,
+   "descuento": 40,
+   "imagen": "https://m.media-amazon.com/images/I/71AQO1Vfl-L._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838036+00:00"
   },
   "a7ad5d3b": {
    "clave": "a7ad5d3b",
@@ -3775,7 +3830,7 @@
    "precio": 30.49,
    "descuento": 39,
    "imagen": "https://m.media-amazon.com/images/I/71olwHwXn3L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335755+00:00"
+   "visto": "2026-12-11T12:33:28.837966+00:00"
   },
   "d2f2eb97": {
    "clave": "d2f2eb97",
@@ -3786,7 +3841,7 @@
    "precio": 7.13,
    "descuento": 35,
    "imagen": "https://m.media-amazon.com/images/I/71rcKnfiVLL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335641+00:00"
+   "visto": "2026-12-11T12:33:28.837904+00:00"
   },
   "1008c216": {
    "clave": "1008c216",
@@ -3797,7 +3852,18 @@
    "precio": 39.99,
    "descuento": 43,
    "imagen": "https://m.media-amazon.com/images/I/61Rqvrdp61L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335598+00:00"
+   "visto": "2026-12-11T12:33:28.837864+00:00"
+  },
+  "c2c01a56": {
+   "clave": "c2c01a56",
+   "slug": "logitech-g733-lightspeed-auriculares-con-microfono-inalambri-c2c01a56",
+   "titulo": "Logitech G733 Lightspeed Auriculares con Micrófono Inalámbricos para Gaming con Diadema con Suspensión, LIGHTSYNC RGB, Tecnología de Micrófono Blue Vo!CE, Ligeros, 29h de batería - Negro",
+   "tienda": "Amazon",
+   "plataforma": "",
+   "precio": 79.99,
+   "descuento": 38,
+   "imagen": "https://m.media-amazon.com/images/I/71ApO2uIVAL._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.837834+00:00"
   },
   "c73758d8": {
    "clave": "c73758d8",
@@ -3808,18 +3874,7 @@
    "precio": 9.99,
    "descuento": 29,
    "imagen": "https://m.media-amazon.com/images/I/81IpHIn8fBL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335510+00:00"
-  },
-  "b8c97fd9": {
-   "clave": "b8c97fd9",
-   "slug": "logitech-g-g432-auriculares-gaming-con-cable-sonido-7-1-y-mi-b8c97fd9",
-   "titulo": "Logitech G G432 Auriculares Gaming con Cable, Sonido 7.1 y Micrófono",
-   "tienda": "Amazon",
-   "plataforma": "",
-   "precio": 34.99,
-   "descuento": 61,
-   "imagen": "https://m.media-amazon.com/images/I/61us2rqFJOS._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335465+00:00"
+   "visto": "2026-12-11T12:33:28.837796+00:00"
   }
  },
  "c/merchandising": {
@@ -4509,7 +4564,7 @@
    "precio": 14.24,
    "descuento": 29,
    "imagen": "https://m.media-amazon.com/images/I/61pFUXceR9L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.337076+00:00"
+   "visto": "2026-12-11T12:33:28.838994+00:00"
   },
   "2d80bbaf": {
    "clave": "2d80bbaf",
@@ -4520,7 +4575,18 @@
    "precio": 24.99,
    "descuento": 29,
    "imagen": "https://m.media-amazon.com/images/I/71vqZp7tdAL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.337027+00:00"
+   "visto": "2026-12-11T12:33:28.838940+00:00"
+  },
+  "c6c9e2b0": {
+   "clave": "c6c9e2b0",
+   "slug": "logitech-g-g29-volante-y-pedales-de-carrera-force-feedback-p-c6c9e2b0",
+   "titulo": "Logitech G G29 Volante y Pedales de Carrera, Force Feedback, para PS5, PS4, PC y MAC y Palanca de Cambio para Volante, 6 Velocidades, Marcha Atrás a Presion, Acero y Cuero auténtico",
+   "tienda": "Amazon",
+   "plataforma": "PS5",
+   "precio": 219.35,
+   "descuento": 45,
+   "imagen": "https://m.media-amazon.com/images/I/5102Tgj1J-L._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838503+00:00"
   },
   "2185bff8": {
    "clave": "2185bff8",
@@ -4531,18 +4597,7 @@
    "precio": 209.0,
    "descuento": 16,
    "imagen": "https://m.media-amazon.com/images/I/71+2ayyCN7L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336470+00:00"
-  },
-  "c6c9e2b0": {
-   "clave": "c6c9e2b0",
-   "slug": "logitech-g-g29-volante-y-pedales-de-carrera-force-feedback-p-c6c9e2b0",
-   "titulo": "Logitech G G29 Volante y Pedales de Carrera, Force Feedback, para PS5, PS4, PC y MAC y Palanca de Cambio para Volante, 6 Velocidades, Marcha Atrás a Presion, Acero y Cuero auténtico",
-   "tienda": "Amazon",
-   "plataforma": "PS5",
-   "precio": 219.98,
-   "descuento": 45,
-   "imagen": "https://m.media-amazon.com/images/I/5102Tgj1J-L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336425+00:00"
+   "visto": "2026-12-11T12:33:28.838461+00:00"
   },
   "c62388e1": {
    "clave": "c62388e1",
@@ -4553,7 +4608,7 @@
    "precio": 95.83,
    "descuento": 32,
    "imagen": "https://m.media-amazon.com/images/I/61Z0RvmmCSL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336170+00:00"
+   "visto": "2026-12-11T12:33:28.838251+00:00"
   },
   "a7ad5d3b": {
    "clave": "a7ad5d3b",
@@ -4564,7 +4619,7 @@
    "precio": 30.49,
    "descuento": 39,
    "imagen": "https://m.media-amazon.com/images/I/71olwHwXn3L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335755+00:00"
+   "visto": "2026-12-11T12:33:28.837966+00:00"
   },
   "cf2c58d2": {
    "clave": "cf2c58d2",
@@ -5379,17 +5434,6 @@
   }
  },
  "switch-2/accesorios": {
-  "9ca72883": {
-   "clave": "9ca72883",
-   "slug": "gxtrust-muta-mando-inalambrico-nintendo-switch-2-pc-android-9ca72883",
-   "titulo": "GXTrust Muta Mando Inalámbrico Nintendo Switch 2 / PC / Android, Negro",
-   "tienda": "Amazon",
-   "plataforma": "Switch 2",
-   "precio": 27.99,
-   "descuento": 30,
-   "imagen": "https://m.media-amazon.com/images/I/718ZbR1mF1L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336849+00:00"
-  },
   "2274ca2b": {
    "clave": "2274ca2b",
    "slug": "turtle-beach-rematch-mando-inalambrico-mario-luigi-nintendo-2274ca2b",
@@ -5399,7 +5443,18 @@
    "precio": 39.99,
    "descuento": 38,
    "imagen": "https://m.media-amazon.com/images/I/61sP0xyyhKL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336760+00:00"
+   "visto": "2026-12-11T12:33:28.838804+00:00"
+  },
+  "9ca72883": {
+   "clave": "9ca72883",
+   "slug": "gxtrust-muta-mando-inalambrico-nintendo-switch-2-pc-android-9ca72883",
+   "titulo": "GXTrust Muta Mando Inalámbrico Nintendo Switch 2 / PC / Android, Negro",
+   "tienda": "Amazon",
+   "plataforma": "Switch 2",
+   "precio": 27.99,
+   "descuento": 30,
+   "imagen": "https://m.media-amazon.com/images/I/718ZbR1mF1L._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838703+00:00"
   },
   "409e2158": {
    "clave": "409e2158",
@@ -5410,7 +5465,7 @@
    "precio": 9.79,
    "descuento": 29,
    "imagen": "https://m.media-amazon.com/images/I/71TPNkYhpgL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336312+00:00"
+   "visto": "2026-12-11T12:33:28.838429+00:00"
   },
   "678f9fba": {
    "clave": "678f9fba",
@@ -5421,7 +5476,7 @@
    "precio": 13.29,
    "descuento": 22,
    "imagen": "https://m.media-amazon.com/images/I/81t1YAoLl9L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336266+00:00"
+   "visto": "2026-12-11T12:33:28.838366+00:00"
   },
   "43dcfc69": {
    "clave": "43dcfc69",
@@ -5432,7 +5487,7 @@
    "precio": 14.99,
    "descuento": 40,
    "imagen": "https://m.media-amazon.com/images/I/71AQO1Vfl-L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336099+00:00"
+   "visto": "2026-12-11T12:33:28.838036+00:00"
   },
   "d2f2eb97": {
    "clave": "d2f2eb97",
@@ -5443,7 +5498,7 @@
    "precio": 7.13,
    "descuento": 35,
    "imagen": "https://m.media-amazon.com/images/I/71rcKnfiVLL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335641+00:00"
+   "visto": "2026-12-11T12:33:28.837904+00:00"
   },
   "c73758d8": {
    "clave": "c73758d8",
@@ -5454,7 +5509,7 @@
    "precio": 9.99,
    "descuento": 29,
    "imagen": "https://m.media-amazon.com/images/I/81IpHIn8fBL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335510+00:00"
+   "visto": "2026-12-11T12:33:28.837796+00:00"
   },
   "f72b920d": {
    "clave": "f72b920d",
@@ -5489,7 +5544,7 @@
    "precio": 18.32,
    "descuento": 26,
    "imagen": "https://m.media-amazon.com/images/I/710-G9UKs4L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335713+00:00"
+   "visto": "2026-12-11T12:33:28.838007+00:00"
   }
  },
  "switch/juegos": {
@@ -5834,7 +5889,7 @@
    "precio": 18.99,
    "descuento": 21,
    "imagen": "https://m.media-amazon.com/images/I/71Q3g7PU9BL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336619+00:00"
+   "visto": "2026-12-11T12:33:28.838667+00:00"
   },
   "8b0cd48d": {
    "clave": "8b0cd48d",
@@ -5845,7 +5900,7 @@
    "precio": 7.12,
    "descuento": 40,
    "imagen": "https://m.media-amazon.com/images/I/71GdvFeKavL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.335969+00:00"
+   "visto": "2026-12-11T12:33:28.838067+00:00"
   },
   "5f0dfd43": {
    "clave": "5f0dfd43",
@@ -5936,7 +5991,7 @@
    "precio": 9.99,
    "descuento": 50,
    "imagen": "https://gaming-cdn.com/images/products/14275/616x353/arkanoid-eternal-battle-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1738596133",
-   "visto": "2026-12-11T12:18:03.335196+00:00"
+   "visto": "2026-12-11T12:33:28.837547+00:00"
   },
   "94a2bf1d": {
    "clave": "94a2bf1d",
@@ -5947,7 +6002,7 @@
    "precio": 16.99,
    "descuento": 74,
    "imagen": "https://gaming-cdn.com/images/products/14383/616x353/lego-2k-drive-awesome-edition-awesome-edition-xbox-series-x-s-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1738595099",
-   "visto": "2026-12-11T12:18:03.335156+00:00"
+   "visto": "2026-12-11T12:33:28.837520+00:00"
   },
   "04ce86cd": {
    "clave": "04ce86cd",
@@ -5958,7 +6013,7 @@
    "precio": 9.99,
    "descuento": 60,
    "imagen": "https://gaming-cdn.com/images/products/15963/616x353/survivor-castaway-island-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739354224",
-   "visto": "2026-12-11T12:18:03.335115+00:00"
+   "visto": "2026-12-11T12:33:28.837491+00:00"
   },
   "d41abe33": {
    "clave": "d41abe33",
@@ -5969,7 +6024,7 @@
    "precio": 9.99,
    "descuento": 50,
    "imagen": "https://gaming-cdn.com/images/products/10495/616x353/olliolli-world-xbox-one-xbox-series-x-s-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739378249",
-   "visto": "2026-12-11T12:18:03.335072+00:00"
+   "visto": "2026-12-11T12:33:28.837461+00:00"
   },
   "093bcdda": {
    "clave": "093bcdda",
@@ -5980,7 +6035,7 @@
    "precio": 9.99,
    "descuento": 88,
    "imagen": "https://gaming-cdn.com/images/products/9901/616x353/battlefield-2042-cross-gen-ultimate-cross-gen-ultimate-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739373913",
-   "visto": "2026-12-11T12:18:03.334818+00:00"
+   "visto": "2026-12-11T12:33:28.837277+00:00"
   },
   "2bdd0d68": {
    "clave": "2bdd0d68",
@@ -6268,29 +6323,7 @@
    "precio": 49.95,
    "descuento": 21,
    "imagen": "https://www.todoconsolas.com/458858-large_default/mando_microsoft_wireless_carbon_black_xbox_series_one_pc_283594.jpg",
-   "visto": "2026-12-11T12:18:03.337286+00:00"
-  },
-  "be9ec4f4": {
-   "clave": "be9ec4f4",
-   "slug": "gamesir-g7-se-controlador-con-cable-para-xbox-series-x-s-con-be9ec4f4",
-   "titulo": "GameSir G7 SE Controlador con Cable para Xbox Series X|S, Controlador Xbox con Joystick con Sensor de Efecto Hall, Funciona con Xbox One y Windows 10/11, con Licencia Oficial para Xbox",
-   "tienda": "Amazon",
-   "plataforma": "Xbox Series",
-   "precio": 43.31,
-   "descuento": 28,
-   "imagen": "https://m.media-amazon.com/images/I/61edl5QGq4L._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336717+00:00"
-  },
-  "c4377b85": {
-   "clave": "c4377b85",
-   "slug": "gamesir-g7-se-mando-con-cable-para-xbox-series-x-s-xbox-one-c4377b85",
-   "titulo": "GameSir G7 SE Mando con Cable para Xbox Series X|S, Xbox One & Windows 10/11, Plug and Play Gamepad para Juegos con Joysticks de Efecto Hall, Conector de Audio de 3,5 mm (Azul)",
-   "tienda": "Amazon",
-   "plataforma": "Xbox Series",
-   "precio": 47.99,
-   "descuento": 20,
-   "imagen": "https://m.media-amazon.com/images/I/61L7REgitEL._AC_UY218_.jpg",
-   "visto": "2026-12-11T12:18:03.336668+00:00"
+   "visto": "2026-12-11T12:33:28.839464+00:00"
   },
   "cd19fe09": {
    "clave": "cd19fe09",
@@ -6301,7 +6334,29 @@
    "precio": 47.99,
    "descuento": 20,
    "imagen": "https://m.media-amazon.com/images/I/51KL3KdKLkL._AC_UY218_.jpg",
-   "visto": "2026-12-11T08:17:51.332886+00:00"
+   "visto": "2026-12-11T12:33:28.838738+00:00"
+  },
+  "be9ec4f4": {
+   "clave": "be9ec4f4",
+   "slug": "gamesir-g7-se-controlador-con-cable-para-xbox-series-x-s-con-be9ec4f4",
+   "titulo": "GameSir G7 SE Controlador con Cable para Xbox Series X|S, Controlador Xbox con Joystick con Sensor de Efecto Hall, Funciona con Xbox One y Windows 10/11, con Licencia Oficial para Xbox",
+   "tienda": "Amazon",
+   "plataforma": "Xbox Series",
+   "precio": 43.31,
+   "descuento": 28,
+   "imagen": "https://m.media-amazon.com/images/I/61edl5QGq4L._AC_UY218_.jpg",
+   "visto": "2026-12-11T12:33:28.838623+00:00"
+  },
+  "c4377b85": {
+   "clave": "c4377b85",
+   "slug": "gamesir-g7-se-mando-con-cable-para-xbox-series-x-s-xbox-one-c4377b85",
+   "titulo": "GameSir G7 SE Mando con Cable para Xbox Series X|S, Xbox One & Windows 10/11, Plug and Play Gamepad para Juegos con Joysticks de Efecto Hall, Conector de Audio de 3,5 mm (Azul)",
+   "tienda": "Amazon",
+   "plataforma": "Xbox Series",
+   "precio": 47.99,
+   "descuento": 20,
+   "imagen": "https://m.media-amazon.com/images/I/61L7REgitEL._AC_UY218_.jpg",
+   "visto": "2026-12-11T04:33:11.818903+00:00"
   },
   "a6c3e454": {
    "clave": "a6c3e454",
@@ -6414,7 +6469,7 @@
    "precio": 13.49,
    "descuento": 46,
    "imagen": "https://gaming-cdn.com/images/products/21989/616x353/sprawl-zero-pc-steam-cover.jpg?v=1788936584",
-   "visto": "2026-12-11T12:18:03.335030+00:00"
+   "visto": "2026-12-11T12:33:28.837432+00:00"
   },
   "1c2b9442": {
    "clave": "1c2b9442",
@@ -6425,7 +6480,7 @@
    "precio": 9.49,
    "descuento": 51,
    "imagen": "https://gaming-cdn.com/images/products/23128/616x353/gaucho-and-the-grassland-pc-steam-cover.jpg?v=1783075161",
-   "visto": "2026-12-11T12:18:03.334989+00:00"
+   "visto": "2026-12-11T12:33:28.837404+00:00"
   },
   "a41fbf10": {
    "clave": "a41fbf10",
@@ -6436,7 +6491,7 @@
    "precio": 14.99,
    "descuento": 79,
    "imagen": "https://gaming-cdn.com/images/products/21925/616x353/spellcasters-chronicles-architect-pack-pc-steam-cover.jpg?v=1772191078",
-   "visto": "2026-12-11T12:18:03.334947+00:00"
+   "visto": "2026-12-11T12:33:28.837374+00:00"
   },
   "33ace37e": {
    "clave": "33ace37e",
@@ -6447,7 +6502,7 @@
    "precio": 14.99,
    "descuento": 63,
    "imagen": "https://gaming-cdn.com/images/products/14238/616x353/hot-wheels-unleashed-2-turbocharged-pc-juego-steam-cover.jpg?v=1697807166",
-   "visto": "2026-12-11T12:18:03.334906+00:00"
+   "visto": "2026-12-11T12:33:28.837345+00:00"
   },
   "8563d277": {
    "clave": "8563d277",
@@ -6458,7 +6513,7 @@
    "precio": 15.99,
    "descuento": 58,
    "imagen": "https://gaming-cdn.com/images/products/20130/616x353/little-big-adventure-twinsen-s-quest-digital-deluxe-edition-pc-steam-cover.jpg?v=1755532080",
-   "visto": "2026-12-11T12:18:03.334863+00:00"
+   "visto": "2026-12-11T12:33:28.837313+00:00"
   },
   "2fca734a": {
    "clave": "2fca734a",
@@ -6469,7 +6524,7 @@
    "precio": 15.99,
    "descuento": 84,
    "imagen": "https://gaming-cdn.com/images/products/15005/616x353/ea-sports-fc-24-12000-fc-points-12000-fc-pc-juego-ea-app-cover.jpg?v=1718719093",
-   "visto": "2026-12-11T12:18:03.334771+00:00"
+   "visto": "2026-12-11T12:33:28.837243+00:00"
   },
   "5bf08bb5": {
    "clave": "5bf08bb5",
@@ -6480,7 +6535,7 @@
    "precio": 29.99,
    "descuento": 57,
    "imagen": "https://gaming-cdn.com/images/products/6358/616x353/vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-cover.jpg?v=1780989267",
-   "visto": "2026-12-11T12:18:03.334724+00:00"
+   "visto": "2026-12-11T12:33:28.837203+00:00"
   },
   "55f5e28f": {
    "clave": "55f5e28f",
@@ -6491,7 +6546,7 @@
    "precio": 8.99,
    "descuento": 82,
    "imagen": "https://gaming-cdn.com/images/products/15004/616x353/ea-sports-fc-24-5900-fc-points-5900-fc-pc-juego-ea-app-cover.jpg?v=1718719089",
-   "visto": "2026-12-11T12:18:03.334676+00:00"
+   "visto": "2026-12-11T12:33:28.837153+00:00"
   },
   "d9a72a0d": {
    "clave": "d9a72a0d",
@@ -6502,7 +6557,7 @@
    "precio": 11.99,
    "descuento": 59,
    "imagen": "https://gaming-cdn.com/images/products/12335/616x353/no-more-room-in-hell-2-pc-steam-cover.jpg?v=1787643061",
-   "visto": "2026-12-11T12:18:03.334616+00:00"
+   "visto": "2026-12-11T12:33:28.837100+00:00"
   },
   "1abf01db": {
    "clave": "1abf01db",
