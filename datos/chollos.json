@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_62b590b81c6f9e0010a44914",
+  "titulo": "Gollum El Señor de los Anillos - PS5 - Standard",
+  "precio": 19.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998481925&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/62b590961c6f9e0010a4490c/xbxslrg.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "3665962015812",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "178a3b9a",
+  "slug": "gollum-el-senor-de-los-anillos-ps5-standard-178a3b9a",
+  "precio_ref": 54.95,
+  "ref": "tienda",
+  "descuento": 64,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    54.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-11T05:32:58.482144+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 35.05,
+  "puntos": 229.4,
+  "publicado": "2026-12-11T12:48:26.619307+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "64640",
   "titulo": "Quantum Error",
