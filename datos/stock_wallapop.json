@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-11T01:48:00.409980+00:00",
+ "cuando": "2026-12-11T02:03:14.228619+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 750,
    "anuncios": 71
   },
-  "PS5 Digital": {
-   "mediana": 665,
-   "anuncios": 30
-  },
   "PS5 Pro": {
-   "mediana": 1185,
-   "anuncios": 6
+   "mediana": 1150,
+   "anuncios": 11
+  },
+  "PS5 Digital": {
+   "mediana": 660,
+   "anuncios": 26
   }
  },
  "anuncios": {
@@ -6367,6 +6367,21 @@
    "subido": 1796937337303,
    "segunda_mano": true,
    "detectado": "2026-12-11T01:03:00.719332+00:00"
+  },
+  "e65q4egv9k6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "e65q4egv9k6o",
+   "titulo": "Consola PlayStation 5 (PS5) Fat",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-fat-1333463848",
+   "ciudad": "Almagro",
+   "valoraciones": 104,
+   "ventas": 100,
+   "nota": null,
+   "subido": 1796954279631,
+   "segunda_mano": true,
+   "detectado": "2026-12-11T02:03:14.228619+00:00"
   }
  }
 }
