@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-11T00:47:43.368060+00:00",
+ "cuando": "2026-12-11T01:03:00.719332+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 725,
-   "anuncios": 23
-  },
   "PS5 con lector": {
-   "mediana": 708,
-   "anuncios": 76
+   "mediana": 750,
+   "anuncios": 71
+  },
+  "PS5 Digital": {
+   "mediana": 665,
+   "anuncios": 30
   },
   "PS5 Pro": {
-   "mediana": 999,
-   "anuncios": 5
+   "mediana": 1185,
+   "anuncios": 6
   }
  },
  "anuncios": {
@@ -6262,6 +6262,111 @@
    "subido": 1796934769169,
    "segunda_mano": true,
    "detectado": "2026-12-10T21:33:24.404531+00:00"
+  },
+  "e65q4e3m326o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "e65q4e3m326o",
+   "titulo": "Play Station 5 con lector de discos",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/play-station-5-con-lector-de-discos-1333449300",
+   "ciudad": "Granada",
+   "valoraciones": 5,
+   "ventas": 5,
+   "nota": null,
+   "subido": 1796945225032,
+   "segunda_mano": true,
+   "detectado": "2026-12-11T01:03:00.719332+00:00"
+  },
+  "wzvgx3y157zl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzvgx3y157zl",
+   "titulo": "Thrustmaster T598 PS5",
+   "precio": 340.0,
+   "url": "https://es.wallapop.com/item/thrustmaster-t598-ps5-1333447841",
+   "ciudad": "Mollerussa",
+   "valoraciones": 27,
+   "ventas": 25,
+   "nota": null,
+   "subido": 1796944453243,
+   "segunda_mano": true,
+   "detectado": "2026-12-11T01:03:00.719332+00:00"
+  },
+  "vjrelxd094zk": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "vjrelxd094zk",
+   "titulo": "Play 5",
+   "precio": 699.0,
+   "url": "https://es.wallapop.com/item/play-5-1333447567",
+   "ciudad": "Valencia",
+   "valoraciones": 5,
+   "ventas": 1,
+   "nota": null,
+   "subido": 1796944309858,
+   "segunda_mano": true,
+   "detectado": "2026-12-11T01:03:00.719332+00:00"
+  },
+  "0j28meyvddjy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "0j28meyvddjy",
+   "titulo": "PS5 (PlayStation 5) Digital Edition",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-digital-edition-1333446711",
+   "ciudad": "Zaragoza",
+   "valoraciones": 19,
+   "ventas": 18,
+   "nota": null,
+   "subido": 1796943889619,
+   "segunda_mano": true,
+   "detectado": "2026-12-11T01:03:00.719332+00:00"
+  },
+  "qjwrm9ekdw6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrm9ekdw6o",
+   "titulo": "Ps5 lector disc",
+   "precio": 680.0,
+   "url": "https://es.wallapop.com/item/ps5-lector-disc-1333433753",
+   "ciudad": "Paterna",
+   "valoraciones": 19,
+   "ventas": 10,
+   "nota": null,
+   "subido": 1796939430703,
+   "segunda_mano": true,
+   "detectado": "2026-12-11T01:03:00.719332+00:00"
+  },
+  "wzvgx3remrzl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "wzvgx3remrzl",
+   "titulo": "Ps5 slim digital",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-digital-1333431265",
+   "ciudad": "Pontedeume",
+   "valoraciones": 36,
+   "ventas": 34,
+   "nota": null,
+   "subido": 1796938726885,
+   "segunda_mano": true,
+   "detectado": "2026-12-11T01:03:00.719332+00:00"
+  },
+  "pj948ekxk06e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pj948ekxk06e",
+   "titulo": "CONSOLA PS5 - PLAY STATION 5",
+   "precio": 699.0,
+   "url": "https://es.wallapop.com/item/consola-ps5-play-station-5-1333426213",
+   "ciudad": "Zaragoza",
+   "valoraciones": 15,
+   "ventas": 13,
+   "nota": null,
+   "subido": 1796937337303,
+   "segunda_mano": true,
+   "detectado": "2026-12-11T01:03:00.719332+00:00"
   }
  }
 }
