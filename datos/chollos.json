@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1601778",
+  "titulo": "PS5 The Outer Worlds 2",
+  "precio": 25.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1601778)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-the-outer-worlds-2-1601778.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_156531732/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0196388598748",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "168c6324",
+  "slug": "ps5-the-outer-worlds-2-168c6324",
+  "precio_ref": 59.9,
+  "ref": "tienda",
+  "descuento": 57,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    59.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-11T21:18:07.146885+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 34.0,
+  "puntos": 202.7,
+  "publicado": "2026-12-11T23:48:29.909148+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "89466",
   "titulo": "Flint: Treasure of Oblivion Edición Limitada",
@@ -13608,28 +13642,6 @@
   "desde": "2026-12-04",
   "ahorro": 31.0,
   "puntos": 239.1
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1601778",
-  "titulo": "PS5 The Outer Worlds 2",
-  "precio": 25.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1601778)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-the-outer-worlds-2-1601778.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_156531732/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "0196388598748",
-  "clave": "168c6324",
-  "slug": "ps5-the-outer-worlds-2-168c6324",
-  "precio_ref": 69.99,
-  "descuento": 63,
-  "tienda_ref": "Xtralife",
-  "minimo_historico": true,
-  "visto": "2026-12-04T17:50:25.411389+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 44.09,
-  "puntos": 239.9
  },
  {
   "tienda": "MediaMarkt",
