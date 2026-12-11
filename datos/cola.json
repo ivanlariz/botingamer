@@ -20413,7 +20413,7 @@
   "ref": "historial",
   "descuento": 23,
   "minimo_historico": true,
-  "visto": "2026-12-11T09:32:53.570981+00:00",
+  "visto": "2026-12-11T21:32:56.402193+00:00",
   "desde": "2026-12-07",
   "historial": [
    [
@@ -45436,49 +45436,6 @@
   "puntos": 59.0
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1536730",
-  "titulo": "PS5 Skull and Bones",
-  "precio": 9.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1536730)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-skull-and-bones-1536730.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_100938054/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3307216250128",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "96a02f11",
-  "slug": "ps5-skull-and-bones-96a02f11",
-  "precio_ref": 14.9,
-  "ref": "tienda",
-  "descuento": 33,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    14.9
-   ],
-   [
-    "TodoConsolas",
-    14.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-11T09:32:53.594964+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    9.99
-   ]
-  ],
-  "ahorro": 4.91,
-  "puntos": 58.6
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "69573",
   "titulo": "Monopoly Madness",
@@ -45546,6 +45503,49 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-11T21:18:07.151363+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    9.99
+   ]
+  ],
+  "ahorro": 4.91,
+  "puntos": 58.6
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1536730",
+  "titulo": "PS5 Skull and Bones",
+  "precio": 9.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1536730)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-skull-and-bones-1536730.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_100938054/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "3307216250128",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "96a02f11",
+  "slug": "ps5-skull-and-bones-96a02f11",
+  "precio_ref": 14.9,
+  "ref": "tienda",
+  "descuento": 33,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    14.9
+   ],
+   [
+    "TodoConsolas",
+    14.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-11T21:32:56.436011+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -69874,49 +69874,6 @@
   "puntos": 37.1
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1604488",
-  "titulo": "Consola retro portátil - Evercade EXP-R Solo, 4.3\" IPS, WiFi, Autonomía 5 horas, Gris",
-  "precio": 104.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1604488)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_consola-retro-portatil-evercade-exp-r-solo-43-ips-wifi-autonomia-5-horas-gris-1604488.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_160227101/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5060990241819",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "74699e60",
-  "slug": "consola-retro-portatil-evercade-exp-r-solo-4-3-ips-wifi-auto-74699e60",
-  "precio_ref": 119.9,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    119.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-11T09:32:53.599399+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-04",
-    119.0
-   ],
-   [
-    "2026-12-07",
-    104.0
-   ]
-  ],
-  "ahorro": 15.9,
-  "puntos": 36.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "74122",
   "titulo": "Figura POP! Robin Gotham Knights DC 9 cm",
@@ -70298,6 +70255,49 @@
    ]
   ],
   "ahorro": 9.0,
+  "puntos": 36.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1604488",
+  "titulo": "Consola retro portátil - Evercade EXP-R Solo, 4.3\" IPS, WiFi, Autonomía 5 horas, Gris",
+  "precio": 104.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1604488)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_consola-retro-portatil-evercade-exp-r-solo-43-ips-wifi-autonomia-5-horas-gris-1604488.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_160227101/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "5060990241819",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "74699e60",
+  "slug": "consola-retro-portatil-evercade-exp-r-solo-4-3-ips-wifi-auto-74699e60",
+  "precio_ref": 119.9,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    119.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-11T21:32:56.417181+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    119.0
+   ],
+   [
+    "2026-12-07",
+    104.0
+   ]
+  ],
+  "ahorro": 15.9,
   "puntos": 36.8
  },
  {
@@ -73730,46 +73730,6 @@
   ],
   "ahorro": 5.95,
   "puntos": 34.9
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1467345",
-  "titulo": "Alfombrilla gaming - Playseat Floor Mat XL, Para estructura gaming, Antideslizante, 156.50 cm, Negro",
-  "precio": 49.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1467345)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_alfombrilla-gaming-playseat-floor-mat-xl-para-estructura-gaming-antideslizante-156-50-cm-negro-1467345.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_76891880/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8717496872296",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "51541fa7",
-  "slug": "alfombrilla-gaming-playseat-floor-mat-xl-para-estructura-gam-51541fa7",
-  "precio_ref": 59.0,
-  "ref": "historial",
-  "descuento": 15,
-  "minimo_historico": true,
-  "visto": "2026-12-11T13:33:01.038110+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    59.99
-   ],
-   [
-    "2026-12-07",
-    59.0
-   ],
-   [
-    "2026-12-11",
-    49.9
-   ]
-  ],
-  "ahorro": 9.1,
-  "puntos": 34.7
  },
  {
   "tienda": "Xtralife",
@@ -89011,96 +88971,6 @@
   "puntos": 23.5
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1671201",
-  "titulo": "Nintendo Switch 2 NBA 2K27 (Código de descarga)",
-  "precio": 34.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1671201)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-nba-2k27-1671201.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180986351/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "5026555073479",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "59a9d399",
-  "slug": "nintendo-switch-2-nba-2k27-codigo-de-descarga-59a9d399",
-  "precio_ref": 39.95,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "TodoConsolas",
-  "otras": [
-   [
-    "TodoConsolas",
-    39.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-11T09:32:53.576024+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-04",
-    37.99
-   ],
-   [
-    "2026-12-07",
-    34.9
-   ]
-  ],
-  "ahorro": 5.05,
-  "puntos": 23.4
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1671199",
-  "titulo": "PS5 NBA 2K27",
-  "precio": 34.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1671199)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-nba-2k27-1671199.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180751316/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "5026555439732",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e4ea1c73",
-  "slug": "ps5-nba-2k27-e4ea1c73",
-  "precio_ref": 39.95,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "TodoConsolas",
-  "otras": [
-   [
-    "TodoConsolas",
-    39.95
-   ],
-   [
-    "Wakkap",
-    49.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-11T09:32:53.593309+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-04",
-    37.99
-   ],
-   [
-    "2026-12-07",
-    34.9
-   ]
-  ],
-  "ahorro": 5.05,
-  "puntos": 23.4
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_6a4f5a462b44b2f17e3edcb7",
   "titulo": "Back to the Dawn - PS5 - Standard",
@@ -89290,6 +89160,96 @@
    [
     "2026-12-09",
     32.9
+   ]
+  ],
+  "ahorro": 5.05,
+  "puntos": 23.4
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1671201",
+  "titulo": "Nintendo Switch 2 NBA 2K27 (Código de descarga)",
+  "precio": 34.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1671201)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-nba-2k27-1671201.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180986351/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "5026555073479",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "59a9d399",
+  "slug": "nintendo-switch-2-nba-2k27-codigo-de-descarga-59a9d399",
+  "precio_ref": 39.95,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    39.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-11T21:32:56.409124+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    37.99
+   ],
+   [
+    "2026-12-07",
+    34.9
+   ]
+  ],
+  "ahorro": 5.05,
+  "puntos": 23.4
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1671199",
+  "titulo": "PS5 NBA 2K27",
+  "precio": 34.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1671199)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-nba-2k27-1671199.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180751316/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5026555439732",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e4ea1c73",
+  "slug": "ps5-nba-2k27-e4ea1c73",
+  "precio_ref": 39.95,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    39.95
+   ],
+   [
+    "Wakkap",
+    49.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-11T21:32:56.433826+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    37.99
+   ],
+   [
+    "2026-12-07",
+    34.9
    ]
   ],
   "ahorro": 5.05,
@@ -89632,49 +89592,6 @@
   "puntos": 22.9
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1670202",
-  "titulo": "Nintendo Switch Just Dance Decades of Hits (Código de descarga)",
-  "precio": 25.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1670202)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-just-dance-decades-of-hits-codigo-de-descarga-1670202.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185064552/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "3307216314370",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6f1c9447",
-  "slug": "nintendo-switch-just-dance-decades-of-hits-codigo-de-descarg-6f1c9447",
-  "precio_ref": 29.95,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "TodoConsolas",
-  "otras": [
-   [
-    "TodoConsolas",
-    29.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-11T09:32:53.584578+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-04",
-    26.99
-   ],
-   [
-    "2026-12-07",
-    25.9
-   ]
-  ],
-  "ahorro": 4.05,
-  "puntos": 22.7
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_6041185c9274ac5ab0d4142e",
   "titulo": "Final Fantasy VII Remake Intergrade - PS5 - Standard",
@@ -89747,6 +89664,49 @@
    [
     "2026-12-09",
     24.9
+   ]
+  ],
+  "ahorro": 4.05,
+  "puntos": 22.7
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1670202",
+  "titulo": "Nintendo Switch Just Dance Decades of Hits (Código de descarga)",
+  "precio": 25.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1670202)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-just-dance-decades-of-hits-codigo-de-descarga-1670202.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185064552/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "3307216314370",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6f1c9447",
+  "slug": "nintendo-switch-just-dance-decades-of-hits-codigo-de-descarg-6f1c9447",
+  "precio_ref": 29.95,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    29.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-11T21:32:56.445728+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-04",
+    26.99
+   ],
+   [
+    "2026-12-07",
+    25.9
    ]
   ],
   "ahorro": 4.05,
@@ -99399,84 +99359,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1599915",
-  "titulo": "Nintendo Switch 2 Star Wars Outlaws (Ed. Gold) (Game Key Card)",
-  "precio": 26.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1599915)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-star-wars-outlaws-ed-gold-1599915.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_154114362/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "3307216304845",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7aa13c03",
-  "slug": "nintendo-switch-2-star-wars-outlaws-ed-gold-game-key-card-7aa13c03",
-  "precio_ref": 29.95,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "TodoConsolas",
-  "otras": [
-   [
-    "TodoConsolas",
-    29.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-11T09:32:53.586588+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-07",
-    26.99
-   ]
-  ],
-  "ahorro": 2.96,
-  "puntos": 13.8
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1609709",
-  "titulo": "Nintendo Switch 2 Assassin’s Creed Shadows (Game Key Card)",
-  "precio": 26.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1609709)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-assassins-creed-shadows-game-key-card-1609709.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_164418311/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "3307216307501",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a15a310a",
-  "slug": "nintendo-switch-2-assassins-creed-shadows-game-key-card-a15a310a",
-  "precio_ref": 29.95,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "TodoConsolas",
-  "otras": [
-   [
-    "TodoConsolas",
-    29.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-11T09:32:53.594402+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    26.99
-   ]
-  ],
-  "ahorro": 2.96,
-  "puntos": 13.8
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1673263",
   "titulo": "Nintendo Switch 2 Just Dance Decades of Hits (Código de descarga)",
   "precio": 26.99,
@@ -99548,6 +99430,84 @@
    [
     "2026-12-04",
     27.99
+   ]
+  ],
+  "ahorro": 2.96,
+  "puntos": 13.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1609709",
+  "titulo": "Nintendo Switch 2 Assassin’s Creed Shadows (Game Key Card)",
+  "precio": 26.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1609709)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-assassins-creed-shadows-game-key-card-1609709.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_164418311/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "3307216307501",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a15a310a",
+  "slug": "nintendo-switch-2-assassins-creed-shadows-game-key-card-a15a310a",
+  "precio_ref": 29.95,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    29.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-11T21:32:56.435248+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    26.99
+   ]
+  ],
+  "ahorro": 2.96,
+  "puntos": 13.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1599915",
+  "titulo": "Nintendo Switch 2 Star Wars Outlaws (Ed. Gold) (Game Key Card)",
+  "precio": 26.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1599915)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-star-wars-outlaws-ed-gold-1599915.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_154114362/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "3307216304845",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7aa13c03",
+  "slug": "nintendo-switch-2-star-wars-outlaws-ed-gold-game-key-card-7aa13c03",
+  "precio_ref": 29.95,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    29.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-11T21:32:56.448478+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-07",
+    26.99
    ]
   ],
   "ahorro": 2.96,
@@ -101899,49 +101859,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1470700",
-  "titulo": "PS4 Resident Evil 3 (Remake)",
-  "precio": 14.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1470700)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-resident-evil-3-remake-1470700.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_73317053/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS4",
-  "ean": "5055060949658",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fe9f1c4b",
-  "slug": "ps4-resident-evil-3-remake-fe9f1c4b",
-  "precio_ref": 16.9,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    16.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-11T09:32:53.596039+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-10",
-    14.99
-   ],
-   [
-    "2026-12-11",
-    14.9
-   ]
-  ],
-  "ahorro": 2.0,
-  "puntos": 13.2
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1220586",
   "titulo": "PS4 The LEGO: Movie Videogame",
   "precio": 14.9,
@@ -102016,6 +101933,49 @@
   "historial": [
    [
     "2026-12-04",
+    14.9
+   ]
+  ],
+  "ahorro": 2.0,
+  "puntos": 13.2
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1470700",
+  "titulo": "PS4 Resident Evil 3 (Remake)",
+  "precio": 14.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1470700)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-resident-evil-3-remake-1470700.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_73317053/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS4",
+  "ean": "5055060949658",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fe9f1c4b",
+  "slug": "ps4-resident-evil-3-remake-fe9f1c4b",
+  "precio_ref": 16.9,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    16.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-11T21:32:56.437312+00:00",
+  "desde": "2026-12-11",
+  "historial": [
+   [
+    "2026-12-10",
+    14.99
+   ],
+   [
+    "2026-12-11",
     14.9
    ]
   ],
