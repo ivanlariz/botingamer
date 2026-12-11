@@ -1,37 +1,5 @@
 [
  {
-  "tienda": "Instant Gaming",
-  "id_tienda": "15004",
-  "titulo": "EA Sports FC 24 - 5900 FC Points - PC (EA App)",
-  "precio": 8.99,
-  "url_afiliado": "https://www.instant-gaming.com/es/15004-comprar-ea-sports-fc-24-5900-fc-points-5900-fc-pc-juego-ea-app/?igr=gamer-88710b",
-  "precio_antes": 49.94,
-  "imagen": "https://gaming-cdn.com/images/products/15004/616x353/ea-sports-fc-24-5900-fc-points-5900-fc-pc-juego-ea-app-cover.jpg?v=1718719089",
-  "categoria": "Juegos digitales",
-  "plataforma": "PC",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "55f5e28f",
-  "slug": "ea-sports-fc-24-5900-fc-points-pc-ea-app-55f5e28f",
-  "precio_ref": 49.94,
-  "ref": "pvp",
-  "descuento": 82,
-  "minimo_historico": false,
-  "visto": "2026-12-11T19:17:59.318080+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    8.99
-   ]
-  ],
-  "ahorro": 40.95,
-  "puntos": 306.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "78971",
   "titulo": "Street Fighter 6 Edición Coleccionista",
@@ -86920,45 +86888,6 @@
   "puntos": 24.3
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555439091",
-  "titulo": "Mafia The Old Country PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/170648-mafia_the_old_country_ps5_sp_234676-5026555439091.html",
-  "precio_antes": 27.95,
-  "imagen": "https://www.todoconsolas.com/409680-large_default/mafia_the_old_country_ps5_sp_234676.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5026555439091",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5504e738",
-  "slug": "mafia-the-old-country-ps5-sp-5504e738",
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-11T08:17:51.333295+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 4.95,
-  "puntos": 24.2
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "101973",
   "titulo": "Super Mario - Taza De 325 ml Blanca Mario Y Sus Amigos",
@@ -87091,6 +87020,45 @@
    ]
   ],
   "ahorro": 2.0,
+  "puntos": 24.2
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555439091",
+  "titulo": "Mafia The Old Country PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/170648-mafia_the_old_country_ps5_sp_234676-5026555439091.html",
+  "precio_antes": 27.95,
+  "imagen": "https://www.todoconsolas.com/409680-large_default/mafia_the_old_country_ps5_sp_234676.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5026555439091",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5504e738",
+  "slug": "mafia-the-old-country-ps5-sp-5504e738",
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 17,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-11T20:17:56.101282+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 4.95,
   "puntos": 24.2
  },
  {
