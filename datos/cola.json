@@ -30784,38 +30784,6 @@
   "puntos": 69.6
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0CWS5461M",
-  "titulo": "Turtle Beach Recon 70 Negro Xbox Auriculares Multiplataforma para Juegos for Xbox Series X o S, Xbox One, PS5, PS4, PC y Mobile",
-  "precio": 24.99,
-  "url_afiliado": "https://www.amazon.es/dp/B0CWS5461M?tag=botingamer-21",
-  "precio_antes": 34.99,
-  "imagen": "https://m.media-amazon.com/images/I/71vqZp7tdAL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2d80bbaf",
-  "slug": "turtle-beach-recon-70-negro-xbox-auriculares-multiplataforma-2d80bbaf",
-  "precio_ref": 34.99,
-  "ref": "pvp",
-  "descuento": 29,
-  "minimo_historico": false,
-  "visto": "2026-12-11T00:33:10.348409+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-11",
-    24.99
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 69.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "70329",
   "titulo": "Double Dragon IV",
@@ -75725,45 +75693,6 @@
   "puntos": 24.3
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555439091",
-  "titulo": "Mafia The Old Country PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/170648-mafia_the_old_country_ps5_sp_234676-5026555439091.html",
-  "precio_antes": 27.95,
-  "imagen": "https://www.todoconsolas.com/409680-large_default/mafia_the_old_country_ps5_sp_234676.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5026555439091",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5504e738",
-  "slug": "mafia-the-old-country-ps5-sp-5504e738",
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-10T20:02:58.932665+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 4.95,
-  "puntos": 24.2
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "70060",
   "titulo": "Figura Pop! Poe Dameron Star Wars: Rise of Skywalker",
@@ -75857,6 +75786,45 @@
    ]
   ],
   "ahorro": 2.0,
+  "puntos": 24.2
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555439091",
+  "titulo": "Mafia The Old Country PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/170648-mafia_the_old_country_ps5_sp_234676-5026555439091.html",
+  "precio_antes": 27.95,
+  "imagen": "https://www.todoconsolas.com/409680-large_default/mafia_the_old_country_ps5_sp_234676.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5026555439091",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5504e738",
+  "slug": "mafia-the-old-country-ps5-sp-5504e738",
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 17,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-11T08:17:51.333295+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 4.95,
   "puntos": 24.2
  },
  {
