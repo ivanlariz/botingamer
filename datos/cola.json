@@ -66805,38 +66805,6 @@
   "puntos": 38.9
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0F48C2K2M",
-  "titulo": "GameSir Tegenaria Lite Mando con Cable – 1000Hz, Latencia Ultra Baja, Joysticks con Efecto Hall, 2 Botones Traseros – Compatible con Switch/PC/Android/iOS – Gris Retro",
-  "precio": 23.99,
-  "url_afiliado": "https://www.amazon.es/dp/B0F48C2K2M?tag=botingamer-21",
-  "precio_antes": 29.99,
-  "imagen": "https://m.media-amazon.com/images/I/51iZ2hj9orL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b883dbf4",
-  "slug": "gamesir-tegenaria-lite-mando-con-cable-1000hz-latencia-ultra-b883dbf4",
-  "precio_ref": 29.99,
-  "ref": "pvp",
-  "descuento": 20,
-  "minimo_historico": false,
-  "visto": "2026-12-11T16:33:14.978769+00:00",
-  "desde": "2026-12-10",
-  "historial": [
-   [
-    "2026-12-10",
-    23.99
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 38.9
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "64667",
   "titulo": "Aragami 2",
@@ -94156,6 +94124,45 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-11T09:32:53.594402+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    26.99
+   ]
+  ],
+  "ahorro": 2.96,
+  "puntos": 13.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1673263",
+  "titulo": "Nintendo Switch 2 Just Dance Decades of Hits (Código de descarga)",
+  "precio": 26.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1673263)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-just-dance-decades-of-hits-codigo-de-descarga-1673263.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185064711/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "3307216314677",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1f4d4de8",
+  "slug": "nintendo-switch-2-just-dance-decades-of-hits-codigo-de-desca-1f4d4de8",
+  "precio_ref": 29.95,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    29.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-11T17:02:56.316664+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
