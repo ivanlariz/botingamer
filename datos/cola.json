@@ -64,49 +64,6 @@
   "puntos": 287.1
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1561970",
-  "titulo": "Mando - PDP Pro FS-12, Panel de mandos tipo máquina recreativa, Aluminio, Para PC, PlayStation 4 y 5, Púrpura",
-  "precio": 199.5,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1561970)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-pdp-pro-fs-12-panel-de-mandos-tipo-maquina-recreativa-aluminio-para-pc-playstation-4-y-playstation-5-purpura-1561970.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_120883524/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS4",
-  "ean": "0708056069988",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f33f5e4c",
-  "slug": "mando-pdp-pro-fs-12-panel-de-mandos-tipo-maquina-recreativa-f33f5e4c",
-  "precio_ref": 397.95,
-  "ref": "tienda",
-  "descuento": 50,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    397.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T05:33:22.764266+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-04",
-    299.0
-   ],
-   [
-    "2026-12-12",
-    199.5
-   ]
-  ],
-  "ahorro": 198.45,
-  "puntos": 264.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "96483",
   "titulo": "NBA 2K25",
@@ -1209,6 +1166,38 @@
   ],
   "ahorro": 41.09,
   "puntos": 209.4
+ },
+ {
+  "tienda": "Instant Gaming",
+  "id_tienda": "14238",
+  "titulo": "Hot Wheels Unleashed 2 Turbocharged - PC (Steam)",
+  "precio": 14.99,
+  "url_afiliado": "https://www.instant-gaming.com/es/14238-comprar-hot-wheels-unleashed-2-turbocharged-pc-juego-steam/?igr=gamer-88710b",
+  "precio_antes": 40.51,
+  "imagen": "https://gaming-cdn.com/images/products/14238/616x353/hot-wheels-unleashed-2-turbocharged-pc-juego-steam-cover.jpg?v=1697807166",
+  "categoria": "Juegos digitales",
+  "plataforma": "PC",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "33ace37e",
+  "slug": "hot-wheels-unleashed-2-turbocharged-pc-steam-33ace37e",
+  "precio_ref": 40.51,
+  "ref": "pvp",
+  "descuento": 63,
+  "minimo_historico": false,
+  "visto": "2026-12-12T09:48:24.565785+00:00",
+  "desde": "2026-12-05",
+  "historial": [
+   [
+    "2026-12-05",
+    14.99
+   ]
+  ],
+  "ahorro": 25.52,
+  "puntos": 206.5
  },
  {
   "tienda": "Xtralife",
