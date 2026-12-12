@@ -198,7 +198,7 @@
   "ref": "pvp",
   "descuento": 64,
   "minimo_historico": false,
-  "visto": "2026-12-11T17:48:46.537552+00:00",
+  "visto": "2026-12-12T05:49:09.690908+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -230,7 +230,7 @@
   "ref": "pvp",
   "descuento": 62,
   "minimo_historico": false,
-  "visto": "2026-12-11T17:48:46.342967+00:00",
+  "visto": "2026-12-12T05:49:09.574424+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -262,7 +262,7 @@
   "ref": "pvp",
   "descuento": 62,
   "minimo_historico": false,
-  "visto": "2026-12-11T17:48:46.344575+00:00",
+  "visto": "2026-12-12T05:49:09.575338+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -300,7 +300,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-11T17:48:46.395659+00:00",
+  "visto": "2026-12-12T05:49:09.605684+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -19304,6 +19304,46 @@
   "puntos": 98.3
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1603930",
+  "titulo": "Portátil gaming - Gigabyte A16 CTHI3ES894SD, 16\" WUXGA, Intel® Core™ i7-13620H, 16 GB RAM, 1 TB SSD, GeForce RTX™ 5050, Sin sistema operativo",
+  "precio": 1049.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1603930)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_portatil-gaming-gigabyte-a16-cthi3es894sd-16-wuxga-intelr-coretm-i7-13620h-16-gb-ram-1-tb-ssd-geforce-rtxtm-5050-sin-sistema-operativo-1603930.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_159323195/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "4719331764852",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b87e73d7",
+  "slug": "portatil-gaming-gigabyte-a16-cthi3es894sd-16-wuxga-intel-cor-b87e73d7",
+  "precio_ref": 1279.0,
+  "ref": "historial",
+  "descuento": 18,
+  "minimo_historico": true,
+  "visto": "2026-12-12T05:49:09.791201+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-04",
+    1279.0
+   ],
+   [
+    "2026-12-11",
+    1281.0
+   ],
+   [
+    "2026-12-12",
+    1049.0
+   ]
+  ],
+  "ahorro": 230.0,
+  "puntos": 98.0
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_62c817fefaac9c36f4fb36a6",
   "titulo": "Outcast 2 - PS5 - Standard",
@@ -31948,45 +31988,6 @@
   ],
   "ahorro": 64.57,
   "puntos": 75.3
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_69e75ac8f4424f00101e3dbc_used",
-  "titulo": "Beast of Reincarnation - PS5 - Standard - Used (segunda mano)",
-  "precio": 39.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488296&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/69e75ac8f4424f00101e3dbb/0884095231453-0884095231460-0884095231477-left.png",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "0884095231477",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6fbaa3f2",
-  "slug": "beast-of-reincarnation-ps5-standard-used-segunda-mano-6fbaa3f2",
-  "precio_ref": 54.95,
-  "ref": "tienda",
-  "descuento": 27,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    54.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-11T17:48:46.751811+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    39.9
-   ]
-  ],
-  "ahorro": 15.05,
-  "puntos": 74.9
  },
  {
   "tienda": "Wakkap",
@@ -47720,45 +47721,6 @@
   "puntos": 56.6
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_69e75ac8f4424f00101e3dbc",
-  "titulo": "Beast of Reincarnation - PS5 - Standard",
-  "precio": 42.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488299&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/69e75ac8f4424f00101e3dbb/0884095231453-0884095231460-0884095231477-left.png",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "0884095231477",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "990ddb7c",
-  "slug": "beast-of-reincarnation-ps5-standard-990ddb7c",
-  "precio_ref": 54.95,
-  "ref": "tienda",
-  "descuento": 22,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    54.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-11T17:48:46.751854+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    42.9
-   ]
-  ],
-  "ahorro": 12.05,
-  "puntos": 56.5
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1600562",
   "titulo": "Nintendo Switch Dragon Ball Z: Kakarot Daima Edition",
@@ -61718,45 +61680,6 @@
   ],
   "ahorro": 5.91,
   "puntos": 44.5
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "63687",
-  "titulo": "Yakuza Kiwami 2 - PS Hits -",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-63687)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fyakuza-kiwami-2-ps-hits%2F63687)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/98CX-1D2W262758-fullhd_w1920_h1080_q75-ps4yakuzakiwami2hits-1590751999.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5055277037889",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "cf8c9078",
-  "slug": "yakuza-kiwami-2-ps-hits-cf8c9078",
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 25,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-11T17:48:46.332384+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 4.91,
-  "puntos": 44.4
  },
  {
   "tienda": "Xtralife",
@@ -77439,45 +77362,6 @@
   "puntos": 33.6
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "106997",
-  "titulo": "Crimson Desert Day 1 Edition",
-  "precio": 59.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-106997)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcrimson-desert-day-1-edition%2F106997)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/Y3C6-5RD3666224-fullhd_w1920_h1080_q75-crimson-desert-ps5-portada-1759152643.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "4020628551148",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "11d2f4ad",
-  "slug": "crimson-desert-day-1-edition-11d2f4ad",
-  "precio_ref": 69.9,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    69.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-11T17:48:46.626085+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    59.95
-   ]
-  ],
-  "ahorro": 9.95,
-  "puntos": 33.5
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1627970",
   "titulo": "PS5 Starfield",
@@ -82866,45 +82750,6 @@
   ],
   "ahorro": 5.45,
   "puntos": 29.8
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_6a8ea04376bbdc3a419d47d9",
-  "titulo": "Dispatch Deluxe Edition - PS5 - Deluxe Edition",
-  "precio": 42.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488920&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/6a8ea01776bbdc3a419d47d3/packshot-switch2eu-dispatch.png",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "5056635627797",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5bd2dd59",
-  "slug": "dispatch-deluxe-edition-ps5-deluxe-edition-5bd2dd59",
-  "precio_ref": 49.99,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    49.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-11T17:48:46.757172+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    42.9
-   ]
-  ],
-  "ahorro": 7.09,
-  "puntos": 29.3
  },
  {
   "tienda": "MediaMarkt",
@@ -100526,45 +100371,6 @@
  },
  {
   "tienda": "Wakkap",
-  "id_tienda": "pv_6a8dafb676bbdc50109ce29a",
-  "titulo": "Legacy of Kain: Defiance - PS5 - Remastered",
-  "precio": 26.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998472507&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/60612d7da19e3714c362f9da/legacy-of-kain-defiance-xbox.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "4020628539276",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d8208573",
-  "slug": "legacy-of-kain-defiance-ps5-remastered-d8208573",
-  "precio_ref": 29.99,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    29.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-11T17:48:46.677654+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    26.9
-   ]
-  ],
-  "ahorro": 3.09,
-  "puntos": 14.1
- },
- {
-  "tienda": "Wakkap",
   "id_tienda": "pv_6aaa5546ec63257f96332edf",
   "titulo": "Order 13 - PS5 - Standard",
   "precio": 26.9,
@@ -102300,123 +102106,6 @@
   ],
   "ahorro": 2.96,
   "puntos": 13.8
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "83486",
-  "titulo": "Resident Evil 4 Remake Gold",
-  "precio": 26.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-83486)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fresident-evil-4-remake-gold%2F83486)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/NMCQ-81R9477208-fullhd_w1920_h1080_q75-ps5re4gold-1707991698.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5055060904145",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c98e9035",
-  "slug": "resident-evil-4-remake-gold-c98e9035",
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-11T17:48:46.455585+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    26.95
-   ]
-  ],
-  "ahorro": 2.95,
-  "puntos": 13.7
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "106614",
-  "titulo": "The Nightmare Box - Vol 1",
-  "precio": 26.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-106614)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthe-nightmare-box-vol-1%2F106614)",
-  "precio_antes": 29.95,
-  "imagen": "https://static.xtralife.com/conversions/4MC6-5K1Q662801-fullhd_w1920_h1080_q75-the-nightmare-box-vol-1-ps5-portada-1757320399.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "8436622260485",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4603bbda",
-  "slug": "the-nightmare-box-vol-1-4603bbda",
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-11T17:48:46.623294+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    26.95
-   ]
-  ],
-  "ahorro": 2.95,
-  "puntos": 13.7
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "108513",
-  "titulo": "Taxi Chaos 2",
-  "precio": 26.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108513)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ftaxi-chaos-2%2F108513)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/5RCJ-28N4682308-fullhd_w1920_h1080_q75-ps5taxichaos2-1768231811.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5056722400166",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b2c6adfe",
-  "slug": "taxi-chaos-2-b2c6adfe",
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-11T17:48:46.637384+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    26.95
-   ]
-  ],
-  "ahorro": 2.95,
-  "puntos": 13.7
  },
  {
   "tienda": "Xtralife",
