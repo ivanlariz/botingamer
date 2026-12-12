@@ -1,36 +1,20 @@
 {
- "cuando": "2026-12-12T20:02:49.128838+00:00",
+ "cuando": "2026-12-12T20:18:02.836092+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 75
+  "PS5 Pro": {
+   "mediana": 1225,
+   "anuncios": 6
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 27
+   "anuncios": 24
   },
-  "PS5 Pro": {
-   "mediana": 1150,
-   "anuncios": 5
+  "PS5 con lector": {
+   "mediana": 750,
+   "anuncios": 78
   }
  },
  "anuncios": {
-  "pzpkv2eg8lj3": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 Digital",
-   "id": "pzpkv2eg8lj3",
-   "titulo": "Sony PlayStation 5 Digital Edition",
-   "precio": 649.0,
-   "url": "https://es.wallapop.com/item/sony-playstation-5-digital-edition-1331656726",
-   "ciudad": "Zaragoza",
-   "valoraciones": 56,
-   "ventas": 65,
-   "nota": null,
-   "subido": 1796500724344,
-   "segunda_mano": true,
-   "detectado": "2026-12-05T20:16:51.519954+00:00",
-   "fuera": "2026-12-06T14:48:12.401819+00:00"
-  },
   "nzxe34xkxe62": {
    "tienda": "Wallapop",
    "modelo": "PS5 con lector",
@@ -6659,6 +6643,36 @@
    "subido": 1797091321096,
    "segunda_mano": true,
    "detectado": "2026-12-12T16:17:56.720646+00:00"
+  },
+  "wzyrdvk1le65": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "wzyrdvk1le65",
+   "titulo": "Consola PlayStation 5 Digital Edition",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-digital-edition-1334011992",
+   "ciudad": "Covas",
+   "valoraciones": 6,
+   "ventas": 8,
+   "nota": null,
+   "subido": 1797103030655,
+   "segunda_mano": true,
+   "detectado": "2026-12-12T20:18:02.836092+00:00"
+  },
+  "pzpkv3470kj3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pzpkv3470kj3",
+   "titulo": "PS5 Slim 1TB + 2 Mandos + 3 Juegos",
+   "precio": 370.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-1tb---2-mandos---3-juegos-1333995150",
+   "ciudad": "Arrecife",
+   "valoraciones": 5,
+   "ventas": 0,
+   "nota": null,
+   "subido": 1797099638213,
+   "segunda_mano": true,
+   "detectado": "2026-12-12T20:18:02.836092+00:00"
   }
  }
 }
