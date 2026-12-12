@@ -1,5 +1,38 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8056216170480",
+  "titulo": "Screamer PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/176157-screamer_ps5_sp_240423-8056216170480.html",
+  "precio_antes": 39.95,
+  "imagen": "https://www.todoconsolas.com/382559-large_default/screamer_ps5_sp_240423.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8056216170480",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a167485d",
+  "slug": "screamer-ps5-sp-a167485d",
+  "precio_ref": 39.95,
+  "ref": "pvp",
+  "descuento": 50,
+  "otras": [
+   [
+    "Wakkap",
+    24.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T10:33:22.193403+00:00",
+  "desde": "2026-12-12",
+  "ahorro": 20.0,
+  "puntos": 121.8,
+  "publicado": "2026-12-12T19:36:02.105255+01:00"
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1670899",
   "titulo": "Monitor gaming - Samsung Odyssey G3 LS27HG302EUXEN, 27 \" Full-HD, 200 Hz, 1 ms, IPS (Conmutación en el plano), Negro",
