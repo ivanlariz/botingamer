@@ -1,16 +1,16 @@
 {
- "cuando": "2026-12-12T12:02:50.570401+00:00",
+ "cuando": "2026-12-12T12:18:33.617036+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 729,
-   "anuncios": 77
+   "mediana": 750,
+   "anuncios": 72
   },
   "PS5 Digital": {
-   "mediana": 735,
-   "anuncios": 28
+   "mediana": 745,
+   "anuncios": 32
   },
   "PS5 Pro": {
-   "mediana": 1100,
+   "mediana": 1200,
    "anuncios": 7
   }
  },
@@ -6834,6 +6834,36 @@
    "subido": 1797069020583,
    "segunda_mano": true,
    "detectado": "2026-12-12T11:48:09.035000+00:00"
+  },
+  "qjwrmvqwgg6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrmvqwgg6o",
+   "titulo": "Pack PS5 (PlayStation 5) 1TB + Cascos Pulse 3D",
+   "precio": 699.0,
+   "url": "https://es.wallapop.com/item/pack-ps5-playstation-5-1tb---cascos-pulse-3d-1333874053",
+   "ciudad": "Valencia",
+   "valoraciones": 136,
+   "ventas": 69,
+   "nota": null,
+   "subido": 1797076937036,
+   "segunda_mano": true,
+   "detectado": "2026-12-12T12:18:33.617036+00:00"
+  },
+  "x6qqr2x1ro6y": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "x6qqr2x1ro6y",
+   "titulo": "Consola Sony PlayStation 5 (PS5) con lector",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-con-lector-1333871990",
+   "ciudad": "El Arenal",
+   "valoraciones": 37,
+   "ventas": 60,
+   "nota": null,
+   "subido": 1797076595374,
+   "segunda_mano": true,
+   "detectado": "2026-12-12T12:18:33.617036+00:00"
   }
  }
 }
