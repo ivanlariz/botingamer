@@ -1,38 +1,6 @@
 [
  {
   "tienda": "Xtralife",
-  "id_tienda": "61238",
-  "titulo": "Neverwinter Nights: Edición Enhanced",
-  "precio": 13.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-61238)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fneverwinter-nights-edicion-enhanced%2F61238)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/EMYC-QPRX233642-fullhd_w1920_h1080_q75-neverwinterxo-1559312253.png",
-  "categoria": "Juegos",
-  "plataforma": "Xbox One",
-  "ean": "0811949031860",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b6550ddc",
-  "slug": "neverwinter-nights-edicion-enhanced-b6550ddc",
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 69,
-  "minimo_historico": false,
-  "visto": "2026-12-12T11:33:00.398534+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    13.99
-   ]
-  ],
-  "ahorro": 30.96,
-  "puntos": 239.0
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "71643",
   "titulo": "Relayer",
   "precio": 17.95,
@@ -171,6 +139,54 @@
   ],
   "ahorro": 25.0,
   "puntos": 234.6
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0D796JN27",
+  "titulo": "Logitech G G29 Volante y Pedales de Carrera, Force Feedback, para PS5, PS4, PC y MAC y Palanca de Cambio para Volante, 6 Velocidades, Marcha Atrás a Presion, Acero y Cuero auténtico",
+  "precio": 218.36,
+  "url_afiliado": "https://www.amazon.es/dp/B0D796JN27?tag=botingamer-21",
+  "precio_antes": 399.98,
+  "imagen": "https://m.media-amazon.com/images/I/5102Tgj1J-L._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c6c9e2b0",
+  "slug": "logitech-g-g29-volante-y-pedales-de-carrera-force-feedback-p-c6c9e2b0",
+  "precio_ref": 399.98,
+  "ref": "pvp",
+  "descuento": 45,
+  "minimo_historico": true,
+  "visto": "2026-12-12T14:33:13.567412+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-08",
+    222.81
+   ],
+   [
+    "2026-12-09",
+    220.89
+   ],
+   [
+    "2026-12-09",
+    219.98
+   ],
+   [
+    "2026-12-11",
+    219.35
+   ],
+   [
+    "2026-12-12",
+    218.36
+   ]
+  ],
+  "ahorro": 181.62,
+  "puntos": 234.3
  },
  {
   "tienda": "Xtralife",
@@ -20222,6 +20238,38 @@
   "puntos": 95.6
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8056216170572",
+  "titulo": "Screamer Xbox Series (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-xbox-series/176232-screamer_xbox_series_sp_240424-8056216170572.html",
+  "precio_antes": 34.95,
+  "imagen": "https://www.todoconsolas.com/382560-large_default/screamer_xbox_series_sp_240424.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "8056216170572",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a64189c2",
+  "slug": "screamer-xbox-series-sp-a64189c2",
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 43,
+  "minimo_historico": false,
+  "visto": "2026-12-12T14:33:13.568877+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    19.95
+   ]
+  ],
+  "ahorro": 15.0,
+  "puntos": 95.4
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1674605",
   "titulo": "Nintendo Switch 2 Diablo IV Age of Hatred Collection (Código de Descarga)",
@@ -37544,6 +37592,38 @@
   "descuento": 32,
   "minimo_historico": false,
   "visto": "2026-12-12T10:33:22.193240+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    29.95
+   ]
+  ],
+  "ahorro": 14.0,
+  "puntos": 69.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4020628540227",
+  "titulo": "MotoGP 26 Xbox Series (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-xbox-series/196391-motogp_26_xbox_series_sp_261445-4020628540227.html",
+  "precio_antes": 43.95,
+  "imagen": "https://www.todoconsolas.com/392702-large_default/motogp_26_xbox_series_sp_261445.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "4020628540227",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "79eb146f",
+  "slug": "motogp-26-xbox-series-sp-79eb146f",
+  "precio_ref": 43.95,
+  "ref": "pvp",
+  "descuento": 32,
+  "minimo_historico": false,
+  "visto": "2026-12-12T14:33:13.568917+00:00",
   "desde": "2026-12-12",
   "historial": [
    [
@@ -69384,6 +69464,38 @@
   "puntos": 36.9
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4020628536329",
+  "titulo": "Hellraiser Revival Day One Edition PS5 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/205027-hellraiser_revival_day_one_edition_ps5_sp_270639-4020628536329.html",
+  "precio_antes": 37.95,
+  "imagen": "https://www.todoconsolas.com/417186-large_default/hellraiser_revival_day_one_edition_ps5_sp_270639.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "4020628536329",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8e648f2e",
+  "slug": "hellraiser-revival-day-one-edition-ps5-sp-8e648f2e",
+  "precio_ref": 37.95,
+  "ref": "pvp",
+  "descuento": 21,
+  "minimo_historico": false,
+  "visto": "2026-12-12T14:33:13.568935+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    29.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 36.9
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "74122",
   "titulo": "Figura POP! Robin Gotham Knights DC 9 cm",
@@ -71482,6 +71594,38 @@
    ]
   ],
   "ahorro": 5.0,
+  "puntos": 35.8
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B09X5TX9CN",
+  "titulo": "Grand Theft Auto V - PlayStation 5",
+  "precio": 14.9,
+  "url_afiliado": "https://www.amazon.es/dp/B09X5TX9CN?tag=botingamer-21",
+  "precio_antes": 18.99,
+  "imagen": "https://m.media-amazon.com/images/I/717n2jHZ7pL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c4e4497b",
+  "slug": "grand-theft-auto-v-playstation-5-c4e4497b",
+  "precio_ref": 18.99,
+  "ref": "pvp",
+  "descuento": 22,
+  "minimo_historico": false,
+  "visto": "2026-12-12T14:33:13.567253+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    14.9
+   ]
+  ],
+  "ahorro": 4.09,
   "puntos": 35.8
  },
  {
@@ -75709,6 +75853,45 @@
   "puntos": 32.6
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893244328",
+  "titulo": "LEGO Batman El Legado del Caballero Oscuro PS5 (SP)",
+  "precio": 49.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/189494-lego_batman_el_legado_del_caballero_oscuro_ps5_sp_254203-5051893244328.html",
+  "precio_antes": 57.95,
+  "imagen": "https://www.todoconsolas.com/403808-large_default/lego_batman_el_legado_del_caballero_oscuro_ps5_sp_254203.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5051893244328",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "00f598fe",
+  "slug": "lego-batman-el-legado-del-caballero-oscuro-ps5-sp-00f598fe",
+  "precio_ref": 59.9,
+  "ref": "tienda",
+  "descuento": 17,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    59.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T14:33:13.568899+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    49.95
+   ]
+  ],
+  "ahorro": 9.95,
+  "puntos": 32.6
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1457645",
   "titulo": "Nintendo Switch Dragon Ball Xenoverse 2 (Código en la caja)",
@@ -76739,6 +76922,38 @@
   "historial": [
    [
     "2026-12-11",
+    29.95
+   ]
+  ],
+  "ahorro": 7.0,
+  "puntos": 31.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4020628533243",
+  "titulo": "Hellraiser Revival Day One Edition KC Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/211645-hellraiser_revival_day_one_edition_kc_switch_2_sp_278023-4020628533243.html",
+  "precio_antes": 36.95,
+  "imagen": "https://www.todoconsolas.com/439236-large_default/hellraiser_revival_day_one_edition_kc_switch_2_sp_278023.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "4020628533243",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "78d86ce4",
+  "slug": "hellraiser-revival-day-one-edition-kc-switch-2-sp-78d86ce4",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-12T14:33:13.568858+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
     29.95
    ]
   ],
@@ -80312,6 +80527,45 @@
   "puntos": 28.8
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "889842654790",
+  "titulo": "Mando Microsoft Wireless Carbon Black Xbox Series",
+  "precio": 54.95,
+  "url_afiliado": "https://www.todoconsolas.com/accesorios-xbox-series/34475-mando_microsoft_wireless_carbon_black_xbox_series_124481-889842654790.html",
+  "precio_antes": 62.95,
+  "imagen": "https://www.todoconsolas.com/57107-large_default/mando_microsoft_wireless_carbon_black_xbox_series_124481.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0889842654790",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6163d716",
+  "slug": "mando-microsoft-wireless-carbon-black-xbox-series-6163d716",
+  "precio_ref": 64.9,
+  "ref": "tienda",
+  "descuento": 15,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    64.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T14:33:13.568975+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    54.95
+   ]
+  ],
+  "ahorro": 9.95,
+  "puntos": 28.7
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_69bc26738248ef1c66a3e65e",
   "titulo": "Mario Tennis Aces - NSW - Standard - UK",
@@ -80458,6 +80712,38 @@
    ]
   ],
   "ahorro": 8.05,
+  "puntos": 28.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893243710",
+  "titulo": "Lego Harry Potter Collection Xbox Series (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-xbox-series/150304-lego_harry_potter_collection_xbox_series_sp_214078-5051893243710.html",
+  "precio_antes": 24.95,
+  "imagen": "https://www.todoconsolas.com/279603-large_default/lego_harry_potter_collection_xbox_series_sp_214078.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "5051893243710",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "41af8e25",
+  "slug": "lego-harry-potter-collection-xbox-series-sp-41af8e25",
+  "precio_ref": 24.95,
+  "ref": "pvp",
+  "descuento": 20,
+  "minimo_historico": false,
+  "visto": "2026-12-12T14:33:13.568954+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    19.95
+   ]
+  ],
+  "ahorro": 5.0,
   "puntos": 28.6
  },
  {
