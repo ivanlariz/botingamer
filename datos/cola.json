@@ -992,38 +992,6 @@
   "puntos": 212.4
  },
  {
-  "tienda": "Instant Gaming",
-  "id_tienda": "6358",
-  "titulo": "Vampire: The Masquerade - Bloodlines 2 Deluxe Edition - PC (Steam)",
-  "precio": 29.99,
-  "url_afiliado": "https://www.instant-gaming.com/es/6358-comprar-vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam/?igr=gamer-88710b",
-  "precio_antes": 69.74,
-  "imagen": "https://gaming-cdn.com/images/products/6358/616x353/vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-cover.jpg?v=1780989267",
-  "categoria": "Juegos digitales",
-  "plataforma": "PC",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5bf08bb5",
-  "slug": "vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-5bf08bb5",
-  "precio_ref": 69.74,
-  "ref": "pvp",
-  "descuento": 57,
-  "minimo_historico": false,
-  "visto": "2026-12-12T08:48:50.347938+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    29.99
-   ]
-  ],
-  "ahorro": 39.75,
-  "puntos": 211.3
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_675850e1b848880015595d4e",
   "titulo": "Banishers Ghosts of New Eden - PS5 - Standard - UK",
@@ -2259,6 +2227,38 @@
   ],
   "ahorro": 17.91,
   "puntos": 188.1
+ },
+ {
+  "tienda": "Instant Gaming",
+  "id_tienda": "14683",
+  "titulo": "The Expanse: A Telltale Series - Deluxe Edition - XBOX One",
+  "precio": 9.99,
+  "url_afiliado": "https://www.instant-gaming.com/es/14683-comprar-the-expanse-a-telltale-series-deluxe-edition-deluxe-edition-xbox-one-juego-microsoft-store-estados-unidos/?igr=gamer-88710b",
+  "precio_antes": 27.75,
+  "imagen": "https://gaming-cdn.com/images/products/14683/616x353/the-expanse-a-telltale-series-deluxe-edition-deluxe-edition-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1749408972",
+  "categoria": "Juegos digitales",
+  "plataforma": "Xbox One",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "db4594f3",
+  "slug": "the-expanse-a-telltale-series-deluxe-edition-xbox-one-db4594f3",
+  "precio_ref": 27.75,
+  "ref": "pvp",
+  "descuento": 64,
+  "minimo_historico": false,
+  "visto": "2026-12-12T10:05:30.813180+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    9.99
+   ]
+  ],
+  "ahorro": 17.76,
+  "puntos": 187.6
  },
  {
   "tienda": "MediaMarkt",
