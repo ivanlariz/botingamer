@@ -1,12 +1,12 @@
 [
  {
   "tienda": "Instant Gaming",
-  "id_tienda": "12962",
-  "titulo": "Gotham Knights - XBOX Series X|S",
+  "id_tienda": "13400",
+  "titulo": "Dead Island 2 - XBOX One & XBOX Series X|S",
   "precio": 9.99,
-  "url_afiliado": "https://www.instant-gaming.com/es/12962-comprar-gotham-knights-xbox-series-x-s-juego-microsoft-store/?igr=gamer-88710b",
-  "precio_antes": 76.85,
-  "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180",
+  "url_afiliado": "https://www.instant-gaming.com/es/13400-comprar-dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store/?igr=gamer-88710b",
+  "precio_antes": 49.95,
+  "imagen": "https://gaming-cdn.com/images/products/13400/616x353/dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739359692",
   "categoria": "Juegos digitales",
   "plataforma": "Xbox Series",
   "ean": "",
@@ -14,22 +14,54 @@
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "620409af",
-  "slug": "gotham-knights-xbox-series-x-s-620409af",
-  "precio_ref": 76.85,
+  "clave": "13122886",
+  "slug": "dead-island-2-xbox-one-xbox-series-x-s-13122886",
+  "precio_ref": 49.95,
   "ref": "pvp",
-  "descuento": 87,
+  "descuento": 80,
   "minimo_historico": false,
-  "visto": "2026-12-12T02:03:09.693653+00:00",
-  "desde": "2026-12-04",
+  "visto": "2026-12-12T08:33:16.625374+00:00",
+  "desde": "2026-12-05",
   "historial": [
    [
-    "2026-12-04",
+    "2026-12-05",
     9.99
    ]
   ],
-  "ahorro": 66.86,
-  "puntos": 366.9
+  "ahorro": 39.96,
+  "puntos": 297.0
+ },
+ {
+  "tienda": "Instant Gaming",
+  "id_tienda": "14383",
+  "titulo": "LEGO 2K Drive Awesome Edition - XBOX One & XBOX Series X|S",
+  "precio": 16.99,
+  "url_afiliado": "https://www.instant-gaming.com/es/14383-comprar-lego-2k-drive-awesome-edition-awesome-edition-xbox-series-x-s-xbox-one-juego-microsoft-store-estados-unidos/?igr=gamer-88710b",
+  "precio_antes": 65.35,
+  "imagen": "https://gaming-cdn.com/images/products/14383/616x353/lego-2k-drive-awesome-edition-awesome-edition-xbox-series-x-s-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1738595099",
+  "categoria": "Juegos digitales",
+  "plataforma": "Xbox Series",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "94a2bf1d",
+  "slug": "lego-2k-drive-awesome-edition-xbox-one-xbox-series-x-s-94a2bf1d",
+  "precio_ref": 65.35,
+  "ref": "pvp",
+  "descuento": 74,
+  "minimo_historico": false,
+  "visto": "2026-12-12T08:33:16.625658+00:00",
+  "desde": "2026-12-05",
+  "historial": [
+   [
+    "2026-12-05",
+    16.99
+   ]
+  ],
+  "ahorro": 48.36,
+  "puntos": 288.5
  },
  {
   "tienda": "Instant Gaming",
@@ -89592,45 +89624,6 @@
   "puntos": 24.3
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555439091",
-  "titulo": "Mafia The Old Country PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/170648-mafia_the_old_country_ps5_sp_234676-5026555439091.html",
-  "precio_antes": 27.95,
-  "imagen": "https://www.todoconsolas.com/409680-large_default/mafia_the_old_country_ps5_sp_234676.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5026555439091",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5504e738",
-  "slug": "mafia-the-old-country-ps5-sp-5504e738",
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-11T20:17:56.101282+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 4.95,
-  "puntos": 24.2
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "70060",
   "titulo": "Figura Pop! Poe Dameron Star Wars: Rise of Skywalker",
@@ -89763,6 +89756,45 @@
    ]
   ],
   "ahorro": 2.0,
+  "puntos": 24.2
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555439091",
+  "titulo": "Mafia The Old Country PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/170648-mafia_the_old_country_ps5_sp_234676-5026555439091.html",
+  "precio_antes": 27.95,
+  "imagen": "https://www.todoconsolas.com/409680-large_default/mafia_the_old_country_ps5_sp_234676.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5026555439091",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5504e738",
+  "slug": "mafia-the-old-country-ps5-sp-5504e738",
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 17,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T08:33:16.627052+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 4.95,
   "puntos": 24.2
  },
  {

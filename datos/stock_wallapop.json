@@ -1,35 +1,20 @@
 {
- "cuando": "2026-12-12T08:17:43.799212+00:00",
+ "cuando": "2026-12-12T08:33:10.012097+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 722,
-   "anuncios": 74
+   "mediana": 700,
+   "anuncios": 79
+  },
+  "PS5 Pro": {
+   "mediana": 1100,
+   "anuncios": 4
   },
   "PS5 Digital": {
    "mediana": 700,
-   "anuncios": 29
-  },
-  "PS5 Pro": {
-   "mediana": 1250,
-   "anuncios": 5
+   "anuncios": 26
   }
  },
  "anuncios": {
-  "vjrelqym34zk": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "vjrelqym34zk",
-   "titulo": "Sony PlayStation 5 ps5",
-   "precio": 500.0,
-   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-1331424919",
-   "ciudad": "Villaverde del Río",
-   "valoraciones": 48,
-   "ventas": 15,
-   "nota": null,
-   "subido": 1796459060715,
-   "segunda_mano": true,
-   "detectado": "2026-12-05T08:28:19.253025+00:00"
-  },
   "wzvgx4ryy4zl": {
    "tienda": "Wallapop",
    "modelo": "PS5 Digital",
@@ -6806,6 +6791,36 @@
    "segunda_mano": true,
    "detectado": "2026-12-12T05:03:08.368433+00:00",
    "fuera": "2026-12-12T08:17:43.799212+00:00"
+  },
+  "qjwrmvprvw6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrmvprvw6o",
+   "titulo": "Consola PlayStation 5 (PS5) Blanca",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-blanca-1333798577",
+   "ciudad": "Madrid",
+   "valoraciones": 13,
+   "ventas": 23,
+   "nota": null,
+   "subido": 1797063736127,
+   "segunda_mano": true,
+   "detectado": "2026-12-12T08:33:10.012097+00:00"
+  },
+  "xzogeo8y47j9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "xzogeo8y47j9",
+   "titulo": "Consola PlayStation 5 (PS5) con lector",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-lector-1333780257",
+   "ciudad": "Almería",
+   "valoraciones": 23,
+   "ventas": 39,
+   "nota": null,
+   "subido": 1797056031919,
+   "segunda_mano": true,
+   "detectado": "2026-12-12T08:33:10.012097+00:00"
   }
  }
 }
