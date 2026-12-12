@@ -608,43 +608,42 @@
   "puntos": 230.0
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_651aba21bf02a30226f30bea",
-  "titulo": "Robocop Rogue City - PS5 - Standard",
-  "precio": 19.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998484120&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/651aba20bf02a30226f30be9/ps5srci.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "3665962020526",
+  "tienda": "Xtralife",
+  "id_tienda": "77544",
+  "titulo": "Harvest Moon: The Winds of Anthos",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-77544)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fharvest-moon-the-winds-of-anthos%2F77544)",
+  "precio_antes": 44.95,
+  "imagen": "https://static.xtralife.com/conversions/NMCX-3Y6D453249-fullhd_w1920_h1080_q75-harvestmoonps4-1686045748.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5060997482307",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "48b64ea0",
-  "slug": "robocop-rogue-city-ps5-standard-48b64ea0",
-  "precio_ref": 54.95,
-  "ref": "tienda",
-  "descuento": 64,
-  "tienda_ref": "Xtralife",
+  "clave": "b58af519",
+  "slug": "harvest-moon-the-winds-of-anthos-b58af519",
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 67,
   "otras": [
    [
-    "Xtralife",
-    54.95
+    "Wakkap",
+    34.9
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-11T23:32:55.755295+00:00",
-  "desde": "2026-12-09",
+  "visto": "2026-12-12T11:17:52.781779+00:00",
+  "desde": "2026-12-04",
   "historial": [
    [
-    "2026-12-09",
-    19.9
+    "2026-12-04",
+    14.99
    ]
   ],
-  "ahorro": 35.05,
-  "puntos": 229.4
+  "ahorro": 29.96,
+  "puntos": 230.0
  },
  {
   "tienda": "MediaMarkt",
@@ -692,6 +691,152 @@
   ],
   "ahorro": 35.05,
   "puntos": 229.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "67141",
+  "titulo": "Lost Judgment",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-67141)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flost-judgment%2F67141)",
+  "precio_antes": 54.95,
+  "imagen": "https://static.xtralife.com/conversions/JQCP-MWYN325413-fullhd_w1920_h1080_q75-ps5lostjudgment-1620633360.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5055277045617",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b2a40160",
+  "slug": "lost-judgment-b2a40160",
+  "precio_ref": 54.95,
+  "ref": "pvp",
+  "descuento": 64,
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.749120+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ]
+  ],
+  "ahorro": 34.96,
+  "puntos": 229.3
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "67799",
+  "titulo": "Disciples: Liberation",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-67799)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdisciples-liberation%2F67799)",
+  "precio_antes": 54.95,
+  "imagen": "https://static.xtralife.com/conversions/98CX-44D2345903-fullhd_w1920_h1080_q75-ps5disciples-1630665289.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "4020628678791",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fbb0b19a",
+  "slug": "disciples-liberation-fbb0b19a",
+  "precio_ref": 54.95,
+  "ref": "pvp",
+  "descuento": 64,
+  "otras": [
+   [
+    "Wakkap",
+    53.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.750592+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ]
+  ],
+  "ahorro": 34.96,
+  "puntos": 229.3
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "71644",
+  "titulo": "Relayer",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-71644)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frelayer%2F71644)",
+  "precio_antes": 54.95,
+  "imagen": "https://static.xtralife.com/conversions/5RC8-7Z0X388723-fullhd_w1920_h1080_q75-ps5relayer-1648034109.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "3760328371172",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9a16a8d8",
+  "slug": "relayer-9a16a8d8",
+  "precio_ref": 54.95,
+  "ref": "pvp",
+  "descuento": 64,
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.760473+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ]
+  ],
+  "ahorro": 34.96,
+  "puntos": 229.3
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "90366",
+  "titulo": "Test Drive Unlimited Solar Crown",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-90366)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ftest-drive-unlimited-solar-crown%2F90366)",
+  "precio_antes": 54.95,
+  "imagen": "https://static.xtralife.com/conversions/Y3C6-YW3K514948-fullhd_w1920_h1080_q75-testdriveps5-1719301982.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "3665962025989",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c08c1069",
+  "slug": "test-drive-unlimited-solar-crown-c08c1069",
+  "precio_ref": 54.95,
+  "ref": "pvp",
+  "descuento": 64,
+  "otras": [
+   [
+    "Wakkap",
+    59.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.812340+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ]
+  ],
+  "ahorro": 34.96,
+  "puntos": 229.3
  },
  {
   "tienda": "Xtralife",
@@ -811,6 +956,70 @@
   "puntos": 220.5
  },
  {
+  "tienda": "Xtralife",
+  "id_tienda": "64557",
+  "titulo": "Gotham Knights Edición Deluxe",
+  "precio": 39.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64557)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fgotham-knights-edicion-deluxe%2F64557)",
+  "precio_antes": 89.95,
+  "imagen": "https://static.xtralife.com/conversions/RJC5-757W394806-fullhd_w1920_h1080_q75-portadagothamxboxseriesdeluxeedition-1652181595.png",
+  "categoria": "Juegos",
+  "plataforma": "Xbox Series",
+  "ean": "5051893242423",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c86ade0b",
+  "slug": "gotham-knights-edicion-deluxe-c86ade0b",
+  "precio_ref": 89.95,
+  "ref": "pvp",
+  "descuento": 56,
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.745224+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    39.95
+   ]
+  ],
+  "ahorro": 50.0,
+  "puntos": 220.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "75699",
+  "titulo": "Atlas Fallen",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-75699)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fatlas-fallen%2F75699)",
+  "precio_antes": 52.95,
+  "imagen": "https://static.xtralife.com/conversions/7DC4-XWZ9411236-fullhd_w1920_h1080_q75-atlasfallenps5-1666624479.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "3512899959200",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ebae752b",
+  "slug": "atlas-fallen-ebae752b",
+  "precio_ref": 52.95,
+  "ref": "pvp",
+  "descuento": 62,
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.769620+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ]
+  ],
+  "ahorro": 32.96,
+  "puntos": 218.6
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_63ee1cc73f2e8b0010127e47",
   "titulo": "Star Wars Jedi Survivor - PS5 - Standard - UK",
@@ -890,6 +1099,38 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "95756",
+  "titulo": "Agatha Christie - The ABC Murders",
+  "precio": 13.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-95756)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fagatha-christie-the-abc-murders%2F95756)",
+  "precio_antes": 39.95,
+  "imagen": "https://static.xtralife.com/conversions/E60C-PQRP63387-fullhd_w1920_h1080_q75-E60CPQRP63387-original-portada20408-1537461721.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "3760156480213",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2db22d99",
+  "slug": "agatha-christie-the-abc-murders-2db22d99",
+  "precio_ref": 39.95,
+  "ref": "pvp",
+  "descuento": 65,
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.842926+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    13.99
+   ]
+  ],
+  "ahorro": 25.96,
+  "puntos": 214.1
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "75352",
   "titulo": "FIFA 23",
   "precio": 26.95,
@@ -926,6 +1167,38 @@
   ],
   "ahorro": 37.95,
   "puntos": 212.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "97360",
+  "titulo": "Pack Tekken 8 + Auriculares Gaming Victrix Gambit Wireless",
+  "precio": 99.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-97360)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fpack-tekken-8-auriculares-gaming-victrix-gambit-wireless%2F97360)",
+  "precio_antes": 189.99,
+  "imagen": "https://static.xtralife.com/conversions/89CR-K038594096-fullhd_w1920_h1080_q75-tekken6gambit-1730994334.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b698f55d",
+  "slug": "pack-tekken-8-auriculares-gaming-victrix-gambit-wireless-b698f55d",
+  "precio_ref": 189.99,
+  "ref": "pvp",
+  "descuento": 47,
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.853355+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    99.99
+   ]
+  ],
+  "ahorro": 90.0,
+  "puntos": 212.0
  },
  {
   "tienda": "Wakkap",
@@ -32771,6 +33044,45 @@
   "puntos": 74.9
  },
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_69e75ac8f4424f00101e3dbc_used",
+  "titulo": "Beast of Reincarnation - PS5 - Standard - Used (segunda mano)",
+  "precio": 39.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488296&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/69e75ac8f4424f00101e3dbb/0884095231453-0884095231460-0884095231477-left.png",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "0884095231477",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6fbaa3f2",
+  "slug": "beast-of-reincarnation-ps5-standard-used-segunda-mano-6fbaa3f2",
+  "precio_ref": 54.95,
+  "ref": "tienda",
+  "descuento": 27,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    54.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.953675+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    39.9
+   ]
+  ],
+  "ahorro": 15.05,
+  "puntos": 74.9
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "23083",
   "titulo": "Splatoon 2",
@@ -47911,6 +48223,45 @@
   "puntos": 56.5
  },
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_69e75ac8f4424f00101e3dbc",
+  "titulo": "Beast of Reincarnation - PS5 - Standard",
+  "precio": 42.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488299&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/69e75ac8f4424f00101e3dbb/0884095231453-0884095231460-0884095231477-left.png",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "0884095231477",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "990ddb7c",
+  "slug": "beast-of-reincarnation-ps5-standard-990ddb7c",
+  "precio_ref": 54.95,
+  "ref": "tienda",
+  "descuento": 22,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    54.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.953695+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    42.9
+   ]
+  ],
+  "ahorro": 12.05,
+  "puntos": 56.5
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "78282",
   "titulo": "UnMetal Edición Coleccionista",
@@ -48396,6 +48747,45 @@
    ]
   ],
   "ahorro": 15.0,
+  "puntos": 55.5
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_67d4279f0e6410d646306f72",
+  "titulo": "Silent Hill f - PS5 - Standard",
+  "precio": 59.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998486221&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/67d4279f0e6410d646306f71/2d-shf-ps5-packshot-pegi-v2.png",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "4012927151556",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1c38e087",
+  "slug": "silent-hill-f-ps5-standard-1c38e087",
+  "precio_ref": 74.95,
+  "ref": "tienda",
+  "descuento": 20,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    74.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.945857+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    59.9
+   ]
+  ],
+  "ahorro": 15.05,
   "puntos": 55.5
  },
  {
@@ -51032,6 +51422,45 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-12T05:33:22.855305+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    34.9
+   ]
+  ],
+  "ahorro": 10.05,
+  "puntos": 52.9
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_6a27d98cdbedb2d30ccc1375",
+  "titulo": "Hot Wheels Infinite Rush - PS5 - Standard",
+  "precio": 34.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488546&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/6a27d98cdbedb2d30ccc1374/-pksht-lt-ps5.png",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "4020628538187",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a7e539bb",
+  "slug": "hot-wheels-infinite-rush-ps5-standard-a7e539bb",
+  "precio_ref": 44.95,
+  "ref": "tienda",
+  "descuento": 22,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    44.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.954904+00:00",
   "desde": "2026-12-09",
   "historial": [
    [
@@ -63054,6 +63483,45 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "63687",
+  "titulo": "Yakuza Kiwami 2 - PS Hits -",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-63687)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fyakuza-kiwami-2-ps-hits%2F63687)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/98CX-1D2W262758-fullhd_w1920_h1080_q75-ps4yakuzakiwami2hits-1590751999.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5055277037889",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "cf8c9078",
+  "slug": "yakuza-kiwami-2-ps-hits-cf8c9078",
+  "precio_ref": 19.9,
+  "ref": "tienda",
+  "descuento": 25,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    19.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.742238+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 4.91,
+  "puntos": 44.4
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "24933",
   "titulo": "SNES Consola SupaRetroN HD Gaming - Grey",
   "precio": 79.99,
@@ -69352,6 +69820,45 @@
    ]
   ],
   "ahorro": 8.0,
+  "puntos": 39.6
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_6422b61ea8e5290ed37fcb13",
+  "titulo": "MasterChef El Videojuego Oficial - PS5 - Standard",
+  "precio": 36.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998483192&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/6422b5658849781d295a32df/ficticio-ps4.png",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "8424365724456",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "05229517",
+  "slug": "masterchef-el-videojuego-oficial-ps5-standard-05229517",
+  "precio_ref": 44.95,
+  "ref": "tienda",
+  "descuento": 18,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    44.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.934925+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    36.9
+   ]
+  ],
+  "ahorro": 8.05,
   "puntos": 39.6
  },
  {
@@ -77435,6 +77942,45 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "106997",
+  "titulo": "Crimson Desert Day 1 Edition",
+  "precio": 59.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-106997)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcrimson-desert-day-1-edition%2F106997)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/Y3C6-5RD3666224-fullhd_w1920_h1080_q75-crimson-desert-ps5-portada-1759152643.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "4020628551148",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "11d2f4ad",
+  "slug": "crimson-desert-day-1-edition-11d2f4ad",
+  "precio_ref": 69.9,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    69.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.897084+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    59.95
+   ]
+  ],
+  "ahorro": 9.95,
+  "puntos": 33.5
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "67140",
   "titulo": "Lost Judgment",
   "precio": 14.99,
@@ -82707,6 +83253,45 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "104314",
+  "titulo": "Mafia The Old Country",
+  "precio": 24.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104314)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmafia-the-old-country%2F104314)",
+  "precio_antes": 28.95,
+  "imagen": "https://static.xtralife.com/conversions/ZJCQ-3D58644427-fullhd_w1920_h1080_q75-maf4-std-fob-2d-static-pegi-ps5-final-1747145311.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5026555439091",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a1aba51e",
+  "slug": "mafia-the-old-country-a1aba51e",
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 17,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.886864+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    24.95
+   ]
+  ],
+  "ahorro": 4.95,
+  "puntos": 30.3
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "83184",
   "titulo": "Touhou Mystia’s Izakaya - Multi-Language - Import",
   "precio": 29.5,
@@ -82809,6 +83394,45 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-12T05:33:22.861480+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    42.9
+   ]
+  ],
+  "ahorro": 7.09,
+  "puntos": 29.3
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_6a8ea04376bbdc3a419d47d9",
+  "titulo": "Dispatch Deluxe Edition - PS5 - Deluxe Edition",
+  "precio": 42.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488920&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/6a8ea01776bbdc3a419d47d3/packshot-switch2eu-dispatch.png",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "5056635627797",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5bd2dd59",
+  "slug": "dispatch-deluxe-edition-ps5-deluxe-edition-5bd2dd59",
+  "precio_ref": 49.99,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    49.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.956509+00:00",
   "desde": "2026-12-09",
   "historial": [
    [
@@ -83372,6 +83996,123 @@
    ]
   ],
   "ahorro": 10.05,
+  "puntos": 28.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893244519",
+  "titulo": "LEGO Batman El Legado del Caballero Oscuro KC Switch 2 (SP)",
+  "precio": 54.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/189496-lego_batman_el_legado_del_caballero_oscuro_kc_switch_2_sp_254205-5051893244519.html",
+  "precio_antes": 59.95,
+  "imagen": "https://www.todoconsolas.com/415699-large_default/lego_batman_el_legado_del_caballero_oscuro_kc_switch_2_sp_254205.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5051893244519",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a9502de3",
+  "slug": "lego-batman-el-legado-del-caballero-oscuro-kc-switch-2-sp-a9502de3",
+  "precio_ref": 64.95,
+  "ref": "tienda",
+  "descuento": 15,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    64.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.965513+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    54.95
+   ]
+  ],
+  "ahorro": 10.0,
+  "puntos": 28.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "0196388518128",
+  "titulo": "Mando Microsoft Wireless Robot White Xbox Series/One/PC",
+  "precio": 54.95,
+  "url_afiliado": "https://www.todoconsolas.com/accesorios-xbox-one/216857-mando_microsoft_wireless_robot_white_xbox_series_one_pc_283595-0196388518128.html",
+  "precio_antes": 62.95,
+  "imagen": "https://www.todoconsolas.com/458871-large_default/mando_microsoft_wireless_robot_white_xbox_series_one_pc_283595.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0196388518128",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "43bdf749",
+  "slug": "mando-microsoft-wireless-robot-white-xbox-series-one-pc-43bdf749",
+  "precio_ref": 64.99,
+  "ref": "tienda",
+  "descuento": 15,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    64.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.965637+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    54.95
+   ]
+  ],
+  "ahorro": 10.04,
+  "puntos": 28.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "889842654714",
+  "titulo": "Mando Microsoft Wireless Robot White Xbox Series",
+  "precio": 54.95,
+  "url_afiliado": "https://www.todoconsolas.com/accesorios-xbox-series/36631-mando_microsoft_wireless_robot_white_xbox_series_126111-889842654714.html",
+  "precio_antes": 62.95,
+  "imagen": "https://www.todoconsolas.com/61213-large_default/mando_microsoft_wireless_robot_white_xbox_series_126111.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0889842654714",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "43319458",
+  "slug": "mando-microsoft-wireless-robot-white-xbox-series-43319458",
+  "precio_ref": 64.99,
+  "ref": "tienda",
+  "descuento": 15,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    64.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.965762+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    54.95
+   ]
+  ],
+  "ahorro": 10.04,
   "puntos": 28.8
  },
  {
@@ -85298,6 +86039,201 @@
   ],
   "ahorro": 7.0,
   "puntos": 27.0
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "0196388518067",
+  "titulo": "Mando Microsoft Wireless Deep Pink Xbox Series/One/PC",
+  "precio": 59.95,
+  "url_afiliado": "https://www.todoconsolas.com/accesorios-xbox-one/216848-mando_microsoft_wireless_deep_pink_xbox_series_one_pc_283593-0196388518067.html",
+  "precio_antes": 66.95,
+  "imagen": "https://www.todoconsolas.com/458850-large_default/mando_microsoft_wireless_deep_pink_xbox_series_one_pc_283593.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0196388518067",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "46be5a31",
+  "slug": "mando-microsoft-wireless-deep-pink-xbox-series-one-pc-46be5a31",
+  "precio_ref": 69.99,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    69.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.965668+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    59.95
+   ]
+  ],
+  "ahorro": 10.04,
+  "puntos": 26.9
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "0196388518098",
+  "titulo": "Mando Microsoft Wireless Velocity Green Xbox Series/One/PC",
+  "precio": 59.95,
+  "url_afiliado": "https://www.todoconsolas.com/accesorios-xbox-one/216849-mando_microsoft_wireless_velocity_green_xbox_series_one_pc_283597-0196388518098.html",
+  "precio_antes": 66.95,
+  "imagen": "https://www.todoconsolas.com/458853-large_default/mando_microsoft_wireless_velocity_green_xbox_series_one_pc_283597.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0196388518098",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ade45679",
+  "slug": "mando-microsoft-wireless-velocity-green-xbox-series-one-pc-ade45679",
+  "precio_ref": 69.99,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    69.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.965690+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    59.95
+   ]
+  ],
+  "ahorro": 10.04,
+  "puntos": 26.9
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "0196388518203",
+  "titulo": "Mando Inalambrico Microsoft Pulse Red Xbox Series/One/PC",
+  "precio": 59.95,
+  "url_afiliado": "https://www.todoconsolas.com/accesorios-xbox-one/217728-mando_inalambrico_microsoft_pulse_red_xbox_series_one_pc_284324-0196388518203.html",
+  "precio_antes": 66.95,
+  "imagen": "https://www.todoconsolas.com/462202-large_default/mando_inalambrico_microsoft_pulse_red_xbox_series_one_pc_284324.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0196388518203",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "33e146c6",
+  "slug": "mando-inalambrico-microsoft-pulse-red-xbox-series-one-pc-33e146c6",
+  "precio_ref": 69.99,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    69.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.965712+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    59.95
+   ]
+  ],
+  "ahorro": 10.04,
+  "puntos": 26.9
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "0196388518234",
+  "titulo": "Mando Microsoft Wireless Shock Blue Xbox Series/One/PC",
+  "precio": 59.95,
+  "url_afiliado": "https://www.todoconsolas.com/accesorios-xbox-one/216847-mando_microsoft_wireless_shock_blue_xbox_series_one_pc_283596-0196388518234.html",
+  "precio_antes": 66.95,
+  "imagen": "https://www.todoconsolas.com/458847-large_default/mando_microsoft_wireless_shock_blue_xbox_series_one_pc_283596.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0196388518234",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b8580375",
+  "slug": "mando-microsoft-wireless-shock-blue-xbox-series-one-pc-b8580375",
+  "precio_ref": 69.99,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    69.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.965733+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    59.95
+   ]
+  ],
+  "ahorro": 10.04,
+  "puntos": 26.9
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "889842654752",
+  "titulo": "Mando Microsoft Wireless Shock Blue Xbox Series",
+  "precio": 59.95,
+  "url_afiliado": "https://www.todoconsolas.com/accesorios-xbox-one/54429-mando_microsoft_wireless_shock_blue_xbox_series_135371-889842654752.html",
+  "precio_antes": 66.95,
+  "imagen": "https://www.todoconsolas.com/90599-large_default/mando_microsoft_wireless_shock_blue_xbox_series_135371.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0889842654752",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "445fd4f7",
+  "slug": "mando-microsoft-wireless-shock-blue-xbox-series-445fd4f7",
+  "precio_ref": 69.99,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    69.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.965793+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    59.95
+   ]
+  ],
+  "ahorro": 10.04,
+  "puntos": 26.9
  },
  {
   "tienda": "Xtralife",
@@ -100676,6 +101612,45 @@
   "puntos": 14.1
  },
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_6a8dafb676bbdc50109ce29a",
+  "titulo": "Legacy of Kain: Defiance - PS5 - Remastered",
+  "precio": 26.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998472507&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/60612d7da19e3714c362f9da/legacy-of-kain-defiance-xbox.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "4020628539276",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d8208573",
+  "slug": "legacy-of-kain-defiance-ps5-remastered-d8208573",
+  "precio_ref": 29.99,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    29.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.915391+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    26.9
+   ]
+  ],
+  "ahorro": 3.09,
+  "puntos": 14.1
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "61155",
   "titulo": "Afterglow Prismatic Wired Controller Licenciado",
@@ -104372,6 +105347,123 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-12T05:33:22.758195+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    26.95
+   ]
+  ],
+  "ahorro": 2.95,
+  "puntos": 13.7
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "83486",
+  "titulo": "Resident Evil 4 Remake Gold",
+  "precio": 26.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-83486)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fresident-evil-4-remake-gold%2F83486)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/NMCQ-81R9477208-fullhd_w1920_h1080_q75-ps5re4gold-1707991698.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5055060904145",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c98e9035",
+  "slug": "resident-evil-4-remake-gold-c98e9035",
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.804228+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    26.95
+   ]
+  ],
+  "ahorro": 2.95,
+  "puntos": 13.7
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "106614",
+  "titulo": "The Nightmare Box - Vol 1",
+  "precio": 26.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-106614)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthe-nightmare-box-vol-1%2F106614)",
+  "precio_antes": 29.95,
+  "imagen": "https://static.xtralife.com/conversions/4MC6-5K1Q662801-fullhd_w1920_h1080_q75-the-nightmare-box-vol-1-ps5-portada-1757320399.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "8436622260485",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4603bbda",
+  "slug": "the-nightmare-box-vol-1-4603bbda",
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.895549+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    26.95
+   ]
+  ],
+  "ahorro": 2.95,
+  "puntos": 13.7
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "108513",
+  "titulo": "Taxi Chaos 2",
+  "precio": 26.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108513)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ftaxi-chaos-2%2F108513)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/5RCJ-28N4682308-fullhd_w1920_h1080_q75-ps5taxichaos2-1768231811.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5056722400166",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b2c6adfe",
+  "slug": "taxi-chaos-2-b2c6adfe",
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T11:17:52.902461+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
