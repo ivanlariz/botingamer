@@ -139,38 +139,6 @@
   "puntos": 264.8
  },
  {
-  "tienda": "Instant Gaming",
-  "id_tienda": "17983",
-  "titulo": "LEGO Horizon Adventures - Digital Deluxe Edition - PC (Steam)",
-  "precio": 14.99,
-  "url_afiliado": "https://www.instant-gaming.com/es/17983-comprar-lego-horizon-adventures-digital-deluxe-edition-digital-deluxe-edition-pc-juego-steam-us-ca/?igr=gamer-88710b",
-  "precio_antes": 49.97,
-  "imagen": "https://gaming-cdn.com/images/products/17983/616x353/lego-horizon-adventures-digital-deluxe-edition-digital-deluxe-edition-pc-juego-steam-us-ca-cover.jpg?v=1731918412",
-  "categoria": "Juegos digitales",
-  "plataforma": "PC",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7b30a788",
-  "slug": "lego-horizon-adventures-digital-deluxe-edition-pc-steam-7b30a788",
-  "precio_ref": 49.97,
-  "ref": "pvp",
-  "descuento": 70,
-  "minimo_historico": false,
-  "visto": "2026-12-12T02:03:09.693705+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 34.98,
-  "puntos": 250.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "96483",
   "titulo": "NBA 2K25",
@@ -87784,6 +87752,45 @@
    [
     "2026-12-09",
     29.99
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 25.1
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_69933f18ab700000165bb66a",
+  "titulo": "Park Ranger Simulator - PS5 - Standard",
+  "precio": 29.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998487868&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/69933f18ab700000165bb669/packshot-pr-ps5-3d-1.png",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "4015918166201",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "62d88cb2",
+  "slug": "park-ranger-simulator-ps5-standard-62d88cb2",
+  "precio_ref": 34.9,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T09:02:49.003677+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    29.9
    ]
   ],
   "ahorro": 5.0,
