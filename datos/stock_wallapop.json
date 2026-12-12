@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-12T04:47:48.751254+00:00",
+ "cuando": "2026-12-12T05:03:08.368433+00:00",
  "mercado": {
+  "PS5 con lector": {
+   "mediana": 722,
+   "anuncios": 74
+  },
   "PS5 Digital": {
    "mediana": 700,
-   "anuncios": 26
-  },
-  "PS5 con lector": {
-   "mediana": 705,
-   "anuncios": 78
+   "anuncios": 29
   },
   "PS5 Pro": {
-   "mediana": 1300,
-   "anuncios": 3
+   "mediana": 1250,
+   "anuncios": 5
   }
  },
  "anuncios": {
@@ -6745,6 +6745,66 @@
    "subido": 1797015802374,
    "segunda_mano": true,
    "detectado": "2026-12-11T22:03:05.321639+00:00"
+  },
+  "xzogeolqmwj9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "xzogeolqmwj9",
+   "titulo": "PlayStation 5 (PS5) con GTA VI",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-con-gta-vi-1333762381",
+   "ciudad": "Fuenlabrada",
+   "valoraciones": 10,
+   "ventas": 16,
+   "nota": null,
+   "subido": 1797038376126,
+   "segunda_mano": true,
+   "detectado": "2026-12-12T05:03:08.368433+00:00"
+  },
+  "nz087xg3yv6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nz087xg3yv6o",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1333762203",
+   "ciudad": "Madrid",
+   "valoraciones": 9,
+   "ventas": 1,
+   "nota": null,
+   "subido": 1797038268380,
+   "segunda_mano": true,
+   "detectado": "2026-12-12T05:03:08.368433+00:00"
+  },
+  "nz087xg4336o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "nz087xg4336o",
+   "titulo": "PlayStation 5 (PS5) Digital 1TB",
+   "precio": 590.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-digital-1tb-1333756599",
+   "ciudad": "Valencia",
+   "valoraciones": 145,
+   "ventas": 142,
+   "nota": null,
+   "subido": 1797034594605,
+   "segunda_mano": true,
+   "detectado": "2026-12-12T05:03:08.368433+00:00"
+  },
+  "v6gp8nmool6e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "v6gp8nmool6e",
+   "titulo": "PS5 con lector GTA VI+ mando camuflaje y cuenta ps",
+   "precio": 695.0,
+   "url": "https://es.wallapop.com/item/ps5-con-lector-gta-vi--mando-camuflaje-y-cuenta-ps-1333743740",
+   "ciudad": "Bilbao",
+   "valoraciones": 55,
+   "ventas": 48,
+   "nota": null,
+   "subido": 1797027929132,
+   "segunda_mano": true,
+   "detectado": "2026-12-12T05:03:08.368433+00:00"
   }
  }
 }
