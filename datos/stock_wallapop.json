@@ -1,17 +1,13 @@
 {
- "cuando": "2026-12-12T15:20:34.783920+00:00",
+ "cuando": "2026-12-12T15:33:25.609070+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 72
+   "mediana": 708,
+   "anuncios": 78
   },
   "PS5 Digital": {
-   "mediana": 745,
-   "anuncios": 32
-  },
-  "PS5 Pro": {
-   "mediana": 1200,
-   "anuncios": 7
+   "mediana": 719,
+   "anuncios": 27
   }
  },
  "anuncios": {
@@ -6822,6 +6818,126 @@
    "segunda_mano": true,
    "detectado": "2026-12-12T12:18:33.617036+00:00",
    "fuera": "2026-12-12T15:02:41.427187+00:00"
+  },
+  "vjrelv3v14zk": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "vjrelv3v14zk",
+   "titulo": "Sony PlayStation 5 (PS5) Digital Edition",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-digital-edition-1333940191",
+   "ciudad": "Badajoz",
+   "valoraciones": 172,
+   "ventas": 156,
+   "nota": null,
+   "subido": 1797088597657,
+   "segunda_mano": true,
+   "detectado": "2026-12-12T15:33:25.609070+00:00"
+  },
+  "8z88y9lev1z3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8z88y9lev1z3",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 640.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1333939394",
+   "ciudad": "A Coruña",
+   "valoraciones": 162,
+   "ventas": 295,
+   "nota": null,
+   "subido": 1797088445585,
+   "segunda_mano": true,
+   "detectado": "2026-12-12T15:33:25.609070+00:00"
+  },
+  "wzvgxv5gv7zl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzvgxv5gv7zl",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 620.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1333936817",
+   "ciudad": "Aranjuez",
+   "valoraciones": 35,
+   "ventas": 40,
+   "nota": null,
+   "subido": 1797087932612,
+   "segunda_mano": true,
+   "detectado": "2026-12-12T15:33:25.609070+00:00"
+  },
+  "4z48d32e7wjy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "4z48d32e7wjy",
+   "titulo": "PlayStation 5 (PS5) + GTA VI",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5---gta-vi-1333922638",
+   "ciudad": "Zaragoza",
+   "valoraciones": 88,
+   "ventas": 61,
+   "nota": null,
+   "subido": 1797085069749,
+   "segunda_mano": true,
+   "detectado": "2026-12-12T15:33:25.609070+00:00"
+  },
+  "wzyrdvvwdp65": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzyrdvvwdp65",
+   "titulo": "Consola PlayStation 5 con lector y 2 mandos",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-con-lector-y-2-mandos-1333916344",
+   "ciudad": "Arrecife",
+   "valoraciones": 9,
+   "ventas": 23,
+   "nota": null,
+   "subido": 1797083986502,
+   "segunda_mano": true,
+   "detectado": "2026-12-12T15:33:25.609070+00:00"
+  },
+  "ejkm1ww2myzx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "ejkm1ww2myzx",
+   "titulo": "PS5 Slim con lector",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-con-lector-1333905571",
+   "ciudad": "La Bisbal del Penedès",
+   "valoraciones": 80,
+   "ventas": 47,
+   "nota": null,
+   "subido": 1797082064051,
+   "segunda_mano": true,
+   "detectado": "2026-12-12T15:33:25.609070+00:00"
+  },
+  "wzyrdv9r3e65": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "wzyrdv9r3e65",
+   "titulo": "Consola PlayStation 5 slim digital",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-slim-digital-1333895544",
+   "ciudad": "Paracuellos de Jarama",
+   "valoraciones": 16,
+   "ventas": 19,
+   "nota": null,
+   "subido": 1797080546112,
+   "segunda_mano": true,
+   "detectado": "2026-12-12T15:33:25.609070+00:00"
+  },
+  "8j383o2np2z9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "8j383o2np2z9",
+   "titulo": "PS5 (PlayStation 5) Digital Edition",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-digital-edition-1333889458",
+   "ciudad": "Alcalá de Guadaíra",
+   "valoraciones": 99,
+   "ventas": 33,
+   "nota": null,
+   "subido": 1797079531634,
+   "segunda_mano": true,
+   "detectado": "2026-12-12T15:33:25.609070+00:00"
   }
  }
 }
