@@ -97,45 +97,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1677789",
-  "titulo": "PS5 Asterix & Obelix XXL 3: The Crystal Menhir",
-  "precio": 9.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1677789)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-asterix-and-obelix-xxl-3-the-crystal-menhir-1677789.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_186729770/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3701529504327",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "751c61a1",
-  "slug": "ps5-asterix-obelix-xxl-3-the-crystal-menhir-751c61a1",
-  "precio_ref": 44.95,
-  "ref": "tienda",
-  "descuento": 78,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    44.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T05:33:22.771392+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    9.99
-   ]
-  ],
-  "ahorro": 34.96,
-  "puntos": 279.4
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1561970",
   "titulo": "Mando - PDP Pro FS-12, Panel de mandos tipo máquina recreativa, Aluminio, Para PC, PlayStation 4 y 5, Púrpura",
   "precio": 199.5,
@@ -1136,6 +1097,38 @@
   ],
   "ahorro": 37.95,
   "puntos": 212.4
+ },
+ {
+  "tienda": "Instant Gaming",
+  "id_tienda": "6358",
+  "titulo": "Vampire: The Masquerade - Bloodlines 2 Deluxe Edition - PC (Steam)",
+  "precio": 29.99,
+  "url_afiliado": "https://www.instant-gaming.com/es/6358-comprar-vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam/?igr=gamer-88710b",
+  "precio_antes": 69.74,
+  "imagen": "https://gaming-cdn.com/images/products/6358/616x353/vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-cover.jpg?v=1780989267",
+  "categoria": "Juegos digitales",
+  "plataforma": "PC",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5bf08bb5",
+  "slug": "vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-5bf08bb5",
+  "precio_ref": 69.74,
+  "ref": "pvp",
+  "descuento": 57,
+  "minimo_historico": false,
+  "visto": "2026-12-12T08:48:50.347938+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    29.99
+   ]
+  ],
+  "ahorro": 39.75,
+  "puntos": 211.3
  },
  {
   "tienda": "Wakkap",
@@ -73970,38 +73963,6 @@
   "puntos": 35.8
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0FN3W8JQS",
-  "titulo": "elago Estuche Portacartuchos para Nintendo Switch 2/OLED/Lite (NW5)",
-  "precio": 12.26,
-  "url_afiliado": "https://www.amazon.es/dp/B0FN3W8JQS?tag=botingamer-21",
-  "precio_antes": 15.99,
-  "imagen": "https://m.media-amazon.com/images/I/61Tu3KtDeLL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "374b24ec",
-  "slug": "elago-estuche-portacartuchos-para-nintendo-switch-2-oled-lit-374b24ec",
-  "precio_ref": 15.99,
-  "ref": "pvp",
-  "descuento": 23,
-  "minimo_historico": false,
-  "visto": "2026-12-11T20:33:17.746482+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    12.26
-   ]
-  ],
-  "ahorro": 3.73,
-  "puntos": 35.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "75578",
   "titulo": "Blade Assault",
@@ -74546,6 +74507,38 @@
    ]
   ],
   "ahorro": 4.95,
+  "puntos": 35.7
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0FN3W8JQS",
+  "titulo": "elago Estuche Portacartuchos para Nintendo Switch 2/OLED/Lite (NW5)",
+  "precio": 12.26,
+  "url_afiliado": "https://www.amazon.es/dp/B0FN3W8JQS?tag=botingamer-21",
+  "precio_antes": 15.99,
+  "imagen": "https://m.media-amazon.com/images/I/61Tu3KtDeLL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch 2",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "374b24ec",
+  "slug": "elago-estuche-portacartuchos-para-nintendo-switch-2-oled-lit-374b24ec",
+  "precio_ref": 15.99,
+  "ref": "pvp",
+  "descuento": 23,
+  "minimo_historico": false,
+  "visto": "2026-12-12T08:48:50.348948+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    12.26
+   ]
+  ],
+  "ahorro": 3.73,
   "puntos": 35.7
  },
  {

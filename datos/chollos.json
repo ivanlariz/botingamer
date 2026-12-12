@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1677789",
+  "titulo": "PS5 Asterix & Obelix XXL 3: The Crystal Menhir",
+  "precio": 9.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1677789)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-asterix-and-obelix-xxl-3-the-crystal-menhir-1677789.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_186729770/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "3701529504327",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "751c61a1",
+  "slug": "ps5-asterix-obelix-xxl-3-the-crystal-menhir-751c61a1",
+  "precio_ref": 44.95,
+  "ref": "tienda",
+  "descuento": 78,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    44.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T05:33:22.771392+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 34.96,
+  "puntos": 279.4,
+  "publicado": "2026-12-12T09:48:51.049057+01:00"
+ },
+ {
   "tienda": "Instant Gaming",
   "id_tienda": "12962",
   "titulo": "Gotham Knights - XBOX Series X|S",
@@ -13700,28 +13734,6 @@
   "desde": "2026-12-04",
   "ahorro": 31.0,
   "puntos": 239.1
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1677789",
-  "titulo": "PS5 Asterix & Obelix XXL 3: The Crystal Menhir",
-  "precio": 9.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1677789)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-asterix-and-obelix-xxl-3-the-crystal-menhir-1677789.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_186729770/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3701529504327",
-  "clave": "751c61a1",
-  "slug": "ps5-asterix-obelix-xxl-3-the-crystal-menhir-751c61a1",
-  "precio_ref": 44.95,
-  "descuento": 78,
-  "tienda_ref": "Xtralife",
-  "minimo_historico": true,
-  "visto": "2026-12-04T17:50:25.417225+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 34.96,
-  "puntos": 279.4
  },
  {
   "tienda": "Xtralife",
