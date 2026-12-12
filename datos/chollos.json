@@ -1,5 +1,43 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1558443",
+  "titulo": "PS4 Animal Hospital",
+  "precio": 5.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1558443)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-animal-hospital-1558443.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_108691367/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS4",
+  "ean": "3665962021554",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "952f5562",
+  "slug": "ps4-animal-hospital-952f5562",
+  "precio_ref": 19.99,
+  "ref": "tienda",
+  "descuento": 70,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    19.99
+   ],
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T17:18:10.186625+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 14.0,
+  "puntos": 189.6,
+  "publicado": "2026-12-12T22:03:01.599057+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "83345",
   "titulo": "South Park Snow Day! Edición Coleccionista",
@@ -14076,31 +14114,6 @@
   "desde": "2026-12-04",
   "ahorro": 34.96,
   "puntos": 229.3
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1558443",
-  "titulo": "PS4 Animal Hospital",
-  "precio": 5.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1558443)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-animal-hospital-1558443.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_108691367/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS4",
-  "ean": "3665962021554",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "clave": "952f5562",
-  "slug": "ps4-animal-hospital-952f5562",
-  "precio_ref": 19.99,
-  "descuento": 70,
-  "tienda_ref": "Xtralife",
-  "minimo_historico": false,
-  "visto": "2026-12-05T08:15:09.830154+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 14.0,
-  "puntos": 189.6
  },
  {
   "tienda": "Xtralife",
