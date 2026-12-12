@@ -1,8 +1,8 @@
 {
- "cuando": "2026-12-12T22:48:09.229007+00:00",
+ "cuando": "2026-12-12T23:03:09.064885+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 705,
+   "mediana": 720,
    "anuncios": 74
   },
   "PS5 Digital": {
@@ -11,7 +11,7 @@
   },
   "PS5 Pro": {
    "mediana": 1250,
-   "anuncios": 9
+   "anuncios": 8
   }
  },
  "anuncios": {
@@ -6626,7 +6626,23 @@
    "nota": null,
    "subido": 1797108039337,
    "segunda_mano": true,
-   "detectado": "2026-12-12T22:33:30.326933+00:00"
+   "detectado": "2026-12-12T22:33:30.326933+00:00",
+   "fuera": "2026-12-12T23:03:09.064885+00:00"
+  },
+  "3zlmoxogm4jx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zlmoxogm4jx",
+   "titulo": "PS5 Slim (PlayStation 5) con Lector y GTA 6",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-playstation-5-con-lector-y-gta-6-1334058769",
+   "ciudad": "Jaén",
+   "valoraciones": 209,
+   "ventas": 146,
+   "nota": null,
+   "subido": 1797116130805,
+   "segunda_mano": true,
+   "detectado": "2026-12-12T23:03:09.064885+00:00"
   }
  }
 }
