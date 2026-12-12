@@ -49738,6 +49738,38 @@
   "puntos": 53.8
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0D8B7ZPCG",
+  "titulo": "Hasbro Gaming Juego de Mesa electrónico Operación con Estuche Todo en uno - Versión español-portugués",
+  "precio": 22.49,
+  "url_afiliado": "https://www.amazon.es/dp/B0D8B7ZPCG?tag=botingamer-21",
+  "precio_antes": 29.99,
+  "imagen": "https://m.media-amazon.com/images/I/81wpG+rK7oL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "05f225be",
+  "slug": "hasbro-gaming-juego-de-mesa-electronico-operacion-con-estuch-05f225be",
+  "precio_ref": 29.99,
+  "ref": "pvp",
+  "descuento": 25,
+  "minimo_historico": false,
+  "visto": "2026-12-12T04:33:25.048885+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    22.49
+   ]
+  ],
+  "ahorro": 7.5,
+  "puntos": 53.5
+ },
+ {
   "tienda": "AliExpress",
   "id_tienda": "1005009452560490",
   "titulo": "Anbernic-consola de juegos portátil RG35XX H, diseño de Joystick Dual, pantalla IPS de 3,5 pulgadas, reproductor de juegos de 3300 mAh, compatible con HDMI",
@@ -103422,45 +103454,6 @@
   ],
   "ahorro": 1.95,
   "puntos": 13.0
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "6922621506362",
-  "titulo": "Mando Inalambrico Bluetooth 8Bitdo Ultimate 2C Rosa Switch",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/accesorios-switch/193256-mando_inalambrico_bluetooth_8bitdo_ultimate_2c_rosa_switch_258083-6922621506362.html",
-  "precio_antes": 27.95,
-  "imagen": "https://www.todoconsolas.com/383590-large_default/mando_inalambrico_bluetooth_8bitdo_ultimate_2c_rosa_switch_258083.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "6922621506362",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "915c6b2e",
-  "slug": "mando-inalambrico-bluetooth-8bitdo-ultimate-2c-rosa-switch-915c6b2e",
-  "precio_ref": 27.9,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    27.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-11T16:33:14.980851+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-11",
-    24.95
-   ]
-  ],
-  "ahorro": 2.95,
-  "puntos": 12.1
  },
  {
   "tienda": "Xtralife",
