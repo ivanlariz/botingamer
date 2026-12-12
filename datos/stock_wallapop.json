@@ -1,52 +1,20 @@
 {
- "cuando": "2026-12-12T16:48:04.580671+00:00",
+ "cuando": "2026-12-12T17:03:15.280322+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 718,
-   "anuncios": 76
-  },
   "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 25
+   "mediana": 740,
+   "anuncios": 28
+  },
+  "PS5 con lector": {
+   "mediana": 739,
+   "anuncios": 73
   },
   "PS5 Pro": {
-   "mediana": 895,
-   "anuncios": 5
+   "mediana": 1048,
+   "anuncios": 4
   }
  },
  "anuncios": {
-  "qjwrm4gyww6o": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "qjwrm4gyww6o",
-   "titulo": "Consola PlayStation 5 (PS5)",
-   "precio": 650.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1331598377",
-   "ciudad": "Granada",
-   "valoraciones": 11,
-   "ventas": 14,
-   "nota": null,
-   "subido": 1796489332805,
-   "segunda_mano": true,
-   "detectado": "2026-12-05T16:56:28.388540+00:00",
-   "fuera": "2026-12-05T20:32:02.371098+00:00"
-  },
-  "8j3834kex8z9": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "8j3834kex8z9",
-   "titulo": "PlayStation 5 (PS5) con accesorios",
-   "precio": 565.0,
-   "url": "https://es.wallapop.com/item/playstation-5-ps5-con-accesorios-1331599182",
-   "ciudad": "San Fernando",
-   "valoraciones": 9,
-   "ventas": 12,
-   "nota": null,
-   "subido": 1796489502374,
-   "segunda_mano": true,
-   "detectado": "2026-12-05T17:01:50.545731+00:00",
-   "fuera": "2026-12-06T10:33:28.273373+00:00"
-  },
   "wzvgx4d3d7zl": {
    "tienda": "Wallapop",
    "modelo": "PS5 con lector",
