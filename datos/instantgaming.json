@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-12T08:17:26.125145+00:00",
+ "cuando": "2026-12-12T11:32:20.860473+00:00",
  "ofertas": [
   {
    "id": "1245",
@@ -10,14 +10,6 @@
    "imagen": "https://gaming-cdn.com/images/products/1245/616x353/syberia-2-pc-mac-juego-steam-cover.jpg?v=1649154325"
   },
   {
-   "id": "23712",
-   "url": "https://www.instant-gaming.com/es/23712-comprar-welcome-to-elderfield-pc-steam/",
-   "titulo": "Welcome to Elderfield - PC (Steam)",
-   "precio": 10.99,
-   "descuento": 39,
-   "imagen": "https://gaming-cdn.com/images/products/23712/616x353/welcome-to-elderfield-pc-steam-cover.jpg?v=1789052380"
-  },
-  {
    "id": "6358",
    "url": "https://www.instant-gaming.com/es/6358-comprar-vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam/",
    "titulo": "Vampire: The Masquerade - Bloodlines 2 Deluxe Edition - PC (Steam)",
@@ -26,12 +18,12 @@
    "imagen": "https://gaming-cdn.com/images/products/6358/616x353/vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-cover.jpg?v=1780989267"
   },
   {
-   "id": "22202",
-   "url": "https://www.instant-gaming.com/es/22202-comprar-magin-the-rat-project-stories-pc-steam/",
-   "titulo": "Magin: The Rat Project Stories - PC (Steam)",
-   "precio": 2.99,
-   "descuento": 85,
-   "imagen": "https://gaming-cdn.com/images/products/22202/616x353/magin-the-rat-project-stories-pc-steam-cover.jpg?v=1777542268"
+   "id": "23712",
+   "url": "https://www.instant-gaming.com/es/23712-comprar-welcome-to-elderfield-pc-steam/",
+   "titulo": "Welcome to Elderfield - PC (Steam)",
+   "precio": 10.99,
+   "descuento": 39,
+   "imagen": "https://gaming-cdn.com/images/products/23712/616x353/welcome-to-elderfield-pc-steam-cover.jpg?v=1789052380"
   },
   {
    "id": "4732",
@@ -42,22 +34,6 @@
    "imagen": "https://gaming-cdn.com/images/products/4732/616x353/rover-rescue-pc-juego-steam-cover.jpg?v=1716392912"
   },
   {
-   "id": "20799",
-   "url": "https://www.instant-gaming.com/es/20799-comprar-alien-spidy-easy-breezy-pc-mac-steam/",
-   "titulo": "Alien Spidy: Easy Breezy - PC & Mac (Steam)",
-   "precio": 0.99,
-   "descuento": 50,
-   "imagen": "https://gaming-cdn.com/images/products/20799/616x353/alien-spidy-easy-breezy-pc-mac-steam-cover.jpg?v=1761041641"
-  },
-  {
-   "id": "15004",
-   "url": "https://www.instant-gaming.com/es/15004-comprar-ea-sports-fc-24-5900-fc-points-5900-fc-pc-juego-ea-app/",
-   "titulo": "EA Sports FC 24 - 5900 FC Points - PC (EA App)",
-   "precio": 8.99,
-   "descuento": 82,
-   "imagen": "https://gaming-cdn.com/images/products/15004/616x353/ea-sports-fc-24-5900-fc-points-5900-fc-pc-juego-ea-app-cover.jpg?v=1718719089"
-  },
-  {
    "id": "18024",
    "url": "https://www.instant-gaming.com/es/18024-comprar-avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store/",
    "titulo": "Avowed Premium Upgrade Edition - PC & XBOX Series X|S (Microsoft Store)",
@@ -66,12 +42,12 @@
    "imagen": "https://gaming-cdn.com/images/products/18024/616x353/avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1783932162"
   },
   {
-   "id": "14238",
-   "url": "https://www.instant-gaming.com/es/14238-comprar-hot-wheels-unleashed-2-turbocharged-pc-juego-steam/",
-   "titulo": "Hot Wheels Unleashed 2 Turbocharged - PC (Steam)",
-   "precio": 14.99,
-   "descuento": 63,
-   "imagen": "https://gaming-cdn.com/images/products/14238/616x353/hot-wheels-unleashed-2-turbocharged-pc-juego-steam-cover.jpg?v=1697807166"
+   "id": "20799",
+   "url": "https://www.instant-gaming.com/es/20799-comprar-alien-spidy-easy-breezy-pc-mac-steam/",
+   "titulo": "Alien Spidy: Easy Breezy - PC & Mac (Steam)",
+   "precio": 0.99,
+   "descuento": 50,
+   "imagen": "https://gaming-cdn.com/images/products/20799/616x353/alien-spidy-easy-breezy-pc-mac-steam-cover.jpg?v=1761041641"
   },
   {
    "id": "12962",
@@ -88,6 +64,30 @@
    "precio": 9.99,
    "descuento": 80,
    "imagen": "https://gaming-cdn.com/images/products/13400/616x353/dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739359692"
+  },
+  {
+   "id": "22202",
+   "url": "https://www.instant-gaming.com/es/22202-comprar-magin-the-rat-project-stories-pc-steam/",
+   "titulo": "Magin: The Rat Project Stories - PC (Steam)",
+   "precio": 2.99,
+   "descuento": 85,
+   "imagen": "https://gaming-cdn.com/images/products/22202/616x353/magin-the-rat-project-stories-pc-steam-cover.jpg?v=1777542268"
+  },
+  {
+   "id": "14238",
+   "url": "https://www.instant-gaming.com/es/14238-comprar-hot-wheels-unleashed-2-turbocharged-pc-juego-steam/",
+   "titulo": "Hot Wheels Unleashed 2 Turbocharged - PC (Steam)",
+   "precio": 14.99,
+   "descuento": 63,
+   "imagen": "https://gaming-cdn.com/images/products/14238/616x353/hot-wheels-unleashed-2-turbocharged-pc-juego-steam-cover.jpg?v=1697807166"
+  },
+  {
+   "id": "15004",
+   "url": "https://www.instant-gaming.com/es/15004-comprar-ea-sports-fc-24-5900-fc-points-5900-fc-pc-juego-ea-app/",
+   "titulo": "EA Sports FC 24 - 5900 FC Points - PC (EA App)",
+   "precio": 8.99,
+   "descuento": 82,
+   "imagen": "https://gaming-cdn.com/images/products/15004/616x353/ea-sports-fc-24-5900-fc-points-5900-fc-pc-juego-ea-app-cover.jpg?v=1718719089"
   },
   {
    "id": "14057",
