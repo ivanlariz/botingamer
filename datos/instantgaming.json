@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-12T21:02:23.155925+00:00",
+ "cuando": "2026-12-13T00:02:25.476903+00:00",
  "ofertas": [
   {
    "id": "1245",
@@ -10,20 +10,20 @@
    "imagen": "https://gaming-cdn.com/images/products/1245/616x353/syberia-2-pc-mac-juego-steam-cover.jpg?v=1649154325"
   },
   {
-   "id": "23712",
-   "url": "https://www.instant-gaming.com/es/23712-comprar-welcome-to-elderfield-pc-steam/",
-   "titulo": "Welcome to Elderfield - PC (Steam)",
-   "precio": 10.99,
-   "descuento": 39,
-   "imagen": "https://gaming-cdn.com/images/products/23712/616x353/welcome-to-elderfield-pc-steam-cover.jpg?v=1789052380"
-  },
-  {
    "id": "6358",
    "url": "https://www.instant-gaming.com/es/6358-comprar-vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam/",
    "titulo": "Vampire: The Masquerade - Bloodlines 2 Deluxe Edition - PC (Steam)",
    "precio": 29.99,
    "descuento": 57,
    "imagen": "https://gaming-cdn.com/images/products/6358/616x353/vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-cover.jpg?v=1780989267"
+  },
+  {
+   "id": "23712",
+   "url": "https://www.instant-gaming.com/es/23712-comprar-welcome-to-elderfield-pc-steam/",
+   "titulo": "Welcome to Elderfield - PC (Steam)",
+   "precio": 10.99,
+   "descuento": 39,
+   "imagen": "https://gaming-cdn.com/images/products/23712/616x353/welcome-to-elderfield-pc-steam-cover.jpg?v=1789052380"
   },
   {
    "id": "12962",
@@ -34,12 +34,12 @@
    "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180"
   },
   {
-   "id": "22202",
-   "url": "https://www.instant-gaming.com/es/22202-comprar-magin-the-rat-project-stories-pc-steam/",
-   "titulo": "Magin: The Rat Project Stories - PC (Steam)",
-   "precio": 2.99,
-   "descuento": 85,
-   "imagen": "https://gaming-cdn.com/images/products/22202/616x353/magin-the-rat-project-stories-pc-steam-cover.jpg?v=1777542268"
+   "id": "18024",
+   "url": "https://www.instant-gaming.com/es/18024-comprar-avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store/",
+   "titulo": "Avowed Premium Upgrade Edition - PC & XBOX Series X|S (Microsoft Store)",
+   "precio": 4.99,
+   "descuento": 83,
+   "imagen": "https://gaming-cdn.com/images/products/18024/616x353/avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1783932162"
   },
   {
    "id": "4732",
@@ -58,12 +58,12 @@
    "imagen": "https://gaming-cdn.com/images/products/13400/616x353/dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739359692"
   },
   {
-   "id": "18024",
-   "url": "https://www.instant-gaming.com/es/18024-comprar-avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store/",
-   "titulo": "Avowed Premium Upgrade Edition - PC & XBOX Series X|S (Microsoft Store)",
-   "precio": 4.99,
-   "descuento": 83,
-   "imagen": "https://gaming-cdn.com/images/products/18024/616x353/avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1783932162"
+   "id": "22202",
+   "url": "https://www.instant-gaming.com/es/22202-comprar-magin-the-rat-project-stories-pc-steam/",
+   "titulo": "Magin: The Rat Project Stories - PC (Steam)",
+   "precio": 2.99,
+   "descuento": 85,
+   "imagen": "https://gaming-cdn.com/images/products/22202/616x353/magin-the-rat-project-stories-pc-steam-cover.jpg?v=1777542268"
   },
   {
    "id": "10495",
