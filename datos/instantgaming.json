@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-13T09:17:26.032376+00:00",
+ "cuando": "2026-12-13T12:17:35.120891+00:00",
  "ofertas": [
   {
    "id": "12335",
@@ -18,28 +18,20 @@
    "imagen": "https://gaming-cdn.com/images/products/23712/616x353/welcome-to-elderfield-pc-steam-cover.jpg?v=1789052380"
   },
   {
+   "id": "15005",
+   "url": "https://www.instant-gaming.com/es/15005-comprar-ea-sports-fc-24-12000-fc-points-12000-fc-pc-juego-ea-app/",
+   "titulo": "EA Sports FC 24 - 12000 FC Points - PC (EA App)",
+   "precio": 15.99,
+   "descuento": 84,
+   "imagen": "https://gaming-cdn.com/images/products/15005/616x353/ea-sports-fc-24-12000-fc-points-12000-fc-pc-juego-ea-app-cover.jpg?v=1718719093"
+  },
+  {
    "id": "12962",
    "url": "https://www.instant-gaming.com/es/12962-comprar-gotham-knights-xbox-series-x-s-juego-microsoft-store/",
    "titulo": "Gotham Knights - XBOX Series X|S",
    "precio": 9.99,
    "descuento": 87,
    "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180"
-  },
-  {
-   "id": "22202",
-   "url": "https://www.instant-gaming.com/es/22202-comprar-magin-the-rat-project-stories-pc-steam/",
-   "titulo": "Magin: The Rat Project Stories - PC (Steam)",
-   "precio": 2.99,
-   "descuento": 85,
-   "imagen": "https://gaming-cdn.com/images/products/22202/616x353/magin-the-rat-project-stories-pc-steam-cover.jpg?v=1777542268"
-  },
-  {
-   "id": "18024",
-   "url": "https://www.instant-gaming.com/es/18024-comprar-avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store/",
-   "titulo": "Avowed Premium Upgrade Edition - PC & XBOX Series X|S (Microsoft Store)",
-   "precio": 4.99,
-   "descuento": 83,
-   "imagen": "https://gaming-cdn.com/images/products/18024/616x353/avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1783932162"
   },
   {
    "id": "14383",
@@ -58,12 +50,28 @@
    "imagen": "https://gaming-cdn.com/images/products/9901/616x353/battlefield-2042-cross-gen-ultimate-cross-gen-ultimate-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739373913"
   },
   {
-   "id": "15005",
-   "url": "https://www.instant-gaming.com/es/15005-comprar-ea-sports-fc-24-12000-fc-points-12000-fc-pc-juego-ea-app/",
-   "titulo": "EA Sports FC 24 - 12000 FC Points - PC (EA App)",
-   "precio": 15.99,
-   "descuento": 84,
-   "imagen": "https://gaming-cdn.com/images/products/15005/616x353/ea-sports-fc-24-12000-fc-points-12000-fc-pc-juego-ea-app-cover.jpg?v=1718719093"
+   "id": "22202",
+   "url": "https://www.instant-gaming.com/es/22202-comprar-magin-the-rat-project-stories-pc-steam/",
+   "titulo": "Magin: The Rat Project Stories - PC (Steam)",
+   "precio": 2.99,
+   "descuento": 85,
+   "imagen": "https://gaming-cdn.com/images/products/22202/616x353/magin-the-rat-project-stories-pc-steam-cover.jpg?v=1777542268"
+  },
+  {
+   "id": "14238",
+   "url": "https://www.instant-gaming.com/es/14238-comprar-hot-wheels-unleashed-2-turbocharged-pc-juego-steam/",
+   "titulo": "Hot Wheels Unleashed 2 Turbocharged - PC (Steam)",
+   "precio": 14.99,
+   "descuento": 63,
+   "imagen": "https://gaming-cdn.com/images/products/14238/616x353/hot-wheels-unleashed-2-turbocharged-pc-juego-steam-cover.jpg?v=1697807166"
+  },
+  {
+   "id": "18024",
+   "url": "https://www.instant-gaming.com/es/18024-comprar-avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store/",
+   "titulo": "Avowed Premium Upgrade Edition - PC & XBOX Series X|S (Microsoft Store)",
+   "precio": 4.99,
+   "descuento": 83,
+   "imagen": "https://gaming-cdn.com/images/products/18024/616x353/avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1783932162"
   },
   {
    "id": "11341",
@@ -168,14 +176,6 @@
    "precio": 0.99,
    "descuento": 60,
    "imagen": "https://gaming-cdn.com/images/products/8842/616x353/europa-universalis-iv-sounds-from-the-community-kairis-soundtrack-pc-mac-juego-steam-cover.jpg?v=1743430015"
-  },
-  {
-   "id": "14238",
-   "url": "https://www.instant-gaming.com/es/14238-comprar-hot-wheels-unleashed-2-turbocharged-pc-juego-steam/",
-   "titulo": "Hot Wheels Unleashed 2 Turbocharged - PC (Steam)",
-   "precio": 14.99,
-   "descuento": 63,
-   "imagen": "https://gaming-cdn.com/images/products/14238/616x353/hot-wheels-unleashed-2-turbocharged-pc-juego-steam-cover.jpg?v=1697807166"
   },
   {
    "id": "14057",
