@@ -3424,6 +3424,38 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "95769",
+  "titulo": "Astérix XXL Romastered",
+  "precio": 17.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-95769)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fasterix-xxl-romastered%2F95769)",
+  "precio_antes": 39.95,
+  "imagen": "https://static.xtralife.com/conversions/KXC2-Z82K595865-fullhd_w1920_h1080_q75-asterix-y-obelix-xxl-ps5-portada-1731602544.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "3701529504488",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e35e5235",
+  "slug": "asterix-xxl-romastered-e35e5235",
+  "precio_ref": 39.95,
+  "ref": "pvp",
+  "descuento": 55,
+  "minimo_historico": false,
+  "visto": "2026-12-13T17:48:43.198423+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    17.99
+   ]
+  ],
+  "ahorro": 21.96,
+  "puntos": 172.4
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "64726",
   "titulo": "The Walking Dead Onslaught VR",
   "precio": 20.95,
@@ -4283,38 +4315,6 @@
   ],
   "ahorro": 24.95,
   "puntos": 153.0
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0FSD6JBSK",
-  "titulo": "Avatar: Frontiers of Pandora From the Ashes Edition (PS5)",
-  "precio": 19.9,
-  "url_afiliado": "https://www.amazon.es/dp/B0FSD6JBSK?tag=botingamer-21",
-  "precio_antes": 39.99,
-  "imagen": "https://m.media-amazon.com/images/I/81h4+SKWShL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "26e68cfe",
-  "slug": "avatar-frontiers-of-pandora-from-the-ashes-edition-ps5-26e68cfe",
-  "precio_ref": 39.99,
-  "ref": "pvp",
-  "descuento": 50,
-  "minimo_historico": false,
-  "visto": "2026-12-13T16:33:31.420013+00:00",
-  "desde": "2026-12-06",
-  "historial": [
-   [
-    "2026-12-06",
-    19.9
-   ]
-  ],
-  "ahorro": 20.09,
-  "puntos": 152.4
  },
  {
   "tienda": "Wakkap",
