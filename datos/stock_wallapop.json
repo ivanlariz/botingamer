@@ -1,13 +1,17 @@
 {
- "cuando": "2026-12-13T15:17:46.555355+00:00",
+ "cuando": "2026-12-13T15:33:22.737210+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 730,
-   "anuncios": 79
+   "anuncios": 80
   },
   "PS5 Digital": {
-   "mediana": 700,
-   "anuncios": 27
+   "mediana": 685,
+   "anuncios": 22
+  },
+  "PS5 Pro": {
+   "mediana": 1225,
+   "anuncios": 4
   }
  },
  "anuncios": {
@@ -6182,7 +6186,8 @@
    "nota": null,
    "subido": 1797148851283,
    "segunda_mano": true,
-   "detectado": "2026-12-13T08:18:20.354012+00:00"
+   "detectado": "2026-12-13T08:18:20.354012+00:00",
+   "fuera": "2026-12-13T15:33:22.737210+00:00"
   },
   "xzogewlpe4j9": {
    "tienda": "Wallapop",
@@ -6565,6 +6570,66 @@
    "segunda_mano": true,
    "detectado": "2026-12-13T14:48:05.083144+00:00",
    "fuera": "2026-12-13T15:02:45.780612+00:00"
+  },
+  "v6gp83n8076e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "v6gp83n8076e",
+   "titulo": "PS5 Slim (PlayStation 5) 825GB",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-playstation-5-825gb-1334250464",
+   "ciudad": "Santander",
+   "valoraciones": 18,
+   "ventas": 33,
+   "nota": null,
+   "subido": 1797174610322,
+   "segunda_mano": true,
+   "detectado": "2026-12-13T15:33:22.737210+00:00"
+  },
+  "mzn397mk8gjn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "mzn397mk8gjn",
+   "titulo": "Consola Sony PlayStation 5 (PS5) 825GB",
+   "precio": 690.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1334247073",
+   "ciudad": "A Coruña",
+   "valoraciones": 162,
+   "ventas": 295,
+   "nota": null,
+   "subido": 1797174014112,
+   "segunda_mano": true,
+   "detectado": "2026-12-13T15:33:22.737210+00:00"
+  },
+  "4z48d232l8jy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "4z48d232l8jy",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1334245014",
+   "ciudad": "Getafe",
+   "valoraciones": 15,
+   "ventas": 3,
+   "nota": null,
+   "subido": 1797173626063,
+   "segunda_mano": true,
+   "detectado": "2026-12-13T15:33:22.737210+00:00"
+  },
+  "p618xm1mydz5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "p618xm1mydz5",
+   "titulo": "Consola PlayStation 5",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-1334244779",
+   "ciudad": "Sant Feliu de Codines",
+   "valoraciones": 10,
+   "ventas": 22,
+   "nota": null,
+   "subido": 1797173579760,
+   "segunda_mano": true,
+   "detectado": "2026-12-13T15:33:22.737210+00:00"
   }
  }
 }
