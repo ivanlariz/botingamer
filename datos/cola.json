@@ -235,38 +235,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "95756",
-  "titulo": "Agatha Christie - The ABC Murders",
-  "precio": 13.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-95756)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fagatha-christie-the-abc-murders%2F95756)",
-  "precio_antes": 39.95,
-  "imagen": "https://static.xtralife.com/conversions/E60C-PQRP63387-fullhd_w1920_h1080_q75-E60CPQRP63387-original-portada20408-1537461721.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "3760156480213",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2db22d99",
-  "slug": "agatha-christie-the-abc-murders-2db22d99",
-  "precio_ref": 39.95,
-  "ref": "pvp",
-  "descuento": 65,
-  "minimo_historico": false,
-  "visto": "2026-12-13T17:18:05.874129+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    13.99
-   ]
-  ],
-  "ahorro": 25.96,
-  "puntos": 214.1
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "75352",
   "titulo": "FIFA 23",
   "precio": 26.95,
@@ -3761,6 +3729,46 @@
   ],
   "ahorro": 21.09,
   "puntos": 157.9
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0GN9H2SDS",
+  "titulo": "Rayman: 30th Anniversary Edition - PS5",
+  "precio": 16.45,
+  "url_afiliado": "https://www.amazon.es/dp/B0GN9H2SDS?tag=botingamer-21",
+  "precio_antes": 34.99,
+  "imagen": "https://m.media-amazon.com/images/I/810wdwN6moL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "97604ece",
+  "slug": "rayman-30th-anniversary-edition-ps5-97604ece",
+  "precio_ref": 34.99,
+  "ref": "pvp",
+  "descuento": 53,
+  "minimo_historico": true,
+  "visto": "2026-12-13T20:33:19.708529+00:00",
+  "desde": "2026-12-13",
+  "historial": [
+   [
+    "2026-12-11",
+    24.99
+   ],
+   [
+    "2026-12-11",
+    19.9
+   ],
+   [
+    "2026-12-13",
+    16.45
+   ]
+  ],
+  "ahorro": 18.54,
+  "puntos": 157.5
  },
  {
   "tienda": "Wakkap",
@@ -7376,6 +7384,38 @@
    ]
   ],
   "ahorro": 16.96,
+  "puntos": 132.9
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0GZ45D83C",
+  "titulo": "Star Wars Galactic Racer PS5",
+  "precio": 35.45,
+  "url_afiliado": "https://www.amazon.es/dp/B0GZ45D83C?tag=botingamer-21",
+  "precio_antes": 59.99,
+  "imagen": "https://m.media-amazon.com/images/I/71PdlA6gx9L._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "deac579a",
+  "slug": "star-wars-galactic-racer-ps5-deac579a",
+  "precio_ref": 59.99,
+  "ref": "pvp",
+  "descuento": 41,
+  "minimo_historico": false,
+  "visto": "2026-12-13T20:33:19.708468+00:00",
+  "desde": "2026-12-13",
+  "historial": [
+   [
+    "2026-12-13",
+    35.45
+   ]
+  ],
+  "ahorro": 24.54,
   "puntos": 132.9
  },
  {
@@ -15383,6 +15423,50 @@
   ],
   "ahorro": 21.95,
   "puntos": 106.5
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0D6NLHV8N",
+  "titulo": "JBL Quantum 100M2 cascos circumaurales para gaming, JBL QuantumSOUND Signature, cable de audio de 3.5 mm, compatibles con múltiples plataformas, micrófono desmontable, función de silencio, negro",
+  "precio": 24.71,
+  "url_afiliado": "https://www.amazon.es/dp/B0D6NLHV8N?tag=botingamer-21",
+  "precio_antes": 39.99,
+  "imagen": "https://m.media-amazon.com/images/I/61uBAfuJUfL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1f097143",
+  "slug": "jbl-quantum-100m2-cascos-circumaurales-para-gaming-jbl-quant-1f097143",
+  "precio_ref": 39.99,
+  "ref": "pvp",
+  "descuento": 38,
+  "minimo_historico": true,
+  "visto": "2026-12-13T20:33:19.707781+00:00",
+  "desde": "2026-12-13",
+  "historial": [
+   [
+    "2026-12-04",
+    24.99
+   ],
+   [
+    "2026-12-10",
+    29.99
+   ],
+   [
+    "2026-12-13",
+    29.9
+   ],
+   [
+    "2026-12-13",
+    24.71
+   ]
+  ],
+  "ahorro": 15.28,
+  "puntos": 106.0
  },
  {
   "tienda": "Xtralife",
@@ -76811,38 +76895,6 @@
   "puntos": 28.7
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555073073",
-  "titulo": "PGA Tour 2K25 KC Switch 2 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/187634-pga_tour_2k25_kc_switch_2_sp_252520-5026555073073.html",
-  "precio_antes": 24.95,
-  "imagen": "https://www.todoconsolas.com/367004-large_default/pga_tour_2k25_kc_switch_2_sp_252520.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5026555073073",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c8ef6407",
-  "slug": "pga-tour-2k25-kc-switch-2-sp-c8ef6407",
-  "precio_ref": 24.95,
-  "ref": "pvp",
-  "descuento": 20,
-  "minimo_historico": false,
-  "visto": "2026-12-13T08:18:27.648429+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    19.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 28.6
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_69bc26738248ef1c66a3e65e",
   "titulo": "Mario Tennis Aces - NSW - Standard - UK",
@@ -76989,6 +77041,38 @@
   "historial": [
    [
     "2026-12-12",
+    19.95
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 28.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555073073",
+  "titulo": "PGA Tour 2K25 KC Switch 2 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/187634-pga_tour_2k25_kc_switch_2_sp_252520-5026555073073.html",
+  "precio_antes": 24.95,
+  "imagen": "https://www.todoconsolas.com/367004-large_default/pga_tour_2k25_kc_switch_2_sp_252520.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5026555073073",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c8ef6407",
+  "slug": "pga-tour-2k25-kc-switch-2-sp-c8ef6407",
+  "precio_ref": 24.95,
+  "ref": "pvp",
+  "descuento": 20,
+  "minimo_historico": false,
+  "visto": "2026-12-13T20:33:19.710142+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
     19.95
    ]
   ],
@@ -82332,44 +82416,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "8424365730877",
-  "titulo": "Tadeo Jones 3 La Tabla Esmeralda + El Legado del Sol de Occidente PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/188176-tadeo_jones_3_la_tabla_esmeralda___el_legado_del_sol_de_occidente_ps5_sp_253015-8424365730877.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/368355-large_default/tadeo_jones_3_la_tabla_esmeralda___el_legado_del_sol_de_occidente_ps5_sp_253015.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "8424365730877",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "96406f04",
-  "slug": "tadeo-jones-3-la-tabla-esmeralda-el-legado-del-sol-de-occide-96406f04",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "Wakkap",
-    32.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-13T08:18:27.647938+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 24.4
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "8424365731041",
   "titulo": "Polloliebre y El Tesoro de Barbapico Switch (SP)",
   "precio": 24.95,
@@ -82389,7 +82435,7 @@
   "ref": "pvp",
   "descuento": 17,
   "minimo_historico": false,
-  "visto": "2026-12-13T08:18:27.648121+00:00",
+  "visto": "2026-12-13T20:33:19.709758+00:00",
   "desde": "2026-12-08",
   "historial": [
    [
@@ -82427,7 +82473,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-13T08:18:27.648142+00:00",
+  "visto": "2026-12-13T20:33:19.709785+00:00",
   "desde": "2026-12-08",
   "historial": [
    [
