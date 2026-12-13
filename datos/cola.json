@@ -3535,38 +3535,6 @@
   "puntos": 168.3
  },
  {
-  "tienda": "Instant Gaming",
-  "id_tienda": "15963",
-  "titulo": "Survivor - Castaway Island - XBOX One & XBOX Series X|S",
-  "precio": 9.99,
-  "url_afiliado": "https://www.instant-gaming.com/es/15963-comprar-survivor-castaway-island-xbox-series-x-s-xbox-one-juego-microsoft-store/?igr=gamer-88710b",
-  "precio_antes": 24.97,
-  "imagen": "https://gaming-cdn.com/images/products/15963/616x353/survivor-castaway-island-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739354224",
-  "categoria": "Juegos digitales",
-  "plataforma": "Xbox Series",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "04ce86cd",
-  "slug": "survivor-castaway-island-xbox-one-xbox-series-x-s-04ce86cd",
-  "precio_ref": 24.97,
-  "ref": "pvp",
-  "descuento": 60,
-  "minimo_historico": false,
-  "visto": "2026-12-13T09:03:09.851954+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    9.99
-   ]
-  ],
-  "ahorro": 14.98,
-  "puntos": 166.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "80697",
   "titulo": "Enchanted Portals Edición Tales",
@@ -11380,6 +11348,38 @@
   ],
   "ahorro": 10.0,
   "puntos": 119.9
+ },
+ {
+  "tienda": "Instant Gaming",
+  "id_tienda": "14275",
+  "titulo": "Arkanoid Eternal Battle - XBOX One & XBOX Series X|S",
+  "precio": 9.99,
+  "url_afiliado": "https://www.instant-gaming.com/es/14275-comprar-arkanoid-eternal-battle-xbox-series-x-s-xbox-one-juego-microsoft-store/?igr=gamer-88710b",
+  "precio_antes": 19.98,
+  "imagen": "https://gaming-cdn.com/images/products/14275/616x353/arkanoid-eternal-battle-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1738596133",
+  "categoria": "Juegos digitales",
+  "plataforma": "Xbox Series",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2de83596",
+  "slug": "arkanoid-eternal-battle-xbox-one-xbox-series-x-s-2de83596",
+  "precio_ref": 19.98,
+  "ref": "pvp",
+  "descuento": 50,
+  "minimo_historico": false,
+  "visto": "2026-12-13T12:05:36.483247+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    9.99
+   ]
+  ],
+  "ahorro": 9.99,
+  "puntos": 119.8
  },
  {
   "tienda": "Xtralife",
