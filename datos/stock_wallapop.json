@@ -1,47 +1,20 @@
 {
- "cuando": "2026-12-13T09:17:55.961546+00:00",
+ "cuando": "2026-12-13T09:33:05.439308+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 670,
-   "anuncios": 28
-  },
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 79
+   "anuncios": 82
+  },
+  "PS5 Pro": {
+   "mediana": 1050,
+   "anuncios": 3
+  },
+  "PS5 Digital": {
+   "mediana": 700,
+   "anuncios": 25
   }
  },
  "anuncios": {
-  "8j3838v9w7z9": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "8j3838v9w7z9",
-   "titulo": "Consola PS5 FW. 11.60",
-   "precio": 650.0,
-   "url": "https://es.wallapop.com/item/consola-ps5-fw-11-60b-1331757934",
-   "ciudad": "Lleida",
-   "valoraciones": 335,
-   "ventas": 239,
-   "nota": null,
-   "subido": 1796548685048,
-   "segunda_mano": true,
-   "detectado": "2026-12-06T09:24:22.126145+00:00"
-  },
-  "mzn39297lyjn": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "mzn39297lyjn",
-   "titulo": "Consola Sony PlayStation 5 Slim Disco",
-   "precio": 540.0,
-   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-slim-disco-1331742597",
-   "ciudad": "Cáceres",
-   "valoraciones": 19,
-   "ventas": 26,
-   "nota": null,
-   "subido": 1796545759016,
-   "segunda_mano": true,
-   "detectado": "2026-12-06T09:24:22.126145+00:00",
-   "fuera": "2026-12-06T10:03:34.000463+00:00"
-  },
   "9jdwgwx95n6k": {
    "tienda": "Wallapop",
    "modelo": "PS5 con lector",
@@ -6569,6 +6542,21 @@
    "subido": 1797145909535,
    "segunda_mano": true,
    "detectado": "2026-12-13T08:18:20.354012+00:00"
+  },
+  "ejkm1n99g1zx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "ejkm1n99g1zx",
+   "titulo": "PS5 Fat con lector discos 825GB caja orig Pamplona",
+   "precio": 545.0,
+   "url": "https://es.wallapop.com/item/ps5-fat-con-lector-discos-825gb-caja-orig-pamplona-1334115047",
+   "ciudad": "Pamplona/Iruña",
+   "valoraciones": 111,
+   "ventas": 19,
+   "nota": null,
+   "subido": 1797152674399,
+   "segunda_mano": true,
+   "detectado": "2026-12-13T09:33:05.439308+00:00"
   }
  }
 }
