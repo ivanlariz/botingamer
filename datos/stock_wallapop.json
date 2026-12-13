@@ -1,52 +1,16 @@
 {
- "cuando": "2026-12-13T08:02:44.713775+00:00",
+ "cuando": "2026-12-13T08:18:20.354012+00:00",
  "mercado": {
-  "PS5 Pro": {
-   "mediana": 730,
-   "anuncios": 3
-  },
   "PS5 con lector": {
    "mediana": 700,
    "anuncios": 79
   },
   "PS5 Digital": {
-   "mediana": 685,
-   "anuncios": 26
+   "mediana": 670,
+   "anuncios": 25
   }
  },
  "anuncios": {
-  "p618x4pxkxz5": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "p618x4pxkxz5",
-   "titulo": "Consola Sony PlayStation 5 (PS5)",
-   "precio": 590.0,
-   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1331734679",
-   "ciudad": "Alcalá de Henares",
-   "valoraciones": 8,
-   "ventas": 1,
-   "nota": null,
-   "subido": 1796544175386,
-   "segunda_mano": true,
-   "detectado": "2026-12-06T08:16:42.715706+00:00",
-   "fuera": "2026-12-06T10:19:37.555413+00:00"
-  },
-  "8j383470pyz9": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "8j383470pyz9",
-   "titulo": "PS5 (PlayStation 5) God of War Ragnarök PS5 825GB",
-   "precio": 680.0,
-   "url": "https://es.wallapop.com/item/ps5-playstation-5-god-of-war-ragnarok-ps5-825gb-1331733482",
-   "ciudad": "Cuatrovientos",
-   "valoraciones": 909,
-   "ventas": 788,
-   "nota": null,
-   "subido": 1796543629059,
-   "segunda_mano": true,
-   "detectado": "2026-12-06T08:16:42.715706+00:00",
-   "fuera": "2026-12-06T11:36:07.526532+00:00"
-  },
   "8j3838v9w7z9": {
    "tienda": "Wallapop",
    "modelo": "PS5 con lector",
@@ -6467,7 +6431,8 @@
    "nota": null,
    "subido": 1797119334451,
    "segunda_mano": true,
-   "detectado": "2026-12-13T00:33:34.198162+00:00"
+   "detectado": "2026-12-13T00:33:34.198162+00:00",
+   "fuera": "2026-12-13T08:18:20.354012+00:00"
   },
   "8j383kv5k1z9": {
    "tienda": "Wallapop",
@@ -6544,6 +6509,66 @@
    "subido": 1797128714758,
    "segunda_mano": true,
    "detectado": "2026-12-13T03:33:09.770188+00:00"
+  },
+  "0j28mow57ejy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j28mow57ejy",
+   "titulo": "Consola Sony PlayStation 5 (PS5) Usada 4 horas",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-usada-4-horas-1334097059",
+   "ciudad": "Monzón",
+   "valoraciones": 9,
+   "ventas": 0,
+   "nota": null,
+   "subido": 1797148851283,
+   "segunda_mano": true,
+   "detectado": "2026-12-13T08:18:20.354012+00:00"
+  },
+  "xzogewlpe4j9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "xzogewlpe4j9",
+   "titulo": "Consola PlayStation 5 (PS5) 825GB",
+   "precio": 630.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-825gb-1334096633",
+   "ciudad": "Madrid",
+   "valoraciones": 8,
+   "ventas": 6,
+   "nota": null,
+   "subido": 1797148644690,
+   "segunda_mano": true,
+   "detectado": "2026-12-13T08:18:20.354012+00:00"
+  },
+  "pj9480k2q06e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pj9480k2q06e",
+   "titulo": "PS5 (PlayStation 5) + 2 Mandos",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5---2-mandos-1334095213",
+   "ciudad": "Son",
+   "valoraciones": 22,
+   "ventas": 4,
+   "nota": null,
+   "subido": 1797147863454,
+   "segunda_mano": true,
+   "detectado": "2026-12-13T08:18:20.354012+00:00"
+  },
+  "wzvgxdrvyqzl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzvgxdrvyqzl",
+   "titulo": "Consola PlayStation 5 (PS5) Slim 1TB",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-slim-1tb-1334092089",
+   "ciudad": "Valencia",
+   "valoraciones": 26,
+   "ventas": 32,
+   "nota": null,
+   "subido": 1797145909535,
+   "segunda_mano": true,
+   "detectado": "2026-12-13T08:18:20.354012+00:00"
   }
  }
 }
