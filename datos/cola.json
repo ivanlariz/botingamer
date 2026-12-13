@@ -635,14 +635,8 @@
   "precio_ref": 56.95,
   "ref": "pvp",
   "descuento": 60,
-  "otras": [
-   [
-    "MediaMarkt",
-    29.9
-   ]
-  ],
   "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.176030+00:00",
+  "visto": "2026-12-13T05:32:54.690206+00:00",
   "desde": "2026-12-12",
   "historial": [
    [
@@ -773,44 +767,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "78738",
-  "titulo": "Goodbye World",
-  "precio": 11.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78738)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fgoodbye-world%2F78738)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/KXC7-QQ2J445814-fullhd_w1920_h1080_q75-goodbyeworld-1681891329.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5060997480273",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5c8284cc",
-  "slug": "goodbye-world-5c8284cc",
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 66,
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.069634+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    11.99
-   ]
-  ],
-  "ahorro": 22.96,
-  "puntos": 209.6
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "76623",
   "titulo": "Clive 'n' Wrench",
   "precio": 11.99,
@@ -837,6 +793,44 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-13T01:32:52.344626+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    11.99
+   ]
+  ],
+  "ahorro": 22.96,
+  "puntos": 209.6
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "78738",
+  "titulo": "Goodbye World",
+  "precio": 11.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78738)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fgoodbye-world%2F78738)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/KXC7-QQ2J445814-fullhd_w1920_h1080_q75-goodbyeworld-1681891329.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5060997480273",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5c8284cc",
+  "slug": "goodbye-world-5c8284cc",
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 66,
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-13T05:32:54.471128+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -979,7 +973,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.095599+00:00",
+  "visto": "2026-12-13T05:32:54.526782+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1011,7 +1005,7 @@
   "ref": "pvp",
   "descuento": 60,
   "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.082937+00:00",
+  "visto": "2026-12-13T05:32:54.499699+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1244,7 +1238,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.043740+00:00",
+  "visto": "2026-12-13T05:32:54.414579+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1321,7 +1315,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.066336+00:00",
+  "visto": "2026-12-13T05:32:54.463964+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1353,7 +1347,7 @@
   "ref": "pvp",
   "descuento": 62,
   "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.035964+00:00",
+  "visto": "2026-12-13T05:32:54.397659+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1552,7 +1546,7 @@
   "ref": "pvp",
   "descuento": 60,
   "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.092914+00:00",
+  "visto": "2026-12-13T05:32:54.520920+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1590,7 +1584,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.121567+00:00",
+  "visto": "2026-12-13T05:32:54.579562+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1622,7 +1616,7 @@
   "ref": "pvp",
   "descuento": 60,
   "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.121663+00:00",
+  "visto": "2026-12-13T05:32:54.579776+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1681,6 +1675,45 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "64185",
+  "titulo": "Warborn",
+  "precio": 12.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64185)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fwarborn%2F64185)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/ZJC2-QJQ7265778-fullhd_w1920_h1080_q75-ps4warborn-1594289732.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5060690791249",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3a65d72f",
+  "slug": "warborn-3a65d72f",
+  "precio_ref": 34.9,
+  "ref": "tienda",
+  "descuento": 63,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-12T17:48:39.024740+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    12.95
+   ]
+  ],
+  "ahorro": 21.95,
+  "puntos": 197.4
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "61740",
   "titulo": "Heroland Edición Knowble",
   "precio": 12.99,
@@ -1700,7 +1733,7 @@
   "ref": "pvp",
   "descuento": 63,
   "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.031046+00:00",
+  "visto": "2026-12-13T05:32:54.386910+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1732,7 +1765,7 @@
   "ref": "pvp",
   "descuento": 63,
   "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.056100+00:00",
+  "visto": "2026-12-13T05:32:54.441487+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1770,7 +1803,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.087916+00:00",
+  "visto": "2026-12-13T05:32:54.510350+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1808,7 +1841,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.138527+00:00",
+  "visto": "2026-12-13T05:32:54.613955+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1817,45 +1850,6 @@
    ]
   ],
   "ahorro": 21.96,
-  "puntos": 197.4
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "64185",
-  "titulo": "Warborn",
-  "precio": 12.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64185)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fwarborn%2F64185)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/ZJC2-QJQ7265778-fullhd_w1920_h1080_q75-ps4warborn-1594289732.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5060690791249",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3a65d72f",
-  "slug": "warborn-3a65d72f",
-  "precio_ref": 34.9,
-  "ref": "tienda",
-  "descuento": 63,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T17:48:39.024740+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    12.95
-   ]
-  ],
-  "ahorro": 21.95,
   "puntos": 197.4
  },
  {
@@ -1976,7 +1970,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.065346+00:00",
+  "visto": "2026-12-13T05:32:54.461781+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -2008,7 +2002,7 @@
   "ref": "pvp",
   "descuento": 55,
   "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.145045+00:00",
+  "visto": "2026-12-13T05:32:54.626894+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -2235,72 +2229,6 @@
   ],
   "ahorro": 23.91,
   "puntos": 192.9
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1487492",
-  "titulo": "PS5 Marvel's Spider-Man: Miles Morales",
-  "precio": 23.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1487492)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-marvel-s-spider-man-miles-morales-1487492.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_177181294/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "0711719837725",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7db899cc",
-  "slug": "ps5-marvel-s-spider-man-miles-morales-7db899cc",
-  "precio_ref": 53.99,
-  "ref": "historial",
-  "descuento": 56,
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ],
-   [
-    "Xtralife",
-    49.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.204609+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    53.99
-   ],
-   [
-    "2026-12-05",
-    54.99
-   ],
-   [
-    "2026-12-06",
-    53.99
-   ],
-   [
-    "2026-12-07",
-    49.9
-   ],
-   [
-    "2026-12-09",
-    53.99
-   ],
-   [
-    "2026-12-09",
-    38.54
-   ],
-   [
-    "2026-12-11",
-    23.9
-   ]
-  ],
-  "ahorro": 30.09,
-  "puntos": 192.5
  },
  {
   "tienda": "MediaMarkt",
@@ -3763,68 +3691,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1539394",
-  "titulo": "PS5 Gothic 1 Remake",
-  "precio": 24.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1539394)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-gothic-1-remake-1539394.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175935672/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "9120080078612",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "50420f69",
-  "slug": "ps5-gothic-1-remake-50420f69",
-  "precio_ref": 49.99,
-  "ref": "historial",
-  "descuento": 50,
-  "otras": [
-   [
-    "Wakkap",
-    49.9
-   ],
-   [
-    "Xtralife",
-    56.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.204933+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    51.99
-   ],
-   [
-    "2026-12-07",
-    54.99
-   ],
-   [
-    "2026-12-07",
-    47.99
-   ],
-   [
-    "2026-12-09",
-    54.99
-   ],
-   [
-    "2026-12-09",
-    44.67
-   ],
-   [
-    "2026-12-11",
-    24.9
-   ]
-  ],
-  "ahorro": 25.09,
-  "puntos": 163.1
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1599547",
   "titulo": "Nintendo Switch 2 Sonic X Shadows Generations (Game Key Card)",
   "precio": 24.9,
@@ -4342,45 +4208,6 @@
   ],
   "ahorro": 24.0,
   "puntos": 154.5
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1608005",
-  "titulo": "Botella - Sherwood Super Mario Power Up!, 500 ml, Metálica",
-  "precio": 7.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1608005)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_botella-sherwood-super-mario-power-up-500-ml-metalica-1608005.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_165976180/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5055964730369",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1eaf1db3",
-  "slug": "botella-sherwood-super-mario-power-up-500-ml-metalica-1eaf1db3",
-  "precio_ref": 19.99,
-  "ref": "tienda",
-  "descuento": 60,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.201104+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    7.99
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 153.9
  },
  {
   "tienda": "Wakkap",
@@ -6495,49 +6322,6 @@
   ],
   "ahorro": 34.95,
   "puntos": 139.7
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1551475",
-  "titulo": "PS5 TT Isle of Man: Ride on the Edge 3",
-  "precio": 14.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1551475)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-tt-isle-of-man-ride-on-the-edge-3-1551475.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_104284771/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3665962020182",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e51cf999",
-  "slug": "ps5-tt-isle-of-man-ride-on-the-edge-3-e51cf999",
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 50,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.199320+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ],
-   [
-    "2026-12-11",
-    14.9
-   ]
-  ],
-  "ahorro": 15.0,
-  "puntos": 138.6
  },
  {
   "tienda": "Xtralife",
@@ -11715,45 +11499,6 @@
   "puntos": 119.7
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1677792",
-  "titulo": "PS5 Los Pitufos: Misión Vileaf",
-  "precio": 9.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1677792)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-los-pitufos-mision-vileaf-1677792.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_186729820/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3760156489971",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1d6a7057",
-  "slug": "ps5-los-pitufos-mision-vileaf-1d6a7057",
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 50,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.209595+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    9.99
-   ]
-  ],
-  "ahorro": 9.91,
-  "puntos": 119.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "25478",
   "titulo": "Red Faction: Guerrilla Re-Mars-tered",
@@ -16192,53 +15937,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1584003",
-  "titulo": "PS5 Honkai: Star Rail - Trailblazer Edition",
-  "precio": 9.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1584003)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-honkai-star-rail-trailblazer-edition-1584003.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_149732321/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "5056635611888",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2cb4fd77",
-  "slug": "ps5-honkai-star-rail-trailblazer-edition-2cb4fd77",
-  "precio_ref": 18.99,
-  "ref": "tienda",
-  "descuento": 47,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    18.99
-   ],
-   [
-    "Wakkap",
-    26.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.191102+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ],
-   [
-    "2026-12-11",
-    9.99
-   ]
-  ],
-  "ahorro": 9.0,
-  "puntos": 108.2
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1466151",
   "titulo": "PS4 God Of War Hits",
   "precio": 9.99,
@@ -16729,65 +16427,6 @@
   "puntos": 107.5
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1622791",
-  "titulo": "PS5 Echoes of Aincrad",
-  "precio": 42.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1622791)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-echoes-of-aincrad-1622791.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172728751/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3391892041378",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "203e2064",
-  "slug": "ps5-echoes-of-aincrad-203e2064",
-  "precio_ref": 64.9,
-  "ref": "tienda",
-  "descuento": 34,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    64.9
-   ],
-   [
-    "Xtralife",
-    64.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.195539+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-04",
-    45.99
-   ],
-   [
-    "2026-12-07",
-    58.99
-   ],
-   [
-    "2026-12-07",
-    42.9
-   ],
-   [
-    "2026-12-09",
-    58.99
-   ],
-   [
-    "2026-12-09",
-    42.9
-   ]
-  ],
-  "ahorro": 22.0,
-  "puntos": 106.6
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "74311",
   "titulo": "Haven",
@@ -17155,68 +16794,6 @@
   ],
   "ahorro": 15.0,
   "puntos": 105.4
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1601772",
-  "titulo": "PS4 Sonic Racing CrossWorlds",
-  "precio": 23.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1601772)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-sonic-racing-crossworlds-1601772.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_156568814/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS4",
-  "ean": "5055277056378",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "cde74fff",
-  "slug": "ps4-sonic-racing-crossworlds-cde74fff",
-  "precio_ref": 38.4,
-  "ref": "historial",
-  "descuento": 38,
-  "otras": [
-   [
-    "Wakkap",
-    32.9
-   ],
-   [
-    "Xtralife",
-    46.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.200463+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    41.8
-   ],
-   [
-    "2026-12-07",
-    41.99
-   ],
-   [
-    "2026-12-07",
-    35.0
-   ],
-   [
-    "2026-12-09",
-    41.99
-   ],
-   [
-    "2026-12-09",
-    35.0
-   ],
-   [
-    "2026-12-11",
-    23.9
-   ]
-  ],
-  "ahorro": 14.5,
-  "puntos": 104.2
  },
  {
   "tienda": "Xtralife",
@@ -17760,52 +17337,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "69219",
-  "titulo": "The Witcher 3: Wild Hunt",
-  "precio": 22.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-69219)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthe-witcher-3-wild-hunt%2F69219)",
-  "precio_antes": 36.95,
-  "imagen": "https://static.xtralife.com/conversions/D9CQ-PZY0701927-fullhd_w1920_h1080_q75-the-witcher-3-nsw-portada-1778513836.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5902367641856",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "096af873",
-  "slug": "the-witcher-3-wild-hunt-096af873",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 38,
-  "otras": [
-   [
-    "MediaMarkt",
-    29.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.040558+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-04",
-    34.95
-   ],
-   [
-    "2026-12-07",
-    36.95
-   ],
-   [
-    "2026-12-12",
-    22.95
-   ]
-  ],
-  "ahorro": 14.0,
-  "puntos": 102.9
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "73048",
   "titulo": "Blazing Strike",
   "precio": 22.95,
@@ -17905,6 +17436,46 @@
    ]
   ],
   "ahorro": 86.52,
+  "puntos": 102.9
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "69219",
+  "titulo": "The Witcher 3: Wild Hunt",
+  "precio": 22.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-69219)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthe-witcher-3-wild-hunt%2F69219)",
+  "precio_antes": 36.95,
+  "imagen": "https://static.xtralife.com/conversions/D9CQ-PZY0701927-fullhd_w1920_h1080_q75-the-witcher-3-nsw-portada-1778513836.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5902367641856",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "096af873",
+  "slug": "the-witcher-3-wild-hunt-096af873",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 38,
+  "minimo_historico": true,
+  "visto": "2026-12-13T05:32:54.407630+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-04",
+    34.95
+   ],
+   [
+    "2026-12-07",
+    36.95
+   ],
+   [
+    "2026-12-12",
+    22.95
+   ]
+  ],
+  "ahorro": 14.0,
   "puntos": 102.9
  },
  {
@@ -18552,69 +18123,6 @@
   ],
   "ahorro": 11.95,
   "puntos": 102.4
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1618985",
-  "titulo": "PS5 Life is Strange: Reunion™",
-  "precio": 28.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1618985)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-life-is-strange-reuniontm-1618985.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_169432464/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "5021290102484",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "13fa95b7",
-  "slug": "ps5-life-is-strange-reuniontm-13fa95b7",
-  "precio_ref": 44.95,
-  "ref": "tienda",
-  "descuento": 36,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    44.95
-   ],
-   [
-    "Wakkap",
-    49.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.207256+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    28.99
-   ],
-   [
-    "2026-12-07",
-    41.99
-   ],
-   [
-    "2026-12-07",
-    29.9
-   ],
-   [
-    "2026-12-09",
-    41.99
-   ],
-   [
-    "2026-12-09",
-    28.99
-   ],
-   [
-    "2026-12-11",
-    28.9
-   ]
-  ],
-  "ahorro": 16.05,
-  "puntos": 102.1
  },
  {
   "tienda": "Xtralife",
@@ -26535,64 +26043,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1667542",
-  "titulo": "PS5 The Cat in the Hat: Caos En El Chaparrón",
-  "precio": 24.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1667542)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-the-cat-in-the-hat-caos-en-el-chaparron-1667542.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_177195056/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "5061005357457",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6774785c",
-  "slug": "ps5-the-cat-in-the-hat-caos-en-el-chaparron-6774785c",
-  "precio_ref": 36.9,
-  "ref": "historial",
-  "descuento": 33,
-  "otras": [
-   [
-    "Wakkap",
-    26.9
-   ],
-   [
-    "Xtralife",
-    36.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.189892+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    38.99
-   ],
-   [
-    "2026-12-07",
-    36.9
-   ],
-   [
-    "2026-12-09",
-    36.99
-   ],
-   [
-    "2026-12-09",
-    25.99
-   ],
-   [
-    "2026-12-11",
-    24.9
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 84.6
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1671527",
   "titulo": "Nintendo Switch 2 Two Point Hospital: Full Health Collection (Game Key Card)",
   "precio": 24.9,
@@ -28571,57 +28021,6 @@
   ],
   "ahorro": 13.0,
   "puntos": 79.2
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1577439",
-  "titulo": "PS5 Alan Wake II Edición Deluxe",
-  "precio": 19.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1577439)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-alan-wake-ii-edicion-deluxe-1577439.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_141887095/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "5056635609373",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b2ba386f",
-  "slug": "ps5-alan-wake-ii-edicion-deluxe-b2ba386f",
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 33,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ],
-   [
-    "Xtralife",
-    34.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.186937+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    33.99
-   ],
-   [
-    "2026-12-09",
-    22.95
-   ],
-   [
-    "2026-12-11",
-    19.9
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 79.1
  },
  {
   "tienda": "Xtralife",
@@ -30767,56 +30166,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1622790",
-  "titulo": "PS5 Story of seasons: Grand Bazaar",
-  "precio": 17.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1622790)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-story-of-seasons-grand-bazaar-1622790.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172728746/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "5060540772916",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "230c4fe8",
-  "slug": "ps5-story-of-seasons-grand-bazaar-230c4fe8",
-  "precio_ref": 26.99,
-  "ref": "historial",
-  "descuento": 34,
-  "otras": [
-   [
-    "Xtralife",
-    27.95
-   ],
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.195517+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    29.99
-   ],
-   [
-    "2026-12-07",
-    26.99
-   ],
-   [
-    "2026-12-11",
-    17.9
-   ]
-  ],
-  "ahorro": 9.09,
-  "puntos": 78.6
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1602768",
   "titulo": "Nintendo Switch 2 Little Nightmares Enhanced Edition Complete (Game Key Card)",
   "precio": 17.9,
@@ -32121,49 +31470,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1618385",
-  "titulo": "PS5 Tides of Tomorrow",
-  "precio": 17.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1618385)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-tides-of-tomorrow-1618385.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_169026108/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "9120131604227",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e7e656af",
-  "slug": "ps5-tides-of-tomorrow-e7e656af",
-  "precio_ref": 26.9,
-  "ref": "tienda",
-  "descuento": 33,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    26.9
-   ],
-   [
-    "Xtralife",
-    26.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.201405+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    17.9
-   ]
-  ],
-  "ahorro": 9.0,
-  "puntos": 76.0
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1646867",
   "titulo": "PS5 Gothic Classic",
   "precio": 17.9,
@@ -32402,64 +31708,6 @@
   ],
   "ahorro": 8.96,
   "puntos": 75.9
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1625201",
-  "titulo": "Nintendo Switch 2 Super Meat Boy 3D Ed. Especial",
-  "precio": 41.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1625201)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-super-meat-boy-3d-ed-especial-1625201.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_173648952/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "8436622260942",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fc7851ba",
-  "slug": "nintendo-switch-2-super-meat-boy-3d-ed-especial-fc7851ba",
-  "precio_ref": 57.45,
-  "ref": "historial",
-  "descuento": 27,
-  "otras": [
-   [
-    "Xtralife",
-    66.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.189435+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    58.0
-   ],
-   [
-    "2026-12-07",
-    64.99
-   ],
-   [
-    "2026-12-07",
-    56.9
-   ],
-   [
-    "2026-12-09",
-    69.99
-   ],
-   [
-    "2026-12-09",
-    47.56
-   ],
-   [
-    "2026-12-11",
-    41.9
-   ]
-  ],
-  "ahorro": 15.55,
-  "puntos": 75.8
  },
  {
   "tienda": "MediaMarkt",
@@ -36529,49 +35777,6 @@
   "puntos": 73.0
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1510941",
-  "titulo": "PS5 RiMS Racing",
-  "precio": 12.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1510941)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nacon-soft-ps5-rims-racing-1510941.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_85874063/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3665962008746",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "47725779",
-  "slug": "ps5-rims-racing-47725779",
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 35,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.192819+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    12.99
-   ],
-   [
-    "2026-12-11",
-    12.9
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 72.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "61621",
   "titulo": "Forager",
@@ -36941,45 +36146,6 @@
   ],
   "ahorro": 6.95,
   "puntos": 72.6
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1673704",
-  "titulo": "Funda Nintendo Switch 2 - Hori de Cartuchos Pokemon Pixel, 24 unidades, Verde",
-  "precio": 12.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1673704)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_funda-nintendo-switch-2-hori-funda-de-cartuchos-de-pokemon-pixel-24-unidades-verde-1673704.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185618462/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "4961818044302",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b08fc766",
-  "slug": "funda-nintendo-switch-2-hori-de-cartuchos-pokemon-pixel-24-u-b08fc766",
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 35,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.192059+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    12.99
-   ]
-  ],
-  "ahorro": 6.91,
-  "puntos": 72.4
  },
  {
   "tienda": "Xtralife",
@@ -43426,53 +42592,6 @@
   "puntos": 61.7
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1571316",
-  "titulo": "PS5 Ninja Turtles: Mutantes Desencadenados",
-  "precio": 9.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1571316)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-ninja-turtles-mutantes-desencadenados-1571316.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_137997918/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "5061005353459",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1f958bf1",
-  "slug": "ps5-ninja-turtles-mutantes-desencadenados-1f958bf1",
-  "precio_ref": 14.99,
-  "ref": "tienda",
-  "descuento": 34,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    14.99
-   ],
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.199528+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ],
-   [
-    "2026-12-11",
-    9.9
-   ]
-  ],
-  "ahorro": 5.09,
-  "puntos": 61.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "90593",
   "titulo": "Monopoly",
@@ -43891,49 +43010,6 @@
   ],
   "ahorro": 15.0,
   "puntos": 61.0
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1565271",
-  "titulo": "PS5 Suicide Squad: Kill the Justice League",
-  "precio": 9.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1565271)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-suicide-squad-kill-the-justice-league-1565271.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_134297682/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "5051893242935",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "967d455f",
-  "slug": "ps5-suicide-squad-kill-the-justice-league-967d455f",
-  "precio_ref": 14.9,
-  "ref": "tienda",
-  "descuento": 34,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    14.9
-   ],
-   [
-    "Xtralife",
-    14.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.193308+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    9.9
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 60.9
  },
  {
   "tienda": "Xtralife",
@@ -44502,53 +43578,6 @@
   ],
   "ahorro": 10.04,
   "puntos": 60.0
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1598270",
-  "titulo": "Cámara Nintendo Switch 2 - Planta Piraña (Switch 2), Multicolor",
-  "precio": 29.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1598270)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_camara-nintendo-switch-2-nintendo-planta-pirana-switch-2-multicolor-1598270.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_152253517/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "4961818039773",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "28fa5377",
-  "slug": "camara-nintendo-switch-2-planta-pirana-switch-2-multicolor-28fa5377",
-  "precio_ref": 39.9,
-  "ref": "tienda",
-  "descuento": 25,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ],
-   [
-    "Xtralife",
-    39.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.187505+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    29.99
-   ],
-   [
-    "2026-12-11",
-    29.9
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 59.9
  },
  {
   "tienda": "Xtralife",
@@ -49316,49 +48345,6 @@
   "puntos": 54.8
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1620207",
-  "titulo": "Consola - Koch Media The Spectrum White Edition, 48 juegos legendarios, Experiencia Retro, Blanco",
-  "precio": 116.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1620207)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_consola-koch-media-the-spectrum-white-edition-48-juegos-legendarios-experiencia-retro-blanco-1620207.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_170463452/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4020628553821",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f2fa322f",
-  "slug": "consola-koch-media-the-spectrum-white-edition-48-juegos-lege-f2fa322f",
-  "precio_ref": 139.9,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    139.9
-   ],
-   [
-    "Xtralife",
-    144.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.195278+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    116.0
-   ]
-  ],
-  "ahorro": 23.9,
-  "puntos": 54.7
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_615b26d8dab564000ca36c94",
   "titulo": "A Plague Tale Innocence - PS5 - Standard",
@@ -50934,53 +49920,6 @@
   ],
   "ahorro": 12.05,
   "puntos": 53.9
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1565185",
-  "titulo": "PS4 Rise Of The Tomb Raider 20 Year Celebration",
-  "precio": 11.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1565185)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-rise-of-the-tomb-raider-20-year-celebration-1565185.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_134297665/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS4",
-  "ean": "4020628599317",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9d90791f",
-  "slug": "ps4-rise-of-the-tomb-raider-20-year-celebration-9d90791f",
-  "precio_ref": 16.9,
-  "ref": "tienda",
-  "descuento": 30,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    16.9
-   ],
-   [
-    "Xtralife",
-    17.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.199469+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ],
-   [
-    "2026-12-11",
-    11.9
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 53.8
  },
  {
   "tienda": "Xtralife",
@@ -52987,65 +51926,6 @@
   "puntos": 52.5
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1611154",
-  "titulo": "PS5 Monster Hunter Stories 3 Twisted Reflection",
-  "precio": 40.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1611154)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-monster-hunter-stories-3-twisted-reflection-1611154.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_165661604/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "5055060955451",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9c02ccfc",
-  "slug": "ps5-monster-hunter-stories-3-twisted-reflection-9c02ccfc",
-  "precio_ref": 51.9,
-  "ref": "tienda",
-  "descuento": 21,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    51.9
-   ],
-   [
-    "Xtralife",
-    64.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.194909+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    69.99
-   ],
-   [
-    "2026-12-07",
-    43.9
-   ],
-   [
-    "2026-12-09",
-    61.99
-   ],
-   [
-    "2026-12-09",
-    43.9
-   ],
-   [
-    "2026-12-11",
-    40.9
-   ]
-  ],
-  "ahorro": 11.0,
-  "puntos": 52.2
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "95244",
   "titulo": "Figura Sniper Wolf Metal Gear Solid 1/7 Bishoujo Kotobukiya 19cm",
@@ -53391,64 +52271,6 @@
   ],
   "ahorro": 12.0,
   "puntos": 51.3
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1623630",
-  "titulo": "Nintendo Switch 2 Formation Z",
-  "precio": 32.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1623630)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-formation-z-1623630.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172729067/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "7350002937839",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "857ac711",
-  "slug": "nintendo-switch-2-formation-z-857ac711",
-  "precio_ref": 42.05,
-  "ref": "historial",
-  "descuento": 22,
-  "otras": [
-   [
-    "Xtralife",
-    42.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.189237+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    47.99
-   ],
-   [
-    "2026-12-07",
-    47.95
-   ],
-   [
-    "2026-12-07",
-    38.1
-   ],
-   [
-    "2026-12-09",
-    45.99
-   ],
-   [
-    "2026-12-09",
-    38.1
-   ],
-   [
-    "2026-12-11",
-    32.9
-   ]
-  ],
-  "ahorro": 9.15,
-  "puntos": 51.0
  },
  {
   "tienda": "Wakkap",
@@ -55795,45 +54617,6 @@
   ],
   "ahorro": 7.4,
   "puntos": 48.9
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "102448",
-  "titulo": "Volante Thrustmaster T598 Force Feedback Direct Axial Drive",
-  "precio": 429.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-102448)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fvolante-thrustmaster-t598-force-feedback-direct-axial-drive%2F102448)",
-  "precio_antes": 494.95,
-  "imagen": "https://static.xtralife.com/conversions/KXC2-6WKZ634425-fullhd_w1920_h1080_q75-image-4-1740126175.png",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "3362934112370",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "af8dfcb5",
-  "slug": "volante-thrustmaster-t598-force-feedback-direct-axial-drive-af8dfcb5",
-  "precio_ref": 487.0,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    487.0
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.153560+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    429.99
-   ]
-  ],
-  "ahorro": 57.01,
-  "puntos": 48.7
  },
  {
   "tienda": "Xtralife",
@@ -61653,68 +60436,6 @@
   "puntos": 44.8
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1595141",
-  "titulo": "PS5 Little Nightmares III",
-  "precio": 19.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1595141)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-little-nightmares-iii-1595141.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_150504678/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3391892036138",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4062264a",
-  "slug": "ps5-little-nightmares-iii-4062264a",
-  "precio_ref": 25.89,
-  "ref": "historial",
-  "descuento": 23,
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ],
-   [
-    "Xtralife",
-    32.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.205894+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-04",
-    25.8
-   ],
-   [
-    "2026-12-05",
-    25.99
-   ],
-   [
-    "2026-12-07",
-    33.99
-   ],
-   [
-    "2026-12-07",
-    19.9
-   ],
-   [
-    "2026-12-09",
-    33.99
-   ],
-   [
-    "2026-12-09",
-    19.9
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 44.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "23800",
   "titulo": "LEGO Marvel Superheroes 2",
@@ -66809,45 +65530,6 @@
   "puntos": 41.0
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_691b590d12edd975d8568299",
-  "titulo": "Horipad Peach Super Mario - NSW - Standard",
-  "precio": 49.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998487535&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/691b590c12edd975d8568298/switch-wireless-horipad-city-pop-peach.webp",
-  "categoria": "hardware",
-  "plataforma": "",
-  "ean": "0810050912600",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1cc8f5ce",
-  "slug": "horipad-peach-super-mario-nsw-standard-1cc8f5ce",
-  "precio_ref": 59.99,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    59.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.240957+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    49.9
-   ]
-  ],
-  "ahorro": 10.09,
-  "puntos": 40.9
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1672499",
   "titulo": "Nintendo Switch Let's Sing 2027 + 2 Micros Bundle",
@@ -71823,45 +70505,6 @@
   "puntos": 37.5
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_685eadb55d633b0012c2e5f4",
-  "titulo": "Adaptador de Corriente Blade Nintendo Switch 2 - NS2 - Standard",
-  "precio": 13.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998486807&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/685eadb55d633b0012c2e5f3/71w1jlue4yl--ac-sl1500-.jpg",
-  "categoria": "hardware",
-  "plataforma": "Switch 2",
-  "ean": "8436563094712",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c26eb4c4",
-  "slug": "adaptador-de-corriente-blade-nintendo-switch-2-ns2-standard-c26eb4c4",
-  "precio_ref": 17.99,
-  "ref": "tienda",
-  "descuento": 23,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    17.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.238809+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    13.9
-   ]
-  ],
-  "ahorro": 4.09,
-  "puntos": 37.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "62591",
   "titulo": "Banda Sonora CD Final Fantasy X (4)",
@@ -73790,56 +72433,6 @@
   "puntos": 35.9
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1531489",
-  "titulo": "PS5 Grand Theft Auto V",
-  "precio": 14.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1531489)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-grand-theft-auto-v-1531489.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_92783596/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "5026555431880",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5e195cbb",
-  "slug": "ps5-grand-theft-auto-v-5e195cbb",
-  "precio_ref": 18.99,
-  "ref": "historial",
-  "descuento": 22,
-  "otras": [
-   [
-    "Wakkap",
-    24.9
-   ],
-   [
-    "Xtralife",
-    24.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.199101+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ],
-   [
-    "2026-12-05",
-    18.99
-   ],
-   [
-    "2026-12-11",
-    14.9
-   ]
-  ],
-  "ahorro": 4.09,
-  "puntos": 35.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "67189",
   "titulo": "Mando Faceoff Deluxe Animal Crossing con Cable Licenciado",
@@ -75760,99 +74353,6 @@
   "puntos": 35.5
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_6a1ef03e58b7c37590876246_used",
-  "titulo": "Toaplan Arcade Garage Flying Fire Shark - PS4 - Standard - Used (segunda mano)",
-  "precio": 34.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488478&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/6a1eefd4dbedb23620cc1789/614aeqphc6l-4bfba46d-eff7-49e3-8a96-981187387923.webp",
-  "categoria": "game",
-  "plataforma": "PS4",
-  "ean": "7350002937310",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "95d89044",
-  "slug": "toaplan-arcade-garage-flying-fire-shark-ps4-standard-used-se-95d89044",
-  "precio_ref": 41.9,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    41.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.243886+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    34.9
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 35.4
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1618660",
-  "titulo": "Nintendo Switch 2 Starship Troopers: Ultimate Bug War (Game Key Card)",
-  "precio": 27.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1618660)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-starship-troopers-ultimate-bug-war-game-key-card-1618660.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_169189824/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "3700664533759",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fb26db29",
-  "slug": "nintendo-switch-2-starship-troopers-ultimate-bug-war-game-ke-fb26db29",
-  "precio_ref": 33.99,
-  "ref": "historial",
-  "descuento": 18,
-  "otras": [
-   [
-    "Xtralife",
-    36.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.188827+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-04",
-    33.99
-   ],
-   [
-    "2026-12-07",
-    39.99
-   ],
-   [
-    "2026-12-07",
-    27.9
-   ],
-   [
-    "2026-12-09",
-    33.99
-   ],
-   [
-    "2026-12-09",
-    27.9
-   ]
-  ],
-  "ahorro": 6.09,
-  "puntos": 35.3
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1671143",
   "titulo": "Nintendo Switch EA SPORTS FC™ 27",
@@ -76152,49 +74652,6 @@
   "puntos": 35.0
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1544690",
-  "titulo": "PS4 Clive N' Wrench (Edición Coleccionista)",
-  "precio": 26.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1544690)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_playstation-4-clive-n-wrench-edicion-coleccionista-1544690.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_106020291/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS4",
-  "ean": "5056280435525",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "24c1bef0",
-  "slug": "ps4-clive-n-wrench-edicion-coleccionista-24c1bef0",
-  "precio_ref": 32.95,
-  "ref": "tienda",
-  "descuento": 18,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    32.95
-   ],
-   [
-    "Wakkap",
-    49.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.205004+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    26.99
-   ]
-  ],
-  "ahorro": 5.96,
-  "puntos": 34.9
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "80964",
   "titulo": "MX vs ATV Legends Season One",
@@ -76431,60 +74888,6 @@
   ],
   "ahorro": 9.05,
   "puntos": 34.6
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1672500",
-  "titulo": "Nintendo Switch 2 Let's Sing 2027 + Micros Bundle (Game Key Card)",
-  "precio": 49.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1672500)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-lets-sing-2027-2-micros-bundle-game-key-card-1672500.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_182110846/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "9120131604623",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ea84532e",
-  "slug": "nintendo-switch-2-let-s-sing-2027-micros-bundle-game-key-car-ea84532e",
-  "precio_ref": 58.9,
-  "ref": "historial",
-  "descuento": 15,
-  "otras": [
-   [
-    "Xtralife",
-    59.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.202842+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-04",
-    58.9
-   ],
-   [
-    "2026-12-07",
-    59.99
-   ],
-   [
-    "2026-12-07",
-    49.9
-   ],
-   [
-    "2026-12-09",
-    59.99
-   ],
-   [
-    "2026-12-09",
-    49.9
-   ]
-  ],
-  "ahorro": 9.0,
-  "puntos": 34.5
  },
  {
   "tienda": "MediaMarkt",
@@ -78165,72 +76568,6 @@
   ],
   "ahorro": 3.91,
   "puntos": 33.4
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1666595",
-  "titulo": "PS5 Wanderstop",
-  "precio": 28.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1666595)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-wanderstop-1666595.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175964661/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "5056635617569",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "24521575",
-  "slug": "ps5-wanderstop-24521575",
-  "precio_ref": 34.99,
-  "ref": "historial",
-  "descuento": 17,
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ],
-   [
-    "Xtralife",
-    36.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.202165+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    34.99
-   ],
-   [
-    "2026-12-05",
-    33.99
-   ],
-   [
-    "2026-12-05",
-    38.99
-   ],
-   [
-    "2026-12-07",
-    36.9
-   ],
-   [
-    "2026-12-09",
-    36.99
-   ],
-   [
-    "2026-12-09",
-    28.99
-   ],
-   [
-    "2026-12-11",
-    28.9
-   ]
-  ],
-  "ahorro": 6.09,
-  "puntos": 33.3
  },
  {
   "tienda": "Xtralife",
@@ -80186,57 +78523,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1619468",
-  "titulo": "Figura Amiibo - Nintendo Super Mario Bros. Wonder: Captain Toad & Talking Flower",
-  "precio": 15.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1619468)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_figura-amiibo-nintendo-super-mario-bros-wonder-captain-toad-and-talking-flower-1619468.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_170238807/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0045496381363",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "747f4fb1",
-  "slug": "figura-amiibo-nintendo-super-mario-bros-wonder-captain-toad-747f4fb1",
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 20,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ],
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.188909+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-04",
-    17.99
-   ],
-   [
-    "2026-12-05",
-    16.99
-   ],
-   [
-    "2026-12-09",
-    15.99
-   ]
-  ],
-  "ahorro": 3.91,
-  "puntos": 31.8
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1443821",
   "titulo": "PS4 Nier: Automata Goty",
   "precio": 15.99,
@@ -82021,45 +80307,6 @@
   ],
   "ahorro": 5.05,
   "puntos": 30.6
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_5df0db051884bc001a453ced_used",
-  "titulo": "Minecraft (Incluye Pack de Inicio) - PS4 - Standard - Used (segunda mano)",
-  "precio": 24.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998478873&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/606139f4a19e37183dda4d64/81tvyh7icwl--ac-sl1500-.jpg",
-  "categoria": "game",
-  "plataforma": "PS4",
-  "ean": "0711719703792",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f769e037",
-  "slug": "minecraft-incluye-pack-de-inicio-ps4-standard-used-segunda-m-f769e037",
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.216607+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    24.9
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 30.5
  },
  {
   "tienda": "MediaMarkt",
@@ -85619,114 +83866,6 @@
   "puntos": 27.2
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1619561",
-  "titulo": "PS5 Cthulhu: The Cosmic Abyss",
-  "precio": 29.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1619561)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-cthulhu-the-cosmic-abyss-1619561.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_170014569/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3665962030945",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "98e70a58",
-  "slug": "ps5-cthulhu-the-cosmic-abyss-98e70a58",
-  "precio_ref": 34.99,
-  "ref": "historial",
-  "descuento": 15,
-  "otras": [
-   [
-    "Wakkap",
-    44.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.188947+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-04",
-    34.99
-   ],
-   [
-    "2026-12-07",
-    49.99
-   ],
-   [
-    "2026-12-07",
-    29.9
-   ],
-   [
-    "2026-12-09",
-    43.99
-   ],
-   [
-    "2026-12-09",
-    29.9
-   ]
-  ],
-  "ahorro": 5.09,
-  "puntos": 27.1
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1604408",
-  "titulo": "Nintendo Switch Dragon Ball: Sparking! Zero",
-  "precio": 29.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1604408)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-dragon-ball-sparking-zero-1604408.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_159412132/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "3391892037975",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b8ceeee7",
-  "slug": "nintendo-switch-dragon-ball-sparking-zero-b8ceeee7",
-  "precio_ref": 34.99,
-  "ref": "historial",
-  "descuento": 15,
-  "otras": [
-   [
-    "Xtralife",
-    46.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.200708+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-04",
-    34.99
-   ],
-   [
-    "2026-12-07",
-    42.99
-   ],
-   [
-    "2026-12-07",
-    29.9
-   ],
-   [
-    "2026-12-09",
-    42.99
-   ],
-   [
-    "2026-12-09",
-    29.9
-   ]
-  ],
-  "ahorro": 5.09,
-  "puntos": 27.1
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "100675",
   "titulo": "Killing Floor 3",
@@ -88989,6 +87128,45 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-13T01:32:52.718535+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    29.9
+   ]
+  ],
+  "ahorro": 5.05,
+  "puntos": 25.2
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_69de12a83088b75bb74a643d",
+  "titulo": "MARVEL MaXimum Collection - PS5 - Standard",
+  "precio": 29.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488231&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/69de1282313705bb4ecdf670/juego-marvel-maximum-collection-para-nintendo-switch-preventa.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "7350002937655",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4bf138eb",
+  "slug": "marvel-maximum-collection-ps5-standard-4bf138eb",
+  "precio_ref": 34.95,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-13T05:32:54.780864+00:00",
   "desde": "2026-12-09",
   "historial": [
    [
@@ -95225,53 +93403,6 @@
   "puntos": 20.9
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1606786",
-  "titulo": "Figura Amiibo - Sylux Metroid Prime™ 4: Beyond Series (Nintendo)",
-  "precio": 16.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1606786)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_figura-amiibo-sylux-metroid-primetm-4-beyond-series-1606786.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_163430905/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0045496381271",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "35cb666a",
-  "slug": "figura-amiibo-sylux-metroid-primetm-4-beyond-series-nintendo-35cb666a",
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 15,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ],
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.188318+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    16.99
-   ],
-   [
-    "2026-12-11",
-    16.9
-   ]
-  ],
-  "ahorro": 3.0,
-  "puntos": 20.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "64367",
   "titulo": "Asterix & Obelix XXL - Romastered",
@@ -95967,45 +94098,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1576778",
-  "titulo": "Llavero - Magicbox The Legend Of Zelda: Backpack Buddies, Licencia oficial Nintendo, Modelo aleatorio",
-  "precio": 7.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1576778)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_llavero-magicbox-the-legend-of-zelda-backpack-buddies-licencia-oficial-nintendo-modelo-aleatorio-1576778.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_142141737/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5056577721966",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "77cdf53e",
-  "slug": "llavero-magicbox-the-legend-of-zelda-backpack-buddies-licenc-77cdf53e",
-  "precio_ref": 9.9,
-  "ref": "tienda",
-  "descuento": 19,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    9.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.199633+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    7.99
-   ]
-  ],
-  "ahorro": 1.91,
-  "puntos": 20.3
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1671529",
   "titulo": "Nintendo Switch 2 Starsand Island Day One Edition",
   "precio": 39.9,
@@ -96451,100 +94543,6 @@
   "puntos": 19.8
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1675643",
-  "titulo": "Figura Amiibo - Nintendo Kirby Air Riders: & Dragoon",
-  "precio": 39.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1675643)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_figura-amiibo-nintendo-kirby-air-riders-kirby-and-dragoon-1675643.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_184729932/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0045496381431",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "70f56ec1",
-  "slug": "figura-amiibo-nintendo-kirby-air-riders-dragoon-70f56ec1",
-  "precio_ref": 44.9,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    44.9
-   ],
-   [
-    "Xtralife",
-    46.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.203399+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    39.99
-   ],
-   [
-    "2026-12-11",
-    39.9
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 19.7
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1675642",
-  "titulo": "Figura Amiibo - Nintendo Kirby Air Riders: Noir Dedede & Hydra",
-  "precio": 39.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1675642)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_figura-amiibo-nintendo-kirby-air-riders-noir-dedede-and-hydra-1675642.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_184729930/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0045496381448",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8156cbd7",
-  "slug": "figura-amiibo-nintendo-kirby-air-riders-noir-dedede-hydra-8156cbd7",
-  "precio_ref": 44.9,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    44.9
-   ],
-   [
-    "Xtralife",
-    46.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.203519+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    39.99
-   ],
-   [
-    "2026-12-11",
-    39.9
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 19.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "78557",
   "titulo": "Consola Micro Player Pro Mega Man My Arcade",
@@ -96965,49 +94963,6 @@
   ],
   "ahorro": 4.05,
   "puntos": 19.4
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_69de12a83088b75bb74a643d",
-  "titulo": "MARVEL MaXimum Collection - PS5 - Standard",
-  "precio": 29.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488231&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/69de1282313705bb4ecdf670/juego-marvel-maximum-collection-para-nintendo-switch-preventa.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "7350002937655",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4bf138eb",
-  "slug": "marvel-maximum-collection-ps5-standard-4bf138eb",
-  "precio_ref": 33.9,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    33.9
-   ],
-   [
-    "Xtralife",
-    34.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.242934+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    29.9
-   ]
-  ],
-  "ahorro": 4.0,
-  "puntos": 19.3
  },
  {
   "tienda": "Xtralife",
@@ -99002,135 +96957,6 @@
   ],
   "ahorro": 5.05,
   "puntos": 18.0
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1577829",
-  "titulo": "Nintendo Switch The Legend of Zelda: Echoes Wisdom",
-  "precio": 44.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1577829)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-the-legend-of-zelda-echoes-of-wisdom-1577829.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_142158461/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "0045496512453",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "35a62036",
-  "slug": "nintendo-switch-the-legend-of-zelda-echoes-wisdom-35a62036",
-  "precio_ref": 49.9,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    49.9
-   ],
-   [
-    "Xtralife",
-    54.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.192276+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-07",
-    49.9
-   ],
-   [
-    "2026-12-09",
-    54.99
-   ],
-   [
-    "2026-12-12",
-    44.9
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 17.9
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_69a7fbe000bd770012f8bdcd",
-  "titulo": "Gear Club Unlimited 3 - PS5 - Standard",
-  "precio": 44.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998487969&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/69a7fbaf00bd770010f8bd43/sw2sgc3-1.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "3665962034158",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4ad945a2",
-  "slug": "gear-club-unlimited-3-ps5-standard-4ad945a2",
-  "precio_ref": 49.9,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    49.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.242391+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    44.9
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 17.9
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_6a18544ddbedb2c76dcc1888",
-  "titulo": "Tour de France 2026 - PS5 - Standard",
-  "precio": 44.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488456&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/6a18544ddbedb2c76dcc1887/ps5st26.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "3665962035469",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "50b839ce",
-  "slug": "tour-de-france-2026-ps5-standard-50b839ce",
-  "precio_ref": 49.9,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    49.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.243783+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    44.9
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 17.9
  },
  {
   "tienda": "Xtralife",
@@ -102493,65 +100319,6 @@
   "puntos": 14.0
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1646926",
-  "titulo": "PS5 Truxton Extreme",
-  "precio": 26.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1646926)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-truxton-extreme-1646926.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175542885/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "7350002937792",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9e730cc8",
-  "slug": "ps5-truxton-extreme-9e730cc8",
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ],
-   [
-    "Xtralife",
-    34.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.196001+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-04",
-    26.99
-   ],
-   [
-    "2026-12-07",
-    35.99
-   ],
-   [
-    "2026-12-07",
-    26.9
-   ],
-   [
-    "2026-12-09",
-    32.99
-   ],
-   [
-    "2026-12-09",
-    26.9
-   ]
-  ],
-  "ahorro": 3.0,
-  "puntos": 13.9
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "107306",
   "titulo": "Demon Slayer Custom Kit Tanjiro",
@@ -105811,45 +103578,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1442899",
-  "titulo": "PS4 La Lego Pelicula 2: El Videojuego",
-  "precio": 14.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1442899)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-la-lego-pelicula-2-el-videojuego-1442899.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_99751563/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS4",
-  "ean": "5051893238518",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d9b189ef",
-  "slug": "ps4-la-lego-pelicula-2-el-videojuego-d9b189ef",
-  "precio_ref": 16.9,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    16.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.198819+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.9
-   ]
-  ],
-  "ahorro": 2.0,
-  "puntos": 13.2
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1220586",
   "titulo": "PS4 The LEGO: Movie Videogame",
   "precio": 14.9,
@@ -107115,151 +104843,6 @@
   ],
   "ahorro": 2.09,
   "puntos": 11.3
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1459048",
-  "titulo": "PS4 Dragon Ball Z: Kakarot",
-  "precio": 17.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1459048)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-dragon-ball-z-kakarot-1459048.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_106989768/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS4",
-  "ean": "3391892005752",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c27a4646",
-  "slug": "ps4-dragon-ball-z-kakarot-c27a4646",
-  "precio_ref": 19.95,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    19.95
-   ],
-   [
-    "Wakkap",
-    22.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.209887+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    20.99
-   ],
-   [
-    "2026-12-05",
-    18.99
-   ],
-   [
-    "2026-12-11",
-    17.9
-   ]
-  ],
-  "ahorro": 2.05,
-  "puntos": 11.2
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1619469",
-  "titulo": "Figura Amiibo - Nintendo Super Mario Bros. Wonder: Elephant",
-  "precio": 17.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1619469)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_figura-amiibo-nintendo-super-mario-bros-wonder-elephant-mario-1619469.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_170238855/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0045496381356",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c6bec31b",
-  "slug": "figura-amiibo-nintendo-super-mario-bros-wonder-elephant-c6bec31b",
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ],
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.188929+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    17.99
-   ],
-   [
-    "2026-12-11",
-    17.9
-   ]
-  ],
-  "ahorro": 2.0,
-  "puntos": 11.0
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1619470",
-  "titulo": "Figura Amiibo - Nintendo Super Mario Bros. Wonder: Poplin & Prince Florian",
-  "precio": 17.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1619470)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_figura-amiibo-nintendo-super-mario-bros-wonder-poplin-and-prince-florian-1619470.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_170238899/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0045496381370",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f0574567",
-  "slug": "figura-amiibo-nintendo-super-mario-bros-wonder-poplin-prince-f0574567",
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ],
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:18:10.195256+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-04",
-    17.99
-   ],
-   [
-    "2026-12-07",
-    17.9
-   ]
-  ],
-  "ahorro": 2.0,
-  "puntos": 11.0
  },
  {
   "tienda": "MediaMarkt",
