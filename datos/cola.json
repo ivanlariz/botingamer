@@ -1,44 +1,6 @@
 [
  {
   "tienda": "Xtralife",
-  "id_tienda": "67799",
-  "titulo": "Disciples: Liberation",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-67799)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdisciples-liberation%2F67799)",
-  "precio_antes": 54.95,
-  "imagen": "https://static.xtralife.com/conversions/98CX-44D2345903-fullhd_w1920_h1080_q75-ps5disciples-1630665289.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "4020628678791",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fbb0b19a",
-  "slug": "disciples-liberation-fbb0b19a",
-  "precio_ref": 54.95,
-  "ref": "pvp",
-  "descuento": 64,
-  "otras": [
-   [
-    "Wakkap",
-    53.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-13T01:32:52.302045+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ]
-  ],
-  "ahorro": 34.96,
-  "puntos": 229.3
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "71644",
   "titulo": "Relayer",
   "precio": 19.99,
@@ -2301,6 +2263,38 @@
   "puntos": 154.5
  },
  {
+  "tienda": "Instant Gaming",
+  "id_tienda": "11341",
+  "titulo": "Dolmen - XBOX One & XBOX Series X|S",
+  "precio": 7.99,
+  "url_afiliado": "https://www.instant-gaming.com/es/11341-comprar-dolmen-xbox-one-xbox-series-x-s-juego-microsoft-store/?igr=gamer-88710b",
+  "precio_antes": 19.97,
+  "imagen": "https://gaming-cdn.com/images/products/11341/616x353/dolmen-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1740580546",
+  "categoria": "Juegos digitales",
+  "plataforma": "Xbox Series",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "15c89d4e",
+  "slug": "dolmen-xbox-one-xbox-series-x-s-15c89d4e",
+  "precio_ref": 19.97,
+  "ref": "pvp",
+  "descuento": 60,
+  "minimo_historico": false,
+  "visto": "2026-12-13T11:03:03.679449+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    7.99
+   ]
+  ],
+  "ahorro": 11.98,
+  "puntos": 153.8
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1581106",
   "titulo": "PS5 Until Dawn",
@@ -3745,6 +3739,38 @@
   ],
   "ahorro": 20.0,
   "puntos": 121.8
+ },
+ {
+  "tienda": "Instant Gaming",
+  "id_tienda": "23128",
+  "titulo": "Gaucho and the Grassland - PC (Steam)",
+  "precio": 9.49,
+  "url_afiliado": "https://www.instant-gaming.com/es/23128-comprar-gaucho-and-the-grassland-pc-steam/?igr=gamer-88710b",
+  "precio_antes": 19.37,
+  "imagen": "https://gaming-cdn.com/images/products/23128/616x353/gaucho-and-the-grassland-pc-steam-cover.jpg?v=1783075161",
+  "categoria": "Juegos digitales",
+  "plataforma": "PC",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1c2b9442",
+  "slug": "gaucho-and-the-grassland-pc-steam-1c2b9442",
+  "precio_ref": 19.37,
+  "ref": "pvp",
+  "descuento": 51,
+  "minimo_historico": false,
+  "visto": "2026-12-13T11:03:03.679558+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    9.49
+   ]
+  ],
+  "ahorro": 9.88,
+  "puntos": 121.7
  },
  {
   "tienda": "Beep",
