@@ -640,7 +640,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-13T05:32:54.463964+00:00",
+  "visto": "2026-12-13T17:33:01.948804+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -672,7 +672,7 @@
   "ref": "pvp",
   "descuento": 62,
   "minimo_historico": false,
-  "visto": "2026-12-13T05:32:54.397659+00:00",
+  "visto": "2026-12-13T17:33:01.914125+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -871,7 +871,7 @@
   "ref": "pvp",
   "descuento": 60,
   "minimo_historico": false,
-  "visto": "2026-12-13T05:32:54.520920+00:00",
+  "visto": "2026-12-13T17:33:01.978445+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -909,7 +909,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-13T05:32:54.579562+00:00",
+  "visto": "2026-12-13T17:33:02.010568+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -941,7 +941,7 @@
   "ref": "pvp",
   "descuento": 60,
   "minimo_historico": false,
-  "visto": "2026-12-13T05:32:54.579776+00:00",
+  "visto": "2026-12-13T17:33:02.010677+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1000,6 +1000,45 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "64185",
+  "titulo": "Warborn",
+  "precio": 12.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64185)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fwarborn%2F64185)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/ZJC2-QJQ7265778-fullhd_w1920_h1080_q75-ps4warborn-1594289732.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5060690791249",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3a65d72f",
+  "slug": "warborn-3a65d72f",
+  "precio_ref": 34.9,
+  "ref": "tienda",
+  "descuento": 63,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-13T11:18:01.208916+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    12.95
+   ]
+  ],
+  "ahorro": 21.95,
+  "puntos": 197.4
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "61740",
   "titulo": "Heroland Edición Knowble",
   "precio": 12.99,
@@ -1019,7 +1058,7 @@
   "ref": "pvp",
   "descuento": 63,
   "minimo_historico": false,
-  "visto": "2026-12-13T05:32:54.386910+00:00",
+  "visto": "2026-12-13T17:33:01.908610+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1051,7 +1090,7 @@
   "ref": "pvp",
   "descuento": 63,
   "minimo_historico": false,
-  "visto": "2026-12-13T05:32:54.441487+00:00",
+  "visto": "2026-12-13T17:33:01.937141+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1089,7 +1128,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-13T05:32:54.510350+00:00",
+  "visto": "2026-12-13T17:33:01.972802+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1127,7 +1166,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-13T05:32:54.613955+00:00",
+  "visto": "2026-12-13T17:33:02.029503+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1136,45 +1175,6 @@
    ]
   ],
   "ahorro": 21.96,
-  "puntos": 197.4
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "64185",
-  "titulo": "Warborn",
-  "precio": 12.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64185)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fwarborn%2F64185)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/ZJC2-QJQ7265778-fullhd_w1920_h1080_q75-ps4warborn-1594289732.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5060690791249",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3a65d72f",
-  "slug": "warborn-3a65d72f",
-  "precio_ref": 34.9,
-  "ref": "tienda",
-  "descuento": 63,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-13T11:18:01.208916+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    12.95
-   ]
-  ],
-  "ahorro": 21.95,
   "puntos": 197.4
  },
  {
@@ -1295,7 +1295,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-13T05:32:54.461781+00:00",
+  "visto": "2026-12-13T17:33:01.947627+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1327,7 +1327,7 @@
   "ref": "pvp",
   "descuento": 55,
   "minimo_historico": false,
-  "visto": "2026-12-13T05:32:54.626894+00:00",
+  "visto": "2026-12-13T17:33:02.036647+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -2265,38 +2265,6 @@
   ],
   "ahorro": 25.05,
   "puntos": 182.6
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "65573",
-  "titulo": "Auriculares Gaming ES PRO + Negros",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-65573)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-gaming-es-pro-negros%2F65573)",
-  "precio_antes": 44.99,
-  "imagen": "https://static.xtralife.com/conversions/89CX-1235309017-fullhd_w1920_h1080_q75-auricularesespron01-1612874139.png",
-  "categoria": "Accesorios",
-  "plataforma": "PC",
-  "ean": "4897093960160",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d3fb0ac2",
-  "slug": "auriculares-gaming-es-pro-negros-d3fb0ac2",
-  "precio_ref": 44.99,
-  "ref": "pvp",
-  "descuento": 56,
-  "minimo_historico": false,
-  "visto": "2026-12-13T17:18:05.780985+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ]
-  ],
-  "ahorro": 25.0,
-  "puntos": 182.5
  },
  {
   "tienda": "Xtralife",
@@ -3406,6 +3374,44 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-13T17:18:05.817754+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 19.96,
+  "puntos": 173.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "80777",
+  "titulo": "Super Crazy Rhythm Castle",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-80777)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsuper-crazy-rhythm-castle%2F80777)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/1MCQ-M9RY457784-fullhd_w1920_h1080_q75-supercrazyrhythmcastles5-1689145856.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "4012927150436",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d8ff4293",
+  "slug": "super-crazy-rhythm-castle-d8ff4293",
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 57,
+  "otras": [
+   [
+    "Wakkap",
+    24.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-13T17:33:01.961731+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -16839,46 +16845,6 @@
   ],
   "ahorro": 14.05,
   "puntos": 103.0
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "69219",
-  "titulo": "The Witcher 3: Wild Hunt",
-  "precio": 22.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-69219)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthe-witcher-3-wild-hunt%2F69219)",
-  "precio_antes": 36.95,
-  "imagen": "https://static.xtralife.com/conversions/D9CQ-PZY0701927-fullhd_w1920_h1080_q75-the-witcher-3-nsw-portada-1778513836.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5902367641856",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "096af873",
-  "slug": "the-witcher-3-wild-hunt-096af873",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 38,
-  "minimo_historico": true,
-  "visto": "2026-12-13T05:32:54.407630+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-04",
-    34.95
-   ],
-   [
-    "2026-12-07",
-    36.95
-   ],
-   [
-    "2026-12-12",
-    22.95
-   ]
-  ],
-  "ahorro": 14.0,
-  "puntos": 102.9
  },
  {
   "tienda": "Xtralife",
@@ -82761,45 +82727,6 @@
  },
  {
   "tienda": "Wakkap",
-  "id_tienda": "pv_69de12a83088b75bb74a643d",
-  "titulo": "MARVEL MaXimum Collection - PS5 - Standard",
-  "precio": 29.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488231&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/69de1282313705bb4ecdf670/juego-marvel-maximum-collection-para-nintendo-switch-preventa.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "7350002937655",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4bf138eb",
-  "slug": "marvel-maximum-collection-ps5-standard-4bf138eb",
-  "precio_ref": 34.95,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    34.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-13T05:32:54.780864+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    29.9
-   ]
-  ],
-  "ahorro": 5.05,
-  "puntos": 25.2
- },
- {
-  "tienda": "Wakkap",
   "id_tienda": "pv_6077241e360013000f271770",
   "titulo": "Cris Tales - PS5 - Standard",
   "precio": 29.9,
@@ -90861,6 +90788,49 @@
   ],
   "ahorro": 4.05,
   "puntos": 19.4
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_69de12a83088b75bb74a643d",
+  "titulo": "MARVEL MaXimum Collection - PS5 - Standard",
+  "precio": 29.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488231&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/69de1282313705bb4ecdf670/juego-marvel-maximum-collection-para-nintendo-switch-preventa.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "7350002937655",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4bf138eb",
+  "slug": "marvel-maximum-collection-ps5-standard-4bf138eb",
+  "precio_ref": 33.9,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    33.9
+   ],
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-13T17:33:02.156218+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    29.9
+   ]
+  ],
+  "ahorro": 4.0,
+  "puntos": 19.3
  },
  {
   "tienda": "Xtralife",
