@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-13T15:32:31.667119+00:00",
+ "cuando": "2026-12-13T18:47:22.365916+00:00",
  "ofertas": [
   {
    "id": "12335",
@@ -42,14 +42,6 @@
    "imagen": "https://gaming-cdn.com/images/products/18024/616x353/avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1783932162"
   },
   {
-   "id": "12962",
-   "url": "https://www.instant-gaming.com/es/12962-comprar-gotham-knights-xbox-series-x-s-juego-microsoft-store/",
-   "titulo": "Gotham Knights - XBOX Series X|S",
-   "precio": 9.99,
-   "descuento": 87,
-   "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180"
-  },
-  {
    "id": "14383",
    "url": "https://www.instant-gaming.com/es/14383-comprar-lego-2k-drive-awesome-edition-awesome-edition-xbox-series-x-s-xbox-one-juego-microsoft-store-estados-unidos/",
    "titulo": "LEGO 2K Drive Awesome Edition - XBOX One & XBOX Series X|S",
@@ -72,6 +64,22 @@
    "precio": 14.99,
    "descuento": 63,
    "imagen": "https://gaming-cdn.com/images/products/14238/616x353/hot-wheels-unleashed-2-turbocharged-pc-juego-steam-cover.jpg?v=1697807166"
+  },
+  {
+   "id": "12962",
+   "url": "https://www.instant-gaming.com/es/12962-comprar-gotham-knights-xbox-series-x-s-juego-microsoft-store/",
+   "titulo": "Gotham Knights - XBOX Series X|S",
+   "precio": 9.99,
+   "descuento": 87,
+   "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180"
+  },
+  {
+   "id": "14275",
+   "url": "https://www.instant-gaming.com/es/14275-comprar-arkanoid-eternal-battle-xbox-series-x-s-xbox-one-juego-microsoft-store/",
+   "titulo": "Arkanoid Eternal Battle - XBOX One & XBOX Series X|S",
+   "precio": 9.99,
+   "descuento": 50,
+   "imagen": "https://gaming-cdn.com/images/products/14275/616x353/arkanoid-eternal-battle-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1738596133"
   },
   {
    "id": "20130",
@@ -216,14 +224,6 @@
    "precio": 0.99,
    "descuento": 50,
    "imagen": "https://gaming-cdn.com/images/products/20799/616x353/alien-spidy-easy-breezy-pc-mac-steam-cover.jpg?v=1761041641"
-  },
-  {
-   "id": "14275",
-   "url": "https://www.instant-gaming.com/es/14275-comprar-arkanoid-eternal-battle-xbox-series-x-s-xbox-one-juego-microsoft-store/",
-   "titulo": "Arkanoid Eternal Battle - XBOX One & XBOX Series X|S",
-   "precio": 9.99,
-   "descuento": 50,
-   "imagen": "https://gaming-cdn.com/images/products/14275/616x353/arkanoid-eternal-battle-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1738596133"
   },
   {
    "id": "14381",
