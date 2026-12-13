@@ -556,38 +556,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "97360",
-  "titulo": "Pack Tekken 8 + Auriculares Gaming Victrix Gambit Wireless",
-  "precio": 99.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-97360)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fpack-tekken-8-auriculares-gaming-victrix-gambit-wireless%2F97360)",
-  "precio_antes": 189.99,
-  "imagen": "https://static.xtralife.com/conversions/89CR-K038594096-fullhd_w1920_h1080_q75-tekken6gambit-1730994334.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b698f55d",
-  "slug": "pack-tekken-8-auriculares-gaming-victrix-gambit-wireless-b698f55d",
-  "precio_ref": 189.99,
-  "ref": "pvp",
-  "descuento": 47,
-  "minimo_historico": false,
-  "visto": "2026-12-13T17:18:05.884057+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    99.99
-   ]
-  ],
-  "ahorro": 90.0,
-  "puntos": 212.0
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "81444",
   "titulo": "Naruto X Boruto Ultimate Ninja Storm Connections Edición Coleccionista",
   "precio": 64.95,
@@ -35836,70 +35804,6 @@
   "puntos": 69.5
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5051893244946",
-  "titulo": "Lego Harry Potter Collection KC Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/210853-lego_harry_potter_collection_kc_switch_2_sp_277259-5051893244946.html",
-  "precio_antes": 43.95,
-  "imagen": "https://www.todoconsolas.com/435899-large_default/lego_harry_potter_collection_kc_switch_2_sp_277259.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5051893244946",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0ce21f16",
-  "slug": "lego-harry-potter-collection-kc-switch-2-sp-0ce21f16",
-  "precio_ref": 43.95,
-  "ref": "pvp",
-  "descuento": 32,
-  "minimo_historico": false,
-  "visto": "2026-12-13T10:48:23.113600+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    29.95
-   ]
-  ],
-  "ahorro": 14.0,
-  "puntos": 69.4
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "4020628540234",
-  "titulo": "MotoGP 26 PS5 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/196390-motogp_26_ps5_sp_261444-4020628540234.html",
-  "precio_antes": 43.95,
-  "imagen": "https://www.todoconsolas.com/392699-large_default/motogp_26_ps5_sp_261444.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "4020628540234",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "92c87ab4",
-  "slug": "motogp-26-ps5-sp-92c87ab4",
-  "precio_ref": 43.95,
-  "ref": "pvp",
-  "descuento": 32,
-  "minimo_historico": false,
-  "visto": "2026-12-13T10:48:23.113733+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    29.95
-   ]
-  ],
-  "ahorro": 14.0,
-  "puntos": 69.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "69028",
   "titulo": "Gear.Club 2 Unlimited Edición Ultimate",
@@ -36128,6 +36032,70 @@
    ]
   ],
   "ahorro": 6.69,
+  "puntos": 69.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893244946",
+  "titulo": "Lego Harry Potter Collection KC Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/210853-lego_harry_potter_collection_kc_switch_2_sp_277259-5051893244946.html",
+  "precio_antes": 43.95,
+  "imagen": "https://www.todoconsolas.com/435899-large_default/lego_harry_potter_collection_kc_switch_2_sp_277259.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5051893244946",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0ce21f16",
+  "slug": "lego-harry-potter-collection-kc-switch-2-sp-0ce21f16",
+  "precio_ref": 43.95,
+  "ref": "pvp",
+  "descuento": 32,
+  "minimo_historico": false,
+  "visto": "2026-12-13T22:48:26.584070+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    29.95
+   ]
+  ],
+  "ahorro": 14.0,
+  "puntos": 69.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4020628540234",
+  "titulo": "MotoGP 26 PS5 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/196390-motogp_26_ps5_sp_261444-4020628540234.html",
+  "precio_antes": 43.95,
+  "imagen": "https://www.todoconsolas.com/392699-large_default/motogp_26_ps5_sp_261444.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "4020628540234",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "92c87ab4",
+  "slug": "motogp-26-ps5-sp-92c87ab4",
+  "precio_ref": 43.95,
+  "ref": "pvp",
+  "descuento": 32,
+  "minimo_historico": false,
+  "visto": "2026-12-13T22:48:26.585926+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    29.95
+   ]
+  ],
+  "ahorro": 14.0,
   "puntos": 69.4
  },
  {
@@ -40727,44 +40695,6 @@
   "puntos": 63.4
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5051893243628",
-  "titulo": "Lego Harry Potter Collection PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/150306-lego_harry_potter_collection_ps5_sp_214077-5051893243628.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/279607-large_default/lego_harry_potter_collection_ps5_sp_214077.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5051893243628",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "171f4b2c",
-  "slug": "lego-harry-potter-collection-ps5-sp-171f4b2c",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-13T10:48:23.114158+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    19.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 63.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "61829",
   "titulo": "Spacebase Startopia",
@@ -40889,6 +40819,44 @@
    ]
   ],
   "ahorro": 40.44,
+  "puntos": 63.3
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893243628",
+  "titulo": "Lego Harry Potter Collection PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/150306-lego_harry_potter_collection_ps5_sp_214077-5051893243628.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/279607-large_default/lego_harry_potter_collection_ps5_sp_214077.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5051893243628",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "171f4b2c",
+  "slug": "lego-harry-potter-collection-ps5-sp-171f4b2c",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-13T22:48:26.584538+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    19.95
+   ]
+  ],
+  "ahorro": 10.0,
   "puntos": 63.3
  },
  {
@@ -67651,45 +67619,6 @@
   "puntos": 44.4
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "889842896480",
-  "titulo": "Mando Microsoft Wireless Velocity Green Xbox Series",
-  "precio": 59.95,
-  "url_afiliado": "https://www.todoconsolas.com/accesorios-xbox-one/126210-mando_microsoft_wireless_velocity_green_xbox_series_190635-889842896480.html",
-  "precio_antes": 66.95,
-  "imagen": "https://www.todoconsolas.com/226760-large_default/mando_microsoft_wireless_velocity_green_xbox_series_190635.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0889842896480",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "95bb5f25",
-  "slug": "mando-microsoft-wireless-velocity-green-xbox-series-95bb5f25",
-  "precio_ref": 74.9,
-  "ref": "tienda",
-  "descuento": 20,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    74.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-13T10:48:23.114305+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    59.95
-   ]
-  ],
-  "ahorro": 14.95,
-  "puntos": 44.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "24933",
   "titulo": "SNES Consola SupaRetroN HD Gaming - Grey",
@@ -67773,6 +67702,45 @@
    ]
   ],
   "ahorro": 7.25,
+  "puntos": 44.3
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "889842896480",
+  "titulo": "Mando Microsoft Wireless Velocity Green Xbox Series",
+  "precio": 59.95,
+  "url_afiliado": "https://www.todoconsolas.com/accesorios-xbox-one/126210-mando_microsoft_wireless_velocity_green_xbox_series_190635-889842896480.html",
+  "precio_antes": 66.95,
+  "imagen": "https://www.todoconsolas.com/226760-large_default/mando_microsoft_wireless_velocity_green_xbox_series_190635.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0889842896480",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "95bb5f25",
+  "slug": "mando-microsoft-wireless-velocity-green-xbox-series-95bb5f25",
+  "precio_ref": 74.9,
+  "ref": "tienda",
+  "descuento": 20,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    74.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-13T22:48:26.584642+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    59.95
+   ]
+  ],
+  "ahorro": 14.95,
   "puntos": 44.3
  },
  {
@@ -83217,44 +83185,6 @@
   "puntos": 35.9
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5051893243215",
-  "titulo": "Mortal Kombat 1 PS5 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/119418-mortal_kombat_1_ps5_sp_183657-5051893243215.html",
-  "precio_antes": 19.95,
-  "imagen": "https://www.todoconsolas.com/371566-large_default/mortal_kombat_1_ps5_sp_183657.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5051893243215",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d0c57747",
-  "slug": "mortal-kombat-1-ps5-sp-d0c57747",
-  "precio_ref": 19.95,
-  "ref": "pvp",
-  "descuento": 25,
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-13T10:48:23.113644+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    14.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 35.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "67189",
   "titulo": "Mando Faceoff Deluxe Animal Crossing con Cable Licenciado",
@@ -83866,6 +83796,44 @@
    ]
   ],
   "ahorro": 6.32,
+  "puntos": 35.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893243215",
+  "titulo": "Mortal Kombat 1 PS5 (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/119418-mortal_kombat_1_ps5_sp_183657-5051893243215.html",
+  "precio_antes": 19.95,
+  "imagen": "https://www.todoconsolas.com/371566-large_default/mortal_kombat_1_ps5_sp_183657.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5051893243215",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d0c57747",
+  "slug": "mortal-kombat-1-ps5-sp-d0c57747",
+  "precio_ref": 19.95,
+  "ref": "pvp",
+  "descuento": 25,
+  "otras": [
+   [
+    "Wakkap",
+    19.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-13T22:48:26.583814+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    14.95
+   ]
+  ],
+  "ahorro": 5.0,
   "puntos": 35.8
  },
  {
@@ -90297,44 +90265,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "196388515080",
-  "titulo": "Mando Inalambrico Heart Breaker Especial Xbox Series/One/PC",
-  "precio": 64.95,
-  "url_afiliado": "https://www.todoconsolas.com/accesorios-xbox-one/212477-mando_inalambrico_heart_breaker_especial_xbox_series_one_pc_256192-196388515080.html",
-  "precio_antes": 76.95,
-  "imagen": "https://www.todoconsolas.com/442898-large_default/mando_inalambrico_heart_breaker_especial_xbox_series_one_pc_256192.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0196388515080",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "29098792",
-  "slug": "mando-inalambrico-heart-breaker-especial-xbox-series-one-pc-29098792",
-  "precio_ref": 76.95,
-  "ref": "pvp",
-  "descuento": 16,
-  "otras": [
-   [
-    "Wakkap",
-    79.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-13T10:48:23.114455+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    64.95
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 32.8
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "196388515110",
   "titulo": "Mando Inalambrico Ice Breaker Special Edition Xbox Series/One/PC",
   "precio": 64.95,
@@ -90651,6 +90581,44 @@
    ]
   ],
   "ahorro": 5.88,
+  "puntos": 32.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "196388515080",
+  "titulo": "Mando Inalambrico Heart Breaker Especial Xbox Series/One/PC",
+  "precio": 64.95,
+  "url_afiliado": "https://www.todoconsolas.com/accesorios-xbox-one/212477-mando_inalambrico_heart_breaker_especial_xbox_series_one_pc_256192-196388515080.html",
+  "precio_antes": 76.95,
+  "imagen": "https://www.todoconsolas.com/442898-large_default/mando_inalambrico_heart_breaker_especial_xbox_series_one_pc_256192.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0196388515080",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "29098792",
+  "slug": "mando-inalambrico-heart-breaker-especial-xbox-series-one-pc-29098792",
+  "precio_ref": 76.95,
+  "ref": "pvp",
+  "descuento": 16,
+  "otras": [
+   [
+    "Wakkap",
+    79.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-13T22:48:26.584798+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    64.95
+   ]
+  ],
+  "ahorro": 12.0,
   "puntos": 32.8
  },
  {
@@ -100804,38 +100772,6 @@
   "puntos": 26.7
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "4020628540203",
-  "titulo": "MotoGP 26 CODE Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/196393-motogp_26_code_switch_2_sp_261447-4020628540203.html",
-  "precio_antes": 35.95,
-  "imagen": "https://www.todoconsolas.com/392708-large_default/motogp_26_code_switch_2_sp_261447.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "4020628540203",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "544aab84",
-  "slug": "motogp-26-code-switch-2-sp-544aab84",
-  "precio_ref": 35.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "minimo_historico": false,
-  "visto": "2026-12-13T10:48:23.113773+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    29.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 26.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "65038",
   "titulo": "Figura POP! Takemura Cyberpunk 2077",
@@ -100954,6 +100890,38 @@
    ]
   ],
   "ahorro": 3.37,
+  "puntos": 26.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4020628540203",
+  "titulo": "MotoGP 26 CODE Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/196393-motogp_26_code_switch_2_sp_261447-4020628540203.html",
+  "precio_antes": 35.95,
+  "imagen": "https://www.todoconsolas.com/392708-large_default/motogp_26_code_switch_2_sp_261447.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "4020628540203",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "544aab84",
+  "slug": "motogp-26-code-switch-2-sp-544aab84",
+  "precio_ref": 35.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": false,
+  "visto": "2026-12-13T22:48:26.583943+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    29.95
+   ]
+  ],
+  "ahorro": 6.0,
   "puntos": 26.5
  },
  {
@@ -101588,38 +101556,6 @@
   "puntos": 26.1
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5051893242614",
-  "titulo": "Hogwarts Legacy KD PS5 (SP)",
-  "precio": 22.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/87889-hogwarts_legacy_kd_ps5_sp_154396-5051893242614.html",
-  "precio_antes": 27.95,
-  "imagen": "https://www.todoconsolas.com/423813-large_default/hogwarts_legacy_kd_ps5_sp_154396.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5051893242614",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a6fec777",
-  "slug": "hogwarts-legacy-kd-ps5-sp-a6fec777",
-  "precio_ref": 27.95,
-  "ref": "pvp",
-  "descuento": 18,
-  "minimo_historico": false,
-  "visto": "2026-12-13T10:48:23.114117+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    22.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 25.8
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1611842",
   "titulo": "Nintendo Switch Resident Evil 5 (Código en la caja)",
@@ -101677,6 +101613,38 @@
    ]
   ],
   "ahorro": 3.2,
+  "puntos": 25.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893242614",
+  "titulo": "Hogwarts Legacy KD PS5 (SP)",
+  "precio": 22.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/87889-hogwarts_legacy_kd_ps5_sp_154396-5051893242614.html",
+  "precio_antes": 27.95,
+  "imagen": "https://www.todoconsolas.com/423813-large_default/hogwarts_legacy_kd_ps5_sp_154396.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5051893242614",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a6fec777",
+  "slug": "hogwarts-legacy-kd-ps5-sp-a6fec777",
+  "precio_ref": 27.95,
+  "ref": "pvp",
+  "descuento": 18,
+  "minimo_historico": false,
+  "visto": "2026-12-13T22:48:26.584496+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    22.95
+   ]
+  ],
+  "ahorro": 5.0,
   "puntos": 25.8
  },
  {
@@ -110508,45 +110476,6 @@
   "puntos": 21.1
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "196388601080",
-  "titulo": "Mando Inalambrico Forza Horizon 6 Limited Edition Xbox One/Xbox Series/PC",
-  "precio": 79.95,
-  "url_afiliado": "https://www.todoconsolas.com/accesorios-xbox-one/201041-mando_inalambrico_forza_horizon_6_limited_edition_xbox_one_xbox_series_pc_266085-196388601080.html",
-  "precio_antes": 89.95,
-  "imagen": "https://www.todoconsolas.com/406063-large_default/mando_inalambrico_forza_horizon_6_limited_edition_xbox_one_xbox_series_pc_266085.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0196388601080",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f8b6ad82",
-  "slug": "mando-inalambrico-forza-horizon-6-limited-edition-xbox-one-x-f8b6ad82",
-  "precio_ref": 89.9,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    89.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-13T10:48:23.114366+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    79.95
-   ]
-  ],
-  "ahorro": 9.95,
-  "puntos": 21.0
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1600893",
   "titulo": "Ratón gaming - Trust GXT 928, Inalámbrica, 6400 dpi, Ultraligero, Iluminación RGB, Negro",
@@ -110624,6 +110553,45 @@
    ]
   ],
   "ahorro": 2.43,
+  "puntos": 21.0
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "196388601080",
+  "titulo": "Mando Inalambrico Forza Horizon 6 Limited Edition Xbox One/Xbox Series/PC",
+  "precio": 79.95,
+  "url_afiliado": "https://www.todoconsolas.com/accesorios-xbox-one/201041-mando_inalambrico_forza_horizon_6_limited_edition_xbox_one_xbox_series_pc_266085-196388601080.html",
+  "precio_antes": 89.95,
+  "imagen": "https://www.todoconsolas.com/406063-large_default/mando_inalambrico_forza_horizon_6_limited_edition_xbox_one_xbox_series_pc_266085.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0196388601080",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f8b6ad82",
+  "slug": "mando-inalambrico-forza-horizon-6-limited-edition-xbox-one-x-f8b6ad82",
+  "precio_ref": 89.9,
+  "ref": "tienda",
+  "descuento": 11,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    89.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-13T22:48:26.584702+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    79.95
+   ]
+  ],
+  "ahorro": 9.95,
   "puntos": 21.0
  },
  {
@@ -112907,7 +112875,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-13T10:48:23.114061+00:00",
+  "visto": "2026-12-13T22:48:26.584442+00:00",
   "desde": "2026-12-12",
   "historial": [
    [
