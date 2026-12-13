@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-13T18:47:22.365916+00:00",
+ "cuando": "2026-12-13T21:47:29.526426+00:00",
  "ofertas": [
   {
    "id": "12335",
@@ -50,12 +50,12 @@
    "imagen": "https://gaming-cdn.com/images/products/14383/616x353/lego-2k-drive-awesome-edition-awesome-edition-xbox-series-x-s-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1738595099"
   },
   {
-   "id": "9901",
-   "url": "https://www.instant-gaming.com/es/9901-comprar-battlefield-2042-cross-gen-ultimate-cross-gen-ultimate-xbox-series-x-s-xbox-one-juego-microsoft-store/",
-   "titulo": "Battlefield 2042 Cross-Gen Ultimate - XBOX One & XBOX Series X|S",
-   "precio": 9.99,
-   "descuento": 88,
-   "imagen": "https://gaming-cdn.com/images/products/9901/616x353/battlefield-2042-cross-gen-ultimate-cross-gen-ultimate-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739373913"
+   "id": "22202",
+   "url": "https://www.instant-gaming.com/es/22202-comprar-magin-the-rat-project-stories-pc-steam/",
+   "titulo": "Magin: The Rat Project Stories - PC (Steam)",
+   "precio": 2.99,
+   "descuento": 85,
+   "imagen": "https://gaming-cdn.com/images/products/22202/616x353/magin-the-rat-project-stories-pc-steam-cover.jpg?v=1777542268"
   },
   {
    "id": "14238",
@@ -66,12 +66,12 @@
    "imagen": "https://gaming-cdn.com/images/products/14238/616x353/hot-wheels-unleashed-2-turbocharged-pc-juego-steam-cover.jpg?v=1697807166"
   },
   {
-   "id": "12962",
-   "url": "https://www.instant-gaming.com/es/12962-comprar-gotham-knights-xbox-series-x-s-juego-microsoft-store/",
-   "titulo": "Gotham Knights - XBOX Series X|S",
-   "precio": 9.99,
-   "descuento": 87,
-   "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180"
+   "id": "8867",
+   "url": "https://www.instant-gaming.com/es/8867-comprar-hearts-of-iron-iii-axis-minors-vehicle-pack-pc-juego-steam/",
+   "titulo": "Hearts of Iron III: Axis Minors Vehicle Pack - PC (Steam)",
+   "precio": 0.99,
+   "descuento": 50,
+   "imagen": "https://gaming-cdn.com/images/products/8867/616x353/hearts-of-iron-iii-axis-minors-vehicle-pack-pc-juego-steam-cover.jpg?v=1652800914"
   },
   {
    "id": "14275",
@@ -112,6 +112,14 @@
    "precio": 13.49,
    "descuento": 46,
    "imagen": "https://gaming-cdn.com/images/products/21989/616x353/sprawl-zero-pc-steam-cover.jpg?v=1788936584"
+  },
+  {
+   "id": "9901",
+   "url": "https://www.instant-gaming.com/es/9901-comprar-battlefield-2042-cross-gen-ultimate-cross-gen-ultimate-xbox-series-x-s-xbox-one-juego-microsoft-store/",
+   "titulo": "Battlefield 2042 Cross-Gen Ultimate - XBOX One & XBOX Series X|S",
+   "precio": 9.99,
+   "descuento": 88,
+   "imagen": "https://gaming-cdn.com/images/products/9901/616x353/battlefield-2042-cross-gen-ultimate-cross-gen-ultimate-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739373913"
   },
   {
    "id": "17983",
@@ -194,14 +202,6 @@
    "imagen": "https://gaming-cdn.com/images/products/8842/616x353/europa-universalis-iv-sounds-from-the-community-kairis-soundtrack-pc-mac-juego-steam-cover.jpg?v=1743430015"
   },
   {
-   "id": "22202",
-   "url": "https://www.instant-gaming.com/es/22202-comprar-magin-the-rat-project-stories-pc-steam/",
-   "titulo": "Magin: The Rat Project Stories - PC (Steam)",
-   "precio": 2.99,
-   "descuento": 85,
-   "imagen": "https://gaming-cdn.com/images/products/22202/616x353/magin-the-rat-project-stories-pc-steam-cover.jpg?v=1777542268"
-  },
-  {
    "id": "14057",
    "url": "https://www.instant-gaming.com/es/14057-comprar-monster-tribe-pc-juego-steam/",
    "titulo": "Monster Tribe - PC (Steam)",
@@ -210,20 +210,20 @@
    "imagen": "https://gaming-cdn.com/images/products/14057/616x353/monster-tribe-pc-juego-steam-cover.jpg?v=1748508696"
   },
   {
-   "id": "8867",
-   "url": "https://www.instant-gaming.com/es/8867-comprar-hearts-of-iron-iii-axis-minors-vehicle-pack-pc-juego-steam/",
-   "titulo": "Hearts of Iron III: Axis Minors Vehicle Pack - PC (Steam)",
-   "precio": 0.99,
-   "descuento": 50,
-   "imagen": "https://gaming-cdn.com/images/products/8867/616x353/hearts-of-iron-iii-axis-minors-vehicle-pack-pc-juego-steam-cover.jpg?v=1652800914"
-  },
-  {
    "id": "20799",
    "url": "https://www.instant-gaming.com/es/20799-comprar-alien-spidy-easy-breezy-pc-mac-steam/",
    "titulo": "Alien Spidy: Easy Breezy - PC & Mac (Steam)",
    "precio": 0.99,
    "descuento": 50,
    "imagen": "https://gaming-cdn.com/images/products/20799/616x353/alien-spidy-easy-breezy-pc-mac-steam-cover.jpg?v=1761041641"
+  },
+  {
+   "id": "12962",
+   "url": "https://www.instant-gaming.com/es/12962-comprar-gotham-knights-xbox-series-x-s-juego-microsoft-store/",
+   "titulo": "Gotham Knights - XBOX Series X|S",
+   "precio": 9.99,
+   "descuento": 87,
+   "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180"
   },
   {
    "id": "14381",
