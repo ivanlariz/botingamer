@@ -19,6 +19,9 @@ from motor.fuentes.stock_web import CON_PROXY, NAVEGADOR, PROXY, cffi
 from motor.fuentes.tradedoubler import GAMING, PLAT_TITULO
 from motor.modelo import Producto
 
+import random
+import time
+
 import requests
 
 CACHE = config.DATOS / "tiendas_extra.json"
@@ -28,8 +31,12 @@ CADA_MINUTOS = 115
 AMAZON = [
     "https://www.amazon.es/s?i=videogames&rh=n%3A599382031%2Cp_8%3A20-99&s=popularity-rank&page={p}",
 ] + [f"https://www.amazon.es/s?k={quote_plus(k)}&i=videogames&rh=n%3A599382031%2Cp_8%3A20-99&page={{p}}"
-     for k in ["nintendo switch 2", "ps5", "mando", "auriculares gaming"]]
-AMAZON_PAGINAS = {0: 3}   # la búsqueda general, 3 páginas; las de palabra clave, 1
+     for k in ["nintendo switch 2", "ps5", "mando", "auriculares gaming",
+               # 14-dic-2026: más búsquedas para que haya chollos de Amazon en la cola (salían ~8 frente a
+               # 1.700 de Xtralife) y lleguemos a las 3 ventas de la Creators API
+               "juegos ps5", "juegos nintendo switch", "xbox series", "steam deck", "volante",
+               "teclado gaming", "raton gaming", "tarjeta regalo playstation"]]
+AMAZON_PAGINAS = {0: 5, 1: 2, 2: 2}   # la búsqueda general, 5 páginas; Switch 2 y PS5, 2; las demás, 1
 CARREFOUR = [
     "https://www.carrefour.es/gaming/videojuegos/cat6480002/c",
     "https://www.carrefour.es/gaming/videojuegos/cat6480002/c?offset=24",
@@ -83,10 +90,16 @@ def _get(s, tienda: str, url: str) -> str | None:
 
 
 def amazon(s) -> list[Producto]:
-    productos, vistos = [], set()
+    productos, vistos, fallos = [], set(), 0
     for i, plantilla in enumerate(AMAZON):
         for p in range(1, AMAZON_PAGINAS.get(i, 1) + 1):
+            if i or p > 1:
+                time.sleep(random.uniform(4, 8))   # seguidas, Amazon responde 503
             t = _get(s, "Amazon", plantilla.format(p=p))
+            if t is None and fallos < 1:   # un 503: se espera y se reintenta una vez
+                fallos += 1
+                time.sleep(25)
+                t = _get(s, "Amazon", plantilla.format(p=p))
             if not t:
                 break
             for c in re.split(r'(?=<div role="listitem" data-asin=")', t)[1:]:
