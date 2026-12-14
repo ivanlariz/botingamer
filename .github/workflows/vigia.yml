@@ -1,0 +1,50 @@
+name: Vigía stock PS5
+
+# Mira PlayStation Direct y GAME cada ~30 s (el motor, cada 15 min, no llega: las reposiciones duran
+# de 15 s a 5 min). Cada ejecución vigila ~5 h 45 min; el cron horario deja otra en cola para que
+# empiece en cuanto acabe la anterior (concurrency sin cancelar). Repo público: minutos de Actions gratis.
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+    inputs:
+      minutos:
+        description: "Minutos de vigilancia"
+        type: string
+        default: "345"
+
+concurrency:
+  group: vigia
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CANAL: ${{ secrets.TELEGRAM_CANAL }}
+      TELEGRAM_CANAL_PRUEBAS: ${{ secrets.TELEGRAM_CANAL_PRUEBAS }}
+      TRADEDOUBLER_SITE: ${{ vars.TRADEDOUBLER_SITE }}
+      MAKE_WEBHOOK: ${{ secrets.MAKE_WEBHOOK }}
+      WHATSAPP_TELEFONO: ${{ secrets.WHATSAPP_TELEFONO }}
+      WHATSAPP_APIKEY: ${{ secrets.WHATSAPP_APIKEY }}
+      MODO: ${{ vars.MODO || 'pruebas' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Vigilar
+        run: python -u -m motor.vigia ${{ inputs.minutos || '345' }}
