@@ -795,44 +795,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "78983",
-  "titulo": "Plate Up! Edición Coleccionista",
-  "precio": 22.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78983)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fplate-up-edicion-coleccionista%2F78983)",
-  "precio_antes": 54.95,
-  "imagen": "https://static.xtralife.com/conversions/5RC8-RMNW447101-fullhd_w1920_h1080_q75-plateupps5coleccionista-1682330099.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5060997480761",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "798fe39a",
-  "slug": "plate-up-edicion-coleccionista-798fe39a",
-  "precio_ref": 54.95,
-  "ref": "pvp",
-  "descuento": 58,
-  "otras": [
-   [
-    "Wakkap",
-    52.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-14T05:49:36.411325+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    22.95
-   ]
-  ],
-  "ahorro": 32.0,
-  "puntos": 202.8
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "64841",
   "titulo": "L.O.L. Surprise! Edición Remix: We Rule the World",
   "precio": 14.99,
@@ -29948,6 +29910,46 @@
    ]
   ],
   "ahorro": 10.15,
+  "puntos": 82.0
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1603145",
+  "titulo": "Monitor gaming - Samsung Odyssey G6 G60SF LS27FG602SUXEN, 27\" QHD, 500 Hz, 0.03 ms, OLED, Altura ajustable, Plata",
+  "precio": 585.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1603145)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-samsung-odyssey-g6-g60sf-ls27fg602suxen-27-qhd-500-hz-003-ms-oled-altura-ajustable-plata-1603145.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_165558174/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8806097455905",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7b7792c0",
+  "slug": "monitor-gaming-samsung-odyssey-g6-g60sf-ls27fg602suxen-27-qh-7b7792c0",
+  "precio_ref": 709.0,
+  "ref": "historial",
+  "descuento": 17,
+  "minimo_historico": true,
+  "visto": "2026-12-14T09:33:04.249126+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-04",
+    749.0
+   ],
+   [
+    "2026-12-12",
+    709.0
+   ],
+   [
+    "2026-12-14",
+    585.95
+   ]
+  ],
+  "ahorro": 123.05,
   "puntos": 82.0
  },
  {
@@ -70745,6 +70747,46 @@
    ],
    [
     "2026-12-13",
+    66.03
+   ]
+  ],
+  "ahorro": 13.87,
+  "puntos": 45.9
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1669339",
+  "titulo": "Xbox Series X S Grand Theft Auto VI (Código en la caja)",
+  "precio": 66.03,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1669339)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_xbox-series-xors-grand-theft-auto-vi-codigo-en-la-caja-1669339.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179264236/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Xbox Series",
+  "ean": "5026555370110",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7b621d02",
+  "slug": "xbox-series-x-s-grand-theft-auto-vi-codigo-en-la-caja-7b621d02",
+  "precio_ref": 79.9,
+  "ref": "historial",
+  "descuento": 17,
+  "minimo_historico": true,
+  "visto": "2026-12-14T09:33:04.237175+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-04",
+    79.99
+   ],
+   [
+    "2026-12-11",
+    79.9
+   ],
+   [
+    "2026-12-14",
     66.03
    ]
   ],
