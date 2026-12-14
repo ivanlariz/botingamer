@@ -39,7 +39,10 @@ PVP = {DIGITAL: 599.99, LECTOR: 649.99, PRO: 899.99}   # precio oficial de Sony 
 # (tienda, modelo, ficha)
 FICHAS = [
     ("GAME", DIGITAL, "https://www.game.es/consola-playstation-5-digital-chassis-e-aon/269173"),
-    ("GAME", LECTOR, "https://www.game.es/consola-playstation-5-chassis-e-aon/269172"),
+    # 14-dic-2026: la ficha de la chassis E con lector (269172) da 404; GAME vende ahora la chassis D
+    ("GAME", LECTOR, "https://www.game.es/consola-playstation-5-chassis-d-aon/269179"),
+    ("GAME", DIGITAL, "https://www.game.es/consola-playstation-5-digital-chassis-c-aon/269176"),
+    ("GAME", PRO, "https://www.game.es/consola-playstation-5-modelo-pro-chassis-d-aon/268898"),
     ("GAME", PRO, "https://www.game.es/playstation-5-modelo-pro/236300"),
     ("PlayStation Direct", DIGITAL, "https://www.playstation.com/es-es/ps5/digital-edition-825-gb/product/PSD001-PSDE01916_79-PS5DIGITALKKBAEE/"),
     ("PlayStation Direct", LECTOR, "https://www.playstation.com/es-es/ps5/1-tb-disc/product/PSD001-PSDE01929_59-PS5CONSOLEHB2OYE/"),
@@ -63,7 +66,7 @@ FICHAS = [
     # packs (consola + juego o 2.º mando): es donde más sale el stock (fichas de ofertasjuegos.es, dic-2026)
     ("Carrefour", DIGITAL, "https://www.carrefour.es/consola-playstation-5-digital-825gb-2-mando-dualsense-blanco-grand-theft-auto-vi/VLOT-35195714/p"),
     ("El Corte Inglés", DIGITAL, "https://www.elcorteingles.es/videojuegos/A200225263-playstation-5-digital-2-mandos-dualsense/"),
-    ("GAME", LECTOR, "https://www.game.es/consola-playstation-5-chassis-e-aon-marvel-lobezno-marvels-spider-man-2/269537"),
+    ("GAME", LECTOR, "https://www.game.es/consola-playstation-5-chassis-d-aon-marvel-lobezno-marvels-spider-man-2/269534"),
     ("PlayStation Direct", LECTOR, "https://www.playstation.com/es-es/ps5/ghost-of-yotei-limited-edition-bundle-black/product/playstation-5-console-model-group-slim/"),
     # MediaMarkt directo: su feed de TradeDoubler va con horas de retraso y las reposiciones duran minutos
     ("MediaMarkt", DIGITAL, "https://www.mediamarkt.es/es/product/_consola-sony-ps5-slim-digital-edition-825-gb-ssd-4k-1-mando-chasis-e-blanco-1605666.html"),
