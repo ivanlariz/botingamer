@@ -5767,7 +5767,7 @@
   "ref": "pvp",
   "descuento": 51,
   "minimo_historico": true,
-  "visto": "2026-12-13T22:33:19.294678+00:00",
+  "visto": "2026-12-14T10:33:21.885942+00:00",
   "desde": "2026-12-13",
   "historial": [
    [
@@ -121449,44 +121449,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "8424365730877",
-  "titulo": "Tadeo Jones 3 La Tabla Esmeralda + El Legado del Sol de Occidente PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/188176-tadeo_jones_3_la_tabla_esmeralda___el_legado_del_sol_de_occidente_ps5_sp_253015-8424365730877.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/368355-large_default/tadeo_jones_3_la_tabla_esmeralda___el_legado_del_sol_de_occidente_ps5_sp_253015.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "8424365730877",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "96406f04",
-  "slug": "tadeo-jones-3-la-tabla-esmeralda-el-legado-del-sol-de-occide-96406f04",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "Wakkap",
-    32.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-13T22:33:19.297682+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 24.4
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "8424365731041",
   "titulo": "Polloliebre y El Tesoro de Barbapico Switch (SP)",
   "precio": 24.95,
@@ -121593,6 +121555,44 @@
    ]
   ],
   "ahorro": 3.21,
+  "puntos": 24.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8424365730877",
+  "titulo": "Tadeo Jones 3 La Tabla Esmeralda + El Legado del Sol de Occidente PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/188176-tadeo_jones_3_la_tabla_esmeralda___el_legado_del_sol_de_occidente_ps5_sp_253015-8424365730877.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/368355-large_default/tadeo_jones_3_la_tabla_esmeralda___el_legado_del_sol_de_occidente_ps5_sp_253015.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8424365730877",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "96406f04",
+  "slug": "tadeo-jones-3-la-tabla-esmeralda-el-legado-del-sol-de-occide-96406f04",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "otras": [
+   [
+    "Wakkap",
+    32.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-14T10:33:21.887408+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 5.0,
   "puntos": 24.4
  },
  {
@@ -121960,45 +121960,6 @@
   "puntos": 24.3
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555439091",
-  "titulo": "Mafia The Old Country PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/170648-mafia_the_old_country_ps5_sp_234676-5026555439091.html",
-  "precio_antes": 27.95,
-  "imagen": "https://www.todoconsolas.com/409680-large_default/mafia_the_old_country_ps5_sp_234676.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5026555439091",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5504e738",
-  "slug": "mafia-the-old-country-ps5-sp-5504e738",
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-13T22:33:19.297193+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 4.95,
-  "puntos": 24.2
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "70060",
   "titulo": "Figura Pop! Poe Dameron Star Wars: Rise of Skywalker",
@@ -122092,6 +122053,45 @@
    ]
   ],
   "ahorro": 2.0,
+  "puntos": 24.2
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555439091",
+  "titulo": "Mafia The Old Country PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/170648-mafia_the_old_country_ps5_sp_234676-5026555439091.html",
+  "precio_antes": 27.95,
+  "imagen": "https://www.todoconsolas.com/409680-large_default/mafia_the_old_country_ps5_sp_234676.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5026555439091",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5504e738",
+  "slug": "mafia-the-old-country-ps5-sp-5504e738",
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 17,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-14T10:33:21.887202+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 4.95,
   "puntos": 24.2
  },
  {
