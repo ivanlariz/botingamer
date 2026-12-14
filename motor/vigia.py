@@ -2,7 +2,7 @@
 
 El motor lee las tiendas cada 15 min, y las reposiciones de PlayStation Direct duran de 15 s a 5 min:
 se escapaban (el 14-dic a las 8:55 y 8:56, que StockSonar sí vio). Este proceso corre en su propio
-workflow (vigia.yml) y mira cada ~30 s las fichas de las tiendas que se pueden leer sin proxy.
+workflow (vigia.yml) y mira las fichas de las tiendas que se pueden leer sin proxy (RITMO: 30-60 s).
 Cuando una cambia de agotada a disponible (o al revés) hace lo mismo que el motor: stock.revisar con
 solo esas fichas, publicar el aviso en el canal (o marcarlo AGOTADO) y guardar datos/ en el repo.
 
@@ -15,8 +15,10 @@ import time
 from motor import detector, stock
 from motor.fuentes import stock_web
 
-TIENDAS = {"PlayStation Direct", "GAME"}   # sin proxy (las del proxy gastan tráfico de pago)
-CADA = 30                                    # segundos entre vueltas
+# tienda -> cada cuántos segundos se mira (solo tiendas sin proxy: las del proxy gastan tráfico de pago)
+RITMO = {"PlayStation Direct": 30, "GAME": 30, "El Corte Inglés": 60}
+TIENDAS = set(RITMO)
+CADA = min(RITMO.values())                   # segundos entre vueltas
 
 
 def _git(*args) -> None:
@@ -36,11 +38,18 @@ def _guardar(motivo: str) -> None:
         time.sleep(5)
 
 
+_ultima: dict[str, float] = {}
+
+
 def vuelta(previo: dict) -> dict:
-    """Lee las fichas rápidas; si alguna cambia, pasa por el flujo normal del motor."""
+    """Lee las fichas que tocan en esta vuelta; si alguna cambia, pasa por el flujo normal del motor."""
     from motor import main
+    ahora_t = time.time()
+    toca = {t for t, s in RITMO.items() if ahora_t - _ultima.get(t, 0) >= s - 2}
+    for t in toca:
+        _ultima[t] = ahora_t
     todas = stock_web.FICHAS
-    stock_web.FICHAS = [f for f in todas if f[0] in TIENDAS]
+    stock_web.FICHAS = [f for f in todas if f[0] in toca]
     try:
         fichas = stock_web.leer()
     finally:
