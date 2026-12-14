@@ -27,6 +27,7 @@ from motor.telegram import euros
 
 CHOLLOS = config.DATOS / "chollos.json"
 ACTUALES = config.DATOS / "actuales.json"
+DISPONIBLES = config.DATOS / "disponibles.json"   # lo que las tiendas venden ahora (aunque ya no sea chollo)
 CONSOLAS = config.DATOS / "consolas.json"
 ARCHIVO_JUEGOS = config.DATOS / "juegos.json"   # juegos con página fija (no se borran nunca)
 ARCHIVO_SECCIONES = config.DATOS / "secciones.json"  # últimos botines de cada plataforma/categoría
@@ -616,7 +617,9 @@ def grafico(historial: list, precio_actual: float) -> str:
 <p class="nota">Desde que lo seguimos ({fecha_corta(historial[0][0])}).</p></section>"""
 
 
-def ficha(c: dict, relacionados: list, vigente: bool, juego: tuple | None = None) -> str:
+def ficha(c: dict, relacionados: list, vigente: bool, juego: tuple | None = None,
+          a_la_venta: float | None = None) -> str:
+    """a_la_venta: precio de ahora si ya no es chollo pero la tienda lo sigue vendiendo (leído en la pasada)."""
     ps, cs = plat_slug(c), cat_slug(c)
     url = f"{config.DOMINIO}/c/{c['slug']}/"
     migas = '<a href="/">Inicio</a>'
@@ -645,6 +648,14 @@ def ficha(c: dict, relacionados: list, vigente: bool, juego: tuple | None = None
 <p class="ahorro">Ahorras {euros(c.get('ahorro') or c['precio_ref'] - c['precio'])} · precio visto desde el {fecha_corta(c.get('desde') or c['visto'])}</p>
 {cupon_html(c)}<a class="btn-comprar" href="/ir/{c['clave']}" rel="sponsored nofollow noopener" target="_blank">Ver oferta en {E(c['tienda'])}</a>
 <a class="btn-sec ancho-total" href="{alerta}">🔔 Avísame si baja más</a></div>"""
+    elif a_la_venta:
+        # 14-dic-2026: un usado de Wakkap seguía en stock pero salía «terminado» porque la comparación
+        # con Xtralife ya no valía. Primero la tienda donde se puede comprar; la comparación, en segundo plano.
+        compra = f"""<div class="caja-precio"><p class="aviso-sigue">Sigue a la venta en <b>{E(c['tienda'])}</b></p>
+<div class="cp-fila"><b>{euros(a_la_venta)}</b></div>
+<a class="btn-comprar" href="/ir/{c['clave']}" rel="sponsored nofollow noopener" target="_blank">Ver oferta en {E(c['tienda'])}</a>
+<a class="btn-sec ancho-total" href="{alerta}">🔔 Avísame si baja más</a>
+<p class="nota">Ya no lo contamos como chollo: cuando lo publicamos estaba a {euros(c['precio'])} ({antes_txt(c)}) y esa comparación ya no vale.</p></div>"""
     else:
         compra = f"""<div class="caja-precio terminado"><p class="aviso-fin">Esta oferta ha terminado o ha cambiado de precio.</p>
 <p>La vimos a <b>{euros(c['precio'])}</b> ({antes_txt(c)}).</p>
@@ -655,8 +666,8 @@ def ficha(c: dict, relacionados: list, vigente: bool, juego: tuple | None = None
         rel = f'<section><h2 class="titulo-sec">Más chollos {("de " + nombre_plat(ps)) if ps else "parecidos"}</h2><div class="rejilla">{"".join(tarjeta(r) for r in relacionados)}</div></section>'
     ld = {"@context": "https://schema.org", "@type": "Product", "name": c["titulo"], "image": c.get("imagen") or None,
           "sku": c.get("id_tienda"), "gtin13": c.get("ean") or None,
-          "offers": {"@type": "Offer", "price": f"{c['precio']:.2f}", "priceCurrency": "EUR", "url": url,
-                     "availability": "https://schema.org/InStock" if vigente else "https://schema.org/OutOfStock",
+          "offers": {"@type": "Offer", "price": f"{(c['precio'] if vigente or not a_la_venta else a_la_venta):.2f}", "priceCurrency": "EUR", "url": url,
+                     "availability": "https://schema.org/InStock" if vigente or a_la_venta else "https://schema.org/OutOfStock",
                      "seller": {"@type": "Organization", "name": c["tienda"]}}}
     ld = {k: v for k, v in ld.items() if v}
     cuerpo = f"""<div class="ancho"><nav class="migas" aria-label="Ruta">{migas}</nav>
@@ -1022,6 +1033,33 @@ def pagina_aviso_legal() -> str:
 <h2>Legislación aplicable</h2>
 <p>Este aviso se rige por la legislación española. Para cualquier conflicto serán competentes los juzgados y tribunales que correspondan según la normativa de consumidores.</p>"""
     return _legal("aviso-legal", "Aviso legal", texto, f"Datos del titular y condiciones de uso de {config.MARCA}.")
+
+
+def pagina_sorteo() -> str:
+    t, so = config.TITULAR, config.SORTEO
+    texto = f"""<p>Estas son las bases del sorteo de <b>{E(so['premio'])}</b> que organiza {config.MARCA}.</p>
+<h2>1. Organizador</h2>
+{_titular()}
+<h2>2. Fechas</h2>
+<p>Se puede participar desde el {E(so['inicio'])} hasta el {E(so['fin'])}. El sorteo se hace el {E(so['sorteo'])} y el resultado se publica ese mismo día en el canal de Telegram y en Instagram.</p>
+<h2>3. Quién puede participar</h2>
+<p>Personas mayores de 18 años con residencia en España. No pueden participar los trabajadores del organizador ni sus familiares directos. Participar es gratis y no exige comprar nada.</p>
+<h2>4. Cómo participar</h2>
+<ol><li>Unirse al canal de Telegram <a href="https://t.me/{so['telegram']}">t.me/{so['telegram']}</a>.</li>
+<li>Seguir a <a href="https://www.instagram.com/{so['instagram']}/">@{so['instagram']}</a> en Instagram.</li>
+<li>Comentar la publicación del sorteo en Instagram mencionando a 2 amigos (dos cuentas reales distintas).</li></ol>
+<p>Cuenta una participación por persona, aunque se escriban varios comentarios. No valen las cuentas falsas, creadas solo para sorteos o que incumplan las normas de Instagram.</p>
+<h2>5. Sorteo y ganador</h2>
+<p>Entre los comentarios válidos se elige un ganador y dos suplentes al azar con una herramienta pública de sorteos. Antes de dar el premio comprobamos que el ganador sigue a @{so['instagram']} y está en el canal de Telegram; si no cumple algún requisito, o no responde en 7 días desde que le escribimos por mensaje privado de Instagram, el premio pasa al primer suplente, y así sucesivamente. Si nadie lo cumple, el sorteo queda desierto.</p>
+<h2>6. Premio</h2>
+<p>{E(so['premio'][0].upper() + so['premio'][1:])}. Se entrega por mensaje privado o correo electrónico. No se puede cambiar por dinero ni por otro premio, y su uso está sujeto a las condiciones de Nintendo. Al no superar los 300 €, el premio no está sujeto a retención ni ingreso a cuenta del IRPF; el ganador debe declararlo, si procede, en su declaración de la renta.</p>
+<h2>7. Datos personales</h2>
+<p>Solo usamos tu nombre de usuario de Instagram y de Telegram, y el correo si nos lo das para enviarte el premio, para gestionar el sorteo y publicar el nombre de usuario del ganador. Base legal: tu participación voluntaria (art. 6.1.b RGPD). Los borramos cuando termina el sorteo y se entrega el premio. Puedes ejercer tus derechos escribiendo a {E(t['email'])}; más información en la <a href="/privacidad/">política de privacidad</a>.</p>
+<h2>8. Instagram</h2>
+<p>Instagram y Meta no patrocinan, avalan ni administran este sorteo, ni tienen relación con él. Telegram y Nintendo tampoco.</p>
+<h2>9. Otras condiciones</h2>
+<p>Participar supone aceptar estas bases. El organizador puede excluir a quien haga trampas y cambiar las fechas si hay una causa justificada, avisándolo en el canal y en Instagram. Estas bases se rigen por la legislación española.</p>"""
+    return _legal("sorteo", f"Sorteo: {so['premio_corto']}", texto, f"Bases del sorteo de {so['premio_corto']} de {config.MARCA}.")
 
 
 def pagina_privacidad() -> str:
@@ -1547,6 +1585,7 @@ def generar():
     actuales = cargar(ACTUALES, [])
     publicados = cargar(CHOLLOS, [])
     vigentes = {c["clave"] for c in actuales}
+    disponibles = cargar(DISPONIBLES, {})   # clave -> precio de lo leído en la última pasada
 
     if config.SITIO.exists():
         shutil.rmtree(config.SITIO)
@@ -1589,7 +1628,9 @@ def generar():
     escribir("/privacidad/", pagina_privacidad())
     escribir("/terminos/", pagina_terminos())
     escribir("/cookies/", pagina_cookies())
-    urls = ["/", "/alertas/", "/juegos-gratis/", "/stock-ps5/", "/mejores-chollos-semana/", "/afiliacion/", "/aviso-legal/", "/privacidad/", "/terminos/", "/cookies/"] + rutas_blog
+    if getattr(config, "SORTEO", None):
+        escribir("/sorteo/", pagina_sorteo())
+    urls = (["/sorteo/"] if getattr(config, "SORTEO", None) else []) + ["/", "/alertas/", "/juegos-gratis/", "/stock-ps5/", "/mejores-chollos-semana/", "/afiliacion/", "/aviso-legal/", "/privacidad/", "/terminos/", "/cookies/"] + rutas_blog
 
     modelos = cargar(CONSOLAS, {})
     fotos = cargar(config.DATOS / "consolas_fotos.json", dict(FOTOS_CONSOLAS))
@@ -1709,7 +1750,8 @@ def generar():
     for c in todos.values():
         ps, cs = plat_slug(c), cat_slug(c)
         rel = [r for r in actuales if r["clave"] != c["clave"] and (plat_slug(r) == ps if ps else cat_slug(r) == cs)][:4]
-        escribir(f"/c/{c['slug']}/", ficha(c, rel, c["clave"] in vigentes, juego_de.get(c["clave"])))
+        escribir(f"/c/{c['slug']}/", ficha(c, rel, c["clave"] in vigentes, juego_de.get(c["clave"]),
+                                                 disponibles.get(c["clave"])))
         redirecciones.append(f"/ir/{c['clave']} {c['url_afiliado']} 302")
         urls.append(f"/c/{c['slug']}/")
         destinos[c["slug"]] = (f"/juego/{juego_de[c['clave']][0]}/" if c["clave"] in juego_de else

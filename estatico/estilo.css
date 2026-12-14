@@ -141,6 +141,7 @@ code{background:var(--azul-claro);padding:1px 6px;border-radius:4px;font-size:.9
 .caja-precio .ahorro{display:block;margin:4px 0 14px}
 .terminado{background:#fff8e6;border-color:#f1dfa6}
 .aviso-fin{font-weight:700;color:var(--oro-osc);margin-top:0}
+.aviso-sigue{font-weight:700;color:var(--azul-osc);margin:0 0 .3rem}
 .compartir{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:16px 0 6px;font-size:.88rem;color:var(--gris)}
 .compartir a,.compartir button{border:1px solid var(--borde);background:#fff;border-radius:8px;padding:6px 12px;text-decoration:none;color:var(--texto);font-size:.85rem;cursor:pointer}
 .nota{color:var(--gris);font-size:.82rem}

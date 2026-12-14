@@ -227,6 +227,8 @@ def preparar(productos=None):
         joyas.revisar(awin.FILAS.get("Wakkap"))
     except Exception as e:
         print(f"[joyas] falló: {type(e).__name__}: {e}")
+    if leidos:  # para la web: una ficha que ya no es chollo pero sigue a la venta no sale «terminada»
+        detector.guardar(web.DISPONIBLES, {p.clave: p.precio for p in leidos if p.precio})
     nuevos = detector.analizar(leidos)
     print(f"[detector] {len(nuevos)} chollos vigentes: {dict(Counter(c['tienda'] for c in nuevos))}")
     if nuevos or productos is not None:

@@ -3,6 +3,7 @@ __pycache__/
 .env
 .venv/
 datos/actuales.json
+datos/disponibles.json
 sitio/
 bot/.wrangler/
 videos/
