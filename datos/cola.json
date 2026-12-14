@@ -669,38 +669,6 @@
   "puntos": 220.5
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "75699",
-  "titulo": "Atlas Fallen",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-75699)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fatlas-fallen%2F75699)",
-  "precio_antes": 52.95,
-  "imagen": "https://static.xtralife.com/conversions/7DC4-XWZ9411236-fullhd_w1920_h1080_q75-atlasfallenps5-1666624479.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "3512899959200",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ebae752b",
-  "slug": "atlas-fallen-ebae752b",
-  "precio_ref": 52.95,
-  "ref": "pvp",
-  "descuento": 62,
-  "minimo_historico": false,
-  "visto": "2026-12-14T01:03:28.549237+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ]
-  ],
-  "ahorro": 32.96,
-  "puntos": 218.6
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1519596",
   "titulo": "PS4 Gran Turismo 7",
@@ -7037,6 +7005,42 @@
   ],
   "ahorro": 20.95,
   "puntos": 145.2
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0D8QJRBV3",
+  "titulo": "JBL Quantum 360 Auriculares inalámbricos circumaurales para gaming, conexión inalámbrica dual de 2,4 GHz y Bluetooth, JBL QuantumSURROUND Signature, batería de 22 h, micrófono desmontable, negro",
+  "precio": 61.07,
+  "url_afiliado": "https://www.amazon.es/dp/B0D8QJRBV3?tag=botingamer-21",
+  "precio_antes": 99.99,
+  "imagen": "https://m.media-amazon.com/images/I/619S-amD2VL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8b801ebf",
+  "slug": "jbl-quantum-360-auriculares-inalambricos-circumaurales-para-8b801ebf",
+  "precio_ref": 99.99,
+  "ref": "pvp",
+  "descuento": 39,
+  "minimo_historico": true,
+  "visto": "2026-12-14T08:33:33.802698+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-08",
+    69.99
+   ],
+   [
+    "2026-12-14",
+    61.07
+   ]
+  ],
+  "ahorro": 38.92,
+  "puntos": 143.8
  },
  {
   "tienda": "MediaMarkt",
@@ -18868,50 +18872,6 @@
   "puntos": 106.3
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0D6NLHV8N",
-  "titulo": "JBL Quantum 100M2 cascos circumaurales para gaming, JBL QuantumSOUND Signature, cable de audio de 3.5 mm, compatibles con múltiples plataformas, micrófono desmontable, función de silencio, negro",
-  "precio": 24.71,
-  "url_afiliado": "https://www.amazon.es/dp/B0D6NLHV8N?tag=botingamer-21",
-  "precio_antes": 39.99,
-  "imagen": "https://m.media-amazon.com/images/I/61uBAfuJUfL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1f097143",
-  "slug": "jbl-quantum-100m2-cascos-circumaurales-para-gaming-jbl-quant-1f097143",
-  "precio_ref": 39.99,
-  "ref": "pvp",
-  "descuento": 38,
-  "minimo_historico": true,
-  "visto": "2026-12-13T20:33:19.707781+00:00",
-  "desde": "2026-12-13",
-  "historial": [
-   [
-    "2026-12-04",
-    24.99
-   ],
-   [
-    "2026-12-10",
-    29.99
-   ],
-   [
-    "2026-12-13",
-    29.9
-   ],
-   [
-    "2026-12-13",
-    24.71
-   ]
-  ],
-  "ahorro": 15.28,
-  "puntos": 106.0
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1619562",
   "titulo": "Xbox Series X Cthulhu: The Cosmic Abyss",
@@ -18957,6 +18917,50 @@
    ],
    [
     "2026-12-11",
+    29.9
+   ],
+   [
+    "2026-12-13",
+    24.71
+   ]
+  ],
+  "ahorro": 15.28,
+  "puntos": 106.0
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0D6NLHV8N",
+  "titulo": "JBL Quantum 100M2 cascos circumaurales para gaming, JBL QuantumSOUND Signature, cable de audio de 3.5 mm, compatibles con múltiples plataformas, micrófono desmontable, función de silencio, negro",
+  "precio": 24.71,
+  "url_afiliado": "https://www.amazon.es/dp/B0D6NLHV8N?tag=botingamer-21",
+  "precio_antes": 39.99,
+  "imagen": "https://m.media-amazon.com/images/I/61uBAfuJUfL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1f097143",
+  "slug": "jbl-quantum-100m2-cascos-circumaurales-para-gaming-jbl-quant-1f097143",
+  "precio_ref": 39.99,
+  "ref": "pvp",
+  "descuento": 38,
+  "minimo_historico": true,
+  "visto": "2026-12-14T08:33:33.801711+00:00",
+  "desde": "2026-12-13",
+  "historial": [
+   [
+    "2026-12-04",
+    24.99
+   ],
+   [
+    "2026-12-10",
+    29.99
+   ],
+   [
+    "2026-12-13",
     29.9
    ],
    [
@@ -21957,6 +21961,38 @@
   "puntos": 98.3
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0GNKRMWMS",
+  "titulo": "Metal Gear Solid: Master Collection Volume 2 – Day One Edition - PS5",
+  "precio": 32.98,
+  "url_afiliado": "https://www.amazon.es/dp/B0GNKRMWMS?tag=botingamer-21",
+  "precio_antes": 49.99,
+  "imagen": "https://m.media-amazon.com/images/I/81-GGeMn-UL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "cee3cca4",
+  "slug": "metal-gear-solid-master-collection-volume-2-day-one-edition-cee3cca4",
+  "precio_ref": 49.99,
+  "ref": "pvp",
+  "descuento": 34,
+  "minimo_historico": false,
+  "visto": "2026-12-14T08:33:33.802387+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    32.98
+   ]
+  ],
+  "ahorro": 17.01,
+  "puntos": 98.3
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1605277",
   "titulo": "Nintendo Switch 2 Kirby Air Riders",
@@ -23030,6 +23066,38 @@
   "descuento": 30,
   "minimo_historico": false,
   "visto": "2026-12-14T04:33:36.110583+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    55.99
+   ]
+  ],
+  "ahorro": 24.0,
+  "puntos": 96.6
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0HGN54KVF",
+  "titulo": "Call of Duty®: Modern Warfare® 4 - Nintendo Switch™ 2 (código en la caja)",
+  "precio": 55.99,
+  "url_afiliado": "https://www.amazon.es/dp/B0HGN54KVF?tag=botingamer-21",
+  "precio_antes": 79.99,
+  "imagen": "https://m.media-amazon.com/images/I/61gZUU7xRiL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0a59fba7",
+  "slug": "call-of-duty-modern-warfare-4-nintendo-switchtm-2-codigo-en-0a59fba7",
+  "precio_ref": 79.99,
+  "ref": "pvp",
+  "descuento": 30,
+  "minimo_historico": false,
+  "visto": "2026-12-14T08:33:33.802205+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -115626,38 +115694,6 @@
   "puntos": 28.7
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555073073",
-  "titulo": "PGA Tour 2K25 KC Switch 2 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/187634-pga_tour_2k25_kc_switch_2_sp_252520-5026555073073.html",
-  "precio_antes": 24.95,
-  "imagen": "https://www.todoconsolas.com/367004-large_default/pga_tour_2k25_kc_switch_2_sp_252520.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5026555073073",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c8ef6407",
-  "slug": "pga-tour-2k25-kc-switch-2-sp-c8ef6407",
-  "precio_ref": 24.95,
-  "ref": "pvp",
-  "descuento": 20,
-  "minimo_historico": false,
-  "visto": "2026-12-13T20:33:19.710142+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    19.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 28.6
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_69bc26738248ef1c66a3e65e",
   "titulo": "Mario Tennis Aces - NSW - Standard - UK",
@@ -115800,6 +115836,38 @@
   "historial": [
    [
     "2026-12-12",
+    19.95
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 28.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555073073",
+  "titulo": "PGA Tour 2K25 KC Switch 2 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/187634-pga_tour_2k25_kc_switch_2_sp_252520-5026555073073.html",
+  "precio_antes": 24.95,
+  "imagen": "https://www.todoconsolas.com/367004-large_default/pga_tour_2k25_kc_switch_2_sp_252520.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5026555073073",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c8ef6407",
+  "slug": "pga-tour-2k25-kc-switch-2-sp-c8ef6407",
+  "precio_ref": 24.95,
+  "ref": "pvp",
+  "descuento": 20,
+  "minimo_historico": false,
+  "visto": "2026-12-14T08:33:33.804148+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
     19.95
    ]
   ],
@@ -124872,76 +124940,6 @@
   "puntos": 24.5
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "8424365731041",
-  "titulo": "Polloliebre y El Tesoro de Barbapico Switch (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/189779-polloliebre_y_el_tesoro_de_barbapico_switch_sp_254617-8424365731041.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/373070-large_default/polloliebre_y_el_tesoro_de_barbapico_switch_sp_254617.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "8424365731041",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "bb4c6056",
-  "slug": "polloliebre-y-el-tesoro-de-barbapico-switch-sp-bb4c6056",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "minimo_historico": false,
-  "visto": "2026-12-13T20:33:19.709758+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 24.4
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "8424365731003",
-  "titulo": "Polloliebre y El Tesoro de Barbapico PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/189774-polloliebre_y_el_tesoro_de_barbapico_ps5_sp_254616-8424365731003.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/373057-large_default/polloliebre_y_el_tesoro_de_barbapico_ps5_sp_254616.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "8424365731003",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0996ff2b",
-  "slug": "polloliebre-y-el-tesoro-de-barbapico-ps5-sp-0996ff2b",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "Wakkap",
-    27.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-13T20:33:19.709785+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 24.4
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1605696",
   "titulo": "Alfombrilla gaming - Razer Gigantus V2 Pokémon Kanto Starters Edition, Microfibra, Multicolor",
@@ -125009,6 +125007,76 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-13T22:33:19.297682+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 24.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8424365731041",
+  "titulo": "Polloliebre y El Tesoro de Barbapico Switch (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/189779-polloliebre_y_el_tesoro_de_barbapico_switch_sp_254617-8424365731041.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/373070-large_default/polloliebre_y_el_tesoro_de_barbapico_switch_sp_254617.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "8424365731041",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "bb4c6056",
+  "slug": "polloliebre-y-el-tesoro-de-barbapico-switch-sp-bb4c6056",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": false,
+  "visto": "2026-12-14T08:33:33.803805+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 24.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8424365731003",
+  "titulo": "Polloliebre y El Tesoro de Barbapico PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/189774-polloliebre_y_el_tesoro_de_barbapico_ps5_sp_254616-8424365731003.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/373057-large_default/polloliebre_y_el_tesoro_de_barbapico_ps5_sp_254616.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8424365731003",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0996ff2b",
+  "slug": "polloliebre-y-el-tesoro-de-barbapico-ps5-sp-0996ff2b",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "otras": [
+   [
+    "Wakkap",
+    27.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-14T08:33:33.803828+00:00",
   "desde": "2026-12-08",
   "historial": [
    [
