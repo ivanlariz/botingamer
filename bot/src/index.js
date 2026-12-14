@@ -233,6 +233,16 @@ async function comando(env, chat, texto) {
     return responder(env, chat, filas.length ? "*Altas por origen:*\n" + filas.map(([n, v]) => `• ${n}: ${v}`).join("\n") : "Aún no hay altas con origen.");
   }
 
+  if (orden === "/enlaces") {
+    if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
+    const { enlaces, altas } = await datosEnlaces(env);
+    const filas = Object.entries(altas).sort((a, b) => b[1].total - a[1].total)
+      .map(([n, a]) => `• ${n}: ${a.total} altas` + (a.dias[hoyMadrid()] ? ` (hoy ${a.dias[hoyMadrid()]})` : ""));
+    const links = Object.entries(enlaces).map(([n, l]) => `• ${n}: ${l}`);
+    return responder(env, chat, (filas.length ? "Altas por enlace (desde el 14-dic):\n" + filas.join("\n") : "Aún no hay altas contadas.")
+      + (links.length ? "\n\nEnlaces:\n" + links.join("\n") : ""), { parse_mode: undefined });
+  }
+
   if (orden === "/yo") return responder(env, chat, `Tu id de Telegram es \`${chat}\``);
 
   const MANUALES = { "/amazon": "Amazon", "/ali": "AliExpress", "/playasia": "Play-Asia", "/ig": "Instant Gaming" };
@@ -920,6 +930,49 @@ async function rutasTiktok(env, url, req) {
   return null;
 }
 
+// ---------- enlaces de invitación con nombre (para medir anuncios) ----------
+// 14-dic-2026: cada anuncio lleva su propio enlace de invitación al canal; al entrar alguien por él,
+// Telegram manda un chat_member con invite_link.name y aquí se cuenta (KV «alta:<nombre>», «alta:<nombre>:<día>»).
+const ENLACES = ["Meta ads"];   // se crean solos (una vez) y se guardan en KV «enlace:<nombre>»
+
+const hoyMadrid = () => new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Madrid" });
+const sumar = async (env, clave) => env.ALERTAS.put(clave, String((parseInt(await env.ALERTAS.get(clave), 10) || 0) + 1));
+
+async function contarAlta(env, cm) {
+  const antes = cm.old_chat_member && cm.old_chat_member.status, ahora = cm.new_chat_member && cm.new_chat_member.status;
+  const era = antes === "left" || antes === "kicked", es = ["member", "administrator", "creator"].includes(ahora);
+  if (!(era && es)) {
+    if (["member"].includes(antes) && ["left", "kicked"].includes(ahora)) await sumar(env, `baja:${hoyMadrid()}`);
+    return;
+  }
+  const nombre = (cm.invite_link && cm.invite_link.name) || "sin enlace";
+  await sumar(env, `alta:${nombre}`);
+  await sumar(env, `alta:${nombre}:${hoyMadrid()}`);
+}
+
+async function crearEnlaces(env) {
+  for (const nombre of ENLACES) {
+    if (await env.ALERTAS.get("enlace:" + nombre)) continue;
+    const r = await tg(env, "createChatInviteLink", { chat_id: env.CANAL || "@BotinGamer", name: nombre });
+    if (!r.ok) continue;
+    await env.ALERTAS.put("enlace:" + nombre, r.result.invite_link);
+    if (env.ADMIN_ID) await responder(env, env.ADMIN_ID, `🔗 Enlace de invitación «${nombre}» creado: ${r.result.invite_link}\nLas altas que entren por él las ves con /enlaces.`, { parse_mode: undefined });
+  }
+}
+
+async function datosEnlaces(env) {
+  const enlaces = {};
+  for (const k of (await env.ALERTAS.list({ prefix: "enlace:" })).keys) enlaces[k.name.slice(7)] = await env.ALERTAS.get(k.name);
+  const altas = {};
+  for (const k of (await env.ALERTAS.list({ prefix: "alta:" })).keys) {
+    const [nombre, dia] = k.name.slice(5).split(":");
+    altas[nombre] = altas[nombre] || { total: 0, dias: {} };
+    const v = parseInt(await env.ALERTAS.get(k.name), 10) || 0;
+    if (dia) altas[nombre].dias[dia] = v; else altas[nombre].total = v;
+  }
+  return { enlaces, altas };
+}
+
 // ---------- entrada ----------
 
 export default {
@@ -927,7 +980,7 @@ export default {
     const url = new URL(req.url);
     if (url.pathname === "/setup") {
       const w = await tg(env, "setWebhook", {
-        url: `${url.origin}/webhook`, secret_token: await secretoWebhook(env), allowed_updates: ["message", "callback_query"], drop_pending_updates: true,
+        url: `${url.origin}/webhook`, secret_token: await secretoWebhook(env), allowed_updates: ["message", "callback_query", "chat_member"], drop_pending_updates: true,
       });
       const c = await tg(env, "setMyCommands", { commands: [
         { command: "precio", description: "¿Está bien de precio? /precio dualsense" },
@@ -948,12 +1001,19 @@ export default {
         return new Response(String(e.message || e), { status: 502 });
       }
     }
+    if (url.pathname === "/enlaces.json") {
+      return Response.json(await datosEnlaces(env), { headers: { "cache-control": "no-store" } });
+    }
     if (url.pathname === "/manuales.json") {
       return Response.json(await manualesVigentes(env), { headers: { "cache-control": "no-store" } });
     }
     if (url.pathname === "/webhook" && req.method === "POST") {
       if (req.headers.get("X-Telegram-Bot-Api-Secret-Token") !== (await secretoWebhook(env))) return new Response("no", { status: 401 });
       const upd = await req.json();
+      if (upd.chat_member) {
+        try { await contarAlta(env, upd.chat_member); } catch (e) { /* un alta sin contar no importa */ }
+        return new Response("ok");
+      }
       if (upd.callback_query) {
         try { await votar(env, upd.callback_query); } catch (e) { /* un voto perdido no importa */ }
         return new Response("ok");
@@ -974,6 +1034,6 @@ export default {
     return new Response("Botín Gamer · bot de alertas. Escríbenos en https://t.me/BotinGamerBot", { headers: { "content-type": "text/plain; charset=utf-8" } });
   },
   async scheduled(evento, env, ctx) {
-    ctx.waitUntil(Promise.all([repasar(env), repasarStock(env).catch(() => {}), lanzarMotor(env), publicarProgramados(env)]));
+    ctx.waitUntil(Promise.all([repasar(env), repasarStock(env).catch(() => {}), lanzarMotor(env), publicarProgramados(env), crearEnlaces(env).catch(() => {})]));
   },
 };
