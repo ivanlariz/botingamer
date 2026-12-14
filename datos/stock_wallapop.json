@@ -1,51 +1,20 @@
 {
- "cuando": "2026-12-14T22:35:47.210356+00:00",
+ "cuando": "2026-12-14T22:48:42.742732+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 710,
-   "anuncios": 81
+   "mediana": 750,
+   "anuncios": 86
   },
   "PS5 Digital": {
-   "mediana": 704,
-   "anuncios": 24
+   "mediana": 700,
+   "anuncios": 19
   },
   "PS5 Pro": {
-   "mediana": 1125,
+   "mediana": 1150,
    "anuncios": 6
   }
  },
  "anuncios": {
-  "pzpkvdnm05j3": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 Digital",
-   "id": "pzpkvdnm05j3",
-   "titulo": "PlayStation 5 (PS5) Digital Edition",
-   "precio": 600.0,
-   "url": "https://es.wallapop.com/item/playstation-5-ps5-digital-edition-1332379474",
-   "ciudad": "Madrid",
-   "valoraciones": 32,
-   "ventas": 31,
-   "nota": null,
-   "subido": 1796683295498,
-   "segunda_mano": true,
-   "detectado": "2026-12-07T22:48:06.112914+00:00",
-   "fuera": "2026-12-08T19:33:16.877099+00:00"
-  },
-  "3zlmo0qpm2jx": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "3zlmo0qpm2jx",
-   "titulo": "Consola PlayStation 5",
-   "precio": 700.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-1332378593",
-   "ciudad": "Molina de Segura",
-   "valoraciones": 109,
-   "ventas": 397,
-   "nota": null,
-   "subido": 1796682987584,
-   "segunda_mano": true,
-   "detectado": "2026-12-07T22:48:06.112914+00:00"
-  },
   "8z88y5ovv1z3": {
    "tienda": "Wallapop",
    "modelo": "PS5 Pro",
@@ -6292,6 +6261,96 @@
    "subido": 1797274434251,
    "segunda_mano": true,
    "detectado": "2026-12-14T20:36:16.976613+00:00"
+  },
+  "e65q45m2rm6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "e65q45m2rm6o",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 415.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1334742000",
+   "ciudad": "Aranjuez",
+   "valoraciones": 9,
+   "ventas": 5,
+   "nota": null,
+   "subido": 1797287886772,
+   "segunda_mano": true,
+   "detectado": "2026-12-14T22:48:42.742732+00:00"
+  },
+  "vjrel8ypxwzk": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "vjrel8ypxwzk",
+   "titulo": "Consola PlayStation 5 (PS5) con Dualsence PS5",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-dualsence-ps5-1334740891",
+   "ciudad": "Málaga",
+   "valoraciones": 12,
+   "ventas": 16,
+   "nota": null,
+   "subido": 1797287514240,
+   "segunda_mano": true,
+   "detectado": "2026-12-14T22:48:42.742732+00:00"
+  },
+  "w67vqlq5vw6x": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67vqlq5vw6x",
+   "titulo": "PS5 Slim 1TB 2 mandos",
+   "precio": 660.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-1tb-2-mandos-1334730404",
+   "ciudad": "Moncada",
+   "valoraciones": 5,
+   "ventas": 3,
+   "nota": null,
+   "subido": 1797284705755,
+   "segunda_mano": true,
+   "detectado": "2026-12-14T22:48:42.742732+00:00"
+  },
+  "xzoge1egp5j9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "xzoge1egp5j9",
+   "titulo": "Consola Sony PlayStation 5 slim digital CFI-2116.",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-slim-digital-cfi-2116-1334724957",
+   "ciudad": "Quart de Poblet",
+   "valoraciones": 11,
+   "ventas": 8,
+   "nota": null,
+   "subido": 1797283395009,
+   "segunda_mano": true,
+   "detectado": "2026-12-14T22:48:42.742732+00:00"
+  },
+  "3zlmo7vdk2jx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zlmo7vdk2jx",
+   "titulo": "Consola Sony PlayStation 5",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-1334713169",
+   "ciudad": "Coria del Río",
+   "valoraciones": 12,
+   "ventas": 13,
+   "nota": null,
+   "subido": 1797280855656,
+   "segunda_mano": true,
+   "detectado": "2026-12-14T22:48:42.742732+00:00"
+  },
+  "8j383l7rxyz9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8j383l7rxyz9",
+   "titulo": "PS5 FAT CD",
+   "precio": 620.0,
+   "url": "https://es.wallapop.com/item/ps5-fat-cd-1334712458",
+   "ciudad": "Murcia",
+   "valoraciones": 19,
+   "ventas": 30,
+   "nota": null,
+   "subido": 1797280720333,
+   "segunda_mano": true,
+   "detectado": "2026-12-14T22:48:42.742732+00:00"
   }
  }
 }
