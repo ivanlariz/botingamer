@@ -8434,6 +8434,42 @@
   "puntos": 137.1
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0GZ45D83C",
+  "titulo": "Star Wars Galactic Racer PS5",
+  "precio": 34.9,
+  "url_afiliado": "https://www.amazon.es/dp/B0GZ45D83C?tag=botingamer-21",
+  "precio_antes": 59.99,
+  "imagen": "https://m.media-amazon.com/images/I/71PdlA6gx9L._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "deac579a",
+  "slug": "star-wars-galactic-racer-ps5-deac579a",
+  "precio_ref": 59.99,
+  "ref": "pvp",
+  "descuento": 42,
+  "minimo_historico": true,
+  "visto": "2026-12-14T04:33:36.110456+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-13",
+    35.45
+   ],
+   [
+    "2026-12-14",
+    34.9
+   ]
+  ],
+  "ahorro": 25.09,
+  "puntos": 137.0
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_62d13fd11c6f9e0010a56400",
   "titulo": "God of War Ragnarok - PS4 - Standard",
@@ -23607,6 +23643,38 @@
   ],
   "ahorro": 10.95,
   "puntos": 96.7
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0FKGVK6KK",
+  "titulo": "Xbox Mando inalámbrico Ice Breaker Special Edition Series X|S, One, PC y dispositivos habilitados para la nube",
+  "precio": 55.99,
+  "url_afiliado": "https://www.amazon.es/dp/B0FKGVK6KK?tag=botingamer-21",
+  "precio_antes": 79.99,
+  "imagen": "https://m.media-amazon.com/images/I/71Js3hjffrL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox One",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "872b8c97",
+  "slug": "xbox-mando-inalambrico-ice-breaker-special-edition-series-x-872b8c97",
+  "precio_ref": 79.99,
+  "ref": "pvp",
+  "descuento": 30,
+  "minimo_historico": false,
+  "visto": "2026-12-14T04:33:36.110583+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    55.99
+   ]
+  ],
+  "ahorro": 24.0,
+  "puntos": 96.6
  },
  {
   "tienda": "Xtralife",
@@ -97221,38 +97289,6 @@
   "puntos": 35.9
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0GZ7W9PLS",
-  "titulo": "BJXOZ Mando inalámbrico para PS4 Mando, Controlador con USB-C Puerto",
-  "precio": 19.99,
-  "url_afiliado": "https://www.amazon.es/dp/B0GZ7W9PLS?tag=botingamer-21",
-  "precio_antes": 24.99,
-  "imagen": "https://m.media-amazon.com/images/I/61ap-t-HKVL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "PS4",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8470b912",
-  "slug": "bjxoz-mando-inalambrico-para-ps4-mando-controlador-con-usb-c-8470b912",
-  "precio_ref": 24.99,
-  "ref": "pvp",
-  "descuento": 20,
-  "minimo_historico": false,
-  "visto": "2026-12-13T16:33:31.420181+00:00",
-  "desde": "2026-12-13",
-  "historial": [
-   [
-    "2026-12-13",
-    19.99
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 35.8
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1618985",
   "titulo": "PS5 Life is Strange: Reunion™",
@@ -115809,6 +115845,46 @@
    ],
    [
     "2026-12-13",
+    16.45
+   ]
+  ],
+  "ahorro": 3.54,
+  "puntos": 27.2
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0CHVTW5YH",
+  "titulo": "Bluey: El Videojuego - Switch",
+  "precio": 16.45,
+  "url_afiliado": "https://www.amazon.es/dp/B0CHVTW5YH?tag=botingamer-21",
+  "precio_antes": 19.99,
+  "imagen": "https://m.media-amazon.com/images/I/81nfmCBASFL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c41adca4",
+  "slug": "bluey-el-videojuego-switch-c41adca4",
+  "precio_ref": 19.99,
+  "ref": "pvp",
+  "descuento": 18,
+  "minimo_historico": true,
+  "visto": "2026-12-14T04:33:36.110185+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-08",
+    19.99
+   ],
+   [
+    "2026-12-12",
+    19.9
+   ],
+   [
+    "2026-12-14",
     16.45
    ]
   ],
