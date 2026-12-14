@@ -15,7 +15,7 @@ import re
 import shutil
 import subprocess
 import tempfile
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -510,7 +510,17 @@ def guion_gratis() -> tuple[list, str]:
     import json
     g = json.loads((config.DATOS / "gratis.json").read_text(encoding="utf-8"))
     juegos = [j for lista in g.values() if isinstance(lista, list) for j in lista if isinstance(j, dict) and j.get("estado") == "ahora" and j.get("imagen")]
-    juegos.sort(key=lambda j: -(j.get("valor") or 0))
+    # vídeo diario: solo si hay algún juego gratis nuevo en las últimas 24 h (si no, sería el de ayer repetido);
+    # los nuevos van primero y luego los de más valor
+    hace_un_dia = datetime.now(ZoneInfo(config.ZONA)) - timedelta(hours=24)
+    def _nuevo(j):
+        try:
+            return datetime.fromisoformat(j["desde"].replace("Z", "+00:00")) >= hace_un_dia
+        except (KeyError, TypeError, ValueError, AttributeError):
+            return False
+    if not any(_nuevo(j) for j in juegos):
+        raise RuntimeError("no hay juegos gratis nuevos desde ayer")
+    juegos.sort(key=lambda j: (not _nuevo(j), -(j.get("valor") or 0)))
     juegos = juegos[:4]
     total = sum(j.get("valor") or 0 for j in juegos)
     escenas = []
@@ -519,7 +529,7 @@ def guion_gratis() -> tuple[list, str]:
     d.text((W // 2, y + 10), "para quedártelos para siempre", font=_f("Barlow-Bold.ttf", 58), fill=BLANCO, anchor="mt")
     if total:
         _pastilla(d, f"{_e(round(total))} EN JUEGOS, A 0 €", y + 150, VERDE, BLANCO, 66)
-    escenas.append((im, f"Juegos gratis para quedártelos para siempre. Esta semana hay {len(juegos)}"
+    escenas.append((im, f"Juegos gratis para quedártelos para siempre. Hoy hay {len(juegos)}"
                         + (f", que valen {_num(round(total))} euros." if total else ".")))
     for j in juegos:
         im, d = _base()
@@ -1050,9 +1060,11 @@ FORMATOS = {"parte-ps5": guion_parte_ps5, "promo-stock": guion_promo_stock, "top
             "sorteo": guion_sorteo}
 
 # qué sale cada día (0 = lunes); el parte de PS5 solo a mano (python -m motor.video parte-ps5).
-# El viernes, juegos gratis: Epic cambia el suyo el jueves por la tarde.
 SEMANA = {0: "top-chollos", 1: "precio-ps5", 2: "top-chollos", 3: "precio-switch-2",
-          4: "gratis", 5: "joyas", 6: "precio-xbox-series-x"}
+          4: "top-chollos", 5: "joyas", 6: "precio-xbox-series-x"}
+# Además, cada mañana el de juegos gratis (es lo que más se comparte y se guarda); se salta si no hay
+# ninguno nuevo desde ayer.
+DIARIOS = ["gratis"]
 
 
 def _guion(formato: str):
@@ -1109,7 +1121,7 @@ def diario(formatos: list[str] | None = None) -> None:
     descargarlos en el móvil y subirlos a TikTok, Reels y Shorts."""
     import requests
     hoy = datetime.now(ZoneInfo(config.ZONA))
-    formatos = formatos or [SEMANA[hoy.weekday()]]
+    formatos = formatos or list(dict.fromkeys([SEMANA[hoy.weekday()]] + DIARIOS))
     for formato in formatos:
         try:
             destino = generar(formato)
