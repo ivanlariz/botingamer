@@ -2630,38 +2630,6 @@
   "puntos": 163.3
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0GNM9S22Q",
-  "titulo": "Steelseries Aerox 3 Wireless Gen 2: Ratón Gaming de 68 g, Tasa de Sondeo: 4K, Sensor Óptico: 26 000 dpi, Batería: 200 h, Clasificación IP54, 80 M de Clics, RGB, Deslizadores 100% PTFE, Shadow",
-  "precio": 51.22,
-  "url_afiliado": "https://www.amazon.es/dp/B0GNM9S22Q?tag=botingamer-21",
-  "precio_antes": 90.9,
-  "imagen": "https://m.media-amazon.com/images/I/615wuXJiVuL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "54b97604",
-  "slug": "steelseries-aerox-3-wireless-gen-2-raton-gaming-de-68-g-tasa-54b97604",
-  "precio_ref": 90.9,
-  "ref": "pvp",
-  "descuento": 44,
-  "minimo_historico": false,
-  "visto": "2026-12-14T20:36:28.706568+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    51.22
-   ]
-  ],
-  "ahorro": 39.68,
-  "puntos": 163.1
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "64514",
   "titulo": "Metro: Exodus Edición Limitada Aurora",
@@ -96011,6 +95979,46 @@
    ]
   ],
   "ahorro": 4.73,
+  "puntos": 27.9
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1607895",
+  "titulo": "Xbox Series X Avatar: Frontiers of Pandora (From the Ashes Edition)",
+  "precio": 19.75,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1607895)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_xbox-series-xors-avatar-frontiers-of-pandora-from-the-ashes-edition-1607895.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_163430940/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Xbox Series",
+  "ean": "3307216307976",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "583948c1",
+  "slug": "xbox-series-x-avatar-frontiers-of-pandora-from-the-ashes-edi-583948c1",
+  "precio_ref": 23.9,
+  "ref": "historial",
+  "descuento": 17,
+  "minimo_historico": true,
+  "visto": "2026-12-14T21:34:10.563693+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-04",
+    23.99
+   ],
+   [
+    "2026-12-13",
+    23.9
+   ],
+   [
+    "2026-12-14",
+    19.75
+   ]
+  ],
+  "ahorro": 4.15,
   "puntos": 27.9
  },
  {
