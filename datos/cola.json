@@ -39147,7 +39147,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-13T13:18:16.074738+00:00",
+  "visto": "2026-12-14T01:33:05.242406+00:00",
   "desde": "2026-12-11",
   "historial": [
    [
@@ -39186,7 +39186,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-13T13:18:16.074766+00:00",
+  "visto": "2026-12-14T01:33:05.242453+00:00",
   "desde": "2026-12-11",
   "historial": [
    [
@@ -96535,44 +96535,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "8023171047591",
-  "titulo": "Wuchang Fallen Feathers PS5 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/198788-wuchang_fallen_feathers_ps5_sp_264157-8023171047591.html",
-  "precio_antes": 36.95,
-  "imagen": "https://www.todoconsolas.com/400141-large_default/wuchang_fallen_feathers_ps5_sp_264157.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "8023171047591",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5224f47f",
-  "slug": "wuchang-fallen-feathers-ps5-sp-5224f47f",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-13T13:18:16.074845+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-11",
-    29.95
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 31.6
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "4020628533243",
   "titulo": "Hellraiser Revival Day One Edition KC Switch 2 (SP)",
   "precio": 29.95,
@@ -96597,6 +96559,48 @@
   "historial": [
    [
     "2026-12-12",
+    29.95
+   ]
+  ],
+  "ahorro": 7.0,
+  "puntos": 31.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8023171047591",
+  "titulo": "Wuchang Fallen Feathers PS5 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/198788-wuchang_fallen_feathers_ps5_sp_264157-8023171047591.html",
+  "precio_antes": 36.95,
+  "imagen": "https://www.todoconsolas.com/400141-large_default/wuchang_fallen_feathers_ps5_sp_264157.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8023171047591",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5224f47f",
+  "slug": "wuchang-fallen-feathers-ps5-sp-5224f47f",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ],
+   [
+    "Xtralife",
+    36.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-14T01:33:05.242537+00:00",
+  "desde": "2026-12-11",
+  "historial": [
+   [
+    "2026-12-11",
     29.95
    ]
   ],
