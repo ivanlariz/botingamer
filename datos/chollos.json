@@ -1,6 +1,40 @@
 [
  {
   "tienda": "MediaMarkt",
+  "id_tienda": "1540528",
+  "titulo": "Alfombrilla gaming - Logitech G G840, Base antideslizante, Negro",
+  "precio": 30.57,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1540528)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_alfombrilla-gaming-logitech-g-g840-base-antideslizante-negro-1540528.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_97534904/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "5099206104310",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ec811749",
+  "slug": "alfombrilla-gaming-logitech-g-g840-base-antideslizante-negro-ec811749",
+  "precio_ref": 43.39,
+  "ref": "tienda",
+  "descuento": 30,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    43.39
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-14T17:33:10.435595+00:00",
+  "desde": "2026-12-13",
+  "ahorro": 12.82,
+  "puntos": 78.8,
+  "publicado": "2026-12-14T19:21:39.315695+01:00"
+ },
+ {
+  "tienda": "MediaMarkt",
   "id_tienda": "1595257",
   "titulo": "Ratón gaming - Krom Klever, Inalámbrico, 10.000 ppp, 6 botones, Sensor óptico Pixart PMW3325 de gran precisión, Blanco",
   "precio": 18.1,
@@ -7493,44 +7527,6 @@
   "ahorro": 49.96,
   "puntos": 129.7,
   "publicado": "2026-12-09T13:51:33.864131+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1540528",
-  "titulo": "Alfombrilla gaming - Logitech G G840, Base antideslizante, Negro",
-  "precio": 36.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1540528)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_alfombrilla-gaming-logitech-g-g840-base-antideslizante-negro-1540528.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_97534904/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5099206104310",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ec811749",
-  "slug": "alfombrilla-gaming-logitech-g-g840-base-antideslizante-negro-ec811749",
-  "precio_ref": 43.39,
-  "ref": "tienda",
-  "descuento": 15,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "Beep",
-    43.39
-   ],
-   [
-    "PCbox",
-    43.39
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T09:33:48.970295+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 6.4,
-  "puntos": 30.0,
-  "publicado": "2026-12-09T13:34:14.166308+01:00"
  },
  {
   "tienda": "Beep",
