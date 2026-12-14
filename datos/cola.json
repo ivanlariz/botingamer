@@ -1670,45 +1670,6 @@
  },
  {
   "tienda": "Wakkap",
-  "id_tienda": "pv_5f86cf6f1e0490001aa9fcf7_used",
-  "titulo": "Marvel Spider-Man: Miles Morales - PS4 - Standard - Used (segunda mano)",
-  "precio": 24.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998479544&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/60613779a19e3719726be9a9/00197581500697----1--1200x1200.jpg",
-  "categoria": "game",
-  "plataforma": "PS4",
-  "ean": "0711719820024",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f2daa4c4",
-  "slug": "marvel-spider-man-miles-morales-ps4-standard-used-segunda-ma-f2daa4c4",
-  "precio_ref": 54.95,
-  "ref": "tienda",
-  "descuento": 55,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    54.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-14T01:03:28.805106+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    24.9
-   ]
-  ],
-  "ahorro": 30.05,
-  "puntos": 189.0
- },
- {
-  "tienda": "Wakkap",
   "id_tienda": "pv_67b5f492674d7d46827e0da9",
   "titulo": "Lost Soul Aside - PS5 - Standard",
   "precio": 24.9,
@@ -4238,6 +4199,38 @@
   ],
   "ahorro": 32.79,
   "puntos": 165.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "64349",
+  "titulo": "Kingdom Hearts III",
+  "precio": 12.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64349)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fkingdom-hearts-iii%2F64349)",
+  "precio_antes": 29.99,
+  "imagen": "https://static.xtralife.com/conversions/PJCN-WPP2330092-fullhd_w1920_h1080_q75-kinddomhearts3-1621941450.png",
+  "categoria": "Juegos",
+  "plataforma": "Xbox One",
+  "ean": "5021290068773",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d7d346c6",
+  "slug": "kingdom-hearts-iii-d7d346c6",
+  "precio_ref": 29.99,
+  "ref": "pvp",
+  "descuento": 57,
+  "minimo_historico": false,
+  "visto": "2026-12-14T11:48:53.867419+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    12.95
+   ]
+  ],
+  "ahorro": 17.04,
+  "puntos": 164.9
  },
  {
   "tienda": "MediaMarkt",
