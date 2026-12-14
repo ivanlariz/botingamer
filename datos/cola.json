@@ -338,44 +338,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "95762",
-  "titulo": "House of the Dead 1 - Standard Edition",
-  "precio": 17.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-95762)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fhouse-of-the-dead-1-standard-edition%2F95762)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/PJC3-9RWX642955-fullhd_w1920_h1080_q75-hotdps5v2-1745831729.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "3701529503023",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "54389e6a",
-  "slug": "house-of-the-dead-1-standard-edition-54389e6a",
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 60,
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-14T05:49:36.493848+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    17.99
-   ]
-  ],
-  "ahorro": 26.96,
-  "puntos": 199.8
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "95764",
   "titulo": "Astérix & Obelix XXL 2",
   "precio": 17.99,
@@ -3741,6 +3703,42 @@
   "puntos": 120.5
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0FGKFFCJP",
+  "titulo": "EA SPORTS FC 26 Standard Edition Switch 2 | Cartucho | Videojuegos | Castellano",
+  "precio": 16.45,
+  "url_afiliado": "https://www.amazon.es/dp/B0FGKFFCJP?tag=botingamer-21",
+  "precio_antes": 29.99,
+  "imagen": "https://m.media-amazon.com/images/I/81+yxzDh0dL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ae0c39f0",
+  "slug": "ea-sports-fc-26-standard-edition-switch-2-cartucho-videojueg-ae0c39f0",
+  "precio_ref": 29.99,
+  "ref": "pvp",
+  "descuento": 45,
+  "minimo_historico": true,
+  "visto": "2026-12-14T14:33:28.459692+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-13",
+    19.9
+   ],
+   [
+    "2026-12-14",
+    16.45
+   ]
+  ],
+  "ahorro": 13.54,
+  "puntos": 120.5
+ },
+ {
   "tienda": "Instant Gaming",
   "id_tienda": "10495",
   "titulo": "OlliOlli World - XBOX One & XBOX Series X|S",
@@ -4863,6 +4861,78 @@
   "puntos": 105.9
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0FSSHFQ9R",
+  "titulo": "Resident Evil Requiem PS5",
+  "precio": 54.46,
+  "url_afiliado": "https://www.amazon.es/dp/B0FSSHFQ9R?tag=botingamer-21",
+  "precio_antes": 79.99,
+  "imagen": "https://m.media-amazon.com/images/I/61PzOw4J6SL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c183f80c",
+  "slug": "resident-evil-requiem-ps5-c183f80c",
+  "precio_ref": 79.99,
+  "ref": "pvp",
+  "descuento": 32,
+  "minimo_historico": true,
+  "visto": "2026-12-14T14:33:28.459514+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-09",
+    65.99
+   ],
+   [
+    "2026-12-09",
+    64.99
+   ],
+   [
+    "2026-12-14",
+    54.46
+   ]
+  ],
+  "ahorro": 25.53,
+  "puntos": 104.9
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0G7L9ZPX1",
+  "titulo": "PRAGMATA - PS5",
+  "precio": 39.59,
+  "url_afiliado": "https://www.amazon.es/dp/B0G7L9ZPX1?tag=botingamer-21",
+  "precio_antes": 59.99,
+  "imagen": "https://m.media-amazon.com/images/I/81+a5UDeOlL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a593fbff",
+  "slug": "pragmata-ps5-a593fbff",
+  "precio_ref": 59.99,
+  "ref": "pvp",
+  "descuento": 34,
+  "minimo_historico": false,
+  "visto": "2026-12-14T14:33:28.459818+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    39.59
+   ]
+  ],
+  "ahorro": 20.4,
+  "puntos": 104.2
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "96862",
   "titulo": "Clair Obscur: Expedition 33",
@@ -5970,6 +6040,42 @@
   ],
   "ahorro": 174.7,
   "puntos": 93.0
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0GTBVX67G",
+  "titulo": "Turtle Beach Rematch Core Mando de juegos con cable con licencia XBOX & PC",
+  "precio": 18.93,
+  "url_afiliado": "https://www.amazon.es/dp/B0GTBVX67G?tag=botingamer-21",
+  "precio_antes": 29.99,
+  "imagen": "https://m.media-amazon.com/images/I/71f4VKcUVsL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox One",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "76773fa3",
+  "slug": "turtle-beach-rematch-core-mando-de-juegos-con-cable-con-lice-76773fa3",
+  "precio_ref": 29.99,
+  "ref": "pvp",
+  "descuento": 37,
+  "minimo_historico": true,
+  "visto": "2026-12-14T14:33:28.459558+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-08",
+    24.9
+   ],
+   [
+    "2026-12-14",
+    18.93
+   ]
+  ],
+  "ahorro": 11.06,
+  "puntos": 92.1
  },
  {
   "tienda": "MediaMarkt",
@@ -7468,6 +7574,44 @@
   "puntos": 82.3
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5021290099784",
+  "titulo": "Fantasian Neo Dimension PS5 (SP)",
+  "precio": 17.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/217943-fantasian_neo_dimension_ps5_sp_284696-5021290099784.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/463066-large_default/fantasian_neo_dimension_ps5_sp_284696.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5021290099784",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1d24ee56",
+  "slug": "fantasian-neo-dimension-ps5-sp-1d24ee56",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 40,
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-14T14:33:28.460139+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    17.95
+   ]
+  ],
+  "ahorro": 12.0,
+  "puntos": 82.1
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1603145",
   "titulo": "Monitor gaming - Samsung Odyssey G6 G60SF LS27FG602SUXEN, 27\" QHD, 500 Hz, 0.03 ms, OLED, Altura ajustable, Plata",
@@ -8511,6 +8655,42 @@
   ],
   "ahorro": 13.01,
   "puntos": 73.9
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4020628538163",
+  "titulo": "Hot Wheels Infinite Rush KC Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/205305-hot_wheels_infinite_rush_kc_switch_2_sp_269646-4020628538163.html",
+  "precio_antes": 44.95,
+  "imagen": "https://www.todoconsolas.com/417972-large_default/hot_wheels_infinite_rush_kc_switch_2_sp_269646.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "4020628538163",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "74fe61f0",
+  "slug": "hot-wheels-infinite-rush-kc-switch-2-sp-74fe61f0",
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "minimo_historico": true,
+  "visto": "2026-12-14T14:33:28.460186+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-08",
+    36.95
+   ],
+   [
+    "2026-12-14",
+    29.95
+   ]
+  ],
+  "ahorro": 15.0,
+  "puntos": 73.2
  },
  {
   "tienda": "MediaMarkt",
@@ -11576,6 +11756,84 @@
    ]
   ],
   "ahorro": 40.71,
+  "puntos": 63.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4020628538187",
+  "titulo": "Hot Wheels Infinite Rush PS5 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/205255-hot_wheels_infinite_rush_ps5_sp_269644-4020628538187.html",
+  "precio_antes": 42.95,
+  "imagen": "https://www.todoconsolas.com/417868-large_default/hot_wheels_infinite_rush_ps5_sp_269644.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "4020628538187",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a8543035",
+  "slug": "hot-wheels-infinite-rush-ps5-sp-a8543035",
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 30,
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-14T14:33:28.460163+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-08",
+    34.95
+   ],
+   [
+    "2026-12-14",
+    29.95
+   ]
+  ],
+  "ahorro": 13.0,
+  "puntos": 63.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4020628538170",
+  "titulo": "Hot Wheels Infinite Rush Xbox Series (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-xbox-series/205303-hot_wheels_infinite_rush_xbox_series_sp_269645-4020628538170.html",
+  "precio_antes": 42.95,
+  "imagen": "https://www.todoconsolas.com/417968-large_default/hot_wheels_infinite_rush_xbox_series_sp_269645.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "4020628538170",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8ed1d1bd",
+  "slug": "hot-wheels-infinite-rush-xbox-series-sp-8ed1d1bd",
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 30,
+  "minimo_historico": true,
+  "visto": "2026-12-14T14:33:28.460209+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-08",
+    34.95
+   ],
+   [
+    "2026-12-14",
+    29.95
+   ]
+  ],
+  "ahorro": 13.0,
   "puntos": 63.4
  },
  {
@@ -49547,45 +49805,6 @@
    ]
   ],
   "ahorro": 3.54,
-  "puntos": 18.2
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_62ac77e4d61a8b001172ba8c",
-  "titulo": "Hogwarts Legacy - PS5 - Standard",
-  "precio": 19.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998481870&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/62ac77c0d61a8b001172ba88/ps4shol-1.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "5051893242614",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5655fe5d",
-  "slug": "hogwarts-legacy-ps5-standard-5655fe5d",
-  "precio_ref": 22.95,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "TodoConsolas",
-  "otras": [
-   [
-    "TodoConsolas",
-    22.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-14T14:02:51.648161+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    19.9
-   ]
-  ],
-  "ahorro": 3.05,
   "puntos": 18.2
  },
  {
