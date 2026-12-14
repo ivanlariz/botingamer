@@ -1628,9 +1628,10 @@ def generar():
     escribir("/privacidad/", pagina_privacidad())
     escribir("/terminos/", pagina_terminos())
     escribir("/cookies/", pagina_cookies())
-    if getattr(config, "SORTEO", None):
+    sorteo = (getattr(config, "SORTEO", None) or {}).get("publicar")
+    if sorteo:
         escribir("/sorteo/", pagina_sorteo())
-    urls = (["/sorteo/"] if getattr(config, "SORTEO", None) else []) + ["/", "/alertas/", "/juegos-gratis/", "/stock-ps5/", "/mejores-chollos-semana/", "/afiliacion/", "/aviso-legal/", "/privacidad/", "/terminos/", "/cookies/"] + rutas_blog
+    urls = (["/sorteo/"] if sorteo else []) + ["/", "/alertas/", "/juegos-gratis/", "/stock-ps5/", "/mejores-chollos-semana/", "/afiliacion/", "/aviso-legal/", "/privacidad/", "/terminos/", "/cookies/"] + rutas_blog
 
     modelos = cargar(CONSOLAS, {})
     fotos = cargar(config.DATOS / "consolas_fotos.json", dict(FOTOS_CONSOLAS))

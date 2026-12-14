@@ -29,6 +29,7 @@ LEGAL_FECHA = "6 de diciembre de 2026"
 
 # Sorteo en curso (bases en /sorteo/). None = no hay sorteo y la página no se publica.
 SORTEO = {
+    "publicar": False,   # bases pendientes de aprobar: a True para sacar /sorteo/ en la web
     "premio": "una tarjeta regalo de Nintendo eShop de 50 € (código digital para la eShop de España)",
     "premio_corto": "tarjeta eShop de 50 €",
     "inicio": "11 de diciembre de 2026",
