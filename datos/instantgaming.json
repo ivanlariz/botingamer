@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-14T16:32:36.380547+00:00",
+ "cuando": "2026-12-14T19:32:52.558921+00:00",
  "ofertas": [
   {
    "id": "12335",
@@ -34,22 +34,6 @@
    "imagen": "https://gaming-cdn.com/images/products/4732/616x353/rover-rescue-pc-juego-steam-cover.jpg?v=1716392912"
   },
   {
-   "id": "8867",
-   "url": "https://www.instant-gaming.com/es/8867-comprar-hearts-of-iron-iii-axis-minors-vehicle-pack-pc-juego-steam/",
-   "titulo": "Hearts of Iron III: Axis Minors Vehicle Pack - PC (Steam)",
-   "precio": 0.99,
-   "descuento": 50,
-   "imagen": "https://gaming-cdn.com/images/products/8867/616x353/hearts-of-iron-iii-axis-minors-vehicle-pack-pc-juego-steam-cover.jpg?v=1652800914"
-  },
-  {
-   "id": "14275",
-   "url": "https://www.instant-gaming.com/es/14275-comprar-arkanoid-eternal-battle-xbox-series-x-s-xbox-one-juego-microsoft-store/",
-   "titulo": "Arkanoid Eternal Battle - XBOX One & XBOX Series X|S",
-   "precio": 9.99,
-   "descuento": 50,
-   "imagen": "https://gaming-cdn.com/images/products/14275/616x353/arkanoid-eternal-battle-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1738596133"
-  },
-  {
    "id": "14655",
    "url": "https://www.instant-gaming.com/es/14655-comprar-mato-anomalies-xbox-series-x-s-xbox-one-juego-microsoft-store/",
    "titulo": "Mato Anomalies - XBOX One & XBOX Series X|S",
@@ -58,12 +42,20 @@
    "imagen": "https://gaming-cdn.com/images/products/14655/616x353/mato-anomalies-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1738333511"
   },
   {
-   "id": "22202",
-   "url": "https://www.instant-gaming.com/es/22202-comprar-magin-the-rat-project-stories-pc-steam/",
-   "titulo": "Magin: The Rat Project Stories - PC (Steam)",
-   "precio": 2.99,
-   "descuento": 85,
-   "imagen": "https://gaming-cdn.com/images/products/22202/616x353/magin-the-rat-project-stories-pc-steam-cover.jpg?v=1777542268"
+   "id": "8842",
+   "url": "https://www.instant-gaming.com/es/8842-comprar-europa-universalis-iv-sounds-from-the-community-kairis-soundtrack-pc-mac-juego-steam/",
+   "titulo": "Europa Universalis IV: Sounds from the community - Kairis Soundtrack - PC & Mac (Steam)",
+   "precio": 0.99,
+   "descuento": 60,
+   "imagen": "https://gaming-cdn.com/images/products/8842/616x353/europa-universalis-iv-sounds-from-the-community-kairis-soundtrack-pc-mac-juego-steam-cover.jpg?v=1743430015"
+  },
+  {
+   "id": "23128",
+   "url": "https://www.instant-gaming.com/es/23128-comprar-gaucho-and-the-grassland-pc-steam/",
+   "titulo": "Gaucho and the Grassland - PC (Steam)",
+   "precio": 9.49,
+   "descuento": 51,
+   "imagen": "https://gaming-cdn.com/images/products/23128/616x353/gaucho-and-the-grassland-pc-steam-cover.jpg?v=1783075161"
   },
   {
    "id": "14057",
@@ -138,12 +130,36 @@
    "imagen": "https://gaming-cdn.com/images/products/10495/616x353/olliolli-world-xbox-one-xbox-series-x-s-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739378249"
   },
   {
+   "id": "8867",
+   "url": "https://www.instant-gaming.com/es/8867-comprar-hearts-of-iron-iii-axis-minors-vehicle-pack-pc-juego-steam/",
+   "titulo": "Hearts of Iron III: Axis Minors Vehicle Pack - PC (Steam)",
+   "precio": 0.99,
+   "descuento": 50,
+   "imagen": "https://gaming-cdn.com/images/products/8867/616x353/hearts-of-iron-iii-axis-minors-vehicle-pack-pc-juego-steam-cover.jpg?v=1652800914"
+  },
+  {
    "id": "15607",
    "url": "https://www.instant-gaming.com/es/15607-comprar-train-simulator-new-haven-fl9-loco-pc-juego-steam/",
    "titulo": "Train Simulator: New Haven FL9 Loco - PC (Steam)",
    "precio": 3.99,
    "descuento": 71,
    "imagen": "https://gaming-cdn.com/images/products/15607/616x353/train-simulator-new-haven-fl9-loco-pc-juego-steam-cover.jpg?v=1703072459"
+  },
+  {
+   "id": "14275",
+   "url": "https://www.instant-gaming.com/es/14275-comprar-arkanoid-eternal-battle-xbox-series-x-s-xbox-one-juego-microsoft-store/",
+   "titulo": "Arkanoid Eternal Battle - XBOX One & XBOX Series X|S",
+   "precio": 9.99,
+   "descuento": 50,
+   "imagen": "https://gaming-cdn.com/images/products/14275/616x353/arkanoid-eternal-battle-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1738596133"
+  },
+  {
+   "id": "22202",
+   "url": "https://www.instant-gaming.com/es/22202-comprar-magin-the-rat-project-stories-pc-steam/",
+   "titulo": "Magin: The Rat Project Stories - PC (Steam)",
+   "precio": 2.99,
+   "descuento": 85,
+   "imagen": "https://gaming-cdn.com/images/products/22202/616x353/magin-the-rat-project-stories-pc-steam-cover.jpg?v=1777542268"
   },
   {
    "id": "21925",
@@ -194,28 +210,12 @@
    "imagen": "https://gaming-cdn.com/images/products/13400/616x353/dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739359692"
   },
   {
-   "id": "8842",
-   "url": "https://www.instant-gaming.com/es/8842-comprar-europa-universalis-iv-sounds-from-the-community-kairis-soundtrack-pc-mac-juego-steam/",
-   "titulo": "Europa Universalis IV: Sounds from the community - Kairis Soundtrack - PC & Mac (Steam)",
-   "precio": 0.99,
-   "descuento": 60,
-   "imagen": "https://gaming-cdn.com/images/products/8842/616x353/europa-universalis-iv-sounds-from-the-community-kairis-soundtrack-pc-mac-juego-steam-cover.jpg?v=1743430015"
-  },
-  {
    "id": "14683",
    "url": "https://www.instant-gaming.com/es/14683-comprar-the-expanse-a-telltale-series-deluxe-edition-deluxe-edition-xbox-one-juego-microsoft-store-estados-unidos/",
    "titulo": "The Expanse: A Telltale Series - Deluxe Edition - XBOX One",
    "precio": 9.99,
    "descuento": 64,
    "imagen": "https://gaming-cdn.com/images/products/14683/616x353/the-expanse-a-telltale-series-deluxe-edition-deluxe-edition-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1749408972"
-  },
-  {
-   "id": "23128",
-   "url": "https://www.instant-gaming.com/es/23128-comprar-gaucho-and-the-grassland-pc-steam/",
-   "titulo": "Gaucho and the Grassland - PC (Steam)",
-   "precio": 9.49,
-   "descuento": 51,
-   "imagen": "https://gaming-cdn.com/images/products/23128/616x353/gaucho-and-the-grassland-pc-steam-cover.jpg?v=1783075161"
   },
   {
    "id": "15004",
