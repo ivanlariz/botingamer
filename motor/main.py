@@ -141,8 +141,12 @@ def elegir_variados(candidatos: list[dict], n: int) -> list[dict]:
         # Igual con Carrefour (aprobado en Awin el 10-dic-2026): si hay uno en la cola, sale pronto.
         prioritaria = next((c for c in libres if c["tienda"] in config.TIENDAS_PRIORITARIAS
                             and c["tienda"] not in ultimas[-3:]), None)
+        # AliExpress (14-dic-2026: 1 pedido con 15 clics, convierte mucho mejor que Amazon): uno cada 4 posts
+        ali = next((c for c in libres if c["tienda"] == "AliExpress"), None)
         if amazon and "Amazon" not in ultimas[-3:]:
             c = amazon
+        elif ali and "AliExpress" not in ultimas[-4:]:
+            c = ali
         elif prioritaria:
             c = prioritaria
         else:

@@ -27,6 +27,9 @@ BUSQUEDAS = [
     "auriculares gaming", "teclado mecanico gaming", "raton gaming", "alfombrilla gaming",
     "dock nintendo switch", "funda nintendo switch", "accesorios steam deck",
     "retrotink", "cable euroconector rgb", "amiibo", "evercade",
+    # 14-dic-2026: más consolas retro (7 % de comisión) y periféricos con salida
+    "rg35xx", "rg40xx", "powkiddy", "game stick 4k", "consola retro hdmi", "gamesir", "flydigi",
+    "mando steam deck", "volante gaming", "auriculares inalambricos gaming",
 ]
 RETRO = re.compile(r"evercade|anbernic|miyoo|retroid|powkiddy|trimui|retro|euroconector|scart", re.I)
 VENTAS_MINIMAS = 30  # productos con algo de historial de ventas

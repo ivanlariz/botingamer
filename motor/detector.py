@@ -128,7 +128,8 @@ def analizar(productos: list[Producto]) -> list[dict]:
             referencia = statistics.median(precios)
         descuento = round((1 - precio / referencia) * 100) if referencia else 0
         tienda_ref = None
-        if not (config.DESCUENTO_MINIMO <= descuento <= config.DESCUENTO_MAXIMO):
+        minimo = config.DESCUENTO_MINIMO_ALIEXPRESS if p.tienda == "AliExpress" else config.DESCUENTO_MINIMO
+        if not (minimo <= descuento <= config.DESCUENTO_MAXIMO):
             # sin rebaja propia: chollo si es bastante más barato que en todas las demás tiendas
             otras = {t: pr for t, pr in por_ean.get(p.ean, {}).items() if t != p.tienda} if p.ean else {}
             if not otras:
