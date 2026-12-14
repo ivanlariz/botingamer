@@ -100,7 +100,7 @@ TD_SITIO = 3510234
 AWIN_ID = 1306523
 AFILIADOS_AWIN = {
     "game.es": (131155, False), "carrefour.es": (25399, True), "todoconsolas.com": (106903, False),
-    "pccomponentes.com": (20982, False), "fnac.es": (77630, False), "wakkap.com": (17091, True),
+    "pccomponentes.com": (20982, False), "wakkap.com": (17091, True),
 }
 AMAZON_TAG = "botingamer-21"
 
@@ -120,7 +120,7 @@ SIN_AFILIACION = {"TodoConsolas"}   # Carrefour aprobado en Awin el 10-dic-2026
 # Orden entre tiendas (petición 10-dic-2026): primero Carrefour (afiliado ya aprobado) y al final las
 # que aún no nos han aceptado en Awin. Al aprobar una, sácala de TIENDAS_SIN_APROBAR.
 TIENDAS_PRIORITARIAS = {"Carrefour"}
-TIENDAS_SIN_APROBAR = {"GAME", "TodoConsolas", "PcComponentes", "Fnac"}
+TIENDAS_SIN_APROBAR = {"GAME", "TodoConsolas", "PcComponentes"}   # Fnac nos rechazó (14-dic-2026)
 
 
 def rango_tienda(tienda: str) -> int:
