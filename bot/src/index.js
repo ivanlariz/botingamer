@@ -954,7 +954,7 @@ async function crearEnlaces(env) {
   for (const nombre of ENLACES) {
     if (await env.ALERTAS.get("enlace:" + nombre)) continue;
     const r = await tg(env, "createChatInviteLink", { chat_id: env.CANAL || "@BotinGamer", name: nombre });
-    if (!r.ok) continue;
+    if (!r.ok) { await env.ALERTAS.put("enlace-error", `${nombre}: ${r.description || "sin respuesta"}`, { expirationTtl: 86400 }); continue; }
     await env.ALERTAS.put("enlace:" + nombre, r.result.invite_link);
     if (env.ADMIN_ID) await responder(env, env.ADMIN_ID, `🔗 Enlace de invitación «${nombre}» creado: ${r.result.invite_link}\nLas altas que entren por él las ves con /enlaces.`, { parse_mode: undefined });
   }
@@ -970,7 +970,7 @@ async function datosEnlaces(env) {
     const v = parseInt(await env.ALERTAS.get(k.name), 10) || 0;
     if (dia) altas[nombre].dias[dia] = v; else altas[nombre].total = v;
   }
-  return { enlaces, altas };
+  return { enlaces, altas, error: await env.ALERTAS.get("enlace-error") };
 }
 
 // ---------- entrada ----------

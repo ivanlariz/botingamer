@@ -953,6 +953,11 @@ caja.addEventListener("click",function(e){{var b=e.target.closest("[data-ck]");i
 try{{localStorage.setItem(K,b.dataset.ck)}}catch(_){{}}caja.hidden=true;if(b.dataset.ck==="si")cargar();}});
 document.getElementById("tg-ck-cambiar").addEventListener("click",function(){{
 try{{localStorage.removeItem(K)}}catch(_){{}}if(cargado){{location.reload();return}}caja.hidden=false;}});
+// enlace de invitación propio por origen (?o=meta en el anuncio): Telegram cuenta las altas de cada enlace
+var ENL={json.dumps(getattr(config, "ENLACES_TG", {}))},o=new URLSearchParams(location.search).get("o");
+try{{if(o)localStorage.setItem("bg_o",o);else o=localStorage.getItem("bg_o")}}catch(_){{}}
+if(o&&ENL[o])document.querySelectorAll('[data-evento="canal"]').forEach(function(a){{
+a.href=ENL[o];a.dataset.tg="tg://join?invite="+ENL[o].split("/+")[1];}});
 var movil=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
 function ir(a){{
 if(!movil||!a.dataset.tg){{location.href=a.href;return}}
