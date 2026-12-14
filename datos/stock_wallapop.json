@@ -1,13 +1,17 @@
 {
- "cuando": "2026-12-14T03:47:41.194351+00:00",
+ "cuando": "2026-12-14T04:03:02.313220+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 800,
-   "anuncios": 20
-  },
   "PS5 con lector": {
    "mediana": 720,
    "anuncios": 87
+  },
+  "PS5 Pro": {
+   "mediana": 900,
+   "anuncios": 3
+  },
+  "PS5 Digital": {
+   "mediana": 750,
+   "anuncios": 19
   }
  },
  "anuncios": {
@@ -6665,6 +6669,21 @@
    "subido": 1797206937506,
    "segunda_mano": true,
    "detectado": "2026-12-14T02:18:14.063036+00:00"
+  },
+  "nz087lm90d6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nz087lm90d6o",
+   "titulo": "Consola PlayStation 5 (PS5) estándar con lector",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-estandar-con-lector-1334430827",
+   "ciudad": "Feás",
+   "valoraciones": 62,
+   "ventas": 99,
+   "nota": null,
+   "subido": 1797218003908,
+   "segunda_mano": true,
+   "detectado": "2026-12-14T04:03:02.313220+00:00"
   }
  }
 }
