@@ -58540,6 +58540,53 @@
  },
  {
   "tienda": "MediaMarkt",
+  "id_tienda": "1609709",
+  "titulo": "Nintendo Switch 2 Assassin’s Creed Shadows (Game Key Card)",
+  "precio": 22.23,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1609709)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-assassins-creed-shadows-game-key-card-1609709.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_164418311/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "3307216307501",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a15a310a",
+  "slug": "nintendo-switch-2-assassins-creed-shadows-game-key-card-a15a310a",
+  "precio_ref": 29.95,
+  "ref": "tienda",
+  "descuento": 26,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    29.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-14T05:17:59.002205+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-04",
+    26.99
+   ],
+   [
+    "2026-12-13",
+    26.9
+   ],
+   [
+    "2026-12-14",
+    22.23
+   ]
+  ],
+  "ahorro": 7.72,
+  "puntos": 56.3
+ },
+ {
+  "tienda": "MediaMarkt",
   "id_tienda": "1670686",
   "titulo": "PS5 Unicorn Academy: Island of Magic",
   "precio": 30.5,
