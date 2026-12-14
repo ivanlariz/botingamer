@@ -55,14 +55,24 @@ def contar_principal(c: dict) -> None:
     detector.guardar(RITMO, r)
 
 
+# tiendas leídas enteras en esta pasada (feeds de TradeDoubler y Awin): si un producto suyo ya no
+# viene en el feed, se ha agotado o lo han retirado (p. ej. un usado de Wakkap que ya se vendió)
+FEED_COMPLETO: set[str] = set()
+
+
 def leer_fuentes():
     productos = []
+    FEED_COMPLETO.clear()
     try:
-        productos += tradedoubler.leer()
+        leidos = tradedoubler.leer()
+        productos += leidos
+        FEED_COMPLETO.update(p.tienda for p in leidos)
     except Exception as e:  # una fuente caída no para el resto
         print(f"[fuentes] TradeDoubler falló: {e}")
     try:
-        productos += awin.leer()
+        leidos = awin.leer()
+        productos += leidos
+        FEED_COMPLETO.update(p.tienda for p in leidos)
     except Exception as e:
         print(f"[fuentes] Awin falló: {type(e).__name__}")
     try:
@@ -229,6 +239,16 @@ def preparar(productos=None):
             and not detector.modelo_repetido(c)   # otro anuncio del mismo producto ya salió hace poco
             # los de AliExpress de antes del 6-dic llevaban su «antes» inflado (-50 % falsos): fuera
             and not (c["tienda"] == "AliExpress" and "ref" not in c)]
+    # fuera de la cola lo que ya no es chollo (14-dic-2026: salió un usado de Wakkap ya vendido y su
+    # ficha decía «oferta terminada»): o se ha leído y ya no pasa el filtro, o su tienda se ha leído
+    # entera y el producto ya no está
+    if leidos and productos is None:
+        leidas, vivas = {p.clave for p in leidos}, {c["clave"] for c in nuevos}
+        antes = len(cola)
+        cola = [c for c in cola if c["clave"] in vivas or c.get("manual")
+                or (c["clave"] not in leidas and c["tienda"] not in FEED_COMPLETO)]
+        if len(cola) < antes:
+            print(f"[cola] {antes - len(cola)} quitados: ya no están o ya no son chollo")
     claves = {c["clave"] for c in cola}
     # los publicados a mano con /amazon o /ali ya salieron en Telegram: solo van a la web
     cola += [c for c in nuevos if c["clave"] not in claves and not c.get("manual") and not c.get("repetido")]
