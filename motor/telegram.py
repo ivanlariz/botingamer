@@ -33,7 +33,11 @@ def grito(descuento: int, minimo: bool = False) -> str:
 
 def texto_post(c: dict) -> str:
     t = html.escape(c["titulo"])
-    lineas = [grito(c["descuento"], c.get("minimo_historico")), "", f"<b>{t}</b>", ""]
+    if c["tienda"] == "Play-Asia" and not c.get("descuento"):  # novedad de importación, sin rebaja
+        cabecera = "🆕 <b>¡NOVEDAD DE IMPORTACIÓN!</b>"
+    else:
+        cabecera = grito(c["descuento"], c.get("minimo_historico"))
+    lineas = [cabecera, "", f"<b>{t}</b>", ""]
     rebaja = f" (-{c['descuento']}%)" if c.get("descuento") else ""
     lineas.append(f"💰 AHORA: <b>{euros(c['precio'])}</b>{rebaja}")
     otras = c.get("otras") or ([[c["tienda_ref"], c["precio_ref"]]] if c.get("tienda_ref") else [])
