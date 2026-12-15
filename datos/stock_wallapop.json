@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-15T01:07:11.504543+00:00",
+ "cuando": "2026-12-15T01:18:38.543939+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 86
+   "mediana": 780,
+   "anuncios": 81
   },
   "PS5 Digital": {
-   "mediana": 700,
-   "anuncios": 19
+   "mediana": 750,
+   "anuncios": 25
   },
   "PS5 Pro": {
-   "mediana": 1150,
-   "anuncios": 6
+   "mediana": 1200,
+   "anuncios": 4
   }
  },
  "anuncios": {
@@ -6244,6 +6244,36 @@
    "subido": 1797280720333,
    "segunda_mano": true,
    "detectado": "2026-12-14T22:48:42.742732+00:00"
+  },
+  "8j3839m87yz9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "8j3839m87yz9",
+   "titulo": "PlayStation 5 (PS5) Slim Digital Blanca",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-slim-digital-blanca-1334752658",
+   "ciudad": "Jerez de la Frontera",
+   "valoraciones": 9,
+   "ventas": 18,
+   "nota": null,
+   "subido": 1797293224527,
+   "segunda_mano": true,
+   "detectado": "2026-12-15T01:18:38.543939+00:00"
+  },
+  "qjwrm8l3ge6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrm8l3ge6o",
+   "titulo": "Consola Sony PlayStation 5 (PS5) con lector",
+   "precio": 710.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-con-lector-1334746105",
+   "ciudad": "Santomera",
+   "valoraciones": 233,
+   "ventas": 2219,
+   "nota": null,
+   "subido": 1797289419122,
+   "segunda_mano": true,
+   "detectado": "2026-12-15T01:18:38.543939+00:00"
   }
  }
 }
