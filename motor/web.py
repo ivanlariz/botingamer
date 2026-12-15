@@ -788,7 +788,7 @@ def franja_stock_ps5() -> str:
         estado += (f'<span class="fs-cuenta" data-ultima="{int(time.time())}"> · Nueva búsqueda en '
                    f'<b>15 min</b></span>')
     else:
-        estado = "Lo revisamos cada 15 minutos en las principales tiendas"
+        estado = "Lo vigilamos cada 30 segundos en PlayStation Direct y GAME"
     # mientras no hay stock, píldora naranja que palpita: se ve que lo estamos vigilando en directo
     buscando = ('' if hay else '<span class="fs-buscando"><i></i>Buscando stock<span class="fs-puntos">'
                 '<b>.</b><b>.</b><b>.</b></span></span>')
@@ -1530,7 +1530,7 @@ def pagina_stock() -> str:
     tiendas = ", ".join(r["revision"].get("tiendas") or [])
     preguntas = [
         ("¿Dónde hay stock de PS5 hoy?",
-         "Arriba tienes cada modelo (Digital, con lector y Pro) con el estado de cada tienda, revisado cada 15 minutos. Si pone «En stock», puedes comprarla ya."),
+         "Arriba tienes cada modelo (Digital, con lector y Pro) con el estado de cada tienda: PlayStation Direct y GAME las miramos cada 30 segundos, El Corte Inglés cada minuto y el resto cada 15 minutos. Si pone «En stock», puedes comprarla ya."),
         ("¿Cómo me entero cuando vuelva el stock de PS5?",
          "Escribe /stock a @BotinGamerBot en Telegram y te mandamos un mensaje privado en cuanto vuelva a alguna tienda. También lo publicamos al momento en el canal @BotinGamer."),
         ("¿Por qué no hay stock de PS5?",
@@ -1546,19 +1546,19 @@ def pagina_stock() -> str:
 <h1>¿Hay stock de PS5? Dónde comprarla hoy</h1>
 <p class="precio-hoy">{resumen}</p>
 {_contador_stock_html(stock.registro())}
-<p class="sub">Vigilamos cada 15 minutos, de día y de noche, si la PS5 Digital, la PS5 con lector y la PS5 Pro están disponibles en cada tienda. Última revisión: {cuando}.</p>
+<p class="sub">Vigilamos de día y de noche si la PS5 Digital, la PS5 con lector y la PS5 Pro están disponibles: PlayStation Direct y GAME cada 30 segundos, El Corte Inglés cada minuto y el resto de tiendas cada 15 minutos. Última revisión completa: {cuando}.</p>
 {registro}
 <div class="st-modelos">{"".join(tarjetas)}</div>
 {segunda}
 {historial}
 <section class="texto"><h2>Cómo lo vigilamos</h2>
-<p>Leemos cada 15 minutos la ficha de la PS5 en las tiendas que nos dejan hacerlo y los catálogos de las que trabajan con nosotros{(" (en la última pasada: " + E(tiendas) + ")") if tiendas else ""}. Solo cuenta la consola nueva vendida por la propia tienda a precio normal: los revendedores se quedan fuera. Si una tienda no deja ver su stock, no aparece.</p>
+<p>Leemos la ficha de la PS5 (cada 30 segundos en PlayStation Direct y GAME, cada minuto en El Corte Inglés y cada 15 minutos en las demás) en las tiendas que nos dejan hacerlo y los catálogos de las que trabajan con nosotros{(" (en la última pasada: " + E(tiendas) + ")") if tiendas else ""}. Solo cuenta la consola nueva vendida por la propia tienda a precio normal: los revendedores se quedan fuera. Si una tienda no deja ver su stock, no aparece.</p>
 <p>¿Buscas otra consola? Mira el <a href="/precios/">precio de las consolas hoy</a> o los <a href="/categoria/consolas/">chollos de consolas</a>.</p></section>
 {faq_html(preguntas)}
 <p class="nota">Algunos enlaces son de afiliado: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. El precio y el stock pueden cambiar en cualquier momento: manda lo que diga la tienda.</p></div>
 {migas_ld([("Inicio", "/"), ("Precios hoy", "/precios/"), ("Stock de PS5", "/stock-ps5/")])}"""
     desc = (f"Stock de PS5 hoy: hay en {', '.join(con_stock)}. " if con_stock else "Stock de PS5 hoy: agotada en todas las tiendas que vigilamos. ") + \
-        "Digital, con lector y Pro, revisado cada 15 minutos. Aviso gratis por Telegram cuando vuelva."
+        "Digital, con lector y Pro: PlayStation Direct y GAME revisadas cada 30 segundos. Aviso gratis por Telegram cuando vuelva."
     return pagina(f"¿Hay stock de PS5 hoy? Dónde comprarla | {config.MARCA}", cuerpo, desc, "/stock-ps5/")
 
 

@@ -19,6 +19,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write   # para relanzarse al acabar (el cron horario de GitHub no siempre salta)
 
 jobs:
   vigia:
@@ -48,3 +49,11 @@ jobs:
 
       - name: Vigilar
         run: python -u -m motor.vigia ${{ inputs.minutos || '345' }}
+
+      # 15-dic-2026: el cron no lanzó ninguna tanda tras la primera (vigía parado 01:30-12:00).
+      # Al acabar, la propia tanda pide la siguiente; el cron queda de respaldo.
+      - name: Relanzar
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run vigia.yml --ref main -f minutos=345

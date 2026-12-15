@@ -26,11 +26,17 @@ def _git(*args) -> None:
 
 
 def _guardar(motivo: str) -> None:
-    _git("add", "datos")
+    # se regenera /stock-ps5/ y se publica la web (sin [CF-Pages-Skip]): la página cambia en ~1 min
+    try:
+        from motor import web
+        web.escribir("/stock-ps5/", web.pagina_stock())
+    except Exception as e:
+        print(f"[vigía] /stock-ps5/ falló: {type(e).__name__}: {e}")
+    _git("add", "datos", "sitio/stock-ps5")
     if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
         return
     _git("-c", "user.name=botingamer-bot", "-c", "user.email=actions@users.noreply.github.com",
-         "commit", "-q", "-m", f"vigía: {motivo} [CF-Pages-Skip]")
+         "commit", "-q", "-m", f"vigía: {motivo}")
     for _ in range(3):
         _git("pull", "-q", "--rebase", "-X", "theirs")
         if subprocess.run(["git", "push", "-q"]).returncode == 0:
