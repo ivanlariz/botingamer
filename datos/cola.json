@@ -42,6 +42,114 @@
   "puntos": 229.7
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0H7KH6117",
+  "titulo": "EA SPORTS FC™ 27 - Edición Estándar PlayStation 5| Disco fisico | Videojuegos | Castellano",
+  "precio": 32.98,
+  "url_afiliado": "https://www.amazon.es/dp/B0H7KH6117?tag=botingamer-21",
+  "precio_antes": 79.99,
+  "imagen": "https://m.media-amazon.com/images/I/81vNgxfUZJL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3bea3c2f",
+  "slug": "ea-sports-fctm-27-edicion-estandar-playstation-5-disco-fisic-3bea3c2f",
+  "precio_ref": 79.99,
+  "ref": "pvp",
+  "descuento": 59,
+  "minimo_historico": true,
+  "visto": "2026-12-15T22:36:02.292479+00:00",
+  "desde": "2026-12-15",
+  "historial": [
+   [
+    "2026-12-06",
+    39.5
+   ],
+   [
+    "2026-12-15",
+    32.98
+   ]
+  ],
+  "ahorro": 47.01,
+  "puntos": 228.4
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0DBJ5PBLT",
+  "titulo": "Logitech G Astro A50 Lightspeed Auriculares inalámbricos de Gaming + Base",
+  "precio": 179.99,
+  "url_afiliado": "https://www.amazon.es/dp/B0DBJ5PBLT?tag=botingamer-21",
+  "precio_antes": 299.99,
+  "imagen": "https://m.media-amazon.com/images/I/71UGadI3LoL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5ec08a3b",
+  "slug": "logitech-g-astro-a50-lightspeed-auriculares-inalambricos-de-5ec08a3b",
+  "precio_ref": 299.99,
+  "ref": "pvp",
+  "descuento": 40,
+  "minimo_historico": true,
+  "visto": "2026-12-15T22:36:02.292059+00:00",
+  "desde": "2026-12-15",
+  "historial": [
+   [
+    "2026-12-08",
+    199.0
+   ],
+   [
+    "2026-12-15",
+    179.99
+   ]
+  ],
+  "ahorro": 120.0,
+  "puntos": 191.8
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0H7K5Y8TS",
+  "titulo": "EA SPORTS FC™ 27 - Edición Estándar - Nintendo Switch|Cartucho físico | Videojuegos | Castellano",
+  "precio": 23.06,
+  "url_afiliado": "https://www.amazon.es/dp/B0H7K5Y8TS?tag=botingamer-21",
+  "precio_antes": 51.89,
+  "imagen": "https://m.media-amazon.com/images/I/81vskh159cL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d6572c2c",
+  "slug": "ea-sports-fctm-27-edicion-estandar-nintendo-switch-cartucho-d6572c2c",
+  "precio_ref": 51.89,
+  "ref": "pvp",
+  "descuento": 56,
+  "minimo_historico": true,
+  "visto": "2026-12-15T22:36:02.291202+00:00",
+  "desde": "2026-12-15",
+  "historial": [
+   [
+    "2026-12-04",
+    28.0
+   ],
+   [
+    "2026-12-15",
+    23.06
+   ]
+  ],
+  "ahorro": 28.83,
+  "puntos": 190.1
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "71560",
   "titulo": "Exoprimal",
@@ -632,6 +740,42 @@
    [
     "2026-12-15",
     29.95
+   ]
+  ],
+  "ahorro": 30.0,
+  "puntos": 171.7
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B07GS6ZB7T",
+  "titulo": "Logitech G G502 Hero Ratón Gaming con Cable, 25,600 dpi, Negro",
+  "precio": 29.99,
+  "url_afiliado": "https://www.amazon.es/dp/B07GS6ZB7T?tag=botingamer-21",
+  "precio_antes": 59.99,
+  "imagen": "https://m.media-amazon.com/images/I/61drBproFZL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9b16a44d",
+  "slug": "logitech-g-g502-hero-raton-gaming-con-cable-25-600-dpi-negro-9b16a44d",
+  "precio_ref": 59.99,
+  "ref": "pvp",
+  "descuento": 50,
+  "minimo_historico": true,
+  "visto": "2026-12-15T22:36:02.291269+00:00",
+  "desde": "2026-12-15",
+  "historial": [
+   [
+    "2026-12-04",
+    31.7
+   ],
+   [
+    "2026-12-15",
+    29.99
    ]
   ],
   "ahorro": 30.0,
@@ -1869,6 +2013,38 @@
   "puntos": 130.3
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0C63SJG5R",
+  "titulo": "MY ARCADE Micro Jugador PRO 6,7' Pac-Man",
+  "precio": 29.95,
+  "url_afiliado": "https://www.amazon.es/dp/B0C63SJG5R?tag=botingamer-21",
+  "precio_antes": 49.99,
+  "imagen": "https://m.media-amazon.com/images/I/71yUMV1DEqL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "bcd7868e",
+  "slug": "my-arcade-micro-jugador-pro-6-7-pac-man-bcd7868e",
+  "precio_ref": 49.99,
+  "ref": "pvp",
+  "descuento": 40,
+  "minimo_historico": false,
+  "visto": "2026-12-15T22:36:02.292209+00:00",
+  "desde": "2026-12-15",
+  "historial": [
+   [
+    "2026-12-15",
+    29.95
+   ]
+  ],
+  "ahorro": 20.04,
+  "puntos": 121.9
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "113181",
   "titulo": "Diablo IV: Age of Hatred Collection (CIAB)",
@@ -2043,38 +2219,6 @@
  },
  {
   "tienda": "Amazon",
-  "id_tienda": "B0C8YWGST8",
-  "titulo": "Super Mario Bros. Wonder",
-  "precio": 38.76,
-  "url_afiliado": "https://www.amazon.es/dp/B0C8YWGST8?tag=botingamer-21",
-  "precio_antes": 59.9,
-  "imagen": "https://m.media-amazon.com/images/I/712Kcf7kHVL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4e824983",
-  "slug": "super-mario-bros-wonder-4e824983",
-  "precio_ref": 59.9,
-  "ref": "pvp",
-  "descuento": 35,
-  "minimo_historico": false,
-  "visto": "2026-12-15T10:35:40.117253+00:00",
-  "desde": "2026-12-15",
-  "historial": [
-   [
-    "2026-12-15",
-    38.76
-   ]
-  ],
-  "ahorro": 21.14,
-  "puntos": 108.4
- },
- {
-  "tienda": "Amazon",
   "id_tienda": "B08KJDZ4Q9",
   "titulo": "Playstation Cámara HD - PlayStation 5",
   "precio": 38.94,
@@ -2240,6 +2384,38 @@
   ],
   "ahorro": 12.0,
   "puntos": 102.6
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0FJS35K4C",
+  "titulo": "Reanimal Deluxe Edition PS5",
+  "precio": 39.99,
+  "url_afiliado": "https://www.amazon.es/dp/B0FJS35K4C?tag=botingamer-21",
+  "precio_antes": 59.99,
+  "imagen": "https://m.media-amazon.com/images/I/61jd3E9YcEL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "82384e79",
+  "slug": "reanimal-deluxe-edition-ps5-82384e79",
+  "precio_ref": 59.99,
+  "ref": "pvp",
+  "descuento": 33,
+  "minimo_historico": false,
+  "visto": "2026-12-15T22:36:02.292779+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    39.99
+   ]
+  ],
+  "ahorro": 20.0,
+  "puntos": 100.5
  },
  {
   "tienda": "Xtralife",
@@ -2475,38 +2651,6 @@
   ],
   "ahorro": 205.45,
   "puntos": 85.3
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0F7HN3NP4",
-  "titulo": "Project Motor Racing - PS5",
-  "precio": 19.9,
-  "url_afiliado": "https://www.amazon.es/dp/B0F7HN3NP4?tag=botingamer-21",
-  "precio_antes": 29.99,
-  "imagen": "https://m.media-amazon.com/images/I/81F6duW7w-L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b652ffe7",
-  "slug": "project-motor-racing-ps5-b652ffe7",
-  "precio_ref": 29.99,
-  "ref": "pvp",
-  "descuento": 34,
-  "minimo_historico": false,
-  "visto": "2026-12-15T10:35:40.118541+00:00",
-  "desde": "2026-12-15",
-  "historial": [
-   [
-    "2026-12-15",
-    19.9
-   ]
-  ],
-  "ahorro": 10.09,
-  "puntos": 81.8
  },
  {
   "tienda": "MediaMarkt",
@@ -4135,6 +4279,38 @@
   ],
   "ahorro": 9.0,
   "puntos": 49.8
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B09KLKJSQM",
+  "titulo": "OIVO Soporte PS5/Slim/Pro Horizontal para Consola PlayStation 5, PS5 Suporte Horizontal, Soporte PS5 Acostado, Suporte Horizonta P5 con Tornillo, Accesorios para PlayStation 5,Bases para PlayStation 4",
+  "precio": 16.28,
+  "url_afiliado": "https://www.amazon.es/dp/B09KLKJSQM?tag=botingamer-21",
+  "precio_antes": 21.99,
+  "imagen": "https://m.media-amazon.com/images/I/61C2sKKB9QL._AC_UY218_.jpg",
+  "categoria": "Consolas",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f56cf63c",
+  "slug": "oivo-soporte-ps5-slim-pro-horizontal-para-consola-playstatio-f56cf63c",
+  "precio_ref": 21.99,
+  "ref": "pvp",
+  "descuento": 26,
+  "minimo_historico": false,
+  "visto": "2026-12-15T22:36:02.292166+00:00",
+  "desde": "2026-12-15",
+  "historial": [
+   [
+    "2026-12-15",
+    16.28
+   ]
+  ],
+  "ahorro": 5.71,
+  "puntos": 49.5
  },
  {
   "tienda": "Amazon",
@@ -6093,38 +6269,6 @@
   "puntos": 29.6
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0DV9XSQX8",
-  "titulo": "WWE 2K25 PS5",
-  "precio": 18.43,
-  "url_afiliado": "https://www.amazon.es/dp/B0DV9XSQX8?tag=botingamer-21",
-  "precio_antes": 22.55,
-  "imagen": "https://m.media-amazon.com/images/I/81jEnCTZrnL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6cda12cc",
-  "slug": "wwe-2k25-ps5-6cda12cc",
-  "precio_ref": 22.55,
-  "ref": "pvp",
-  "descuento": 18,
-  "minimo_historico": false,
-  "visto": "2026-12-15T10:35:40.118501+00:00",
-  "desde": "2026-12-15",
-  "historial": [
-   [
-    "2026-12-15",
-    18.43
-   ]
-  ],
-  "ahorro": 4.12,
-  "puntos": 29.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "77062",
   "titulo": "Charging Station VR2",
@@ -7605,7 +7749,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-15T10:18:59.238979+00:00",
+  "visto": "2026-12-15T22:36:02.295519+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
