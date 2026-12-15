@@ -117,6 +117,42 @@
   "puntos": 220.5
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0DQL98CXY",
+  "titulo": "Screamer PS5",
+  "precio": 14.99,
+  "url_afiliado": "https://www.amazon.es/dp/B0DQL98CXY?tag=botingamer-21",
+  "precio_antes": 42.99,
+  "imagen": "https://m.media-amazon.com/images/I/81Rz4jAR74L._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "90fca382",
+  "slug": "screamer-ps5-90fca382",
+  "precio_ref": 42.99,
+  "ref": "pvp",
+  "descuento": 65,
+  "minimo_historico": true,
+  "visto": "2026-12-15T16:36:06.738439+00:00",
+  "desde": "2026-12-15",
+  "historial": [
+   [
+    "2026-12-14",
+    16.45
+   ],
+   [
+    "2026-12-15",
+    14.99
+   ]
+  ],
+  "ahorro": 28.0,
+  "puntos": 218.9
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "75352",
   "titulo": "FIFA 23",
@@ -856,38 +892,6 @@
   ],
   "ahorro": 19.95,
   "puntos": 173.4
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "89597",
-  "titulo": "Undying - Multi-Language - Imp",
-  "precio": 29.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-89597)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fundying-multi-language-imp%2F89597)",
-  "precio_antes": 59.95,
-  "imagen": "https://static.xtralife.com/conversions/JQC5-0QKM509132-fullhd_w1920_h1080_q75-undyingswitch-1713798022.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "4580695760855",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "973eb9e0",
-  "slug": "undying-multi-language-imp-973eb9e0",
-  "precio_ref": 59.95,
-  "ref": "pvp",
-  "descuento": 50,
-  "minimo_historico": false,
-  "visto": "2026-12-15T05:53:05.811571+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    29.95
-   ]
-  ],
-  "ahorro": 30.0,
-  "puntos": 171.7
  },
  {
   "tienda": "Xtralife",
@@ -2234,6 +2238,38 @@
   ],
   "ahorro": 15.05,
   "puntos": 149.9
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0HC35PVTR",
+  "titulo": "Two Point Hospital: Full Health Collection - PS5",
+  "precio": 20.58,
+  "url_afiliado": "https://www.amazon.es/dp/B0HC35PVTR?tag=botingamer-21",
+  "precio_antes": 39.99,
+  "imagen": "https://m.media-amazon.com/images/I/81dLAEJHggL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b550ad77",
+  "slug": "two-point-hospital-full-health-collection-ps5-b550ad77",
+  "precio_ref": 39.99,
+  "ref": "pvp",
+  "descuento": 49,
+  "minimo_historico": false,
+  "visto": "2026-12-15T16:36:06.738316+00:00",
+  "desde": "2026-12-15",
+  "historial": [
+   [
+    "2026-12-15",
+    20.58
+   ]
+  ],
+  "ahorro": 19.41,
+  "puntos": 147.8
  },
  {
   "tienda": "Xtralife",
@@ -44136,42 +44172,6 @@
    ]
   ],
   "ahorro": 5.91,
-  "puntos": 42.5
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B07KXQX3S3",
-  "titulo": "SANDISK Tarjeta microSD 128 GB, lectura hasta 100 MB/s, Super Mario",
-  "precio": 34.63,
-  "url_afiliado": "https://www.amazon.es/dp/B07KXQX3S3?tag=botingamer-21",
-  "precio_antes": 42.99,
-  "imagen": "https://m.media-amazon.com/images/I/810o-i5jpiL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "cfef9a6d",
-  "slug": "sandisk-tarjeta-microsd-128-gb-lectura-hasta-100-mb-s-super-cfef9a6d",
-  "precio_ref": 42.99,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": true,
-  "visto": "2026-12-15T10:49:11.468404+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-08",
-    34.99
-   ],
-   [
-    "2026-12-14",
-    34.63
-   ]
-  ],
-  "ahorro": 8.36,
   "puntos": 42.5
  },
  {
