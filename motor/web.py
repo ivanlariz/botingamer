@@ -269,6 +269,7 @@ def pagina(titulo, cuerpo, desc="", canonica="/", extra_head="", imagen="") -> s
 {menu()}
 <main>{cuerpo}</main>
 {pie()}
+<script>var BG_ENL={json.dumps(getattr(config, "ENLACES_TG", {}))};</script>
 <script src="/app.js?v={_version("app.js")}" defer></script>
 </body></html>
 """

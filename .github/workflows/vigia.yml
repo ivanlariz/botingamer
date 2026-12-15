@@ -48,6 +48,8 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Vigilar
+        env:
+          GH_TOKEN: ${{ github.token }}   # para pedir una pasada del motor (web) al ver un cambio
         run: python -u -m motor.vigia ${{ inputs.minutos || '345' }}
 
       # 15-dic-2026: el cron no lanzó ninguna tanda tras la primera (vigía parado 01:30-12:00).

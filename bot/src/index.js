@@ -933,7 +933,7 @@ async function rutasTiktok(env, url, req) {
 // ---------- enlaces de invitación con nombre (para medir anuncios) ----------
 // 14-dic-2026: cada anuncio lleva su propio enlace de invitación al canal; al entrar alguien por él,
 // Telegram manda un chat_member con invite_link.name y aquí se cuenta (KV «alta:<nombre>», «alta:<nombre>:<día>»).
-const ENLACES = ["Meta ads"];   // se crean solos (una vez) y se guardan en KV «enlace:<nombre>»
+const ENLACES = ["Meta ads", "Google ads"];   // se crean solos (una vez) y se guardan en KV «enlace:<nombre>»
 
 const hoyMadrid = () => new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Madrid" });
 const sumar = async (env, clave) => env.ALERTAS.put(clave, String((parseInt(await env.ALERTAS.get(clave), 10) || 0) + 1));

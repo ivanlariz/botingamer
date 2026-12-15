@@ -1,3 +1,19 @@
+// Origen de la visita (15-dic-2026): ?o=meta en el anuncio de Meta, gclid si viene de Google Ads.
+// Se recuerda en el navegador y cambia los botones: el del bot lleva stock_<origen> y el del canal
+// el enlace de invitación propio de ese origen (BG_ENL, de config.ENLACES_TG), así se cuentan las altas.
+(function () {
+  var p = new URLSearchParams(location.search), o = p.get("o");
+  if (!o && (p.get("gclid") || p.get("gbraid") || p.get("wbraid"))) o = "google";
+  try { if (o) localStorage.setItem("bg_o", o); else o = localStorage.getItem("bg_o"); } catch (e) {}
+  o = (o || "").toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 12);
+  if (!o) return;
+  var enl = (window.BG_ENL || {})[o];
+  document.querySelectorAll('a[href*="t.me/BotinGamerBot?start=stock_"]').forEach(function (a) {
+    a.href = a.href.replace(/start=stock_[a-z0-9]*/, "start=stock_" + o);
+  });
+  if (enl) document.querySelectorAll('a[href="https://t.me/BotinGamer"]').forEach(function (a) { a.href = enl; });
+})();
+
 // Filtros, buscador y "ver más" de los listados de Botín Gamer (sin dependencias).
 (function () {
   var POR_PAGINA = 48;
