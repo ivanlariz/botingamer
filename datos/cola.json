@@ -4299,53 +4299,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1554193",
-  "titulo": "PS5 Los Pitufos 2 : The Prisoner of the Green Stone",
-  "precio": 8.26,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1554193)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-los-pitufos-2-the-prisoner-of-the-green-stone-1554193.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_106187557/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3701529505720",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "260e1541",
-  "slug": "ps5-los-pitufos-2-the-prisoner-of-the-green-stone-260e1541",
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 58,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ],
-   [
-    "Xtralife",
-    22.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-15T01:49:13.367284+00:00",
-  "desde": "2026-12-13",
-  "historial": [
-   [
-    "2026-12-04",
-    9.99
-   ],
-   [
-    "2026-12-13",
-    8.26
-   ]
-  ],
-  "ahorro": 11.64,
-  "puntos": 147.1
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1677792",
   "titulo": "PS5 Los Pitufos: Misión Vileaf",
   "precio": 8.26,
@@ -38710,44 +38663,6 @@
   "puntos": 63.4
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5051893243628",
-  "titulo": "Lego Harry Potter Collection PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/150306-lego_harry_potter_collection_ps5_sp_214077-5051893243628.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/279607-large_default/lego_harry_potter_collection_ps5_sp_214077.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5051893243628",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "171f4b2c",
-  "slug": "lego-harry-potter-collection-ps5-sp-171f4b2c",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-14T23:03:29.630086+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    19.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 63.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "61829",
   "titulo": "Spacebase Startopia",
@@ -38872,6 +38787,44 @@
    ]
   ],
   "ahorro": 40.44,
+  "puntos": 63.3
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893243628",
+  "titulo": "Lego Harry Potter Collection PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/150306-lego_harry_potter_collection_ps5_sp_214077-5051893243628.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/279607-large_default/lego_harry_potter_collection_ps5_sp_214077.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5051893243628",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "171f4b2c",
+  "slug": "lego-harry-potter-collection-ps5-sp-171f4b2c",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-15T11:03:36.383588+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    19.95
+   ]
+  ],
+  "ahorro": 10.0,
   "puntos": 63.3
  },
  {
@@ -74501,44 +74454,6 @@
   "puntos": 35.9
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5051893243215",
-  "titulo": "Mortal Kombat 1 PS5 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/119418-mortal_kombat_1_ps5_sp_183657-5051893243215.html",
-  "precio_antes": 19.95,
-  "imagen": "https://www.todoconsolas.com/371566-large_default/mortal_kombat_1_ps5_sp_183657.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5051893243215",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d0c57747",
-  "slug": "mortal-kombat-1-ps5-sp-d0c57747",
-  "precio_ref": 19.95,
-  "ref": "pvp",
-  "descuento": 25,
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-14T23:03:29.629737+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    14.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 35.8
- },
- {
   "tienda": "Amazon",
   "id_tienda": "B0GZ7W9PLS",
   "titulo": "BJXOZ Mando inalámbrico para PS4 Mando, Controlador con USB-C Puerto",
@@ -75090,6 +75005,44 @@
    ]
   ],
   "ahorro": 4.5,
+  "puntos": 35.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893243215",
+  "titulo": "Mortal Kombat 1 PS5 (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/119418-mortal_kombat_1_ps5_sp_183657-5051893243215.html",
+  "precio_antes": 19.95,
+  "imagen": "https://www.todoconsolas.com/371566-large_default/mortal_kombat_1_ps5_sp_183657.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5051893243215",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d0c57747",
+  "slug": "mortal-kombat-1-ps5-sp-d0c57747",
+  "precio_ref": 19.95,
+  "ref": "pvp",
+  "descuento": 25,
+  "otras": [
+   [
+    "Wakkap",
+    19.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-15T11:03:36.381330+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    14.95
+   ]
+  ],
+  "ahorro": 5.0,
   "puntos": 35.8
  },
  {
@@ -81591,44 +81544,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "196388515080",
-  "titulo": "Mando Inalambrico Heart Breaker Especial Xbox Series/One/PC",
-  "precio": 64.95,
-  "url_afiliado": "https://www.todoconsolas.com/accesorios-xbox-one/212477-mando_inalambrico_heart_breaker_especial_xbox_series_one_pc_256192-196388515080.html",
-  "precio_antes": 76.95,
-  "imagen": "https://www.todoconsolas.com/442898-large_default/mando_inalambrico_heart_breaker_especial_xbox_series_one_pc_256192.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0196388515080",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "29098792",
-  "slug": "mando-inalambrico-heart-breaker-especial-xbox-series-one-pc-29098792",
-  "precio_ref": 76.95,
-  "ref": "pvp",
-  "descuento": 16,
-  "otras": [
-   [
-    "Wakkap",
-    79.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-14T23:03:29.630202+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    64.95
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 32.8
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "196388515110",
   "titulo": "Mando Inalambrico Ice Breaker Special Edition Xbox Series/One/PC",
   "precio": 64.95,
@@ -81835,6 +81750,44 @@
    ]
   ],
   "ahorro": 5.9,
+  "puntos": 32.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "196388515080",
+  "titulo": "Mando Inalambrico Heart Breaker Especial Xbox Series/One/PC",
+  "precio": 64.95,
+  "url_afiliado": "https://www.todoconsolas.com/accesorios-xbox-one/212477-mando_inalambrico_heart_breaker_especial_xbox_series_one_pc_256192-196388515080.html",
+  "precio_antes": 76.95,
+  "imagen": "https://www.todoconsolas.com/442898-large_default/mando_inalambrico_heart_breaker_especial_xbox_series_one_pc_256192.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0196388515080",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "29098792",
+  "slug": "mando-inalambrico-heart-breaker-especial-xbox-series-one-pc-29098792",
+  "precio_ref": 76.95,
+  "ref": "pvp",
+  "descuento": 16,
+  "otras": [
+   [
+    "Wakkap",
+    79.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-15T11:03:36.383738+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    64.95
+   ]
+  ],
+  "ahorro": 12.0,
   "puntos": 32.8
  },
  {
@@ -92224,38 +92177,6 @@
   "puntos": 26.1
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5051893242614",
-  "titulo": "Hogwarts Legacy KD PS5 (SP)",
-  "precio": 22.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/87889-hogwarts_legacy_kd_ps5_sp_154396-5051893242614.html",
-  "precio_antes": 27.95,
-  "imagen": "https://www.todoconsolas.com/423813-large_default/hogwarts_legacy_kd_ps5_sp_154396.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5051893242614",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a6fec777",
-  "slug": "hogwarts-legacy-kd-ps5-sp-a6fec777",
-  "precio_ref": 27.95,
-  "ref": "pvp",
-  "descuento": 18,
-  "minimo_historico": false,
-  "visto": "2026-12-14T23:03:29.630061+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    22.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 25.8
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1559325",
   "titulo": "PS4 Red Dead Redemption",
@@ -92367,6 +92288,38 @@
    ]
   ],
   "ahorro": 3.2,
+  "puntos": 25.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893242614",
+  "titulo": "Hogwarts Legacy KD PS5 (SP)",
+  "precio": 22.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/87889-hogwarts_legacy_kd_ps5_sp_154396-5051893242614.html",
+  "precio_antes": 27.95,
+  "imagen": "https://www.todoconsolas.com/423813-large_default/hogwarts_legacy_kd_ps5_sp_154396.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5051893242614",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a6fec777",
+  "slug": "hogwarts-legacy-kd-ps5-sp-a6fec777",
+  "precio_ref": 27.95,
+  "ref": "pvp",
+  "descuento": 18,
+  "minimo_historico": false,
+  "visto": "2026-12-15T11:03:36.383555+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    22.95
+   ]
+  ],
+  "ahorro": 5.0,
   "puntos": 25.8
  },
  {
@@ -100540,7 +100493,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-14T23:03:29.628398+00:00",
+  "visto": "2026-12-15T11:03:36.381098+00:00",
   "desde": "2026-12-12",
   "historial": [
    [
