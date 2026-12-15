@@ -46,7 +46,7 @@ CANAL_PRUEBAS = os.environ.get("TELEGRAM_CANAL_PRUEBAS", "")
 # canales temáticos (vacío = no se usa). El bot tiene que ser admin con permiso de publicar.
 # enlaces de invitación al canal por origen (los crea el bot, ver /enlaces): /telegram/?o=<origen>
 # cambia los botones «Unirme» por ese enlace para contar las altas de cada anuncio
-ENLACES_TG = {"meta": "https://t.me/+eDf7Oe4Lc0dkZjY8"}   # «Meta ads», creado el 14-dic-2026
+ENLACES_TG = {"meta": "https://t.me/+eDf7Oe4Lc0dkZjY8", "google": "https://t.me/+51UePtFGjfU5NWU0"}   # «Meta ads», creado el 14-dic-2026
 CANAL_RETRO = os.environ.get("TELEGRAM_CANAL_RETRO", "@BotinGamerRetro")
 CANAL_SWITCH = os.environ.get("TELEGRAM_CANAL_SWITCH", "@BotinGamerSwitch")
 CANAL_PC = os.environ.get("TELEGRAM_CANAL_PC", "@BotinGamerPC")
