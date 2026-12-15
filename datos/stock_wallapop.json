@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-15T02:35:25.869877+00:00",
+ "cuando": "2026-12-15T02:48:36.020990+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 780,
-   "anuncios": 81
+   "mediana": 735,
+   "anuncios": 78
   },
   "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 25
+   "mediana": 745,
+   "anuncios": 28
   },
   "PS5 Pro": {
-   "mediana": 1200,
-   "anuncios": 4
+   "mediana": 1100,
+   "anuncios": 5
   }
  },
  "anuncios": {
@@ -6259,6 +6259,21 @@
    "subido": 1797289419122,
    "segunda_mano": true,
    "detectado": "2026-12-15T01:18:38.543939+00:00"
+  },
+  "w67vqpd9w56x": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67vqpd9w56x",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1334769904",
+   "ciudad": "Oviedo",
+   "valoraciones": 6,
+   "ventas": 8,
+   "nota": null,
+   "subido": 1797300168981,
+   "segunda_mano": true,
+   "detectado": "2026-12-15T02:48:36.020990+00:00"
   }
  }
 }
