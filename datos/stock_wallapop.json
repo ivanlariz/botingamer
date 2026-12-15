@@ -1,36 +1,20 @@
 {
- "cuando": "2026-12-15T12:35:39.881790+00:00",
+ "cuando": "2026-12-15T12:48:39.725949+00:00",
  "mercado": {
+  "PS5 Digital": {
+   "mediana": 700,
+   "anuncios": 25
+  },
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 83
+   "anuncios": 81
   },
   "PS5 Pro": {
    "mediana": 1100,
-   "anuncios": 8
-  },
-  "PS5 Digital": {
-   "mediana": 720,
-   "anuncios": 21
+   "anuncios": 7
   }
  },
  "anuncios": {
-  "8z88yw239rz3": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "8z88yw239rz3",
-   "titulo": "PlayStation 5",
-   "precio": 700.0,
-   "url": "https://es.wallapop.com/item/playstation-5-1332546922",
-   "ciudad": "Areeta",
-   "valoraciones": 58,
-   "ventas": 73,
-   "nota": null,
-   "subido": 1796733756686,
-   "segunda_mano": true,
-   "detectado": "2026-12-08T12:48:19.783674+00:00",
-   "fuera": "2026-12-09T19:03:00.908563+00:00"
-  },
   "9jdwgneo0d6k": {
    "tienda": "Wallapop",
    "modelo": "PS5 con lector",
@@ -6162,6 +6146,51 @@
    "segunda_mano": true,
    "detectado": "2026-12-15T11:48:37.126651+00:00",
    "fuera": "2026-12-15T12:03:31.901080+00:00"
+  },
+  "8j3839gx31z9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8j3839gx31z9",
+   "titulo": "Consola PlayStation 5 (PS5) Blanca 825 GB",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-blanca-825-gb-1334889210",
+   "ciudad": "Madrid",
+   "valoraciones": 48,
+   "ventas": 55,
+   "nota": null,
+   "subido": 1797338163073,
+   "segunda_mano": true,
+   "detectado": "2026-12-15T12:48:39.725949+00:00"
+  },
+  "4z48d4kyxmjy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "4z48d4kyxmjy",
+   "titulo": "PS5 Slim 1TB (PlayStation 5)",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-1tb-playstation-5-1334887914",
+   "ciudad": "Bilbao",
+   "valoraciones": 11,
+   "ventas": 16,
+   "nota": null,
+   "subido": 1797337914041,
+   "segunda_mano": true,
+   "detectado": "2026-12-15T12:48:39.725949+00:00"
+  },
+  "0j28mdqmenjy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j28mdqmenjy",
+   "titulo": "Consola PlayStation 5 (PS5) Slim 1TB",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-slim-1tb-1334872783",
+   "ciudad": "Zaragoza",
+   "valoraciones": 85,
+   "ventas": 133,
+   "nota": null,
+   "subido": 1797335270958,
+   "segunda_mano": true,
+   "detectado": "2026-12-15T12:48:39.725949+00:00"
   }
  }
 }
