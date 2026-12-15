@@ -1,36 +1,20 @@
 {
- "cuando": "2026-12-15T11:33:48.341649+00:00",
+ "cuando": "2026-12-15T11:48:37.126651+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 700,
-   "anuncios": 24
-  },
   "PS5 con lector": {
-   "mediana": 710,
-   "anuncios": 77
+   "mediana": 700,
+   "anuncios": 83
   },
   "PS5 Pro": {
    "mediana": 1100,
-   "anuncios": 7
+   "anuncios": 8
+  },
+  "PS5 Digital": {
+   "mediana": 720,
+   "anuncios": 21
   }
  },
  "anuncios": {
-  "e65q4p73ng6o": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "e65q4p73ng6o",
-   "titulo": "Consola PlayStation 5 (PS5) CON CAJA",
-   "precio": 560.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1332511372",
-   "ciudad": "Rubí",
-   "valoraciones": 20,
-   "ventas": 41,
-   "nota": null,
-   "subido": 1796729385630,
-   "segunda_mano": true,
-   "detectado": "2026-12-08T11:48:14.067441+00:00",
-   "fuera": "2026-12-09T10:03:11.962547+00:00"
-  },
   "qzmm2oogpozv": {
    "tienda": "Wallapop",
    "modelo": "PS5 con lector",
@@ -6221,6 +6205,21 @@
    "subido": 1797330764321,
    "segunda_mano": true,
    "detectado": "2026-12-15T11:33:48.341649+00:00"
+  },
+  "nz0873ykge6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nz0873ykge6o",
+   "titulo": "Consola Sony PlayStation 5 Slim con Lector",
+   "precio": 458.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-slim-con-lector-1334869675",
+   "ciudad": "El Campello",
+   "valoraciones": 26,
+   "ventas": 34,
+   "nota": null,
+   "subido": 1797334719437,
+   "segunda_mano": true,
+   "detectado": "2026-12-15T11:48:37.126651+00:00"
   }
  }
 }
