@@ -11,7 +11,7 @@
     "precio": 8.99,
     "descuento": 82,
     "imagen": "https://gaming-cdn.com/images/products/15004/616x353/ea-sports-fc-24-5900-fc-points-5900-fc-pc-juego-ea-app-cover.jpg?v=1718719089",
-    "visto": "2026-12-15T22:04:00.446057+00:00"
+    "visto": "2026-12-15T22:18:42.375154+00:00"
    }
   }
  },
@@ -27,7 +27,7 @@
     "precio": 14.99,
     "descuento": 79,
     "imagen": "https://gaming-cdn.com/images/products/21925/616x353/spellcasters-chronicles-architect-pack-pc-steam-cover.jpg?v=1772191078",
-    "visto": "2026-12-15T22:04:00.446035+00:00"
+    "visto": "2026-12-15T22:18:42.375128+00:00"
    }
   }
  },
@@ -43,7 +43,7 @@
     "precio": 9.99,
     "descuento": 87,
     "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180",
-    "visto": "2026-12-15T22:04:00.446243+00:00"
+    "visto": "2026-12-15T22:18:42.375392+00:00"
    },
    "c86ade0b": {
     "clave": "c86ade0b",
@@ -226,7 +226,7 @@
     "precio": 9.99,
     "descuento": 80,
     "imagen": "https://gaming-cdn.com/images/products/13400/616x353/dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739359692",
-    "visto": "2026-12-15T22:04:00.446080+00:00"
+    "visto": "2026-12-15T22:18:42.375185+00:00"
    },
    "ec066003": {
     "clave": "ec066003",
@@ -501,7 +501,7 @@
     "precio": 14.99,
     "descuento": 70,
     "imagen": "https://gaming-cdn.com/images/products/17983/616x353/lego-horizon-adventures-digital-deluxe-edition-digital-deluxe-edition-pc-juego-steam-us-ca-cover.jpg?v=1731918412",
-    "visto": "2026-12-15T22:04:00.446129+00:00"
+    "visto": "2026-12-15T22:18:42.375239+00:00"
    }
   }
  },
@@ -813,7 +813,7 @@
     "precio": 29.99,
     "descuento": 57,
     "imagen": "https://gaming-cdn.com/images/products/6358/616x353/vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-cover.jpg?v=1780989267",
-    "visto": "2026-12-15T22:04:00.445985+00:00"
+    "visto": "2026-12-15T22:18:42.375069+00:00"
    }
   }
  },
@@ -1363,6 +1363,17 @@
  "fate-samurai-remnant": {
   "nombre": "Fate/Samurai Remnant",
   "ofertas": {
+   "12314815": {
+    "clave": "12314815",
+    "slug": "fate-samurai-remnant-12314815",
+    "titulo": "Fate/Samurai Remnant",
+    "tienda": "Xtralife",
+    "plataforma": "PS5",
+    "precio": 29.95,
+    "descuento": 52,
+    "imagen": "https://static.xtralife.com/conversions/7DC4-K3Z2455755-fullhd_w1920_h1080_q75-fatesamurairemnants5-1687506833.png",
+    "visto": "2026-12-15T17:33:53.791057+00:00"
+   },
    "bf03afae": {
     "clave": "bf03afae",
     "slug": "fate-samurai-remnant-edicion-limitada-cofre-del-tesoro-bf03afae",
@@ -1384,17 +1395,6 @@
     "descuento": 32,
     "imagen": "https://static.xtralife.com/conversions/2MCP-RWRP455401-fullhd_w1920_h1080_q75-fatesamurairemnantsw-1687420024.png",
     "visto": "2026-12-09T17:48:26.967167+00:00"
-   },
-   "12314815": {
-    "clave": "12314815",
-    "slug": "fate-samurai-remnant-12314815",
-    "titulo": "Fate/Samurai Remnant",
-    "tienda": "Xtralife",
-    "plataforma": "PS5",
-    "precio": 29.95,
-    "descuento": 52,
-    "imagen": "https://static.xtralife.com/conversions/7DC4-K3Z2455755-fullhd_w1920_h1080_q75-fatesamurairemnants5-1687506833.png",
-    "visto": "2026-12-05T20:16:54.086623+00:00"
    }
   }
  },
@@ -1528,7 +1528,7 @@
     "precio": 15.99,
     "descuento": 58,
     "imagen": "https://gaming-cdn.com/images/products/20130/616x353/little-big-adventure-twinsen-s-quest-digital-deluxe-edition-pc-steam-cover.jpg?v=1755532080",
-    "visto": "2026-12-15T22:04:00.446011+00:00"
+    "visto": "2026-12-15T22:18:42.375097+00:00"
    }
   }
  },
@@ -1630,7 +1630,7 @@
     "precio": 7.99,
     "descuento": 65,
     "imagen": "https://gaming-cdn.com/images/products/20483/616x353/lumo-2-pc-steam-cover.jpg?v=1761026369",
-    "visto": "2026-12-15T22:04:00.446196+00:00"
+    "visto": "2026-12-15T22:18:42.375334+00:00"
    }
   }
  },
@@ -1963,7 +1963,7 @@
     "precio": 11.99,
     "descuento": 59,
     "imagen": "https://gaming-cdn.com/images/products/12335/616x353/no-more-room-in-hell-2-pc-steam-cover.jpg?v=1787643061",
-    "visto": "2026-12-15T22:04:00.445902+00:00"
+    "visto": "2026-12-15T22:18:42.374983+00:00"
    }
   }
  },
@@ -2086,7 +2086,7 @@
     "precio": 9.99,
     "descuento": 60,
     "imagen": "https://gaming-cdn.com/images/products/15963/616x353/survivor-castaway-island-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739354224",
-    "visto": "2026-12-15T22:04:00.446263+00:00"
+    "visto": "2026-12-15T22:18:42.375421+00:00"
    },
    "46ed0807": {
     "clave": "46ed0807",
@@ -2601,7 +2601,7 @@
     "precio": 9.99,
     "descuento": 50,
     "imagen": "https://gaming-cdn.com/images/products/14275/616x353/arkanoid-eternal-battle-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1738596133",
-    "visto": "2026-12-15T22:04:00.446104+00:00"
+    "visto": "2026-12-15T22:18:42.375212+00:00"
    },
    "0ab7ab94": {
     "clave": "0ab7ab94",
@@ -4549,7 +4549,7 @@
     "precio": 9.99,
     "descuento": 50,
     "imagen": "https://gaming-cdn.com/images/products/10495/616x353/olliolli-world-xbox-one-xbox-series-x-s-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739378249",
-    "visto": "2026-12-15T22:04:00.446285+00:00"
+    "visto": "2026-12-15T22:18:42.375446+00:00"
    }
   }
  },
@@ -4565,7 +4565,7 @@
     "precio": 9.99,
     "descuento": 50,
     "imagen": "https://gaming-cdn.com/images/products/17789/616x353/unknown-9-awakening-pc-juego-steam-us-ca-cover.jpg?v=1729239308",
-    "visto": "2026-12-15T22:04:00.445959+00:00"
+    "visto": "2026-12-15T22:18:42.375042+00:00"
    }
   }
  },
@@ -5090,7 +5090,7 @@
     "precio": 13.49,
     "descuento": 46,
     "imagen": "https://gaming-cdn.com/images/products/21989/616x353/sprawl-zero-pc-steam-cover.jpg?v=1788936584",
-    "visto": "2026-12-15T22:04:00.446305+00:00"
+    "visto": "2026-12-15T22:18:42.375471+00:00"
    }
   }
  },
@@ -5642,7 +5642,7 @@
     "precio": 15.99,
     "descuento": 84,
     "imagen": "https://gaming-cdn.com/images/products/15005/616x353/ea-sports-fc-24-12000-fc-points-12000-fc-pc-juego-ea-app-cover.jpg?v=1718719093",
-    "visto": "2026-12-15T22:04:00.445932+00:00"
+    "visto": "2026-12-15T22:18:42.375013+00:00"
    }
   }
  },
@@ -5658,7 +5658,7 @@
     "precio": 16.99,
     "descuento": 74,
     "imagen": "https://gaming-cdn.com/images/products/14383/616x353/lego-2k-drive-awesome-edition-awesome-edition-xbox-series-x-s-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1738595099",
-    "visto": "2026-12-15T22:04:00.446153+00:00"
+    "visto": "2026-12-15T22:18:42.375281+00:00"
    }
   }
  },
@@ -5674,7 +5674,7 @@
     "precio": 14.99,
     "descuento": 63,
     "imagen": "https://gaming-cdn.com/images/products/14238/616x353/hot-wheels-unleashed-2-turbocharged-pc-juego-steam-cover.jpg?v=1697807166",
-    "visto": "2026-12-15T22:04:00.446217+00:00"
+    "visto": "2026-12-15T22:18:42.375361+00:00"
    }
   }
  },
@@ -7031,7 +7031,7 @@
     "precio": 5.89,
     "descuento": 16,
     "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S49d1f613fe8f409e8c0deed31bd7ea5dp.jpg",
-    "visto": "2026-12-15T22:04:00.442816+00:00"
+    "visto": "2026-12-15T22:18:42.371265+00:00"
    },
    "10aaad5d": {
     "clave": "10aaad5d",
@@ -11438,7 +11438,7 @@
     "precio": 85.39,
     "descuento": 14,
     "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S27e67887d8604c7e941547351a6c0a11s.jpg",
-    "visto": "2026-12-15T22:04:00.445587+00:00"
+    "visto": "2026-12-15T22:18:42.374598+00:00"
    }
   }
  },
@@ -11470,7 +11470,7 @@
     "precio": 9.99,
     "descuento": 60,
     "imagen": "https://gaming-cdn.com/images/products/9722/616x353/insurgency-sandstorm-year-1-pass-pc-steam-cover.jpg?v=1793273205",
-    "visto": "2026-12-15T22:04:00.446175+00:00"
+    "visto": "2026-12-15T22:18:42.375307+00:00"
    }
   }
  },
