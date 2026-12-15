@@ -1,68 +1,20 @@
 {
- "cuando": "2026-12-15T13:03:29.364992+00:00",
+ "cuando": "2026-12-15T13:18:53.680872+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 700,
-   "anuncios": 25
+  "PS5 Pro": {
+   "mediana": 1175,
+   "anuncios": 8
   },
   "PS5 con lector": {
    "mediana": 700,
    "anuncios": 81
   },
-  "PS5 Pro": {
-   "mediana": 1100,
-   "anuncios": 7
+  "PS5 Digital": {
+   "mediana": 699,
+   "anuncios": 25
   }
  },
  "anuncios": {
-  "mzn39oe312jn": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 Pro",
-   "id": "mzn39oe312jn",
-   "titulo": "Consola Sony PlayStation 5 Pro (PS5 Pro)",
-   "precio": 700.0,
-   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-pro-ps5-pro-1332554501",
-   "ciudad": "Don Benito",
-   "valoraciones": 31,
-   "ventas": 38,
-   "nota": null,
-   "subido": 1796734759113,
-   "segunda_mano": true,
-   "detectado": "2026-12-08T13:18:16.877567+00:00",
-   "fuera": "2026-12-08T14:48:30.632368+00:00"
-  },
-  "xzoge3d254j9": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "xzoge3d254j9",
-   "titulo": "Consola Playstation 5 Disco + Mando + Battlefield",
-   "precio": 679.95,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-disco---mando---battlefield-1332554057",
-   "ciudad": "Madrid",
-   "valoraciones": 2598,
-   "ventas": 4246,
-   "nota": null,
-   "subido": 1796734696712,
-   "segunda_mano": true,
-   "detectado": "2026-12-08T13:18:16.877567+00:00",
-   "fuera": "2026-12-08T15:48:24.364497+00:00"
-  },
-  "8j3835241lz9": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "8j3835241lz9",
-   "titulo": "Consola Playstation 5 Disco + Mando + Battlefield",
-   "precio": 679.95,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-disco---mando---battlefield-1332553982",
-   "ciudad": "Parla",
-   "valoraciones": 717,
-   "ventas": 1177,
-   "nota": null,
-   "subido": 1796734687190,
-   "segunda_mano": true,
-   "detectado": "2026-12-08T13:18:16.877567+00:00",
-   "fuera": "2026-12-08T15:48:24.364497+00:00"
-  },
   "nz087wdv9e6o": {
    "tienda": "Wallapop",
    "modelo": "PS5 con lector",
@@ -6175,6 +6127,21 @@
    "subido": 1797335270958,
    "segunda_mano": true,
    "detectado": "2026-12-15T12:48:39.725949+00:00"
+  },
+  "0j28mdek9ejy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j28mdek9ejy",
+   "titulo": "PS5 Slim 1TB con lector de discos + 1 mando",
+   "precio": 500.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-1tb-con-lector-de-discos---1-mando-1334893835",
+   "ciudad": "San Cristóbal de La Laguna",
+   "valoraciones": 7,
+   "ventas": 5,
+   "nota": null,
+   "subido": 1797339012219,
+   "segunda_mano": true,
+   "detectado": "2026-12-15T13:18:53.680872+00:00"
   }
  }
 }
