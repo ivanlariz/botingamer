@@ -1,52 +1,20 @@
 {
- "cuando": "2026-12-15T16:03:23.677849+00:00",
+ "cuando": "2026-12-15T16:18:43.779678+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 76
+   "mediana": 725,
+   "anuncios": 85
   },
   "PS5 Pro": {
-   "mediana": 1125,
-   "anuncios": 6
+   "mediana": 930,
+   "anuncios": 4
   },
   "PS5 Digital": {
-   "mediana": 700,
-   "anuncios": 29
+   "mediana": 750,
+   "anuncios": 22
   }
  },
  "anuncios": {
-  "e65q4p55wg6o": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "e65q4p55wg6o",
-   "titulo": "Consola Sony PlayStation 5 (PS5)",
-   "precio": 430.0,
-   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1332628924",
-   "ciudad": "Motril",
-   "valoraciones": 8,
-   "ventas": 2,
-   "nota": null,
-   "subido": 1796745933061,
-   "segunda_mano": true,
-   "detectado": "2026-12-08T16:14:52.510266+00:00",
-   "fuera": "2026-12-08T16:33:30.989098+00:00"
-  },
-  "e65q4plk506o": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "e65q4plk506o",
-   "titulo": "Consola PlayStation 5 (PS5)",
-   "precio": 490.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1332615548",
-   "ciudad": "Bustillo del Páramo de Carrión",
-   "valoraciones": 29,
-   "ventas": 5,
-   "nota": null,
-   "subido": 1796743915281,
-   "segunda_mano": true,
-   "detectado": "2026-12-08T16:14:52.510266+00:00",
-   "fuera": "2026-12-08T17:03:24.287301+00:00"
-  },
   "8j3835dp77z9": {
    "tienda": "Wallapop",
    "modelo": "PS5 con lector",
@@ -4630,7 +4598,8 @@
    "nota": null,
    "subido": 1797197570369,
    "segunda_mano": true,
-   "detectado": "2026-12-14T00:03:15.461237+00:00"
+   "detectado": "2026-12-14T00:03:15.461237+00:00",
+   "fuera": "2026-12-15T16:18:43.779678+00:00"
   },
   "xzoge1lqx2j9": {
    "tienda": "Wallapop",
@@ -5700,7 +5669,8 @@
    "nota": null,
    "subido": 1797328415246,
    "segunda_mano": true,
-   "detectado": "2026-12-15T10:18:46.834881+00:00"
+   "detectado": "2026-12-15T10:18:46.834881+00:00",
+   "fuera": "2026-12-15T16:18:43.779678+00:00"
   },
   "vjrel8el4xzk": {
    "tienda": "Wallapop",
@@ -6037,6 +6007,21 @@
    "subido": 1797342283731,
    "segunda_mano": true,
    "detectado": "2026-12-15T15:33:44.502408+00:00"
+  },
+  "x6qqr88e7n6y": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "x6qqr88e7n6y",
+   "titulo": "Sony PlayStation 5 (PS5) 825GB",
+   "precio": 675.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-825gb-1334953042",
+   "ciudad": "Salamanca",
+   "valoraciones": 20,
+   "ventas": 26,
+   "nota": null,
+   "subido": 1797350050948,
+   "segunda_mano": true,
+   "detectado": "2026-12-15T16:18:43.779678+00:00"
   }
  }
 }
