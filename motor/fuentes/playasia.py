@@ -71,7 +71,7 @@ def planificar() -> int:
     ahora = datetime.now(timezone.utc)
     hoy = ahora.date().isoformat()
     vistas = detector.cargar(VISTAS, {})
-    hechas = sum(1 for d in vistas.values() if d == hoy)
+    hechas = sum(1 for d in vistas.values() if d == hoy)  # las «-fecha» son repetidas, no cuentan
     if hechas >= NOVEDADES_DIA or ahora.hour >= 21:
         return 0
     try:
@@ -79,7 +79,17 @@ def planificar() -> int:
     except Exception as e:
         print(f"[playasia] no se pudo leer: {type(e).__name__}: {e}")
         return 0
-    nuevas = [j for j in lista if j["pid"] not in vistas and j["precio"] <= PRECIO_MAX]
+    def base(t):  # «Juego [Limited Edition]» y «Juego» son el mismo juego
+        return re.sub(r"\[[^\]]*\]|[^a-z0-9]", "", t.lower())
+    ya = {base(a["titulo"].split(" · ")[0]) for a in detector.cargar(config.DATOS / "propuestos.json", [])
+          if a.get("tienda") == "Play-Asia"}
+    nuevas = []
+    for j in lista:
+        if j["pid"] in vistas or j["precio"] > PRECIO_MAX or base(j["titulo"]) in ya:
+            vistas.setdefault(j["pid"], "-" + hoy) if base(j["titulo"]) in ya else None
+            continue
+        ya.add(base(j["titulo"]))
+        nuevas.append(j)
     if not nuevas:
         print(f"[playasia] {len(lista)} reservas leídas, ninguna nueva")
         return 0
@@ -98,7 +108,7 @@ def planificar() -> int:
         print(f"[playasia] novedad para las {salir:%H:%M} UTC: {j['titulo']} ({j['precio']} €)")
     # las que ya no están en la lista se olvidan a los 60 días
     limite = (ahora - timedelta(days=60)).date().isoformat()
-    vistas = {k: v for k, v in vistas.items() if v >= limite}
+    vistas = {k: v for k, v in vistas.items() if v.lstrip("-") >= limite}
     detector.guardar(VISTAS, vistas)
     detector.guardar(config.DATOS / "propuestos.json", propuestos)
     return n
