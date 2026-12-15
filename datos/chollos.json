@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_614a0b24a72f1b000e5f6a37_used",
+  "titulo": "Gran Turismo 7 - PS5 - Standard - Used (segunda mano)",
+  "precio": 34.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998480719&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/614a0a2fa72f1b000c5f6a3c/s4gt7.jpeg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "0711719766094",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9b9aeddb",
+  "slug": "gran-turismo-7-ps5-standard-used-segunda-mano-9b9aeddb",
+  "precio_ref": 79.99,
+  "ref": "tienda",
+  "descuento": 56,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    79.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-15T21:18:36.742960+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 45.09,
+  "puntos": 214.5,
+  "publicado": "2026-12-15T22:18:38.187576+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "79273",
   "titulo": "Los Pitufos Kart",
