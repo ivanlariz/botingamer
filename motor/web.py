@@ -1774,6 +1774,10 @@ def generar():
             if o["clave"] not in hechas:
                 redirecciones.append(f"/ir/{o['clave']} {o['url_afiliado']} 302")
                 hechas.add(o["clave"])
+    # enlaces cortos propios para vídeos y redes (datos/enlaces_cortos.json: nombre -> url de afiliado)
+    for nombre, url in cargar(config.RAIZ / "datos" / "enlaces_cortos.json", {}).items():
+        if nombre not in hechas:
+            redirecciones.append(f"/ir/{nombre} {url} 302")
     (config.SITIO / "_redirects").write_text("\n".join(redirecciones) + "\n", encoding="utf-8")
     # GitHub Pages no lee _redirects: cada /ir/<clave>/ es una página que salta a la tienda
     for linea in redirecciones:
