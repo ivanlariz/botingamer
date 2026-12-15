@@ -1,36 +1,20 @@
 {
- "cuando": "2026-12-15T11:19:19.518815+00:00",
+ "cuando": "2026-12-15T11:33:48.341649+00:00",
  "mercado": {
   "PS5 Digital": {
-   "mediana": 660,
-   "anuncios": 21
+   "mediana": 700,
+   "anuncios": 24
   },
   "PS5 con lector": {
    "mediana": 710,
-   "anuncios": 81
+   "anuncios": 77
   },
   "PS5 Pro": {
-   "mediana": 1034,
-   "anuncios": 4
+   "mediana": 1100,
+   "anuncios": 7
   }
  },
  "anuncios": {
-  "p618xk8nwgz5": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "p618xk8nwgz5",
-   "titulo": "PlayStation 5 (PS5) Edición Spider-Man",
-   "precio": 650.0,
-   "url": "https://es.wallapop.com/item/playstation-5-ps5-edicion-spider-man-1332507907",
-   "ciudad": "Las Casas",
-   "valoraciones": 23,
-   "ventas": 23,
-   "nota": null,
-   "subido": 1796728961660,
-   "segunda_mano": true,
-   "detectado": "2026-12-08T11:24:46.724646+00:00",
-   "fuera": "2026-12-08T13:18:16.877567+00:00"
-  },
   "e65q4p73ng6o": {
    "tienda": "Wallapop",
    "modelo": "PS5 con lector",
@@ -6132,6 +6116,111 @@
    "subido": 1797325402206,
    "segunda_mano": true,
    "detectado": "2026-12-15T10:18:46.834881+00:00"
+  },
+  "qzmm28p0p1zv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "qzmm28p0p1zv",
+   "titulo": "Sony PlayStation 5 Digital Edition",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-digital-edition-1334866980",
+   "ciudad": "Prezanes",
+   "valoraciones": 8,
+   "ventas": 8,
+   "nota": null,
+   "subido": 1797334238572,
+   "segunda_mano": true,
+   "detectado": "2026-12-15T11:33:48.341649+00:00"
+  },
+  "ejkm1qegq1zx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "ejkm1qegq1zx",
+   "titulo": "Ps5 *NUEVA*",
+   "precio": 695.0,
+   "url": "https://es.wallapop.com/item/ps5-nueva-1334858495",
+   "ciudad": "Valencia",
+   "valoraciones": 10,
+   "ventas": 5,
+   "nota": null,
+   "subido": 1797332883602,
+   "segunda_mano": true,
+   "detectado": "2026-12-15T11:33:48.341649+00:00"
+  },
+  "wzvgx80171zl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzvgx80171zl",
+   "titulo": "PS5 1TB con lector",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-1tb-con-lector-1334857965",
+   "ciudad": "Canovelles",
+   "valoraciones": 13,
+   "ventas": 9,
+   "nota": null,
+   "subido": 1797332796969,
+   "segunda_mano": true,
+   "detectado": "2026-12-15T11:33:48.341649+00:00"
+  },
+  "xzogeq3o27j9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "xzogeq3o27j9",
+   "titulo": "Consola PlayStation 5 (PS5) con lector",
+   "precio": 649.9,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-lector-1334852481",
+   "ciudad": "Elexalde",
+   "valoraciones": 376,
+   "ventas": 410,
+   "nota": null,
+   "subido": 1797331811856,
+   "segunda_mano": true,
+   "detectado": "2026-12-15T11:33:48.341649+00:00"
+  },
+  "nz0873w89v6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nz0873w89v6o",
+   "titulo": "Consola PlayStation 5 (PS5) 825GB + 2 Juegos",
+   "precio": 709.95,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-825gb---2-juegos-1334848899",
+   "ciudad": "Móstoles",
+   "valoraciones": 514,
+   "ventas": 825,
+   "nota": null,
+   "subido": 1797331156427,
+   "segunda_mano": true,
+   "detectado": "2026-12-15T11:33:48.341649+00:00"
+  },
+  "3zlmork90njx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zlmork90njx",
+   "titulo": "PS5 con lector de disco + 2 mandos y cables",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-con-lector-de-disco---2-mandos-y-cables-1334847345",
+   "ciudad": "Madrid",
+   "valoraciones": 31,
+   "ventas": 19,
+   "nota": null,
+   "subido": 1797330869442,
+   "segunda_mano": true,
+   "detectado": "2026-12-15T11:33:48.341649+00:00"
+  },
+  "v6gp8q74e76e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "v6gp8q74e76e",
+   "titulo": "Consola Playstation 5 Fat / 825 GB + 2 Juegos",
+   "precio": 709.95,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-fat-825-gb---2-juegos-1334846816",
+   "ciudad": "Madrid",
+   "valoraciones": 2767,
+   "ventas": 5750,
+   "nota": null,
+   "subido": 1797330764321,
+   "segunda_mano": true,
+   "detectado": "2026-12-15T11:33:48.341649+00:00"
   }
  }
 }
