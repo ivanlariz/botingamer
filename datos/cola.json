@@ -1874,38 +1874,6 @@
   "puntos": 146.0
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0H3VQJY9M",
-  "titulo": "Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack - PS4",
-  "precio": 23.88,
-  "url_afiliado": "https://www.amazon.es/dp/B0H3VQJY9M?tag=botingamer-21",
-  "precio_antes": 44.99,
-  "imagen": "https://m.media-amazon.com/images/I/81N2AD0XrxL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d8936156",
-  "slug": "toy-story-retro-roundup-toy-story-3-complete-edition-double-d8936156",
-  "precio_ref": 44.99,
-  "ref": "pvp",
-  "descuento": 47,
-  "minimo_historico": false,
-  "visto": "2026-12-15T18:36:09.993656+00:00",
-  "desde": "2026-12-15",
-  "historial": [
-   [
-    "2026-12-15",
-    23.88
-   ]
-  ],
-  "ahorro": 21.11,
-  "puntos": 145.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "113181",
   "titulo": "Diablo IV: Age of Hatred Collection (CIAB)",
@@ -1946,6 +1914,38 @@
   ],
   "ahorro": 25.0,
   "puntos": 120.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555370059",
+  "titulo": "NBA 2K27 Xbox Series (SP)",
+  "precio": 39.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-xbox-series/207804-nba_2k27_xbox_series_sp_273696-5026555370059.html",
+  "precio_antes": 69.95,
+  "imagen": "https://www.todoconsolas.com/425172-large_default/nba_2k27_xbox_series_sp_273696.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "5026555370059",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "cbd003ad",
+  "slug": "nba-2k27-xbox-series-sp-cbd003ad",
+  "precio_ref": 69.95,
+  "ref": "pvp",
+  "descuento": 43,
+  "minimo_historico": false,
+  "visto": "2026-12-15T18:49:05.784169+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    39.95
+   ]
+  ],
+  "ahorro": 30.0,
+  "puntos": 118.2
  },
  {
   "tienda": "MediaMarkt",
