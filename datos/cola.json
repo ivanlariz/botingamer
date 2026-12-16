@@ -33,6 +33,42 @@
  },
  {
   "tienda": "Amazon",
+  "id_tienda": "B07MTXLFXV",
+  "titulo": "Logitech G G432 Auriculares Gaming con Cable, Sonido 7.1 y Micrófono",
+  "precio": 34.99,
+  "url_afiliado": "https://www.amazon.es/dp/B07MTXLFXV?tag=botingamer-21",
+  "precio_antes": 89.99,
+  "imagen": "https://m.media-amazon.com/images/I/61us2rqFJOS._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b8c97fd9",
+  "slug": "logitech-g-g432-auriculares-gaming-con-cable-sonido-7-1-y-mi-b8c97fd9",
+  "precio_ref": 89.99,
+  "ref": "pvp",
+  "descuento": 61,
+  "minimo_historico": true,
+  "visto": "2026-12-16T15:04:00.246305+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-08",
+    35.99
+   ],
+   [
+    "2026-12-09",
+    34.99
+   ]
+  ],
+  "ahorro": 55.0,
+  "puntos": 245.5
+ },
+ {
+  "tienda": "Amazon",
   "id_tienda": "B0H7K6SJ73",
   "titulo": "EA SPORTS FC™ 27 - Edición Estándar| Xbox Series X| Disco fisico | Videojuegos | Castellano",
   "precio": 32.15,
@@ -136,38 +172,6 @@
   ],
   "ahorro": 120.0,
   "puntos": 191.8
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "75756",
-  "titulo": "ASTERIX & OBELIX XXXL : The Ram From Hibernia Collector Ed.",
-  "precio": 44.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-75756)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fasterix-obelix-xxxl-the-ram-from-hibernia-collector-ed%2F75756)",
-  "precio_antes": 84.95,
-  "imagen": "https://static.xtralife.com/conversions/7DC4-XZ4X411438-fullhd_w1920_h1080_q75-asterixobelixcollector-1661770721.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "3701529501944",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "74b5fe5f",
-  "slug": "asterix-obelix-xxxl-the-ram-from-hibernia-collector-ed-74b5fe5f",
-  "precio_ref": 84.95,
-  "ref": "pvp",
-  "descuento": 47,
-  "minimo_historico": false,
-  "visto": "2026-12-16T06:48:57.391809+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    44.95
-   ]
-  ],
-  "ahorro": 40.0,
-  "puntos": 174.5
  },
  {
   "tienda": "Xtralife",
