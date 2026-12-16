@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-16T10:48:14.788777+00:00",
+ "cuando": "2026-12-16T11:03:26.100234+00:00",
  "mercado": {
   "PS5 Digital": {
    "mediana": 750,
@@ -15,68 +15,6 @@
   }
  },
  "anuncios": {
-  "36e5qeee7k6d": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "36e5qeee7k6d",
-   "titulo": "Consola PlayStation 5 (PS5) Slim con disco",
-   "precio": 700.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-slim-con-disco-1332874215",
-   "ciudad": "Toledo",
-   "valoraciones": 21,
-   "ventas": 23,
-   "nota": null,
-   "subido": 1796812756538,
-   "segunda_mano": true,
-   "detectado": "2026-12-09T10:48:21.400514+00:00"
-  },
-  "qjwrmqq22k6o": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "qjwrmqq22k6o",
-   "titulo": "Consola PlayStation 5 (PS5)",
-   "precio": 600.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1332872829",
-   "ciudad": "Alhama de Granada",
-   "valoraciones": 36,
-   "ventas": 19,
-   "nota": null,
-   "subido": 1796812469781,
-   "segunda_mano": true,
-   "detectado": "2026-12-09T10:48:21.400514+00:00",
-   "fuera": "2026-12-09T12:18:10.729353+00:00"
-  },
-  "x6qqrxxd1e6y": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "x6qqrxxd1e6y",
-   "titulo": "Consola Sony PlayStation 5 (PS5)",
-   "precio": 700.0,
-   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1332871242",
-   "ciudad": "Oviedo",
-   "valoraciones": 118,
-   "ventas": 2,
-   "nota": null,
-   "subido": 1796812159594,
-   "segunda_mano": true,
-   "detectado": "2026-12-09T10:48:21.400514+00:00"
-  },
-  "w67vqkklw86x": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "w67vqkklw86x",
-   "titulo": "PlayStation 5 Slim",
-   "precio": 650.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-1332877152",
-   "ciudad": "Rubí",
-   "valoraciones": 5,
-   "ventas": 2,
-   "nota": null,
-   "subido": 1796813375047,
-   "segunda_mano": true,
-   "detectado": "2026-12-09T11:03:12.295683+00:00",
-   "fuera": "2026-12-09T11:18:11.688210+00:00"
-  },
   "w67vqkr0dy6x": {
    "tienda": "Wallapop",
    "modelo": "PS5 con lector",
@@ -6006,7 +5944,8 @@
    "nota": null,
    "subido": 1797415644142,
    "segunda_mano": true,
-   "detectado": "2026-12-16T10:36:15.040078+00:00"
+   "detectado": "2026-12-16T10:36:15.040078+00:00",
+   "fuera": "2026-12-16T11:03:26.100234+00:00"
   },
   "p618x35ydgz5": {
    "tienda": "Wallapop",
@@ -6036,7 +5975,8 @@
    "nota": null,
    "subido": 1797415100086,
    "segunda_mano": true,
-   "detectado": "2026-12-16T10:36:15.040078+00:00"
+   "detectado": "2026-12-16T10:36:15.040078+00:00",
+   "fuera": "2026-12-16T11:03:26.100234+00:00"
   }
  }
 }
