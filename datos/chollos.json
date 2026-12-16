@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_60264b2eb100343cb1b48cc9",
+  "titulo": "Ratchet y Clank Una Dimensión Aparte - PS5 - Standard",
+  "precio": 39.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998479971&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/60619a36a19e37fe1497e7ae/ratchet-clank-una-dimension-aparte-202121117104110-1.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "0711719826392",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9e3f14c0",
+  "slug": "ratchet-y-clank-una-dimension-aparte-ps5-standard-9e3f14c0",
+  "precio_ref": 79.99,
+  "ref": "tienda",
+  "descuento": 50,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    79.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-16T21:18:35.279698+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 40.09,
+  "puntos": 185.8,
+  "publicado": "2026-12-16T22:18:37.655205+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "196388876235",
   "titulo": "Diablo IV Age of Hatred Collection CODE Switch 2 (SP)",
