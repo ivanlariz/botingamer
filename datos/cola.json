@@ -631,42 +631,6 @@
   "puntos": 192.9
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0H7K5Y8TS",
-  "titulo": "EA SPORTS FC™ 27 - Edición Estándar - Nintendo Switch|Cartucho físico | Videojuegos | Castellano",
-  "precio": 23.06,
-  "url_afiliado": "https://www.amazon.es/dp/B0H7K5Y8TS?tag=botingamer-21",
-  "precio_antes": 51.89,
-  "imagen": "https://m.media-amazon.com/images/I/81vskh159cL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d6572c2c",
-  "slug": "ea-sports-fctm-27-edicion-estandar-nintendo-switch-cartucho-d6572c2c",
-  "precio_ref": 51.89,
-  "ref": "pvp",
-  "descuento": 56,
-  "minimo_historico": true,
-  "visto": "2026-12-16T10:36:27.711199+00:00",
-  "desde": "2026-12-15",
-  "historial": [
-   [
-    "2026-12-04",
-    28.0
-   ],
-   [
-    "2026-12-15",
-    23.06
-   ]
-  ],
-  "ahorro": 28.83,
-  "puntos": 190.1
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "83324",
   "titulo": "Golazo!2 Deluxe - Complete Edition",
@@ -23035,6 +22999,45 @@
   "puntos": 76.2
  },
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_697ca9552baf005a0f472573",
+  "titulo": "Marvel Lobezno - PS5 - Standard",
+  "precio": 59.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998487765&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/697ca9552baf005a0f472572/image001-10.png",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "0711719073338",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5fe929e8",
+  "slug": "marvel-lobezno-ps5-standard-5fe929e8",
+  "precio_ref": 79.99,
+  "ref": "tienda",
+  "descuento": 25,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    79.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-16T11:49:04.348940+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    59.9
+   ]
+  ],
+  "ahorro": 20.09,
+  "puntos": 76.2
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "81574",
   "titulo": "Metaphor: ReFantazio",
@@ -35267,45 +35270,6 @@
   "puntos": 58.0
  },
  {
-  "tienda": "PCbox",
-  "id_tienda": "78242",
-  "titulo": "ACCESORIO GAMEPAD KONTROLFREEK BY STEELSERIES Sports - Clutch Wht/Blk PS5 5100-PS5",
-  "precio": 10.84,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-78242)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2F5100-ps5-accesorio-gamepad-kontrolfreek-by-steelseries-sports---clutch-wht-blk-)",
-  "precio_antes": 10.84,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3569100/5100-PS5_IMG_DEF.jpg?v=639131258965930000",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "0810052985367",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ea116201",
-  "slug": "accesorio-gamepad-kontrolfreek-by-steelseries-sports-clutch-ea116201",
-  "precio_ref": 15.95,
-  "ref": "tienda",
-  "descuento": 32,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    15.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-16T06:48:57.671526+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    10.84
-   ]
-  ],
-  "ahorro": 5.11,
-  "puntos": 57.9
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "68796",
   "titulo": "Figura Okami Shiranui Celestial Howl Edition 22cm",
@@ -39529,6 +39493,45 @@
   "puntos": 50.2
  },
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_6808dbd5e55c7407ffdf4122",
+  "titulo": "Ghost of Yotei - PS5 - Standard",
+  "precio": 56.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998486472&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/6808dbd5e55c7407ffdf4121/goy-pksht-ft-250218-eu.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "0711719020356",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "41720bd8",
+  "slug": "ghost-of-yotei-ps5-standard-41720bd8",
+  "precio_ref": 69.9,
+  "ref": "tienda",
+  "descuento": 19,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    69.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-16T11:49:04.344285+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    56.9
+   ]
+  ],
+  "ahorro": 13.0,
+  "puntos": 50.1
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "77986",
   "titulo": "Figura POP! Snake-Man Luffy One Piece 9cm",
@@ -42150,45 +42153,6 @@
   ],
   "ahorro": 6.96,
   "puntos": 45.6
- },
- {
-  "tienda": "PCbox",
-  "id_tienda": "66171",
-  "titulo": "ACCESORIO GAMEPAD KONTROLFREEK BY STEELSERIES Grips XT Extra Thin PS5 XT-4777-PS5",
-  "precio": 14.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-66171)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fxt-4777-ps5-accesorio-gamepad-kontrolfreek-by-steelseries-grips-xt-extra-thin-p)",
-  "precio_antes": 14.9,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2528867/XT-4777-PS5_IMG_DEF.jpg?v=639131691892430000",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "0850007079956",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8795fb03",
-  "slug": "accesorio-gamepad-kontrolfreek-by-steelseries-grips-xt-extra-8795fb03",
-  "precio_ref": 19.99,
-  "ref": "tienda",
-  "descuento": 25,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-16T06:48:57.674804+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.9
-   ]
-  ],
-  "ahorro": 5.09,
-  "puntos": 45.2
  },
  {
   "tienda": "Xtralife",
@@ -58726,6 +58690,45 @@
    ]
   ],
   "ahorro": 5.0,
+  "puntos": 28.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "0196388518128",
+  "titulo": "Mando Microsoft Wireless Robot White Xbox Series/One/PC",
+  "precio": 54.95,
+  "url_afiliado": "https://www.todoconsolas.com/accesorios-xbox-one/216857-mando_microsoft_wireless_robot_white_xbox_series_one_pc_283595-0196388518128.html",
+  "precio_antes": 62.95,
+  "imagen": "https://www.todoconsolas.com/458871-large_default/mando_microsoft_wireless_robot_white_xbox_series_one_pc_283595.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0196388518128",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "43bdf749",
+  "slug": "mando-microsoft-wireless-robot-white-xbox-series-one-pc-43bdf749",
+  "precio_ref": 64.84,
+  "ref": "tienda",
+  "descuento": 15,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    64.84
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-16T11:49:04.367903+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    54.95
+   ]
+  ],
+  "ahorro": 9.89,
   "puntos": 28.6
  },
  {
