@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_60deee8745fe54000dd7d43c",
+  "titulo": "Ghost of Tsushima - PS5 - Director's Cut",
+  "precio": 39.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998479042&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/6061cbbca19e37c8ea8d0cf1/ghost-of-tsushima-ps4.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "0711719713890",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8d8dd69b",
+  "slug": "ghost-of-tsushima-ps5-director-s-cut-8d8dd69b",
+  "precio_ref": 79.99,
+  "ref": "tienda",
+  "descuento": 50,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    79.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-16T17:19:05.090270+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 40.09,
+  "puntos": 185.8,
+  "publicado": "2026-12-16T18:19:06.537828+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "6922621500148",
   "titulo": "Adaptador Retro Receiver 8BitDo NES",
