@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-16T11:22:44.089619+00:00",
+ "cuando": "2026-12-16T11:31:21.227954+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 37
-  },
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 73
+   "anuncios": 78
+  },
+  "PS5 Digital": {
+   "mediana": 750,
+   "anuncios": 32
   },
   "PS5 Pro": {
    "mediana": 1200,
@@ -6052,6 +6052,21 @@
    "subido": 1797417219926,
    "segunda_mano": true,
    "detectado": "2026-12-16T11:16:04.100778+00:00"
+  },
+  "qjwrm5qyne6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrm5qyne6o",
+   "titulo": "PS5 (PlayStation 5) CFI-1216B + 2 Comandos",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-cfi-1216b---2-comandos-1335192529",
+   "ciudad": "Lavradio",
+   "valoraciones": 8,
+   "ventas": 29,
+   "nota": null,
+   "subido": 1797420199631,
+   "segunda_mano": true,
+   "detectado": "2026-12-16T11:31:21.227954+00:00"
   }
  }
 }
