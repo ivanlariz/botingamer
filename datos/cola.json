@@ -11332,38 +11332,6 @@
   "puntos": 109.2
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B08KJDZ4Q9",
-  "titulo": "Playstation Cámara HD - PlayStation 5",
-  "precio": 38.94,
-  "url_afiliado": "https://www.amazon.es/dp/B08KJDZ4Q9?tag=botingamer-21",
-  "precio_antes": 59.99,
-  "imagen": "https://m.media-amazon.com/images/I/51ZLTT5nLkS._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e2e87279",
-  "slug": "playstation-camara-hd-playstation-5-e2e87279",
-  "precio_ref": 59.99,
-  "ref": "pvp",
-  "descuento": 35,
-  "minimo_historico": false,
-  "visto": "2026-12-16T14:36:52.370008+00:00",
-  "desde": "2026-12-15",
-  "historial": [
-   [
-    "2026-12-15",
-    38.94
-   ]
-  ],
-  "ahorro": 21.05,
-  "puntos": 108.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "90643",
   "titulo": "Bleak Faith Forsaken",
@@ -31183,6 +31151,44 @@
   ],
   "ahorro": 7.96,
   "puntos": 65.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555439596",
+  "titulo": "WWE 2K26 PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/193598-wwe_2k26_ps5_sp_258539-5026555439596.html",
+  "precio_antes": 36.95,
+  "imagen": "https://www.todoconsolas.com/384565-large_default/wwe_2k26_ps5_sp_258539.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5026555439596",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "bc9ddc86",
+  "slug": "wwe-2k26-ps5-sp-bc9ddc86",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 32,
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-16T19:18:53.532115+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 12.0,
+  "puntos": 65.7
  },
  {
   "tienda": "MediaMarkt",
