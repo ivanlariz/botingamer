@@ -11,7 +11,7 @@
     "precio": 8.99,
     "descuento": 82,
     "imagen": "https://gaming-cdn.com/images/products/15004/616x353/ea-sports-fc-24-5900-fc-points-5900-fc-pc-juego-ea-app-cover.jpg?v=1718719089",
-    "visto": "2026-12-16T02:35:55.918720+00:00"
+    "visto": "2026-12-16T02:48:46.354349+00:00"
    }
   }
  },
@@ -27,7 +27,7 @@
     "precio": 14.99,
     "descuento": 79,
     "imagen": "https://gaming-cdn.com/images/products/21925/616x353/spellcasters-chronicles-architect-pack-pc-steam-cover.jpg?v=1772191078",
-    "visto": "2026-12-16T02:35:55.918662+00:00"
+    "visto": "2026-12-11T19:17:59.318296+00:00"
    }
   }
  },
@@ -43,7 +43,7 @@
     "precio": 9.99,
     "descuento": 87,
     "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180",
-    "visto": "2026-12-16T02:35:55.919052+00:00"
+    "visto": "2026-12-16T02:48:46.354477+00:00"
    },
    "c86ade0b": {
     "clave": "c86ade0b",
@@ -70,7 +70,7 @@
     "precio": 9.99,
     "descuento": 88,
     "imagen": "https://gaming-cdn.com/images/products/9901/616x353/battlefield-2042-cross-gen-ultimate-cross-gen-ultimate-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739373913",
-    "visto": "2026-12-11T19:17:59.318116+00:00"
+    "visto": "2026-12-16T02:48:46.354402+00:00"
    }
   }
  },
@@ -226,7 +226,7 @@
     "precio": 9.99,
     "descuento": 80,
     "imagen": "https://gaming-cdn.com/images/products/13400/616x353/dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739359692",
-    "visto": "2026-12-16T02:35:55.918751+00:00"
+    "visto": "2026-12-16T02:48:46.354384+00:00"
    },
    "ec066003": {
     "clave": "ec066003",
@@ -465,6 +465,17 @@
  "exoprimal": {
   "nombre": "Exoprimal",
   "ofertas": {
+   "0e3685b5": {
+    "clave": "0e3685b5",
+    "slug": "exoprimal-xbox-one-xbox-series-x-s-0e3685b5",
+    "titulo": "Exoprimal - XBOX One & XBOX Series X|S",
+    "tienda": "Instant Gaming",
+    "plataforma": "Xbox Series",
+    "precio": 14.99,
+    "descuento": 75,
+    "imagen": "https://gaming-cdn.com/images/products/13905/616x353/exoprimal-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739358080",
+    "visto": "2026-12-16T02:48:46.354314+00:00"
+   },
    "cf09f269": {
     "clave": "cf09f269",
     "slug": "exoprimal-cf09f269",
@@ -475,17 +486,6 @@
     "descuento": 56,
     "imagen": "https://static.xtralife.com/conversions/JQCP-KR62456726-fullhd_w1920_h1080_q75-ps5exoprimal-1688369927.png",
     "visto": "2026-12-15T17:33:53.755476+00:00"
-   },
-   "0e3685b5": {
-    "clave": "0e3685b5",
-    "slug": "exoprimal-xbox-one-xbox-series-x-s-0e3685b5",
-    "titulo": "Exoprimal - XBOX One & XBOX Series X|S",
-    "tienda": "Instant Gaming",
-    "plataforma": "Xbox Series",
-    "precio": 14.99,
-    "descuento": 75,
-    "imagen": "https://gaming-cdn.com/images/products/13905/616x353/exoprimal-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739358080",
-    "visto": "2026-12-12T02:03:09.693601+00:00"
    }
   }
  },
@@ -501,7 +501,7 @@
     "precio": 14.99,
     "descuento": 70,
     "imagen": "https://gaming-cdn.com/images/products/17983/616x353/lego-horizon-adventures-digital-deluxe-edition-digital-deluxe-edition-pc-juego-steam-us-ca-cover.jpg?v=1731918412",
-    "visto": "2026-12-16T02:35:55.918867+00:00"
+    "visto": "2026-12-12T02:03:09.693705+00:00"
    }
   }
  },
@@ -813,7 +813,7 @@
     "precio": 29.99,
     "descuento": 57,
     "imagen": "https://gaming-cdn.com/images/products/6358/616x353/vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-cover.jpg?v=1780989267",
-    "visto": "2026-12-16T02:35:55.918554+00:00"
+    "visto": "2026-12-16T02:48:46.354215+00:00"
    }
   }
  },
@@ -1259,7 +1259,7 @@
     "precio": 9.99,
     "descuento": 64,
     "imagen": "https://gaming-cdn.com/images/products/14683/616x353/the-expanse-a-telltale-series-deluxe-edition-deluxe-edition-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1749408972",
-    "visto": "2026-12-12T10:05:30.813180+00:00"
+    "visto": "2026-12-16T02:48:46.354494+00:00"
    }
   }
  },
@@ -1528,7 +1528,7 @@
     "precio": 15.99,
     "descuento": 58,
     "imagen": "https://gaming-cdn.com/images/products/20130/616x353/little-big-adventure-twinsen-s-quest-digital-deluxe-edition-pc-steam-cover.jpg?v=1755532080",
-    "visto": "2026-12-16T02:35:55.918630+00:00"
+    "visto": "2026-12-13T08:02:50.534179+00:00"
    }
   }
  },
@@ -1630,7 +1630,7 @@
     "precio": 7.99,
     "descuento": 65,
     "imagen": "https://gaming-cdn.com/images/products/20483/616x353/lumo-2-pc-steam-cover.jpg?v=1761026369",
-    "visto": "2026-12-16T02:35:55.918981+00:00"
+    "visto": "2026-12-16T02:48:46.354459+00:00"
    }
   }
  },
@@ -1963,7 +1963,7 @@
     "precio": 11.99,
     "descuento": 59,
     "imagen": "https://gaming-cdn.com/images/products/12335/616x353/no-more-room-in-hell-2-pc-steam-cover.jpg?v=1787643061",
-    "visto": "2026-12-16T02:35:55.918466+00:00"
+    "visto": "2026-12-13T03:03:09.535939+00:00"
    }
   }
  },
@@ -2077,17 +2077,6 @@
  "survivor-castaway-island": {
   "nombre": "Survivor - Castaway Island",
   "ofertas": {
-   "04ce86cd": {
-    "clave": "04ce86cd",
-    "slug": "survivor-castaway-island-xbox-one-xbox-series-x-s-04ce86cd",
-    "titulo": "Survivor - Castaway Island - XBOX One & XBOX Series X|S",
-    "tienda": "Instant Gaming",
-    "plataforma": "Xbox Series",
-    "precio": 9.99,
-    "descuento": 60,
-    "imagen": "https://gaming-cdn.com/images/products/15963/616x353/survivor-castaway-island-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739354224",
-    "visto": "2026-12-16T02:35:55.919082+00:00"
-   },
    "46ed0807": {
     "clave": "46ed0807",
     "slug": "survivor-castaway-island-46ed0807",
@@ -2098,6 +2087,17 @@
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/5RC8-M83Q458751-fullhd_w1920_h1080_q75-ps5survivorcastaway-1690283148.png",
     "visto": "2026-12-16T01:33:39.748616+00:00"
+   },
+   "04ce86cd": {
+    "clave": "04ce86cd",
+    "slug": "survivor-castaway-island-xbox-one-xbox-series-x-s-04ce86cd",
+    "titulo": "Survivor - Castaway Island - XBOX One & XBOX Series X|S",
+    "tienda": "Instant Gaming",
+    "plataforma": "Xbox Series",
+    "precio": 9.99,
+    "descuento": 60,
+    "imagen": "https://gaming-cdn.com/images/products/15963/616x353/survivor-castaway-island-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739354224",
+    "visto": "2026-12-13T09:03:09.851954+00:00"
    }
   }
  },
@@ -2381,7 +2381,7 @@
     "precio": 9.99,
     "descuento": 46,
     "imagen": "https://gaming-cdn.com/images/products/14381/616x353/lego-2k-drive-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1738595057",
-    "visto": "2026-12-13T13:33:07.992173+00:00"
+    "visto": "2026-12-16T02:48:46.354275+00:00"
    },
    "bd16f9c7": {
     "clave": "bd16f9c7",
@@ -2467,7 +2467,7 @@
     "precio": 7.99,
     "descuento": 60,
     "imagen": "https://gaming-cdn.com/images/products/11341/616x353/dolmen-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1740580546",
-    "visto": "2026-12-13T11:03:03.679449+00:00"
+    "visto": "2026-12-16T02:48:46.354442+00:00"
    }
   }
  },
@@ -2601,7 +2601,7 @@
     "precio": 9.99,
     "descuento": 50,
     "imagen": "https://gaming-cdn.com/images/products/14275/616x353/arkanoid-eternal-battle-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1738596133",
-    "visto": "2026-12-16T02:35:55.918830+00:00"
+    "visto": "2026-12-16T02:48:46.354366+00:00"
    },
    "0ab7ab94": {
     "clave": "0ab7ab94",
@@ -4335,7 +4335,7 @@
     "precio": 9.49,
     "descuento": 51,
     "imagen": "https://gaming-cdn.com/images/products/23128/616x353/gaucho-and-the-grassland-pc-steam-cover.jpg?v=1783075161",
-    "visto": "2026-12-13T11:03:03.679558+00:00"
+    "visto": "2026-12-16T02:48:46.354331+00:00"
    }
   }
  },
@@ -4549,7 +4549,7 @@
     "precio": 9.99,
     "descuento": 50,
     "imagen": "https://gaming-cdn.com/images/products/10495/616x353/olliolli-world-xbox-one-xbox-series-x-s-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739378249",
-    "visto": "2026-12-16T02:35:55.919122+00:00"
+    "visto": "2026-12-16T02:48:46.354295+00:00"
    }
   }
  },
@@ -4565,7 +4565,7 @@
     "precio": 9.99,
     "descuento": 50,
     "imagen": "https://gaming-cdn.com/images/products/17789/616x353/unknown-9-awakening-pc-juego-steam-us-ca-cover.jpg?v=1729239308",
-    "visto": "2026-12-16T02:35:55.918799+00:00"
+    "visto": "2026-12-16T02:48:46.354511+00:00"
    }
   }
  },
@@ -5090,7 +5090,7 @@
     "precio": 13.49,
     "descuento": 46,
     "imagen": "https://gaming-cdn.com/images/products/21989/616x353/sprawl-zero-pc-steam-cover.jpg?v=1788936584",
-    "visto": "2026-12-16T02:35:55.918584+00:00"
+    "visto": "2026-12-16T02:48:46.354236+00:00"
    }
   }
  },
@@ -5642,7 +5642,7 @@
     "precio": 15.99,
     "descuento": 84,
     "imagen": "https://gaming-cdn.com/images/products/15005/616x353/ea-sports-fc-24-12000-fc-points-12000-fc-pc-juego-ea-app-cover.jpg?v=1718719093",
-    "visto": "2026-12-16T02:35:55.918505+00:00"
+    "visto": "2026-12-13T03:03:09.536132+00:00"
    }
   }
  },
@@ -5658,7 +5658,7 @@
     "precio": 16.99,
     "descuento": 74,
     "imagen": "https://gaming-cdn.com/images/products/14383/616x353/lego-2k-drive-awesome-edition-awesome-edition-xbox-series-x-s-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1738595099",
-    "visto": "2026-12-16T02:35:55.918907+00:00"
+    "visto": "2026-12-16T02:48:46.354419+00:00"
    }
   }
  },
@@ -5674,7 +5674,7 @@
     "precio": 14.99,
     "descuento": 63,
     "imagen": "https://gaming-cdn.com/images/products/14238/616x353/hot-wheels-unleashed-2-turbocharged-pc-juego-steam-cover.jpg?v=1697807166",
-    "visto": "2026-12-16T02:35:55.919010+00:00"
+    "visto": "2026-12-16T02:48:46.354255+00:00"
    }
   }
  },
@@ -7031,7 +7031,7 @@
     "precio": 5.89,
     "descuento": 16,
     "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S49d1f613fe8f409e8c0deed31bd7ea5dp.jpg",
-    "visto": "2026-12-16T02:35:55.914528+00:00"
+    "visto": "2026-12-16T02:48:46.351653+00:00"
    },
    "10aaad5d": {
     "clave": "10aaad5d",
@@ -11438,7 +11438,7 @@
     "precio": 85.39,
     "descuento": 14,
     "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S27e67887d8604c7e941547351a6c0a11s.jpg",
-    "visto": "2026-12-16T02:35:55.918050+00:00"
+    "visto": "2026-12-16T02:48:46.354044+00:00"
    }
   }
  },
@@ -11470,7 +11470,7 @@
     "precio": 9.99,
     "descuento": 60,
     "imagen": "https://gaming-cdn.com/images/products/9722/616x353/insurgency-sandstorm-year-1-pass-pc-steam-cover.jpg?v=1793273205",
-    "visto": "2026-12-16T02:35:55.918939+00:00"
+    "visto": "2026-12-15T04:48:53.385710+00:00"
    }
   }
  },
@@ -11577,7 +11577,23 @@
     "precio": 82.14,
     "descuento": 10,
     "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S3ec3b3b7d11e4120bfe2fd8925d5fccaH.jpg",
-    "visto": "2026-12-16T02:35:55.917813+00:00"
+    "visto": "2026-12-16T02:48:46.353933+00:00"
+   }
+  }
+ },
+ "consola-de-juegos-inalambrica-m15-4k-con-mas-de-40000-juegos-tarjeta-t": {
+  "nombre": "Consola de Juegos Inalámbrica M15 4K con Más de 40000 Juegos, Tarjeta TF de 64 GB y Dos Controles 2.4G, Compatible con Juegos PS1/Arcade y Clásicos",
+  "ofertas": {
+   "1495ddce": {
+    "clave": "1495ddce",
+    "slug": "consola-de-juegos-inalambrica-m15-4k-con-mas-de-40000-juegos-1495ddce",
+    "titulo": "Consola de Juegos Inalámbrica M15 4K con Más de 40000 Juegos, Tarjeta TF de 64 GB y Dos Controles 2.4G, Compatible con Juegos PS1/Arcade y Clásicos",
+    "tienda": "AliExpress",
+    "plataforma": "",
+    "precio": 46.92,
+    "descuento": 11,
+    "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S6e2afa59f84d4a539c27342a288dec66o.jpg",
+    "visto": "2026-12-16T02:48:46.353129+00:00"
    }
   }
  }
