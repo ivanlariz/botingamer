@@ -1,5 +1,57 @@
 [
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0D796JN27",
+  "titulo": "Logitech G G29 Volante y Pedales de Carrera, Force Feedback, para PS5, PS4, PC y MAC y Palanca de Cambio para Volante, 6 Velocidades, Marcha Atrás a Presion, Acero y Cuero auténtico",
+  "precio": 217.95,
+  "url_afiliado": "https://www.amazon.es/dp/B0D796JN27?tag=botingamer-21",
+  "precio_antes": 399.98,
+  "imagen": "https://m.media-amazon.com/images/I/5102Tgj1J-L._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c6c9e2b0",
+  "slug": "logitech-g-g29-volante-y-pedales-de-carrera-force-feedback-p-c6c9e2b0",
+  "precio_ref": 399.98,
+  "ref": "pvp",
+  "descuento": 46,
+  "minimo_historico": true,
+  "visto": "2026-12-16T02:35:55.920381+00:00",
+  "desde": "2026-12-16",
+  "historial": [
+   [
+    "2026-12-08",
+    222.81
+   ],
+   [
+    "2026-12-09",
+    220.89
+   ],
+   [
+    "2026-12-09",
+    219.98
+   ],
+   [
+    "2026-12-11",
+    219.35
+   ],
+   [
+    "2026-12-12",
+    218.36
+   ],
+   [
+    "2026-12-16",
+    217.95
+   ]
+  ],
+  "ahorro": 182.03,
+  "puntos": 239.6
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "79810",
   "titulo": "Infinity Strash: Dragon Quest The Adventure of Dai - Import - English",
@@ -7552,6 +7604,38 @@
   ],
   "ahorro": 25.04,
   "puntos": 127.1
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B083M9CBD5",
+  "titulo": "SteelSeries Apex 3 - Teclado RGB para gaming - Iluminación RGB de 10 zonas - Resistencia al agua IP32 - Reposamuñecas magnético superior - Teclado QWERTZ Alemán",
+  "precio": 50.08,
+  "url_afiliado": "https://www.amazon.es/dp/B083M9CBD5?tag=botingamer-21",
+  "precio_antes": 79.99,
+  "imagen": "https://m.media-amazon.com/images/I/71EQfgR3OuL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e53a232c",
+  "slug": "steelseries-apex-3-teclado-rgb-para-gaming-iluminacion-rgb-d-e53a232c",
+  "precio_ref": 79.99,
+  "ref": "pvp",
+  "descuento": 37,
+  "minimo_historico": false,
+  "visto": "2026-12-16T02:35:55.920617+00:00",
+  "desde": "2026-12-16",
+  "historial": [
+   [
+    "2026-12-16",
+    50.08
+   ]
+  ],
+  "ahorro": 29.91,
+  "puntos": 126.9
  },
  {
   "tienda": "Wakkap",
@@ -24656,45 +24740,6 @@
   "puntos": 76.2
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_6a186d8b58b7c32bd3875d90",
-  "titulo": "Call of Duty Modern Warfare 4 - PS5 - Standard",
-  "precio": 59.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488464&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/6a186d8a58b7c32bd3875d8f/ps5-codmw4-se-fpp-gallery-p-2000-1.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "0196388879700",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2569e3e1",
-  "slug": "call-of-duty-modern-warfare-4-ps5-standard-2569e3e1",
-  "precio_ref": 79.99,
-  "ref": "tienda",
-  "descuento": 25,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    79.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-16T02:03:51.627836+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    59.9
-   ]
-  ],
-  "ahorro": 20.09,
-  "puntos": 76.2
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "81574",
   "titulo": "Metaphor: ReFantazio",
@@ -25087,45 +25132,6 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-16T02:03:51.614275+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    39.9
-   ]
-  ],
-  "ahorro": 15.09,
-  "puntos": 75.0
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_6a1ff739dbedb24e46cc1bb0",
-  "titulo": "Toy Story Retro Roundup + Toy Story 3 Complete Edition Double Pack - NS2 - Complete Edition Double Pack",
-  "precio": 39.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488488&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/6a1ff70f3353871e8980032b/nsw-toystory-3d-pegi-es-1.png",
-  "categoria": "game",
-  "plataforma": "",
-  "ean": "5056635623423",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ac348eef",
-  "slug": "toy-story-retro-roundup-toy-story-3-complete-edition-double-ac348eef",
-  "precio_ref": 54.99,
-  "ref": "tienda",
-  "descuento": 27,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    54.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-16T02:03:51.628096+00:00",
   "desde": "2026-12-09",
   "historial": [
    [
@@ -33511,6 +33517,38 @@
  },
  {
   "tienda": "TodoConsolas",
+  "id_tienda": "5056635621832",
+  "titulo": "Blueys Quest for the Gold Pen Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/185067-blueys_quest_for_the_gold_pen_switch_2_sp_249680-5056635621832.html",
+  "precio_antes": 42.95,
+  "imagen": "https://www.todoconsolas.com/392424-large_default/blueys_quest_for_the_gold_pen_switch_2_sp_249680.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5056635621832",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ec10f859",
+  "slug": "blueys-quest-for-the-gold-pen-switch-2-sp-ec10f859",
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 30,
+  "minimo_historico": false,
+  "visto": "2026-12-15T19:03:40.629744+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    29.95
+   ]
+  ],
+  "ahorro": 13.0,
+  "puntos": 63.4
+ },
+ {
+  "tienda": "TodoConsolas",
   "id_tienda": "4020628538187",
   "titulo": "Hot Wheels Infinite Rush PS5 (SP)",
   "precio": 29.95,
@@ -33533,10 +33571,14 @@
    [
     "Wakkap",
     34.9
+   ],
+   [
+    "MediaMarkt",
+    34.99
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-15T14:35:48.877277+00:00",
+  "visto": "2026-12-16T02:35:55.922926+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -33571,46 +33613,20 @@
   "precio_ref": 42.95,
   "ref": "pvp",
   "descuento": 30,
+  "otras": [
+   [
+    "MediaMarkt",
+    34.99
+   ]
+  ],
   "minimo_historico": true,
-  "visto": "2026-12-15T14:35:48.877329+00:00",
+  "visto": "2026-12-16T02:35:55.922983+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
     "2026-12-08",
     34.95
    ],
-   [
-    "2026-12-14",
-    29.95
-   ]
-  ],
-  "ahorro": 13.0,
-  "puntos": 63.4
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635621832",
-  "titulo": "Blueys Quest for the Gold Pen Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/185067-blueys_quest_for_the_gold_pen_switch_2_sp_249680-5056635621832.html",
-  "precio_antes": 42.95,
-  "imagen": "https://www.todoconsolas.com/392424-large_default/blueys_quest_for_the_gold_pen_switch_2_sp_249680.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635621832",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ec10f859",
-  "slug": "blueys-quest-for-the-gold-pen-switch-2-sp-ec10f859",
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 30,
-  "minimo_historico": false,
-  "visto": "2026-12-15T19:03:40.629744+00:00",
-  "desde": "2026-12-14",
-  "historial": [
    [
     "2026-12-14",
     29.95
@@ -34441,6 +34457,45 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-16T02:03:51.624544+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    29.9
+   ]
+  ],
+  "ahorro": 10.09,
+  "puntos": 60.2
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_666425e86737c60016fb9b09",
+  "titulo": "Alan Wake 2 Deluxe Edition - PS5 - Deluxe Edition",
+  "precio": 29.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998485047&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/666425e76737c60016fb9b08/alan-wake-2.png",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "5056635609373",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "48c8dc4a",
+  "slug": "alan-wake-2-deluxe-edition-ps5-deluxe-edition-48c8dc4a",
+  "precio_ref": 39.99,
+  "ref": "tienda",
+  "descuento": 25,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    39.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-16T02:35:55.890858+00:00",
   "desde": "2026-12-09",
   "historial": [
    [
@@ -41852,6 +41907,45 @@
    ]
   ],
   "ahorro": 5.0,
+  "puntos": 50.2
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_650835ebbf02a30226f2a263",
+  "titulo": "Bluey El Videojuego - NSW - Standard",
+  "precio": 22.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998484068&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/6508358261c0ac0525fb8a60/spa-por-first-party-rgb-ps4-mb-2d.jpg",
+  "categoria": "game",
+  "plataforma": "",
+  "ean": "5061005350243",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ee009db1",
+  "slug": "bluey-el-videojuego-nsw-standard-ee009db1",
+  "precio_ref": 29.99,
+  "ref": "tienda",
+  "descuento": 24,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    29.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-16T02:35:55.887555+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    22.9
+   ]
+  ],
+  "ahorro": 7.09,
   "puntos": 50.2
  },
  {
@@ -58527,45 +58621,6 @@
   ],
   "ahorro": 12.0,
   "puntos": 32.8
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5051893244328",
-  "titulo": "LEGO Batman El Legado del Caballero Oscuro PS5 (SP)",
-  "precio": 49.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/189494-lego_batman_el_legado_del_caballero_oscuro_ps5_sp_254203-5051893244328.html",
-  "precio_antes": 57.95,
-  "imagen": "https://www.todoconsolas.com/403808-large_default/lego_batman_el_legado_del_caballero_oscuro_ps5_sp_254203.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5051893244328",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "00f598fe",
-  "slug": "lego-batman-el-legado-del-caballero-oscuro-ps5-sp-00f598fe",
-  "precio_ref": 59.9,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    59.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-15T22:04:00.449816+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    49.95
-   ]
-  ],
-  "ahorro": 9.95,
-  "puntos": 32.6
  },
  {
   "tienda": "Xtralife",
