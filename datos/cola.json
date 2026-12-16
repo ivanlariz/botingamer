@@ -711,38 +711,6 @@
   "puntos": 192.9
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0DBJ5YPXZ",
-  "titulo": "Logitech G Astro A50 Lightspeed Auriculares inalámbricos de Gaming + Base",
-  "precio": 179.99,
-  "url_afiliado": "https://www.amazon.es/dp/B0DBJ5YPXZ?tag=botingamer-21",
-  "precio_antes": 299.99,
-  "imagen": "https://m.media-amazon.com/images/I/71z4BbPELmL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "88695683",
-  "slug": "logitech-g-astro-a50-lightspeed-auriculares-inalambricos-de-88695683",
-  "precio_ref": 299.99,
-  "ref": "pvp",
-  "descuento": 40,
-  "minimo_historico": false,
-  "visto": "2026-12-16T14:36:52.369853+00:00",
-  "desde": "2026-12-16",
-  "historial": [
-   [
-    "2026-12-16",
-    179.99
-   ]
-  ],
-  "ahorro": 120.0,
-  "puntos": 191.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "104866",
   "titulo": "Dreamworks GabbyS Dollhouse: Ready To Party (Sku Francés/Italiano/Español)",
@@ -18251,6 +18219,38 @@
    ]
   ],
   "ahorro": 20.05,
+  "puntos": 100.5
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "65576",
+  "titulo": "Auriculares Gaming F.R.E.Q. 4 Negros",
+  "precio": 39.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-65576)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-gaming-freq-4-negros%2F65576)",
+  "precio_antes": 59.99,
+  "imagen": "https://static.xtralife.com/conversions/0MCD-154K309071-fullhd_w1920_h1080_q75-auricularesfreq401-1612874145.png",
+  "categoria": "Accesorios",
+  "plataforma": "PC",
+  "ean": "4897093960207",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "77b0bed4",
+  "slug": "auriculares-gaming-f-r-e-q-4-negros-77b0bed4",
+  "precio_ref": 59.99,
+  "ref": "pvp",
+  "descuento": 33,
+  "minimo_historico": false,
+  "visto": "2026-12-16T17:49:08.448298+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    39.99
+   ]
+  ],
+  "ahorro": 20.0,
   "puntos": 100.5
  },
  {
