@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-16T05:18:23.862163+00:00",
+ "cuando": "2026-12-16T05:33:33.371415+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 91
+   "anuncios": 90
   },
   "PS5 Digital": {
    "mediana": 850,
-   "anuncios": 17
+   "anuncios": 18
   },
   "PS5 Pro": {
    "mediana": 1262,
@@ -6010,6 +6010,21 @@
    "subido": 1797392302440,
    "segunda_mano": true,
    "detectado": "2026-12-16T04:04:04.099534+00:00"
+  },
+  "mzn391v4o0jn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "mzn391v4o0jn",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1335108297",
+   "ciudad": "Arganda del Rey",
+   "valoraciones": 12,
+   "ventas": 5,
+   "nota": null,
+   "subido": 1797398359323,
+   "segunda_mano": true,
+   "detectado": "2026-12-16T05:33:33.371415+00:00"
   }
  }
 }
