@@ -17139,57 +17139,6 @@
   "puntos": 91.4
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1539634",
-  "titulo": "Mando Xbox - PDP Bundle Rematch & Airlite Radial White, Mando+ Auriculares, Blanco",
-  "precio": 39.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1539634)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_accesorios-xbox-series-pdp-bundle-rematch-and-airlite-radial-white-mando-auriculares-blanco-1539634.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_98037811/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Xbox One",
-  "ean": "0708056070304",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "45eecc32",
-  "slug": "mando-xbox-pdp-bundle-rematch-airlite-radial-white-mando-aur-45eecc32",
-  "precio_ref": 57.95,
-  "ref": "tienda",
-  "descuento": 31,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    57.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-16T17:34:24.836237+00:00",
-  "desde": "2026-12-15",
-  "historial": [
-   [
-    "2026-12-04",
-    39.9
-   ],
-   [
-    "2026-12-13",
-    44.55
-   ],
-   [
-    "2026-12-15",
-    53.9
-   ],
-   [
-    "2026-12-15",
-    39.9
-   ]
-  ],
-  "ahorro": 18.05,
-  "puntos": 91.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "60875",
   "titulo": "Arc of Alchemist",
@@ -31098,6 +31047,38 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-16T19:33:50.707188+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 12.0,
+  "puntos": 65.7
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8424365724463",
+  "titulo": "Masterchef El Videojuego Oficial Switch (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/113102-masterchef_el_videojuego_oficial_switch_sp_177754-8424365724463.html",
+  "precio_antes": 36.95,
+  "imagen": "https://www.todoconsolas.com/400229-large_default/masterchef_el_videojuego_oficial_switch_sp_177754.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "8424365724463",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c6dc8c8d",
+  "slug": "masterchef-el-videojuego-oficial-switch-sp-c6dc8c8d",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 32,
+  "minimo_historico": false,
+  "visto": "2026-12-16T20:18:43.576431+00:00",
   "desde": "2026-12-08",
   "historial": [
    [
