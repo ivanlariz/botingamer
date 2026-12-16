@@ -1,36 +1,20 @@
 {
- "cuando": "2026-12-16T19:18:43.326862+00:00",
+ "cuando": "2026-12-16T19:33:36.986518+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 82
+   "anuncios": 76
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 23
+   "anuncios": 24
   },
   "PS5 Pro": {
-   "mediana": 1100,
-   "anuncios": 5
+   "mediana": 1124,
+   "anuncios": 4
   }
  },
  "anuncios": {
-  "nzxe3qo1w762": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "nzxe3qo1w762",
-   "titulo": "Consola PlayStation 5 (PS5) 825GB",
-   "precio": 650.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-825gb-1333047378",
-   "ciudad": "Murcia",
-   "valoraciones": 25,
-   "ventas": 14,
-   "nota": null,
-   "subido": 1796844435956,
-   "segunda_mano": true,
-   "detectado": "2026-12-09T19:32:14.509643+00:00",
-   "fuera": "2026-12-10T11:18:18.165001+00:00"
-  },
   "v6gp8edmgm6e": {
    "tienda": "Wallapop",
    "modelo": "PS5 con lector",
@@ -5874,6 +5858,36 @@
    "subido": 1797443336222,
    "segunda_mano": true,
    "detectado": "2026-12-16T18:36:36.170837+00:00"
+  },
+  "36e5q42pwn6d": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "36e5q42pwn6d",
+   "titulo": "PlayStation 5",
+   "precio": 520.0,
+   "url": "https://es.wallapop.com/item/playstation-5-1335361587",
+   "ciudad": "Jaén",
+   "valoraciones": 15,
+   "ventas": 41,
+   "nota": null,
+   "subido": 1797448852724,
+   "segunda_mano": true,
+   "detectado": "2026-12-16T19:33:36.986518+00:00"
+  },
+  "x6qqr3032n6y": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "x6qqr3032n6y",
+   "titulo": "Consola Sony PlayStation 5 (PS5) con Disco 900gb",
+   "precio": 620.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-con-disco-900gb-1335352618",
+   "ciudad": "Santa Cruz de Tenerife",
+   "valoraciones": 19,
+   "ventas": 18,
+   "nota": null,
+   "subido": 1797447426515,
+   "segunda_mano": true,
+   "detectado": "2026-12-16T19:33:36.986518+00:00"
   }
  }
 }
