@@ -29,7 +29,7 @@
   "imagen": "https://www.todoconsolas.com/389856-large_default/mando_wireless_controller_evercade_260254.jpg",
   "estado": "agotado",
   "salida": "",
-  "revisado": "2026-12-16T07:48:32.725295+00:00",
+  "revisado": "2026-12-16T12:48:27.936469+00:00",
   "avisado": {}
  },
  "5060990241680": {
@@ -62,7 +62,7 @@
   "imagen": "https://www.todoconsolas.com/371525-large_default/thalamus_collection_1_c07_evercade_sp_204808.jpg",
   "estado": "stock",
   "salida": "",
-  "revisado": "2026-12-15T01:49:07.121377+00:00",
+  "revisado": "2026-12-16T12:48:49.253080+00:00",
   "avisado": {}
  },
  "5060990240515": {
@@ -150,7 +150,7 @@
   "imagen": "https://www.todoconsolas.com/371517-large_default/sunsoft_collection_1_31_evercade_sp_182241.jpg",
   "estado": "agotado",
   "salida": "",
-  "revisado": "2026-12-16T07:48:38.135607+00:00",
+  "revisado": "2026-12-16T12:48:33.487209+00:00",
   "avisado": {}
  },
  "5060990241215": {
@@ -247,10 +247,12 @@
   "precio": 26.95,
   "pvp": 29.99,
   "imagen": "https://www.todoconsolas.com/371521-large_default/taito_arcade_2_a18_evercade_sp_241490.jpg",
-  "estado": "agotado",
+  "estado": "stock",
   "salida": "",
-  "revisado": "2026-12-16T07:48:43.743614+00:00",
-  "avisado": {}
+  "revisado": "2026-12-16T12:48:38.144865+00:00",
+  "avisado": {
+   "stock": "2026-12-16T12:48:59.817647+00:00"
+  }
  },
  "5060690795827": {
   "nombre": "Intellivision Collection 2 26 Legacy Evercade (SP)",
@@ -381,7 +383,7 @@
   "imagen": "https://www.todoconsolas.com/371539-large_default/xeno_crisis_tanglewood_11_evercade_sp_203625.jpg",
   "estado": "agotado",
   "salida": "",
-  "revisado": "2026-12-16T08:44:41.808200+00:00",
+  "revisado": "2026-12-16T12:48:43.929168+00:00",
   "avisado": {}
  },
  "5060990240751": {
@@ -830,7 +832,7 @@
   "revisado": "2026-12-16T10:49:04.017632+00:00",
   "avisado": {}
  },
- "_ultima": "2026-12-16T11:49:04.067508+00:00",
+ "_ultima": "2026-12-16T12:48:59.817735+00:00",
  "_base": "2026-12-06T20:12:17.151214+00:00",
  "5060690796343": {
   "nombre": "IREM Arcade 1 A07 Legacy Evercade (SP)",
