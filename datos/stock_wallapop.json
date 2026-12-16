@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-16T21:21:32.057509+00:00",
+ "cuando": "2026-12-16T21:33:57.702582+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 800,
-   "anuncios": 76
+   "anuncios": 77
   },
   "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 21
+   "mediana": 749,
+   "anuncios": 23
   },
   "PS5 Pro": {
    "mediana": 1280,
-   "anuncios": 4
+   "anuncios": 6
   }
  },
  "anuncios": {
@@ -5730,6 +5730,21 @@
    "subido": 1797453402251,
    "segunda_mano": true,
    "detectado": "2026-12-16T21:03:33.568855+00:00"
+  },
+  "v6gp8xm07l6e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "v6gp8xm07l6e",
+   "titulo": "PlayStation 5 Digital Edition",
+   "precio": 630.0,
+   "url": "https://es.wallapop.com/item/playstation-5-digital-edition-1335399188",
+   "ciudad": "Sanlúcar la Mayor",
+   "valoraciones": 18,
+   "ventas": 29,
+   "nota": null,
+   "subido": 1797456031767,
+   "segunda_mano": true,
+   "detectado": "2026-12-16T21:33:57.702582+00:00"
   }
  }
 }
