@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-17T16:03:38.024402+00:00",
+ "cuando": "2026-12-17T19:18:16.607990+00:00",
  "ofertas": [
   {
    "id": "12335",
@@ -34,14 +34,6 @@
    "imagen": "https://gaming-cdn.com/images/products/15005/616x353/ea-sports-fc-24-12000-fc-points-12000-fc-pc-juego-ea-app-cover.jpg?v=1718719093"
   },
   {
-   "id": "14683",
-   "url": "https://www.instant-gaming.com/es/14683-comprar-the-expanse-a-telltale-series-deluxe-edition-deluxe-edition-xbox-one-juego-microsoft-store-estados-unidos/",
-   "titulo": "The Expanse: A Telltale Series - Deluxe Edition - XBOX One",
-   "precio": 9.99,
-   "descuento": 64,
-   "imagen": "https://gaming-cdn.com/images/products/14683/616x353/the-expanse-a-telltale-series-deluxe-edition-deluxe-edition-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1749408972"
-  },
-  {
    "id": "6358",
    "url": "https://www.instant-gaming.com/es/6358-comprar-vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam/",
    "titulo": "Vampire: The Masquerade - Bloodlines 2 Deluxe Edition - PC (Steam)",
@@ -50,12 +42,20 @@
    "imagen": "https://gaming-cdn.com/images/products/6358/616x353/vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-cover.jpg?v=1780989267"
   },
   {
-   "id": "4732",
-   "url": "https://www.instant-gaming.com/es/4732-comprar-rover-rescue-pc-juego-steam/",
-   "titulo": "Rover Rescue - PC (Steam)",
-   "precio": 0.99,
-   "descuento": 80,
-   "imagen": "https://gaming-cdn.com/images/products/4732/616x353/rover-rescue-pc-juego-steam-cover.jpg?v=1716392912"
+   "id": "14683",
+   "url": "https://www.instant-gaming.com/es/14683-comprar-the-expanse-a-telltale-series-deluxe-edition-deluxe-edition-xbox-one-juego-microsoft-store-estados-unidos/",
+   "titulo": "The Expanse: A Telltale Series - Deluxe Edition - XBOX One",
+   "precio": 9.99,
+   "descuento": 64,
+   "imagen": "https://gaming-cdn.com/images/products/14683/616x353/the-expanse-a-telltale-series-deluxe-edition-deluxe-edition-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1749408972"
+  },
+  {
+   "id": "14682",
+   "url": "https://www.instant-gaming.com/es/14682-comprar-the-expanse-a-telltale-series-xbox-one-juego-microsoft-store-estados-unidos/",
+   "titulo": "The Expanse: A Telltale Series - XBOX One",
+   "precio": 4.99,
+   "descuento": 79,
+   "imagen": "https://gaming-cdn.com/images/products/14682/616x353/the-expanse-a-telltale-series-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1749408959"
   },
   {
    "id": "12962",
@@ -66,12 +66,12 @@
    "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180"
   },
   {
-   "id": "13400",
-   "url": "https://www.instant-gaming.com/es/13400-comprar-dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store/",
-   "titulo": "Dead Island 2 - XBOX One & XBOX Series X|S",
-   "precio": 9.99,
-   "descuento": 80,
-   "imagen": "https://gaming-cdn.com/images/products/13400/616x353/dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739359692"
+   "id": "14618",
+   "url": "https://www.instant-gaming.com/es/14618-comprar-the-settlers-new-allies-deluxe-edition-deluxe-edition-xbox-one-juego-microsoft-store-estados-unidos/",
+   "titulo": "The Settlers: New Allies Deluxe Edition - XBOX One",
+   "precio": 4.99,
+   "descuento": 89,
+   "imagen": "https://gaming-cdn.com/images/products/14618/616x353/the-settlers-new-allies-deluxe-edition-deluxe-edition-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1738333808"
   },
   {
    "id": "8867",
@@ -120,14 +120,6 @@
    "precio": 4.99,
    "descuento": 83,
    "imagen": "https://gaming-cdn.com/images/products/18024/616x353/avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1783932162"
-  },
-  {
-   "id": "14682",
-   "url": "https://www.instant-gaming.com/es/14682-comprar-the-expanse-a-telltale-series-xbox-one-juego-microsoft-store-estados-unidos/",
-   "titulo": "The Expanse: A Telltale Series - XBOX One",
-   "precio": 4.99,
-   "descuento": 79,
-   "imagen": "https://gaming-cdn.com/images/products/14682/616x353/the-expanse-a-telltale-series-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1749408959"
   },
   {
    "id": "17789",
@@ -194,6 +186,14 @@
    "imagen": "https://gaming-cdn.com/images/products/11341/616x353/dolmen-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1740580546"
   },
   {
+   "id": "4732",
+   "url": "https://www.instant-gaming.com/es/4732-comprar-rover-rescue-pc-juego-steam/",
+   "titulo": "Rover Rescue - PC (Steam)",
+   "precio": 0.99,
+   "descuento": 80,
+   "imagen": "https://gaming-cdn.com/images/products/4732/616x353/rover-rescue-pc-juego-steam-cover.jpg?v=1716392912"
+  },
+  {
    "id": "21989",
    "url": "https://www.instant-gaming.com/es/21989-comprar-sprawl-zero-pc-steam/",
    "titulo": "SPRAWL zero - PC (Steam)",
@@ -210,20 +210,20 @@
    "imagen": "https://gaming-cdn.com/images/products/9722/616x353/insurgency-sandstorm-year-1-pass-pc-steam-cover.jpg?v=1793273205"
   },
   {
+   "id": "13400",
+   "url": "https://www.instant-gaming.com/es/13400-comprar-dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store/",
+   "titulo": "Dead Island 2 - XBOX One & XBOX Series X|S",
+   "precio": 9.99,
+   "descuento": 80,
+   "imagen": "https://gaming-cdn.com/images/products/13400/616x353/dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739359692"
+  },
+  {
    "id": "21925",
    "url": "https://www.instant-gaming.com/es/21925-comprar-spellcasters-chronicles-architect-pack-pc-steam/",
    "titulo": "Spellcasters Chronicles - Architect Pack - PC (Steam)",
    "precio": 14.99,
    "descuento": 79,
    "imagen": "https://gaming-cdn.com/images/products/21925/616x353/spellcasters-chronicles-architect-pack-pc-steam-cover.jpg?v=1772191078"
-  },
-  {
-   "id": "14618",
-   "url": "https://www.instant-gaming.com/es/14618-comprar-the-settlers-new-allies-deluxe-edition-deluxe-edition-xbox-one-juego-microsoft-store-estados-unidos/",
-   "titulo": "The Settlers: New Allies Deluxe Edition - XBOX One",
-   "precio": 4.99,
-   "descuento": 89,
-   "imagen": "https://gaming-cdn.com/images/products/14618/616x353/the-settlers-new-allies-deluxe-edition-deluxe-edition-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1738333808"
   },
   {
    "id": "14383",
