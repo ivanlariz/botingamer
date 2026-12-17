@@ -653,7 +653,7 @@
   "imagen": "https://www.todoconsolas.com/371529-large_default/the_c64_collection_3_c06_evercade_sp_196369.jpg",
   "estado": "stock",
   "salida": "",
-  "revisado": "2026-12-16T04:49:09.264461+00:00",
+  "revisado": "2026-12-17T15:04:39.962797+00:00",
   "avisado": {}
  },
  "5060690796305": {
@@ -708,7 +708,7 @@
   "imagen": "https://www.todoconsolas.com/371480-large_default/gaelco_arcade_2_a06_evercade_sp_154452.jpg",
   "estado": "agotado",
   "salida": "",
-  "revisado": "2026-12-17T10:03:59.529816+00:00",
+  "revisado": "2026-12-17T15:04:19.237050+00:00",
   "avisado": {}
  },
  "5060690792703": {
@@ -717,10 +717,12 @@
   "precio": 19.95,
   "pvp": null,
   "imagen": "https://www.todoconsolas.com/220593-large_default/gaelco_arcade_1_a03_evercade_sp_po165490.jpg",
-  "estado": "agotado",
+  "estado": "stock",
   "salida": "",
-  "revisado": "2026-12-17T10:04:04.912753+00:00",
-  "avisado": {}
+  "revisado": "2026-12-17T15:04:23.561182+00:00",
+  "avisado": {
+   "stock": "2026-12-17T15:04:45.004357+00:00"
+  }
  },
  "5060990241857": {
   "nombre": "Mando VS-R Wired Controller Classic Evercade",
@@ -763,7 +765,7 @@
   "imagen": "https://www.todoconsolas.com/329629-large_default/evercade_alpha_taito_bartop_arcade_236027.jpg",
   "estado": "agotado",
   "salida": "",
-  "revisado": "2026-12-17T11:03:53.902212+00:00",
+  "revisado": "2026-12-17T15:04:28.951328+00:00",
   "avisado": {}
  },
  "5060990241864": {
@@ -785,7 +787,7 @@
   "imagen": "https://www.todoconsolas.com/368990-large_default/taito_arcade_3_a21_evercade_sp_253208.jpg",
   "estado": "agotado",
   "salida": "",
-  "revisado": "2026-12-17T11:03:59.112007+00:00",
+  "revisado": "2026-12-17T15:04:34.536688+00:00",
   "avisado": {}
  },
  "5060990241598": {
@@ -832,7 +834,7 @@
   "revisado": "2026-12-16T10:49:04.017632+00:00",
   "avisado": {}
  },
- "_ultima": "2026-12-17T14:08:33.737809+00:00",
+ "_ultima": "2026-12-17T15:04:45.004402+00:00",
  "_base": "2026-12-06T20:12:17.151214+00:00",
  "5060690796343": {
   "nombre": "IREM Arcade 1 A07 Legacy Evercade (SP)",
