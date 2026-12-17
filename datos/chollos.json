@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_614a0b24a72f1b000e5f6a37",
+  "titulo": "Gran Turismo 7 - PS5 - Standard",
+  "precio": 39.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998480718&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/614a0a2fa72f1b000c5f6a3c/s4gt7.jpeg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "0711719766094",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a3a17c1d",
+  "slug": "gran-turismo-7-ps5-standard-a3a17c1d",
+  "precio_ref": 79.99,
+  "ref": "tienda",
+  "descuento": 50,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    79.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-17T13:18:42.824077+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 40.09,
+  "puntos": 185.8,
+  "publicado": "2026-12-17T14:49:01.085436+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0GX6QGFD8",
   "titulo": "MotoGP 26 - PS5",
@@ -17425,30 +17459,5 @@
   "desde": "2026-12-04",
   "ahorro": 27.46,
   "puntos": 184.2
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1608093",
-  "titulo": "Funda PS5 - FR-TEC Kings League Slim Silicone Cover, Para Slim, Negro",
-  "precio": 9.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1608093)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_funda-ps5-fr-tec-kings-league-ps5-slim-silicone-cover-para-ps5-slim-negro-1608093.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_164865927/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "8436563094941",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "clave": "428184d2",
-  "slug": "funda-ps5-fr-tec-kings-league-slim-silicone-cover-para-slim-428184d2",
-  "precio_ref": 27.95,
-  "descuento": 64,
-  "tienda_ref": "PCbox",
-  "minimo_historico": false,
-  "visto": "2026-12-05T08:15:09.834583+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 17.96,
-  "puntos": 188.3
  }
 ]

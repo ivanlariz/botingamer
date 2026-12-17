@@ -758,45 +758,6 @@
  },
  {
   "tienda": "Wakkap",
-  "id_tienda": "pv_614a0b24a72f1b000e5f6a37",
-  "titulo": "Gran Turismo 7 - PS5 - Standard",
-  "precio": 39.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998480718&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/614a0a2fa72f1b000c5f6a3c/s4gt7.jpeg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "0711719766094",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a3a17c1d",
-  "slug": "gran-turismo-7-ps5-standard-a3a17c1d",
-  "precio_ref": 79.99,
-  "ref": "tienda",
-  "descuento": 50,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    79.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-17T13:18:42.824077+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    39.9
-   ]
-  ],
-  "ahorro": 40.09,
-  "puntos": 185.8
- },
- {
-  "tienda": "Wakkap",
   "id_tienda": "pv_62a99dc1092ed6001742e13c",
   "titulo": "The Last Of Us Parte I - PS5 - Standard",
   "precio": 39.9,
@@ -61959,46 +61920,6 @@
   ],
   "ahorro": 7.0,
   "puntos": 31.6
- },
- {
-  "tienda": "Beep",
-  "id_tienda": "70571",
-  "titulo": "Hiditec Auricular Gaming Vortex ARGB",
-  "precio": 26.69,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-70571)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fghe010004-hiditec-auricular-gaming-vortex-argb)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2749892/GHE010004-IMG-DEF.jpg?v=638707728260130000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8436545693773",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fc924ac2",
-  "slug": "hiditec-auricular-gaming-vortex-argb-fc924ac2",
-  "precio_ref": 32.05,
-  "ref": "historial",
-  "descuento": 17,
-  "minimo_historico": true,
-  "visto": "2026-12-17T01:37:38.592036+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-04",
-    40.45
-   ],
-   [
-    "2026-12-05",
-    32.05
-   ],
-   [
-    "2026-12-08",
-    26.69
-   ]
-  ],
-  "ahorro": 5.36,
-  "puntos": 31.5
  },
  {
   "tienda": "Beep",
