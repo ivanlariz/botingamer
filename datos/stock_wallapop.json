@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-17T14:25:34.518624+00:00",
+ "cuando": "2026-12-17T14:33:36.456862+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 80
+   "anuncios": 83
   },
   "PS5 Digital": {
-   "mediana": 730,
-   "anuncios": 29
+   "mediana": 700,
+   "anuncios": 23
   },
   "PS5 Pro": {
-   "mediana": 1299,
-   "anuncios": 3
+   "mediana": 1250,
+   "anuncios": 4
   }
  },
  "anuncios": {
@@ -5776,7 +5776,8 @@
    "nota": null,
    "subido": 1797513445246,
    "segunda_mano": true,
-   "detectado": "2026-12-17T13:48:43.472112+00:00"
+   "detectado": "2026-12-17T13:48:43.472112+00:00",
+   "fuera": "2026-12-17T14:33:36.456862+00:00"
   },
   "8j383wggv2z9": {
    "tienda": "Wallapop",
@@ -5792,6 +5793,21 @@
    "subido": 1797511510279,
    "segunda_mano": true,
    "detectado": "2026-12-17T13:48:43.472112+00:00"
+  },
+  "4z48dx2glrjy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "4z48dx2glrjy",
+   "titulo": "PS5 (PlayStation 5) Digital 825GB ¡IMPECABLE!",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-digital-825gb-impecable-1335580186",
+   "ciudad": "Barcelona",
+   "valoraciones": 24,
+   "ventas": 15,
+   "nota": null,
+   "subido": 1797516269745,
+   "segunda_mano": true,
+   "detectado": "2026-12-17T14:33:36.456862+00:00"
   }
  }
 }
