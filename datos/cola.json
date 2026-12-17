@@ -97,6 +97,45 @@
  },
  {
   "tienda": "Wakkap",
+  "id_tienda": "pv_5f648514a1016700186d65e4",
+  "titulo": "Sackboy Una Aventura a lo Grande - PS5 - Standard",
+  "precio": 29.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998479547&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/606139c9a19e3719726bea99/sackboy-ps5.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "0711719826927",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6f8c9e5f",
+  "slug": "sackboy-una-aventura-a-lo-grande-ps5-standard-6f8c9e5f",
+  "precio_ref": 62.0,
+  "ref": "tienda",
+  "descuento": 52,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    62.0
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-17T21:34:44.867858+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    29.9
+   ]
+  ],
+  "ahorro": 32.1,
+  "puntos": 182.0
+ },
+ {
+  "tienda": "Wakkap",
   "id_tienda": "pv_61c09bc1cd13ca000ca3dc2e",
   "titulo": "Uncharted Coleccion Legado de los Ladrones - PS5 - Standard",
   "precio": 22.9,
@@ -2187,58 +2226,6 @@
   ],
   "ahorro": 10.0,
   "puntos": 95.9
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1610393",
-  "titulo": "Monitor gaming - ASUS ROG Strix XG32WCMS, 31.5\" WQHD, 280 Hz, 1 ms, VA, Curvo, Altura Ajustable, Freesync, HDR, Negro",
-  "precio": 316.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1610393)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-asus-rog-strix-xg32wcms-315-wqhd-280-hz-1-ms-va-curvo-altura-ajustable-freesync-hdr-negro-1610393.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_165979122/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4711387497104",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5ef74b16",
-  "slug": "monitor-gaming-asus-rog-strix-xg32wcms-31-5-wqhd-280-hz-1-ms-5ef74b16",
-  "precio_ref": 399.0,
-  "ref": "historial",
-  "descuento": 21,
-  "minimo_historico": true,
-  "visto": "2026-12-17T13:18:42.771842+00:00",
-  "desde": "2026-12-17",
-  "historial": [
-   [
-    "2026-12-04",
-    399.0
-   ],
-   [
-    "2026-12-11",
-    459.0
-   ],
-   [
-    "2026-12-13",
-    379.34
-   ],
-   [
-    "2026-12-15",
-    459.0
-   ],
-   [
-    "2026-12-16",
-    399.0
-   ],
-   [
-    "2026-12-17",
-    316.0
-   ]
-  ],
-  "ahorro": 83.0,
-  "puntos": 93.0
  },
  {
   "tienda": "Wakkap",
