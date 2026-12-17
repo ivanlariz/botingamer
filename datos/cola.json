@@ -31657,6 +31657,44 @@
   "puntos": 63.3
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893243628",
+  "titulo": "Lego Harry Potter Collection PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/150306-lego_harry_potter_collection_ps5_sp_214077-5051893243628.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/279607-large_default/lego_harry_potter_collection_ps5_sp_214077.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5051893243628",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "171f4b2c",
+  "slug": "lego-harry-potter-collection-ps5-sp-171f4b2c",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-17T00:36:07.031711+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    19.95
+   ]
+  ],
+  "ahorro": 10.0,
+  "puntos": 63.3
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "69917",
   "titulo": "Figura Haru Okumura Persona 5 30cm",
@@ -61504,6 +61542,38 @@
   "puntos": 26.1
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893242614",
+  "titulo": "Hogwarts Legacy KD PS5 (SP)",
+  "precio": 22.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/87889-hogwarts_legacy_kd_ps5_sp_154396-5051893242614.html",
+  "precio_antes": 27.95,
+  "imagen": "https://www.todoconsolas.com/423813-large_default/hogwarts_legacy_kd_ps5_sp_154396.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5051893242614",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a6fec777",
+  "slug": "hogwarts-legacy-kd-ps5-sp-a6fec777",
+  "precio_ref": 27.95,
+  "ref": "pvp",
+  "descuento": 18,
+  "minimo_historico": false,
+  "visto": "2026-12-17T00:36:07.031687+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    22.95
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 25.8
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "74362",
   "titulo": "JoJo's Bizarre Adventure: Eyes of Heaven",
@@ -65557,44 +65627,6 @@
   "puntos": 19.2
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5051893242621",
-  "titulo": "Hogwarts Legacy KD PS4 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps4/87888-hogwarts_legacy_kd_ps4_sp_154395-5051893242621.html",
-  "precio_antes": 17.95,
-  "imagen": "https://www.todoconsolas.com/395536-large_default/hogwarts_legacy_kd_ps4_sp_154395.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "5051893242621",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0a8112e8",
-  "slug": "hogwarts-legacy-kd-ps4-sp-0a8112e8",
-  "precio_ref": 17.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-16T12:35:46.318990+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    14.95
-   ]
-  ],
-  "ahorro": 3.0,
-  "puntos": 18.9
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "61892",
   "titulo": "Disney Classic Games: Aladdin y El Rey León Remasterizados",
@@ -66143,6 +66175,45 @@
   ],
   "ahorro": 2.0,
   "puntos": 18.7
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_62ac77e4d61a8b001172ba8c",
+  "titulo": "Hogwarts Legacy - PS5 - Standard",
+  "precio": 19.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998481870&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/62ac77c0d61a8b001172ba88/ps4shol-1.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "5051893242614",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5655fe5d",
+  "slug": "hogwarts-legacy-ps5-standard-5655fe5d",
+  "precio_ref": 22.95,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    22.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-17T00:36:06.998259+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    19.9
+   ]
+  ],
+  "ahorro": 3.05,
+  "puntos": 18.2
  },
  {
   "tienda": "Xtralife",
