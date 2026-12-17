@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-17T14:37:13.265360+00:00",
+ "cuando": "2026-12-17T14:49:19.620335+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 83
+   "mediana": 745,
+   "anuncios": 84
+  },
+  "PS5 Pro": {
+   "mediana": 1299,
+   "anuncios": 5
   },
   "PS5 Digital": {
    "mediana": 700,
-   "anuncios": 23
-  },
-  "PS5 Pro": {
-   "mediana": 1250,
-   "anuncios": 4
+   "anuncios": 18
   }
  },
  "anuncios": {
@@ -5808,6 +5808,36 @@
    "subido": 1797516269745,
    "segunda_mano": true,
    "detectado": "2026-12-17T14:33:36.456862+00:00"
+  },
+  "mzn39k79lkjn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "mzn39k79lkjn",
+   "titulo": "PS5 (PlayStation 5) 1TB con lector",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-1tb-con-lector-1335591425",
+   "ciudad": "Igualada",
+   "valoraciones": 354,
+   "ventas": 513,
+   "nota": null,
+   "subido": 1797518518999,
+   "segunda_mano": true,
+   "detectado": "2026-12-17T14:49:19.620335+00:00"
+  },
+  "qzmm2d0qx1zv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qzmm2d0qx1zv",
+   "titulo": "Sony PlayStation 5 (PS5) Fortnite Edition",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-fortnite-edition-1335591180",
+   "ciudad": "Sevilla",
+   "valoraciones": 14,
+   "ventas": 18,
+   "nota": null,
+   "subido": 1797518467221,
+   "segunda_mano": true,
+   "detectado": "2026-12-17T14:49:19.620335+00:00"
   }
  }
 }
