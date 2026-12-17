@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-17T08:07:24.742961+00:00",
+ "cuando": "2026-12-17T08:12:56.685664+00:00",
  "mercado": {
+  "PS5 Digital": {
+   "mediana": 720,
+   "anuncios": 23
+  },
   "PS5 con lector": {
-   "mediana": 730,
-   "anuncios": 77
+   "mediana": 750,
+   "anuncios": 85
   },
   "PS5 Pro": {
-   "mediana": 1199,
-   "anuncios": 5
-  },
-  "PS5 Digital": {
-   "mediana": 722,
-   "anuncios": 26
+   "mediana": 1200,
+   "anuncios": 3
   }
  },
  "anuncios": {
@@ -5633,6 +5633,66 @@
    "subido": 1797483504123,
    "segunda_mano": true,
    "detectado": "2026-12-17T05:33:35.192276+00:00"
+  },
+  "v6gp8x2lmm6e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "v6gp8x2lmm6e",
+   "titulo": "Sony PlayStation 5 Digital Edition",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-digital-edition-1335465216",
+   "ciudad": "Sevilla",
+   "valoraciones": 44,
+   "ventas": 31,
+   "nota": null,
+   "subido": 1797492563795,
+   "segunda_mano": true,
+   "detectado": "2026-12-17T08:12:56.685664+00:00"
+  },
+  "qzmm2dymp1zv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qzmm2dymp1zv",
+   "titulo": "Consola PlayStation 5 Slim",
+   "precio": 664.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-slim-1335457380",
+   "ciudad": "Residencia Nuestra Señora del Pilar",
+   "valoraciones": 192,
+   "ventas": 224,
+   "nota": null,
+   "subido": 1797489746118,
+   "segunda_mano": true,
+   "detectado": "2026-12-17T08:12:56.685664+00:00"
+  },
+  "8z88y34k98z3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8z88y34k98z3",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1335456870",
+   "ciudad": "Castello/Castellon de La Plana",
+   "valoraciones": 8,
+   "ventas": 3,
+   "nota": null,
+   "subido": 1797489394657,
+   "segunda_mano": true,
+   "detectado": "2026-12-17T08:12:56.685664+00:00"
+  },
+  "qjwrmwdxx46o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrmwdxx46o",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1335453077",
+   "ciudad": "La Pobla de Vallbona",
+   "valoraciones": 23,
+   "ventas": 20,
+   "nota": null,
+   "subido": 1797486319497,
+   "segunda_mano": true,
+   "detectado": "2026-12-17T08:12:56.685664+00:00"
   }
  }
 }
