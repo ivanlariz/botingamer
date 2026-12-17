@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "67140",
+  "titulo": "Lost Judgment",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-67140)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flost-judgment%2F67140)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/Y3C1-PRW4325415-fullhd_w1920_h1080_q75-ps4lostjudgment-1620633361.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5055277045624",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9fbe1970",
+  "slug": "lost-judgment-9fbe1970",
+  "precio_ref": 59.99,
+  "ref": "tienda",
+  "descuento": 75,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    59.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-17T17:19:11.010863+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 45.0,
+  "puntos": 287.1,
+  "publicado": "2026-12-17T18:19:12.801599+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "196388879700",
   "titulo": "Call of Duty Modern Warfare 4 PS5 (SP)",
@@ -17462,31 +17496,5 @@
   "ahorro": 17.46,
   "puntos": 128.3,
   "publicado": "2026-12-05T13:30:00.916656+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1596166",
-  "titulo": "Nintendo Switch LEGO DC Super-Villanos (Código en la caja)",
-  "precio": 7.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1596166)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-lego-dc-super-villanos-codigo-en-la-caja-1596166.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_151328877/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "5051893241150",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "clave": "bd504109",
-  "slug": "nintendo-switch-lego-dc-super-villanos-codigo-en-la-caja-bd504109",
-  "precio_ref": 19.99,
-  "descuento": 60,
-  "tienda_ref": "Xtralife",
-  "minimo_historico": false,
-  "visto": "2026-12-05T08:15:09.832348+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 12.0,
-  "puntos": 153.9,
-  "publicado": "2026-12-05T12:48:52.405411+01:00"
  }
 ]
