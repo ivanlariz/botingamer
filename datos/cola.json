@@ -1233,38 +1233,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "82198",
-  "titulo": "Stray Edición Especial",
-  "precio": 49.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-82198)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fstray-edicion-especial%2F82198)",
-  "precio_antes": 89.95,
-  "imagen": "https://static.xtralife.com/conversions/PJCN-8932465656-fullhd_w1920_h1080_q75-ps4strayspecial-1698316325.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "4907953564619",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "662a8c21",
-  "slug": "stray-edicion-especial-662a8c21",
-  "precio_ref": 89.95,
-  "ref": "pvp",
-  "descuento": 44,
-  "minimo_historico": false,
-  "visto": "2026-12-17T06:35:57.398389+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    49.95
-   ]
-  ],
-  "ahorro": 40.0,
-  "puntos": 163.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "74988",
   "titulo": "Anonymous;Code Edición Steelbook de Lanzamiento",
   "precio": 27.95,
@@ -52382,38 +52350,6 @@
   "puntos": 36.7
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5061125540043",
-  "titulo": "The Walking Dead Streets of Survival Deluxe Edition KC Switch 2 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/211721-the_walking_dead_streets_of_survival_deluxe_edition_kc_switch_2_sp_278083-5061125540043.html",
-  "precio_antes": 31.95,
-  "imagen": "https://www.todoconsolas.com/439670-large_default/the_walking_dead_streets_of_survival_deluxe_edition_kc_switch_2_sp_278083.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5061125540043",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "616def07",
-  "slug": "the-walking-dead-streets-of-survival-deluxe-edition-kc-switc-616def07",
-  "precio_ref": 31.95,
-  "ref": "pvp",
-  "descuento": 22,
-  "minimo_historico": false,
-  "visto": "2026-12-17T04:35:30.041688+00:00",
-  "desde": "2026-12-16",
-  "historial": [
-   [
-    "2026-12-16",
-    24.95
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 36.6
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "25012",
   "titulo": "One Piece: World Seeker",
@@ -52609,6 +52545,38 @@
   "descuento": 22,
   "minimo_historico": false,
   "visto": "2026-12-17T14:49:35.091953+00:00",
+  "desde": "2026-12-16",
+  "historial": [
+   [
+    "2026-12-16",
+    24.95
+   ]
+  ],
+  "ahorro": 7.0,
+  "puntos": 36.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5061125540043",
+  "titulo": "The Walking Dead Streets of Survival Deluxe Edition KC Switch 2 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/211721-the_walking_dead_streets_of_survival_deluxe_edition_kc_switch_2_sp_278083-5061125540043.html",
+  "precio_antes": 31.95,
+  "imagen": "https://www.todoconsolas.com/439670-large_default/the_walking_dead_streets_of_survival_deluxe_edition_kc_switch_2_sp_278083.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5061125540043",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "616def07",
+  "slug": "the-walking-dead-streets-of-survival-deluxe-edition-kc-switc-616def07",
+  "precio_ref": 31.95,
+  "ref": "pvp",
+  "descuento": 22,
+  "minimo_historico": false,
+  "visto": "2026-12-17T16:35:52.207261+00:00",
   "desde": "2026-12-16",
   "historial": [
    [
@@ -65321,7 +65289,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-17T04:35:30.041287+00:00",
+  "visto": "2026-12-17T16:35:52.207094+00:00",
   "desde": "2026-12-12",
   "historial": [
    [
