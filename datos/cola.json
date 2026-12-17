@@ -3714,7 +3714,7 @@
   "ref": "pvp",
   "descuento": 15,
   "minimo_historico": false,
-  "visto": "2026-12-17T08:36:30.482190+00:00",
+  "visto": "2026-12-17T20:48:42.695005+00:00",
   "desde": "2026-12-16",
   "historial": [
    [
@@ -5688,38 +5688,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056208827654",
-  "titulo": "Runescape Dragonwilds Xbox Series (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-xbox-series/208193-runescape_dragonwilds_xbox_series_sp_274172-5056208827654.html",
-  "precio_antes": 31.95,
-  "imagen": "https://www.todoconsolas.com/426361-large_default/runescape_dragonwilds_xbox_series_sp_274172.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Xbox Series",
-  "ean": "5056208827654",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d7b3d292",
-  "slug": "runescape-dragonwilds-xbox-series-sp-d7b3d292",
-  "precio_ref": 31.95,
-  "ref": "pvp",
-  "descuento": 22,
-  "minimo_historico": false,
-  "visto": "2026-12-17T08:36:30.483040+00:00",
-  "desde": "2026-12-16",
-  "historial": [
-   [
-    "2026-12-16",
-    24.95
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 36.6
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5061125540005",
   "titulo": "Teenage Mutant Ninja Turtles Arcade Wrath of the Mutants Ninja Edition KC Switch 2 (SP)",
   "precio": 24.95,
@@ -5840,6 +5808,38 @@
   "historial": [
    [
     "2026-12-14",
+    24.95
+   ]
+  ],
+  "ahorro": 7.0,
+  "puntos": 36.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056208827654",
+  "titulo": "Runescape Dragonwilds Xbox Series (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-xbox-series/208193-runescape_dragonwilds_xbox_series_sp_274172-5056208827654.html",
+  "precio_antes": 31.95,
+  "imagen": "https://www.todoconsolas.com/426361-large_default/runescape_dragonwilds_xbox_series_sp_274172.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "5056208827654",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d7b3d292",
+  "slug": "runescape-dragonwilds-xbox-series-sp-d7b3d292",
+  "precio_ref": 31.95,
+  "ref": "pvp",
+  "descuento": 22,
+  "minimo_historico": false,
+  "visto": "2026-12-17T20:48:42.695664+00:00",
+  "desde": "2026-12-16",
+  "historial": [
+   [
+    "2026-12-16",
     24.95
    ]
   ],
@@ -6359,38 +6359,6 @@
   ],
   "ahorro": 10.0,
   "puntos": 33.6
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635619501",
-  "titulo": "MARVEL Cosmic Invasion Switch 2 (SP)",
-  "precio": 34.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/186895-marvel_cosmic_invasion_switch_2_sp_251640-5056635619501.html",
-  "precio_antes": 42.95,
-  "imagen": "https://www.todoconsolas.com/377708-large_default/marvel_cosmic_invasion_switch_2_sp_251640.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635619501",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2e5304ce",
-  "slug": "marvel-cosmic-invasion-switch-2-sp-2e5304ce",
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-17T08:36:30.484555+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    34.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 33.4
  },
  {
   "tienda": "MediaMarkt",
@@ -7503,44 +7471,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635625885",
-  "titulo": "Solarpunk PS5 (SP)",
-  "precio": 27.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/204945-solarpunk_ps5_sp_270547-5056635625885.html",
-  "precio_antes": 33.95,
-  "imagen": "https://www.todoconsolas.com/416986-large_default/solarpunk_ps5_sp_270547.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635625885",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "81aa3844",
-  "slug": "solarpunk-ps5-sp-81aa3844",
-  "precio_ref": 33.95,
-  "ref": "pvp",
-  "descuento": 18,
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-17T08:36:30.485107+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    27.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 28.0
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635619600",
   "titulo": "MARVEL Cosmic Invasion PS5 (SP)",
   "precio": 27.95,
@@ -7741,6 +7671,38 @@
  },
  {
   "tienda": "TodoConsolas",
+  "id_tienda": "5056635609373",
+  "titulo": "Alan Wake 2 Deluxe Edition KD PS5 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/143611-alan_wake_2_deluxe_edition_kd_ps5_sp_207647-5056635609373.html",
+  "precio_antes": 35.95,
+  "imagen": "https://www.todoconsolas.com/422445-large_default/alan_wake_2_deluxe_edition_kd_ps5_sp_207647.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635609373",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9f0a60af",
+  "slug": "alan-wake-2-deluxe-edition-kd-ps5-sp-9f0a60af",
+  "precio_ref": 35.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": false,
+  "visto": "2026-12-17T19:18:54.510158+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    29.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 26.5
+ },
+ {
+  "tienda": "TodoConsolas",
   "id_tienda": "5056208827142",
   "titulo": "Valor Mortis PS5 (SP)",
   "precio": 29.95,
@@ -7766,7 +7728,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-17T08:36:30.482537+00:00",
+  "visto": "2026-12-17T20:48:42.694957+00:00",
   "desde": "2026-12-16",
   "historial": [
    [
@@ -7804,43 +7766,11 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-17T08:36:30.483003+00:00",
+  "visto": "2026-12-17T20:48:42.695603+00:00",
   "desde": "2026-12-16",
   "historial": [
    [
     "2026-12-16",
-    29.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 26.5
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635609373",
-  "titulo": "Alan Wake 2 Deluxe Edition KD PS5 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/143611-alan_wake_2_deluxe_edition_kd_ps5_sp_207647-5056635609373.html",
-  "precio_antes": 35.95,
-  "imagen": "https://www.todoconsolas.com/422445-large_default/alan_wake_2_deluxe_edition_kd_ps5_sp_207647.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635609373",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9f0a60af",
-  "slug": "alan-wake-2-deluxe-edition-kd-ps5-sp-9f0a60af",
-  "precio_ref": 35.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "minimo_historico": false,
-  "visto": "2026-12-17T19:18:54.510158+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
     29.95
    ]
   ],
@@ -8211,38 +8141,6 @@
   "puntos": 24.5
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635621740",
-  "titulo": "Blueys Quest for the Gold Pen Switch (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/185066-blueys_quest_for_the_gold_pen_switch_sp_249679-5056635621740.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/392423-large_default/blueys_quest_for_the_gold_pen_switch_sp_249679.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635621740",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "689f783d",
-  "slug": "blueys-quest-for-the-gold-pen-switch-sp-689f783d",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "minimo_historico": false,
-  "visto": "2026-12-17T08:36:30.484523+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    24.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 24.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "109325",
   "titulo": "Taza de 325 ml Blanca Mario Kart",
@@ -8319,38 +8217,6 @@
   ],
   "ahorro": 4.95,
   "puntos": 24.2
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "8721082792561",
-  "titulo": "Nine Sols Switch (SP)",
-  "precio": 33.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/185903-nine_sols_switch_sp_250779-8721082792561.html",
-  "precio_antes": 39.95,
-  "imagen": "https://www.todoconsolas.com/405150-large_default/nine_sols_switch_sp_250779.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "8721082792561",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3521adf6",
-  "slug": "nine-sols-switch-sp-3521adf6",
-  "precio_ref": 39.95,
-  "ref": "pvp",
-  "descuento": 15,
-  "minimo_historico": false,
-  "visto": "2026-12-17T08:36:30.483985+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    33.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 23.4
  },
  {
   "tienda": "Xtralife",
@@ -8491,6 +8357,38 @@
   "descuento": 15,
   "minimo_historico": false,
   "visto": "2026-12-17T19:18:54.511754+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    33.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 23.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8721082792561",
+  "titulo": "Nine Sols Switch (SP)",
+  "precio": 33.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/185903-nine_sols_switch_sp_250779-8721082792561.html",
+  "precio_antes": 39.95,
+  "imagen": "https://www.todoconsolas.com/405150-large_default/nine_sols_switch_sp_250779.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "8721082792561",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3521adf6",
+  "slug": "nine-sols-switch-sp-3521adf6",
+  "precio_ref": 39.95,
+  "ref": "pvp",
+  "descuento": 15,
+  "minimo_historico": false,
+  "visto": "2026-12-17T20:48:42.696584+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
