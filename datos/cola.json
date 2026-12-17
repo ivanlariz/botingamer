@@ -49,6 +49,45 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "64476",
+  "titulo": "Bugsnax",
+  "precio": 12.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64476)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fbugsnax%2F64476)",
+  "precio_antes": 14.99,
+  "imagen": "https://static.xtralife.com/conversions/1MCQ-50X4296834-fullhd_w1920_h1080_q75-ps4bugsnax-1607947343.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5060760882280",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "303c39d8",
+  "slug": "bugsnax-303c39d8",
+  "precio_ref": 44.9,
+  "ref": "tienda",
+  "descuento": 71,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    44.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-17T17:34:05.956995+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    12.99
+   ]
+  ],
+  "ahorro": 31.91,
+  "puntos": 248.1
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "64512",
   "titulo": "Liftoff: Drone Racing Deluxe Edition",
   "precio": 12.95,
@@ -8847,58 +8886,6 @@
    ]
   ],
   "ahorro": 20.04,
-  "puntos": 121.9
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1673291",
-  "titulo": "Ratón gaming - Logitech G G502 X Plus, Inalámbrico, Hero 44K, Interruptores híbridos Lightforce, Personalizable, RGB, PC-Mac, Negro y violeta",
-  "precio": 108.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1673291)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-logitech-g-g502-x-plus-inalambrico-hero-44k-interruptores-hibridos-lightforce-personalizable-rgb-pc-mac-negro-y-violeta-1673291.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185004472/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5099206136557",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c80c5011",
-  "slug": "raton-gaming-logitech-g-g502-x-plus-inalambrico-hero-44k-int-c80c5011",
-  "precio_ref": 159.0,
-  "ref": "historial",
-  "descuento": 31,
-  "minimo_historico": true,
-  "visto": "2026-12-17T17:19:11.219437+00:00",
-  "desde": "2026-12-17",
-  "historial": [
-   [
-    "2026-12-04",
-    159.0
-   ],
-   [
-    "2026-12-07",
-    154.0
-   ],
-   [
-    "2026-12-09",
-    159.0
-   ],
-   [
-    "2026-12-13",
-    131.4
-   ],
-   [
-    "2026-12-15",
-    159.0
-   ],
-   [
-    "2026-12-17",
-    108.95
-   ]
-  ],
-  "ahorro": 50.05,
   "puntos": 121.9
  },
  {
@@ -32868,94 +32855,6 @@
   ],
   "ahorro": 6.91,
   "puntos": 72.4
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1453045",
-  "titulo": "Hervidor de agua - Smeg KLF03RDEU, 1.7 l, Retro, 2400 W, Con cable, Acero inoxidable, Rotación 360º, Rojo",
-  "precio": 143.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1453045)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_hervidor-de-agua-smeg-klf03rdeu-1-7-l-retro-2400-w-con-cable-acero-inoxidable-rotaci%25C3%25B3n-360%25C2%25BA-rojo-1453045.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_82139243/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8017709228095",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "776a4e9e",
-  "slug": "hervidor-de-agua-smeg-klf03rdeu-1-7-l-retro-2400-w-con-cable-776a4e9e",
-  "precio_ref": 179.0,
-  "ref": "historial",
-  "descuento": 20,
-  "minimo_historico": true,
-  "visto": "2026-12-17T17:19:11.201329+00:00",
-  "desde": "2026-12-17",
-  "historial": [
-   [
-    "2026-12-04",
-    179.0
-   ],
-   [
-    "2026-12-13",
-    147.93
-   ],
-   [
-    "2026-12-15",
-    179.0
-   ],
-   [
-    "2026-12-17",
-    143.0
-   ]
-  ],
-  "ahorro": 36.0,
-  "puntos": 72.2
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1453040",
-  "titulo": "Hervidor de agua - Smeg KLF03BLEU, 1.7 l, Retro, 2400 W, Con cable, Acero inoxidable, Rotación 360º, Negro",
-  "precio": 143.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1453040)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_hervidor-de-agua-smeg-klf03bleu-1-7-l-retro-2400-w-con-cable-acero-inoxidable-rotaci%25C3%25B3n-360%25C2%25BA-negro-1453040.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_82139223/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8017709227791",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2734f1c2",
-  "slug": "hervidor-de-agua-smeg-klf03bleu-1-7-l-retro-2400-w-con-cable-2734f1c2",
-  "precio_ref": 179.0,
-  "ref": "historial",
-  "descuento": 20,
-  "minimo_historico": true,
-  "visto": "2026-12-17T17:19:11.208071+00:00",
-  "desde": "2026-12-17",
-  "historial": [
-   [
-    "2026-12-04",
-    179.0
-   ],
-   [
-    "2026-12-13",
-    147.93
-   ],
-   [
-    "2026-12-15",
-    179.0
-   ],
-   [
-    "2026-12-17",
-    143.0
-   ]
-  ],
-  "ahorro": 36.0,
-  "puntos": 72.2
  },
  {
   "tienda": "Xtralife",
@@ -77428,62 +77327,6 @@
    ]
   ],
   "ahorro": 6.95,
-  "puntos": 27.0
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1669194",
-  "titulo": "Ratón gaming - Trust GXT 122 Felox+, Inalámbrico, 12000 dpi, Iluminación RGB, Negro",
-  "precio": 22.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1669194)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-trust-gxt-122-felox-inalambrico-12000-dpi-iluminacion-rgb-negro-1669194.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180547794/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8713439257489",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ef53064f",
-  "slug": "raton-gaming-trust-gxt-122-felox-inalambrico-12000-dpi-ilumi-ef53064f",
-  "precio_ref": 27.39,
-  "ref": "historial",
-  "descuento": 16,
-  "minimo_historico": true,
-  "visto": "2026-12-17T17:19:11.212131+00:00",
-  "desde": "2026-12-17",
-  "historial": [
-   [
-    "2026-12-04",
-    29.99
-   ],
-   [
-    "2026-12-13",
-    24.79
-   ],
-   [
-    "2026-12-15",
-    29.99
-   ],
-   [
-    "2026-12-16",
-    23.99
-   ],
-   [
-    "2026-12-16",
-    29.99
-   ],
-   [
-    "2026-12-17",
-    23.99
-   ],
-   [
-    "2026-12-17",
-    22.99
-   ]
-  ],
-  "ahorro": 4.4,
   "puntos": 27.0
  },
  {
