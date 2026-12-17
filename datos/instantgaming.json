@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-16T21:18:01.408589+00:00",
+ "cuando": "2026-12-17T00:18:08.668320+00:00",
  "ofertas": [
   {
    "id": "1245",
@@ -58,14 +58,6 @@
    "imagen": "https://gaming-cdn.com/images/products/13400/616x353/dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739359692"
   },
   {
-   "id": "21989",
-   "url": "https://www.instant-gaming.com/es/21989-comprar-sprawl-zero-pc-steam/",
-   "titulo": "SPRAWL zero - PC (Steam)",
-   "precio": 13.49,
-   "descuento": 46,
-   "imagen": "https://gaming-cdn.com/images/products/21989/616x353/sprawl-zero-pc-steam-cover.jpg?v=1788936584"
-  },
-  {
    "id": "20483",
    "url": "https://www.instant-gaming.com/es/20483-comprar-lumo-2-pc-steam/",
    "titulo": "Lumo 2 - PC (Steam)",
@@ -80,6 +72,14 @@
    "precio": 0.99,
    "descuento": 80,
    "imagen": "https://gaming-cdn.com/images/products/4732/616x353/rover-rescue-pc-juego-steam-cover.jpg?v=1716392912"
+  },
+  {
+   "id": "12962",
+   "url": "https://www.instant-gaming.com/es/12962-comprar-gotham-knights-xbox-series-x-s-juego-microsoft-store/",
+   "titulo": "Gotham Knights - XBOX Series X|S",
+   "precio": 9.99,
+   "descuento": 87,
+   "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180"
   },
   {
    "id": "15607",
@@ -170,6 +170,14 @@
    "imagen": "https://gaming-cdn.com/images/products/8867/616x353/hearts-of-iron-iii-axis-minors-vehicle-pack-pc-juego-steam-cover.jpg?v=1652800914"
   },
   {
+   "id": "21989",
+   "url": "https://www.instant-gaming.com/es/21989-comprar-sprawl-zero-pc-steam/",
+   "titulo": "SPRAWL zero - PC (Steam)",
+   "precio": 13.49,
+   "descuento": 46,
+   "imagen": "https://gaming-cdn.com/images/products/21989/616x353/sprawl-zero-pc-steam-cover.jpg?v=1788936584"
+  },
+  {
    "id": "14655",
    "url": "https://www.instant-gaming.com/es/14655-comprar-mato-anomalies-xbox-series-x-s-xbox-one-juego-microsoft-store/",
    "titulo": "Mato Anomalies - XBOX One & XBOX Series X|S",
@@ -208,14 +216,6 @@
    "precio": 7.99,
    "descuento": 60,
    "imagen": "https://gaming-cdn.com/images/products/11341/616x353/dolmen-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1740580546"
-  },
-  {
-   "id": "12962",
-   "url": "https://www.instant-gaming.com/es/12962-comprar-gotham-knights-xbox-series-x-s-juego-microsoft-store/",
-   "titulo": "Gotham Knights - XBOX Series X|S",
-   "precio": 9.99,
-   "descuento": 87,
-   "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180"
   },
   {
    "id": "14683",
