@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-17T04:03:22.357138+00:00",
+ "cuando": "2026-12-17T04:18:35.141240+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 75
-  },
-  "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 30
+   "mediana": 730,
+   "anuncios": 77
   },
   "PS5 Pro": {
-   "mediana": 1200,
-   "anuncios": 4
+   "mediana": 1199,
+   "anuncios": 5
+  },
+  "PS5 Digital": {
+   "mediana": 747,
+   "anuncios": 28
   }
  },
  "anuncios": {
@@ -5651,6 +5651,21 @@
    "subido": 1797458386997,
    "segunda_mano": true,
    "detectado": "2026-12-17T00:35:52.325023+00:00"
+  },
+  "pzpkve17xkj3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pzpkve17xkj3",
+   "titulo": "PS5 Fat con Disco",
+   "precio": 670.0,
+   "url": "https://es.wallapop.com/item/ps5-fat-con-disco-1335446526",
+   "ciudad": "Barcelona",
+   "valoraciones": 12,
+   "ventas": 6,
+   "nota": null,
+   "subido": 1797476297633,
+   "segunda_mano": true,
+   "detectado": "2026-12-17T04:18:35.141240+00:00"
   }
  }
 }
