@@ -9583,54 +9583,6 @@
   "puntos": 117.2
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0FGK5M2BS",
-  "titulo": "EA SPORTS FC 26 Standard Edition PS5 | Disco | Videojuegos | English audio, Spanish subtitles",
-  "precio": 16.66,
-  "url_afiliado": "https://www.amazon.es/dp/B0FGK5M2BS?tag=botingamer-21",
-  "precio_antes": 29.99,
-  "imagen": "https://m.media-amazon.com/images/I/81WSUY9gyHL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1140b4c7",
-  "slug": "ea-sports-fc-26-standard-edition-ps5-disco-videojuegos-engli-1140b4c7",
-  "precio_ref": 29.99,
-  "ref": "pvp",
-  "descuento": 44,
-  "minimo_historico": true,
-  "visto": "2026-12-18T02:36:16.139617+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-13",
-    29.9
-   ],
-   [
-    "2026-12-14",
-    24.71
-   ],
-   [
-    "2026-12-15",
-    21.77
-   ],
-   [
-    "2026-12-16",
-    24.77
-   ],
-   [
-    "2026-12-18",
-    16.66
-   ]
-  ],
-  "ahorro": 13.33,
-  "puntos": 117.1
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "22938",
   "titulo": "Estación de Carga Metalica Ammo Clip AC1 Gioteck",
@@ -55041,38 +54993,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5061125540043",
-  "titulo": "The Walking Dead Streets of Survival Deluxe Edition KC Switch 2 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/211721-the_walking_dead_streets_of_survival_deluxe_edition_kc_switch_2_sp_278083-5061125540043.html",
-  "precio_antes": 31.95,
-  "imagen": "https://www.todoconsolas.com/439670-large_default/the_walking_dead_streets_of_survival_deluxe_edition_kc_switch_2_sp_278083.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5061125540043",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "616def07",
-  "slug": "the-walking-dead-streets-of-survival-deluxe-edition-kc-switc-616def07",
-  "precio_ref": 31.95,
-  "ref": "pvp",
-  "descuento": 22,
-  "minimo_historico": false,
-  "visto": "2026-12-17T16:35:52.207261+00:00",
-  "desde": "2026-12-16",
-  "historial": [
-   [
-    "2026-12-16",
-    24.95
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 36.6
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635607003",
   "titulo": "Sea of Stars Switch (SP)",
   "precio": 24.95,
@@ -55267,6 +55187,38 @@
   "descuento": 22,
   "minimo_historico": false,
   "visto": "2026-12-18T03:04:19.235344+00:00",
+  "desde": "2026-12-16",
+  "historial": [
+   [
+    "2026-12-16",
+    24.95
+   ]
+  ],
+  "ahorro": 7.0,
+  "puntos": 36.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5061125540043",
+  "titulo": "The Walking Dead Streets of Survival Deluxe Edition KC Switch 2 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/211721-the_walking_dead_streets_of_survival_deluxe_edition_kc_switch_2_sp_278083-5061125540043.html",
+  "precio_antes": 31.95,
+  "imagen": "https://www.todoconsolas.com/439670-large_default/the_walking_dead_streets_of_survival_deluxe_edition_kc_switch_2_sp_278083.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5061125540043",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "616def07",
+  "slug": "the-walking-dead-streets-of-survival-deluxe-edition-kc-switc-616def07",
+  "precio_ref": 31.95,
+  "ref": "pvp",
+  "descuento": 22,
+  "minimo_historico": false,
+  "visto": "2026-12-18T04:37:08.698298+00:00",
   "desde": "2026-12-16",
   "historial": [
    [
@@ -59162,6 +59114,38 @@
    ]
   ],
   "ahorro": 9.95,
+  "puntos": 32.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "6922621507697",
+  "titulo": "Mando Inalambrico 8Bitdo Ultimate 2 Wuchang PC",
+  "precio": 49.95,
+  "url_afiliado": "https://www.todoconsolas.com/accesorios-gaming-pc/179931-mando_inalambrico_8bitdo_ultimate_2_wuchang_pc_244264-6922621507697.html",
+  "precio_antes": 59.95,
+  "imagen": "https://www.todoconsolas.com/348743-large_default/mando_inalambrico_8bitdo_ultimate_2_wuchang_pc_244264.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "6922621507697",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "69533f37",
+  "slug": "mando-inalambrico-8bitdo-ultimate-2-wuchang-pc-69533f37",
+  "precio_ref": 59.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": false,
+  "visto": "2026-12-18T04:37:08.697321+00:00",
+  "desde": "2026-12-17",
+  "historial": [
+   [
+    "2026-12-17",
+    49.95
+   ]
+  ],
+  "ahorro": 10.0,
   "puntos": 32.6
  },
  {
@@ -68115,7 +68099,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-17T16:35:52.207094+00:00",
+  "visto": "2026-12-18T04:37:08.697370+00:00",
   "desde": "2026-12-12",
   "historial": [
    [
