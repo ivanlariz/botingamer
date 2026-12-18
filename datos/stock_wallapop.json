@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-18T11:18:34.207628+00:00",
+ "cuando": "2026-12-18T11:33:57.527893+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 75
+   "anuncios": 72
   },
   "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 21
+   "mediana": 749,
+   "anuncios": 28
   },
   "PS5 Pro": {
-   "mediana": 1000,
-   "anuncios": 9
+   "mediana": 1050,
+   "anuncios": 6
   }
  },
  "anuncios": {
@@ -5551,7 +5551,8 @@
    "nota": null,
    "subido": 1797529464372,
    "segunda_mano": true,
-   "detectado": "2026-12-17T18:48:40.897870+00:00"
+   "detectado": "2026-12-17T18:48:40.897870+00:00",
+   "fuera": "2026-12-18T11:33:57.527893+00:00"
   },
   "3zlmo22v42jx": {
    "tienda": "Wallapop",
@@ -6148,6 +6149,51 @@
    "subido": 1797589069399,
    "segunda_mano": true,
    "detectado": "2026-12-18T10:27:21.512341+00:00"
+  },
+  "8j38315vq2z9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8j38315vq2z9",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1335841234",
+   "ciudad": "Mollet del Vallès",
+   "valoraciones": 6,
+   "ventas": 4,
+   "nota": null,
+   "subido": 1797592751496,
+   "segunda_mano": true,
+   "detectado": "2026-12-18T11:33:57.527893+00:00"
+  },
+  "vjrelg431wzk": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "vjrelg431wzk",
+   "titulo": "Consola PlayStation 5 (PS5) con Lector",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-lector-1335835243",
+   "ciudad": "Bermeo",
+   "valoraciones": 35,
+   "ventas": 23,
+   "nota": null,
+   "subido": 1797591661749,
+   "segunda_mano": true,
+   "detectado": "2026-12-18T11:33:57.527893+00:00"
+  },
+  "wzvgxp2d4dzl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzvgxp2d4dzl",
+   "titulo": "PlayStation 5 Slim (PS5)",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-ps5-1335834565",
+   "ciudad": "Terrassa",
+   "valoraciones": 5,
+   "ventas": 9,
+   "nota": null,
+   "subido": 1797591535188,
+   "segunda_mano": true,
+   "detectado": "2026-12-18T11:33:57.527893+00:00"
   }
  }
 }
