@@ -4709,38 +4709,6 @@
   "puntos": 135.1
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0G6ZHJ9X9",
-  "titulo": "PlayStation 5-Saros- Edición Estándar",
-  "precio": 49.13,
-  "url_afiliado": "https://www.amazon.es/dp/B0G6ZHJ9X9?tag=botingamer-21",
-  "precio_antes": 79.99,
-  "imagen": "https://m.media-amazon.com/images/I/51Da0Wa5L0L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9619c192",
-  "slug": "playstation-5-saros-edicion-estandar-9619c192",
-  "precio_ref": 79.99,
-  "ref": "pvp",
-  "descuento": 39,
-  "minimo_historico": false,
-  "visto": "2026-12-18T02:36:16.139835+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-18",
-    49.13
-   ]
-  ],
-  "ahorro": 30.86,
-  "puntos": 135.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "25934",
   "titulo": "SNK Heroines Tag Team Frenzy",
@@ -39701,6 +39669,44 @@
   "puntos": 51.1
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555430845",
+  "titulo": "GTA The Trilogy The Definitive Edition PS4 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps4/73773-gta_the_trilogy_the_definitive_edition_ps4_sp_142059-5026555430845.html",
+  "precio_antes": 27.95,
+  "imagen": "https://www.todoconsolas.com/395532-large_default/gta_the_trilogy_the_definitive_edition_ps4_sp_142059.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "5026555430845",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c46b3d39",
+  "slug": "gta-the-trilogy-the-definitive-edition-ps4-sp-c46b3d39",
+  "precio_ref": 27.95,
+  "ref": "pvp",
+  "descuento": 29,
+  "otras": [
+   [
+    "Wakkap",
+    22.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-18T14:36:22.865607+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    19.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 51.0
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1618839",
   "titulo": "Teclado gaming - HyperX Origins 2 1800, Interruptores mecánicos, Hotswap, Perfil alto, 8K, Altura ajustable, Color negro",
@@ -60824,6 +60830,38 @@
   "descuento": 19,
   "minimo_historico": false,
   "visto": "2026-12-18T12:36:18.542881+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    24.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 29.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635622167",
+  "titulo": "The Rogue Prince of Persia KC Switch 2 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/186912-the_rogue_prince_of_persia_kc_switch_2_sp_251746-5056635622167.html",
+  "precio_antes": 30.95,
+  "imagen": "https://www.todoconsolas.com/401506-large_default/the_rogue_prince_of_persia_kc_switch_2_sp_251746.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5056635622167",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "91b157e2",
+  "slug": "the-rogue-prince-of-persia-kc-switch-2-sp-91b157e2",
+  "precio_ref": 30.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-18T14:36:22.865480+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
