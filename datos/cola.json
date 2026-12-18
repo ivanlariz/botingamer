@@ -32012,44 +32012,6 @@
   "puntos": 63.4
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5051893243628",
-  "titulo": "Lego Harry Potter Collection PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/150306-lego_harry_potter_collection_ps5_sp_214077-5051893243628.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/279607-large_default/lego_harry_potter_collection_ps5_sp_214077.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5051893243628",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "171f4b2c",
-  "slug": "lego-harry-potter-collection-ps5-sp-171f4b2c",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-17T12:48:41.226061+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    19.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 63.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "61829",
   "titulo": "Spacebase Startopia",
@@ -32118,6 +32080,44 @@
    ]
   ],
   "ahorro": 12.96,
+  "puntos": 63.3
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893243628",
+  "titulo": "Lego Harry Potter Collection PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/150306-lego_harry_potter_collection_ps5_sp_214077-5051893243628.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/279607-large_default/lego_harry_potter_collection_ps5_sp_214077.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5051893243628",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "171f4b2c",
+  "slug": "lego-harry-potter-collection-ps5-sp-171f4b2c",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-18T01:04:12.444118+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    19.95
+   ]
+  ],
+  "ahorro": 10.0,
   "puntos": 63.3
  },
  {
@@ -62890,7 +62890,7 @@
   "ref": "pvp",
   "descuento": 18,
   "minimo_historico": false,
-  "visto": "2026-12-17T12:48:41.226041+00:00",
+  "visto": "2026-12-18T01:04:12.444077+00:00",
   "desde": "2026-12-12",
   "historial": [
    [
