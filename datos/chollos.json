@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_66e19b26e5337456e1264b6a",
+  "titulo": "Dead Island 2 - PS5 - Ultimate Edition",
+  "precio": 29.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998478072&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/606128eca19e37183dda4664/dead-island-2-xbox-one.jpeg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "4020628574116",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "edf9ad6b",
+  "slug": "dead-island-2-ps5-ultimate-edition-edf9ad6b",
+  "precio_ref": 58.99,
+  "ref": "tienda",
+  "descuento": 49,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    58.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-18T21:09:45.567770+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 29.09,
+  "puntos": 166.8,
+  "publicado": "2026-12-18T22:09:47.539307+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B097F2PD7Q",
   "titulo": "Razer Huntsman Mini (Red Switch) - Teclado Gaming, Compacto para Juegos del 60% con interruptores opto-mecánicos (Tapas de Teclas PBT, Cable USB-C Desmontable) QWERTY Teclado ES | Negro",
@@ -17531,38 +17565,5 @@
   "ahorro": 96.07,
   "puntos": 339.0,
   "publicado": "2026-12-06T10:24:28.875492+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1351383",
-  "titulo": "PS4 Lego Worlds",
-  "precio": 7.69,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1351383)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-lego-worlds-1351383.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/pixelboxx-mss-73350925/fee_786_587_png",
-  "categoria": "",
-  "plataforma": "PS4",
-  "ean": "5051893233353",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4fe6a71b",
-  "slug": "ps4-lego-worlds-4fe6a71b",
-  "precio_ref": 14.95,
-  "descuento": 49,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    14.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-06T08:32:05.558180+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 7.26,
-  "puntos": 103.5,
-  "publicado": "2026-12-06T10:02:02.421318+01:00"
  }
 ]
