@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1454648",
+  "titulo": "Ratón gaming - Corsair Harpoon Pro, 12000 DPI, RGB PRO, Negro",
+  "precio": 24.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1454648)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_rat%25C3%25B3n-corsair-ch-9301111-eu-harpoon-12000-dpi-rgb-pro-negro-1454648.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_93035424/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0840006606321",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ff27f6f5",
+  "slug": "raton-gaming-corsair-harpoon-pro-12000-dpi-rgb-pro-negro-ff27f6f5",
+  "precio_ref": 37.49,
+  "ref": "tienda",
+  "descuento": 33,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    37.49
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-18T17:33:46.692502+00:00",
+  "desde": "2026-12-17",
+  "ahorro": 12.5,
+  "puntos": 85.9,
+  "publicado": "2026-12-18T18:33:48.802862+01:00"
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_61c09bc1cd13ca000ca3dc2e",
   "titulo": "Uncharted Coleccion Legado de los Ladrones - PS5 - Standard",
@@ -17536,37 +17570,5 @@
   "ahorro": 40.0,
   "puntos": 185.7,
   "publicado": "2026-12-05T21:41:02.598707+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1567193",
-  "titulo": "Figura Funko Pop! - House of The Dragon: Crab Feederfeeder, Vinilo, 10 cm",
-  "precio": 9.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1567193)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_figura-funko-pop-house-of-the-dragon-crab-feederfeeder-vinilo-10-cm-1567193.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_135878959/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0889698764735",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "clave": "165a26e3",
-  "slug": "figura-funko-pop-house-of-the-dragon-crab-feederfeeder-vinil-165a26e3",
-  "precio_ref": 18.95,
-  "descuento": 48,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    18.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-05T20:16:54.138733+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 9.05,
-  "puntos": 110.8,
-  "publicado": "2026-12-05T21:37:36.364236+01:00"
  }
 ]
