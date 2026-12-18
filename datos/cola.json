@@ -28842,82 +28842,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5060990242304",
-  "titulo": "Piko Interactive Collection 1 09 Evercade (SP)",
-  "precio": 17.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-evercade/210209-piko_interactive_collection_1_09_evercade_sp_275715-5060990242304.html",
-  "precio_antes": 27.95,
-  "imagen": "https://www.todoconsolas.com/433344-large_default/piko_interactive_collection_1_09_evercade_sp_275715.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5060990242304",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f0f8a5cb",
-  "slug": "piko-interactive-collection-1-09-evercade-sp-f0f8a5cb",
-  "precio_ref": 27.95,
-  "ref": "pvp",
-  "descuento": 36,
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T10:34:18.854523+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-18",
-    17.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 69.0
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5060990242045",
-  "titulo": "Banjo-Kazooie Double Pack 53 Evercade (SP)",
-  "precio": 17.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-evercade/208810-banjo_kazooie_double_pack_53_evercade_sp_274833-5060990242045.html",
-  "precio_antes": 27.95,
-  "imagen": "https://www.todoconsolas.com/429104-large_default/banjo_kazooie_double_pack_53_evercade_sp_274833.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5060990242045",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "44dbecf5",
-  "slug": "banjo-kazooie-double-pack-53-evercade-sp-44dbecf5",
-  "precio_ref": 27.95,
-  "ref": "pvp",
-  "descuento": 36,
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T10:34:18.854548+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-18",
-    17.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 69.0
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "6922621506126",
   "titulo": "Mando con Cable 8Bitdo Ultimate 2C Melocoton PC",
   "precio": 17.95,
@@ -28953,6 +28877,44 @@
    ]
   ],
   "ahorro": 9.95,
+  "puntos": 69.0
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5060990242304",
+  "titulo": "Piko Interactive Collection 1 09 Evercade (SP)",
+  "precio": 17.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-evercade/210209-piko_interactive_collection_1_09_evercade_sp_275715-5060990242304.html",
+  "precio_antes": 27.95,
+  "imagen": "https://www.todoconsolas.com/433344-large_default/piko_interactive_collection_1_09_evercade_sp_275715.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5060990242304",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f0f8a5cb",
+  "slug": "piko-interactive-collection-1-09-evercade-sp-f0f8a5cb",
+  "precio_ref": 27.95,
+  "ref": "pvp",
+  "descuento": 36,
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-18T22:36:35.310603+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-18",
+    17.95
+   ]
+  ],
+  "ahorro": 10.0,
   "puntos": 69.0
  },
  {
@@ -31108,6 +31070,44 @@
    ]
   ],
   "ahorro": 12.96,
+  "puntos": 63.3
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893243628",
+  "titulo": "Lego Harry Potter Collection PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/150306-lego_harry_potter_collection_ps5_sp_214077-5051893243628.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/279607-large_default/lego_harry_potter_collection_ps5_sp_214077.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5051893243628",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "171f4b2c",
+  "slug": "lego-harry-potter-collection-ps5-sp-171f4b2c",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-18T22:36:35.311113+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    19.95
+   ]
+  ],
+  "ahorro": 10.0,
   "puntos": 63.3
  },
  {
@@ -38912,6 +38912,38 @@
   ],
   "ahorro": 12.0,
   "puntos": 51.3
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3362934112370",
+  "titulo": "Volante Thrustmaster T598 PS4/PS5/PC",
+  "precio": 399.95,
+  "url_afiliado": "https://www.todoconsolas.com/accesorios-ps4/218002-volante_thrustmaster_t598_ps4_ps5_pc_284074-3362934112370.html",
+  "precio_antes": 469.95,
+  "imagen": "https://www.todoconsolas.com/463353-large_default/volante_thrustmaster_t598_ps4_ps5_pc_284074.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "3362934112370",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2c3f26b3",
+  "slug": "volante-thrustmaster-t598-ps4-ps5-pc-2c3f26b3",
+  "precio_ref": 469.95,
+  "ref": "pvp",
+  "descuento": 15,
+  "minimo_historico": false,
+  "visto": "2026-12-18T22:36:35.314013+00:00",
+  "desde": "2026-12-16",
+  "historial": [
+   [
+    "2026-12-16",
+    399.95
+   ]
+  ],
+  "ahorro": 70.0,
+  "puntos": 51.1
  },
  {
   "tienda": "TodoConsolas",
@@ -52937,38 +52969,6 @@
   ],
   "ahorro": 7.0,
   "puntos": 36.6
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0CD2RBQ68",
-  "titulo": "Videojuego PlayStation 4 Ubisoft Assassin's Creed Mirage",
-  "precio": 14.79,
-  "url_afiliado": "https://www.amazon.es/dp/B0CD2RBQ68?tag=botingamer-21",
-  "precio_antes": 18.99,
-  "imagen": "https://m.media-amazon.com/images/I/81tSe7S313L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7eca86fe",
-  "slug": "videojuego-playstation-4-ubisoft-assassin-s-creed-mirage-7eca86fe",
-  "precio_ref": 18.99,
-  "ref": "pvp",
-  "descuento": 22,
-  "minimo_historico": false,
-  "visto": "2026-12-18T10:34:18.853182+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-18",
-    14.79
-   ]
-  ],
-  "ahorro": 4.2,
-  "puntos": 36.3
  },
  {
   "tienda": "ToysRus",
