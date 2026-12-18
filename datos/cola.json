@@ -44402,38 +44402,6 @@
   "puntos": 47.1
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B085D9M5MP",
-  "titulo": "HEYSTOP Funda para Nintendo Switch 2 Accesorios",
-  "precio": 9.99,
-  "url_afiliado": "https://www.amazon.es/dp/B085D9M5MP?tag=botingamer-21",
-  "precio_antes": 13.99,
-  "imagen": "https://m.media-amazon.com/images/I/81IpHIn8fBL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c73758d8",
-  "slug": "heystop-funda-para-nintendo-switch-2-accesorios-c73758d8",
-  "precio_ref": 13.99,
-  "ref": "pvp",
-  "descuento": 29,
-  "minimo_historico": false,
-  "visto": "2026-12-17T14:37:28.470604+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    9.99
-   ]
-  ],
-  "ahorro": 4.0,
-  "puntos": 46.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "91468",
   "titulo": "Skautfold 3: Into the Fray",
@@ -44469,6 +44437,42 @@
    ]
   ],
   "ahorro": 6.0,
+  "puntos": 46.7
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B085D9M5MP",
+  "titulo": "HEYSTOP Funda para Nintendo Switch 2 Accesorios",
+  "precio": 9.98,
+  "url_afiliado": "https://www.amazon.es/dp/B085D9M5MP?tag=botingamer-21",
+  "precio_antes": 13.99,
+  "imagen": "https://m.media-amazon.com/images/I/81IpHIn8fBL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c73758d8",
+  "slug": "heystop-funda-para-nintendo-switch-2-accesorios-c73758d8",
+  "precio_ref": 13.99,
+  "ref": "pvp",
+  "descuento": 29,
+  "minimo_historico": true,
+  "visto": "2026-12-18T02:48:38.727544+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-08",
+    9.99
+   ],
+   [
+    "2026-12-18",
+    9.98
+   ]
+  ],
+  "ahorro": 4.01,
   "puntos": 46.7
  },
  {
@@ -53230,7 +53234,7 @@
   "ref": "pvp",
   "descuento": 25,
   "minimo_historico": false,
-  "visto": "2026-12-17T14:37:28.471064+00:00",
+  "visto": "2026-12-18T02:48:38.728427+00:00",
   "desde": "2026-12-15",
   "historial": [
    [
@@ -60063,7 +60067,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-17T14:37:28.472729+00:00",
+  "visto": "2026-12-18T02:48:38.731827+00:00",
   "desde": "2026-12-11",
   "historial": [
    [
