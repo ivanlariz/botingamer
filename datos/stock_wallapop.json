@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-18T13:49:40.887812+00:00",
+ "cuando": "2026-12-18T14:04:25.162010+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 780,
-   "anuncios": 75
-  },
   "PS5 Digital": {
-   "mediana": 730,
-   "anuncios": 32
+   "mediana": 750,
+   "anuncios": 34
+  },
+  "PS5 con lector": {
+   "mediana": 750,
+   "anuncios": 72
   },
   "PS5 Pro": {
-   "mediana": 1140,
-   "anuncios": 7
+   "mediana": 1100,
+   "anuncios": 10
   }
  },
  "anuncios": {
@@ -6122,7 +6122,8 @@
    "nota": null,
    "subido": 1797594389140,
    "segunda_mano": true,
-   "detectado": "2026-12-18T12:09:30.376416+00:00"
+   "detectado": "2026-12-18T12:09:30.376416+00:00",
+   "fuera": "2026-12-18T14:04:25.162010+00:00"
   },
   "36e5q0podv6d": {
    "tienda": "Wallapop",
@@ -6214,6 +6215,66 @@
    "subido": 1797596530391,
    "segunda_mano": true,
    "detectado": "2026-12-18T13:04:03.178232+00:00"
+  },
+  "0j28mxek9njy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j28mxek9njy",
+   "titulo": "PlayStation 5 con lector de disco",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/playstation-5-con-lector-de-disco-1335889159",
+   "ciudad": "Salou",
+   "valoraciones": 13,
+   "ventas": 0,
+   "nota": null,
+   "subido": 1797602141874,
+   "segunda_mano": true,
+   "detectado": "2026-12-18T14:04:25.162010+00:00"
+  },
+  "wzyrdw94vv65": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzyrdw94vv65",
+   "titulo": "MUY BUENA!! Consola PlayStation 5 con CD (PS5)",
+   "precio": 699.0,
+   "url": "https://es.wallapop.com/item/muy-buena-consola-playstation-5-con-cd-ps5-1335885420",
+   "ciudad": "Valencia",
+   "valoraciones": 45,
+   "ventas": 40,
+   "nota": null,
+   "subido": 1797601619377,
+   "segunda_mano": true,
+   "detectado": "2026-12-18T14:04:25.162010+00:00"
+  },
+  "qjwrm0105q6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "qjwrm0105q6o",
+   "titulo": "PS5  Slim Digital 1TB",
+   "precio": 630.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-digital-1tb-1335879177",
+   "ciudad": "Murcia",
+   "valoraciones": 20,
+   "ventas": 30,
+   "nota": null,
+   "subido": 1797600219478,
+   "segunda_mano": true,
+   "detectado": "2026-12-18T14:04:25.162010+00:00"
+  },
+  "qjwrm0q3dk6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrm0q3dk6o",
+   "titulo": "Ps5 con lector 2 mandos y monitor samsung g8 apart",
+   "precio": 699.0,
+   "url": "https://es.wallapop.com/item/ps5-con-lector-2-mandos-y-monitor-samsung-g8-apart-1335865629",
+   "ciudad": "Zaragoza",
+   "valoraciones": 5,
+   "ventas": 1,
+   "nota": null,
+   "subido": 1797597325223,
+   "segunda_mano": true,
+   "detectado": "2026-12-18T14:04:25.162010+00:00"
   }
  }
 }
