@@ -19390,62 +19390,6 @@
   "puntos": 81.5
  },
  {
-  "tienda": "ToysRus",
-  "id_tienda": "K1107464",
-  "titulo": "LEGO Pokémon - Arcanine - 72160",
-  "precio": 74.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1107464)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Pok%C3%A9mon-Arcanine-72160%2Fp%2FK1107464%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-  "precio_antes": null,
-  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE2Nzg2fGltYWdlL2pwZWd8YURreEwyZzBaUzh6TURRd05UVTFNekE1TkRZNE5nfGYzNjkwYzFjZDhlNTc1YWM3MzkwMWNhYjllNTQxY2Q0MDQ0NTIwZWE3ODdmOTYxMTM0ZThkOWE4N2YxNWI0MGE",
-  "categoria": "ToysRUs > Fantasía y Aventuras > Construcciones & Escenarios > Lego (core) > Lego Otras Lineas",
-  "plataforma": "",
-  "ean": "5702018068144",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "dacfc761",
-  "slug": "lego-pokemon-arcanine-72160-dacfc761",
-  "precio_ref": 99.94,
-  "ref": "historial",
-  "descuento": 25,
-  "minimo_historico": true,
-  "visto": "2026-12-18T12:48:50.810567+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-04",
-    99.99
-   ],
-   [
-    "2026-12-05",
-    89.96
-   ],
-   [
-    "2026-12-05",
-    99.99
-   ],
-   [
-    "2026-12-07",
-    79.99
-   ],
-   [
-    "2026-12-09",
-    99.9
-   ],
-   [
-    "2026-12-10",
-    99.99
-   ],
-   [
-    "2026-12-18",
-    74.99
-   ]
-  ],
-  "ahorro": 24.95,
-  "puntos": 81.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "110272",
   "titulo": "Mortal Shell II",
@@ -52022,6 +51966,38 @@
    [
     "2026-12-04",
     23.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 38.9
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0F48C2K2M",
+  "titulo": "GameSir Tegenaria Lite Mando con Cable – 1000Hz, Latencia Ultra Baja, Joysticks con Efecto Hall, 2 Botones Traseros – Compatible con Switch/PC/Android/iOS – Gris Retro",
+  "precio": 23.99,
+  "url_afiliado": "https://www.amazon.es/dp/B0F48C2K2M?tag=botingamer-21",
+  "precio_antes": 29.99,
+  "imagen": "https://m.media-amazon.com/images/I/51iZ2hj9orL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b883dbf4",
+  "slug": "gamesir-tegenaria-lite-mando-con-cable-1000hz-latencia-ultra-b883dbf4",
+  "precio_ref": 29.99,
+  "ref": "pvp",
+  "descuento": 20,
+  "minimo_historico": false,
+  "visto": "2026-12-18T17:04:05.285494+00:00",
+  "desde": "2026-12-10",
+  "historial": [
+   [
+    "2026-12-10",
+    23.99
    ]
   ],
   "ahorro": 6.0,
