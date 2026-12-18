@@ -2470,6 +2470,62 @@
   "puntos": 149.9
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0CYJF4KG7",
+  "titulo": "Logitech G Pro X SE Auriculares Gaming con Cable Micrófono, Negro",
+  "precio": 59.97,
+  "url_afiliado": "https://www.amazon.es/dp/B0CYJF4KG7?tag=botingamer-21",
+  "precio_antes": 99.99,
+  "imagen": "https://m.media-amazon.com/images/I/61F+2N2jbsL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ea637922",
+  "slug": "logitech-g-pro-x-se-auriculares-gaming-con-cable-microfono-n-ea637922",
+  "precio_ref": 99.99,
+  "ref": "pvp",
+  "descuento": 40,
+  "minimo_historico": true,
+  "visto": "2026-12-18T14:19:06.360213+00:00",
+  "desde": "2026-12-17",
+  "historial": [
+   [
+    "2026-12-08",
+    59.99
+   ],
+   [
+    "2026-12-11",
+    59.97
+   ],
+   [
+    "2026-12-15",
+    89.99
+   ],
+   [
+    "2026-12-17",
+    83.58
+   ],
+   [
+    "2026-12-17",
+    83.02
+   ],
+   [
+    "2026-12-17",
+    89.99
+   ],
+   [
+    "2026-12-17",
+    59.97
+   ]
+  ],
+  "ahorro": 40.02,
+  "puntos": 148.6
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "82948",
   "titulo": "Gnosia",
@@ -58026,48 +58082,6 @@
   ],
   "ahorro": 8.0,
   "puntos": 33.0
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "196388515110",
-  "titulo": "Mando Inalambrico Ice Breaker Special Edition Xbox Series/One/PC",
-  "precio": 64.95,
-  "url_afiliado": "https://www.todoconsolas.com/accesorios-xbox-one/212499-mando_inalambrico_ice_breaker_special_edition_xbox_series_one_pc_278661-196388515110.html",
-  "precio_antes": 76.95,
-  "imagen": "https://www.todoconsolas.com/442944-large_default/mando_inalambrico_ice_breaker_special_edition_xbox_series_one_pc_278661.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0196388515110",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8370f621",
-  "slug": "mando-inalambrico-ice-breaker-special-edition-xbox-series-on-8370f621",
-  "precio_ref": 76.95,
-  "ref": "pvp",
-  "descuento": 16,
-  "otras": [
-   [
-    "Beep",
-    78.78
-   ],
-   [
-    "Wakkap",
-    79.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T02:15:10.300221+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    64.95
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 32.8
  },
  {
   "tienda": "TodoConsolas",

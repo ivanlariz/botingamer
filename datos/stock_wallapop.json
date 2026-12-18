@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-18T14:04:25.162010+00:00",
+ "cuando": "2026-12-18T14:18:51.342934+00:00",
  "mercado": {
+  "PS5 con lector": {
+   "mediana": 740,
+   "anuncios": 71
+  },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 34
-  },
-  "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 72
+   "anuncios": 36
   },
   "PS5 Pro": {
    "mediana": 1100,
-   "anuncios": 10
+   "anuncios": 9
   }
  },
  "anuncios": {
@@ -6275,6 +6275,36 @@
    "subido": 1797597325223,
    "segunda_mano": true,
    "detectado": "2026-12-18T14:04:25.162010+00:00"
+  },
+  "pzpkv47p14j3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pzpkv47p14j3",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1335893850",
+   "ciudad": "Valencia",
+   "valoraciones": 57,
+   "ventas": 39,
+   "nota": null,
+   "subido": 1797603085620,
+   "segunda_mano": true,
+   "detectado": "2026-12-18T14:18:51.342934+00:00"
+  },
+  "qjwrm090wg6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrm090wg6o",
+   "titulo": "Consola Sony PlayStation 5 Slim",
+   "precio": 435.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-slim-1335893029",
+   "ciudad": "Consuegra",
+   "valoraciones": 9,
+   "ventas": 5,
+   "nota": null,
+   "subido": 1797602922796,
+   "segunda_mano": true,
+   "detectado": "2026-12-18T14:18:51.342934+00:00"
   }
  }
 }
