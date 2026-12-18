@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "tipo": "bajada",
+  "ean": "5060990242045",
+  "nombre": "Banjo-Kazooie Double Pack 53 Evercade (SP)",
+  "pvp": 27.95,
+  "imagen": "https://www.todoconsolas.com/429104-large_default/banjo_kazooie_double_pack_53_evercade_sp_274833.jpg",
+  "salida": "",
+  "tiendas": [
+   {
+    "tienda": "TodoConsolas",
+    "precio": 17.95,
+    "url": "https://www.todoconsolas.com/juegos-evercade/208810-banjo_kazooie_double_pack_53_evercade_sp_274833-5060990242045.html"
+   },
+   {
+    "tienda": "TodoConsolas",
+    "precio": 17.95,
+    "url": "https://www.todoconsolas.com/juegos-evercade/208810-banjo_kazooie_double_pack_53_evercade_sp_274833-5060990242045.html"
+   },
+   {
+    "tienda": "Wakkap",
+    "precio": 29.9,
+    "url": "https://www.awin1.com/pclick.php?p=46998488872&a=1306523&m=17091"
+   }
+  ],
+  "detectado": "2026-12-18T11:05:16.575182+00:00"
+ }
+]
