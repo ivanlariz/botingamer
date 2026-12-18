@@ -1,5 +1,37 @@
 [
  {
+  "tienda": "Instant Gaming",
+  "id_tienda": "15004",
+  "titulo": "EA Sports FC 24 - 5900 FC Points - PC (EA App)",
+  "precio": 8.99,
+  "url_afiliado": "https://www.instant-gaming.com/es/15004-comprar-ea-sports-fc-24-5900-fc-points-5900-fc-pc-juego-ea-app/?igr=gamer-88710b",
+  "precio_antes": 49.94,
+  "imagen": "https://gaming-cdn.com/images/products/15004/616x353/ea-sports-fc-24-5900-fc-points-5900-fc-pc-juego-ea-app-cover.jpg?v=1718719089",
+  "categoria": "Juegos digitales",
+  "plataforma": "PC",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "55f5e28f",
+  "slug": "ea-sports-fc-24-5900-fc-points-pc-ea-app-55f5e28f",
+  "precio_ref": 49.94,
+  "ref": "pvp",
+  "descuento": 82,
+  "minimo_historico": false,
+  "visto": "2026-12-18T20:19:47.836581+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    8.99
+   ]
+  ],
+  "ahorro": 40.95,
+  "puntos": 306.4
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "64512",
   "titulo": "Liftoff: Drone Racing Deluxe Edition",
@@ -30003,44 +30035,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "8424365724456",
-  "titulo": "Masterchef El Videojuego Oficial PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/113104-masterchef_el_videojuego_oficial_ps5_sp_177756-8424365724456.html",
-  "precio_antes": 36.95,
-  "imagen": "https://www.todoconsolas.com/400228-large_default/masterchef_el_videojuego_oficial_ps5_sp_177756.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "8424365724456",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "af16cf74",
-  "slug": "masterchef-el-videojuego-oficial-ps5-sp-af16cf74",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 32,
-  "otras": [
-   [
-    "Wakkap",
-    36.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T08:03:57.545672+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 65.7
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "8424365724463",
   "titulo": "Masterchef El Videojuego Oficial Switch (SP)",
   "precio": 24.95,
@@ -30099,6 +30093,44 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-18T19:34:15.822538+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 12.0,
+  "puntos": 65.7
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8424365724456",
+  "titulo": "Masterchef El Videojuego Oficial PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/113104-masterchef_el_videojuego_oficial_ps5_sp_177756-8424365724456.html",
+  "precio_antes": 36.95,
+  "imagen": "https://www.todoconsolas.com/400228-large_default/masterchef_el_videojuego_oficial_ps5_sp_177756.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8424365724456",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "af16cf74",
+  "slug": "masterchef-el-videojuego-oficial-ps5-sp-af16cf74",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 32,
+  "otras": [
+   [
+    "Wakkap",
+    36.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-18T20:19:47.838655+00:00",
   "desde": "2026-12-08",
   "historial": [
    [
@@ -52167,38 +52199,6 @@
   ],
   "ahorro": 2.96,
   "puntos": 37.2
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3307216314677",
-  "titulo": "Just Dance Decades of Hits CODE Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/210386-just_dance_decades_of_hits_code_switch_2_sp_276461-3307216314677.html",
-  "precio_antes": 37.95,
-  "imagen": "https://www.todoconsolas.com/470255-large_default/just_dance_decades_of_hits_code_switch_2_sp_276461.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "3307216314677",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4bb62d5e",
-  "slug": "just-dance-decades-of-hits-code-switch-2-sp-4bb62d5e",
-  "precio_ref": 37.95,
-  "ref": "pvp",
-  "descuento": 21,
-  "minimo_historico": false,
-  "visto": "2026-12-18T08:03:57.546274+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    29.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 36.9
  },
  {
   "tienda": "TodoConsolas",
