@@ -117,6 +117,45 @@
   "puntos": 220.5
  },
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_6181589fd079e3000e1b272e_used",
+  "titulo": "Just Dance 2022 - PS4 - Standard - Used (segunda mano)",
+  "precio": 19.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998480977&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/6181589ed079e3000e1b272d/2107231631-n-ps4sj22.jpeg",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "3307216210894",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e7ff5d5d",
+  "slug": "just-dance-2022-ps4-standard-used-segunda-mano-e7ff5d5d",
+  "precio_ref": 51.99,
+  "ref": "tienda",
+  "descuento": 62,
+  "tienda_ref": "ToysRus",
+  "otras": [
+   [
+    "ToysRus",
+    51.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-18T01:48:52.297179+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    19.9
+   ]
+  ],
+  "ahorro": 32.09,
+  "puntos": 217.0
+ },
+ {
   "tienda": "Carrefour",
   "id_tienda": "VC4A-23010912",
   "titulo": "Marvel's Spider-Man 2 para PS5",
@@ -1795,6 +1834,54 @@
   ],
   "ahorro": 48.0,
   "puntos": 159.6
+ },
+ {
+  "tienda": "ToysRus",
+  "id_tienda": "K1050295",
+  "titulo": "LEGO Star Wars - Templo Jedi de Tenoo - 75358",
+  "precio": 22.49,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1050295)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Star-Wars-Templo-Jedi-de-Tenoo-75358%2Fp%2FK1050295%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "precio_antes": null,
+  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDIyNjQwfGltYWdlL2pwZWd8YURkaEwyZ3lZaTh4TWpneE56Z3lOekkyTmpVNU1BfGI1M2MxZTI4MjQwZDkwZDY4ZGVhMzM3N2M3YjNhMzUwOWEzNmMzYTRmODcxZDAzNzQwZDJkZTc3MmE1MDEzMjg",
+  "categoria": "ToysRUs > Fantasía y Aventuras > Acción > Licencias Lego > Lego Star Wars",
+  "plataforma": "",
+  "ean": "5702017421391",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2dd59c3a",
+  "slug": "lego-star-wars-templo-jedi-de-tenoo-75358-2dd59c3a",
+  "precio_ref": 44.9,
+  "ref": "historial",
+  "descuento": 50,
+  "minimo_historico": true,
+  "visto": "2026-12-18T01:48:52.281143+00:00",
+  "desde": "2026-12-15",
+  "historial": [
+   [
+    "2026-12-04",
+    44.99
+   ],
+   [
+    "2026-12-07",
+    35.99
+   ],
+   [
+    "2026-12-09",
+    44.9
+   ],
+   [
+    "2026-12-10",
+    44.99
+   ],
+   [
+    "2026-12-15",
+    22.49
+   ]
+  ],
+  "ahorro": 22.41,
+  "puntos": 157.7
  },
  {
   "tienda": "Xtralife",
@@ -12661,6 +12748,45 @@
   "puntos": 102.9
  },
  {
+  "tienda": "Beep",
+  "id_tienda": "27883",
+  "titulo": "THRUSTMASTER VOLANTE + PEDALES T248 PARA XBOX / PC",
+  "precio": 293.47,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-27883)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2F4460182-thrustmaster-volante---pedales-t248-para-xbox---pc)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2983576/4460182_IMG_DEF.jpg?v=638806405236930000",
+  "categoria": "",
+  "plataforma": "Xbox One",
+  "ean": "3362934402754",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8d4ac778",
+  "slug": "thrustmaster-volante-pedales-t248-para-xbox-pc-8d4ac778",
+  "precio_ref": 379.99,
+  "ref": "tienda",
+  "descuento": 23,
+  "tienda_ref": "ToysRus",
+  "otras": [
+   [
+    "ToysRus",
+    379.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-18T01:48:52.274563+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    293.47
+   ]
+  ],
+  "ahorro": 86.52,
+  "puntos": 102.9
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "66858",
   "titulo": "Disco Duro SSD Externo Seagate Xbox One Negro 1TB",
@@ -16073,6 +16199,58 @@
   ],
   "ahorro": 20.0,
   "puntos": 94.4
+ },
+ {
+  "tienda": "ToysRus",
+  "id_tienda": "K1107462",
+  "titulo": "LEGO Star Wars - Boba Fett - 75455",
+  "precio": 127.49,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1107462)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Star-Wars-Boba-Fett-75455%2Fp%2FK1107462%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "precio_antes": null,
+  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3OTIwfGltYWdlL2pwZWd8YUdNM0wyZzBZUzh6TURreU5qQTRNRFl3TmpJek9BfGY0NzUxM2FmMzViMjc2NDk3YzlhZjI5MjI1NjEyYzM5ZjM3ZWM1NDkxNjNlZmQwMzY5ZTMyMzMzYWI4YjA4MTI",
+  "categoria": "ToysRUs > Fantasía y Aventuras > Acción > Licencias Lego > Lego Star Wars",
+  "plataforma": "",
+  "ean": "5702018063125",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ff04cd6c",
+  "slug": "lego-star-wars-boba-fett-75455-ff04cd6c",
+  "precio_ref": 169.9,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2026-12-18T01:48:52.283920+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    144.49
+   ],
+   [
+    "2026-12-06",
+    169.99
+   ],
+   [
+    "2026-12-07",
+    135.99
+   ],
+   [
+    "2026-12-09",
+    169.9
+   ],
+   [
+    "2026-12-10",
+    169.99
+   ],
+   [
+    "2026-12-18",
+    127.49
+   ]
+  ],
+  "ahorro": 42.41,
+  "puntos": 94.3
  },
  {
   "tienda": "Xtralife",
@@ -19755,6 +19933,60 @@
   "puntos": 81.5
  },
  {
+  "tienda": "ToysRus",
+  "id_tienda": "K1097441",
+  "titulo": "LEGO Super Mario - Mario Kart: Castillo de Bowser - 72039",
+  "precio": 74.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1097441)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Super-Mario-Mario-Kart%3A-Castillo-de-Bowser-72039%2Fp%2FK1097441%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "precio_antes": null,
+  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE4NjAxfGltYWdlL2pwZWd8YURnekwyZzJOaTh5TmpZME1EWTJNemMwTURRME5nfDFlMmQ3YzA5YzhjYTliNzIxYzcwMTk2Y2M5ZjcyMTA2YzhlZTJlMDNjYTAzMzBmMGNmYjk3MWQ4YTU1NjRmOWM",
+  "categoria": "ToysRUs > Fantasía y Aventuras > Construcciones & Escenarios > Lego (core) > Lego Otras Lineas",
+  "plataforma": "",
+  "ean": "5702017816562",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fb1e3bcf",
+  "slug": "lego-super-mario-mario-kart-castillo-de-bowser-72039-fb1e3bcf",
+  "precio_ref": 99.94,
+  "ref": "historial",
+  "descuento": 25,
+  "otras": [
+   [
+    "Wakkap",
+    99.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-18T01:48:52.282377+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    99.99
+   ],
+   [
+    "2026-12-07",
+    79.99
+   ],
+   [
+    "2026-12-09",
+    99.9
+   ],
+   [
+    "2026-12-10",
+    99.99
+   ],
+   [
+    "2026-12-18",
+    74.99
+   ]
+  ],
+  "ahorro": 24.95,
+  "puntos": 81.4
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "110272",
   "titulo": "Mortal Shell II",
@@ -23281,6 +23513,54 @@
   "puntos": 76.1
  },
  {
+  "tienda": "ToysRus",
+  "id_tienda": "K1088441",
+  "titulo": "LEGO - Super Mario - Set bebé Peach y Grand Prix - 72036",
+  "precio": 59.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1088441)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Super-Mario-Set-beb%C3%A9-Peach-y-Grand-Prix-72036%2Fp%2FK1088441%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "precio_antes": null,
+  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDIxMzA5fGltYWdlL2pwZWd8YURFMEwyaGlaaTh4TmpNeU1UWTFNemsyTkRnek1BfGQ3NzRkYjE5MmRjMmYwODc5MTM0Yjg5NTQxMGNiNDQxYTUxNDEyMjJmYmU4NTA2ODFjOGRlNDI2Mzc4OTEyMGM",
+  "categoria": "ToysRUs > Fantasía y Aventuras > Construcciones & Escenarios > Lego (core) > Lego Otras Lineas",
+  "plataforma": "",
+  "ean": "5702017816531",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "62850a3d",
+  "slug": "lego-super-mario-set-bebe-peach-y-grand-prix-72036-62850a3d",
+  "precio_ref": 79.94,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2026-12-18T01:48:52.282082+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    79.99
+   ],
+   [
+    "2026-12-07",
+    63.99
+   ],
+   [
+    "2026-12-09",
+    79.9
+   ],
+   [
+    "2026-12-10",
+    79.99
+   ],
+   [
+    "2026-12-18",
+    59.99
+   ]
+  ],
+  "ahorro": 19.95,
+  "puntos": 76.1
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "64497",
   "titulo": "Instant Chef Party",
@@ -24633,6 +24913,106 @@
    ]
   ],
   "ahorro": 12.04,
+  "puntos": 74.5
+ },
+ {
+  "tienda": "ToysRus",
+  "id_tienda": "K1039760",
+  "titulo": "LEGO Super Mario - Set de Expansión: Desafío en las nubes del Gran Spike  - 71409",
+  "precio": 56.24,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1039760)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Super-Mario-Set-de-Expansi%C3%B3n%3A-Desaf%C3%ADo-en-las-nubes-del-Gran-Spike-71409%2Fp%2FK1039760%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "precio_antes": null,
+  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE5MzIyfGltYWdlL2pwZWd8YUdNMEwyZzRZaTh4Tmpjek5EY3hNVGcwTURjNU9BfDEyYTU1MGI3YzVlZjMwYmFhZGZhNzFkMWY4ZTQ0MDU4MWFiY2NmMWJiZjNlN2FkYWNiYTJmNmZkNjdjZTMyM2U",
+  "categoria": "ToysRUs > Fantasía y Aventuras > Construcciones & Escenarios > Lego (core) > Lego Otras Lineas",
+  "plataforma": "",
+  "ean": "5702017155296",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6f3ec581",
+  "slug": "lego-super-mario-set-de-expansion-desafio-en-las-nubes-del-g-6f3ec581",
+  "precio_ref": 74.94,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2026-12-18T01:48:52.280797+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    74.99
+   ],
+   [
+    "2026-12-07",
+    59.99
+   ],
+   [
+    "2026-12-09",
+    74.9
+   ],
+   [
+    "2026-12-10",
+    74.99
+   ],
+   [
+    "2026-12-18",
+    56.24
+   ]
+  ],
+  "ahorro": 18.7,
+  "puntos": 74.5
+ },
+ {
+  "tienda": "ToysRus",
+  "id_tienda": "K1104592",
+  "titulo": "LEGO Star Wars - Nave Estelar Anzellana - 75445",
+  "precio": 56.24,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1104592)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Star-Wars-Nave-Estelar-Anzellana-75445%2Fp%2FK1104592%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "precio_antes": null,
+  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3OTU2fGltYWdlL2pwZWd8YUROakwyZ3pNeTh5T1RVNU1UazBNREl6TlRJNU5BfDZjOWNhZjU3ZmU3ZjQ2M2ViOGZiYjFkMTJiMzc3OTc3ODhjZjY2NTc2MDEyOGFjMGJjNDZhY2YxNmFjNjAyN2M",
+  "categoria": "ToysRUs > Fantasía y Aventuras > Acción > Licencias Lego > Lego Star Wars",
+  "plataforma": "",
+  "ean": "5702018063033",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b2515cad",
+  "slug": "lego-star-wars-nave-estelar-anzellana-75445-b2515cad",
+  "precio_ref": 74.9,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2026-12-18T01:48:52.283313+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    59.99
+   ],
+   [
+    "2026-12-05",
+    74.99
+   ],
+   [
+    "2026-12-07",
+    59.99
+   ],
+   [
+    "2026-12-09",
+    74.9
+   ],
+   [
+    "2026-12-10",
+    74.99
+   ],
+   [
+    "2026-12-18",
+    56.24
+   ]
+  ],
+  "ahorro": 18.66,
   "puntos": 74.5
  },
  {
@@ -27836,6 +28216,58 @@
   ],
   "ahorro": 8.95,
   "puntos": 71.2
+ },
+ {
+  "tienda": "ToysRus",
+  "id_tienda": "K1101749",
+  "titulo": "LEGO Star Wars - AT-AT - 75440",
+  "precio": 48.74,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1101749)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Star-Wars-AT-AT-75440%2Fp%2FK1101749%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "precio_antes": null,
+  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE1MjYxfGltYWdlL2pwZWd8YURNMkwyZzVNUzh5T0RReU1ESTFOREV3TlRZek1BfDg4ZGFlNmQ5NTBlMmNkNGE3OWNkZTc3MWExNTE1ZjMyYjdkMWNmYmVjMTMyOTY2MTA2NDJkOWE1NWZiNmRkZGQ",
+  "categoria": "ToysRUs > Fantasía y Aventuras > Acción > Licencias Lego > Lego Star Wars",
+  "plataforma": "",
+  "ean": "5702018062999",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b85ac0a4",
+  "slug": "lego-star-wars-at-at-75440-b85ac0a4",
+  "precio_ref": 64.9,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2026-12-18T01:48:52.282774+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    55.24
+   ],
+   [
+    "2026-12-06",
+    64.99
+   ],
+   [
+    "2026-12-07",
+    51.99
+   ],
+   [
+    "2026-12-09",
+    64.9
+   ],
+   [
+    "2026-12-10",
+    64.99
+   ],
+   [
+    "2026-12-18",
+    48.74
+   ]
+  ],
+  "ahorro": 16.16,
+  "puntos": 71.1
  },
  {
   "tienda": "Xtralife",
@@ -31065,6 +31497,54 @@
   ],
   "ahorro": 45.0,
   "puntos": 65.1
+ },
+ {
+  "tienda": "ToysRus",
+  "id_tienda": "K1105857",
+  "titulo": "LEGO Star Wars - Batalla contra el Droide Centinela en el Palacio Hutt - 75451",
+  "precio": 37.49,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1105857)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Star-Wars-Batalla-contra-el-Droide-Centinela-en-el-Palacio-Hutt-75451%2Fp%2FK1105857%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "precio_antes": null,
+  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE4Mzg2fGltYWdlL2pwZWd8YURNMEwyaGhZaTh6TURVMU9UTTVNVEkxTWpVeE1BfGIwNDJiYzI3ZmFmZjBkMDcxZWE2MzUxMTdlNjJiZWY4NDc1MTcyZmUyMTMyODliY2I4MzU2NjQzM2NkZDIzYTU",
+  "categoria": "ToysRUs > Fantasía y Aventuras > Acción > Licencias Lego > Lego Star Wars",
+  "plataforma": "",
+  "ean": "5702018063088",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8f6ceb1f",
+  "slug": "lego-star-wars-batalla-contra-el-droide-centinela-en-el-pala-8f6ceb1f",
+  "precio_ref": 49.95,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2026-12-18T01:48:52.283708+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    49.99
+   ],
+   [
+    "2026-12-07",
+    39.99
+   ],
+   [
+    "2026-12-09",
+    49.9
+   ],
+   [
+    "2026-12-10",
+    49.99
+   ],
+   [
+    "2026-12-18",
+    37.49
+   ]
+  ],
+  "ahorro": 12.45,
+  "puntos": 65.0
  },
  {
   "tienda": "MediaMarkt",
@@ -36821,6 +37301,54 @@
    ]
   ],
   "ahorro": 7.0,
+  "puntos": 54.1
+ },
+ {
+  "tienda": "ToysRus",
+  "id_tienda": "K1030664",
+  "titulo": "LEGO Marvel - A la sombra de Arishem - 76155",
+  "precio": 55.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1030664)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Marvel-A-la-sombra-de-Arishem-76155%2Fp%2FK1030664%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "precio_antes": null,
+  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE5NTQxfGltYWdlL2pwZWd8YURRNEwyaGxaQzh4TVRNME1ERXlOVGN6TWpnNU5BfDE5MjkwNDgyNjc1MTFlMGI5ZTIzY2VlNTJhNmM2OTg2YjY2YzNhZjZlODA3ZTNmY2FkNmU2N2ZjYjljZTEzN2E",
+  "categoria": "Todos los Personajes > Eternals",
+  "plataforma": "",
+  "ean": "5702016619409",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f39dd90d",
+  "slug": "lego-marvel-a-la-sombra-de-arishem-76155-f39dd90d",
+  "precio_ref": 69.94,
+  "ref": "historial",
+  "descuento": 20,
+  "minimo_historico": true,
+  "visto": "2026-12-18T01:48:52.280419+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    69.99
+   ],
+   [
+    "2026-12-07",
+    55.99
+   ],
+   [
+    "2026-12-09",
+    69.9
+   ],
+   [
+    "2026-12-10",
+    69.99
+   ],
+   [
+    "2026-12-18",
+    55.99
+   ]
+  ],
+  "ahorro": 13.95,
   "puntos": 54.1
  },
  {
@@ -43602,6 +44130,54 @@
    ]
   ],
   "ahorro": 5.96,
+  "puntos": 46.6
+ },
+ {
+  "tienda": "ToysRus",
+  "id_tienda": "K1097438",
+  "titulo": "LEGO Superhéroes - Iron Man y Máquina de Guerra vs. Drones de Hammer - 76320",
+  "precio": 16.49,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1097438)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Superh%C3%A9roes-Iron-Man-y-M%C3%A1quina-de-Guerra-vs-Drones-de-Hammer-76320%2Fp%2FK1097438%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "precio_antes": null,
+  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3OTMxfGltYWdlL2pwZWd8YUdWaUwyZ3dPQzh5TmpZME1EWTBOak0zTXpRd05nfDE4NDFlYWZmNTExMGIxNDdhZTRlNDliMDMzYzEzNWFiMmMxYTExNjRjNTQ2MzI5YmM2NzdiMjBlZWRiMjAxOTQ",
+  "categoria": "ToysRUs > Fantasía y Aventuras > Acción > Licencias Lego > Lego Marvel Super Heroes",
+  "plataforma": "",
+  "ean": "5702017817927",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8dac183f",
+  "slug": "lego-superheroes-iron-man-y-maquina-de-guerra-vs-drones-de-h-8dac183f",
+  "precio_ref": 21.95,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2026-12-18T01:48:52.282345+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    21.99
+   ],
+   [
+    "2026-12-07",
+    17.59
+   ],
+   [
+    "2026-12-09",
+    21.9
+   ],
+   [
+    "2026-12-10",
+    21.99
+   ],
+   [
+    "2026-12-18",
+    16.49
+   ]
+  ],
+  "ahorro": 5.46,
   "puntos": 46.6
  },
  {
