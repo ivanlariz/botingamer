@@ -1,5 +1,32 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635623621",
+  "titulo": "Barbie Rewind Switch (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/204121-barbie_rewind_switch_sp_269681-5056635623621.html",
+  "precio_antes": 30.95,
+  "imagen": "https://www.todoconsolas.com/434866-large_default/barbie_rewind_switch_sp_269681.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5056635623621",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7d5aca1c",
+  "slug": "barbie-rewind-switch-sp-7d5aca1c",
+  "precio_ref": 30.95,
+  "ref": "pvp",
+  "descuento": 36,
+  "minimo_historico": false,
+  "visto": "2026-12-18T16:36:01.179849+00:00",
+  "desde": "2026-12-14",
+  "ahorro": 11.0,
+  "puntos": 71.6,
+  "publicado": "2026-12-18T20:08:13.757913+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "81466",
   "titulo": "Tekken 8 Edición Coleccionista",
@@ -17540,37 +17567,5 @@
   "ahorro": 8.0,
   "puntos": 109.9,
   "publicado": "2026-12-05T22:01:50.164372+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1562308",
-  "titulo": "Figura Funko Pop! - Demon Slayer Kimetsu No Yaiba (S3): Susamaru, Vinilo, 9.5 cm",
-  "precio": 9.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1562308)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_figura-funko-pop-demon-slayer-kimetsu-no-yaiba-s3-susamaru-vinilo-95-cm-1562308.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_123814391/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0889698726115",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "clave": "81afbae6",
-  "slug": "figura-funko-pop-demon-slayer-kimetsu-no-yaiba-s3-susamaru-v-81afbae6",
-  "precio_ref": 18.95,
-  "descuento": 48,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    18.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-05T20:16:54.150450+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 9.05,
-  "puntos": 110.8,
-  "publicado": "2026-12-05T21:42:59.397028+01:00"
  }
 ]
