@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-18T17:49:08.855116+00:00",
+ "cuando": "2026-12-18T18:04:04.463435+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 720,
-   "anuncios": 81
-  },
-  "PS5 Digital": {
-   "mediana": 795,
-   "anuncios": 26
+   "mediana": 750,
+   "anuncios": 78
   },
   "PS5 Pro": {
-   "mediana": 1150,
-   "anuncios": 5
+   "mediana": 1175,
+   "anuncios": 8
+  },
+  "PS5 Digital": {
+   "mediana": 758,
+   "anuncios": 26
   }
  },
  "anuncios": {
@@ -5923,7 +5923,8 @@
    "nota": null,
    "subido": 1797583589121,
    "segunda_mano": true,
-   "detectado": "2026-12-18T10:21:38.271636+00:00"
+   "detectado": "2026-12-18T10:21:38.271636+00:00",
+   "fuera": "2026-12-18T18:04:04.463435+00:00"
   },
   "3zlmo3m7w4jx": {
    "tienda": "Wallapop",
@@ -6349,6 +6350,51 @@
    "subido": 1797608699730,
    "segunda_mano": true,
    "detectado": "2026-12-18T17:49:08.855116+00:00"
+  },
+  "0j28mx2g9djy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j28mx2g9djy",
+   "titulo": "PlayStation 5 Slim 1TB",
+   "precio": 499.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-1335957135",
+   "ciudad": "Zaragoza",
+   "valoraciones": 5,
+   "ventas": 5,
+   "nota": null,
+   "subido": 1797616870975,
+   "segunda_mano": true,
+   "detectado": "2026-12-18T18:04:04.463435+00:00"
+  },
+  "wzvgxpegm1zl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "wzvgxpegm1zl",
+   "titulo": "PlayStation 5 (PS5) Digital Edition",
+   "precio": 599.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-digital-edition-1335955317",
+   "ciudad": "Sant Fruitós de Bages",
+   "valoraciones": 13,
+   "ventas": 22,
+   "nota": null,
+   "subido": 1797616466394,
+   "segunda_mano": true,
+   "detectado": "2026-12-18T18:04:04.463435+00:00"
+  },
+  "vjrelg2rwlzk": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "vjrelg2rwlzk",
+   "titulo": "Consola Sony PlayStation 5 Slim",
+   "precio": 400.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-slim-1335954143",
+   "ciudad": "Motril",
+   "valoraciones": 7,
+   "ventas": 8,
+   "nota": null,
+   "subido": 1797616214296,
+   "segunda_mano": true,
+   "detectado": "2026-12-18T18:04:04.463435+00:00"
   }
  }
 }
