@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-18T20:18:48.619487+00:00",
+ "cuando": "2026-12-18T20:36:29.795176+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 66
-  },
-  "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 37
+   "anuncios": 64
   },
   "PS5 Pro": {
    "mediana": 1290,
    "anuncios": 6
+  },
+  "PS5 Digital": {
+   "mediana": 758,
+   "anuncios": 40
   }
  },
  "anuncios": {
@@ -6215,7 +6215,8 @@
    "nota": null,
    "subido": 1797615564886,
    "segunda_mano": true,
-   "detectado": "2026-12-18T17:49:08.855116+00:00"
+   "detectado": "2026-12-18T17:49:08.855116+00:00",
+   "fuera": "2026-12-18T20:36:29.795176+00:00"
   },
   "pj94897leo6e": {
    "tienda": "Wallapop",
@@ -6504,6 +6505,66 @@
    "subido": 1797617555332,
    "segunda_mano": true,
    "detectado": "2026-12-18T19:33:58.613275+00:00"
+  },
+  "p618xwg787z5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "p618xwg787z5",
+   "titulo": "PlayStation 5 Slim con lector y juego GTA6",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-con-lector-y-juego-gta6-1335994707",
+   "ciudad": "Cambados",
+   "valoraciones": 9,
+   "ventas": 12,
+   "nota": null,
+   "subido": 1797625902811,
+   "segunda_mano": true,
+   "detectado": "2026-12-18T20:36:29.795176+00:00"
+  },
+  "3zlmo33vp4jx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zlmo33vp4jx",
+   "titulo": "PS5 (PlayStation 5) Slim con 2 mandos",
+   "precio": 649.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-slim-con-2-mandos-1335991993",
+   "ciudad": "Barbastro",
+   "valoraciones": 7,
+   "ventas": 2,
+   "nota": null,
+   "subido": 1797625105301,
+   "segunda_mano": true,
+   "detectado": "2026-12-18T20:36:29.795176+00:00"
+  },
+  "mzn39ddpngjn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "mzn39ddpngjn",
+   "titulo": "PS5 Slim Digital Edition 1TB",
+   "precio": 625.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-digital-edition-1tb-1335985801",
+   "ciudad": "Gijón",
+   "valoraciones": 15,
+   "ventas": 17,
+   "nota": null,
+   "subido": 1797623407201,
+   "segunda_mano": true,
+   "detectado": "2026-12-18T20:36:29.795176+00:00"
+  },
+  "0j28mxx19vjy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j28mxx19vjy",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1335983635",
+   "ciudad": "Mairena del Alcor",
+   "valoraciones": 16,
+   "ventas": 3,
+   "nota": null,
+   "subido": 1797622835114,
+   "segunda_mano": true,
+   "detectado": "2026-12-18T20:36:29.795176+00:00"
   }
  }
 }
