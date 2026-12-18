@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-18T01:19:17.924763+00:00",
+ "cuando": "2026-12-18T01:33:46.448667+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 86
+   "mediana": 719,
+   "anuncios": 91
   },
   "PS5 Pro": {
    "mediana": 1100,
-   "anuncios": 9
+   "anuncios": 5
   },
   "PS5 Digital": {
    "mediana": 750,
-   "anuncios": 21
+   "anuncios": 16
   }
  },
  "anuncios": {
@@ -5919,6 +5919,66 @@
    "subido": 1797541924627,
    "segunda_mano": true,
    "detectado": "2026-12-17T22:51:40.918908+00:00"
+  },
+  "v6gp8wmwpm6e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "v6gp8wmwpm6e",
+   "titulo": "Sony PlayStation 5 (PS5) 1TB",
+   "precio": 420.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-1tb-1335740688",
+   "ciudad": "Alp",
+   "valoraciones": 19,
+   "ventas": 22,
+   "nota": null,
+   "subido": 1797555802637,
+   "segunda_mano": true,
+   "detectado": "2026-12-18T01:33:46.448667+00:00"
+  },
+  "0j28mx9e7djy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j28mx9e7djy",
+   "titulo": "PlayStation 5 (PS5) FAT 825GB",
+   "precio": 630.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-fat-825gb-1335736935",
+   "ciudad": "Montgat",
+   "valoraciones": 43,
+   "ventas": 33,
+   "nota": null,
+   "subido": 1797553014018,
+   "segunda_mano": true,
+   "detectado": "2026-12-18T01:33:46.448667+00:00"
+  },
+  "v6gp8x88326e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "v6gp8x88326e",
+   "titulo": "PS5 CON LECTOR + MANDO DUALSENSE",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/ps5-con-lector---mando-dualsense-1335729916",
+   "ciudad": "Alquerias",
+   "valoraciones": 14,
+   "ventas": 10,
+   "nota": null,
+   "subido": 1797549321046,
+   "segunda_mano": true,
+   "detectado": "2026-12-18T01:33:46.448667+00:00"
+  },
+  "nz087p73de6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nz087p73de6o",
+   "titulo": "PS5 Slim (PlayStation 5) con GTA 6",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-playstation-5-con-gta-6-1335725275",
+   "ciudad": "El Colmenar",
+   "valoraciones": 82,
+   "ventas": 111,
+   "nota": null,
+   "subido": 1797547674080,
+   "segunda_mano": true,
+   "detectado": "2026-12-18T01:33:46.448667+00:00"
   }
  }
 }
