@@ -117,38 +117,6 @@
   "puntos": 220.5
  },
  {
-  "tienda": "Carrefour",
-  "id_tienda": "VC4A-23010912",
-  "titulo": "Marvel's Spider-Man 2 para PS5",
-  "precio": 36.9,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=25399&awinaffid=1306523&ued=https%3A%2F%2Fwww.carrefour.es%2Fmarvels-spider-man-2-para-ps5%2FVC4A-23010912%2Fp",
-  "precio_antes": 69.99,
-  "imagen": "https://static.carrefour.es/hd_350x_/crs/cdn_static/catalog/hd/255002_00_1.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "76f01f96",
-  "slug": "marvel-s-spider-man-2-para-ps5-76f01f96",
-  "precio_ref": 69.99,
-  "ref": "pvp",
-  "descuento": 47,
-  "minimo_historico": false,
-  "visto": "2026-12-18T00:36:10.431286+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-18",
-    36.9
-   ]
-  ],
-  "ahorro": 33.09,
-  "puntos": 215.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "75352",
   "titulo": "FIFA 23",
@@ -31184,44 +31152,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "8424365724456",
-  "titulo": "Masterchef El Videojuego Oficial PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/113104-masterchef_el_videojuego_oficial_ps5_sp_177756-8424365724456.html",
-  "precio_antes": 36.95,
-  "imagen": "https://www.todoconsolas.com/400228-large_default/masterchef_el_videojuego_oficial_ps5_sp_177756.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "8424365724456",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "af16cf74",
-  "slug": "masterchef-el-videojuego-oficial-ps5-sp-af16cf74",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 32,
-  "otras": [
-   [
-    "Wakkap",
-    36.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-17T19:49:22.053693+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 65.7
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "8424365724463",
   "titulo": "Masterchef El Videojuego Oficial Switch (SP)",
   "precio": 24.95,
@@ -31280,6 +31210,44 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-18T07:34:06.511143+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 12.0,
+  "puntos": 65.7
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8424365724456",
+  "titulo": "Masterchef El Videojuego Oficial PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/113104-masterchef_el_videojuego_oficial_ps5_sp_177756-8424365724456.html",
+  "precio_antes": 36.95,
+  "imagen": "https://www.todoconsolas.com/400228-large_default/masterchef_el_videojuego_oficial_ps5_sp_177756.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8424365724456",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "af16cf74",
+  "slug": "masterchef-el-videojuego-oficial-ps5-sp-af16cf74",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 32,
+  "otras": [
+   [
+    "Wakkap",
+    36.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-18T08:03:57.545672+00:00",
   "desde": "2026-12-08",
   "historial": [
    [
@@ -54364,38 +54332,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "3307216314677",
-  "titulo": "Just Dance Decades of Hits CODE Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/210386-just_dance_decades_of_hits_code_switch_2_sp_276461-3307216314677.html",
-  "precio_antes": 37.95,
-  "imagen": "https://www.todoconsolas.com/470255-large_default/just_dance_decades_of_hits_code_switch_2_sp_276461.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "3307216314677",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4bb62d5e",
-  "slug": "just-dance-decades-of-hits-code-switch-2-sp-4bb62d5e",
-  "precio_ref": 37.95,
-  "ref": "pvp",
-  "descuento": 21,
-  "minimo_historico": false,
-  "visto": "2026-12-17T19:49:22.054424+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    29.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 36.9
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635623102",
   "titulo": "The Disney Afternoon Collection Switch 2 (SP)",
   "precio": 29.95,
@@ -54420,6 +54356,38 @@
   "historial": [
    [
     "2026-12-14",
+    29.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 36.9
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3307216314677",
+  "titulo": "Just Dance Decades of Hits CODE Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/210386-just_dance_decades_of_hits_code_switch_2_sp_276461-3307216314677.html",
+  "precio_antes": 37.95,
+  "imagen": "https://www.todoconsolas.com/470255-large_default/just_dance_decades_of_hits_code_switch_2_sp_276461.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "3307216314677",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4bb62d5e",
+  "slug": "just-dance-decades-of-hits-code-switch-2-sp-4bb62d5e",
+  "precio_ref": 37.95,
+  "ref": "pvp",
+  "descuento": 21,
+  "minimo_historico": false,
+  "visto": "2026-12-18T08:03:57.546274+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
     29.95
    ]
   ],
