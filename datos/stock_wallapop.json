@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-19T16:18:53.566853+00:00",
+ "cuando": "2026-12-19T16:35:46.965573+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 77
+   "anuncios": 74
   },
   "PS5 Digital": {
-   "mediana": 740,
-   "anuncios": 22
+   "mediana": 742,
+   "anuncios": 24
   },
   "PS5 Pro": {
    "mediana": 1122,
@@ -5664,7 +5664,8 @@
    "nota": null,
    "subido": 1797601619377,
    "segunda_mano": true,
-   "detectado": "2026-12-18T14:04:25.162010+00:00"
+   "detectado": "2026-12-18T14:04:25.162010+00:00",
+   "fuera": "2026-12-19T16:35:46.965573+00:00"
   },
   "qjwrm0105q6o": {
    "tienda": "Wallapop",
@@ -6609,6 +6610,21 @@
    "subido": 1797689649987,
    "segunda_mano": true,
    "detectado": "2026-12-19T16:18:53.566853+00:00"
+  },
+  "v6gp8yvme76e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "v6gp8yvme76e",
+   "titulo": "PlayStation 5 (PS5) slim 1TB",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-slim-1tb-1336214240",
+   "ciudad": "Pulianas",
+   "valoraciones": 5,
+   "ventas": 7,
+   "nota": null,
+   "subido": 1797697201210,
+   "segunda_mano": true,
+   "detectado": "2026-12-19T16:35:46.965573+00:00"
   }
  }
 }
