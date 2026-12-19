@@ -1,5 +1,37 @@
 [
  {
+  "tienda": "Instant Gaming",
+  "id_tienda": "12962",
+  "titulo": "Gotham Knights - XBOX Series X|S",
+  "precio": 9.99,
+  "url_afiliado": "https://www.instant-gaming.com/es/12962-comprar-gotham-knights-xbox-series-x-s-juego-microsoft-store/?igr=gamer-88710b",
+  "precio_antes": 76.85,
+  "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180",
+  "categoria": "Juegos digitales",
+  "plataforma": "Xbox Series",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "620409af",
+  "slug": "gotham-knights-xbox-series-x-s-620409af",
+  "precio_ref": 76.85,
+  "ref": "pvp",
+  "descuento": 87,
+  "minimo_historico": false,
+  "visto": "2026-12-19T08:36:49.629480+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    9.99
+   ]
+  ],
+  "ahorro": 66.86,
+  "puntos": 366.9
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "69603",
   "titulo": "Yakuza: Like a Dragon",
@@ -31489,44 +31521,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "8424365724456",
-  "titulo": "Masterchef El Videojuego Oficial PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/113104-masterchef_el_videojuego_oficial_ps5_sp_177756-8424365724456.html",
-  "precio_antes": 36.95,
-  "imagen": "https://www.todoconsolas.com/400228-large_default/masterchef_el_videojuego_oficial_ps5_sp_177756.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "8424365724456",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "af16cf74",
-  "slug": "masterchef-el-videojuego-oficial-ps5-sp-af16cf74",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 32,
-  "otras": [
-   [
-    "Wakkap",
-    36.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T20:19:47.838655+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 65.7
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5026555439596",
   "titulo": "WWE 2K26 PS5 (SP)",
   "precio": 24.95,
@@ -31553,6 +31547,44 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-19T07:48:41.799856+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 12.0,
+  "puntos": 65.7
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8424365724456",
+  "titulo": "Masterchef El Videojuego Oficial PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/113104-masterchef_el_videojuego_oficial_ps5_sp_177756-8424365724456.html",
+  "precio_antes": 36.95,
+  "imagen": "https://www.todoconsolas.com/400228-large_default/masterchef_el_videojuego_oficial_ps5_sp_177756.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8424365724456",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "af16cf74",
+  "slug": "masterchef-el-videojuego-oficial-ps5-sp-af16cf74",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 32,
+  "otras": [
+   [
+    "Wakkap",
+    36.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T08:36:49.631430+00:00",
   "desde": "2026-12-08",
   "historial": [
    [
@@ -40022,38 +40054,6 @@
   ],
   "ahorro": 10.04,
   "puntos": 52.8
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0F49DHSHJ",
-  "titulo": "Orzly Funda para Nintendo Switch 2 2026 Consola con Acolchado de Pantalla",
-  "precio": 18.32,
-  "url_afiliado": "https://www.amazon.es/dp/B0F49DHSHJ?tag=botingamer-21",
-  "precio_antes": 24.91,
-  "imagen": "https://m.media-amazon.com/images/I/710-G9UKs4L._AC_UY218_.jpg",
-  "categoria": "Consolas",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4aae2bba",
-  "slug": "orzly-funda-para-nintendo-switch-2-2026-consola-con-acolchad-4aae2bba",
-  "precio_ref": 24.91,
-  "ref": "pvp",
-  "descuento": 26,
-  "minimo_historico": false,
-  "visto": "2026-12-19T00:34:22.024860+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    18.32
-   ]
-  ],
-  "ahorro": 6.59,
-  "puntos": 52.7
  },
  {
   "tienda": "Xtralife",
@@ -53363,38 +53363,6 @@
   "puntos": 39.3
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0CGWNBMSY",
-  "titulo": "Skull & Co. Bolsa de Viaje Protectora para Steam Deck y OLED: Casco Rígido Portátil Multi-Camouflage",
-  "precio": 23.99,
-  "url_afiliado": "https://www.amazon.es/dp/B0CGWNBMSY?tag=botingamer-21",
-  "precio_antes": 29.99,
-  "imagen": "https://m.media-amazon.com/images/I/81xcbjJgrML._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "62d5f62e",
-  "slug": "skull-co-bolsa-de-viaje-protectora-para-steam-deck-y-oled-ca-62d5f62e",
-  "precio_ref": 29.99,
-  "ref": "pvp",
-  "descuento": 20,
-  "minimo_historico": false,
-  "visto": "2026-12-18T20:36:46.263023+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    23.99
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 38.9
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "102214",
   "titulo": "Big Helmet Heroes - Exalted Edition",
@@ -59356,6 +59324,38 @@
   ],
   "ahorro": 8.0,
   "puntos": 33.0
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B07B5WB745",
+  "titulo": "Crash Bandicoot - Nintendo Switch [Importación italiana]",
+  "precio": 28.69,
+  "url_afiliado": "https://www.amazon.es/dp/B07B5WB745?tag=botingamer-21",
+  "precio_antes": 34.55,
+  "imagen": "https://m.media-amazon.com/images/I/81YLvhC9PtL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "84dc4900",
+  "slug": "crash-bandicoot-nintendo-switch-importacion-italiana-84dc4900",
+  "precio_ref": 34.55,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": false,
+  "visto": "2026-12-19T08:36:49.629934+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-18",
+    28.69
+   ]
+  ],
+  "ahorro": 5.86,
+  "puntos": 32.7
  },
  {
   "tienda": "TodoConsolas",
@@ -66672,38 +66672,6 @@
   "puntos": 23.6
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0BLY7727T",
-  "titulo": "Mcbazel Vertical Ventilador para Xbox Series S, 3 Velocidades Horizontal",
-  "precio": 21.24,
-  "url_afiliado": "https://www.amazon.es/dp/B0BLY7727T?tag=botingamer-21",
-  "precio_antes": 24.99,
-  "imagen": "https://m.media-amazon.com/images/I/61m7dn26AJL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Xbox Series",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "bf7a0196",
-  "slug": "mcbazel-vertical-ventilador-para-xbox-series-s-3-velocidades-bf7a0196",
-  "precio_ref": 24.99,
-  "ref": "pvp",
-  "descuento": 15,
-  "minimo_historico": false,
-  "visto": "2026-12-18T20:36:46.262715+00:00",
-  "desde": "2026-12-15",
-  "historial": [
-   [
-    "2026-12-15",
-    21.24
-   ]
-  ],
-  "ahorro": 3.75,
-  "puntos": 23.4
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "8721082792561",
   "titulo": "Nine Sols Switch (SP)",
@@ -66922,42 +66890,6 @@
   ],
   "ahorro": 6.0,
   "puntos": 23.4
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0HKDY4MKB",
-  "titulo": "2 joystick elástico invisible de silicona antidesgaste para control de juego de PlayStation Steam Deck (blanco)",
-  "precio": 7.37,
-  "url_afiliado": "https://www.amazon.es/dp/B0HKDY4MKB?tag=botingamer-21",
-  "precio_antes": 9.38,
-  "imagen": "https://m.media-amazon.com/images/I/51T7X0-+8OL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "774ac336",
-  "slug": "2-joystick-elastico-invisible-de-silicona-antidesgaste-para-774ac336",
-  "precio_ref": 9.38,
-  "ref": "pvp",
-  "descuento": 21,
-  "minimo_historico": true,
-  "visto": "2026-12-18T20:36:46.262907+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-15",
-    7.45
-   ],
-   [
-    "2026-12-18",
-    7.37
-   ]
-  ],
-  "ahorro": 2.01,
-  "puntos": 23.1
  },
  {
   "tienda": "Xtralife",

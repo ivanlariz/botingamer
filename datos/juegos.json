@@ -27,7 +27,7 @@
     "precio": 14.99,
     "descuento": 79,
     "imagen": "https://gaming-cdn.com/images/products/21925/616x353/spellcasters-chronicles-architect-pack-pc-steam-cover.jpg?v=1772191078",
-    "visto": "2026-12-19T08:18:36.053574+00:00"
+    "visto": "2026-12-19T08:36:49.629705+00:00"
    }
   }
  },
@@ -43,7 +43,7 @@
     "precio": 9.99,
     "descuento": 87,
     "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180",
-    "visto": "2026-12-19T08:18:36.053256+00:00"
+    "visto": "2026-12-19T08:36:49.629480+00:00"
    },
    "c86ade0b": {
     "clave": "c86ade0b",
@@ -70,7 +70,7 @@
     "precio": 9.99,
     "descuento": 88,
     "imagen": "https://gaming-cdn.com/images/products/9901/616x353/battlefield-2042-cross-gen-ultimate-cross-gen-ultimate-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739373913",
-    "visto": "2026-12-19T08:18:36.053039+00:00"
+    "visto": "2026-12-19T08:36:49.629318+00:00"
    }
   }
  },
@@ -226,7 +226,7 @@
     "precio": 9.99,
     "descuento": 80,
     "imagen": "https://gaming-cdn.com/images/products/13400/616x353/dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739359692",
-    "visto": "2026-12-19T08:18:36.053382+00:00"
+    "visto": "2026-12-19T08:36:49.629588+00:00"
    },
    "ec066003": {
     "clave": "ec066003",
@@ -244,6 +244,17 @@
  "back-4-blood": {
   "nombre": "Back 4 Blood",
   "ofertas": {
+   "c63a7e0d": {
+    "clave": "c63a7e0d",
+    "slug": "back-4-blood-c63a7e0d",
+    "titulo": "Back 4 Blood",
+    "tienda": "Xtralife",
+    "plataforma": "PS5",
+    "precio": 12.99,
+    "descuento": 77,
+    "imagen": "https://static.xtralife.com/conversions/98CX-J1ZR299579-fullhd_w1920_h1080_q75-ps5back4dead-1608292399.png",
+    "visto": "2026-12-19T01:33:41.128029+00:00"
+   },
    "61dbcec8": {
     "clave": "61dbcec8",
     "slug": "back-4-blood-edicion-deluxe-61dbcec8",
@@ -265,17 +276,6 @@
     "descuento": 62,
     "imagen": "https://static.xtralife.com/conversions/NMCX-9QR6299584-fullhd_w1920_h1080_q75-ps5back4deaddeluxe-1608293252.png",
     "visto": "2026-12-12T05:49:09.574424+00:00"
-   },
-   "c63a7e0d": {
-    "clave": "c63a7e0d",
-    "slug": "back-4-blood-c63a7e0d",
-    "titulo": "Back 4 Blood",
-    "tienda": "Xtralife",
-    "plataforma": "PS5",
-    "precio": 12.99,
-    "descuento": 77,
-    "imagen": "https://static.xtralife.com/conversions/98CX-J1ZR299579-fullhd_w1920_h1080_q75-ps5back4dead-1608292399.png",
-    "visto": "2026-12-11T17:18:36.101274+00:00"
    }
   }
  },
@@ -474,7 +474,7 @@
     "precio": 14.99,
     "descuento": 75,
     "imagen": "https://gaming-cdn.com/images/products/13905/616x353/exoprimal-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739358080",
-    "visto": "2026-12-19T08:18:36.053470+00:00"
+    "visto": "2026-12-19T08:36:49.629645+00:00"
    },
    "cf09f269": {
     "clave": "cf09f269",
@@ -501,7 +501,7 @@
     "precio": 14.99,
     "descuento": 70,
     "imagen": "https://gaming-cdn.com/images/products/17983/616x353/lego-horizon-adventures-digital-deluxe-edition-digital-deluxe-edition-pc-juego-steam-us-ca-cover.jpg?v=1731918412",
-    "visto": "2026-12-19T08:18:36.053425+00:00"
+    "visto": "2026-12-19T08:36:49.629617+00:00"
    }
   }
  },
@@ -813,7 +813,7 @@
     "precio": 29.99,
     "descuento": 57,
     "imagen": "https://gaming-cdn.com/images/products/6358/616x353/vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-cover.jpg?v=1780989267",
-    "visto": "2026-12-19T08:18:36.052983+00:00"
+    "visto": "2026-12-19T08:36:49.629280+00:00"
    }
   }
  },
@@ -1259,7 +1259,7 @@
     "precio": 9.99,
     "descuento": 64,
     "imagen": "https://gaming-cdn.com/images/products/14683/616x353/the-expanse-a-telltale-series-deluxe-edition-deluxe-edition-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1749408972",
-    "visto": "2026-12-19T08:18:36.053130+00:00"
+    "visto": "2026-12-19T08:36:49.629383+00:00"
    }
   }
  },
@@ -1528,7 +1528,7 @@
     "precio": 15.99,
     "descuento": 58,
     "imagen": "https://gaming-cdn.com/images/products/20130/616x353/little-big-adventure-twinsen-s-quest-digital-deluxe-edition-pc-steam-cover.jpg?v=1755532080",
-    "visto": "2026-12-19T08:18:36.053517+00:00"
+    "visto": "2026-12-19T08:36:49.629678+00:00"
    }
   }
  },
@@ -1630,7 +1630,7 @@
     "precio": 7.99,
     "descuento": 65,
     "imagen": "https://gaming-cdn.com/images/products/20483/616x353/lumo-2-pc-steam-cover.jpg?v=1761026369",
-    "visto": "2026-12-19T08:18:36.053299+00:00"
+    "visto": "2026-12-19T08:36:49.629525+00:00"
    }
   }
  },
@@ -2381,7 +2381,7 @@
     "precio": 9.99,
     "descuento": 47,
     "imagen": "https://gaming-cdn.com/images/products/14381/616x353/lego-2k-drive-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1738595057",
-    "visto": "2026-12-19T08:18:36.053084+00:00"
+    "visto": "2026-12-19T08:36:49.629351+00:00"
    },
    "bd16f9c7": {
     "clave": "bd16f9c7",
@@ -2467,7 +2467,7 @@
     "precio": 7.99,
     "descuento": 60,
     "imagen": "https://gaming-cdn.com/images/products/11341/616x353/dolmen-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1740580546",
-    "visto": "2026-12-19T08:18:36.053621+00:00"
+    "visto": "2026-12-19T08:36:49.629734+00:00"
    }
   }
  },
@@ -4637,7 +4637,7 @@
     "precio": 9.99,
     "descuento": 50,
     "imagen": "https://gaming-cdn.com/images/products/10495/616x353/olliolli-world-xbox-one-xbox-series-x-s-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739378249",
-    "visto": "2026-12-19T08:18:36.053173+00:00"
+    "visto": "2026-12-19T08:36:49.629415+00:00"
    }
   }
  },
@@ -4653,7 +4653,7 @@
     "precio": 9.99,
     "descuento": 50,
     "imagen": "https://gaming-cdn.com/images/products/17789/616x353/unknown-9-awakening-pc-juego-steam-us-ca-cover.jpg?v=1729239308",
-    "visto": "2026-12-19T08:18:36.053340+00:00"
+    "visto": "2026-12-19T08:36:49.629556+00:00"
    }
   }
  },
@@ -5178,7 +5178,7 @@
     "precio": 13.49,
     "descuento": 46,
     "imagen": "https://gaming-cdn.com/images/products/21989/616x353/sprawl-zero-pc-steam-cover.jpg?v=1788936584",
-    "visto": "2026-12-19T08:18:36.052915+00:00"
+    "visto": "2026-12-19T08:36:49.629228+00:00"
    }
   }
  },
@@ -11580,7 +11580,7 @@
     "precio": 9.99,
     "descuento": 60,
     "imagen": "https://gaming-cdn.com/images/products/9722/616x353/insurgency-sandstorm-year-1-pass-pc-steam-cover.jpg?v=1793273205",
-    "visto": "2026-12-19T08:18:36.053215+00:00"
+    "visto": "2026-12-19T08:36:49.629447+00:00"
    }
   }
  },
@@ -11911,7 +11911,7 @@
     "precio": 240.72,
     "descuento": 19,
     "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S99ec918a575c4af29fdea09437a89c477.jpg",
-    "visto": "2026-12-19T08:18:36.040534+00:00"
+    "visto": "2026-12-19T08:36:49.619675+00:00"
    }
   }
  },
