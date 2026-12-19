@@ -120,38 +120,6 @@
   "puntos": 135.2
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0FF9WL9TF",
-  "titulo": "Anima Gate of Memories I&II Remaster - PS5 - Edición Standard",
-  "precio": 19.99,
-  "url_afiliado": "https://www.amazon.es/dp/B0FF9WL9TF?tag=botingamer-21",
-  "precio_antes": 34.99,
-  "imagen": "https://m.media-amazon.com/images/I/81n0yUYtH+L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "354fb73b",
-  "slug": "anima-gate-of-memories-i-ii-remaster-ps5-edicion-standard-354fb73b",
-  "precio_ref": 34.99,
-  "ref": "pvp",
-  "descuento": 43,
-  "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.540901+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-18",
-    19.99
-   ]
-  ],
-  "ahorro": 15.0,
-  "puntos": 119.2
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "111608",
   "titulo": "Valor Mortis",
@@ -895,7 +863,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.542905+00:00",
+  "visto": "2026-12-19T00:38:25.339819+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -1262,38 +1230,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635621832",
-  "titulo": "Blueys Quest for the Gold Pen Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/185067-blueys_quest_for_the_gold_pen_switch_2_sp_249680-5056635621832.html",
-  "precio_antes": 42.95,
-  "imagen": "https://www.todoconsolas.com/392424-large_default/blueys_quest_for_the_gold_pen_switch_2_sp_249680.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635621832",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ec10f859",
-  "slug": "blueys-quest-for-the-gold-pen-switch-2-sp-ec10f859",
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 30,
-  "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.543087+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    29.95
-   ]
-  ],
-  "ahorro": 13.0,
-  "puntos": 63.4
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5026555435727",
   "titulo": "Red Dead Redemption PS4 (SP)",
   "precio": 29.95,
@@ -1324,6 +1260,38 @@
   "historial": [
    [
     "2026-12-08",
+    29.95
+   ]
+  ],
+  "ahorro": 13.0,
+  "puntos": 63.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635621832",
+  "titulo": "Blueys Quest for the Gold Pen Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/185067-blueys_quest_for_the_gold_pen_switch_2_sp_249680-5056635621832.html",
+  "precio_antes": 42.95,
+  "imagen": "https://www.todoconsolas.com/392424-large_default/blueys_quest_for_the_gold_pen_switch_2_sp_249680.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5056635621832",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ec10f859",
+  "slug": "blueys-quest-for-the-gold-pen-switch-2-sp-ec10f859",
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 30,
+  "minimo_historico": false,
+  "visto": "2026-12-19T00:38:25.340761+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
     29.95
    ]
   ],
@@ -2315,7 +2283,7 @@
   "ref": "pvp",
   "descuento": 27,
   "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.542807+00:00",
+  "visto": "2026-12-19T00:38:25.340588+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -2347,7 +2315,7 @@
   "ref": "pvp",
   "descuento": 27,
   "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.542994+00:00",
+  "visto": "2026-12-19T00:38:25.340661+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -3627,30 +3595,30 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635624703",
-  "titulo": "Starsand Island Day One Edition Switch 2 (SP)",
+  "id_tienda": "5056635623102",
+  "titulo": "The Disney Afternoon Collection Switch 2 (SP)",
   "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/208115-starsand_island_day_one_edition_switch_2_sp_274078-5056635624703.html",
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/193152-the_disney_afternoon_collection_switch_2_sp_258057-5056635623102.html",
   "precio_antes": 37.95,
-  "imagen": "https://www.todoconsolas.com/447130-large_default/starsand_island_day_one_edition_switch_2_sp_274078.jpg",
+  "imagen": "https://www.todoconsolas.com/383288-large_default/the_disney_afternoon_collection_switch_2_sp_258057.jpg",
   "categoria": "Videojuegos",
   "plataforma": "",
-  "ean": "5056635624703",
+  "ean": "5056635623102",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "891818d3",
-  "slug": "starsand-island-day-one-edition-switch-2-sp-891818d3",
+  "clave": "2de66974",
+  "slug": "the-disney-afternoon-collection-switch-2-sp-2de66974",
   "precio_ref": 37.95,
   "ref": "pvp",
   "descuento": 21,
   "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.542930+00:00",
-  "desde": "2026-12-18",
+  "visto": "2026-12-18T19:34:15.823123+00:00",
+  "desde": "2026-12-14",
   "historial": [
    [
-    "2026-12-18",
+    "2026-12-14",
     29.95
    ]
   ],
@@ -3678,7 +3646,7 @@
   "ref": "pvp",
   "descuento": 20,
   "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.543194+00:00",
+  "visto": "2026-12-19T00:38:25.339369+00:00",
   "desde": "2026-12-18",
   "historial": [
    [
@@ -3687,6 +3655,38 @@
    ]
   ],
   "ahorro": 9.0,
+  "puntos": 36.9
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635624703",
+  "titulo": "Starsand Island Day One Edition Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/208115-starsand_island_day_one_edition_switch_2_sp_274078-5056635624703.html",
+  "precio_antes": 37.95,
+  "imagen": "https://www.todoconsolas.com/447130-large_default/starsand_island_day_one_edition_switch_2_sp_274078.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5056635624703",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "891818d3",
+  "slug": "starsand-island-day-one-edition-switch-2-sp-891818d3",
+  "precio_ref": 37.95,
+  "ref": "pvp",
+  "descuento": 21,
+  "minimo_historico": false,
+  "visto": "2026-12-19T00:38:25.340618+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-18",
+    29.95
+   ]
+  ],
+  "ahorro": 8.0,
   "puntos": 36.9
  },
  {
@@ -3710,7 +3710,7 @@
   "ref": "pvp",
   "descuento": 21,
   "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.543406+00:00",
+  "visto": "2026-12-19T00:38:25.341029+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -3742,39 +3742,7 @@
   "ref": "pvp",
   "descuento": 21,
   "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.543434+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    29.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 36.9
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635623102",
-  "titulo": "The Disney Afternoon Collection Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/193152-the_disney_afternoon_collection_switch_2_sp_258057-5056635623102.html",
-  "precio_antes": 37.95,
-  "imagen": "https://www.todoconsolas.com/383288-large_default/the_disney_afternoon_collection_switch_2_sp_258057.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635623102",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2de66974",
-  "slug": "the-disney-afternoon-collection-switch-2-sp-2de66974",
-  "precio_ref": 37.95,
-  "ref": "pvp",
-  "descuento": 21,
-  "minimo_historico": false,
-  "visto": "2026-12-18T19:34:15.823123+00:00",
+  "visto": "2026-12-19T00:38:25.341056+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -4256,70 +4224,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635619501",
-  "titulo": "MARVEL Cosmic Invasion Switch 2 (SP)",
-  "precio": 34.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/186895-marvel_cosmic_invasion_switch_2_sp_251640-5056635619501.html",
-  "precio_antes": 42.95,
-  "imagen": "https://www.todoconsolas.com/377708-large_default/marvel_cosmic_invasion_switch_2_sp_251640.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635619501",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2e5304ce",
-  "slug": "marvel-cosmic-invasion-switch-2-sp-2e5304ce",
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.542564+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    34.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 33.4
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635628695",
-  "titulo": "Wanderstop Switch 2 (SP)",
-  "precio": 34.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/202016-wanderstop_switch_2_sp_267376-5056635628695.html",
-  "precio_antes": 42.95,
-  "imagen": "https://www.todoconsolas.com/408980-large_default/wanderstop_switch_2_sp_267376.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635628695",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fb88b1c0",
-  "slug": "wanderstop-switch-2-sp-fb88b1c0",
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.543279+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    34.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 33.4
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635627292",
   "titulo": "Coffee Talk Tokyo Switch 2 (SP)",
   "precio": 34.95,
@@ -4476,6 +4380,70 @@
  },
  {
   "tienda": "TodoConsolas",
+  "id_tienda": "5056635619501",
+  "titulo": "MARVEL Cosmic Invasion Switch 2 (SP)",
+  "precio": 34.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/186895-marvel_cosmic_invasion_switch_2_sp_251640-5056635619501.html",
+  "precio_antes": 42.95,
+  "imagen": "https://www.todoconsolas.com/377708-large_default/marvel_cosmic_invasion_switch_2_sp_251640.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5056635619501",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2e5304ce",
+  "slug": "marvel-cosmic-invasion-switch-2-sp-2e5304ce",
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-19T00:38:25.340423+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    34.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 33.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635628695",
+  "titulo": "Wanderstop Switch 2 (SP)",
+  "precio": 34.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/202016-wanderstop_switch_2_sp_267376-5056635628695.html",
+  "precio_antes": 42.95,
+  "imagen": "https://www.todoconsolas.com/408980-large_default/wanderstop_switch_2_sp_267376.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5056635628695",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fb88b1c0",
+  "slug": "wanderstop-switch-2-sp-fb88b1c0",
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-19T00:38:25.340929+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    34.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 33.4
+ },
+ {
+  "tienda": "TodoConsolas",
   "id_tienda": "5056635624499",
   "titulo": "Minecraft Dungeons II Deluxe Edition PS5 (SP)",
   "precio": 34.95,
@@ -4502,7 +4470,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.542594+00:00",
+  "visto": "2026-12-19T00:38:25.340457+00:00",
   "desde": "2026-12-18",
   "historial": [
    [
@@ -4512,38 +4480,6 @@
   ],
   "ahorro": 7.95,
   "puntos": 33.3
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B07B5WB745",
-  "titulo": "Crash Bandicoot - Nintendo Switch [Importación italiana]",
-  "precio": 28.69,
-  "url_afiliado": "https://www.amazon.es/dp/B07B5WB745?tag=botingamer-21",
-  "precio_antes": 34.55,
-  "imagen": "https://m.media-amazon.com/images/I/81YLvhC9PtL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "84dc4900",
-  "slug": "crash-bandicoot-nintendo-switch-importacion-italiana-84dc4900",
-  "precio_ref": 34.55,
-  "ref": "pvp",
-  "descuento": 17,
-  "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.540434+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-18",
-    28.69
-   ]
-  ],
-  "ahorro": 5.86,
-  "puntos": 32.7
  },
  {
   "tienda": "TodoConsolas",
@@ -4830,70 +4766,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635623188",
-  "titulo": "The Disney Afternoon Collection Switch (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/193151-the_disney_afternoon_collection_switch_sp_258056-5056635623188.html",
-  "precio_antes": 30.95,
-  "imagen": "https://www.todoconsolas.com/383285-large_default/the_disney_afternoon_collection_switch_sp_258056.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635623188",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "858ecaa2",
-  "slug": "the-disney-afternoon-collection-switch-sp-858ecaa2",
-  "precio_ref": 30.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.542666+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    24.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 29.6
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635622259",
-  "titulo": "The Rogue Prince of Persia PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/186913-the_rogue_prince_of_persia_ps5_sp_251744-5056635622259.html",
-  "precio_antes": 30.95,
-  "imagen": "https://www.todoconsolas.com/401504-large_default/the_rogue_prince_of_persia_ps5_sp_251744.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635622259",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e4ac4180",
-  "slug": "the-rogue-prince-of-persia-ps5-sp-e4ac4180",
-  "precio_ref": 30.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.542881+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    24.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 29.6
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635622167",
   "titulo": "The Rogue Prince of Persia KC Switch 2 (SP)",
   "precio": 24.95,
@@ -5054,6 +4926,70 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-18T23:48:44.376975+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    24.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 29.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635622259",
+  "titulo": "The Rogue Prince of Persia PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/186913-the_rogue_prince_of_persia_ps5_sp_251744-5056635622259.html",
+  "precio_antes": 30.95,
+  "imagen": "https://www.todoconsolas.com/401504-large_default/the_rogue_prince_of_persia_ps5_sp_251744.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635622259",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e4ac4180",
+  "slug": "the-rogue-prince-of-persia-ps5-sp-e4ac4180",
+  "precio_ref": 30.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-19T00:38:25.339644+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    24.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 29.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635623188",
+  "titulo": "The Disney Afternoon Collection Switch (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/193151-the_disney_afternoon_collection_switch_sp_258056-5056635623188.html",
+  "precio_antes": 30.95,
+  "imagen": "https://www.todoconsolas.com/383285-large_default/the_disney_afternoon_collection_switch_sp_258056.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5056635623188",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "858ecaa2",
+  "slug": "the-disney-afternoon-collection-switch-sp-858ecaa2",
+  "precio_ref": 30.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-19T00:38:25.340489+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -5285,39 +5221,7 @@
   "ref": "pvp",
   "descuento": 18,
   "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.542618+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    27.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 28.0
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635622990",
-  "titulo": "Bubsy 4D Pawsome Edition Switch (SP)",
-  "precio": 27.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/192620-bubsy_4d_pawsome_edition_switch_sp_257478-5056635622990.html",
-  "precio_antes": 33.95,
-  "imagen": "https://www.todoconsolas.com/381690-large_default/bubsy_4d_pawsome_edition_switch_sp_257478.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635622990",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "28bb91f4",
-  "slug": "bubsy-4d-pawsome-edition-switch-sp-28bb91f4",
-  "precio_ref": 33.95,
-  "ref": "pvp",
-  "descuento": 18,
-  "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.542701+00:00",
+  "visto": "2026-12-19T00:38:25.339186+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -5355,7 +5259,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.542783+00:00",
+  "visto": "2026-12-19T00:38:25.339225+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -5387,7 +5291,7 @@
   "ref": "pvp",
   "descuento": 18,
   "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.543134+00:00",
+  "visto": "2026-12-19T00:38:25.339675+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -5425,7 +5329,39 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.543337+00:00",
+  "visto": "2026-12-19T00:38:25.339738+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    27.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 28.0
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635622990",
+  "titulo": "Bubsy 4D Pawsome Edition Switch (SP)",
+  "precio": 27.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/192620-bubsy_4d_pawsome_edition_switch_sp_257478-5056635622990.html",
+  "precio_antes": 33.95,
+  "imagen": "https://www.todoconsolas.com/381690-large_default/bubsy_4d_pawsome_edition_switch_sp_257478.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5056635622990",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "28bb91f4",
+  "slug": "bubsy-4d-pawsome-edition-switch-sp-28bb91f4",
+  "precio_ref": 33.95,
+  "ref": "pvp",
+  "descuento": 18,
+  "minimo_historico": false,
+  "visto": "2026-12-19T00:38:25.340519+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -5463,7 +5399,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.543373+00:00",
+  "visto": "2026-12-19T00:38:25.340989+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -5501,7 +5437,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.543459+00:00",
+  "visto": "2026-12-19T00:38:25.341084+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -5756,7 +5692,7 @@
   "ref": "pvp",
   "descuento": 17,
   "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.542535+00:00",
+  "visto": "2026-12-19T00:38:25.340394+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -6096,7 +6032,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-18T12:36:18.542959+00:00",
+  "visto": "2026-12-19T00:38:25.339709+00:00",
   "desde": "2026-12-18",
   "historial": [
    [
