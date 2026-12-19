@@ -102,6 +102,38 @@
   "puntos": 243.7
  },
  {
+  "tienda": "Xtralife",
+  "id_tienda": "65717",
+  "titulo": "Back 4 Blood Edición Deluxe",
+  "precio": 29.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-65717)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fback-4-blood-edicion-deluxe%2F65717)",
+  "precio_antes": 79.95,
+  "imagen": "https://static.xtralife.com/conversions/89CX-9RQ9299580-fullhd_w1920_h1080_q75-ps4back4blooddeluxe-1608292399.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5051893241631",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "61dbcec8",
+  "slug": "back-4-blood-edicion-deluxe-61dbcec8",
+  "precio_ref": 79.95,
+  "ref": "pvp",
+  "descuento": 62,
+  "minimo_historico": false,
+  "visto": "2026-12-19T11:49:14.004267+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    29.99
+   ]
+  ],
+  "ahorro": 49.96,
+  "puntos": 243.7
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_651aba21bf02a30226f30bea",
   "titulo": "Robocop Rogue City - PS5 - Standard",
@@ -74187,44 +74219,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635621139",
-  "titulo": "Mouse P.I. for Hire PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/197573-mouse_p_i__for_hire_ps5_sp_262798-5056635621139.html",
-  "precio_antes": 30.95,
-  "imagen": "https://www.todoconsolas.com/396528-large_default/mouse_p_i__for_hire_ps5_sp_262798.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635621139",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "28e38903",
-  "slug": "mouse-p-i-for-hire-ps5-sp-28e38903",
-  "precio_ref": 30.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "otras": [
-   [
-    "Wakkap",
-    25.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T23:48:44.376975+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    24.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 29.6
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635622259",
   "titulo": "The Rogue Prince of Persia PS5 (SP)",
   "precio": 24.95,
@@ -74411,6 +74405,44 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-19T09:04:00.926554+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    24.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 29.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635621139",
+  "titulo": "Mouse P.I. for Hire PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/197573-mouse_p_i__for_hire_ps5_sp_262798-5056635621139.html",
+  "precio_antes": 30.95,
+  "imagen": "https://www.todoconsolas.com/396528-large_default/mouse_p_i__for_hire_ps5_sp_262798.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635621139",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "28e38903",
+  "slug": "mouse-p-i-for-hire-ps5-sp-28e38903",
+  "precio_ref": 30.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "otras": [
+   [
+    "Wakkap",
+    25.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T11:49:14.310199+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
