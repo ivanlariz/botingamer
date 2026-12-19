@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_60f58a7a494e44000e559e30",
+  "titulo": "Death Stranding - PS5 - Director's Cut",
+  "precio": 24.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998478284&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/60612e55a19e37183dda489c/death-stranding-ps4.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "0711719722298",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "89935853",
+  "slug": "death-stranding-ps5-director-s-cut-89935853",
+  "precio_ref": 49.99,
+  "ref": "tienda",
+  "descuento": 50,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    49.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T21:19:05.315056+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 25.09,
+  "puntos": 163.1,
+  "publicado": "2026-12-19T22:19:06.866632+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "81608",
   "titulo": "Let´s Sing 2024 + 2 Micros",
@@ -17579,38 +17613,5 @@
   "ahorro": 92.83,
   "puntos": 307.1,
   "publicado": "2026-12-06T16:18:20.009318+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1618575",
-  "titulo": "Figura Funko Pop! - Animation: Spongebob Squarepants Ripped Pants Spongebob, 9 cm, Vinilo, 25 Aniversario",
-  "precio": 9.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1618575)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_figura-funko-pop-animation-spongebob-squarepants-ripped-pants-spongebob-9-cm-vinilo-25-aniversario-1618575.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_170328900/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0889698757355",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4fac1ee4",
-  "slug": "figura-funko-pop-animation-spongebob-squarepants-ripped-pant-4fac1ee4",
-  "precio_ref": 17.95,
-  "descuento": 45,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    17.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-06T08:32:05.556724+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 8.05,
-  "puntos": 99.1,
-  "publicado": "2026-12-06T16:14:34.574647+01:00"
  }
 ]
