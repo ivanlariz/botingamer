@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1560000",
+  "titulo": "Ratón gaming - Trust GXT 110 Felox, Inalámbrico, 4800 dpi, 6 teclas, Autonomía 80h, Negro",
+  "precio": 15.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1560000)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-trust-gxt-110-felox-inalambrico-4800-dpi-6-teclas-autonomia-80h-negro-1560000.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_117308803/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8713439250374",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f019acb3",
+  "slug": "raton-gaming-trust-gxt-110-felox-inalambrico-4800-dpi-6-tecl-f019acb3",
+  "precio_ref": 23.27,
+  "ref": "tienda",
+  "descuento": 31,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    23.27
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-19T17:19:39.772082+00:00",
+  "desde": "2026-12-16",
+  "ahorro": 7.28,
+  "puntos": 65.5,
+  "publicado": "2026-12-19T18:35:07.406009+01:00"
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_66f3d3cd47b0bc2135a88400",
   "titulo": "Horizon Zero Dawn - PS5 - Remastered",
@@ -17573,37 +17607,5 @@
   "ahorro": 94.71,
   "puntos": 314.3,
   "publicado": "2026-12-06T14:06:07.100937+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "112495",
-  "titulo": "EA SPORTS FC 27",
-  "precio": 32.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-112495)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fea-sports-fc-27%2F112495)",
-  "precio_antes": 65.95,
-  "imagen": "https://static.xtralife.com/conversions/0MCP-59R9710748-fullhd_w1920_h1080_q75-switchfc27bolsa-1784903580.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "5030930125516",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fe809850",
-  "slug": "ea-sports-fc-27-fe809850",
-  "precio_ref": 65.95,
-  "descuento": 50,
-  "otras": [
-   [
-    "MediaMarkt",
-    38.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-06T08:32:05.554551+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 33.0,
-  "puntos": 176.3,
-  "publicado": "2026-12-06T14:03:15.472430+01:00"
  }
 ]

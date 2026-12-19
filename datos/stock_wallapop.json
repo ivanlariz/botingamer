@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-19T17:19:25.598596+00:00",
+ "cuando": "2026-12-19T17:34:18.704245+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 82
-  },
-  "PS5 Digital": {
-   "mediana": 699,
-   "anuncios": 19
+   "anuncios": 85
   },
   "PS5 Pro": {
-   "mediana": 1104,
-   "anuncios": 7
+   "mediana": 1122,
+   "anuncios": 8
+  },
+  "PS5 Digital": {
+   "mediana": 675,
+   "anuncios": 17
   }
  },
  "anuncios": {
@@ -6368,7 +6368,8 @@
    "nota": null,
    "subido": 1797682806988,
    "segunda_mano": true,
-   "detectado": "2026-12-19T13:04:02.152773+00:00"
+   "detectado": "2026-12-19T13:04:02.152773+00:00",
+   "fuera": "2026-12-19T17:34:18.704245+00:00"
   },
   "36e5qy1gek6d": {
    "tienda": "Wallapop",
@@ -6703,6 +6704,21 @@
    "subido": 1797698188458,
    "segunda_mano": true,
    "detectado": "2026-12-19T17:19:25.598596+00:00"
+  },
+  "ejkm1yw53qzx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "ejkm1yw53qzx",
+   "titulo": "PS5 Version Disco 1TB (en garantia)",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-1tb-1336233447",
+   "ciudad": "Barbate",
+   "valoraciones": 109,
+   "ventas": 161,
+   "nota": null,
+   "subido": 1797701087337,
+   "segunda_mano": true,
+   "detectado": "2026-12-19T17:34:18.704245+00:00"
   }
  }
 }
