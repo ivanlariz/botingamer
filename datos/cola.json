@@ -2769,45 +2769,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "81591",
-  "titulo": "EA Sports WRC",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-81591)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fea-sports-wrc%2F81591)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/D9C5-P290461907-fullhd_w1920_h1080_q75-wrcps5-1693985472.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5030949125163",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c9626ba7",
-  "slug": "ea-sports-wrc-c9626ba7",
-  "precio_ref": 39.9,
-  "ref": "tienda",
-  "descuento": 50,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.481357+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ]
-  ],
-  "ahorro": 19.91,
-  "puntos": 152.0
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "83234",
   "titulo": "Sea of Stars",
   "precio": 19.99,
@@ -2874,6 +2835,45 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-19T01:33:41.227101+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ]
+  ],
+  "ahorro": 19.91,
+  "puntos": 152.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "81591",
+  "titulo": "EA Sports WRC",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-81591)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fea-sports-wrc%2F81591)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/D9C5-P290461907-fullhd_w1920_h1080_q75-wrcps5-1693985472.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5030949125163",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c9626ba7",
+  "slug": "ea-sports-wrc-c9626ba7",
+  "precio_ref": 39.9,
+  "ref": "tienda",
+  "descuento": 50,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T06:10:46.951835+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -14740,7 +14740,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-18T18:04:46.591476+00:00",
+  "visto": "2026-12-19T06:10:47.097268+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -37243,45 +37243,6 @@
   "puntos": 64.9
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "61079",
-  "titulo": "Microsft Xbox Game Pass Ultimate Suscripción 3 Meses",
-  "precio": 62.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-61079)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fxbox-game-pass-ultimate-3-meses%2F61079)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/89CR-ZRKJ682695-fullhd_w1920_h1080_q75-xboxgpu3meses-1768469955.png",
-  "categoria": "Catálogo Gaming",
-  "plataforma": "Xbox One",
-  "ean": "4251604177025",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5434c032",
-  "slug": "microsft-xbox-game-pass-ultimate-suscripcion-3-meses-5434c032",
-  "precio_ref": 80.9,
-  "ref": "tienda",
-  "descuento": 22,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    80.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.421222+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    62.99
-   ]
-  ],
-  "ahorro": 17.91,
-  "puntos": 64.7
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1594939",
   "titulo": "Xbox Game Pass Ultimate, 3 Meses, Para Series X S, One, PC, Android, iOS, Smart TV, Fire TV Stick, Meta Quest (Código de descarga)",
@@ -37582,6 +37543,45 @@
    ]
   ],
   "ahorro": 10.0,
+  "puntos": 64.7
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "61079",
+  "titulo": "Microsft Xbox Game Pass Ultimate Suscripción 3 Meses",
+  "precio": 62.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-61079)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fxbox-game-pass-ultimate-3-meses%2F61079)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/89CR-ZRKJ682695-fullhd_w1920_h1080_q75-xboxgpu3meses-1768469955.png",
+  "categoria": "Catálogo Gaming",
+  "plataforma": "Xbox One",
+  "ean": "4251604177025",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5434c032",
+  "slug": "microsft-xbox-game-pass-ultimate-suscripcion-3-meses-5434c032",
+  "precio_ref": 80.9,
+  "ref": "tienda",
+  "descuento": 22,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    80.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T06:10:46.870219+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    62.99
+   ]
+  ],
+  "ahorro": 17.91,
   "puntos": 64.7
  },
  {
@@ -52715,126 +52715,6 @@
   "puntos": 46.6
  },
  {
-  "tienda": "AliExpress",
-  "id_tienda": "1005011782338817",
-  "titulo": "Ratón con cable USB KEBIDUMEI de 6 botones, 6 niveles de hasta 7200DPI, ratón ergonómico para juegos, Plug and Play para ordenador portátil, Windows, MacOS",
-  "precio": 5.29,
-  "url_afiliado": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVYQN0sHozjjQd7iQIiXjFhIeu5d5Usn8FnTrMP2DiYDupGXJlbiJLjU8ekj66i6V5t7UMHIMDZYPbzVibcNDEHeb5gLYQZNX6Dy5OYxvC1u42selF64iER4N06N6H2qv3SdZ6A4CFnuJNgJcw92MGbRJbUHnwWRmYgahWsOJSnM8D8ghZYvpJrRisWUE45jJRDymojhvrYqMXANhZxfpLCxa3bECPLdO4G9cRMiP8KOcoDvFplZwGhDny9qpUeDrAykvuwCvX46UhFH3XDRYV0WMx94cnWDHC1LPqnvTrh29UZnSFIETyFTKw9h5RJ4iXDM8A0FqOd9s0finnDHKHo7FSVFSqoCTzrj9FBkUF2rLapuGlGOd0aFkxsIuSbGvJZT9ZGChYbs0NIRl4edZScBsoAzIKqcLuW7fWV4t8JufKKLBJYYevMYk4MPXZMw6i3Zqg14dZxXW0Nv7XyiX2x2E1pTRWxqkuR21USmcL2CElB7rvOC8LsU4xexdCWA4u2d9Pq7e6Mj1L719ware9BNbTOOsAksYOGeWZSpqw9rKSlriGiHkMSCYYz98lOirSWiH8lApQWLQbd6kT016t3rViKCrJ2QmMbP1CMtTm04sbsqH4AuwlW4bDuWSAbmRBdr4JwMjfMbLGjWiHBMGMciQbmAaj8sDwGwtPuner45zOr1i9nq7",
-  "precio_antes": null,
-  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S3fc5026742814d32825093c3b74a6662C.jpg",
-  "categoria": "Periféricos",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": true,
-  "envio_espana": false,
-  "clave": "6c315ad9",
-  "slug": "raton-con-cable-usb-kebidumei-de-6-botones-6-niveles-de-hast-6c315ad9",
-  "precio_ref": 7.59,
-  "ref": "historial",
-  "descuento": 30,
-  "minimo_historico": true,
-  "visto": "2026-12-19T06:03:41.299615+00:00",
-  "desde": "2026-12-19",
-  "historial": [
-   [
-    "2026-12-06",
-    8.39
-   ],
-   [
-    "2026-12-06",
-    7.99
-   ],
-   [
-    "2026-12-08",
-    7.89
-   ],
-   [
-    "2026-12-08",
-    7.79
-   ],
-   [
-    "2026-12-09",
-    7.69
-   ],
-   [
-    "2026-12-10",
-    7.89
-   ],
-   [
-    "2026-12-10",
-    7.69
-   ],
-   [
-    "2026-12-10",
-    7.89
-   ],
-   [
-    "2026-12-10",
-    7.69
-   ],
-   [
-    "2026-12-10",
-    7.89
-   ],
-   [
-    "2026-12-10",
-    7.69
-   ],
-   [
-    "2026-12-10",
-    7.59
-   ],
-   [
-    "2026-12-11",
-    7.69
-   ],
-   [
-    "2026-12-12",
-    7.89
-   ],
-   [
-    "2026-12-13",
-    7.99
-   ],
-   [
-    "2026-12-13",
-    8.39
-   ],
-   [
-    "2026-12-14",
-    7.99
-   ],
-   [
-    "2026-12-15",
-    8.02
-   ],
-   [
-    "2026-12-16",
-    8.0
-   ],
-   [
-    "2026-12-17",
-    8.07
-   ],
-   [
-    "2026-12-18",
-    8.02
-   ],
-   [
-    "2026-12-18",
-    8.49
-   ],
-   [
-    "2026-12-19",
-    5.29
-   ]
-  ],
-  "ahorro": 2.3,
-  "puntos": 46.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "95750",
   "titulo": "XIII - Limited Edition - Imp",
@@ -55773,45 +55653,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "66775",
-  "titulo": "Nintendo Switch Lite Azul",
-  "precio": 199.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-66775)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fnintendo-switch-lite-azul%2F66775)",
-  "precio_antes": 214.95,
-  "imagen": "https://static.xtralife.com/conversions/ZJC2-ZMMM317411-fullhd_w1920_h1080_q75-nintendoswitchliteazul01-1618325194.png",
-  "categoria": "Consolas",
-  "plataforma": "Switch",
-  "ean": "0045496453404",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "bfe6af5e",
-  "slug": "nintendo-switch-lite-azul-bfe6af5e",
-  "precio_ref": 229.9,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    229.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.430147+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    199.99
-   ]
-  ],
-  "ahorro": 29.91,
-  "puntos": 44.6
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "23800",
   "titulo": "LEGO Marvel Superheroes 2",
   "precio": 14.95,
@@ -56188,6 +56029,45 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "66775",
+  "titulo": "Nintendo Switch Lite Azul",
+  "precio": 199.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-66775)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fnintendo-switch-lite-azul%2F66775)",
+  "precio_antes": 214.95,
+  "imagen": "https://static.xtralife.com/conversions/ZJC2-ZMMM317411-fullhd_w1920_h1080_q75-nintendoswitchliteazul01-1618325194.png",
+  "categoria": "Consolas",
+  "plataforma": "Switch",
+  "ean": "0045496453404",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "bfe6af5e",
+  "slug": "nintendo-switch-lite-azul-bfe6af5e",
+  "precio_ref": 229.9,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    229.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T06:10:46.882327+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    199.99
+   ]
+  ],
+  "ahorro": 29.91,
+  "puntos": 44.6
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "80024",
   "titulo": "Jumanji: Aventuras Salvajes",
   "precio": 19.99,
@@ -56224,201 +56104,6 @@
   ],
   "ahorro": 5.91,
   "puntos": 44.5
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "22247",
-  "titulo": "Resident Evil 6 HD",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-22247)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fresident-evil-6-hd%2F22247)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/EPJC-X8XM63531-fullhd_w1920_h1080_q75-EPJCX8XM63531-original-portada22247-1537461764.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5055060931684",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "18e22d30",
-  "slug": "resident-evil-6-hd-18e22d30",
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 25,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.416067+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 4.91,
-  "puntos": 44.4
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "25877",
-  "titulo": "Resident Evil 2",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-25877)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fresident-evil-2%2F25877)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/EJQC-01XV1923-fullhd_w1920_h1080_q75-portada25877-1542974616.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5055060946169",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7437ed49",
-  "slug": "resident-evil-2-7437ed49",
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 25,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.418462+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 4.91,
-  "puntos": 44.4
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "60482",
-  "titulo": "NieR Automata Game of the YoRHa Edition",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-60482)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fnier-automata-game-of-the-yorha-edition%2F60482)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/E5RC-PZ1Y69484-fullhd_w1920_h1080_q75-portada60482-1547111564.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5021290083561",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9211e1d0",
-  "slug": "nier-automata-game-of-the-yorha-edition-9211e1d0",
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 25,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.419003+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 4.91,
-  "puntos": 44.4
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "63453",
-  "titulo": "NieR: Replicant ver.1.22474487139",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-63453)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fnier-replicant-ver122474487139%2F63453)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/XJC6-8N50260499-fullhd_w1920_h1080_q75-ps4nierreplicant-1611827715.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5021290090262",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9d578b95",
-  "slug": "nier-replicant-ver-1-22474487139-9d578b95",
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 25,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.425220+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 4.91,
-  "puntos": 44.4
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "84071",
-  "titulo": "Teenage Mutant Ninja Turtles: Mutants Unleashed",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-84071)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fteenage-mutant-ninja-turtles-mutants-unleashed%2F84071)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/5RCJ-ZK6Z587873-fullhd_w1920_h1080_q75-tmnt-desencadenados-ps5-portada-1728984873.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5061005353459",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ff6e951c",
-  "slug": "teenage-mutant-ninja-turtles-mutants-unleashed-ff6e951c",
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 25,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.490596+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 4.91,
-  "puntos": 44.4
  },
  {
   "tienda": "Xtralife",
@@ -57774,6 +57459,201 @@
    ],
    [
     "2026-12-18",
+    14.99
+   ]
+  ],
+  "ahorro": 4.91,
+  "puntos": 44.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "22247",
+  "titulo": "Resident Evil 6 HD",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-22247)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fresident-evil-6-hd%2F22247)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/EPJC-X8XM63531-fullhd_w1920_h1080_q75-EPJCX8XM63531-original-portada22247-1537461764.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5055060931684",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "18e22d30",
+  "slug": "resident-evil-6-hd-18e22d30",
+  "precio_ref": 19.9,
+  "ref": "tienda",
+  "descuento": 25,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    19.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T06:10:46.863054+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 4.91,
+  "puntos": 44.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "25877",
+  "titulo": "Resident Evil 2",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-25877)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fresident-evil-2%2F25877)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/EJQC-01XV1923-fullhd_w1920_h1080_q75-portada25877-1542974616.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5055060946169",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7437ed49",
+  "slug": "resident-evil-2-7437ed49",
+  "precio_ref": 19.9,
+  "ref": "tienda",
+  "descuento": 25,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    19.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T06:10:46.866398+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 4.91,
+  "puntos": 44.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "60482",
+  "titulo": "NieR Automata Game of the YoRHa Edition",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-60482)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fnier-automata-game-of-the-yorha-edition%2F60482)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/E5RC-PZ1Y69484-fullhd_w1920_h1080_q75-portada60482-1547111564.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5021290083561",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9211e1d0",
+  "slug": "nier-automata-game-of-the-yorha-edition-9211e1d0",
+  "precio_ref": 19.9,
+  "ref": "tienda",
+  "descuento": 25,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    19.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T06:10:46.867088+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 4.91,
+  "puntos": 44.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "63453",
+  "titulo": "NieR: Replicant ver.1.22474487139",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-63453)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fnier-replicant-ver122474487139%2F63453)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/XJC6-8N50260499-fullhd_w1920_h1080_q75-ps4nierreplicant-1611827715.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5021290090262",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9d578b95",
+  "slug": "nier-replicant-ver-1-22474487139-9d578b95",
+  "precio_ref": 19.9,
+  "ref": "tienda",
+  "descuento": 25,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    19.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T06:10:46.875769+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 4.91,
+  "puntos": 44.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "84071",
+  "titulo": "Teenage Mutant Ninja Turtles: Mutants Unleashed",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-84071)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fteenage-mutant-ninja-turtles-mutants-unleashed%2F84071)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/5RCJ-ZK6Z587873-fullhd_w1920_h1080_q75-tmnt-desencadenados-ps5-portada-1728984873.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5061005353459",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ff6e951c",
+  "slug": "teenage-mutant-ninja-turtles-mutants-unleashed-ff6e951c",
+  "precio_ref": 19.9,
+  "ref": "tienda",
+  "descuento": 25,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    19.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T06:10:46.964145+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
     14.99
    ]
   ],
@@ -60055,45 +59935,6 @@
   "puntos": 42.7
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "61078",
-  "titulo": "Microsft Xbox Game Pass Ultimate Suscripción 1 Mes",
-  "precio": 20.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-61078)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fxbox-game-pass-ultimate-1-mes%2F61078)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/98C1-M1NW682694-fullhd_w1920_h1080_q75-xboxgpu1mes-1768469955.png",
-  "categoria": "Catálogo Gaming",
-  "plataforma": "Xbox One",
-  "ean": "4251604176981",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "66560c10",
-  "slug": "microsft-xbox-game-pass-ultimate-suscripcion-1-mes-66560c10",
-  "precio_ref": 26.9,
-  "ref": "tienda",
-  "descuento": 22,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    26.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.421186+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    20.99
-   ]
-  ],
-  "ahorro": 5.91,
-  "puntos": 42.5
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1594938",
   "titulo": "Xbox Game Pass Ultimate, 1 Mes, Para Series X S, One, PC, Android, iOS, Smart TV, Fire TV Stick, Meta Quest (Código de descarga)",
@@ -60182,6 +60023,45 @@
    ]
   ],
   "ahorro": 11.21,
+  "puntos": 42.5
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "61078",
+  "titulo": "Microsft Xbox Game Pass Ultimate Suscripción 1 Mes",
+  "precio": 20.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-61078)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fxbox-game-pass-ultimate-1-mes%2F61078)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/98C1-M1NW682694-fullhd_w1920_h1080_q75-xboxgpu1mes-1768469955.png",
+  "categoria": "Catálogo Gaming",
+  "plataforma": "Xbox One",
+  "ean": "4251604176981",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "66560c10",
+  "slug": "microsft-xbox-game-pass-ultimate-suscripcion-1-mes-66560c10",
+  "precio_ref": 26.9,
+  "ref": "tienda",
+  "descuento": 22,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    26.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T06:10:46.870169+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    20.99
+   ]
+  ],
+  "ahorro": 5.91,
   "puntos": 42.5
  },
  {
@@ -67677,45 +67557,6 @@
   "puntos": 35.7
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "66572",
-  "titulo": "Life is Strange: True Colors",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-66572)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flife-is-strange-true-colors%2F66572)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/60CY-1MXX314530-fullhd_w1920_h1080_q75-ps5lifeisstrangetc-1616413794.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5021290091290",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3a5cf206",
-  "slug": "life-is-strange-true-colors-3a5cf206",
-  "precio_ref": 24.9,
-  "ref": "tienda",
-  "descuento": 20,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    24.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.429613+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ]
-  ],
-  "ahorro": 4.91,
-  "puntos": 35.5
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1581915",
   "titulo": "PS5 LEGO: Harry Potter Collection",
@@ -68305,6 +68146,45 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-19T01:33:41.381541+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ]
+  ],
+  "ahorro": 4.91,
+  "puntos": 35.5
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "66572",
+  "titulo": "Life is Strange: True Colors",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-66572)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flife-is-strange-true-colors%2F66572)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/60CY-1MXX314530-fullhd_w1920_h1080_q75-ps5lifeisstrangetc-1616413794.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5021290091290",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3a5cf206",
+  "slug": "life-is-strange-true-colors-3a5cf206",
+  "precio_ref": 24.9,
+  "ref": "tienda",
+  "descuento": 20,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    24.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T06:10:46.881603+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -69062,38 +68942,6 @@
   "puntos": 34.2
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B07MR496WN",
-  "titulo": "HEYSTOP Funda para Nintendo Switch 2, Kit de Estuche Protector con Carcasa",
-  "precio": 13.29,
-  "url_afiliado": "https://www.amazon.es/dp/B07MR496WN?tag=botingamer-21",
-  "precio_antes": 16.99,
-  "imagen": "https://m.media-amazon.com/images/I/81t1YAoLl9L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "678f9fba",
-  "slug": "heystop-funda-para-nintendo-switch-2-kit-de-estuche-protecto-678f9fba",
-  "precio_ref": 16.99,
-  "ref": "pvp",
-  "descuento": 22,
-  "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.679769+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    13.29
-   ]
-  ],
-  "ahorro": 3.7,
-  "puntos": 34.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "74920",
   "titulo": "Super Bomberman R 2",
@@ -69587,6 +69435,38 @@
    ]
   ],
   "ahorro": 5.0,
+  "puntos": 34.0
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B07MR496WN",
+  "titulo": "HEYSTOP Funda para Nintendo Switch 2, Kit de Estuche Protector con Carcasa",
+  "precio": 13.29,
+  "url_afiliado": "https://www.amazon.es/dp/B07MR496WN?tag=botingamer-21",
+  "precio_antes": 16.99,
+  "imagen": "https://m.media-amazon.com/images/I/81t1YAoLl9L._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "678f9fba",
+  "slug": "heystop-funda-para-nintendo-switch-2-kit-de-estuche-protecto-678f9fba",
+  "precio_ref": 16.99,
+  "ref": "pvp",
+  "descuento": 22,
+  "minimo_historico": false,
+  "visto": "2026-12-19T06:10:47.197997+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    13.29
+   ]
+  ],
+  "ahorro": 3.7,
   "puntos": 34.0
  },
  {
@@ -71762,7 +71642,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.585971+00:00",
+  "visto": "2026-12-19T06:10:47.090117+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -74982,45 +74862,6 @@
   "puntos": 28.5
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "81208",
-  "titulo": "Cartucho Evercade Home Computer Heroes Collection 1",
-  "precio": 24.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-81208)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcartucho-evercade-home-computer-heroes-collection-1%2F81208)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/KXC7-8M2R459370-fullhd_w1920_h1080_q75-cartuchohomecomputers-1690965418.png",
-  "categoria": "Juegos",
-  "plataforma": "Retro",
-  "ean": "5060990240249",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "284c72d7",
-  "slug": "cartucho-evercade-home-computer-heroes-collection-1-284c72d7",
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 16,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.478894+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    24.99
-   ]
-  ],
-  "ahorro": 4.91,
-  "puntos": 28.4
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1606789",
   "titulo": "Figura Amiibo - Rosalina y Destellos",
@@ -75595,6 +75436,45 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-19T02:29:54.923702+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    24.99
+   ]
+  ],
+  "ahorro": 4.91,
+  "puntos": 28.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "81208",
+  "titulo": "Cartucho Evercade Home Computer Heroes Collection 1",
+  "precio": 24.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-81208)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcartucho-evercade-home-computer-heroes-collection-1%2F81208)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/KXC7-8M2R459370-fullhd_w1920_h1080_q75-cartuchohomecomputers-1690965418.png",
+  "categoria": "Juegos",
+  "plataforma": "Retro",
+  "ean": "5060990240249",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "284c72d7",
+  "slug": "cartucho-evercade-home-computer-heroes-collection-1-284c72d7",
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 16,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T06:10:46.948327+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -78511,45 +78391,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "69022",
-  "titulo": "Disney Classic Games Collection: El Libro de la Selva, Aladdin y El Rey León",
-  "precio": 29.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-69022)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdisney-classic-games-collection-el-libro-de-la-selva-aladdin-y-el-rey-leon%2F69022)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/3MC1-0K8N347709-fullhd_w1920_h1080_q75-ps4disneyclassicgames-1632235565.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5060760884581",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3b30cc6d",
-  "slug": "disney-classic-games-collection-el-libro-de-la-selva-aladdin-3b30cc6d",
-  "precio_ref": 34.9,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.435819+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    29.95
-   ]
-  ],
-  "ahorro": 4.95,
-  "puntos": 25.0
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "71721",
   "titulo": "Life in Willowdale: Farm Adventures",
   "precio": 29.95,
@@ -79500,6 +79341,45 @@
    ]
   ],
   "ahorro": 7.05,
+  "puntos": 25.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "69022",
+  "titulo": "Disney Classic Games Collection: El Libro de la Selva, Aladdin y El Rey León",
+  "precio": 29.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-69022)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdisney-classic-games-collection-el-libro-de-la-selva-aladdin-y-el-rey-leon%2F69022)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/3MC1-0K8N347709-fullhd_w1920_h1080_q75-ps4disneyclassicgames-1632235565.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5060760884581",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3b30cc6d",
+  "slug": "disney-classic-games-collection-el-libro-de-la-selva-aladdin-3b30cc6d",
+  "precio_ref": 34.9,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T06:10:46.890302+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    29.95
+   ]
+  ],
+  "ahorro": 4.95,
   "puntos": 25.0
  },
  {
@@ -81928,45 +81808,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "104225",
-  "titulo": "Soporte PlayStand USB doble  - Hori Switch 2",
-  "precio": 34.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104225)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsoporte-playstand-usb-doble-hori-switch-2%2F104225)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/MYCX-RMN6645340-fullhd_w1920_h1080_q75-soporte-playstand-usb-doble-para-nintendo-switch-2-portada-1747410962.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "4961818039780",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4dac7ec2",
-  "slug": "soporte-playstand-usb-doble-hori-switch-2-4dac7ec2",
-  "precio_ref": 39.9,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.579844+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    34.95
-   ]
-  ],
-  "ahorro": 4.95,
-  "puntos": 21.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "64743",
   "titulo": "Control Edición Ultimate",
   "precio": 34.95,
@@ -82696,6 +82537,45 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-19T01:33:41.396623+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    34.95
+   ]
+  ],
+  "ahorro": 4.95,
+  "puntos": 21.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "104225",
+  "titulo": "Soporte PlayStand USB doble  - Hori Switch 2",
+  "precio": 34.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104225)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsoporte-playstand-usb-doble-hori-switch-2%2F104225)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/MYCX-RMN6645340-fullhd_w1920_h1080_q75-soporte-playstand-usb-doble-para-nintendo-switch-2-portada-1747410962.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "4961818039780",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4dac7ec2",
+  "slug": "soporte-playstand-usb-doble-hori-switch-2-4dac7ec2",
+  "precio_ref": 39.9,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T06:10:47.082151+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -85657,6 +85537,45 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "75631",
+  "titulo": "Alone in the Dark",
+  "precio": 19.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-75631)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Falone-in-the-dark%2F75631)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/3MC1-6Q9W410364-fullhd_w1920_h1080_q75-aloneinthedarkps5-1660726896.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "9120080078520",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "66cb71c6",
+  "slug": "alone-in-the-dark-66cb71c6",
+  "precio_ref": 22.9,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    22.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T01:33:41.167556+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.95
+   ]
+  ],
+  "ahorro": 2.95,
+  "puntos": 17.9
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "60691",
   "titulo": "Dragon Ball Z Kakarot",
   "precio": 19.95,
@@ -85683,7 +85602,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.419025+00:00",
+  "visto": "2026-12-19T06:10:46.867117+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -85722,46 +85641,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.459691+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    19.95
-   ]
-  ],
-  "ahorro": 2.95,
-  "puntos": 17.9
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "75631",
-  "titulo": "Alone in the Dark",
-  "precio": 19.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-75631)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Falone-in-the-dark%2F75631)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/3MC1-6Q9W410364-fullhd_w1920_h1080_q75-aloneinthedarkps5-1660726896.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "9120080078520",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "66cb71c6",
-  "slug": "alone-in-the-dark-66cb71c6",
-  "precio_ref": 22.9,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    22.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-19T01:33:41.167556+00:00",
+  "visto": "2026-12-19T06:10:46.922801+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -87963,123 +87843,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "23122",
-  "titulo": "Joy-Con Charging Grip (Soporte Carga)",
-  "precio": 26.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-23122)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fjoy-con-charging-grip-soporte-carga%2F23122)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/E5RC-M3RV10579-fullhd_w1920_h1080_q75-E5RCM3RV10579-original-portada23122-1536413854.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch",
-  "ean": "0045496430511",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "184d3923",
-  "slug": "joy-con-charging-grip-soporte-carga-184d3923",
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.416232+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    26.95
-   ]
-  ],
-  "ahorro": 2.95,
-  "puntos": 13.7
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "89716",
-  "titulo": "Cartucho Evercade Tomb Raider Collection 1",
-  "precio": 26.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-89716)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcartucho-evercade-tomb-raider-collection-1%2F89716)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/0MCW-P3DN509679-fullhd_w1920_h1080_q75-evercadetombraider-1714643762.png",
-  "categoria": "Juegos",
-  "plataforma": "Retro",
-  "ean": "5060990240515",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d777fb22",
-  "slug": "cartucho-evercade-tomb-raider-collection-1-d777fb22",
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.499512+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    26.95
-   ]
-  ],
-  "ahorro": 2.95,
-  "puntos": 13.7
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "102828",
-  "titulo": "Cartucho Evercade Tomb Raider Collection 2",
-  "precio": 26.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-102828)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcartucho-evercade-tomb-raider-collection-2%2F102828)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/2MC4-8W5X636169-fullhd_w1920_h1080_q75-evercade-tombraidercollection2-4-1741178579.png",
-  "categoria": "Juegos",
-  "plataforma": "Retro",
-  "ean": "5060990240911",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0bf00ed1",
-  "slug": "cartucho-evercade-tomb-raider-collection-2-0bf00ed1",
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.574060+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    26.95
-   ]
-  ],
-  "ahorro": 2.95,
-  "puntos": 13.7
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "21470",
   "titulo": "Pack 2 Figuras Amiibo Mar y Tina (Serie Splatoon)",
   "precio": 26.95,
@@ -90147,6 +89910,123 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "23122",
+  "titulo": "Joy-Con Charging Grip (Soporte Carga)",
+  "precio": 26.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-23122)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fjoy-con-charging-grip-soporte-carga%2F23122)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/E5RC-M3RV10579-fullhd_w1920_h1080_q75-E5RCM3RV10579-original-portada23122-1536413854.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch",
+  "ean": "0045496430511",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "184d3923",
+  "slug": "joy-con-charging-grip-soporte-carga-184d3923",
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T06:10:46.863283+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    26.95
+   ]
+  ],
+  "ahorro": 2.95,
+  "puntos": 13.7
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "89716",
+  "titulo": "Cartucho Evercade Tomb Raider Collection 1",
+  "precio": 26.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-89716)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcartucho-evercade-tomb-raider-collection-1%2F89716)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/0MCW-P3DN509679-fullhd_w1920_h1080_q75-evercadetombraider-1714643762.png",
+  "categoria": "Juegos",
+  "plataforma": "Retro",
+  "ean": "5060990240515",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d777fb22",
+  "slug": "cartucho-evercade-tomb-raider-collection-1-d777fb22",
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T06:10:46.976328+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    26.95
+   ]
+  ],
+  "ahorro": 2.95,
+  "puntos": 13.7
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "102828",
+  "titulo": "Cartucho Evercade Tomb Raider Collection 2",
+  "precio": 26.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-102828)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcartucho-evercade-tomb-raider-collection-2%2F102828)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/2MC4-8W5X636169-fullhd_w1920_h1080_q75-evercade-tombraidercollection2-4-1741178579.png",
+  "categoria": "Juegos",
+  "plataforma": "Retro",
+  "ean": "5060990240911",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0bf00ed1",
+  "slug": "cartucho-evercade-tomb-raider-collection-2-0bf00ed1",
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T06:10:47.074494+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    26.95
+   ]
+  ],
+  "ahorro": 2.95,
+  "puntos": 13.7
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "67319",
   "titulo": "Figura Amiibo Zelda y Pelícaro (serie Zelda)",
   "precio": 24.99,
@@ -90212,7 +90092,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.413395+00:00",
+  "visto": "2026-12-19T06:10:46.859473+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -90251,7 +90131,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.415486+00:00",
+  "visto": "2026-12-19T06:10:46.862274+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -90339,84 +90219,6 @@
   ],
   "ahorro": 1.95,
   "puntos": 11.9
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "61346",
-  "titulo": "Final Fantasy VIII Remasterizado",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-61346)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffinal-fantasy-viii-remasterizado%2F61346)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/1MCQ-6MKM276186-fullhd_w1920_h1080_q75-ps4finalfantasyviii-1602843868.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5021290087910",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f2e4d36a",
-  "slug": "final-fantasy-viii-remasterizado-f2e4d36a",
-  "precio_ref": 16.9,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    16.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.419442+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 1.91,
-  "puntos": 11.7
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "62008",
-  "titulo": "Resident Evil 3 Remake",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-62008)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fresident-evil-3-remake%2F62008)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/2MCP-PXZ9253256-fullhd_w1920_h1080_q75-ps4residentevil3-1582894374.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5055060949658",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a411e295",
-  "slug": "resident-evil-3-remake-a411e295",
-  "precio_ref": 16.9,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    16.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.420595+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 1.91,
-  "puntos": 11.7
  },
  {
   "tienda": "Xtralife",
@@ -90809,6 +90611,84 @@
   "puntos": 11.7
  },
  {
+  "tienda": "Xtralife",
+  "id_tienda": "61346",
+  "titulo": "Final Fantasy VIII Remasterizado",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-61346)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffinal-fantasy-viii-remasterizado%2F61346)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/1MCQ-6MKM276186-fullhd_w1920_h1080_q75-ps4finalfantasyviii-1602843868.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5021290087910",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f2e4d36a",
+  "slug": "final-fantasy-viii-remasterizado-f2e4d36a",
+  "precio_ref": 16.9,
+  "ref": "tienda",
+  "descuento": 11,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    16.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T06:10:46.867689+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 1.91,
+  "puntos": 11.7
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "62008",
+  "titulo": "Resident Evil 3 Remake",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-62008)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fresident-evil-3-remake%2F62008)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/2MCP-PXZ9253256-fullhd_w1920_h1080_q75-ps4residentevil3-1582894374.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5055060949658",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a411e295",
+  "slug": "resident-evil-3-remake-a411e295",
+  "precio_ref": 16.9,
+  "ref": "tienda",
+  "descuento": 11,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    16.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T06:10:46.869338+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 1.91,
+  "puntos": 11.7
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_661935468989f5124b37fe29",
   "titulo": "Dragon Ball Xenoverse 2 - PS5 - Standard",
@@ -91161,45 +91041,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "61509",
-  "titulo": "God of War III Remasterizado",
-  "precio": 17.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-61509)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fgod-of-war-iii-remasterizado%2F61509)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/5RC8-4XN5237043-fullhd_w1920_h1080_q75-gow3s4-1561713492.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "0711719993797",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e0ae5400",
-  "slug": "god-of-war-iii-remasterizado-e0ae5400",
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T18:04:46.419861+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    17.99
-   ]
-  ],
-  "ahorro": 1.91,
-  "puntos": 10.7
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "26137",
   "titulo": "Bloodborne",
   "precio": 17.99,
@@ -91344,6 +91185,45 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-19T01:33:41.197926+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    17.99
+   ]
+  ],
+  "ahorro": 1.91,
+  "puntos": 10.7
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "61509",
+  "titulo": "God of War III Remasterizado",
+  "precio": 17.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-61509)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fgod-of-war-iii-remasterizado%2F61509)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/5RC8-4XN5237043-fullhd_w1920_h1080_q75-gow3s4-1561713492.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "0711719993797",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e0ae5400",
+  "slug": "god-of-war-iii-remasterizado-e0ae5400",
+  "precio_ref": 19.9,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    19.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T06:10:46.868268+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
