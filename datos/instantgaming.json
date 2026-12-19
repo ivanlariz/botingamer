@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-19T03:18:03.695005+00:00",
+ "cuando": "2026-12-19T06:18:46.525366+00:00",
  "ofertas": [
   {
    "id": "1245",
@@ -18,6 +18,22 @@
    "imagen": "https://gaming-cdn.com/images/products/14586/616x353/ea-sports-fc-24-2800-fc-points-2800-fc-pc-juego-ea-app-cover.jpg?v=1718879654"
   },
   {
+   "id": "21989",
+   "url": "https://www.instant-gaming.com/es/21989-comprar-sprawl-zero-pc-steam/",
+   "titulo": "SPRAWL zero - PC (Steam)",
+   "precio": 13.49,
+   "descuento": 46,
+   "imagen": "https://gaming-cdn.com/images/products/21989/616x353/sprawl-zero-pc-steam-cover.jpg?v=1788936584"
+  },
+  {
+   "id": "6358",
+   "url": "https://www.instant-gaming.com/es/6358-comprar-vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam/",
+   "titulo": "Vampire: The Masquerade - Bloodlines 2 Deluxe Edition - PC (Steam)",
+   "precio": 29.99,
+   "descuento": 57,
+   "imagen": "https://gaming-cdn.com/images/products/6358/616x353/vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-cover.jpg?v=1780989267"
+  },
+  {
    "id": "14655",
    "url": "https://www.instant-gaming.com/es/14655-comprar-mato-anomalies-xbox-series-x-s-xbox-one-juego-microsoft-store/",
    "titulo": "Mato Anomalies - XBOX One & XBOX Series X|S",
@@ -32,6 +48,14 @@
    "precio": 9.99,
    "descuento": 88,
    "imagen": "https://gaming-cdn.com/images/products/9901/616x353/battlefield-2042-cross-gen-ultimate-cross-gen-ultimate-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739373913"
+  },
+  {
+   "id": "14381",
+   "url": "https://www.instant-gaming.com/es/14381-comprar-lego-2k-drive-xbox-one-juego-microsoft-store-estados-unidos/",
+   "titulo": "LEGO 2K Drive - XBOX One",
+   "precio": 9.99,
+   "descuento": 47,
+   "imagen": "https://gaming-cdn.com/images/products/14381/616x353/lego-2k-drive-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1738595057"
   },
   {
    "id": "12308",
@@ -64,14 +88,6 @@
    "precio": 9.99,
    "descuento": 50,
    "imagen": "https://gaming-cdn.com/images/products/10495/616x353/olliolli-world-xbox-one-xbox-series-x-s-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739378249"
-  },
-  {
-   "id": "6358",
-   "url": "https://www.instant-gaming.com/es/6358-comprar-vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam/",
-   "titulo": "Vampire: The Masquerade - Bloodlines 2 Deluxe Edition - PC (Steam)",
-   "precio": 29.99,
-   "descuento": 57,
-   "imagen": "https://gaming-cdn.com/images/products/6358/616x353/vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-cover.jpg?v=1780989267"
   },
   {
    "id": "9722",
@@ -152,22 +168,6 @@
    "precio": 4.99,
    "descuento": 83,
    "imagen": "https://gaming-cdn.com/images/products/18024/616x353/avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1783932162"
-  },
-  {
-   "id": "21989",
-   "url": "https://www.instant-gaming.com/es/21989-comprar-sprawl-zero-pc-steam/",
-   "titulo": "SPRAWL zero - PC (Steam)",
-   "precio": 13.49,
-   "descuento": 46,
-   "imagen": "https://gaming-cdn.com/images/products/21989/616x353/sprawl-zero-pc-steam-cover.jpg?v=1788936584"
-  },
-  {
-   "id": "14381",
-   "url": "https://www.instant-gaming.com/es/14381-comprar-lego-2k-drive-xbox-one-juego-microsoft-store-estados-unidos/",
-   "titulo": "LEGO 2K Drive - XBOX One",
-   "precio": 9.99,
-   "descuento": 47,
-   "imagen": "https://gaming-cdn.com/images/products/14381/616x353/lego-2k-drive-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1738595057"
   },
   {
    "id": "8842",
