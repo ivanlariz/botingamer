@@ -31681,44 +31681,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5026555435727",
-  "titulo": "Red Dead Redemption PS4 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps4/119552-red_dead_redemption_ps4_sp_183782-5026555435727.html",
-  "precio_antes": 42.95,
-  "imagen": "https://www.todoconsolas.com/423148-large_default/red_dead_redemption_ps4_sp_183782.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "5026555435727",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8a33bf66",
-  "slug": "red-dead-redemption-ps4-sp-8a33bf66",
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 30,
-  "otras": [
-   [
-    "Wakkap",
-    49.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-19T10:48:58.027175+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    29.95
-   ]
-  ],
-  "ahorro": 13.0,
-  "puntos": 63.4
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635621832",
   "titulo": "Blueys Quest for the Gold Pen Switch 2 (SP)",
   "precio": 29.95,
@@ -31751,41 +31713,41 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5051893243628",
-  "titulo": "Lego Harry Potter Collection PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/150306-lego_harry_potter_collection_ps5_sp_214077-5051893243628.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/279607-large_default/lego_harry_potter_collection_ps5_sp_214077.jpg",
+  "id_tienda": "5026555435727",
+  "titulo": "Red Dead Redemption PS4 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps4/119552-red_dead_redemption_ps4_sp_183782-5026555435727.html",
+  "precio_antes": 42.95,
+  "imagen": "https://www.todoconsolas.com/423148-large_default/red_dead_redemption_ps4_sp_183782.jpg",
   "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5051893243628",
+  "plataforma": "PS4",
+  "ean": "5026555435727",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "171f4b2c",
-  "slug": "lego-harry-potter-collection-ps5-sp-171f4b2c",
-  "precio_ref": 29.95,
+  "clave": "8a33bf66",
+  "slug": "red-dead-redemption-ps4-sp-8a33bf66",
+  "precio_ref": 42.95,
   "ref": "pvp",
-  "descuento": 33,
+  "descuento": 30,
   "otras": [
    [
     "Wakkap",
-    29.9
+    49.9
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-19T10:48:58.026901+00:00",
-  "desde": "2026-12-12",
+  "visto": "2026-12-19T23:03:49.873923+00:00",
+  "desde": "2026-12-08",
   "historial": [
    [
-    "2026-12-12",
-    19.95
+    "2026-12-08",
+    29.95
    ]
   ],
-  "ahorro": 10.0,
-  "puntos": 63.3
+  "ahorro": 13.0,
+  "puntos": 63.4
  },
  {
   "tienda": "Xtralife",
@@ -31856,6 +31818,44 @@
    ]
   ],
   "ahorro": 12.96,
+  "puntos": 63.3
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893243628",
+  "titulo": "Lego Harry Potter Collection PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/150306-lego_harry_potter_collection_ps5_sp_214077-5051893243628.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/279607-large_default/lego_harry_potter_collection_ps5_sp_214077.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5051893243628",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "171f4b2c",
+  "slug": "lego-harry-potter-collection-ps5-sp-171f4b2c",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T23:03:49.873729+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    19.95
+   ]
+  ],
+  "ahorro": 10.0,
   "puntos": 63.3
  },
  {
@@ -39492,7 +39492,7 @@
   "ref": "pvp",
   "descuento": 15,
   "minimo_historico": false,
-  "visto": "2026-12-19T10:48:58.026734+00:00",
+  "visto": "2026-12-19T23:03:49.873527+00:00",
   "desde": "2026-12-16",
   "historial": [
    [
