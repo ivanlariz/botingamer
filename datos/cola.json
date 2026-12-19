@@ -30361,6 +30361,45 @@
   "puntos": 69.0
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "6922621506126",
+  "titulo": "Mando con Cable 8Bitdo Ultimate 2C Melocoton PC",
+  "precio": 17.95,
+  "url_afiliado": "https://www.todoconsolas.com/accesorios-gaming-pc/193254-mando_con_cable_8bitdo_ultimate_2c_melocoton_pc_258081-6922621506126.html",
+  "precio_antes": 19.95,
+  "imagen": "https://www.todoconsolas.com/383584-large_default/mando_con_cable_8bitdo_ultimate_2c_melocoton_pc_258081.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "6922621506126",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f6a24822",
+  "slug": "mando-con-cable-8bitdo-ultimate-2c-melocoton-pc-f6a24822",
+  "precio_ref": 27.9,
+  "ref": "tienda",
+  "descuento": 36,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    27.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T04:36:19.806543+00:00",
+  "desde": "2026-12-11",
+  "historial": [
+   [
+    "2026-12-11",
+    17.95
+   ]
+  ],
+  "ahorro": 9.95,
+  "puntos": 69.0
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "65586",
   "titulo": "Root Film",
@@ -31457,38 +31496,6 @@
   ],
   "ahorro": 12.0,
   "puntos": 65.7
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0DDCFZBQD",
-  "titulo": "Poppy Playtime Triple Pack - PS5",
-  "precio": 21.4,
-  "url_afiliado": "https://www.amazon.es/dp/B0DDCFZBQD?tag=botingamer-21",
-  "precio_antes": 29.99,
-  "imagen": "https://m.media-amazon.com/images/I/81MbBnW0LkL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "009a1e01",
-  "slug": "poppy-playtime-triple-pack-ps5-009a1e01",
-  "precio_ref": 29.99,
-  "ref": "pvp",
-  "descuento": 29,
-  "minimo_historico": false,
-  "visto": "2026-12-18T16:36:01.177582+00:00",
-  "desde": "2026-12-17",
-  "historial": [
-   [
-    "2026-12-17",
-    21.4
-   ]
-  ],
-  "ahorro": 8.59,
-  "puntos": 65.6
  },
  {
   "tienda": "Xtralife",
@@ -61918,38 +61925,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635622860",
-  "titulo": "Rayman 30th Anniversary Edition Switch (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/194544-rayman_30th_anniversary_edition_switch_sp_259522-5056635622860.html",
-  "precio_antes": 30.95,
-  "imagen": "https://www.todoconsolas.com/387312-large_default/rayman_30th_anniversary_edition_switch_sp_259522.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635622860",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "72275341",
-  "slug": "rayman-30th-anniversary-edition-switch-sp-72275341",
-  "precio_ref": 30.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-18T16:36:01.180101+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    24.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 29.6
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635622938",
   "titulo": "Rayman 30th Anniversary Edition PS5 (SP)",
   "precio": 24.95,
@@ -62142,6 +62117,38 @@
   "descuento": 19,
   "minimo_historico": false,
   "visto": "2026-12-19T02:48:45.543805+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    24.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 29.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635622860",
+  "titulo": "Rayman 30th Anniversary Edition Switch (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/194544-rayman_30th_anniversary_edition_switch_sp_259522-5056635622860.html",
+  "precio_antes": 30.95,
+  "imagen": "https://www.todoconsolas.com/387312-large_default/rayman_30th_anniversary_edition_switch_sp_259522.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5056635622860",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "72275341",
+  "slug": "rayman-30th-anniversary-edition-switch-sp-72275341",
+  "precio_ref": 30.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-19T04:36:19.805856+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -65443,6 +65450,38 @@
   "historial": [
    [
     "2026-12-14",
+    24.95
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 24.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8424365731041",
+  "titulo": "Polloliebre y El Tesoro de Barbapico Switch (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/189779-polloliebre_y_el_tesoro_de_barbapico_switch_sp_254617-8424365731041.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/373070-large_default/polloliebre_y_el_tesoro_de_barbapico_switch_sp_254617.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "8424365731041",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "bb4c6056",
+  "slug": "polloliebre-y-el-tesoro-de-barbapico-switch-sp-bb4c6056",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": false,
+  "visto": "2026-12-19T04:36:19.804651+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
     24.95
    ]
   ],
