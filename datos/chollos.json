@@ -1,5 +1,32 @@
 [
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0DDCFZBQD",
+  "titulo": "Poppy Playtime Triple Pack - PS5",
+  "precio": 21.4,
+  "url_afiliado": "https://www.amazon.es/dp/B0DDCFZBQD?tag=botingamer-21",
+  "precio_antes": 29.99,
+  "imagen": "https://m.media-amazon.com/images/I/81MbBnW0LkL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "009a1e01",
+  "slug": "poppy-playtime-triple-pack-ps5-009a1e01",
+  "precio_ref": 29.99,
+  "ref": "pvp",
+  "descuento": 29,
+  "minimo_historico": false,
+  "visto": "2026-12-19T18:33:38.595656+00:00",
+  "desde": "2026-12-17",
+  "ahorro": 8.59,
+  "puntos": 65.6,
+  "publicado": "2026-12-19T22:48:35.811233+01:00"
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1596466",
   "titulo": "Alfombrilla gaming - Maillon Technologique Karmaland XXL RGB, Superficie de Microfibra Alta Densidad, Base Goma Natural Antideslizante e Impermeable",
@@ -17581,38 +17608,5 @@
   "ahorro": 110.96,
   "puntos": 306.7,
   "publicado": "2026-12-06T17:12:38.037895+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1564077",
-  "titulo": "Figura Funko Pop! - OverWatch 2: Junker Queen, 10 cm, Vinilo",
-  "precio": 9.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1564077)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_figura-funko-pop-overwatch-2-junker-queen-10-cm-vinilo-1564077.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_132835666/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0889698615495",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "624e7dd5",
-  "slug": "figura-funko-pop-overwatch-2-junker-queen-10-cm-vinilo-624e7dd5",
-  "precio_ref": 17.95,
-  "descuento": 45,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    17.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-06T08:32:05.565046+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 8.05,
-  "puntos": 99.1,
-  "publicado": "2026-12-06T16:33:21.925564+01:00"
  }
 ]
