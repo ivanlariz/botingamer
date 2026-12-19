@@ -226,38 +226,6 @@
   "puntos": 212.4
  },
  {
-  "tienda": "Instant Gaming",
-  "id_tienda": "6358",
-  "titulo": "Vampire: The Masquerade - Bloodlines 2 Deluxe Edition - PC (Steam)",
-  "precio": 29.99,
-  "url_afiliado": "https://www.instant-gaming.com/es/6358-comprar-vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam/?igr=gamer-88710b",
-  "precio_antes": 69.74,
-  "imagen": "https://gaming-cdn.com/images/products/6358/616x353/vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-cover.jpg?v=1780989267",
-  "categoria": "Juegos digitales",
-  "plataforma": "PC",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5bf08bb5",
-  "slug": "vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-5bf08bb5",
-  "precio_ref": 69.74,
-  "ref": "pvp",
-  "descuento": 57,
-  "minimo_historico": false,
-  "visto": "2026-12-19T10:19:27.489683+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    29.99
-   ]
-  ],
-  "ahorro": 39.75,
-  "puntos": 211.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "81444",
   "titulo": "Naruto X Boruto Ultimate Ninja Storm Connections Edición Coleccionista",
@@ -30368,44 +30336,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5060990242304",
-  "titulo": "Piko Interactive Collection 1 09 Evercade (SP)",
-  "precio": 17.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-evercade/210209-piko_interactive_collection_1_09_evercade_sp_275715-5060990242304.html",
-  "precio_antes": 27.95,
-  "imagen": "https://www.todoconsolas.com/433344-large_default/piko_interactive_collection_1_09_evercade_sp_275715.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5060990242304",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f0f8a5cb",
-  "slug": "piko-interactive-collection-1-09-evercade-sp-f0f8a5cb",
-  "precio_ref": 27.95,
-  "ref": "pvp",
-  "descuento": 36,
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T22:36:35.310603+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-18",
-    17.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 69.0
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "6922621506126",
   "titulo": "Mando con Cable 8Bitdo Ultimate 2C Melocoton PC",
   "precio": 17.95,
@@ -32693,44 +32623,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5026555435727",
-  "titulo": "Red Dead Redemption PS4 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps4/119552-red_dead_redemption_ps4_sp_183782-5026555435727.html",
-  "precio_antes": 42.95,
-  "imagen": "https://www.todoconsolas.com/423148-large_default/red_dead_redemption_ps4_sp_183782.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "5026555435727",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8a33bf66",
-  "slug": "red-dead-redemption-ps4-sp-8a33bf66",
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 30,
-  "otras": [
-   [
-    "Wakkap",
-    49.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-18T22:48:31.577295+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    29.95
-   ]
-  ],
-  "ahorro": 13.0,
-  "puntos": 63.4
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635621832",
   "titulo": "Blueys Quest for the Gold Pen Switch 2 (SP)",
   "precio": 29.95,
@@ -32763,41 +32655,41 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5051893243628",
-  "titulo": "Lego Harry Potter Collection PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/150306-lego_harry_potter_collection_ps5_sp_214077-5051893243628.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/279607-large_default/lego_harry_potter_collection_ps5_sp_214077.jpg",
+  "id_tienda": "5026555435727",
+  "titulo": "Red Dead Redemption PS4 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps4/119552-red_dead_redemption_ps4_sp_183782-5026555435727.html",
+  "precio_antes": 42.95,
+  "imagen": "https://www.todoconsolas.com/423148-large_default/red_dead_redemption_ps4_sp_183782.jpg",
   "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5051893243628",
+  "plataforma": "PS4",
+  "ean": "5026555435727",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "171f4b2c",
-  "slug": "lego-harry-potter-collection-ps5-sp-171f4b2c",
-  "precio_ref": 29.95,
+  "clave": "8a33bf66",
+  "slug": "red-dead-redemption-ps4-sp-8a33bf66",
+  "precio_ref": 42.95,
   "ref": "pvp",
-  "descuento": 33,
+  "descuento": 30,
   "otras": [
    [
     "Wakkap",
-    29.9
+    49.9
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-18T22:36:35.311113+00:00",
-  "desde": "2026-12-12",
+  "visto": "2026-12-19T10:48:58.027175+00:00",
+  "desde": "2026-12-08",
   "historial": [
    [
-    "2026-12-12",
-    19.95
+    "2026-12-08",
+    29.95
    ]
   ],
-  "ahorro": 10.0,
-  "puntos": 63.3
+  "ahorro": 13.0,
+  "puntos": 63.4
  },
  {
   "tienda": "Xtralife",
@@ -32868,6 +32760,44 @@
    ]
   ],
   "ahorro": 12.96,
+  "puntos": 63.3
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893243628",
+  "titulo": "Lego Harry Potter Collection PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/150306-lego_harry_potter_collection_ps5_sp_214077-5051893243628.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/279607-large_default/lego_harry_potter_collection_ps5_sp_214077.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5051893243628",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "171f4b2c",
+  "slug": "lego-harry-potter-collection-ps5-sp-171f4b2c",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T10:48:58.026901+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    19.95
+   ]
+  ],
+  "ahorro": 10.0,
   "puntos": 63.3
  },
  {
@@ -40583,7 +40513,7 @@
   "ref": "pvp",
   "descuento": 15,
   "minimo_historico": false,
-  "visto": "2026-12-18T22:36:35.314013+00:00",
+  "visto": "2026-12-19T10:48:58.026734+00:00",
   "desde": "2026-12-16",
   "historial": [
    [
