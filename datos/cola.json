@@ -1,5 +1,37 @@
 [
  {
+  "tienda": "Instant Gaming",
+  "id_tienda": "13400",
+  "titulo": "Dead Island 2 - XBOX One & XBOX Series X|S",
+  "precio": 9.99,
+  "url_afiliado": "https://www.instant-gaming.com/es/13400-comprar-dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store/?igr=gamer-88710b",
+  "precio_antes": 49.95,
+  "imagen": "https://gaming-cdn.com/images/products/13400/616x353/dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739359692",
+  "categoria": "Juegos digitales",
+  "plataforma": "Xbox Series",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "13122886",
+  "slug": "dead-island-2-xbox-one-xbox-series-x-s-13122886",
+  "precio_ref": 49.95,
+  "ref": "pvp",
+  "descuento": 80,
+  "minimo_historico": false,
+  "visto": "2026-12-19T09:33:59.878721+00:00",
+  "desde": "2026-12-05",
+  "historial": [
+   [
+    "2026-12-05",
+    9.99
+   ]
+  ],
+  "ahorro": 39.96,
+  "puntos": 297.0
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "78971",
   "titulo": "Street Fighter 6 Edición Coleccionista",
@@ -44128,42 +44160,6 @@
    ]
   ],
   "ahorro": 6.0,
-  "puntos": 46.7
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B085D9M5MP",
-  "titulo": "HEYSTOP Funda para Nintendo Switch 2 Accesorios",
-  "precio": 9.98,
-  "url_afiliado": "https://www.amazon.es/dp/B085D9M5MP?tag=botingamer-21",
-  "precio_antes": 13.99,
-  "imagen": "https://m.media-amazon.com/images/I/81IpHIn8fBL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c73758d8",
-  "slug": "heystop-funda-para-nintendo-switch-2-accesorios-c73758d8",
-  "precio_ref": 13.99,
-  "ref": "pvp",
-  "descuento": 29,
-  "minimo_historico": true,
-  "visto": "2026-12-19T03:03:45.950454+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-08",
-    9.99
-   ],
-   [
-    "2026-12-18",
-    9.98
-   ]
-  ],
-  "ahorro": 4.01,
   "puntos": 46.7
  },
  {
