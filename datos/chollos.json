@@ -1,5 +1,43 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1558443",
+  "titulo": "PS4 Animal Hospital",
+  "precio": 5.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1558443)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-animal-hospital-1558443.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_108691367/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS4",
+  "ean": "3665962021554",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "952f5562",
+  "slug": "ps4-animal-hospital-952f5562",
+  "precio_ref": 19.99,
+  "ref": "tienda",
+  "descuento": 70,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    19.99
+   ],
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-20T17:35:05.242237+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 14.0,
+  "puntos": 189.6,
+  "publicado": "2026-12-20T19:22:37.351531+01:00"
+ },
+ {
   "tienda": "AliExpress",
   "id_tienda": "1005007588775672",
   "titulo": "Ratón inalámbrico ligero Atack Shark X3 PAW3395, ratón triple modo, 26K DPI PAW3395, PC/portátil/Win/Mac",
@@ -11598,44 +11636,6 @@
   "ahorro": 12.05,
   "puntos": 115.6,
   "publicado": "2026-12-12T22:17:59.613105+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1558443",
-  "titulo": "PS4 Animal Hospital",
-  "precio": 5.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1558443)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-animal-hospital-1558443.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_108691367/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS4",
-  "ean": "3665962021554",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "952f5562",
-  "slug": "ps4-animal-hospital-952f5562",
-  "precio_ref": 19.99,
-  "ref": "tienda",
-  "descuento": 70,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ],
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T17:18:10.186625+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 14.0,
-  "puntos": 189.6,
-  "publicado": "2026-12-12T22:03:01.599057+01:00"
  },
  {
   "tienda": "Amazon",
