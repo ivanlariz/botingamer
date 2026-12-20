@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-20T08:36:04.510483+00:00",
+ "cuando": "2026-12-20T08:48:42.603121+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 77
-  },
-  "PS5 Pro": {
-   "mediana": 1045,
-   "anuncios": 6
+   "mediana": 700,
+   "anuncios": 81
   },
   "PS5 Digital": {
    "mediana": 700,
    "anuncios": 29
+  },
+  "PS5 Pro": {
+   "mediana": 1125,
+   "anuncios": 4
   }
  },
  "anuncios": {
@@ -6814,6 +6814,36 @@
    "subido": 1797731551749,
    "segunda_mano": true,
    "detectado": "2026-12-20T03:21:50.152675+00:00"
+  },
+  "0j28mvpe4mjy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j28mvpe4mjy",
+   "titulo": "PS5 (PlayStation 5) Sony",
+   "precio": 699.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-sony-1336358735",
+   "ciudad": "Málaga",
+   "valoraciones": 6,
+   "ventas": 9,
+   "nota": null,
+   "subido": 1797755770636,
+   "segunda_mano": true,
+   "detectado": "2026-12-20T08:48:42.603121+00:00"
+  },
+  "pj948wovo26e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pj948wovo26e",
+   "titulo": "Consola PlayStation 5 con mando",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-con-mando-1336357961",
+   "ciudad": "Arroyo de La Miel",
+   "valoraciones": 41,
+   "ventas": 213,
+   "nota": null,
+   "subido": 1797755561960,
+   "segunda_mano": true,
+   "detectado": "2026-12-20T08:48:42.603121+00:00"
   }
  }
 }
