@@ -23031,6 +23031,45 @@
   "puntos": 76.2
  },
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_697ca9552baf005a0f472573",
+  "titulo": "Marvel Lobezno - PS5 - Standard",
+  "precio": 59.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998487765&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/697ca9552baf005a0f472572/image001-10.png",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "0711719073338",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5fe929e8",
+  "slug": "marvel-lobezno-ps5-standard-5fe929e8",
+  "precio_ref": 79.99,
+  "ref": "tienda",
+  "descuento": 25,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    79.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-20T23:19:04.182774+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    59.9
+   ]
+  ],
+  "ahorro": 20.09,
+  "puntos": 76.2
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "81574",
   "titulo": "Metaphor: ReFantazio",
@@ -31308,57 +31347,6 @@
   "puntos": 64.7
  },
  {
-  "tienda": "PCbox",
-  "id_tienda": "92042",
-  "titulo": "ASUS MONITOR ROG Strix OLED XG27AQDNG gaming monitor - 27-inch (26.5-inch viewable) 1440p QD-OLED, 360 Hz, 0.03ms, Neo Proximity Sensor, ASUS OLED Car",
-  "precio": 600.41,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-92042)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fxg27aqdng-asus-monitor-rog-strix-oled-xg27aqdng-gaming-monitor---27-inch--26-5-)",
-  "precio_antes": 600.41,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3628657/XG27AQDNG_IMG_DEF.jpg?v=639212386274400000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4711636206037",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c575721b",
-  "slug": "asus-monitor-rog-strix-oled-xg27aqdng-gaming-monitor-27-inch-c575721b",
-  "precio_ref": 699.0,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    699.0
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-20T17:19:11.962754+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    653.04
-   ],
-   [
-    "2026-12-07",
-    680.72
-   ],
-   [
-    "2026-12-10",
-    653.04
-   ],
-   [
-    "2026-12-11",
-    600.41
-   ]
-  ],
-  "ahorro": 98.59,
-  "puntos": 64.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "26153",
   "titulo": "Blacksad: Under the Skin",
@@ -31841,44 +31829,6 @@
   "puntos": 63.7
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5051893243628",
-  "titulo": "Lego Harry Potter Collection PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/150306-lego_harry_potter_collection_ps5_sp_214077-5051893243628.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/279607-large_default/lego_harry_potter_collection_ps5_sp_214077.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5051893243628",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "171f4b2c",
-  "slug": "lego-harry-potter-collection-ps5-sp-171f4b2c",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-20T11:04:09.489395+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    19.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 63.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "61829",
   "titulo": "Spacebase Startopia",
@@ -31947,6 +31897,44 @@
    ]
   ],
   "ahorro": 12.96,
+  "puntos": 63.3
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893243628",
+  "titulo": "Lego Harry Potter Collection PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/150306-lego_harry_potter_collection_ps5_sp_214077-5051893243628.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/279607-large_default/lego_harry_potter_collection_ps5_sp_214077.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5051893243628",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "171f4b2c",
+  "slug": "lego-harry-potter-collection-ps5-sp-171f4b2c",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-20T23:19:04.199978+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    19.95
+   ]
+  ],
+  "ahorro": 10.0,
   "puntos": 63.3
  },
  {
@@ -35588,84 +35576,6 @@
   ],
   "ahorro": 6.95,
   "puntos": 58.0
- },
- {
-  "tienda": "PCbox",
-  "id_tienda": "78242",
-  "titulo": "ACCESORIO GAMEPAD KONTROLFREEK BY STEELSERIES Sports - Clutch Wht/Blk PS5 5100-PS5",
-  "precio": 10.84,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-78242)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2F5100-ps5-accesorio-gamepad-kontrolfreek-by-steelseries-sports---clutch-wht-blk-)",
-  "precio_antes": 10.84,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3569100/5100-PS5_IMG_DEF.jpg?v=639131258965930000",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "0810052985367",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ea116201",
-  "slug": "accesorio-gamepad-kontrolfreek-by-steelseries-sports-clutch-ea116201",
-  "precio_ref": 15.95,
-  "ref": "tienda",
-  "descuento": 32,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    15.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-20T17:35:05.271011+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    10.84
-   ]
-  ],
-  "ahorro": 5.11,
-  "puntos": 57.9
- },
- {
-  "tienda": "PCbox",
-  "id_tienda": "23203",
-  "titulo": "RATON GAMING INALAMBRICO LOGITECH G305 LIGHTSPEED | 12000DPI | BLANCO",
-  "precio": 45.15,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-23203)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2F910-005292-g305-white-ewr2)",
-  "precio_antes": 45.15,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/283226/910-005292_IMG_DEF.jpg?v=638768848595030000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5099206077850",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e70dde62",
-  "slug": "raton-gaming-inalambrico-logitech-g305-lightspeed-12000dpi-b-e70dde62",
-  "precio_ref": 57.99,
-  "ref": "tienda",
-  "descuento": 22,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    57.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-20T17:19:11.965548+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    45.15
-   ]
-  ],
-  "ahorro": 12.84,
-  "puntos": 57.8
  },
  {
   "tienda": "Xtralife",
@@ -39569,7 +39479,7 @@
   "ref": "pvp",
   "descuento": 15,
   "minimo_historico": false,
-  "visto": "2026-12-20T11:04:09.488596+00:00",
+  "visto": "2026-12-20T23:19:04.199231+00:00",
   "desde": "2026-12-16",
   "historial": [
    [
@@ -40786,6 +40696,45 @@
   ],
   "ahorro": 5.0,
   "puntos": 50.2
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_6808dbd5e55c7407ffdf4122",
+  "titulo": "Ghost of Yotei - PS5 - Standard",
+  "precio": 56.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998486472&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/6808dbd5e55c7407ffdf4121/goy-pksht-ft-250218-eu.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "0711719020356",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "41720bd8",
+  "slug": "ghost-of-yotei-ps5-standard-41720bd8",
+  "precio_ref": 69.9,
+  "ref": "tienda",
+  "descuento": 19,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    69.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-20T23:19:04.178714+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    56.9
+   ]
+  ],
+  "ahorro": 13.0,
+  "puntos": 50.1
  },
  {
   "tienda": "Xtralife",
@@ -44001,45 +43950,6 @@
   ],
   "ahorro": 6.96,
   "puntos": 45.6
- },
- {
-  "tienda": "PCbox",
-  "id_tienda": "66171",
-  "titulo": "ACCESORIO GAMEPAD KONTROLFREEK BY STEELSERIES Grips XT Extra Thin PS5 XT-4777-PS5",
-  "precio": 14.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-66171)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fxt-4777-ps5-accesorio-gamepad-kontrolfreek-by-steelseries-grips-xt-extra-thin-p)",
-  "precio_antes": 14.9,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2528867/XT-4777-PS5_IMG_DEF.jpg?v=639131691892430000",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "0850007079956",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8795fb03",
-  "slug": "accesorio-gamepad-kontrolfreek-by-steelseries-grips-xt-extra-8795fb03",
-  "precio_ref": 19.99,
-  "ref": "tienda",
-  "descuento": 25,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-20T17:35:05.273976+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.9
-   ]
-  ],
-  "ahorro": 5.09,
-  "puntos": 45.2
  },
  {
   "tienda": "Xtralife",
