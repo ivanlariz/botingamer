@@ -31630,38 +31630,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635621832",
-  "titulo": "Blueys Quest for the Gold Pen Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/185067-blueys_quest_for_the_gold_pen_switch_2_sp_249680-5056635621832.html",
-  "precio_antes": 42.95,
-  "imagen": "https://www.todoconsolas.com/392424-large_default/blueys_quest_for_the_gold_pen_switch_2_sp_249680.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635621832",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ec10f859",
-  "slug": "blueys-quest-for-the-gold-pen-switch-2-sp-ec10f859",
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 30,
-  "minimo_historico": false,
-  "visto": "2026-12-19T12:48:41.194132+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    29.95
-   ]
-  ],
-  "ahorro": 13.0,
-  "puntos": 63.4
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5026555435727",
   "titulo": "Red Dead Redemption PS4 (SP)",
   "precio": 29.95,
@@ -31692,6 +31660,38 @@
   "historial": [
    [
     "2026-12-08",
+    29.95
+   ]
+  ],
+  "ahorro": 13.0,
+  "puntos": 63.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635621832",
+  "titulo": "Blueys Quest for the Gold Pen Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/185067-blueys_quest_for_the_gold_pen_switch_2_sp_249680-5056635621832.html",
+  "precio_antes": 42.95,
+  "imagen": "https://www.todoconsolas.com/392424-large_default/blueys_quest_for_the_gold_pen_switch_2_sp_249680.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5056635621832",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ec10f859",
+  "slug": "blueys-quest-for-the-gold-pen-switch-2-sp-ec10f859",
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 30,
+  "minimo_historico": false,
+  "visto": "2026-12-20T00:55:48.097578+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
     29.95
    ]
   ],
@@ -40759,70 +40759,6 @@
   "puntos": 49.9
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635621924",
-  "titulo": "Blueys Quest for the Gold Pen PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/185065-blueys_quest_for_the_gold_pen_ps5_sp_249678-5056635621924.html",
-  "precio_antes": 33.95,
-  "imagen": "https://www.todoconsolas.com/392422-large_default/blueys_quest_for_the_gold_pen_ps5_sp_249678.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635621924",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "64be5461",
-  "slug": "blueys-quest-for-the-gold-pen-ps5-sp-64be5461",
-  "precio_ref": 33.95,
-  "ref": "pvp",
-  "descuento": 27,
-  "minimo_historico": false,
-  "visto": "2026-12-19T12:48:41.193872+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    24.95
-   ]
-  ],
-  "ahorro": 9.0,
-  "puntos": 49.8
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635621993",
-  "titulo": "Blueys Quest for the Gold Pen PS4 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps4/185064-blueys_quest_for_the_gold_pen_ps4_sp_249677-5056635621993.html",
-  "precio_antes": 33.95,
-  "imagen": "https://www.todoconsolas.com/392421-large_default/blueys_quest_for_the_gold_pen_ps4_sp_249677.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "5056635621993",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d8b1412d",
-  "slug": "blueys-quest-for-the-gold-pen-ps4-sp-d8b1412d",
-  "precio_ref": 33.95,
-  "ref": "pvp",
-  "descuento": 27,
-  "minimo_historico": false,
-  "visto": "2026-12-19T12:48:41.193970+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    24.95
-   ]
-  ],
-  "ahorro": 9.0,
-  "puntos": 49.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "79062",
   "titulo": "Paleo Pines",
@@ -40898,6 +40834,70 @@
    ]
   ],
   "ahorro": 6.95,
+  "puntos": 49.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635621924",
+  "titulo": "Blueys Quest for the Gold Pen PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/185065-blueys_quest_for_the_gold_pen_ps5_sp_249678-5056635621924.html",
+  "precio_antes": 33.95,
+  "imagen": "https://www.todoconsolas.com/392422-large_default/blueys_quest_for_the_gold_pen_ps5_sp_249678.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635621924",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "64be5461",
+  "slug": "blueys-quest-for-the-gold-pen-ps5-sp-64be5461",
+  "precio_ref": 33.95,
+  "ref": "pvp",
+  "descuento": 27,
+  "minimo_historico": false,
+  "visto": "2026-12-20T00:55:48.097472+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    24.95
+   ]
+  ],
+  "ahorro": 9.0,
+  "puntos": 49.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635621993",
+  "titulo": "Blueys Quest for the Gold Pen PS4 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps4/185064-blueys_quest_for_the_gold_pen_ps4_sp_249677-5056635621993.html",
+  "precio_antes": 33.95,
+  "imagen": "https://www.todoconsolas.com/392421-large_default/blueys_quest_for_the_gold_pen_ps4_sp_249677.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "5056635621993",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d8b1412d",
+  "slug": "blueys-quest-for-the-gold-pen-ps4-sp-d8b1412d",
+  "precio_ref": 33.95,
+  "ref": "pvp",
+  "descuento": 27,
+  "minimo_historico": false,
+  "visto": "2026-12-20T00:55:48.097512+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    24.95
+   ]
+  ],
+  "ahorro": 9.0,
   "puntos": 49.8
  },
  {
@@ -52462,34 +52462,34 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635629418",
-  "titulo": "Minecraft Dungeons II Deluxe Edition KC Switch (SP)",
-  "precio": 34.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/208837-minecraft_dungeons_ii_deluxe_edition_kc_switch_sp_274886-5056635629418.html",
-  "precio_antes": 43.95,
-  "imagen": "https://www.todoconsolas.com/434862-large_default/minecraft_dungeons_ii_deluxe_edition_kc_switch_sp_274886.jpg",
+  "id_tienda": "5056635623102",
+  "titulo": "The Disney Afternoon Collection Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/193152-the_disney_afternoon_collection_switch_2_sp_258057-5056635623102.html",
+  "precio_antes": 37.95,
+  "imagen": "https://www.todoconsolas.com/383288-large_default/the_disney_afternoon_collection_switch_2_sp_258057.jpg",
   "categoria": "Videojuegos",
   "plataforma": "",
-  "ean": "5056635629418",
+  "ean": "5056635623102",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "aaa8345b",
-  "slug": "minecraft-dungeons-ii-deluxe-edition-kc-switch-sp-aaa8345b",
-  "precio_ref": 43.95,
+  "clave": "2de66974",
+  "slug": "the-disney-afternoon-collection-switch-2-sp-2de66974",
+  "precio_ref": 37.95,
   "ref": "pvp",
-  "descuento": 20,
+  "descuento": 21,
   "minimo_historico": false,
-  "visto": "2026-12-19T12:48:41.192638+00:00",
-  "desde": "2026-12-18",
+  "visto": "2026-12-19T20:04:18.529246+00:00",
+  "desde": "2026-12-14",
   "historial": [
    [
-    "2026-12-18",
-    34.95
+    "2026-12-14",
+    29.95
    ]
   ],
-  "ahorro": 9.0,
+  "ahorro": 8.0,
   "puntos": 36.9
  },
  {
@@ -52513,7 +52513,7 @@
   "ref": "pvp",
   "descuento": 21,
   "minimo_historico": false,
-  "visto": "2026-12-19T12:48:41.193913+00:00",
+  "visto": "2026-12-20T00:55:48.097488+00:00",
   "desde": "2026-12-18",
   "historial": [
    [
@@ -52545,7 +52545,7 @@
   "ref": "pvp",
   "descuento": 21,
   "minimo_historico": false,
-  "visto": "2026-12-19T12:48:41.194529+00:00",
+  "visto": "2026-12-20T00:55:48.097688+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -52577,39 +52577,7 @@
   "ref": "pvp",
   "descuento": 21,
   "minimo_historico": false,
-  "visto": "2026-12-19T12:48:41.194574+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    29.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 36.9
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635623102",
-  "titulo": "The Disney Afternoon Collection Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/193152-the_disney_afternoon_collection_switch_2_sp_258057-5056635623102.html",
-  "precio_antes": 37.95,
-  "imagen": "https://www.todoconsolas.com/383288-large_default/the_disney_afternoon_collection_switch_2_sp_258057.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635623102",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2de66974",
-  "slug": "the-disney-afternoon-collection-switch-2-sp-2de66974",
-  "precio_ref": 37.95,
-  "ref": "pvp",
-  "descuento": 21,
-  "minimo_historico": false,
-  "visto": "2026-12-19T20:04:18.529246+00:00",
+  "visto": "2026-12-20T00:55:48.097704+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -56170,70 +56138,6 @@
   "puntos": 33.5
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635619501",
-  "titulo": "MARVEL Cosmic Invasion Switch 2 (SP)",
-  "precio": 34.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/186895-marvel_cosmic_invasion_switch_2_sp_251640-5056635619501.html",
-  "precio_antes": 42.95,
-  "imagen": "https://www.todoconsolas.com/377708-large_default/marvel_cosmic_invasion_switch_2_sp_251640.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635619501",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2e5304ce",
-  "slug": "marvel-cosmic-invasion-switch-2-sp-2e5304ce",
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-19T12:48:41.193725+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    34.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 33.4
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635628695",
-  "titulo": "Wanderstop Switch 2 (SP)",
-  "precio": 34.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/202016-wanderstop_switch_2_sp_267376-5056635628695.html",
-  "precio_antes": 42.95,
-  "imagen": "https://www.todoconsolas.com/408980-large_default/wanderstop_switch_2_sp_267376.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635628695",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fb88b1c0",
-  "slug": "wanderstop-switch-2-sp-fb88b1c0",
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-19T12:48:41.194362+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    34.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 33.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "84588",
   "titulo": "My Little Pony: Misterio en los Altos de Céfiro",
@@ -56370,6 +56274,70 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-19T21:19:05.374845+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    34.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 33.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635619501",
+  "titulo": "MARVEL Cosmic Invasion Switch 2 (SP)",
+  "precio": 34.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/186895-marvel_cosmic_invasion_switch_2_sp_251640-5056635619501.html",
+  "precio_antes": 42.95,
+  "imagen": "https://www.todoconsolas.com/377708-large_default/marvel_cosmic_invasion_switch_2_sp_251640.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5056635619501",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2e5304ce",
+  "slug": "marvel-cosmic-invasion-switch-2-sp-2e5304ce",
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-20T00:55:48.097411+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    34.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 33.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635628695",
+  "titulo": "Wanderstop Switch 2 (SP)",
+  "precio": 34.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/202016-wanderstop_switch_2_sp_267376-5056635628695.html",
+  "precio_antes": 42.95,
+  "imagen": "https://www.todoconsolas.com/408980-large_default/wanderstop_switch_2_sp_267376.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5056635628695",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fb88b1c0",
+  "slug": "wanderstop-switch-2-sp-fb88b1c0",
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-20T00:55:48.097652+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -59389,70 +59357,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635623188",
-  "titulo": "The Disney Afternoon Collection Switch (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/193151-the_disney_afternoon_collection_switch_sp_258056-5056635623188.html",
-  "precio_antes": 30.95,
-  "imagen": "https://www.todoconsolas.com/383285-large_default/the_disney_afternoon_collection_switch_sp_258056.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635623188",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "858ecaa2",
-  "slug": "the-disney-afternoon-collection-switch-sp-858ecaa2",
-  "precio_ref": 30.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-19T12:48:41.191766+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    24.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 29.6
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635622259",
-  "titulo": "The Rogue Prince of Persia PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/186913-the_rogue_prince_of_persia_ps5_sp_251744-5056635622259.html",
-  "precio_antes": 30.95,
-  "imagen": "https://www.todoconsolas.com/401504-large_default/the_rogue_prince_of_persia_ps5_sp_251744.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635622259",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e4ac4180",
-  "slug": "the-rogue-prince-of-persia-ps5-sp-e4ac4180",
-  "precio_ref": 30.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-19T12:48:41.192698+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    24.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 29.6
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635622167",
   "titulo": "The Rogue Prince of Persia KC Switch 2 (SP)",
   "precio": 24.95,
@@ -59613,6 +59517,70 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-20T00:03:32.720017+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    24.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 29.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635623188",
+  "titulo": "The Disney Afternoon Collection Switch (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/193151-the_disney_afternoon_collection_switch_sp_258056-5056635623188.html",
+  "precio_antes": 30.95,
+  "imagen": "https://www.todoconsolas.com/383285-large_default/the_disney_afternoon_collection_switch_sp_258056.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5056635623188",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "858ecaa2",
+  "slug": "the-disney-afternoon-collection-switch-sp-858ecaa2",
+  "precio_ref": 30.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-20T00:55:48.096706+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    24.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 29.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635622259",
+  "titulo": "The Rogue Prince of Persia PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/186913-the_rogue_prince_of_persia_ps5_sp_251744-5056635622259.html",
+  "precio_antes": 30.95,
+  "imagen": "https://www.todoconsolas.com/401504-large_default/the_rogue_prince_of_persia_ps5_sp_251744.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635622259",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e4ac4180",
+  "slug": "the-rogue-prince-of-persia-ps5-sp-e4ac4180",
+  "precio_ref": 30.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-20T00:55:48.097060+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -60425,6 +60393,44 @@
  },
  {
   "tienda": "TodoConsolas",
+  "id_tienda": "5056635629586",
+  "titulo": "Two Point Hospital Full Health Collection PS5 (SP)",
+  "precio": 27.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/208067-two_point_hospital_full_health_collection_ps5_sp_274075-5056635629586.html",
+  "precio_antes": 33.95,
+  "imagen": "https://www.todoconsolas.com/426055-large_default/two_point_hospital_full_health_collection_ps5_sp_274075.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635629586",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4e449a21",
+  "slug": "two-point-hospital-full-health-collection-ps5-sp-4e449a21",
+  "precio_ref": 33.95,
+  "ref": "pvp",
+  "descuento": 18,
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-20T00:55:48.096531+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    27.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 28.0
+ },
+ {
+  "tienda": "TodoConsolas",
   "id_tienda": "5056635626295",
   "titulo": "Scott Pilgrim EX PS5 (SP)",
   "precio": 27.95,
@@ -60450,7 +60456,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-19T12:48:41.191392+00:00",
+  "visto": "2026-12-20T00:55:48.096594+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -60482,7 +60488,7 @@
   "ref": "pvp",
   "descuento": 18,
   "minimo_historico": false,
-  "visto": "2026-12-19T12:48:41.191591+00:00",
+  "visto": "2026-12-20T00:55:48.096655+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -60514,7 +60520,7 @@
   "ref": "pvp",
   "descuento": 18,
   "minimo_historico": false,
-  "visto": "2026-12-19T12:48:41.192750+00:00",
+  "visto": "2026-12-20T00:55:48.097078+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -60552,7 +60558,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-19T12:48:41.192841+00:00",
+  "visto": "2026-12-20T00:55:48.097114+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -60584,45 +60590,7 @@
   "ref": "pvp",
   "descuento": 18,
   "minimo_historico": false,
-  "visto": "2026-12-19T12:48:41.193813+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    27.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 28.0
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635629586",
-  "titulo": "Two Point Hospital Full Health Collection PS5 (SP)",
-  "precio": 27.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/208067-two_point_hospital_full_health_collection_ps5_sp_274075-5056635629586.html",
-  "precio_antes": 33.95,
-  "imagen": "https://www.todoconsolas.com/426055-large_default/two_point_hospital_full_health_collection_ps5_sp_274075.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635629586",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4e449a21",
-  "slug": "two-point-hospital-full-health-collection-ps5-sp-4e449a21",
-  "precio_ref": 33.95,
-  "ref": "pvp",
-  "descuento": 18,
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-19T12:48:41.194451+00:00",
+  "visto": "2026-12-20T00:55:48.097447+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -60660,7 +60628,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-19T12:48:41.194615+00:00",
+  "visto": "2026-12-20T00:55:48.097720+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -62768,38 +62736,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635621740",
-  "titulo": "Blueys Quest for the Gold Pen Switch (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/185066-blueys_quest_for_the_gold_pen_switch_sp_249679-5056635621740.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/392423-large_default/blueys_quest_for_the_gold_pen_switch_sp_249679.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635621740",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "689f783d",
-  "slug": "blueys-quest-for-the-gold-pen-switch-sp-689f783d",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "minimo_historico": false,
-  "visto": "2026-12-19T12:48:41.193685+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    24.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 24.4
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "8424365731041",
   "titulo": "Polloliebre y El Tesoro de Barbapico Switch (SP)",
   "precio": 24.95,
@@ -62824,6 +62760,38 @@
   "historial": [
    [
     "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 24.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635621740",
+  "titulo": "Blueys Quest for the Gold Pen Switch (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/185066-blueys_quest_for_the_gold_pen_switch_sp_249679-5056635621740.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/392423-large_default/blueys_quest_for_the_gold_pen_switch_sp_249679.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5056635621740",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "689f783d",
+  "slug": "blueys-quest-for-the-gold-pen-switch-sp-689f783d",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": false,
+  "visto": "2026-12-20T00:55:48.097393+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
     24.95
    ]
   ],
@@ -65474,7 +65442,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-19T12:48:41.192799+00:00",
+  "visto": "2026-12-20T00:55:48.097096+00:00",
   "desde": "2026-12-18",
   "historial": [
    [
