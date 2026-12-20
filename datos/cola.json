@@ -59389,44 +59389,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635621139",
-  "titulo": "Mouse P.I. for Hire PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/197573-mouse_p_i__for_hire_ps5_sp_262798-5056635621139.html",
-  "precio_antes": 30.95,
-  "imagen": "https://www.todoconsolas.com/396528-large_default/mouse_p_i__for_hire_ps5_sp_262798.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635621139",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "28e38903",
-  "slug": "mouse-p-i-for-hire-ps5-sp-28e38903",
-  "precio_ref": 30.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "otras": [
-   [
-    "Wakkap",
-    25.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-19T11:49:14.310199+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    24.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 29.6
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635623188",
   "titulo": "The Disney Afternoon Collection Switch (SP)",
   "precio": 24.95,
@@ -59613,6 +59575,44 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-19T21:19:05.375464+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    24.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 29.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635621139",
+  "titulo": "Mouse P.I. for Hire PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/197573-mouse_p_i__for_hire_ps5_sp_262798-5056635621139.html",
+  "precio_antes": 30.95,
+  "imagen": "https://www.todoconsolas.com/396528-large_default/mouse_p_i__for_hire_ps5_sp_262798.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635621139",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "28e38903",
+  "slug": "mouse-p-i-for-hire-ps5-sp-28e38903",
+  "precio_ref": 30.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "otras": [
+   [
+    "Wakkap",
+    25.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-20T00:03:32.720017+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
