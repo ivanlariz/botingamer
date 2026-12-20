@@ -236,44 +236,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "90424",
-  "titulo": "Looney Tunes: Wacky World of Sports",
-  "precio": 16.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-90424)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flooney-tunes-wacky-world-of-sports%2F90424)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/1MC2-PWQ4514524-fullhd_w1920_h1080_q75-looneytunesps4-1718790658.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5060968301941",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5dfde8b8",
-  "slug": "looney-tunes-wacky-world-of-sports-5dfde8b8",
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 62,
-  "otras": [
-   [
-    "Wakkap",
-    49.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-20T17:35:05.133933+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    16.99
-   ]
-  ],
-  "ahorro": 27.96,
-  "puntos": 208.7
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "82956",
   "titulo": "Under Night In-Birth II Sys:Celes",
   "precio": 19.99,
@@ -24155,6 +24117,45 @@
   "puntos": 75.9
  },
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_6671aa8c273055350b48421b_used",
+  "titulo": "Super Mario Party Jamboree - NSW - Standard - Used (segunda mano)",
+  "precio": 39.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998485096&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/6671aa8c273055350b48421a/swismoj.jpg",
+  "categoria": "game",
+  "plataforma": "",
+  "ean": "0045496512651",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1ed1f894",
+  "slug": "super-mario-party-jamboree-nsw-standard-used-segunda-mano-1ed1f894",
+  "precio_ref": 54.99,
+  "ref": "tienda",
+  "descuento": 27,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    54.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-20T21:18:50.108791+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    39.9
+   ]
+  ],
+  "ahorro": 15.09,
+  "puntos": 75.0
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1609292",
   "titulo": "Volante - Thrustmaster T598, Direct Drive, Compatible con Xbox Series; PC (Windows 10/11), 98W de Potencia Constante, 5 ms, Negro",
@@ -24175,7 +24176,7 @@
   "ref": "historial",
   "descuento": 17,
   "minimo_historico": true,
-  "visto": "2026-12-20T09:19:10.671923+00:00",
+  "visto": "2026-12-20T21:34:33.203775+00:00",
   "desde": "2026-12-18",
   "historial": [
    [
@@ -24220,45 +24221,6 @@
    ]
   ],
   "ahorro": 81.22,
-  "puntos": 75.0
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_6671aa8c273055350b48421b_used",
-  "titulo": "Super Mario Party Jamboree - NSW - Standard - Used (segunda mano)",
-  "precio": 39.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998485096&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/6671aa8c273055350b48421a/swismoj.jpg",
-  "categoria": "game",
-  "plataforma": "",
-  "ean": "0045496512651",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1ed1f894",
-  "slug": "super-mario-party-jamboree-nsw-standard-used-segunda-mano-1ed1f894",
-  "precio_ref": 54.99,
-  "ref": "tienda",
-  "descuento": 27,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    54.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-20T21:18:50.108791+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    39.9
-   ]
-  ],
-  "ahorro": 15.09,
   "puntos": 75.0
  },
  {
@@ -31056,7 +31018,7 @@
   "ref": "historial",
   "descuento": 17,
   "minimo_historico": true,
-  "visto": "2026-12-20T09:19:10.678054+00:00",
+  "visto": "2026-12-20T21:34:33.187917+00:00",
   "desde": "2026-12-18",
   "historial": [
    [
@@ -33098,7 +33060,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-20T09:19:10.669324+00:00",
+  "visto": "2026-12-20T21:34:33.201217+00:00",
   "desde": "2026-12-18",
   "historial": [
    [
@@ -42915,58 +42877,6 @@
   "puntos": 48.2
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1604648",
-  "titulo": "Pedales Gaming - Thrustmaster Raceline Pedals III, 3 Modulares y Ajustables, Sensores Magnéticos, PS5, PS4, Xbox Series X S, One PC",
-  "precio": 98.35,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1604648)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_pedal-gaming-thrustmaster-raceline-pedals-iii-para-ps5-ps4-xbox-series-xbox-one-y-pc-negro-1604648.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_160832080/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3362934004606",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "152d1a3d",
-  "slug": "pedales-gaming-thrustmaster-raceline-pedals-iii-3-modulares-152d1a3d",
-  "precio_ref": 117.5,
-  "ref": "historial",
-  "descuento": 16,
-  "minimo_historico": true,
-  "visto": "2026-12-20T09:19:10.692671+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-04",
-    119.0
-   ],
-   [
-    "2026-12-13",
-    98.35
-   ],
-   [
-    "2026-12-15",
-    119.0
-   ],
-   [
-    "2026-12-17",
-    116.0
-   ],
-   [
-    "2026-12-18",
-    119.0
-   ],
-   [
-    "2026-12-18",
-    98.35
-   ]
-  ],
-  "ahorro": 19.15,
-  "puntos": 48.1
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_682379351085b800104c8139",
   "titulo": "Dragon Ball Z Kakarot Daima Edition - PS5 - Standard",
@@ -43003,6 +42913,58 @@
    ]
   ],
   "ahorro": 10.09,
+  "puntos": 48.1
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1604648",
+  "titulo": "Pedales Gaming - Thrustmaster Raceline Pedals III, 3 Modulares y Ajustables, Sensores Magnéticos, PS5, PS4, Xbox Series X S, One PC",
+  "precio": 98.35,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1604648)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_pedal-gaming-thrustmaster-raceline-pedals-iii-para-ps5-ps4-xbox-series-xbox-one-y-pc-negro-1604648.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_160832080/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "3362934004606",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "152d1a3d",
+  "slug": "pedales-gaming-thrustmaster-raceline-pedals-iii-3-modulares-152d1a3d",
+  "precio_ref": 117.5,
+  "ref": "historial",
+  "descuento": 16,
+  "minimo_historico": true,
+  "visto": "2026-12-20T21:34:33.182066+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    119.0
+   ],
+   [
+    "2026-12-13",
+    98.35
+   ],
+   [
+    "2026-12-15",
+    119.0
+   ],
+   [
+    "2026-12-17",
+    116.0
+   ],
+   [
+    "2026-12-18",
+    119.0
+   ],
+   [
+    "2026-12-18",
+    98.35
+   ]
+  ],
+  "ahorro": 19.15,
   "puntos": 48.1
  },
  {
@@ -44932,7 +44894,7 @@
   "ref": "historial",
   "descuento": 16,
   "minimo_historico": true,
-  "visto": "2026-12-20T09:19:10.678340+00:00",
+  "visto": "2026-12-20T21:34:33.188219+00:00",
   "desde": "2026-12-18",
   "historial": [
    [
@@ -59249,82 +59211,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635630438",
-  "titulo": "Stupid Never Dies PS5 (SP)",
-  "precio": 34.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/209140-stupid_never_dies_ps5_sp_275340-5056635630438.html",
-  "precio_antes": 42.95,
-  "imagen": "https://www.todoconsolas.com/430122-large_default/stupid_never_dies_ps5_sp_275340.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635630438",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "867a93af",
-  "slug": "stupid-never-dies-ps5-sp-867a93af",
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "otras": [
-   [
-    "Wakkap",
-    42.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-20T09:19:10.763773+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    34.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 33.4
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635617996",
-  "titulo": "Mortal Kombat: Legacy Kollection PS5 (SP)",
-  "precio": 34.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/176935-mortal_kombat__legacy_kollection_ps5_sp_241285-5056635617996.html",
-  "precio_antes": 42.95,
-  "imagen": "https://www.todoconsolas.com/375273-large_default/mortal_kombat__legacy_kollection_ps5_sp_241285.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635617996",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b5c5fa93",
-  "slug": "mortal-kombat-legacy-kollection-ps5-sp-b5c5fa93",
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-20T09:19:10.764651+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    34.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 33.4
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635628695",
   "titulo": "Wanderstop Switch 2 (SP)",
   "precio": 34.95,
@@ -59496,6 +59382,82 @@
   "descuento": 19,
   "minimo_historico": false,
   "visto": "2026-12-20T20:37:04.016064+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    34.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 33.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635630438",
+  "titulo": "Stupid Never Dies PS5 (SP)",
+  "precio": 34.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/209140-stupid_never_dies_ps5_sp_275340-5056635630438.html",
+  "precio_antes": 42.95,
+  "imagen": "https://www.todoconsolas.com/430122-large_default/stupid_never_dies_ps5_sp_275340.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635630438",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "867a93af",
+  "slug": "stupid-never-dies-ps5-sp-867a93af",
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "otras": [
+   [
+    "Wakkap",
+    42.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-20T21:34:33.278341+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    34.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 33.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635617996",
+  "titulo": "Mortal Kombat: Legacy Kollection PS5 (SP)",
+  "precio": 34.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/176935-mortal_kombat__legacy_kollection_ps5_sp_241285-5056635617996.html",
+  "precio_antes": 42.95,
+  "imagen": "https://www.todoconsolas.com/375273-large_default/mortal_kombat__legacy_kollection_ps5_sp_241285.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635617996",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b5c5fa93",
+  "slug": "mortal-kombat-legacy-kollection-ps5-sp-b5c5fa93",
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-20T21:34:33.279173+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -62724,76 +62686,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635622938",
-  "titulo": "Rayman 30th Anniversary Edition PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/194545-rayman_30th_anniversary_edition_ps5_sp_259523-5056635622938.html",
-  "precio_antes": 30.95,
-  "imagen": "https://www.todoconsolas.com/387315-large_default/rayman_30th_anniversary_edition_ps5_sp_259523.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635622938",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "793a724b",
-  "slug": "rayman-30th-anniversary-edition-ps5-sp-793a724b",
-  "precio_ref": 30.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-20T09:19:10.764179+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    24.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 29.6
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635627476",
-  "titulo": "Moomintroll: La Calidez del Invierno PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/203340-moomintroll__la_calidez_del_invierno_ps5_sp_268928-5056635627476.html",
-  "precio_antes": 30.95,
-  "imagen": "https://www.todoconsolas.com/412671-large_default/moomintroll__la_calidez_del_invierno_ps5_sp_268928.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635627476",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "249a1828",
-  "slug": "moomintroll-la-calidez-del-invierno-ps5-sp-249a1828",
-  "precio_ref": 30.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-20T09:19:10.765211+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    24.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 29.6
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635621139",
   "titulo": "Mouse P.I. for Hire PS5 (SP)",
   "precio": 24.95,
@@ -62948,6 +62840,76 @@
   "descuento": 19,
   "minimo_historico": false,
   "visto": "2026-12-20T17:03:39.102412+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    24.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 29.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635622938",
+  "titulo": "Rayman 30th Anniversary Edition PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/194545-rayman_30th_anniversary_edition_ps5_sp_259523-5056635622938.html",
+  "precio_antes": 30.95,
+  "imagen": "https://www.todoconsolas.com/387315-large_default/rayman_30th_anniversary_edition_ps5_sp_259523.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635622938",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "793a724b",
+  "slug": "rayman-30th-anniversary-edition-ps5-sp-793a724b",
+  "precio_ref": 30.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-20T21:34:33.278735+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    24.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 29.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635627476",
+  "titulo": "Moomintroll: La Calidez del Invierno PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/203340-moomintroll__la_calidez_del_invierno_ps5_sp_268928-5056635627476.html",
+  "precio_antes": 30.95,
+  "imagen": "https://www.todoconsolas.com/412671-large_default/moomintroll__la_calidez_del_invierno_ps5_sp_268928.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635627476",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "249a1828",
+  "slug": "moomintroll-la-calidez-del-invierno-ps5-sp-249a1828",
+  "precio_ref": 30.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-20T21:34:33.279732+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -63925,72 +63887,6 @@
   "puntos": 27.9
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1598267",
-  "titulo": "Funda + Protector pantalla - Nintendo Case, Para Switch 2, Negro",
-  "precio": 19.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1598267)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_funda-protector-pantalla-nintendo-switch-2-negro-1598267.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_152254831/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0045496321437",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5383c0dc",
-  "slug": "funda-protector-pantalla-nintendo-case-para-switch-2-negro-5383c0dc",
-  "precio_ref": 23.99,
-  "ref": "historial",
-  "descuento": 17,
-  "otras": [
-   [
-    "Wakkap",
-    26.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-20T09:19:10.670858+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-04",
-    24.99
-   ],
-   [
-    "2026-12-11",
-    25.9
-   ],
-   [
-    "2026-12-13",
-    21.4
-   ],
-   [
-    "2026-12-15",
-    25.9
-   ],
-   [
-    "2026-12-16",
-    25.99
-   ],
-   [
-    "2026-12-16",
-    19.9
-   ],
-   [
-    "2026-12-18",
-    22.99
-   ],
-   [
-    "2026-12-18",
-    19.9
-   ]
-  ],
-  "ahorro": 4.09,
-  "puntos": 27.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "19071",
   "titulo": "For Honor",
@@ -64084,6 +63980,72 @@
    ]
   ],
   "ahorro": 3.0,
+  "puntos": 27.7
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1598267",
+  "titulo": "Funda + Protector pantalla - Nintendo Case, Para Switch 2, Negro",
+  "precio": 19.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1598267)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_funda-protector-pantalla-nintendo-switch-2-negro-1598267.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_152254831/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0045496321437",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5383c0dc",
+  "slug": "funda-protector-pantalla-nintendo-case-para-switch-2-negro-5383c0dc",
+  "precio_ref": 23.99,
+  "ref": "historial",
+  "descuento": 17,
+  "otras": [
+   [
+    "Wakkap",
+    26.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-20T21:34:33.202693+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    24.99
+   ],
+   [
+    "2026-12-11",
+    25.9
+   ],
+   [
+    "2026-12-13",
+    21.4
+   ],
+   [
+    "2026-12-15",
+    25.9
+   ],
+   [
+    "2026-12-16",
+    25.99
+   ],
+   [
+    "2026-12-16",
+    19.9
+   ],
+   [
+    "2026-12-18",
+    22.99
+   ],
+   [
+    "2026-12-18",
+    19.9
+   ]
+  ],
+  "ahorro": 4.09,
   "puntos": 27.7
  },
  {
@@ -64709,44 +64671,6 @@
   "puntos": 26.8
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056208827142",
-  "titulo": "Valor Mortis PS5 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/204320-valor_mortis_ps5_sp_269904-5056208827142.html",
-  "precio_antes": 35.95,
-  "imagen": "https://www.todoconsolas.com/415121-large_default/valor_mortis_ps5_sp_269904.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056208827142",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "13de0007",
-  "slug": "valor-mortis-ps5-sp-13de0007",
-  "precio_ref": 35.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-20T09:19:10.763217+00:00",
-  "desde": "2026-12-16",
-  "historial": [
-   [
-    "2026-12-16",
-    29.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 26.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "65038",
   "titulo": "Figura POP! Takemura Cyberpunk 2077",
@@ -64853,6 +64777,44 @@
    ]
   ],
   "ahorro": 10.09,
+  "puntos": 26.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056208827142",
+  "titulo": "Valor Mortis PS5 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/204320-valor_mortis_ps5_sp_269904-5056208827142.html",
+  "precio_antes": 35.95,
+  "imagen": "https://www.todoconsolas.com/415121-large_default/valor_mortis_ps5_sp_269904.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056208827142",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "13de0007",
+  "slug": "valor-mortis-ps5-sp-13de0007",
+  "precio_ref": 35.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-20T21:34:33.277872+00:00",
+  "desde": "2026-12-16",
+  "historial": [
+   [
+    "2026-12-16",
+    29.95
+   ]
+  ],
+  "ahorro": 6.0,
   "puntos": 26.5
  },
  {
@@ -67412,38 +67374,6 @@
   "puntos": 23.5
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "8721082792561",
-  "titulo": "Nine Sols Switch (SP)",
-  "precio": 33.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/185903-nine_sols_switch_sp_250779-8721082792561.html",
-  "precio_antes": 39.95,
-  "imagen": "https://www.todoconsolas.com/405150-large_default/nine_sols_switch_sp_250779.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "8721082792561",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3521adf6",
-  "slug": "nine-sols-switch-sp-3521adf6",
-  "precio_ref": 39.95,
-  "ref": "pvp",
-  "descuento": 15,
-  "minimo_historico": false,
-  "visto": "2026-12-20T09:19:10.763638+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    33.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 23.4
- },
- {
   "tienda": "Amazon",
   "id_tienda": "B0BLY7727T",
   "titulo": "Mcbazel Vertical Ventilador para Xbox Series S, 3 Velocidades Horizontal",
@@ -67497,6 +67427,38 @@
   "descuento": 15,
   "minimo_historico": false,
   "visto": "2026-12-20T20:37:04.018870+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    33.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 23.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8721082792561",
+  "titulo": "Nine Sols Switch (SP)",
+  "precio": 33.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/185903-nine_sols_switch_sp_250779-8721082792561.html",
+  "precio_antes": 39.95,
+  "imagen": "https://www.todoconsolas.com/405150-large_default/nine_sols_switch_sp_250779.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "8721082792561",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3521adf6",
+  "slug": "nine-sols-switch-sp-3521adf6",
+  "precio_ref": 39.95,
+  "ref": "pvp",
+  "descuento": 15,
+  "minimo_historico": false,
+  "visto": "2026-12-20T21:34:33.278191+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
