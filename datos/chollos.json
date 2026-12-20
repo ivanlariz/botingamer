@@ -1,5 +1,38 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555435727",
+  "titulo": "Red Dead Redemption PS4 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps4/119552-red_dead_redemption_ps4_sp_183782-5026555435727.html",
+  "precio_antes": 42.95,
+  "imagen": "https://www.todoconsolas.com/423148-large_default/red_dead_redemption_ps4_sp_183782.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "5026555435727",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8a33bf66",
+  "slug": "red-dead-redemption-ps4-sp-8a33bf66",
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 30,
+  "otras": [
+   [
+    "Wakkap",
+    49.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-19T23:03:49.873923+00:00",
+  "desde": "2026-12-08",
+  "ahorro": 13.0,
+  "puntos": 63.4,
+  "publicado": "2026-12-20T10:48:57.488578+01:00"
+ },
+ {
   "tienda": "Instant Gaming",
   "id_tienda": "14238",
   "titulo": "Hot Wheels Unleashed 2 Turbocharged - PC (Steam)",
@@ -13287,33 +13320,6 @@
   "ahorro": 10.0,
   "puntos": 79.1,
   "publicado": "2026-12-09T23:48:23.106212+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555435727",
-  "titulo": "Red Dead Redemption PS4 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps4/119552-red_dead_redemption_ps4_sp_183782-5026555435727.html",
-  "precio_antes": 42.95,
-  "imagen": "https://www.todoconsolas.com/423148-large_default/red_dead_redemption_ps4_sp_183782.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "5026555435727",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8a33bf66",
-  "slug": "red-dead-redemption-ps4-sp-8a33bf66",
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 30,
-  "minimo_historico": false,
-  "visto": "2026-12-09T19:03:13.402135+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 13.0,
-  "puntos": 79.2,
-  "publicado": "2026-12-09T23:03:09.602101+01:00"
  },
  {
   "tienda": "TodoConsolas",
