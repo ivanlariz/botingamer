@@ -54083,6 +54083,38 @@
   "puntos": 36.6
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0CD2RBQ68",
+  "titulo": "Videojuego PlayStation 4 Ubisoft Assassin's Creed Mirage",
+  "precio": 14.79,
+  "url_afiliado": "https://www.amazon.es/dp/B0CD2RBQ68?tag=botingamer-21",
+  "precio_antes": 18.99,
+  "imagen": "https://m.media-amazon.com/images/I/81tSe7S313L._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7eca86fe",
+  "slug": "videojuego-playstation-4-ubisoft-assassin-s-creed-mirage-7eca86fe",
+  "precio_ref": 18.99,
+  "ref": "pvp",
+  "descuento": 22,
+  "minimo_historico": false,
+  "visto": "2026-12-20T18:36:38.736785+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-18",
+    14.79
+   ]
+  ],
+  "ahorro": 4.2,
+  "puntos": 36.3
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "23909",
   "titulo": "I Am Setsuna",
