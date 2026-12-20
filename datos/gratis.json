@@ -2,28 +2,28 @@
  "epic": [
   {
    "id": "epic-81a75596086e4f83892d91474be74590",
+   "titulo": "Graveyard Keeper",
+   "tienda": "Epic Games Store",
+   "plataforma": "PC",
+   "imagen": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png?w=640&h=360&resize=1",
+   "url": "https://store.epicgames.com/es-ES/p/graveyard-keeper-fa5116",
+   "valor": null,
+   "desde": "2026-12-20T16:00:00.000Z",
+   "hasta": "2026-12-21T16:00:00.000Z",
+   "estado": "ahora",
+   "desc": ""
+  },
+  {
+   "id": "epic-74af9838712c44f7a8c3fd70a42b8acb",
    "titulo": "Juego misterioso de Epic",
    "tienda": "Epic Games Store",
    "plataforma": "PC",
    "imagen": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5?w=640&h=360&resize=1",
    "url": "https://store.epicgames.com/es-ES/free-games",
    "valor": null,
-   "desde": "2026-12-20T16:00:00.000Z",
-   "hasta": "2026-12-21T16:00:00.000Z",
+   "desde": "2026-12-21T16:00:00.000Z",
+   "hasta": "2026-12-22T16:00:00.000Z",
    "estado": "pronto",
-   "desc": ""
-  },
-  {
-   "id": "epic-72467132b3e742c79481a79eaf6c9acc",
-   "titulo": "1000xRESIST",
-   "tienda": "Epic Games Store",
-   "plataforma": "PC",
-   "imagen": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg?w=640&h=360&resize=1",
-   "url": "https://store.epicgames.com/es-ES/p/1000xresist-fd0537",
-   "valor": null,
-   "desde": "2026-12-19T16:00:00.000Z",
-   "hasta": "2026-12-20T16:00:00.000Z",
-   "estado": "ahora",
    "desc": ""
   }
  ],
@@ -38,19 +38,6 @@
    "valor": 4.49,
    "desde": "2026-12-19T18:55:28Z",
    "hasta": null,
-   "estado": "ahora",
-   "desc": ""
-  },
-  {
-   "id": "gp-3896",
-   "titulo": "Vampire Party",
-   "tienda": "Steam",
-   "plataforma": "PC",
-   "imagen": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
-   "url": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
-   "valor": 1.99,
-   "desde": "2026-12-18T12:18:18Z",
-   "hasta": "2026-12-20T23:59:00Z",
    "estado": "ahora",
    "desc": ""
   },
@@ -81,5 +68,5 @@
    "desc": ""
   }
  ],
- "leido": "2026-12-20T14:48:57.854705+00:00"
+ "leido": "2026-12-20T18:05:00.489211+00:00"
 }
