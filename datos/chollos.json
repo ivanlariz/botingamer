@@ -1,5 +1,38 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "78738",
+  "titulo": "Goodbye World",
+  "precio": 11.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78738)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fgoodbye-world%2F78738)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/KXC7-QQ2J445814-fullhd_w1920_h1080_q75-goodbyeworld-1681891329.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5060997480273",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5c8284cc",
+  "slug": "goodbye-world-5c8284cc",
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 66,
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-20T17:35:05.102776+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 22.96,
+  "puntos": 209.6,
+  "publicado": "2026-12-20T21:37:05.803395+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B09ZXM9GPH",
   "titulo": "tomtoc Bolsa para Steam Deck, Switch 2, ROG Ally y Consolas Portátiles",
@@ -11440,39 +11473,6 @@
   "ahorro": 27.96,
   "puntos": 208.7,
   "publicado": "2026-12-13T16:17:55.267370+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "78738",
-  "titulo": "Goodbye World",
-  "precio": 11.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78738)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fgoodbye-world%2F78738)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/KXC7-QQ2J445814-fullhd_w1920_h1080_q75-goodbyeworld-1681891329.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5060997480273",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5c8284cc",
-  "slug": "goodbye-world-5c8284cc",
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 66,
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-13T05:32:54.471128+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 22.96,
-  "puntos": 209.6,
-  "publicado": "2026-12-13T15:33:16.132729+01:00"
  },
  {
   "tienda": "Xtralife",
