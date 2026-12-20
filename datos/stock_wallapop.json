@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-20T15:03:38.164986+00:00",
+ "cuando": "2026-12-20T15:19:08.077590+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 692,
-   "anuncios": 78
-  },
-  "PS5 Digital": {
-   "mediana": 695,
-   "anuncios": 23
+   "mediana": 700,
+   "anuncios": 71
   },
   "PS5 Pro": {
-   "mediana": 1244,
-   "anuncios": 6
+   "mediana": 1199,
+   "anuncios": 9
+  },
+  "PS5 Digital": {
+   "mediana": 700,
+   "anuncios": 22
   }
  },
  "anuncios": {
@@ -6976,6 +6976,21 @@
    "subido": 1797775698583,
    "segunda_mano": true,
    "detectado": "2026-12-20T14:36:30.336801+00:00"
+  },
+  "3zlmol01gqjx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zlmol01gqjx",
+   "titulo": "Ps5 Slim sin disquetera con mando",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-sin-disquetera-con-mando-1336492869",
+   "ciudad": "Dos Hermanas",
+   "valoraciones": 12,
+   "ventas": 30,
+   "nota": null,
+   "subido": 1797777802074,
+   "segunda_mano": true,
+   "detectado": "2026-12-20T15:19:08.077590+00:00"
   }
  }
 }
