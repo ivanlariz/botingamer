@@ -33,38 +33,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "83343",
-  "titulo": "South Park Snow Day! Edición Coleccionista",
-  "precio": 99.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-83343)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsouth-park-snow-day-edicion-coleccionista%2F83343)",
-  "precio_antes": 199.95,
-  "imagen": "https://static.xtralife.com/conversions/0MCW-5K4R476046-fullhd_w1920_h1080_q75-southparksnowdaycollector-1706630432.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "9120131601196",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c381c2f5",
-  "slug": "south-park-snow-day-edicion-coleccionista-c381c2f5",
-  "precio_ref": 199.95,
-  "ref": "pvp",
-  "descuento": 50,
-  "minimo_historico": false,
-  "visto": "2026-12-20T01:34:16.013623+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    99.99
-   ]
-  ],
-  "ahorro": 99.96,
-  "puntos": 230.7
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "83345",
   "titulo": "South Park Snow Day! Edición Coleccionista",
   "precio": 99.99,
@@ -16242,6 +16210,42 @@
   ],
   "ahorro": 30.04,
   "puntos": 92.8
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0F7HN3NP4",
+  "titulo": "Project Motor Racing - PS5",
+  "precio": 18.9,
+  "url_afiliado": "https://www.amazon.es/dp/B0F7HN3NP4?tag=botingamer-21",
+  "precio_antes": 29.99,
+  "imagen": "https://m.media-amazon.com/images/I/81F6duW7w-L._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b652ffe7",
+  "slug": "project-motor-racing-ps5-b652ffe7",
+  "precio_ref": 29.99,
+  "ref": "pvp",
+  "descuento": 37,
+  "minimo_historico": true,
+  "visto": "2026-12-20T08:36:46.529289+00:00",
+  "desde": "2026-12-20",
+  "historial": [
+   [
+    "2026-12-15",
+    19.9
+   ],
+   [
+    "2026-12-20",
+    18.9
+   ]
+  ],
+  "ahorro": 11.09,
+  "puntos": 92.2
  },
  {
   "tienda": "Xtralife",
@@ -64359,6 +64363,50 @@
   "puntos": 26.3
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0DV9XSQX8",
+  "titulo": "WWE 2K25 PS5",
+  "precio": 17.49,
+  "url_afiliado": "https://www.amazon.es/dp/B0DV9XSQX8?tag=botingamer-21",
+  "precio_antes": 21.16,
+  "imagen": "https://m.media-amazon.com/images/I/81jEnCTZrnL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6cda12cc",
+  "slug": "wwe-2k25-ps5-6cda12cc",
+  "precio_ref": 21.16,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": true,
+  "visto": "2026-12-20T08:36:46.529121+00:00",
+  "desde": "2026-12-20",
+  "historial": [
+   [
+    "2026-12-15",
+    18.43
+   ],
+   [
+    "2026-12-17",
+    19.12
+   ],
+   [
+    "2026-12-17",
+    19.11
+   ],
+   [
+    "2026-12-20",
+    17.49
+   ]
+  ],
+  "ahorro": 3.67,
+  "puntos": 26.2
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "77938",
   "titulo": "Figura POP! Adam Warlock Guardianes de la Galaxia Volumen 3 Marvel 9cm",
@@ -66532,6 +66580,38 @@
    ]
   ],
   "ahorro": 6.0,
+  "puntos": 23.4
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0BLY7727T",
+  "titulo": "Mcbazel Vertical Ventilador para Xbox Series S, 3 Velocidades Horizontal",
+  "precio": 21.24,
+  "url_afiliado": "https://www.amazon.es/dp/B0BLY7727T?tag=botingamer-21",
+  "precio_antes": 24.99,
+  "imagen": "https://m.media-amazon.com/images/I/61m7dn26AJL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "bf7a0196",
+  "slug": "mcbazel-vertical-ventilador-para-xbox-series-s-3-velocidades-bf7a0196",
+  "precio_ref": 24.99,
+  "ref": "pvp",
+  "descuento": 15,
+  "minimo_historico": false,
+  "visto": "2026-12-20T08:36:46.529794+00:00",
+  "desde": "2026-12-15",
+  "historial": [
+   [
+    "2026-12-15",
+    21.24
+   ]
+  ],
+  "ahorro": 3.75,
   "puntos": 23.4
  },
  {
