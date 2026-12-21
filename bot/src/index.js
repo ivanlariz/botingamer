@@ -153,7 +153,7 @@ async function consultarPrecio(env, chat, arg) {
 // KV: «sp:<id>» {nombre, usuario, enlace, invitados:[ids], alta} · «si:<id>» = quién lo invitó ·
 //     «sorteo:cierre» (progreso del recuento) · «sorteo:lista» (lista definitiva, congelada).
 const SORTEO = {
-  premio: "una tarjeta regalo de 50 € de PlayStation Store o Nintendo eShop (a elegir)",
+  premio: "50 € en tarjeta regalo digital de Amazon, PlayStation Store o Nintendo eShop (a elegir)",
   inicio: Date.parse("2026-12-22T00:00:00+01:00"),
   fin: Date.parse("2026-12-31T23:59:59+01:00"),
   textoFin: "31 de diciembre a las 23:59, con las campanadas",
@@ -225,7 +225,7 @@ async function sorteoApuntar(env, chat, from) {
   }
   const pp = await papeletas(env, chat, p);
   const compartir = "https://t.me/share/url?url=" + encodeURIComponent(p.enlace) +
-    "&text=" + encodeURIComponent("🎁 Botín Gamer sortea 50 € para PlayStation o Nintendo hasta las campanadas. Entra al canal de chollos gaming con mi enlace y apúntate:");
+    "&text=" + encodeURIComponent("🎁 Botín Gamer sortea 50 € en tarjeta regalo (Amazon, PlayStation o Nintendo) hasta las campanadas. Entra al canal de chollos gaming con mi enlace y apúntate:");
   return plano(env, chat, "✅ ¡Estás dentro del sorteo de Navidad!\n\n" + textoPapeletas(pp, p.enlace), {
     reply_markup: { inline_keyboard: [[{ text: "📤 Invitar a amigos", url: compartir }], [{ text: "🔄 Ver mis papeletas", callback_data: "sorteo" }]] },
   });

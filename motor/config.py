@@ -30,8 +30,8 @@ LEGAL_FECHA = "6 de diciembre de 2026"
 # Sorteo en curso (bases en /sorteo/). None = no hay sorteo y la página no se publica.
 SORTEO = {
     "publicar": True,    # 21-dic-2026: sorteo de Navidad por invitaciones en Telegram (lógica en bot/src/index.js)
-    "premio": "una tarjeta regalo de 50 € de PlayStation Store o de Nintendo eShop, a elegir por el ganador (código digital para la tienda de España)",
-    "premio_corto": "tarjeta de 50 € PS Store o eShop",
+    "premio": "una tarjeta regalo digital de 50 € de Amazon.es, PlayStation Store o Nintendo eShop, a elegir por el ganador (código digital para la tienda de España)",
+    "premio_corto": "tarjeta regalo de 50 € (Amazon, PlayStation o Nintendo)",
     "inicio": "22 de diciembre de 2026",
     "fin": "31 de diciembre de 2026 a las 23:59 (hora peninsular)",
     "sorteo": "1 de enero de 2027",
