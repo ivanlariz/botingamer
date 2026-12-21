@@ -1288,6 +1288,6 @@ export default {
   },
   async scheduled(evento, env, ctx) {
     if (evento.cron === "*/2 * * * *") return ctx.waitUntil(Promise.all([sorteoCierreAuto(env).catch(() => {}), anuncioPendiente(env).catch(() => {})]));
-    ctx.waitUntil(Promise.all([repasar(env), repasarStock(env).catch(() => {}), lanzarMotor(env), publicarProgramados(env), crearEnlaces(env).catch(() => {})]));
+    ctx.waitUntil(Promise.all([repasar(env), repasarStock(env).catch(() => {}), lanzarMotor(env), publicarProgramados(env), crearEnlaces(env).catch(() => {}), anuncioPendiente(env).catch(() => {})]));
   },
 };
