@@ -467,6 +467,15 @@ async function comando(env, chat, texto, from) {
     return responder(env, chat, desc.ok ? "📝 Descripción del canal actualizada (sin WhatsApp)." : `Descripción sin cambiar: ${desc.description}.`);
   }
 
+  if (orden === "/sorteo_anuncio") { // publica y fija en el canal el anuncio del sorteo (con imagen y botón)
+    if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
+    const r = await tg(env, "sendPhoto", { chat_id: env.CANAL, photo: "https://botingamer.es/img/sorteo-navidad.jpg", caption: ANUNCIO_SORTEO, parse_mode: "HTML",
+      reply_markup: { inline_keyboard: [[{ text: "🎁 Participar en el sorteo", url: "https://t.me/BotinGamerBot?start=sorteo" }]] } });
+    if (!r.ok) return responder(env, chat, `No se pudo publicar el anuncio: ${r.description}`);
+    const fijar = await tg(env, "pinChatMessage", { chat_id: env.CANAL, message_id: r.result.message_id, disable_notification: false });
+    return responder(env, chat, `🎁 Anuncio del sorteo publicado en ${env.CANAL}` + (fijar.ok ? " y fijado." : ` (sin fijar: ${fijar.description}).`));
+  }
+
   if (orden === "/bienvenida") { // publica y fija la bienvenida y pone la descripción del canal
     if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
     const r = await tg(env, "sendMessage", { chat_id: env.CANAL, text: BIENVENIDA, parse_mode: "HTML",
@@ -653,7 +662,7 @@ async function paraWhatsapp(env, chat, arg, cuantos) {
   }
 }
 
-const PROGRAMABLES = ["/borrarpost", "/descripcion", "/whatsapp", "/resumenwa", "/ig", "/ali", "/amazon", "/playasia", "/cupones", "/bienvenida"];
+const PROGRAMABLES = ["/sorteo_anuncio", "/borrarpost", "/descripcion", "/whatsapp", "/resumenwa", "/ig", "/ali", "/amazon", "/playasia", "/cupones", "/bienvenida"];
 const USO_PROGRAMAR = "Uso: `/programar [hoy|mañana|DD/MM] HH:MM <comando>`\nEjemplos:\n" +
   "`/programar 21:30 /ig https://www.instant-gaming.com/es/... 9,99 29,99 Elden Ring PC`\n" +
   "`/programar mañana 10:00 /ali https://s.click.aliexpress.com/e/_abc 39,90 59 Anbernic RG35XX`\n" +
@@ -743,6 +752,23 @@ async function publicarProgramados(env) {
 
 // ---------- bienvenida fijada y descripción del canal (/bienvenida) ----------
 const DESCRIPCION_CANAL = "🏴‍☠️ Botines gaming con rebaja de verdad, revisados cada 15 min.\n🔔 Alertas: @BotinGamerBot\n🌐 botingamer.es\n🎁 Juegos gratis: botingamer.es/juegos-gratis/\n#publi: enlaces de afiliado, sin coste extra para ti.";
+const ANUNCIO_SORTEO = `🎁 <b>SORTEO DE NAVIDAD: 50 € EN TARJETA REGALO</b> 🎄
+
+Sorteamos una tarjeta regalo digital de 50 € y tú eliges de dónde: 🛒 Amazon · 🎮 PlayStation Store · 🍄 Nintendo eShop. Te llega el código por Telegram.
+
+<b>Cómo participar:</b>
+1️⃣ Estar en este canal ✅
+2️⃣ Pulsar el botón «Participar» de abajo y darle a «Iniciar» en el bot. Te da 1 papeleta.
+
+<b>Suma más papeletas:</b>
+👥 +1 por cada amigo que entre al canal con tu enlace personal (hasta 10)
+🕹️ +1 por cada canal temático en el que estés: @BotinGamerRetro · @BotinGamerSwitch · @BotinGamerPC
+
+⏰ Hasta el 31 de diciembre a las 23:59, con las campanadas.
+🔢 Al cierre numeramos todas las papeletas y publicamos la lista aquí.
+🎲 El 1 de enero sacamos el ganador en directo con random.org, en vídeo y sin cortes.
+
+Gratis, para mayores de 18 residentes en España. No patrocinado por Amazon, Sony ni Nintendo. <a href="https://botingamer.es/sorteo/">Bases</a>`;
 const ANUNCIO_WA = `📲 <b>¡ABRIMOS PUERTO EN WHATSAPP!</b>
 
 Ahora también puedes seguir a Botín Gamer en WhatsApp. Allí soltamos solo los <b>mejores botines del día</b>, unos pocos y bien elegidos, para quien prefiere no tener tanto movimiento.
