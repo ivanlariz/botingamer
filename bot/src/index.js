@@ -154,7 +154,7 @@ async function consultarPrecio(env, chat, arg) {
 //     «sorteo:cierre» (progreso del recuento) · «sorteo:lista» (lista definitiva, congelada).
 const SORTEO = {
   premio: "50 € en tarjeta regalo digital de Amazon, PlayStation Store o Nintendo eShop (a elegir)",
-  inicio: Date.parse("2026-12-22T00:00:00+01:00"),
+  inicio: Date.parse("2026-12-21T00:00:00+01:00"),   // adelantado: el anuncio salió el 21-dic por la tarde
   fin: Date.parse("2026-12-31T23:59:59+01:00"),
   textoFin: "31 de diciembre a las 23:59, con las campanadas",
   textoSorteo: "1 de enero",
@@ -496,11 +496,7 @@ async function comando(env, chat, texto, from) {
 
   if (orden === "/sorteo_anuncio") { // publica y fija en el canal el anuncio del sorteo (con imagen y botón)
     if (!esAdmin(env, chat)) return responder(env, chat, "Este comando es solo para el equipo de Botín Gamer.");
-    const r = await tg(env, "sendPhoto", { chat_id: env.CANAL, photo: "https://botingamer.es/img/sorteo-navidad.jpg", caption: ANUNCIO_SORTEO, parse_mode: "HTML",
-      reply_markup: { inline_keyboard: [[{ text: "🎁 Participar en el sorteo", url: "https://t.me/BotinGamerBot?start=sorteo" }]] } });
-    if (!r.ok) return responder(env, chat, `No se pudo publicar el anuncio: ${r.description}`);
-    const fijar = await tg(env, "pinChatMessage", { chat_id: env.CANAL, message_id: r.result.message_id, disable_notification: false });
-    return responder(env, chat, `🎁 Anuncio del sorteo publicado en ${env.CANAL}` + (fijar.ok ? " y fijado." : ` (sin fijar: ${fijar.description}).`));
+    return responder(env, chat, await publicarAnuncioSorteo(env));
   }
 
   if (orden === "/bienvenida") { // publica y fija la bienvenida y pone la descripción del canal
@@ -796,6 +792,24 @@ Sorteamos una tarjeta regalo digital de 50 € y tú eliges de dónde: 🛒 Amaz
 🎲 El 1 de enero sacamos el ganador en directo con random.org, en vídeo y sin cortes.
 
 Gratis, para mayores de 18 residentes en España. No patrocinado por Amazon, Sony ni Nintendo. <a href="https://botingamer.es/sorteo/">Bases</a>`;
+async function publicarAnuncioSorteo(env) {
+  const r = await tg(env, "sendPhoto", { chat_id: env.CANAL, photo: "https://botingamer.es/img/sorteo-navidad.jpg", caption: ANUNCIO_SORTEO, parse_mode: "HTML",
+    reply_markup: { inline_keyboard: [[{ text: "🎁 Participar en el sorteo", url: "https://t.me/BotinGamerBot?start=sorteo" }]] } });
+  if (!r.ok) return `No se pudo publicar el anuncio: ${r.description}`;
+  const fijar = await tg(env, "pinChatMessage", { chat_id: env.CANAL, message_id: r.result.message_id, disable_notification: false });
+  await env.ALERTAS.put("sorteo:anuncio-post", String(r.result.message_id));
+  return `🎁 Anuncio del sorteo publicado en ${env.CANAL} (post ${r.result.message_id})` + (fijar.ok ? " y fijado." : ` (sin fijar: ${fijar.description}).`);
+}
+
+// publicación pedida desde fuera del chat (clave KV «sorteo:anuncio-pendiente», la pone wrangler): sale en el cron de 2 min
+async function anuncioPendiente(env) {
+  if (!(await env.ALERTAS.get("sorteo:anuncio-pendiente"))) return;
+  await env.ALERTAS.delete("sorteo:anuncio-pendiente");
+  const t = await publicarAnuncioSorteo(env);
+  await env.ALERTAS.put("sorteo:anuncio-resultado", t);
+  if (env.ADMIN_ID) await plano(env, env.ADMIN_ID, t);
+}
+
 const ANUNCIO_WA = `📲 <b>¡ABRIMOS PUERTO EN WHATSAPP!</b>
 
 Ahora también puedes seguir a Botín Gamer en WhatsApp. Allí soltamos solo los <b>mejores botines del día</b>, unos pocos y bien elegidos, para quien prefiere no tener tanto movimiento.
@@ -1273,7 +1287,7 @@ export default {
     return new Response("Botín Gamer · bot de alertas. Escríbenos en https://t.me/BotinGamerBot", { headers: { "content-type": "text/plain; charset=utf-8" } });
   },
   async scheduled(evento, env, ctx) {
-    if (evento.cron === "*/2 * * * *") return ctx.waitUntil(sorteoCierreAuto(env).catch(() => {}));
+    if (evento.cron === "*/2 * * * *") return ctx.waitUntil(Promise.all([sorteoCierreAuto(env).catch(() => {}), anuncioPendiente(env).catch(() => {})]));
     ctx.waitUntil(Promise.all([repasar(env), repasarStock(env).catch(() => {}), lanzarMotor(env), publicarProgramados(env), crearEnlaces(env).catch(() => {})]));
   },
 };
