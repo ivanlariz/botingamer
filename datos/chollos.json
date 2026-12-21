@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_62d13fd11c6f9e0010a56400",
+  "titulo": "God of War Ragnarok - PS4 - Standard",
+  "precio": 34.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998482074&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/62d13f531c6f9e0010a563f9/ps5-gowr-ste-pksht-lt-uk-rgb-220610.jpg",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "0711719408598",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6f293079",
+  "slug": "god-of-war-ragnarok-ps4-standard-6f293079",
+  "precio_ref": 62.99,
+  "ref": "tienda",
+  "descuento": 45,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    62.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T21:19:02.939684+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 28.09,
+  "puntos": 151.7,
+  "publicado": "2026-12-21T22:19:04.756411+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "8056216170480",
   "titulo": "Screamer PS5 (SP)",
@@ -17560,39 +17594,5 @@
   "ahorro": 16.96,
   "puntos": 104.0,
   "publicado": "2026-12-07T13:33:29.136511+01:00"
- },
- {
-  "tienda": "PCbox",
-  "id_tienda": "22478",
-  "titulo": "ALFOMBRILLA GAMING SUBBLIM WORLD XL",
-  "precio": 8.59,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-22478)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fsub-mp-01puw01-alfombrilla-gaming-subblim-world-xl)",
-  "precio_antes": 8.59,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3828256/SUB-MP-01PUW01_IMG_DEF.jpg?v=639291559275830000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8436586740535",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c5f554da",
-  "slug": "alfombrilla-gaming-subblim-world-xl-c5f554da",
-  "precio_ref": 15.05,
-  "ref": "tienda",
-  "descuento": 43,
-  "tienda_ref": "Beep",
-  "otras": [
-   [
-    "Beep",
-    15.05
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-07T11:18:48.200032+00:00",
-  "desde": "2026-12-07",
-  "ahorro": 6.46,
-  "puntos": 86.4,
-  "publicado": "2026-12-07T13:08:27.841173+01:00"
  }
 ]
