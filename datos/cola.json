@@ -1058,38 +1058,6 @@
   "puntos": 182.3
  },
  {
-  "tienda": "Instant Gaming",
-  "id_tienda": "20130",
-  "titulo": "Little Big Adventure – Twinsen’s Quest Digital Deluxe Edition - PC (Steam)",
-  "precio": 15.99,
-  "url_afiliado": "https://www.instant-gaming.com/es/20130-comprar-little-big-adventure-twinsen-s-quest-digital-deluxe-edition-pc-steam/?igr=gamer-88710b",
-  "precio_antes": 38.07,
-  "imagen": "https://gaming-cdn.com/images/products/20130/616x353/little-big-adventure-twinsen-s-quest-digital-deluxe-edition-pc-steam-cover.jpg?v=1755532080",
-  "categoria": "Juegos digitales",
-  "plataforma": "PC",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8563d277",
-  "slug": "little-big-adventure-twinsens-quest-digital-deluxe-edition-p-8563d277",
-  "precio_ref": 38.07,
-  "ref": "pvp",
-  "descuento": 58,
-  "minimo_historico": false,
-  "visto": "2026-12-21T02:02:35.843010+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    15.99
-   ]
-  ],
-  "ahorro": 22.08,
-  "puntos": 182.1
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "82609",
   "titulo": "ConnecTank Limited Edition",
@@ -4620,6 +4588,42 @@
    [
     "2026-12-04",
     34.95
+   ]
+  ],
+  "ahorro": 25.0,
+  "puntos": 136.8
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0FJS35K4C",
+  "titulo": "Reanimal Deluxe Edition PS5",
+  "precio": 34.99,
+  "url_afiliado": "https://www.amazon.es/dp/B0FJS35K4C?tag=botingamer-21",
+  "precio_antes": 59.99,
+  "imagen": "https://m.media-amazon.com/images/I/61jd3E9YcEL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "82384e79",
+  "slug": "reanimal-deluxe-edition-ps5-82384e79",
+  "precio_ref": 59.99,
+  "ref": "pvp",
+  "descuento": 42,
+  "minimo_historico": true,
+  "visto": "2026-12-21T08:37:47.504434+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-14",
+    39.99
+   ],
+   [
+    "2026-12-21",
+    34.99
    ]
   ],
   "ahorro": 25.0,
@@ -34945,38 +34949,6 @@
   "puntos": 60.9
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635626943",
-  "titulo": "Control Ultimate Edition Edicion 2026 PS5 (SP)",
-  "precio": 17.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/202102-control_ultimate_edition_edicion_2026_ps5_sp_267470-5056635626943.html",
-  "precio_antes": 26.95,
-  "imagen": "https://www.todoconsolas.com/414169-large_default/control_ultimate_edition_edicion_2026_ps5_sp_267470.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635626943",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c44150ae",
-  "slug": "control-ultimate-edition-edicion-2026-ps5-sp-c44150ae",
-  "precio_ref": 26.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "minimo_historico": false,
-  "visto": "2026-12-20T20:37:04.016900+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    17.95
-   ]
-  ],
-  "ahorro": 9.0,
-  "puntos": 60.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "89956",
   "titulo": "The Legend of Zelda: Tears of The Kingdom Sountrack Original",
@@ -35013,6 +34985,38 @@
    ]
   ],
   "ahorro": 19.95,
+  "puntos": 60.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635626943",
+  "titulo": "Control Ultimate Edition Edicion 2026 PS5 (SP)",
+  "precio": 17.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/202102-control_ultimate_edition_edicion_2026_ps5_sp_267470-5056635626943.html",
+  "precio_antes": 26.95,
+  "imagen": "https://www.todoconsolas.com/414169-large_default/control_ultimate_edition_edicion_2026_ps5_sp_267470.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635626943",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c44150ae",
+  "slug": "control-ultimate-edition-edicion-2026-ps5-sp-c44150ae",
+  "precio_ref": 26.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "minimo_historico": false,
+  "visto": "2026-12-21T08:37:47.505862+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    17.95
+   ]
+  ],
+  "ahorro": 9.0,
   "puntos": 60.8
  },
  {
@@ -50251,44 +50255,6 @@
   "puntos": 44.3
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635625182",
-  "titulo": "Cult of the Lamb Definitive Edition PS5 (SP)",
-  "precio": 39.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/198312-cult_of_the_lamb_definitive_edition_ps5_sp_263730-5056635625182.html",
-  "precio_antes": 50.95,
-  "imagen": "https://www.todoconsolas.com/404038-large_default/cult_of_the_lamb_definitive_edition_ps5_sp_263730.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635625182",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ea68f7d1",
-  "slug": "cult-of-the-lamb-definitive-edition-ps5-sp-ea68f7d1",
-  "precio_ref": 50.95,
-  "ref": "pvp",
-  "descuento": 22,
-  "otras": [
-   [
-    "Wakkap",
-    42.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-20T20:37:04.017509+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    39.95
-   ]
-  ],
-  "ahorro": 11.0,
-  "puntos": 43.8
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1612770",
   "titulo": "PS5 King of Tokyo",
@@ -50863,76 +50829,6 @@
   ],
   "ahorro": 4.0,
   "puntos": 43.5
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5061005358065",
-  "titulo": "Sesame Street Amigos y Risas Switch (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/204375-sesame_street_amigos_y_risas_switch_sp_270000-5061005358065.html",
-  "precio_antes": 26.95,
-  "imagen": "https://www.todoconsolas.com/415305-large_default/sesame_street_amigos_y_risas_switch_sp_270000.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5061005358065",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "20313871",
-  "slug": "sesame-street-amigos-y-risas-switch-sp-20313871",
-  "precio_ref": 26.95,
-  "ref": "pvp",
-  "descuento": 26,
-  "minimo_historico": false,
-  "visto": "2026-12-20T20:37:04.018653+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    19.95
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 43.3
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5061005350243",
-  "titulo": "Bluey El Videojuego Switch (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/122187-bluey_el_videojuego_switch_sp_186305-5061005350243.html",
-  "precio_antes": 26.95,
-  "imagen": "https://www.todoconsolas.com/366189-large_default/bluey_el_videojuego_switch_sp_186305.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5061005350243",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "cc10b3c9",
-  "slug": "bluey-el-videojuego-switch-sp-cc10b3c9",
-  "precio_ref": 26.95,
-  "ref": "pvp",
-  "descuento": 26,
-  "otras": [
-   [
-    "Wakkap",
-    22.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-20T20:37:04.018710+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    19.95
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 43.3
  },
  {
   "tienda": "TodoConsolas",
@@ -52265,44 +52161,6 @@
   ],
   "ahorro": 11.21,
   "puntos": 42.5
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "8721161648727",
-  "titulo": "Polican Vuelta a la Carga PS5 (SP)",
-  "precio": 25.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/204559-polican_vuelta_a_la_carga_ps5_sp_270140-8721161648727.html",
-  "precio_antes": 33.95,
-  "imagen": "https://www.todoconsolas.com/415848-large_default/polican_vuelta_a_la_carga_ps5_sp_270140.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "8721161648727",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "bbd827ee",
-  "slug": "polican-vuelta-a-la-carga-ps5-sp-bbd827ee",
-  "precio_ref": 33.95,
-  "ref": "pvp",
-  "descuento": 24,
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-20T20:37:04.018824+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    25.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 42.2
  },
  {
   "tienda": "Xtralife",
@@ -55117,7 +54975,7 @@
   "ref": "pvp",
   "descuento": 25,
   "minimo_historico": false,
-  "visto": "2026-12-20T20:37:04.013222+00:00",
+  "visto": "2026-12-21T08:37:47.504313+00:00",
   "desde": "2026-12-15",
   "historial": [
    [
@@ -55863,38 +55721,6 @@
   "puntos": 38.6
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635617934",
-  "titulo": "Mortal Kombat: Legacy Kollection Switch 2 (SP)",
-  "precio": 39.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/176932-mortal_kombat__legacy_kollection_switch_2_sp_241287-5056635617934.html",
-  "precio_antes": 49.95,
-  "imagen": "https://www.todoconsolas.com/375271-large_default/mortal_kombat__legacy_kollection_switch_2_sp_241287.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635617934",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1b2bcfb0",
-  "slug": "mortal-kombat-legacy-kollection-switch-2-sp-1b2bcfb0",
-  "precio_ref": 49.95,
-  "ref": "pvp",
-  "descuento": 20,
-  "minimo_historico": false,
-  "visto": "2026-12-20T20:37:04.018046+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    39.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 38.4
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1596222",
   "titulo": "Nintendo Switch Tiebreak Ed. Deluxe",
@@ -56165,38 +55991,6 @@
   ],
   "ahorro": 2.96,
   "puntos": 37.2
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635623102",
-  "titulo": "The Disney Afternoon Collection Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/193152-the_disney_afternoon_collection_switch_2_sp_258057-5056635623102.html",
-  "precio_antes": 37.95,
-  "imagen": "https://www.todoconsolas.com/383288-large_default/the_disney_afternoon_collection_switch_2_sp_258057.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635623102",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2de66974",
-  "slug": "the-disney-afternoon-collection-switch-2-sp-2de66974",
-  "precio_ref": 37.95,
-  "ref": "pvp",
-  "descuento": 21,
-  "minimo_historico": false,
-  "visto": "2026-12-20T20:37:04.018290+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    29.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 36.9
  },
  {
   "tienda": "TodoConsolas",
@@ -56812,38 +56606,6 @@
   ],
   "ahorro": 8.91,
   "puntos": 36.7
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635607003",
-  "titulo": "Sea of Stars Switch (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/131776-sea_of_stars_switch_sp_196374-5056635607003.html",
-  "precio_antes": 31.95,
-  "imagen": "https://www.todoconsolas.com/375747-large_default/sea_of_stars_switch_sp_196374.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635607003",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f65b6a7d",
-  "slug": "sea-of-stars-switch-sp-f65b6a7d",
-  "precio_ref": 31.95,
-  "ref": "pvp",
-  "descuento": 22,
-  "minimo_historico": false,
-  "visto": "2026-12-20T20:37:04.018153+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    24.95
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 36.6
  },
  {
   "tienda": "Xtralife",
@@ -60275,38 +60037,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635627292",
-  "titulo": "Coffee Talk Tokyo Switch 2 (SP)",
-  "precio": 34.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/202728-coffee_talk_tokyo_switch_2_sp_268090-5056635627292.html",
-  "precio_antes": 42.95,
-  "imagen": "https://www.todoconsolas.com/410933-large_default/coffee_talk_tokyo_switch_2_sp_268090.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635627292",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fa11a5f2",
-  "slug": "coffee-talk-tokyo-switch-2-sp-fa11a5f2",
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-20T20:37:04.016064+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    34.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 33.4
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635630438",
   "titulo": "Stupid Never Dies PS5 (SP)",
   "precio": 34.95,
@@ -60504,6 +60234,38 @@
    ]
   ],
   "ahorro": 3.91,
+  "puntos": 33.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635627292",
+  "titulo": "Coffee Talk Tokyo Switch 2 (SP)",
+  "precio": 34.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/202728-coffee_talk_tokyo_switch_2_sp_268090-5056635627292.html",
+  "precio_antes": 42.95,
+  "imagen": "https://www.todoconsolas.com/410933-large_default/coffee_talk_tokyo_switch_2_sp_268090.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5056635627292",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fa11a5f2",
+  "slug": "coffee-talk-tokyo-switch-2-sp-fa11a5f2",
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-21T08:37:47.508354+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    34.95
+   ]
+  ],
+  "ahorro": 8.0,
   "puntos": 33.4
  },
  {
@@ -64342,44 +64104,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "8721161648802",
-  "titulo": "Unicorn Academy Island of Magic PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/206345-unicorn_academy_island_of_magic_ps5_sp_272042-8721161648802.html",
-  "precio_antes": 24.95,
-  "imagen": "https://www.todoconsolas.com/431503-large_default/unicorn_academy_island_of_magic_ps5_sp_272042.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "8721161648802",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "88ca558b",
-  "slug": "unicorn-academy-island-of-magic-ps5-sp-88ca558b",
-  "precio_ref": 24.95,
-  "ref": "pvp",
-  "descuento": 20,
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-20T20:37:04.015581+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    19.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 28.6
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5061005356245",
   "titulo": "The Elf on The Shelf Heroes de La Navidad Switch (SP)",
   "precio": 19.95,
@@ -64442,6 +64166,44 @@
   "historial": [
    [
     "2026-12-21",
+    19.95
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 28.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8721161648802",
+  "titulo": "Unicorn Academy Island of Magic PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/206345-unicorn_academy_island_of_magic_ps5_sp_272042-8721161648802.html",
+  "precio_antes": 24.95,
+  "imagen": "https://www.todoconsolas.com/431503-large_default/unicorn_academy_island_of_magic_ps5_sp_272042.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8721161648802",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "88ca558b",
+  "slug": "unicorn-academy-island-of-magic-ps5-sp-88ca558b",
+  "precio_ref": 24.95,
+  "ref": "pvp",
+  "descuento": 20,
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T08:37:47.508168+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
     19.95
    ]
   ],
@@ -65609,38 +65371,6 @@
   ],
   "ahorro": 3.83,
   "puntos": 26.8
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635609373",
-  "titulo": "Alan Wake 2 Deluxe Edition KD PS5 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/143611-alan_wake_2_deluxe_edition_kd_ps5_sp_207647-5056635609373.html",
-  "precio_antes": 35.95,
-  "imagen": "https://www.todoconsolas.com/422445-large_default/alan_wake_2_deluxe_edition_kd_ps5_sp_207647.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635609373",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9f0a60af",
-  "slug": "alan-wake-2-deluxe-edition-kd-ps5-sp-9f0a60af",
-  "precio_ref": 35.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "minimo_historico": false,
-  "visto": "2026-12-20T20:37:04.018110+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    29.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 26.5
  },
  {
   "tienda": "TodoConsolas",
@@ -68277,70 +68007,6 @@
   ],
   "ahorro": 3.0,
   "puntos": 23.6
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0BLY7727T",
-  "titulo": "Mcbazel Vertical Ventilador para Xbox Series S, 3 Velocidades Horizontal",
-  "precio": 21.24,
-  "url_afiliado": "https://www.amazon.es/dp/B0BLY7727T?tag=botingamer-21",
-  "precio_antes": 24.99,
-  "imagen": "https://m.media-amazon.com/images/I/61m7dn26AJL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Xbox Series",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "bf7a0196",
-  "slug": "mcbazel-vertical-ventilador-para-xbox-series-s-3-velocidades-bf7a0196",
-  "precio_ref": 24.99,
-  "ref": "pvp",
-  "descuento": 15,
-  "minimo_historico": false,
-  "visto": "2026-12-20T20:37:04.014168+00:00",
-  "desde": "2026-12-15",
-  "historial": [
-   [
-    "2026-12-15",
-    21.24
-   ]
-  ],
-  "ahorro": 3.75,
-  "puntos": 23.4
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "8721082792615",
-  "titulo": "Nine Sols PS5 (SP)",
-  "precio": 33.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/185902-nine_sols_ps5_sp_250778-8721082792615.html",
-  "precio_antes": 39.95,
-  "imagen": "https://www.todoconsolas.com/405149-large_default/nine_sols_ps5_sp_250778.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "8721082792615",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "907037fb",
-  "slug": "nine-sols-ps5-sp-907037fb",
-  "precio_ref": 39.95,
-  "ref": "pvp",
-  "descuento": 15,
-  "minimo_historico": false,
-  "visto": "2026-12-20T20:37:04.018870+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    33.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 23.4
  },
  {
   "tienda": "TodoConsolas",
