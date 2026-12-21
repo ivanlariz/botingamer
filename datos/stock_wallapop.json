@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-21T22:22:52.379385+00:00",
+ "cuando": "2026-12-21T22:36:22.133145+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 81
+   "mediana": 699,
+   "anuncios": 89
   },
   "PS5 Digital": {
-   "mediana": 719,
-   "anuncios": 23
+   "mediana": 750,
+   "anuncios": 11
   },
   "PS5 Pro": {
-   "mediana": 988,
-   "anuncios": 8
+   "mediana": 1050,
+   "anuncios": 9
   }
  },
  "anuncios": {
@@ -7377,7 +7377,8 @@
    "nota": null,
    "subido": 1797875462279,
    "segunda_mano": true,
-   "detectado": "2026-12-21T18:04:09.414257+00:00"
+   "detectado": "2026-12-21T18:04:09.414257+00:00",
+   "fuera": "2026-12-21T22:36:22.133145+00:00"
   },
   "xzoge575p7j9": {
    "tienda": "Wallapop",
@@ -7591,6 +7592,66 @@
    "subido": 1797881721031,
    "segunda_mano": true,
    "detectado": "2026-12-21T21:33:56.556644+00:00"
+  },
+  "0j28mpd1qmjy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j28mpd1qmjy",
+   "titulo": "Consola PlayStation 5 (PS5) Blanca",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-blanca-1336937711",
+   "ciudad": "Vitoria-Gasteiz",
+   "valoraciones": 17,
+   "ventas": 21,
+   "nota": null,
+   "subido": 1797891249729,
+   "segunda_mano": true,
+   "detectado": "2026-12-21T22:36:22.133145+00:00"
+  },
+  "8j383095v2z9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8j383095v2z9",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 520.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1336937482",
+   "ciudad": "Cabra",
+   "valoraciones": 116,
+   "ventas": 159,
+   "nota": null,
+   "subido": 1797891175184,
+   "segunda_mano": true,
+   "detectado": "2026-12-21T22:36:22.133145+00:00"
+  },
+  "mzn39yql27jn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "mzn39yql27jn",
+   "titulo": "PLAYSTATION 5 + FACTURA",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/playstation-5---factura-1336934149",
+   "ciudad": "Barbate",
+   "valoraciones": 110,
+   "ventas": 162,
+   "nota": null,
+   "subido": 1797890227824,
+   "segunda_mano": true,
+   "detectado": "2026-12-21T22:36:22.133145+00:00"
+  },
+  "wzvgx15xxrzl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzvgx15xxrzl",
+   "titulo": "Consola PlayStation 5 slim 1TB (PS5) con 2 Mandos",
+   "precio": 649.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-1tb-ps5-con-2-mandos-1336932841",
+   "ciudad": "Cáceres",
+   "valoraciones": 7,
+   "ventas": 15,
+   "nota": null,
+   "subido": 1797889873937,
+   "segunda_mano": true,
+   "detectado": "2026-12-21T22:36:22.133145+00:00"
   }
  }
 }
