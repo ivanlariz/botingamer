@@ -1,45 +1,6 @@
 [
  {
   "tienda": "Xtralife",
-  "id_tienda": "70245",
-  "titulo": "Evil Dead: The Game",
-  "precio": 9.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-70245)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fevil-dead-the-game%2F70245)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/D9C5-JK7K381476-fullhd_w1920_h1080_q75-ps5evildead-1644312760.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5060760886158",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "56445779",
-  "slug": "evil-dead-the-game-56445779",
-  "precio_ref": 34.9,
-  "ref": "tienda",
-  "descuento": 71,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-21T17:34:13.665381+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    9.99
-   ]
-  ],
-  "ahorro": 24.91,
-  "puntos": 231.1
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "105348",
   "titulo": "Life Is Strange Collection Edition",
   "precio": 24.95,
@@ -457,6 +418,66 @@
   ],
   "ahorro": 40.0,
   "puntos": 196.8
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B07W6H7PY2",
+  "titulo": "Logitech G Pro X 2 Lightspeed Auriculares Gaming inalámbricos",
+  "precio": 140.78,
+  "url_afiliado": "https://www.amazon.es/dp/B07W6H7PY2?tag=botingamer-21",
+  "precio_antes": 239.99,
+  "imagen": "https://m.media-amazon.com/images/I/71mGNXSFX8L._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "797e5960",
+  "slug": "logitech-g-pro-x-2-lightspeed-auriculares-gaming-inalambrico-797e5960",
+  "precio_ref": 239.99,
+  "ref": "pvp",
+  "descuento": 41,
+  "minimo_historico": true,
+  "visto": "2026-12-21T18:37:05.780741+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-12",
+    148.25
+   ],
+   [
+    "2026-12-13",
+    148.32
+   ],
+   [
+    "2026-12-15",
+    159.99
+   ],
+   [
+    "2026-12-16",
+    155.94
+   ],
+   [
+    "2026-12-16",
+    159.99
+   ],
+   [
+    "2026-12-17",
+    145.21
+   ],
+   [
+    "2026-12-21",
+    159.99
+   ],
+   [
+    "2026-12-21",
+    140.78
+   ]
+  ],
+  "ahorro": 99.21,
+  "puntos": 188.9
  },
  {
   "tienda": "Xtralife",
@@ -1388,6 +1409,38 @@
   ],
   "ahorro": 19.91,
   "puntos": 152.0
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0FP1YT84W",
+  "titulo": "HyperX Cloud Flight 2, Auricular Gaming inalámbrico, Dual Wireless 2.4GHz",
+  "precio": 79.99,
+  "url_afiliado": "https://www.amazon.es/dp/B0FP1YT84W?tag=botingamer-21",
+  "precio_antes": 129.99,
+  "imagen": "https://m.media-amazon.com/images/I/61JbponT7zL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c54bc717",
+  "slug": "hyperx-cloud-flight-2-auricular-gaming-inalambrico-dual-wire-c54bc717",
+  "precio_ref": 129.99,
+  "ref": "pvp",
+  "descuento": 38,
+  "minimo_historico": false,
+  "visto": "2026-12-21T18:37:05.780691+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    79.99
+   ]
+  ],
+  "ahorro": 50.0,
+  "puntos": 149.4
  },
  {
   "tienda": "Xtralife",
@@ -7222,38 +7275,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "3391892040999",
-  "titulo": "Captain Tsubasa 2 World Fighters Switch (SP)",
-  "precio": 39.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/202095-captain_tsubasa_2_world_fighters_switch_sp_267530-3391892040999.html",
-  "precio_antes": 53.95,
-  "imagen": "https://www.todoconsolas.com/409121-large_default/captain_tsubasa_2_world_fighters_switch_sp_267530.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "3391892040999",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "57aab3a1",
-  "slug": "captain-tsubasa-2-world-fighters-switch-sp-57aab3a1",
-  "precio_ref": 53.95,
-  "ref": "pvp",
-  "descuento": 26,
-  "minimo_historico": false,
-  "visto": "2026-12-21T06:36:36.125657+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    39.95
-   ]
-  ],
-  "ahorro": 14.0,
-  "puntos": 56.3
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5021290100657",
   "titulo": "Dragon Quest I & II HD 2D Remake Switch (SP)",
   "precio": 39.95,
@@ -7306,6 +7327,38 @@
   "descuento": 26,
   "minimo_historico": false,
   "visto": "2026-12-21T14:37:23.813880+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    39.95
+   ]
+  ],
+  "ahorro": 14.0,
+  "puntos": 56.3
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3391892040999",
+  "titulo": "Captain Tsubasa 2 World Fighters Switch (SP)",
+  "precio": 39.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/202095-captain_tsubasa_2_world_fighters_switch_sp_267530-3391892040999.html",
+  "precio_antes": 53.95,
+  "imagen": "https://www.todoconsolas.com/409121-large_default/captain_tsubasa_2_world_fighters_switch_sp_267530.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "3391892040999",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "57aab3a1",
+  "slug": "captain-tsubasa-2-world-fighters-switch-sp-57aab3a1",
+  "precio_ref": 53.95,
+  "ref": "pvp",
+  "descuento": 26,
+  "minimo_historico": false,
+  "visto": "2026-12-21T18:37:05.784587+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
