@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-21T00:48:31.456516+00:00",
+ "cuando": "2026-12-21T01:03:58.385302+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 665,
-   "anuncios": 72
+   "mediana": 680,
+   "anuncios": 74
+  },
+  "PS5 Digital": {
+   "mediana": 700,
+   "anuncios": 33
   },
   "PS5 Pro": {
    "mediana": 1200,
-   "anuncios": 7
-  },
-  "PS5 Digital": {
-   "mediana": 699,
-   "anuncios": 29
+   "anuncios": 5
   }
  },
  "anuncios": {
@@ -7160,7 +7160,8 @@
    "nota": null,
    "subido": 1797807940870,
    "segunda_mano": true,
-   "detectado": "2026-12-20T23:34:02.546878+00:00"
+   "detectado": "2026-12-20T23:34:02.546878+00:00",
+   "fuera": "2026-12-21T01:03:58.385302+00:00"
   },
   "pj948195126e": {
    "tienda": "Wallapop",
@@ -7223,6 +7224,51 @@
    "segunda_mano": true,
    "detectado": "2026-12-20T23:34:02.546878+00:00",
    "fuera": "2026-12-21T00:03:42.071922+00:00"
+  },
+  "pj948198po6e": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pj948198po6e",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 635.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1336656213",
+   "ciudad": "Almería",
+   "valoraciones": 7,
+   "ventas": 3,
+   "nota": null,
+   "subido": 1797813642569,
+   "segunda_mano": true,
+   "detectado": "2026-12-21T01:03:58.385302+00:00"
+  },
+  "wzyrd2w3lv65": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzyrd2w3lv65",
+   "titulo": "PERFECTA | PS5 Slim + Mando",
+   "precio": 649.0,
+   "url": "https://es.wallapop.com/item/perfecta-ps5-slim---mando-1336654692",
+   "ciudad": "Barcelona",
+   "valoraciones": 51,
+   "ventas": 58,
+   "nota": null,
+   "subido": 1797812188313,
+   "segunda_mano": true,
+   "detectado": "2026-12-21T01:03:58.385302+00:00"
+  },
+  "x6qqr0ee456y": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "x6qqr0ee456y",
+   "titulo": "Ps5 slim",
+   "precio": 400.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-1336653142",
+   "ciudad": "Huelva",
+   "valoraciones": 120,
+   "ventas": 158,
+   "nota": null,
+   "subido": 1797810993466,
+   "segunda_mano": true,
+   "detectado": "2026-12-21T01:03:58.385302+00:00"
   }
  }
 }
