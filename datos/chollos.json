@@ -1,5 +1,32 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1622699",
+  "titulo": "Alfombrilla gaming - Corsair MM-XL, Tela antidesgaste, Base de caucho natural, Negro",
+  "precio": 18.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1622699)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_alfombrilla-gaming-corsair-mm-xl-tela-antidesgaste-base-de-caucho-natural-negro-1622699.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175806241/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0840440421306",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a7f1cef1",
+  "slug": "alfombrilla-gaming-corsair-mm-xl-tela-antidesgaste-base-de-c-a7f1cef1",
+  "precio_ref": 22.82,
+  "ref": "historial",
+  "descuento": 17,
+  "minimo_historico": true,
+  "visto": "2026-12-21T21:19:02.910026+00:00",
+  "desde": "2026-12-16",
+  "ahorro": 3.83,
+  "puntos": 26.8,
+  "publicado": "2026-12-21T22:34:47.517412+01:00"
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_62d13fd11c6f9e0010a56400",
   "titulo": "God of War Ragnarok - PS4 - Standard",
@@ -17560,39 +17587,5 @@
   "ahorro": 6.96,
   "puntos": 85.1,
   "publicado": "2026-12-07T14:03:19.677050+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1604402",
-  "titulo": "Nintendo Switch 2 Cronos: The New Dawn (Game Key Card)",
-  "precio": 29.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1604402)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-cronos-the-new-dawn-1604402.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_159412082/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "3391892039085",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "90a37b05",
-  "slug": "nintendo-switch-2-cronos-the-new-dawn-game-key-card-90a37b05",
-  "precio_ref": 46.95,
-  "ref": "tienda",
-  "descuento": 36,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    46.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-07T11:18:48.196499+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 16.96,
-  "puntos": 104.0,
-  "publicado": "2026-12-07T13:33:29.136511+01:00"
  }
 ]
