@@ -1,5 +1,32 @@
 [
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0DYPJBJ17",
+  "titulo": "Terminator 2D: NO FATE - Day One Edition (PS5)",
+  "precio": 34.2,
+  "url_afiliado": "https://www.amazon.es/dp/B0DYPJBJ17?tag=botingamer-21",
+  "precio_antes": 54.99,
+  "imagen": "https://m.media-amazon.com/images/I/81mAtzHfpoL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7aa5db63",
+  "slug": "terminator-2d-no-fate-day-one-edition-ps5-7aa5db63",
+  "precio_ref": 54.99,
+  "ref": "pvp",
+  "descuento": 38,
+  "minimo_historico": false,
+  "visto": "2026-12-21T16:36:36.789072+00:00",
+  "desde": "2026-12-21",
+  "ahorro": 20.79,
+  "puntos": 117.1,
+  "publicado": "2026-12-21T18:18:53.687360+01:00"
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1668859",
   "titulo": "Monitor gaming - AOC C32G4Z, 31.5 \" Full-HD, Curvo, 240 Hz, 4 ms, VA, Altura ajustable, Altavoces incorporados, Negro",
@@ -17594,38 +17621,5 @@
   "ahorro": 14.0,
   "puntos": 54.2,
   "publicado": "2026-12-07T10:48:12.578618+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "104681",
-  "titulo": "Final Fantasy Tactics: Ivalice Chronicles",
-  "precio": 28.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104681)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffinal-fantasy-tactics-ivalice-chronicles%2F104681)",
-  "precio_antes": 56.95,
-  "imagen": "https://static.xtralife.com/conversions/JQC5-3R5P648121-fullhd_w1920_h1080_q75-final-fantasy-tactics-ivalice-chronicles-switch-portada-1749132575.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5021290100817",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "650753ba",
-  "slug": "final-fantasy-tactics-ivalice-chronicles-650753ba",
-  "precio_ref": 56.95,
-  "ref": "pvp",
-  "descuento": 49,
-  "otras": [
-   [
-    "MediaMarkt",
-    29.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-07T08:48:18.118496+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 28.0,
-  "puntos": 165.0,
-  "publicado": "2026-12-07T10:33:24.905988+01:00"
  }
 ]
