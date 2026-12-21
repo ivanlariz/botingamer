@@ -65,16 +65,22 @@ def clips(frases: list[str], carpeta: Path) -> list[Path]:
     with open(FOTO, "rb") as f:
         foto = _pide("POST", "/uploads/images?retention_days=3", files={"file": f})["url"]
     tareas = []
-    for frase in frases:
+    salidas = [None] * len(frases)
+    for i, frase in enumerate(frases):
+        hecho = carpeta / f"chica{i}.mp4"
+        if hecho.exists() and hecho.stat().st_size > 10000:  # ya hecho en una pasada anterior
+            salidas[i] = hecho
+            tareas.append(None)
+            continue
         cuerpo = {"model": "gemini-omni-1.2-flash-ext", "prompt": PROMPT.format(frase), "duration": 10,
                   "resolution": "720p", "aspect_ratio": "9:16", "first_frame_image": foto,
                   "negative_prompt": NEGATIVO}
         tareas.append(_pide("POST", "/videos/generations", json=cuerpo)["data"][0]["task_id"])
-    salidas = [None] * len(tareas)
+    fallos = {}
     for _ in range(150):  # hasta 25 min (a veces Omni va lento)
         time.sleep(10)
         for i, t in enumerate(tareas):
-            if salidas[i]:
+            if salidas[i] or i in fallos:
                 continue
             d = _pide("GET", f"/tasks/{t}")["data"]
             if d.get("status") == "completed":
@@ -85,8 +91,12 @@ def clips(frases: list[str], carpeta: Path) -> list[Path]:
                 salidas[i].write_bytes(requests.get(url, timeout=120).content)
                 print(f"[chica] clip {i + 1}/{len(tareas)} listo (coste {d.get('cost')})")
             elif d.get("status") in ("failed", "cancelled", "error"):
-                raise RuntimeError("Omni falló: " + json.dumps(d, ensure_ascii=False)[:300])
-        if all(salidas):
+                # no paramos: los demás clips ya están pagados y hay que descargarlos
+                fallos[i] = json.dumps(d.get("error") or d, ensure_ascii=False)[:300]
+                print(f"[chica] clip {i + 1} falló: {fallos[i]}")
+        if all(salidas[i] or i in fallos for i in range(len(tareas))):
+            if fallos:
+                raise RuntimeError(f"Omni falló en los clips {[i + 1 for i in fallos]}: " + "; ".join(fallos.values()))
             return salidas
     raise RuntimeError("Omni tarda demasiado")
 
@@ -125,7 +135,11 @@ def montar(escenas: list[Image.Image], reparto: list[list[int]], frases: list[st
     """reparto[i] = índices de las escenas que se ven arriba mientras la chica dice frases[i]."""
     tmp = Path(tempfile.mkdtemp(prefix="chica_"))
     try:
-        videos = clips(frases, tmp)
+        # CHICA_CLIPS: carpeta fija para guardar los clips y no repagarlos si otro falla (21-dic-2026)
+        fija = os.environ.get("CHICA_CLIPS")
+        if fija:
+            Path(fija).mkdir(parents=True, exist_ok=True)
+        videos = clips(frases, Path(fija) if fija else tmp)
         rotulo = tmp / "rotulo.png"
         _rotulo().save(rotulo)
         partes = []

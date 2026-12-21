@@ -995,63 +995,58 @@ def guion_joyas(n: int = 4) -> tuple[list, str]:
 
 # ── sorteo (config.SORTEO): anuncio con la chica en pantalla dividida ───────────────────
 def guion_sorteo() -> tuple[list, str]:
+    """Sorteo de Navidad (21-dic-2026): se participa en Telegram y se suman papeletas invitando amigos."""
     so = config.SORTEO
     if not so:
         raise RuntimeError("no hay sorteo en config.SORTEO")
     escenas = []
-    # 1) gancho
+    # 1) gancho: la imagen de la historia, ya aprobada (redes/sorteo_imagen.py)
+    historia = config.RAIZ / "redes" / "sorteo-historia.png"
+    if historia.exists():
+        escenas.append((Image.open(historia).convert("RGB").resize((W, H)), "Sorteo de Navidad."))
+    else:
+        im, d = _base()
+        y = _titulo(d, "SORTEO", 420, 230, ORO)
+        _titulo(d, "50 €", y + 40, 260, BLANCO)
+        escenas.append((im, "Sorteo de Navidad."))
+    # 2) cómo participar y sumar papeletas
     im, d = _base()
-    y = _titulo(d, "SORTEO", 420, 230, ORO)
-    y2 = _titulo(d, so["premio_corto"].upper().replace(" DE ", "\nDE ", 1), y + 40, 120, BLANCO)
-    _pastilla(d, "GRATIS · SIN COMPRAR NADA", y2 + 50, ROJO, BLANCO, 56)
-    escenas.append((im, f"Sorteamos una {so['premio_corto']}."))
-    # 2) el premio: una tarjeta dibujada (sin logos de marca)
-    im, d = _base()
-    d.rounded_rectangle((170, 520, 910, 990), radius=48, fill=(228, 0, 15))
-    d.rounded_rectangle((170, 520, 910, 990), radius=48, outline=BLANCO, width=6)
-    d.text((W // 2, 640), "eShop", font=_f("Anton-Regular.ttf", 150), fill=BLANCO, anchor="mm")
-    d.text((W // 2, 840), "50 €", font=_f("Anton-Regular.ttf", 210), fill=BLANCO, anchor="mm")
-    _parrafo(d, "Código digital para la eShop de España", 1060, "Barlow-Bold.ttf", 60, BLANCO, max_lineas=2)
-    _pastilla(d, "TE LLEGA EL CÓDIGO AL MÓVIL", 1250, ORO, AZUL_OSC, 58)
-    escenas.append((im, "Código digital para la eShop de España."))
-    # 3) cómo participar
-    im, d = _base()
-    y = _titulo(d, "PARA\nPARTICIPAR", 260, 150, ORO)
-    pasos = [("1", "ÚNETE AL TELEGRAM", f"t.me/{so['telegram']}"),
-             ("2", "SÍGUENOS EN INSTAGRAM", f"@{so['instagram']}"),
-             ("3", "COMENTA EL POST", "mencionando a 2 amigos")]
-    yy = y + 90
+    y = _titulo(d, "CÓMO\nPARTICIPAR", 230, 150, ORO)
+    pasos = [("1", "ENTRA EN TELEGRAM", f"t.me/{so['telegram']}"),
+             ("2", "PULSA PARTICIPAR", "en el mensaje fijado · 1 papeleta"),
+             ("3", "INVITA A TUS AMIGOS", f"+1 papeleta por amigo (hasta {so['max_amigos']})"),
+             ("4", "CANALES TEMÁTICOS", "+1 por Retro, Switch y PC")]
+    yy = y + 80
     for num, titulo, sub in pasos:
-        d.ellipse((90, yy, 230, yy + 140), fill=ORO)
-        d.text((160, yy + 70), num, font=_f("Anton-Regular.ttf", 100), fill=AZUL_OSC, anchor="mm")
-        d.text((270, yy + 18), titulo, font=_f("Anton-Regular.ttf", 72), fill=BLANCO, anchor="lt")
-        d.text((270, yy + 102), sub, font=_f("Barlow-Bold.ttf", 46), fill=GRIS, anchor="lt")
-        yy += 230
-    escenas.append((im, "Únete a nuestro canal de Telegram, síguenos en Instagram y comenta mencionando a dos amigos."))
-    # 4) fechas
+        d.ellipse((80, yy, 210, yy + 130), fill=ORO)
+        d.text((145, yy + 65), num, font=_f("Anton-Regular.ttf", 90), fill=AZUL_OSC, anchor="mm")
+        d.text((245, yy + 12), titulo, font=_f("Anton-Regular.ttf", 66), fill=BLANCO, anchor="lt")
+        d.text((245, yy + 96), sub, font=_f("Barlow-Bold.ttf", 42), fill=GRIS, anchor="lt")
+        yy += 205
+    _pastilla(d, "GRATIS · SIN COMPRAR NADA", yy + 30, ROJO, BLANCO, 56)
+    escenas.append((im, "Cómo participar."))
+    # 3) fechas
     im, d = _base()
-    y = _titulo(d, "HASTA EL\nJUEVES 17", 480, 170, BLANCO)
-    _pastilla(d, "GANADOR EL VIERNES 18", y + 40, ORO, AZUL_OSC, 66)
-    d.text((W // 2, y + 230), "Bases en botingamer.es/sorteo", font=_f("Barlow-Bold.ttf", 54), fill=BLANCO, anchor="mt")
-    escenas.append((im, "Tienes hasta el jueves diecisiete. El viernes dieciocho elegimos al ganador."))
-    # 5) cierre
-    escenas.append(_cierre("¡MUCHA\nSUERTE!", "Telegram: t.me/" + so["telegram"],
-                           "Las bases están en botingamer punto es barra sorteo. Mucha suerte."))
-    RADAR_CHICA[:] = [
-        "Arrancamos el sorteo de Navidad de Botín Gamer. El premio: cincuenta euros en juegos de Switch.",
-        "Para participar, únete a nuestro canal de Telegram, síguenos en Instagram y comenta el post "
-        "mencionando a dos amigos. Tienes hasta el jueves diecisiete.",
-        "El viernes dieciocho elegimos al ganador. Las bases están en la web. Mucha suerte.",
+    y = _titulo(d, "HASTA LAS\nCAMPANADAS", 430, 160, BLANCO)
+    y = _pastilla(d, "31 DE DICIEMBRE · 23:59", y + 40, ORO, AZUL_OSC, 66)
+    y = _pastilla(d, "GANADOR EL 1 DE ENERO", y + 40, ROJO, BLANCO, 66)
+    d.text((W // 2, y + 60), "En directo con random.org", font=_f("Barlow-Bold.ttf", 56), fill=BLANCO, anchor="mt")
+    d.text((W // 2, y + 150), "Bases: botingamer.es/sorteo", font=_f("Barlow-Bold.ttf", 50), fill=GRIS, anchor="mt")
+    escenas.append((im, "Hasta las campanadas."))
+    RADAR_CHICA[:] = [   # sin marcas ni «Telegram»: el filtro de Omni las rechaza (21-dic); van en pantalla
+        "Sorteo de Navidad en Botín Gamer: cincuenta euros en tarjeta regalo para tus juegos. Y tú eliges la tienda.",
+        "Para participar, entra en nuestro canal, tienes el enlace en el perfil, y pulsa el botón. Si invitas a tus amigos, sumas papeletas.",
+        "Tienes hasta las campanadas. El uno de enero sacamos el ganador en directo. Mucha suerte.",
     ]
-    post = (f"🎁 SORTEO: {so['premio_corto']} 🎮\n\n"
-            "Para participar:\n"
-            f"1️⃣ Únete a nuestro canal de Telegram: t.me/{so['telegram']}\n"
-            f"2️⃣ Síguenos en Instagram: @{so['instagram']}\n"
-            "3️⃣ Comenta el post de Instagram mencionando a 2 amigos\n\n"
-            "📅 Hasta el jueves 17 de diciembre a las 23:59. Ganador el viernes 18.\n"
-            "Mayores de 18 años residentes en España. Bases: botingamer.es/sorteo\n\n"
-            "Instagram y Meta no patrocinan ni administran este sorteo.\n\n"
-            "#sorteo #nintendoswitch #eshop #regalo #videojuegos")
+    post = ("🎁 SORTEO DE NAVIDAD: 50 € en tarjeta regalo de Amazon, PlayStation o Nintendo (tú eliges) 🎄\n\n"
+            f"Se participa en nuestro canal de Telegram: entra en t.me/{so['telegram']} y pulsa «Participar» "
+            "en el mensaje fijado.\n"
+            f"👥 +1 papeleta por cada amigo que invites (hasta {so['max_amigos']})\n"
+            "⏰ Hasta las campanadas del 31 de diciembre. Ganador en directo el 1 de enero con random.org.\n\n"
+            "Gratis, para mayores de 18 residentes en España. Bases: botingamer.es/sorteo\n"
+            "Telegram, Instagram, TikTok, YouTube, Meta, Amazon, Sony y Nintendo no patrocinan ni tienen relación "
+            "con este sorteo.\n\n"
+            "#sorteo #sorteonavidad #ps5 #nintendoswitch #gaming")
     return escenas, post
 
 
