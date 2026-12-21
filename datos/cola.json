@@ -183,44 +183,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "95762",
-  "titulo": "House of the Dead 1 - Standard Edition",
-  "precio": 17.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-95762)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fhouse-of-the-dead-1-standard-edition%2F95762)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/PJC3-9RWX642955-fullhd_w1920_h1080_q75-hotdps5v2-1745831729.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "3701529503023",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "54389e6a",
-  "slug": "house-of-the-dead-1-standard-edition-54389e6a",
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 60,
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-21T17:34:13.777545+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    17.99
-   ]
-  ],
-  "ahorro": 26.96,
-  "puntos": 199.8
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "95764",
   "titulo": "Astérix & Obelix XXL 2",
   "precio": 17.99,
@@ -10330,6 +10292,38 @@
   "puntos": 36.9
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635623102",
+  "titulo": "The Disney Afternoon Collection Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/193152-the_disney_afternoon_collection_switch_2_sp_258057-5056635623102.html",
+  "precio_antes": 37.95,
+  "imagen": "https://www.todoconsolas.com/383288-large_default/the_disney_afternoon_collection_switch_2_sp_258057.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5056635623102",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2de66974",
+  "slug": "the-disney-afternoon-collection-switch-2-sp-2de66974",
+  "precio_ref": 37.95,
+  "ref": "pvp",
+  "descuento": 21,
+  "minimo_historico": false,
+  "visto": "2026-12-21T20:36:45.737121+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    29.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 36.9
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1604488",
   "titulo": "Consola retro portátil - Evercade EXP-R Solo, 4.3\" IPS, WiFi, Autonomía 5 horas, Gris",
@@ -10974,6 +10968,44 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-21T13:34:30.177119+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    34.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 33.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635617996",
+  "titulo": "Mortal Kombat: Legacy Kollection PS5 (SP)",
+  "precio": 34.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/176935-mortal_kombat__legacy_kollection_ps5_sp_241285-5056635617996.html",
+  "precio_antes": 42.95,
+  "imagen": "https://www.todoconsolas.com/375273-large_default/mortal_kombat__legacy_kollection_ps5_sp_241285.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635617996",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b5c5fa93",
+  "slug": "mortal-kombat-legacy-kollection-ps5-sp-b5c5fa93",
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T20:36:45.737364+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -12715,6 +12747,45 @@
   "historial": [
    [
     "2026-12-14",
+    44.95
+   ]
+  ],
+  "ahorro": 4.95,
+  "puntos": 14.2
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056208826404",
+  "titulo": "Jurassic World Evolution 3 PS5 (SP)",
+  "precio": 44.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/173450-jurassic_world_evolution_3_ps5_sp_237584-5056208826404.html",
+  "precio_antes": 49.95,
+  "imagen": "https://www.todoconsolas.com/449354-large_default/jurassic_world_evolution_3_ps5_sp_237584.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056208826404",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "acd1897c",
+  "slug": "jurassic-world-evolution-3-ps5-sp-acd1897c",
+  "precio_ref": 49.9,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    49.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T20:36:45.737580+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
     44.95
    ]
   ],
