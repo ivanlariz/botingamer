@@ -23031,45 +23031,6 @@
   "puntos": 76.2
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_697ca9552baf005a0f472573",
-  "titulo": "Marvel Lobezno - PS5 - Standard",
-  "precio": 59.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998487765&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/697ca9552baf005a0f472572/image001-10.png",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "0711719073338",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5fe929e8",
-  "slug": "marvel-lobezno-ps5-standard-5fe929e8",
-  "precio_ref": 79.99,
-  "ref": "tienda",
-  "descuento": 25,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    79.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-20T23:19:04.182774+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    59.9
-   ]
-  ],
-  "ahorro": 20.09,
-  "puntos": 76.2
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "81574",
   "titulo": "Metaphor: ReFantazio",
@@ -40696,45 +40657,6 @@
   ],
   "ahorro": 5.0,
   "puntos": 50.2
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_6808dbd5e55c7407ffdf4122",
-  "titulo": "Ghost of Yotei - PS5 - Standard",
-  "precio": 56.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998486472&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/6808dbd5e55c7407ffdf4121/goy-pksht-ft-250218-eu.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "0711719020356",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "41720bd8",
-  "slug": "ghost-of-yotei-ps5-standard-41720bd8",
-  "precio_ref": 69.9,
-  "ref": "tienda",
-  "descuento": 19,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    69.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-20T23:19:04.178714+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    56.9
-   ]
-  ],
-  "ahorro": 13.0,
-  "puntos": 50.1
  },
  {
   "tienda": "Xtralife",
@@ -60016,44 +59938,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635621139",
-  "titulo": "Mouse P.I. for Hire PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/197573-mouse_p_i__for_hire_ps5_sp_262798-5056635621139.html",
-  "precio_antes": 30.95,
-  "imagen": "https://www.todoconsolas.com/396528-large_default/mouse_p_i__for_hire_ps5_sp_262798.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635621139",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "28e38903",
-  "slug": "mouse-p-i-for-hire-ps5-sp-28e38903",
-  "precio_ref": 30.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "otras": [
-   [
-    "Wakkap",
-    25.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-20T12:03:41.550393+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    24.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 29.6
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635623188",
   "titulo": "The Disney Afternoon Collection Switch (SP)",
   "precio": 24.95,
@@ -60240,6 +60124,44 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-20T21:34:33.279732+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    24.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 29.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635621139",
+  "titulo": "Mouse P.I. for Hire PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/197573-mouse_p_i__for_hire_ps5_sp_262798-5056635621139.html",
+  "precio_antes": 30.95,
+  "imagen": "https://www.todoconsolas.com/396528-large_default/mouse_p_i__for_hire_ps5_sp_262798.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635621139",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "28e38903",
+  "slug": "mouse-p-i-for-hire-ps5-sp-28e38903",
+  "precio_ref": 30.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "otras": [
+   [
+    "Wakkap",
+    25.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T00:03:53.617059+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
