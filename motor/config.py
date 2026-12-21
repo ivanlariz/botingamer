@@ -29,14 +29,16 @@ LEGAL_FECHA = "6 de diciembre de 2026"
 
 # Sorteo en curso (bases en /sorteo/). None = no hay sorteo y la página no se publica.
 SORTEO = {
-    "publicar": False,   # bases pendientes de aprobar: a True para sacar /sorteo/ en la web
-    "premio": "una tarjeta regalo de Nintendo eShop de 50 € (código digital para la eShop de España)",
-    "premio_corto": "tarjeta eShop de 50 €",
-    "inicio": "11 de diciembre de 2026",
-    "fin": "17 de diciembre de 2026 a las 23:59 (hora peninsular)",
-    "sorteo": "18 de diciembre de 2026",
+    "publicar": True,    # 21-dic-2026: sorteo de Navidad por invitaciones en Telegram (lógica en bot/src/index.js)
+    "premio": "una tarjeta regalo de 50 € de PlayStation Store o de Nintendo eShop, a elegir por el ganador (código digital para la tienda de España)",
+    "premio_corto": "tarjeta de 50 € PS Store o eShop",
+    "inicio": "22 de diciembre de 2026",
+    "fin": "31 de diciembre de 2026 a las 23:59 (hora peninsular)",
+    "sorteo": "1 de enero de 2027",
     "instagram": "botingamer",
     "telegram": "BotinGamer",
+    "bot": "BotinGamerBot",
+    "max_amigos": 10,
 }
 
 # --- Telegram ---

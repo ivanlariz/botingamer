@@ -1043,29 +1043,36 @@ def pagina_aviso_legal() -> str:
 
 def pagina_sorteo() -> str:
     t, so = config.TITULAR, config.SORTEO
-    texto = f"""<p>Estas son las bases del sorteo de <b>{E(so['premio'])}</b> que organiza {config.MARCA}.</p>
+    bot = f"https://t.me/{so['bot']}?start=sorteo"
+    texto = f"""<p style="text-align:center"><a class="btn-tg" href="{bot}">🎁 Participar en el sorteo (Telegram)</a></p>
+<p>Estas son las bases del sorteo de <b>{E(so['premio'])}</b> que organiza {config.MARCA}.</p>
 <h2>1. Organizador</h2>
 {_titular()}
 <h2>2. Fechas</h2>
-<p>Se puede participar desde el {E(so['inicio'])} hasta el {E(so['fin'])}. El sorteo se hace el {E(so['sorteo'])} y el resultado se publica ese mismo día en el canal de Telegram y en Instagram.</p>
+<p>Se puede participar desde el {E(so['inicio'])} hasta el {E(so['fin'])}. El sorteo se hace el {E(so['sorteo'])} y el resultado se publica ese mismo día en el canal de Telegram <a href="https://t.me/{so['telegram']}">@{so['telegram']}</a>.</p>
 <h2>3. Quién puede participar</h2>
-<p>Personas mayores de 18 años con residencia en España. No pueden participar los trabajadores del organizador ni sus familiares directos. Participar es gratis y no exige comprar nada.</p>
+<p>Personas mayores de 18 años con residencia en España y cuenta de Telegram. No pueden participar los trabajadores del organizador ni sus familiares directos. Participar es gratis y no exige comprar nada.</p>
 <h2>4. Cómo participar</h2>
 <ol><li>Unirse al canal de Telegram <a href="https://t.me/{so['telegram']}">t.me/{so['telegram']}</a>.</li>
-<li>Seguir a <a href="https://www.instagram.com/{so['instagram']}/">@{so['instagram']}</a> en Instagram.</li>
-<li>Comentar la publicación del sorteo en Instagram mencionando a 2 amigos (dos cuentas reales distintas).</li></ol>
-<p>Cuenta una participación por persona, aunque se escriban varios comentarios. No valen las cuentas falsas, creadas solo para sorteos o que incumplan las normas de Instagram.</p>
-<h2>5. Sorteo y ganador</h2>
-<p>Entre los comentarios válidos se elige un ganador y dos suplentes al azar con una herramienta pública de sorteos. Antes de dar el premio comprobamos que el ganador sigue a @{so['instagram']} y está en el canal de Telegram; si no cumple algún requisito, o no responde en 7 días desde que le escribimos por mensaje privado de Instagram, el premio pasa al primer suplente, y así sucesivamente. Si nadie lo cumple, el sorteo queda desierto.</p>
-<h2>6. Premio</h2>
-<p>{E(so['premio'][0].upper() + so['premio'][1:])}. Se entrega por mensaje privado o correo electrónico. No se puede cambiar por dinero ni por otro premio, y su uso está sujeto a las condiciones de Nintendo. Al no superar los 300 €, el premio no está sujeto a retención ni ingreso a cuenta del IRPF; el ganador debe declararlo, si procede, en su declaración de la renta.</p>
-<h2>7. Datos personales</h2>
-<p>Solo usamos tu nombre de usuario de Instagram y de Telegram, y el correo si nos lo das para enviarte el premio, para gestionar el sorteo y publicar el nombre de usuario del ganador. Base legal: tu participación voluntaria (art. 6.1.b RGPD). Los borramos cuando termina el sorteo y se entrega el premio. Puedes ejercer tus derechos escribiendo a {E(t['email'])}; más información en la <a href="/privacidad/">política de privacidad</a>.</p>
-<h2>8. Instagram</h2>
-<p>Instagram y Meta no patrocinan, avalan ni administran este sorteo, ni tienen relación con él. Telegram y Nintendo tampoco.</p>
-<h2>9. Otras condiciones</h2>
-<p>Participar supone aceptar estas bases. El organizador puede excluir a quien haga trampas y cambiar las fechas si hay una causa justificada, avisándolo en el canal y en Instagram. Estas bases se rigen por la legislación española.</p>"""
-    return _legal("sorteo", f"Sorteo: {so['premio_corto']}", texto, f"Bases del sorteo de {so['premio_corto']} de {config.MARCA}.")
+<li>Abrir nuestro bot <a href="{bot}">@{so['bot']}</a> y pulsar «Iniciar» (o escribir /sorteo). El bot comprueba que estás en el canal, te apunta y te da tu enlace personal de invitación.</li></ol>
+<h2>5. Papeletas</h2>
+<ul><li><b>1 papeleta</b> por estar apuntado y en el canal @{so['telegram']}.</li>
+<li><b>+1 papeleta por cada amigo</b> que entre al canal por primera vez con tu enlace personal, hasta un máximo de {so['max_amigos']}. Cada persona cuenta una sola vez y solo para quien la invitó primero.</li>
+<li><b>+1 papeleta por cada canal temático</b> en el que estés: @BotinGamerRetro, @BotinGamerSwitch y @BotinGamerPC.</li></ul>
+<p>Puedes ver tus papeletas cuando quieras escribiendo /papeletas al bot. Solo cuentan quienes sigan en el canal al cierre: si un amigo invitado se va del canal antes, esa papeleta se pierde y no se recupera aunque vuelva. No valen las cuentas falsas o creadas solo para sumar papeletas: el organizador puede anularlas.</p>
+<h2>6. Sorteo y ganador</h2>
+<p>Al cierre, el bot numera todas las papeletas válidas por orden de inscripción (por ejemplo, si eres el primero en apuntarte y tienes 3 papeletas, tienes la 1, la 2 y la 3). Antes del sorteo publicamos en el canal la lista completa numerada, con el nombre de pila de cada participante y las tres últimas cifras de su identificador de Telegram, y el bot te dice tus números si le escribes /papeletas.</p>
+<p>El {E(so['sorteo'])} hacemos el sorteo en un vídeo grabado sin cortes y lo publicamos en el canal: en <a href="https://www.random.org/">random.org</a> (un generador de números aleatorios público) sacamos un número entre 1 y el total de papeletas, y el dueño de esa papeleta en la lista es el ganador. Después sacamos dos números más para los dos suplentes; si sale una papeleta de alguien que ya ha salido, se vuelve a tirar.</p>
+<p>Escribimos al ganador por mensaje privado de Telegram. Si no responde en 7 días, o no cumple los requisitos, el premio pasa al primer suplente, y así sucesivamente. Si nadie lo cumple, el sorteo queda desierto.</p>
+<h2>7. Premio</h2>
+<p>{E(so['premio'][0].upper() + so['premio'][1:])}. Se entrega por mensaje privado o correo electrónico. No se puede cambiar por dinero ni por otro premio, y su uso está sujeto a las condiciones de Sony o Nintendo. Al no superar los 300 €, el premio no está sujeto a retención ni ingreso a cuenta del IRPF; el ganador debe declararlo, si procede, en su declaración de la renta.</p>
+<h2>8. Datos personales</h2>
+<p>Para gestionar el sorteo guardamos tu identificador, nombre y usuario de Telegram, tu enlace de invitación y qué cuentas han entrado con él. En la lista pública de papeletas solo aparecen tu nombre de pila y las tres últimas cifras de tu identificador; del ganador publicamos además su nombre de usuario. Base legal: tu participación voluntaria (art. 6.1.b RGPD). Los borramos cuando termina el sorteo y se entrega el premio. Puedes ejercer tus derechos escribiendo a {E(t['email'])}; más información en la <a href="/privacidad/">política de privacidad</a>.</p>
+<h2>9. Plataformas</h2>
+<p>Telegram, Instagram, Meta, Sony y Nintendo no patrocinan, avalan ni administran este sorteo, ni tienen relación con él.</p>
+<h2>10. Otras condiciones</h2>
+<p>Participar supone aceptar estas bases. El organizador puede excluir a quien haga trampas y cambiar las fechas si hay una causa justificada, avisándolo en el canal. Estas bases se rigen por la legislación española.</p>"""
+    return _legal("sorteo", f"Sorteo de Navidad: {so['premio_corto']}", texto, f"Bases del sorteo de {so['premio_corto']} de {config.MARCA}.")
 
 
 def pagina_privacidad() -> str:
