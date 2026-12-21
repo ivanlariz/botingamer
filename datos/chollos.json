@@ -1,5 +1,38 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5030936125527",
+  "titulo": "EA Sports FC 27 KD PS5 (SP)",
+  "precio": 39.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/207836-ea_sports_fc_27_kd_ps5_sp_273740-5030936125527.html",
+  "precio_antes": 70.95,
+  "imagen": "https://www.todoconsolas.com/425254-large_default/ea_sports_fc_27_kd_ps5_sp_273740.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5030936125527",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fa6f9c94",
+  "slug": "ea-sports-fc-27-kd-ps5-sp-fa6f9c94",
+  "precio_ref": 70.95,
+  "ref": "pvp",
+  "descuento": 44,
+  "otras": [
+   [
+    "Wakkap",
+    47.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T16:36:36.791063+00:00",
+  "desde": "2026-12-21",
+  "ahorro": 31.0,
+  "puntos": 122.0,
+  "publicado": "2026-12-21T20:34:28.684112+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "64841",
   "titulo": "L.O.L. Surprise! Edición Remix: We Rule the World",
@@ -17568,39 +17601,5 @@
   "ahorro": 29.96,
   "puntos": 137.3,
   "publicado": "2026-12-07T12:48:27.216110+01:00"
- },
- {
-  "tienda": "Beep",
-  "id_tienda": "38503",
-  "titulo": "Asus AMD TUF GAMING B650-PLUS WIFI Socket AM5",
-  "precio": 203.62,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-38503)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2F90mb1bz0-m0eay0-placa-base-asus-tuf-gaming-b650-plus-wifi-am5-atx-4xddr5)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3093084/90MB1BZ0-M0EAY0_IMG_DEF.jpg?v=639151504973400000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4711081912651",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5983aaad",
-  "slug": "asus-amd-tuf-gaming-b650-plus-wifi-socket-am5-5983aaad",
-  "precio_ref": 268.95,
-  "ref": "tienda",
-  "descuento": 24,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    268.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-07T11:18:48.208964+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 65.33,
-  "puntos": 100.7,
-  "publicado": "2026-12-07T12:18:49.708549+01:00"
  }
 ]
