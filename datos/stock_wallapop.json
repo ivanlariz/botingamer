@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-21T14:57:32.500241+00:00",
+ "cuando": "2026-12-21T15:01:33.610744+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 71
+   "anuncios": 69
   },
   "PS5 Pro": {
    "mediana": 1100,
-   "anuncios": 14
+   "anuncios": 15
   },
   "PS5 Digital": {
    "mediana": 650,
-   "anuncios": 27
+   "anuncios": 25
   }
  },
  "anuncios": {
@@ -7406,6 +7406,21 @@
    "subido": 1797864142715,
    "segunda_mano": true,
    "detectado": "2026-12-21T14:57:32.500241+00:00"
+  },
+  "wzyrd342m265": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzyrd342m265",
+   "titulo": "PlayStation 5 (PS5) con Lector",
+   "precio": 520.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-con-lector-1336806692",
+   "ciudad": "Sentmenat",
+   "valoraciones": 31,
+   "ventas": 21,
+   "nota": null,
+   "subido": 1797865054288,
+   "segunda_mano": true,
+   "detectado": "2026-12-21T15:01:33.610744+00:00"
   }
  }
 }
