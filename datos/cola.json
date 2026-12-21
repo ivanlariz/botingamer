@@ -1232,42 +1232,6 @@
   "puntos": 173.4
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B083M9CBD5",
-  "titulo": "SteelSeries Apex 3 - Teclado RGB para gaming - Iluminación RGB de 10 zonas - Resistencia al agua IP32 - Reposamuñecas magnético superior - Teclado QWERTZ Alemán",
-  "precio": 42.59,
-  "url_afiliado": "https://www.amazon.es/dp/B083M9CBD5?tag=botingamer-21",
-  "precio_antes": 79.99,
-  "imagen": "https://m.media-amazon.com/images/I/71EQfgR3OuL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e53a232c",
-  "slug": "steelseries-apex-3-teclado-rgb-para-gaming-iluminacion-rgb-d-e53a232c",
-  "precio_ref": 79.99,
-  "ref": "pvp",
-  "descuento": 47,
-  "minimo_historico": true,
-  "visto": "2026-12-21T02:37:05.342409+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-16",
-    50.08
-   ],
-   [
-    "2026-12-21",
-    42.59
-   ]
-  ],
-  "ahorro": 37.4,
-  "puntos": 171.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "105533",
   "titulo": "Mortal Kombat: Legacy Kollection - Deluxe Edition",
@@ -1602,6 +1566,42 @@
   ],
   "ahorro": 14.91,
   "puntos": 166.0
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B07W7KMK4W",
+  "titulo": "Logitech G G413 TKL SE Teclado Mecánico Gaming",
+  "precio": 37.11,
+  "url_afiliado": "https://www.amazon.es/dp/B07W7KMK4W?tag=botingamer-21",
+  "precio_antes": 69.99,
+  "imagen": "https://m.media-amazon.com/images/I/61Rqvrdp61L._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1008c216",
+  "slug": "logitech-g-g413-tkl-se-teclado-mecanico-gaming-1008c216",
+  "precio_ref": 69.99,
+  "ref": "pvp",
+  "descuento": 47,
+  "minimo_historico": true,
+  "visto": "2026-12-21T09:03:53.311712+00:00",
+  "desde": "2026-12-13",
+  "historial": [
+   [
+    "2026-12-08",
+    39.99
+   ],
+   [
+    "2026-12-13",
+    37.11
+   ]
+  ],
+  "ahorro": 32.88,
+  "puntos": 165.6
  },
  {
   "tienda": "TodoConsolas",
