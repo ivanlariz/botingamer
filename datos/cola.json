@@ -10112,38 +10112,6 @@
   "puntos": 47.1
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0DSHQ192C",
-  "titulo": "JSAUX Protector Pantalla Anti-reflejos para Nintendo Switch 2, Pack de 2",
-  "precio": 9.99,
-  "url_afiliado": "https://www.amazon.es/dp/B0DSHQ192C?tag=botingamer-21",
-  "precio_antes": 13.99,
-  "imagen": "https://m.media-amazon.com/images/I/71htekdDkEL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "063dcb41",
-  "slug": "jsaux-protector-pantalla-anti-reflejos-para-nintendo-switch-063dcb41",
-  "precio_ref": 13.99,
-  "ref": "pvp",
-  "descuento": 29,
-  "minimo_historico": false,
-  "visto": "2026-12-21T14:37:23.811364+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    9.99
-   ]
-  ],
-  "ahorro": 4.0,
-  "puntos": 46.7
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "3391892039474",
   "titulo": "Elden Ring Tarnished Edition KC Switch 2 (SP)",
@@ -14924,44 +14892,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056208827142",
-  "titulo": "Valor Mortis PS5 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/204320-valor_mortis_ps5_sp_269904-5056208827142.html",
-  "precio_antes": 35.95,
-  "imagen": "https://www.todoconsolas.com/415121-large_default/valor_mortis_ps5_sp_269904.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056208827142",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "13de0007",
-  "slug": "valor-mortis-ps5-sp-13de0007",
-  "precio_ref": 35.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-21T09:49:05.445825+00:00",
-  "desde": "2026-12-16",
-  "historial": [
-   [
-    "2026-12-16",
-    29.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 26.5
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635609373",
   "titulo": "Alan Wake 2 Deluxe Edition KD PS5 (SP)",
   "precio": 29.95,
@@ -15061,6 +14991,44 @@
    ]
   ],
   "ahorro": 10.09,
+  "puntos": 26.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056208827142",
+  "titulo": "Valor Mortis PS5 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/204320-valor_mortis_ps5_sp_269904-5056208827142.html",
+  "precio_antes": 35.95,
+  "imagen": "https://www.todoconsolas.com/415121-large_default/valor_mortis_ps5_sp_269904.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056208827142",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "13de0007",
+  "slug": "valor-mortis-ps5-sp-13de0007",
+  "precio_ref": 35.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T21:49:21.072425+00:00",
+  "desde": "2026-12-16",
+  "historial": [
+   [
+    "2026-12-16",
+    29.95
+   ]
+  ],
+  "ahorro": 6.0,
   "puntos": 26.5
  },
  {
