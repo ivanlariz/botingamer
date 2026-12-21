@@ -1389,6 +1389,54 @@
   "puntos": 159.8
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0GN9H2SDS",
+  "titulo": "Rayman: 30th Anniversary Edition - PS5",
+  "precio": 16.45,
+  "url_afiliado": "https://www.amazon.es/dp/B0GN9H2SDS?tag=botingamer-21",
+  "precio_antes": 34.99,
+  "imagen": "https://m.media-amazon.com/images/I/810wdwN6moL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "97604ece",
+  "slug": "rayman-30th-anniversary-edition-ps5-97604ece",
+  "precio_ref": 34.99,
+  "ref": "pvp",
+  "descuento": 53,
+  "minimo_historico": true,
+  "visto": "2026-12-21T14:37:23.811716+00:00",
+  "desde": "2026-12-17",
+  "historial": [
+   [
+    "2026-12-11",
+    24.99
+   ],
+   [
+    "2026-12-11",
+    19.9
+   ],
+   [
+    "2026-12-13",
+    16.45
+   ],
+   [
+    "2026-12-17",
+    18.93
+   ],
+   [
+    "2026-12-17",
+    16.45
+   ]
+  ],
+  "ahorro": 18.54,
+  "puntos": 157.5
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1604917",
   "titulo": "TV QLED 65\" - Haier Q80 Series H65Q80FUX, 4K HDR10, Google TV, Dolby Atmos, Gaming 120Hz, Plata",
@@ -6588,6 +6636,44 @@
   "puntos": 121.8
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8056216170480",
+  "titulo": "Screamer PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/176157-screamer_ps5_sp_240423-8056216170480.html",
+  "precio_antes": 39.95,
+  "imagen": "https://www.todoconsolas.com/382559-large_default/screamer_ps5_sp_240423.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8056216170480",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a167485d",
+  "slug": "screamer-ps5-sp-a167485d",
+  "precio_ref": 39.95,
+  "ref": "pvp",
+  "descuento": 50,
+  "otras": [
+   [
+    "Wakkap",
+    24.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.813108+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    19.95
+   ]
+  ],
+  "ahorro": 20.0,
+  "puntos": 121.8
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "74472",
   "titulo": "F1 Manager 2022",
@@ -9047,7 +9133,7 @@
   "ref": "pvp",
   "descuento": 44,
   "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.343548+00:00",
+  "visto": "2026-12-21T14:37:23.812689+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -9848,38 +9934,6 @@
   "puntos": 113.4
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5021290102842",
-  "titulo": "Final Fantasy VII Rebirth KC Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/193874-final_fantasy_vii_rebirth_kc_switch_2_sp_258848-5021290102842.html",
-  "precio_antes": 53.95,
-  "imagen": "https://www.todoconsolas.com/385428-large_default/final_fantasy_vii_rebirth_kc_switch_2_sp_258848.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5021290102842",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e01ac91c",
-  "slug": "final-fantasy-vii-rebirth-kc-switch-2-sp-e01ac91c",
-  "precio_ref": 53.95,
-  "ref": "pvp",
-  "descuento": 44,
-  "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.343371+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    29.95
-   ]
-  ],
-  "ahorro": 24.0,
-  "puntos": 113.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "61012",
   "titulo": "Blacksad: Under the Skin Edición Coleccionista",
@@ -10093,6 +10147,38 @@
   "descuento": 44,
   "minimo_historico": false,
   "visto": "2026-12-21T12:36:57.360814+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    29.95
+   ]
+  ],
+  "ahorro": 24.0,
+  "puntos": 113.3
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5021290102842",
+  "titulo": "Final Fantasy VII Rebirth KC Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/193874-final_fantasy_vii_rebirth_kc_switch_2_sp_258848-5021290102842.html",
+  "precio_antes": 53.95,
+  "imagen": "https://www.todoconsolas.com/385428-large_default/final_fantasy_vii_rebirth_kc_switch_2_sp_258848.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5021290102842",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e01ac91c",
+  "slug": "final-fantasy-vii-rebirth-kc-switch-2-sp-e01ac91c",
+  "precio_ref": 53.95,
+  "ref": "pvp",
+  "descuento": 44,
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.813634+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -15856,6 +15942,44 @@
   "puntos": 95.6
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5021290096851",
+  "titulo": "Final Fantasy XVI PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/102035-final_fantasy_xvi_ps5_sp_167775-5021290096851.html",
+  "precio_antes": 34.95,
+  "imagen": "https://www.todoconsolas.com/463556-large_default/final_fantasy_xvi_ps5_sp_167775.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5021290096851",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d71e09c0",
+  "slug": "final-fantasy-xvi-ps5-sp-d71e09c0",
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 43,
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.814190+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    19.95
+   ]
+  ],
+  "ahorro": 15.0,
+  "puntos": 95.4
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "94481",
   "titulo": "Dreadout 2",
@@ -17414,6 +17538,38 @@
  },
  {
   "tienda": "TodoConsolas",
+  "id_tienda": "5021290102149",
+  "titulo": "Dragon Quest VII Reimagined KC Switch 2 (SP)",
+  "precio": 39.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/181122-dragon_quest_vii_reimagined_kc_switch_2_sp_245647-5021290102149.html",
+  "precio_antes": 61.95,
+  "imagen": "https://www.todoconsolas.com/384990-large_default/dragon_quest_vii_reimagined_kc_switch_2_sp_245647.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5021290102149",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "879bfe17",
+  "slug": "dragon-quest-vii-reimagined-kc-switch-2-sp-879bfe17",
+  "precio_ref": 61.95,
+  "ref": "pvp",
+  "descuento": 36,
+  "minimo_historico": false,
+  "visto": "2026-12-21T12:36:57.361008+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    39.95
+   ]
+  ],
+  "ahorro": 22.0,
+  "puntos": 90.3
+ },
+ {
+  "tienda": "TodoConsolas",
   "id_tienda": "5055277057504",
   "titulo": "Sonic Racing CrossWorlds Switch 2 (SP)",
   "precio": 39.95,
@@ -17433,7 +17589,7 @@
   "ref": "pvp",
   "descuento": 36,
   "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.343506+00:00",
+  "visto": "2026-12-21T14:37:23.813718+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -17471,39 +17627,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.343596+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    39.95
-   ]
-  ],
-  "ahorro": 22.0,
-  "puntos": 90.3
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5021290102149",
-  "titulo": "Dragon Quest VII Reimagined KC Switch 2 (SP)",
-  "precio": 39.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/181122-dragon_quest_vii_reimagined_kc_switch_2_sp_245647-5021290102149.html",
-  "precio_antes": 61.95,
-  "imagen": "https://www.todoconsolas.com/384990-large_default/dragon_quest_vii_reimagined_kc_switch_2_sp_245647.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5021290102149",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "879bfe17",
-  "slug": "dragon-quest-vii-reimagined-kc-switch-2-sp-879bfe17",
-  "precio_ref": 61.95,
-  "ref": "pvp",
-  "descuento": 36,
-  "minimo_historico": false,
-  "visto": "2026-12-21T12:36:57.361008+00:00",
+  "visto": "2026-12-21T14:37:23.813787+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -20370,6 +20494,44 @@
  },
  {
   "tienda": "TodoConsolas",
+  "id_tienda": "3391892038323",
+  "titulo": "Code Vein II PS5 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/182436-code_vein_ii_ps5_sp_247204-3391892038323.html",
+  "precio_antes": 45.95,
+  "imagen": "https://www.todoconsolas.com/374742-large_default/code_vein_ii_ps5_sp_247204.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "3391892038323",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b8c0abca",
+  "slug": "code-vein-ii-ps5-sp-b8c0abca",
+  "precio_ref": 45.95,
+  "ref": "pvp",
+  "descuento": 35,
+  "otras": [
+   [
+    "Wakkap",
+    44.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.813494+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    29.95
+   ]
+  ],
+  "ahorro": 16.0,
+  "puntos": 79.4
+ },
+ {
+  "tienda": "TodoConsolas",
   "id_tienda": "810100862077",
   "titulo": "R-Type Tactics I-II Cosmos Switch (SP)",
   "precio": 29.95,
@@ -20389,7 +20551,7 @@
   "ref": "pvp",
   "descuento": 35,
   "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.343317+00:00",
+  "visto": "2026-12-21T14:37:23.813580+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -20421,7 +20583,7 @@
   "ref": "pvp",
   "descuento": 35,
   "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.343462+00:00",
+  "visto": "2026-12-21T14:37:23.813676+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -20459,7 +20621,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.343616+00:00",
+  "visto": "2026-12-21T14:37:23.813835+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -22712,7 +22874,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.343441+00:00",
+  "visto": "2026-12-21T14:37:23.813336+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -25374,6 +25536,44 @@
   "puntos": 73.2
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5030949125385",
+  "titulo": "Split Fiction PS5 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/159055-split_fiction_ps5_sp_222910-5030949125385.html",
+  "precio_antes": 44.95,
+  "imagen": "https://www.todoconsolas.com/423160-large_default/split_fiction_ps5_sp_222910.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5030949125385",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0c5b7a77",
+  "slug": "split-fiction-ps5-sp-0c5b7a77",
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.814218+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    29.95
+   ]
+  ],
+  "ahorro": 15.0,
+  "puntos": 73.2
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "95269",
   "titulo": "Figura Omega Final Fantasy XIV Meister Quality Square Enix 18cm",
@@ -28014,42 +28214,6 @@
   ],
   "ahorro": 7.0,
   "puntos": 72.8
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B01L6L46LK",
-  "titulo": "Logitech G G213 Prodigy Teclado Gaming",
-  "precio": 52.72,
-  "url_afiliado": "https://www.amazon.es/dp/B01L6L46LK?tag=botingamer-21",
-  "precio_antes": 69.99,
-  "imagen": "https://m.media-amazon.com/images/I/61Xdh1myP2L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "635ca861",
-  "slug": "logitech-g-g213-prodigy-teclado-gaming-635ca861",
-  "precio_ref": 69.99,
-  "ref": "pvp",
-  "descuento": 25,
-  "minimo_historico": true,
-  "visto": "2026-12-21T02:37:05.342465+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-14",
-    62.71
-   ],
-   [
-    "2026-12-21",
-    52.72
-   ]
-  ],
-  "ahorro": 17.27,
-  "puntos": 72.6
  },
  {
   "tienda": "Xtralife",
@@ -31430,7 +31594,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.343271+00:00",
+  "visto": "2026-12-21T14:37:23.813537+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -32887,44 +33051,6 @@
   "puntos": 63.6
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5021290090866",
-  "titulo": "Final Fantasy VII Remake PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/50560-final_fantasy_vii_remake_ps5_sp_131218-5021290090866.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/373225-large_default/final_fantasy_vii_remake_ps5_sp_131218.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5021290090866",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "29176c37",
-  "slug": "final-fantasy-vii-remake-ps5-sp-29176c37",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "otras": [
-   [
-    "Wakkap",
-    24.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.343396+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    19.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 63.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "61829",
   "titulo": "Spacebase Startopia",
@@ -33028,6 +33154,38 @@
   "puntos": 63.3
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3391892037685",
+  "titulo": "Little Nightmares Enhanced Edition Completed Edition KC Switch 2 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/175463-little_nightmares_enhanced_edition_completed_edition_kc_switch_2_sp_238829-3391892037685.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/416420-large_default/little_nightmares_enhanced_edition_completed_edition_kc_switch_2_sp_238829.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "3391892037685",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "79c92d16",
+  "slug": "little-nightmares-enhanced-edition-completed-edition-kc-swit-79c92d16",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.814043+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    19.95
+   ]
+  ],
+  "ahorro": 10.0,
+  "puntos": 63.3
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "69917",
   "titulo": "Figura Haru Okumura Persona 5 30cm",
@@ -33086,7 +33244,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.343528+00:00",
+  "visto": "2026-12-21T14:37:23.813739+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -33797,38 +33955,6 @@
   "puntos": 60.8
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0D4R1F2S1",
-  "titulo": "Subsonic - Mando PS4 Inalámbrico para PS4, Slim, Pro y PC - Azul",
-  "precio": 19.3,
-  "url_afiliado": "https://www.amazon.es/dp/B0D4R1F2S1?tag=botingamer-21",
-  "precio_antes": 26.99,
-  "imagen": "https://m.media-amazon.com/images/I/5155PwTzpnL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "PS4",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d9761d5b",
-  "slug": "subsonic-mando-ps4-inalambrico-para-ps4-slim-pro-y-pc-azul-d9761d5b",
-  "precio_ref": 26.99,
-  "ref": "pvp",
-  "descuento": 28,
-  "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.342010+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    19.3
-   ]
-  ],
-  "ahorro": 7.69,
-  "puntos": 60.5
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1680497",
   "titulo": "REACONDICIONADO Seminuevo Muy bueno Auriculares gaming - Logitech G G325, Lightspeed, Bluetooth, Micrófono, 24 bits, PC-Mac, PS-Switch, Personalizable",
@@ -33870,6 +33996,38 @@
    ]
   ],
   "ahorro": 14.64,
+  "puntos": 60.5
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0D4R1F2S1",
+  "titulo": "Subsonic - Mando PS4 Inalámbrico para PS4, Slim, Pro y PC - Azul",
+  "precio": 19.3,
+  "url_afiliado": "https://www.amazon.es/dp/B0D4R1F2S1?tag=botingamer-21",
+  "precio_antes": 26.99,
+  "imagen": "https://m.media-amazon.com/images/I/5155PwTzpnL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "PS4",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d9761d5b",
+  "slug": "subsonic-mando-ps4-inalambrico-para-ps4-slim-pro-y-pc-azul-d9761d5b",
+  "precio_ref": 26.99,
+  "ref": "pvp",
+  "descuento": 28,
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.811763+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    19.3
+   ]
+  ],
+  "ahorro": 7.69,
   "puntos": 60.5
  },
  {
@@ -36540,6 +36698,44 @@
   "puntos": 59.0
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3391892041378",
+  "titulo": "Echoes of Aincrad Sword Art Online PS5 (SP)",
+  "precio": 45.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/196485-echoes_of_aincrad_sword_art_online_ps5_sp_261524-3391892041378.html",
+  "precio_antes": 61.95,
+  "imagen": "https://www.todoconsolas.com/393030-large_default/echoes_of_aincrad_sword_art_online_ps5_sp_261524.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "3391892041378",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "92a8a3f4",
+  "slug": "echoes-of-aincrad-sword-art-online-ps5-sp-92a8a3f4",
+  "precio_ref": 61.95,
+  "ref": "pvp",
+  "descuento": 26,
+  "otras": [
+   [
+    "Wakkap",
+    64.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.814150+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    45.95
+   ]
+  ],
+  "ahorro": 16.0,
+  "puntos": 59.0
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "69573",
   "titulo": "Monopoly Madness",
@@ -37143,38 +37339,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5021290102071",
-  "titulo": "Dragon Quest VII Reimagined Switch (SP)",
-  "precio": 39.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/181120-dragon_quest_vii_reimagined_switch_sp_245646-5021290102071.html",
-  "precio_antes": 53.95,
-  "imagen": "https://www.todoconsolas.com/384991-large_default/dragon_quest_vii_reimagined_switch_sp_245646.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5021290102071",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e2a68b62",
-  "slug": "dragon-quest-vii-reimagined-switch-sp-e2a68b62",
-  "precio_ref": 53.95,
-  "ref": "pvp",
-  "descuento": 26,
-  "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.343655+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    39.95
-   ]
-  ],
-  "ahorro": 14.0,
-  "puntos": 56.3
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "3391892040999",
   "titulo": "Captain Tsubasa 2 World Fighters Switch (SP)",
   "precio": 39.95,
@@ -37227,6 +37391,38 @@
   "descuento": 26,
   "minimo_historico": false,
   "visto": "2026-12-21T12:36:57.360985+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    39.95
+   ]
+  ],
+  "ahorro": 14.0,
+  "puntos": 56.3
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5021290102071",
+  "titulo": "Dragon Quest VII Reimagined Switch (SP)",
+  "precio": 39.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/181120-dragon_quest_vii_reimagined_switch_sp_245646-5021290102071.html",
+  "precio_antes": 53.95,
+  "imagen": "https://www.todoconsolas.com/384991-large_default/dragon_quest_vii_reimagined_switch_sp_245646.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5021290102071",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e2a68b62",
+  "slug": "dragon-quest-vii-reimagined-switch-sp-e2a68b62",
+  "precio_ref": 53.95,
+  "ref": "pvp",
+  "descuento": 26,
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.813880+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -40854,7 +41050,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.343350+00:00",
+  "visto": "2026-12-21T14:37:23.813612+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -44496,6 +44692,38 @@
   "puntos": 47.9
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3307216314370",
+  "titulo": "Just Dance Decades of Hits CODE Switch (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/206723-just_dance_decades_of_hits_code_switch_sp_272496-3307216314370.html",
+  "precio_antes": 39.95,
+  "imagen": "https://www.todoconsolas.com/470254-large_default/just_dance_decades_of_hits_code_switch_sp_272496.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "3307216314370",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2c3a0d43",
+  "slug": "just-dance-decades-of-hits-code-switch-sp-2c3a0d43",
+  "precio_ref": 39.95,
+  "ref": "pvp",
+  "descuento": 25,
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.813151+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    29.95
+   ]
+  ],
+  "ahorro": 10.0,
+  "puntos": 47.9
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1668881",
   "titulo": "Auriculares gaming - Corsair HS35 v3, Transductores de neodimio 50 mm, Micrófono omnidireccional, Compatible con PS5, Carbono",
@@ -45144,38 +45372,6 @@
   "puntos": 47.1
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0DSHQ192C",
-  "titulo": "JSAUX Protector Pantalla Anti-reflejos para Nintendo Switch 2, Pack de 2",
-  "precio": 9.99,
-  "url_afiliado": "https://www.amazon.es/dp/B0DSHQ192C?tag=botingamer-21",
-  "precio_antes": 13.99,
-  "imagen": "https://m.media-amazon.com/images/I/71htekdDkEL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "063dcb41",
-  "slug": "jsaux-protector-pantalla-anti-reflejos-para-nintendo-switch-063dcb41",
-  "precio_ref": 13.99,
-  "ref": "pvp",
-  "descuento": 29,
-  "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.341612+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    9.99
-   ]
-  ],
-  "ahorro": 4.0,
-  "puntos": 46.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "91468",
   "titulo": "Skautfold 3: Into the Fray",
@@ -45211,6 +45407,38 @@
    ]
   ],
   "ahorro": 6.0,
+  "puntos": 46.7
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0DSHQ192C",
+  "titulo": "JSAUX Protector Pantalla Anti-reflejos para Nintendo Switch 2, Pack de 2",
+  "precio": 9.99,
+  "url_afiliado": "https://www.amazon.es/dp/B0DSHQ192C?tag=botingamer-21",
+  "precio_antes": 13.99,
+  "imagen": "https://m.media-amazon.com/images/I/71htekdDkEL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "063dcb41",
+  "slug": "jsaux-protector-pantalla-anti-reflejos-para-nintendo-switch-063dcb41",
+  "precio_ref": 13.99,
+  "ref": "pvp",
+  "descuento": 29,
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.811364+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    9.99
+   ]
+  ],
+  "ahorro": 4.0,
   "puntos": 46.7
  },
  {
@@ -49169,38 +49397,6 @@
   "puntos": 44.4
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3391892039801",
-  "titulo": "Digimon Story Time Stranger Switch (SP)",
-  "precio": 47.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/194003-digimon_story_time_stranger_switch_sp_258893-3391892039801.html",
-  "precio_antes": 60.95,
-  "imagen": "https://www.todoconsolas.com/428628-large_default/digimon_story_time_stranger_switch_sp_258893.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "3391892039801",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8dc9826b",
-  "slug": "digimon-story-time-stranger-switch-sp-8dc9826b",
-  "precio_ref": 60.95,
-  "ref": "pvp",
-  "descuento": 21,
-  "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.343636+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    47.95
-   ]
-  ],
-  "ahorro": 13.0,
-  "puntos": 44.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "24933",
   "titulo": "SNES Consola SupaRetroN HD Gaming - Grey",
@@ -49230,6 +49426,70 @@
    ]
   ],
   "ahorro": 14.96,
+  "puntos": 44.3
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3391892039801",
+  "titulo": "Digimon Story Time Stranger Switch (SP)",
+  "precio": 47.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/194003-digimon_story_time_stranger_switch_sp_258893-3391892039801.html",
+  "precio_antes": 60.95,
+  "imagen": "https://www.todoconsolas.com/428628-large_default/digimon_story_time_stranger_switch_sp_258893.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "3391892039801",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8dc9826b",
+  "slug": "digimon-story-time-stranger-switch-sp-8dc9826b",
+  "precio_ref": 60.95,
+  "ref": "pvp",
+  "descuento": 21,
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.813859+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    47.95
+   ]
+  ],
+  "ahorro": 13.0,
+  "puntos": 44.3
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3391892039276",
+  "titulo": "Digimon Story Time Stranger KC Switch 2 (SP)",
+  "precio": 47.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/194004-digimon_story_time_stranger_kc_switch_2_sp_258894-3391892039276.html",
+  "precio_antes": 60.95,
+  "imagen": "https://www.todoconsolas.com/426381-large_default/digimon_story_time_stranger_kc_switch_2_sp_258894.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "3391892039276",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2759ae09",
+  "slug": "digimon-story-time-stranger-kc-switch-2-sp-2759ae09",
+  "precio_ref": 60.95,
+  "ref": "pvp",
+  "descuento": 21,
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.814170+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    47.95
+   ]
+  ],
+  "ahorro": 13.0,
   "puntos": 44.3
  },
  {
@@ -49300,6 +49560,44 @@
    ]
   ],
   "ahorro": 7.05,
+  "puntos": 43.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635625182",
+  "titulo": "Cult of the Lamb Definitive Edition PS5 (SP)",
+  "precio": 39.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/198312-cult_of_the_lamb_definitive_edition_ps5_sp_263730-5056635625182.html",
+  "precio_antes": 50.95,
+  "imagen": "https://www.todoconsolas.com/404038-large_default/cult_of_the_lamb_definitive_edition_ps5_sp_263730.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635625182",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ea68f7d1",
+  "slug": "cult-of-the-lamb-definitive-edition-ps5-sp-ea68f7d1",
+  "precio_ref": 50.95,
+  "ref": "pvp",
+  "descuento": 22,
+  "otras": [
+   [
+    "Wakkap",
+    42.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.813130+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    39.95
+   ]
+  ],
+  "ahorro": 11.0,
   "puntos": 43.8
  },
  {
@@ -49729,6 +50027,44 @@
   ],
   "ahorro": 4.0,
   "puntos": 43.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3391892028669",
+  "titulo": "Tekken 8 PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/145325-tekken_8_ps5_sp_209219-3391892028669.html",
+  "precio_antes": 26.95,
+  "imagen": "https://www.todoconsolas.com/377427-large_default/tekken_8_ps5_sp_209219.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "3391892028669",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "cfb22516",
+  "slug": "tekken-8-ps5-sp-cfb22516",
+  "precio_ref": 26.95,
+  "ref": "pvp",
+  "descuento": 26,
+  "otras": [
+   [
+    "Wakkap",
+    22.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.813473+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    19.95
+   ]
+  ],
+  "ahorro": 7.0,
+  "puntos": 43.3
  },
  {
   "tienda": "Xtralife",
@@ -53984,6 +54320,38 @@
   "puntos": 39.0
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5021290102743",
+  "titulo": "The Adventures of Elliot The Millennium Tales KC Switch 2 (SP)",
+  "precio": 49.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/193897-the_adventures_of_elliot_the_millennium_tales_kc_switch_2_sp_258891-5021290102743.html",
+  "precio_antes": 61.95,
+  "imagen": "https://www.todoconsolas.com/385484-large_default/the_adventures_of_elliot_the_millennium_tales_kc_switch_2_sp_258891.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5021290102743",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "85e238c0",
+  "slug": "the-adventures-of-elliot-the-millennium-tales-kc-switch-2-sp-85e238c0",
+  "precio_ref": 61.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.814129+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    49.95
+   ]
+  ],
+  "ahorro": 12.0,
+  "puntos": 39.0
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0CGWNBMSY",
   "titulo": "Skull & Co. Bolsa de Viaje Protectora para Steam Deck y OLED: Casco Rígido Portátil Multi-Camouflage",
@@ -55032,38 +55400,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5061005359574",
-  "titulo": "Hasbro Games Junior Collection Switch (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/205553-hasbro_games_junior_collection_switch_sp_271141-5061005359574.html",
-  "precio_antes": 37.95,
-  "imagen": "https://www.todoconsolas.com/418579-large_default/hasbro_games_junior_collection_switch_sp_271141.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5061005359574",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "73c79879",
-  "slug": "hasbro-games-junior-collection-switch-sp-73c79879",
-  "precio_ref": 37.95,
-  "ref": "pvp",
-  "descuento": 21,
-  "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.343417+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    29.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 36.9
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5060963020328",
   "titulo": "Hasbro Games Junior Collection KC Switch 2 (SP)",
   "precio": 29.95,
@@ -55116,6 +55452,70 @@
   "descuento": 21,
   "minimo_historico": false,
   "visto": "2026-12-21T12:36:57.360791+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    29.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 36.9
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5061005359574",
+  "titulo": "Hasbro Games Junior Collection Switch (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/205553-hasbro_games_junior_collection_switch_sp_271141-5061005359574.html",
+  "precio_antes": 37.95,
+  "imagen": "https://www.todoconsolas.com/418579-large_default/hasbro_games_junior_collection_switch_sp_271141.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5061005359574",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "73c79879",
+  "slug": "hasbro-games-junior-collection-switch-sp-73c79879",
+  "precio_ref": 37.95,
+  "ref": "pvp",
+  "descuento": 21,
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.813656+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    29.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 36.9
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3391892036473",
+  "titulo": "Little Nightmares III KC Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/175015-little_nightmares_iii_kc_switch_2_sp_239217-3391892036473.html",
+  "precio_antes": 37.95,
+  "imagen": "https://www.todoconsolas.com/373935-large_default/little_nightmares_iii_kc_switch_2_sp_239217.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "3391892036473",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "cf677701",
+  "slug": "little-nightmares-iii-kc-switch-2-sp-cf677701",
+  "precio_ref": 37.95,
+  "ref": "pvp",
+  "descuento": 21,
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.814063+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -56100,6 +56500,38 @@
    ]
   ],
   "ahorro": 10.04,
+  "puntos": 36.0
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0GMRSP978",
+  "titulo": "Turtle Beach Rematch Mando inalámbrico: Rosalina Nintendo Switch 2",
+  "precio": 54.99,
+  "url_afiliado": "https://www.amazon.es/dp/B0GMRSP978?tag=botingamer-21",
+  "precio_antes": 64.99,
+  "imagen": "https://m.media-amazon.com/images/I/71vRLLxYZhL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e4609af9",
+  "slug": "turtle-beach-rematch-mando-inalambrico-rosalina-nintendo-swi-e4609af9",
+  "precio_ref": 64.99,
+  "ref": "pvp",
+  "descuento": 15,
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.811789+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    54.99
+   ]
+  ],
+  "ahorro": 10.0,
   "puntos": 36.0
  },
  {
@@ -58044,44 +58476,6 @@
   "puntos": 35.0
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5021290103146",
-  "titulo": "Kingdom Hearts Collection I-III PS5 (SP)",
-  "precio": 59.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/204314-kingdom_hearts_collection_i_iii_ps5_sp_269892-5021290103146.html",
-  "precio_antes": 71.95,
-  "imagen": "https://www.todoconsolas.com/415083-large_default/kingdom_hearts_collection_i_iii_ps5_sp_269892.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5021290103146",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "98b97d45",
-  "slug": "kingdom-hearts-collection-i-iii-ps5-sp-98b97d45",
-  "precio_ref": 71.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "Wakkap",
-    74.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.343228+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    59.95
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 34.9
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1544690",
   "titulo": "PS4 Clive N' Wrench (Edición Coleccionista)",
@@ -58224,6 +58618,44 @@
   "descuento": 17,
   "minimo_historico": false,
   "visto": "2026-12-21T12:36:57.360500+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    59.95
+   ]
+  ],
+  "ahorro": 12.0,
+  "puntos": 34.9
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5021290103146",
+  "titulo": "Kingdom Hearts Collection I-III PS5 (SP)",
+  "precio": 59.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/204314-kingdom_hearts_collection_i_iii_ps5_sp_269892-5021290103146.html",
+  "precio_antes": 71.95,
+  "imagen": "https://www.todoconsolas.com/415083-large_default/kingdom_hearts_collection_i_iii_ps5_sp_269892.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5021290103146",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "98b97d45",
+  "slug": "kingdom-hearts-collection-i-iii-ps5-sp-98b97d45",
+  "precio_ref": 71.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "otras": [
+   [
+    "Wakkap",
+    74.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.813517+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -59747,6 +60179,38 @@
  },
  {
   "tienda": "TodoConsolas",
+  "id_tienda": "6922621507697",
+  "titulo": "Mando Inalambrico 8Bitdo Ultimate 2 Wuchang PC",
+  "precio": 49.95,
+  "url_afiliado": "https://www.todoconsolas.com/accesorios-gaming-pc/179931-mando_inalambrico_8bitdo_ultimate_2_wuchang_pc_244264-6922621507697.html",
+  "precio_antes": 59.95,
+  "imagen": "https://www.todoconsolas.com/348743-large_default/mando_inalambrico_8bitdo_ultimate_2_wuchang_pc_244264.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "6922621507697",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "69533f37",
+  "slug": "mando-inalambrico-8bitdo-ultimate-2-wuchang-pc-69533f37",
+  "precio_ref": 59.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": false,
+  "visto": "2026-12-21T05:38:10.950495+00:00",
+  "desde": "2026-12-17",
+  "historial": [
+   [
+    "2026-12-17",
+    49.95
+   ]
+  ],
+  "ahorro": 10.0,
+  "puntos": 32.6
+ },
+ {
+  "tienda": "TodoConsolas",
   "id_tienda": "3391892041248",
   "titulo": "The Blood of Dawnwalker PS5 (SP)",
   "precio": 49.95,
@@ -59772,43 +60236,11 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.343295+00:00",
+  "visto": "2026-12-21T14:37:23.813558+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
     "2026-12-21",
-    49.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 32.6
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "6922621507697",
-  "titulo": "Mando Inalambrico 8Bitdo Ultimate 2 Wuchang PC",
-  "precio": 49.95,
-  "url_afiliado": "https://www.todoconsolas.com/accesorios-gaming-pc/179931-mando_inalambrico_8bitdo_ultimate_2_wuchang_pc_244264-6922621507697.html",
-  "precio_antes": 59.95,
-  "imagen": "https://www.todoconsolas.com/348743-large_default/mando_inalambrico_8bitdo_ultimate_2_wuchang_pc_244264.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "6922621507697",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "69533f37",
-  "slug": "mando-inalambrico-8bitdo-ultimate-2-wuchang-pc-69533f37",
-  "precio_ref": 59.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "minimo_historico": false,
-  "visto": "2026-12-21T05:38:10.950495+00:00",
-  "desde": "2026-12-17",
-  "historial": [
-   [
-    "2026-12-17",
     49.95
    ]
   ],
@@ -60759,38 +61191,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5030942125474",
-  "titulo": "Star Wars Zero Company PS5 (SP)",
-  "precio": 44.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/204301-star_wars_zero_company_ps5_sp_269776-5030942125474.html",
-  "precio_antes": 53.95,
-  "imagen": "https://www.todoconsolas.com/415036-large_default/star_wars_zero_company_ps5_sp_269776.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5030942125474",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b964962d",
-  "slug": "star-wars-zero-company-ps5-sp-b964962d",
-  "precio_ref": 53.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.343576+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    44.95
-   ]
-  ],
-  "ahorro": 9.0,
-  "puntos": 31.3
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "3307216308881",
   "titulo": "Assassins Creed Black Flag Resynced KD PS5 (SP)",
   "precio": 44.95,
@@ -60811,6 +61211,38 @@
   "descuento": 17,
   "minimo_historico": false,
   "visto": "2026-12-21T10:37:39.196011+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    44.95
+   ]
+  ],
+  "ahorro": 9.0,
+  "puntos": 31.3
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5030942125474",
+  "titulo": "Star Wars Zero Company PS5 (SP)",
+  "precio": 44.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/204301-star_wars_zero_company_ps5_sp_269776-5030942125474.html",
+  "precio_antes": 53.95,
+  "imagen": "https://www.todoconsolas.com/415036-large_default/star_wars_zero_company_ps5_sp_269776.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5030942125474",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b964962d",
+  "slug": "star-wars-zero-company-ps5-sp-b964962d",
+  "precio_ref": 53.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.813767+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -62452,38 +62884,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "3391892044867",
-  "titulo": "Hello Kitty Party Land Day One Edition KC Switch 2 (SP)",
-  "precio": 37.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/204369-hello_kitty_party_land_day_one_edition_kc_switch_2_sp_269924-3391892044867.html",
-  "precio_antes": 45.95,
-  "imagen": "https://www.todoconsolas.com/415269-large_default/hello_kitty_party_land_day_one_edition_kc_switch_2_sp_269924.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "3391892044867",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2418af9d",
-  "slug": "hello-kitty-party-land-day-one-edition-kc-switch-2-sp-2418af9d",
-  "precio_ref": 45.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.343486+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    37.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 29.9
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "3391892044829",
   "titulo": "Hello Kitty Party Land Day One Edition Switch (SP)",
   "precio": 37.95,
@@ -62504,6 +62904,38 @@
   "descuento": 17,
   "minimo_historico": false,
   "visto": "2026-12-21T12:36:57.360452+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    37.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 29.9
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3391892044867",
+  "titulo": "Hello Kitty Party Land Day One Edition KC Switch 2 (SP)",
+  "precio": 37.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/204369-hello_kitty_party_land_day_one_edition_kc_switch_2_sp_269924-3391892044867.html",
+  "precio_antes": 45.95,
+  "imagen": "https://www.todoconsolas.com/415269-large_default/hello_kitty_party_land_day_one_edition_kc_switch_2_sp_269924.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "3391892044867",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2418af9d",
+  "slug": "hello-kitty-party-land-day-one-edition-kc-switch-2-sp-2418af9d",
+  "precio_ref": 45.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.813696+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -62611,6 +63043,38 @@
   "puntos": 29.6
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635622860",
+  "titulo": "Rayman 30th Anniversary Edition Switch (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/194544-rayman_30th_anniversary_edition_switch_sp_259522-5056635622860.html",
+  "precio_antes": 30.95,
+  "imagen": "https://www.todoconsolas.com/387312-large_default/rayman_30th_anniversary_edition_switch_sp_259522.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5056635622860",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "72275341",
+  "slug": "rayman-30th-anniversary-edition-switch-sp-72275341",
+  "precio_ref": 30.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.813053+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    24.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 29.6
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "103037",
   "titulo": "Firefighting Simulator: Ignite",
@@ -62672,45 +63136,6 @@
    ]
   ],
   "ahorro": 6.0,
-  "puntos": 29.2
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_65d632ac51d5290010c5d03e",
-  "titulo": "Elden Ring Shadow of the Erdtree - PS5 - Standard",
-  "precio": 42.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998484559&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/65d632ab51d5290010c5d03d/12497-1-elden-ring-shadow-of-the-erdtree-playstation-5-xxxl.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "3391892030983",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2c2863df",
-  "slug": "elden-ring-shadow-of-the-erdtree-ps5-standard-2c2863df",
-  "precio_ref": 49.95,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "TodoConsolas",
-  "otras": [
-   [
-    "TodoConsolas",
-    49.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-21T06:36:36.082039+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    42.9
-   ]
-  ],
-  "ahorro": 7.05,
   "puntos": 29.2
  },
  {
@@ -62793,44 +63218,6 @@
   ],
   "ahorro": 6.95,
   "puntos": 29.0
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3391892015737",
-  "titulo": "Tales of Arise PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/50899-tales_of_arise_ps5_sp_131577-3391892015737.html",
-  "precio_antes": 24.95,
-  "imagen": "https://www.todoconsolas.com/463641-large_default/tales_of_arise_ps5_sp_131577.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3391892015737",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "42d32d91",
-  "slug": "tales-of-arise-ps5-sp-42d32d91",
-  "precio_ref": 24.95,
-  "ref": "pvp",
-  "descuento": 20,
-  "otras": [
-   [
-    "Wakkap",
-    24.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.343249+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    19.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 28.6
  },
  {
   "tienda": "TodoConsolas",
@@ -62924,6 +63311,44 @@
   "descuento": 20,
   "minimo_historico": false,
   "visto": "2026-12-21T12:36:57.361057+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    19.95
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 28.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3391892015737",
+  "titulo": "Tales of Arise PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/50899-tales_of_arise_ps5_sp_131577-3391892015737.html",
+  "precio_antes": 24.95,
+  "imagen": "https://www.todoconsolas.com/463641-large_default/tales_of_arise_ps5_sp_131577.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "3391892015737",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "42d32d91",
+  "slug": "tales-of-arise-ps5-sp-42d32d91",
+  "precio_ref": 24.95,
+  "ref": "pvp",
+  "descuento": 20,
+  "otras": [
+   [
+    "Wakkap",
+    24.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.812990+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -64228,6 +64653,38 @@
   "puntos": 26.5
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056208827234",
+  "titulo": "Valor Mortis Xbox Series (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-xbox-series/204329-valor_mortis_xbox_series_sp_269905-5056208827234.html",
+  "precio_antes": 35.95,
+  "imagen": "https://www.todoconsolas.com/415148-large_default/valor_mortis_xbox_series_sp_269905.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "5056208827234",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ac177202",
+  "slug": "valor-mortis-xbox-series-sp-ac177202",
+  "precio_ref": 35.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.812944+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    29.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 26.5
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "74719",
   "titulo": "Figura POP! Ryuko en Traje de Héroe My Hero Academia 9 cm",
@@ -65477,42 +65934,6 @@
   "puntos": 25.0
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0CW3N62GY",
-  "titulo": "THQ Nordic Disney Epic Mickey Rebrushed, para Playstation 5",
-  "precio": 24.22,
-  "url_afiliado": "https://www.amazon.es/dp/B0CW3N62GY?tag=botingamer-21",
-  "precio_antes": 28.48,
-  "imagen": "https://m.media-amazon.com/images/I/71FiB-4zYDL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "cc007662",
-  "slug": "thq-nordic-disney-epic-mickey-rebrushed-para-playstation-5-cc007662",
-  "precio_ref": 28.48,
-  "ref": "pvp",
-  "descuento": 15,
-  "minimo_historico": true,
-  "visto": "2026-12-21T02:37:05.341840+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-15",
-    24.45
-   ],
-   [
-    "2026-12-21",
-    24.22
-   ]
-  ],
-  "ahorro": 4.26,
-  "puntos": 24.9
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "62543",
   "titulo": "Volante Wheel Pro Mario Kart Licenciado",
@@ -65591,38 +66012,6 @@
   "puntos": 24.9
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0BW93Y2PS",
-  "titulo": "Skull & Co. Skin, CQC and FPS Thumb Grip Set Joystick Cap Analog Stick Cap for Steam Deck/Steam Deck OLED and ROG Ally/ROG Ally X - Neon Yellow, 3 Pairs(6pcs)",
-  "precio": 9.59,
-  "url_afiliado": "https://www.amazon.es/dp/B0BW93Y2PS?tag=botingamer-21",
-  "precio_antes": 11.99,
-  "imagen": "https://m.media-amazon.com/images/I/519CrJR02tL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "38b2b0ab",
-  "slug": "skull-co-skin-cqc-and-fps-thumb-grip-set-joystick-cap-analog-38b2b0ab",
-  "precio_ref": 11.99,
-  "ref": "pvp",
-  "descuento": 20,
-  "minimo_historico": false,
-  "visto": "2026-12-21T02:37:05.342224+00:00",
-  "desde": "2026-12-15",
-  "historial": [
-   [
-    "2026-12-15",
-    9.59
-   ]
-  ],
-  "ahorro": 2.4,
-  "puntos": 24.5
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1571316",
   "titulo": "PS5 Ninja Turtles: Mutantes Desencadenados",
@@ -65678,6 +66067,38 @@
    ]
   ],
   "ahorro": 2.41,
+  "puntos": 24.5
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0BW93Y2PS",
+  "titulo": "Skull & Co. Skin, CQC and FPS Thumb Grip Set Joystick Cap Analog Stick Cap for Steam Deck/Steam Deck OLED and ROG Ally/ROG Ally X - Neon Yellow, 3 Pairs(6pcs)",
+  "precio": 9.59,
+  "url_afiliado": "https://www.amazon.es/dp/B0BW93Y2PS?tag=botingamer-21",
+  "precio_antes": 11.99,
+  "imagen": "https://m.media-amazon.com/images/I/519CrJR02tL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "38b2b0ab",
+  "slug": "skull-co-skin-cqc-and-fps-thumb-grip-set-joystick-cap-analog-38b2b0ab",
+  "precio_ref": 11.99,
+  "ref": "pvp",
+  "descuento": 20,
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.812049+00:00",
+  "desde": "2026-12-15",
+  "historial": [
+   [
+    "2026-12-15",
+    9.59
+   ]
+  ],
+  "ahorro": 2.4,
   "puntos": 24.5
  },
  {
@@ -65806,6 +66227,45 @@
    ]
   ],
   "ahorro": 2.0,
+  "puntos": 24.2
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555439091",
+  "titulo": "Mafia The Old Country PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/170648-mafia_the_old_country_ps5_sp_234676-5026555439091.html",
+  "precio_antes": 27.95,
+  "imagen": "https://www.todoconsolas.com/409680-large_default/mafia_the_old_country_ps5_sp_234676.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5026555439091",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5504e738",
+  "slug": "mafia-the-old-country-ps5-sp-5504e738",
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 17,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.813031+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 4.95,
   "puntos": 24.2
  },
  {
@@ -66463,42 +66923,6 @@
   ],
   "ahorro": 6.0,
   "puntos": 23.4
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0HKDY4MKB",
-  "titulo": "2 joystick elástico invisible de silicona antidesgaste para control de juego de PlayStation Steam Deck (blanco)",
-  "precio": 7.37,
-  "url_afiliado": "https://www.amazon.es/dp/B0HKDY4MKB?tag=botingamer-21",
-  "precio_antes": 9.38,
-  "imagen": "https://m.media-amazon.com/images/I/51T7X0-+8OL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "774ac336",
-  "slug": "2-joystick-elastico-invisible-de-silicona-antidesgaste-para-774ac336",
-  "precio_ref": 9.38,
-  "ref": "pvp",
-  "descuento": 21,
-  "minimo_historico": true,
-  "visto": "2026-12-21T02:37:05.342274+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-15",
-    7.45
-   ],
-   [
-    "2026-12-18",
-    7.37
-   ]
-  ],
-  "ahorro": 2.01,
-  "puntos": 23.1
  },
  {
   "tienda": "Xtralife",
@@ -68399,6 +68823,45 @@
   ],
   "ahorro": 2.91,
   "puntos": 20.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635624741",
+  "titulo": "Starsand Island Day One Edition PS5 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/208064-starsand_island_day_one_edition_ps5_sp_274077-5056635624741.html",
+  "precio_antes": 33.95,
+  "imagen": "https://www.todoconsolas.com/447131-large_default/starsand_island_day_one_edition_ps5_sp_274077.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635624741",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7a8ed517",
+  "slug": "starsand-island-day-one-edition-ps5-sp-7a8ed517",
+  "precio_ref": 34.9,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.813077+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-18",
+    29.95
+   ]
+  ],
+  "ahorro": 4.95,
+  "puntos": 20.0
  },
  {
   "tienda": "Xtralife",
@@ -70381,6 +70844,45 @@
   ],
   "ahorro": 4.95,
   "puntos": 17.1
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3391892031812",
+  "titulo": "Dragon Ball Sparking Zero PS5 (SP)",
+  "precio": 25.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/142086-dragon_ball_sparking_zero_ps5_sp_205928-3391892031812.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/369810-large_default/dragon_ball_sparking_zero_ps5_sp_205928.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "3391892031812",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "cfed4ca6",
+  "slug": "dragon-ball-sparking-zero-ps5-sp-cfed4ca6",
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T14:37:23.814107+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    25.95
+   ]
+  ],
+  "ahorro": 3.95,
+  "puntos": 16.6
  },
  {
   "tienda": "Xtralife",
