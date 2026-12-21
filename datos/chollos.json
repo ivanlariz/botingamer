@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "71643",
+  "titulo": "Relayer",
+  "precio": 17.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-71643)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frelayer%2F71643)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/1MCQ-ZJ6P388722-fullhd_w1920_h1080_q75-ps4relayer-1648034109.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "3760328371165",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ac7323ae",
+  "slug": "relayer-ac7323ae",
+  "precio_ref": 52.9,
+  "ref": "tienda",
+  "descuento": 66,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    52.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T11:19:12.376456+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 34.95,
+  "puntos": 236.4,
+  "publicado": "2026-12-21T13:03:50.031756+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B07W7KT2B3",
   "titulo": "Logitech G733 Lightspeed Auriculares con Micrófono Inalámbricos para Gaming con Diadema con Suspensión, LIGHTSYNC RGB, Tecnología de Micrófono Blue Vo!CE, Ligeros, 29h de batería - Negro",
@@ -11126,40 +11160,6 @@
   "ahorro": 57.95,
   "puntos": 150.8,
   "publicado": "2026-12-14T12:33:03.511828+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "71643",
-  "titulo": "Relayer",
-  "precio": 17.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-71643)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frelayer%2F71643)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/1MCQ-ZJ6P388722-fullhd_w1920_h1080_q75-ps4relayer-1648034109.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "3760328371165",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ac7323ae",
-  "slug": "relayer-ac7323ae",
-  "precio_ref": 52.9,
-  "ref": "tienda",
-  "descuento": 66,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    52.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-14T01:03:28.529677+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 34.95,
-  "puntos": 236.4,
-  "publicado": "2026-12-14T12:18:02.124360+01:00"
  },
  {
   "tienda": "Amazon",
