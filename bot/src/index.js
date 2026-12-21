@@ -146,10 +146,12 @@ async function consultarPrecio(env, chat, arg) {
 // ---------- sorteo (Navidad 2026) ----------
 // Mecánica: /start sorteo (o /sorteo) apunta al usuario si está en @BotinGamer y le da SU enlace de
 // invitación al canal (createChatInviteLink, nombre «s:<id>»). Cada persona NUEVA que entra por ese enlace
-// es +1 papeleta (máx. SORTEO_MAX_AMIGOS). +1 por cada canal temático en el que esté. Al sortear solo
-// cuentan los participantes e invitados que siguen en el canal.
+// es +1 papeleta (máx. SORTEO_MAX_AMIGOS); si luego se va del canal, esa papeleta se pierde. +1 por cada
+// canal temático en el que esté. Al cerrar (/sorteo_lista, por tandas) se numeran las papeletas por orden
+// de inscripción y se saca la lista para publicar; el ganador se elige en directo con random.org (1..N)
+// y /sorteo_numero N dice de quién es esa papeleta.
 // KV: «sp:<id>» {nombre, usuario, enlace, invitados:[ids], alta} · «si:<id>» = quién lo invitó ·
-//     «sorteo:semilla» (secreta hasta el final; su SHA-256 se publica al empezar).
+//     «sorteo:cierre» (progreso del recuento) · «sorteo:lista» (lista definitiva, congelada).
 const SORTEO = {
   premio: "una tarjeta regalo de 50 € de PlayStation Store o Nintendo eShop (a elegir)",
   inicio: Date.parse("2026-12-22T00:00:00+01:00"),
@@ -158,6 +160,7 @@ const SORTEO = {
   textoSorteo: "1 de enero",
 };
 const SORTEO_MAX_AMIGOS = 10;
+const SORTEO_TANDA = 8;   // participantes comprobados por cada /sorteo_lista (4 consultas a Telegram cada uno)
 const CANALES_EXTRA = ["@BotinGamerRetro", "@BotinGamerSwitch", "@BotinGamerPC"];
 
 const plano = (env, chat, texto, extra = {}) =>
@@ -170,40 +173,27 @@ async function estaEn(env, canal, uid) {
   return ["creator", "administrator", "member"].includes(e) || (e === "restricted" && r.result.is_member);
 }
 
-async function sha256hex(texto) {
-  const h = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(texto));
-  return [...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, "0")).join("");
-}
-
-async function semillaSorteo(env) {
-  let s = await env.ALERTAS.get("sorteo:semilla");
-  if (!s) {
-    s = [...crypto.getRandomValues(new Uint8Array(16))].map((b) => b.toString(16).padStart(2, "0")).join("");
-    await env.ALERTAS.put("sorteo:semilla", s);
-  }
-  return s;
-}
-
-async function papeletas(env, uid, p, comprobar = false) {
-  let amigos = p.invitados.length;
-  if (comprobar) {
-    amigos = 0;
-    for (const i of p.invitados) if (await estaEn(env, env.CANAL || "@BotinGamer", i)) amigos++;
-  }
-  amigos = Math.min(amigos, SORTEO_MAX_AMIGOS);
+async function papeletas(env, uid, p) {
+  const amigos = Math.min(p.invitados.length, SORTEO_MAX_AMIGOS);
   let extra = 0;
   const en = [];
   for (const c of CANALES_EXTRA) if (await estaEn(env, c, uid)) { extra++; en.push(c); }
   return { total: 1 + amigos + extra, amigos, extra, en };
 }
 
+const rango = (f) => (f.n === 1 ? `nº ${f.desde}` : `nº ${f.desde} a ${f.desde + f.n - 1}`);
+// nombre para la lista pública: nombre de pila + 3 últimas cifras del id (sin @ ni apellidos)
+const nombrePublico = (id, p) => `${((p.nombre || "").trim().split(/\s+/)[0] || "Participante").slice(0, 20)} (…${String(id).slice(-3)})`;
+
 function textoPapeletas(pp, enlace) {
   const faltan = CANALES_EXTRA.filter((c) => !pp.en.includes(c));
-  return `🎟️ Tienes ${pp.total} papeleta${pp.total === 1 ? "" : "s"}:\n` +
+  return `🎟️ Ahora mismo tienes ${pp.total} papeleta${pp.total === 1 ? "" : "s"}:\n` +
     `• 1 por estar en @BotinGamer\n• ${pp.amigos} por amigos que han entrado con tu enlace (máx. ${SORTEO_MAX_AMIGOS})\n` +
     `• ${pp.extra} por nuestros canales temáticos` +
     (faltan.length ? `\n\n➕ Suma 1 más por cada uno: ${faltan.join(" · ")}` : "") +
-    `\n\n🔗 Tu enlace para invitar (cada amigo nuevo = +1):\n${enlace}\n\nSorteo: ${SORTEO.textoSorteo}. Bases: https://botingamer.es/sorteo/`;
+    `\n\n🔗 Tu enlace para invitar (cada amigo nuevo = +1):\n${enlace}` +
+    `\n\n🔢 Al cerrar (${SORTEO.textoFin}) cada papeleta recibe un número y publicamos la lista en el canal. ` +
+    `El ${SORTEO.textoSorteo} sacamos el ganador en directo con random.org. Bases: https://botingamer.es/sorteo/`;
 }
 
 async function sorteoApuntar(env, chat, from) {
@@ -212,7 +202,12 @@ async function sorteoApuntar(env, chat, from) {
   const clave = "sp:" + chat;
   let p = await env.ALERTAS.get(clave, "json");
   if (ahora > SORTEO.fin) {
-    return plano(env, chat, p ? "⏰ El plazo ya terminó. Ya estás dentro: suerte en el sorteo del " + SORTEO.textoSorteo + "." : "⏰ El plazo para apuntarse ya terminó. ¡Habrá más sorteos en @BotinGamer!");
+    if (!p) return plano(env, chat, "⏰ El plazo para apuntarse ya terminó. ¡Habrá más sorteos en @BotinGamer!");
+    const lista = await env.ALERTAS.get("sorteo:lista", "json");
+    const f = lista && lista.filas.find((x) => x.id === String(chat));
+    if (!lista) return plano(env, chat, `⏰ El plazo ya terminó y estás dentro. En cuanto publiquemos la lista numerada te digo aquí tus números (pulsa otra vez «Ver mis papeletas»). Sorteo: ${SORTEO.textoSorteo}.`);
+    if (!f) return plano(env, chat, "⏰ El plazo ya terminó. Al cerrar no estabas en @BotinGamer, así que esta vez no entras en la lista. ¡Habrá más sorteos!");
+    return plano(env, chat, `🎟️ Tus papeletas en el sorteo: ${rango(f)} (de ${lista.total}).\nEn la lista del canal sales como «${f.nombre}». Sorteo en directo el ${SORTEO.textoSorteo}. ¡Suerte!`);
   }
   const dentro = await estaEn(env, env.CANAL || "@BotinGamer", chat);
   if (dentro === null) return plano(env, chat, "Ahora mismo no puedo comprobarlo. Prueba otra vez en un rato, por favor.");
@@ -236,6 +231,11 @@ async function sorteoApuntar(env, chat, from) {
   });
 }
 
+const esCanalPrincipal = (env, chat) => {
+  const c = String(env.CANAL || "@BotinGamer");
+  return !!chat && (String(chat.id) === c || ("@" + (chat.username || "")).toLowerCase() === c.toLowerCase());
+};
+
 // alguien entra al canal por un enlace «s:<id>»: +1 al que lo invitó (solo si es la primera vez que entra así)
 async function sorteoAlta(env, cm) {
   const nombre = cm.invite_link && cm.invite_link.name;
@@ -253,6 +253,18 @@ async function sorteoAlta(env, cm) {
   return true;
 }
 
+// un invitado se va del canal antes del cierre: su papeleta se le quita al que lo invitó (y no vuelve a contar)
+async function sorteoBaja(env, cm) {
+  const ahora = cm.new_chat_member && cm.new_chat_member.status;
+  if (!["left", "kicked"].includes(ahora) || !esCanalPrincipal(env, cm.chat) || Date.now() > SORTEO.fin) return;
+  const uid = String(cm.new_chat_member.user.id), quien = await env.ALERTAS.get("si:" + uid);
+  if (!quien) return;
+  const p = await env.ALERTAS.get("sp:" + quien, "json");
+  if (!p || !p.invitados.includes(uid)) return;
+  p.invitados = p.invitados.filter((i) => i !== uid);
+  await env.ALERTAS.put("sp:" + quien, JSON.stringify(p));
+}
+
 async function participantes(env) {
   const lista = [];
   let cursor;
@@ -264,38 +276,70 @@ async function participantes(env) {
   return lista;
 }
 
-// admin: /sorteo_estado · /sorteo_hash · /sorteo_ganador
-async function sorteoAdmin(env, chat, orden) {
-  if (orden === "/sorteo_hash") {
-    const s = await semillaSorteo(env);
-    return plano(env, chat, "🔐 Huella del sorteo para publicar ANTES de empezar:\n" + (await sha256hex(s)) + "\n\n(La semilla se revela con /sorteo_ganador.)");
+// textos de la lista para publicar (troceados para el límite de 4096 caracteres de Telegram)
+function textosLista(lista) {
+  const lineas = lista.filas.map((f) => `${rango(f)} · ${f.nombre}`);
+  const cab = `🎁 SORTEO DE NAVIDAD · LISTA DE PAPELETAS\n${lista.filas.length} participantes · ${lista.total} papeletas (del 1 al ${lista.total})\n` +
+    `El ganador sale en directo con random.org entre el 1 y el ${lista.total}.\n\n`;
+  const trozos = [];
+  let t = cab;
+  for (const l of lineas) {
+    if ((t + l + "\n").length > 3800) { trozos.push(t); t = ""; }
+    t += l + "\n";
   }
-  const lista = await participantes(env);
+  trozos.push(t);
+  return trozos;
+}
+
+// admin: /sorteo_estado · /sorteo_lista (repetir hasta que termine) · /sorteo_numero N
+async function sorteoAdmin(env, chat, orden, arg) {
   if (orden === "/sorteo_estado") {
+    const lista = await participantes(env);
     const inv = lista.reduce((a, [, p]) => a + p.invitados.length, 0);
     const top = lista.sort((a, b) => b[1].invitados.length - a[1].invitados.length).slice(0, 5)
       .map(([id, p]) => `• ${p.usuario ? "@" + p.usuario : p.nombre || id}: ${p.invitados.length}`).join("\n");
-    return plano(env, chat, `🎁 Sorteo de Navidad\nApuntados: ${lista.length}\nAltas por invitación: ${inv}\n\nQuién más invita:\n${top || "—"}`);
+    return plano(env, chat, `🎁 Sorteo de Navidad\nApuntados: ${lista.length}\nAmigos invitados (siguen en el canal): ${inv}\n\nQuién más invita:\n${top || "—"}`);
   }
-  if (orden === "/sorteo_ganador") {
+  if (orden === "/sorteo_lista") {
     if (Date.now() < SORTEO.fin) return plano(env, chat, "Aún no ha terminado el plazo (" + SORTEO.textoFin + ").");
-    await plano(env, chat, `Comprobando ${lista.length} participantes (que sigan en el canal y sus invitados)…`);
-    const urna = [];
-    for (const [id, p] of lista.sort((a, b) => (a[0] < b[0] ? -1 : 1))) {
-      if (!(await estaEn(env, env.CANAL || "@BotinGamer", id))) continue;
-      const pp = await papeletas(env, id, p, true);
-      for (let i = 0; i < pp.total; i++) urna.push(id);
+    let lista = await env.ALERTAS.get("sorteo:lista", "json");
+    if (!lista) {
+      let c = await env.ALERTAS.get("sorteo:cierre", "json");
+      if (!c) {
+        const todos = await participantes(env);
+        todos.sort((a, b) => (a[1].alta < b[1].alta ? -1 : a[1].alta > b[1].alta ? 1 : a[0] < b[0] ? -1 : 1));
+        c = { pend: todos.map(([id]) => id), filas: [], fuera: 0 };
+      }
+      for (const id of c.pend.splice(0, SORTEO_TANDA)) {
+        const p = await env.ALERTAS.get("sp:" + id, "json");
+        const dentro = p && (await estaEn(env, env.CANAL || "@BotinGamer", id));
+        if (!dentro) { c.fuera++; continue; }
+        const pp = await papeletas(env, id, p);
+        c.filas.push({ id, nombre: nombrePublico(id, p), n: pp.total });
+      }
+      if (c.pend.length) {
+        await env.ALERTAS.put("sorteo:cierre", JSON.stringify(c));
+        return plano(env, chat, `⏳ Recuento: ${c.filas.length + c.fuera} comprobados, quedan ${c.pend.length}. Vuelve a mandar /sorteo_lista.`);
+      }
+      let n = 1;
+      for (const f of c.filas) { f.desde = n; n += f.n; }
+      lista = { filas: c.filas, total: n - 1, fuera: c.fuera, cerrada: new Date().toISOString() };
+      await env.ALERTAS.put("sorteo:lista", JSON.stringify(lista));
+      await env.ALERTAS.delete("sorteo:cierre");
     }
-    if (!urna.length) return plano(env, chat, "No hay participantes válidos.");
-    const semilla = await semillaSorteo(env);
-    const ganadores = [];
-    for (let n = 0; ganadores.length < 3 && n < 50; n++) {
-      const h = await sha256hex(`${semilla}:${urna.length}:${n}`);
-      const id = urna[Number(BigInt("0x" + h) % BigInt(urna.length))];
-      if (!ganadores.includes(id)) ganadores.push(id);
-    }
-    const nombre = (id) => { const p = lista.find(([i]) => i === id)[1]; return `${p.usuario ? "@" + p.usuario : p.nombre} (id ${id})`; };
-    return plano(env, chat, `🏆 Ganador: ${nombre(ganadores[0])}\n🥈 Suplentes: ${ganadores.slice(1).map(nombre).join(" · ") || "—"}\n\nPapeletas válidas: ${urna.length}\nSemilla (publicar): ${semilla}\nHuella: ${await sha256hex(semilla)}\nCálculo: SHA-256("semilla:${urna.length}:n") mod ${urna.length} sobre la lista ordenada por id.`);
+    if (!lista.total) return plano(env, chat, "No hay participantes válidos.");
+    await plano(env, chat, `✅ Lista cerrada: ${lista.filas.length} participantes, ${lista.total} papeletas (${lista.fuera} fuera por no seguir en el canal). Reenvía al canal los mensajes de abajo y luego graba el sorteo con random.org del 1 al ${lista.total}. Para saber de quién es un número: /sorteo_numero N`);
+    for (const t of textosLista(lista)) await plano(env, chat, t);
+    return;
+  }
+  if (orden === "/sorteo_numero") {
+    const lista = await env.ALERTAS.get("sorteo:lista", "json");
+    if (!lista) return plano(env, chat, "Primero cierra la lista con /sorteo_lista.");
+    const n = parseInt(arg, 10);
+    const f = lista.filas.find((x) => n >= x.desde && n < x.desde + x.n);
+    if (!f) return plano(env, chat, `Pon un número del 1 al ${lista.total}: /sorteo_numero 17`);
+    const p = (await env.ALERTAS.get("sp:" + f.id, "json")) || {};
+    return plano(env, chat, `🎟️ La papeleta ${n} es de ${f.nombre}: ${rango(f)}.\nContacto: ${p.usuario ? "@" + p.usuario : "sin @usuario"} · id ${f.id}\n(Si ya ha salido antes como ganador o suplente, se vuelve a tirar.)`);
   }
 }
 
@@ -305,7 +349,7 @@ async function comando(env, chat, texto, from) {
   const orden = cmd.toLowerCase().replace(/@\w+$/, "");
 
   if (orden === "/sorteo" || orden === "/papeletas" || (orden === "/start" && arg === "sorteo")) return sorteoApuntar(env, chat, from);
-  if (["/sorteo_estado", "/sorteo_hash", "/sorteo_ganador"].includes(orden) && esAdmin(env, chat)) return sorteoAdmin(env, chat, orden);
+  if (["/sorteo_estado", "/sorteo_lista", "/sorteo_numero"].includes(orden) && esAdmin(env, chat)) return sorteoAdmin(env, chat, orden, arg);
 
   if (orden === "/start") {
     if (arg.startsWith("a_")) return alertaProducto(env, chat, arg.slice(2));
@@ -1145,6 +1189,7 @@ export default {
       const upd = await req.json();
       if (upd.chat_member) {
         try {
+          await sorteoBaja(env, upd.chat_member);
           if (await sorteoAlta(env, upd.chat_member)) await sumar(env, `alta:Sorteo:${hoyMadrid()}`).then(() => sumar(env, "alta:Sorteo"));
           else await contarAlta(env, upd.chat_member);
         } catch (e) { /* un alta sin contar no importa */ }
