@@ -1,5 +1,32 @@
 [
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0H5PJV6LJ",
+  "titulo": "YUNZII M2 Ratón Gaming Inalámbrico Dual 8K Sensor Paw 3395 (Naranja)",
+  "precio": 54.39,
+  "url_afiliado": "https://www.amazon.es/dp/B0H5PJV6LJ?tag=botingamer-21",
+  "precio_antes": 67.99,
+  "imagen": "https://m.media-amazon.com/images/I/61doiTerq3L._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6bb2900a",
+  "slug": "yunzii-m2-raton-gaming-inalambrico-dual-8k-sensor-paw-3395-n-6bb2900a",
+  "precio_ref": 67.99,
+  "ref": "pvp",
+  "descuento": 20,
+  "minimo_historico": false,
+  "visto": "2026-12-21T10:37:39.195091+00:00",
+  "desde": "2026-12-21",
+  "ahorro": 13.6,
+  "puntos": 53.6,
+  "publicado": "2026-12-21T13:36:58.866243+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "5021290098466",
   "titulo": "Final Fantasy VII Rebirth PS5 (SP)",
@@ -17588,38 +17615,5 @@
   "ahorro": 6.8,
   "puntos": 92.4,
   "publicado": "2026-12-06T21:33:22.713735+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1616780",
-  "titulo": "Xbox Series X LEGO Batman El Legado del Caballero Oscuro Ed. Deluxe",
-  "precio": 59.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1616780)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_xbox-series-x-lego-batman-el-legado-del-caballero-oscuro-ed-deluxe-1616780.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_171387094/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Xbox Series",
-  "ean": "5051893244410",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e5bcf8cf",
-  "slug": "xbox-series-x-lego-batman-el-legado-del-caballero-oscuro-ed-e5bcf8cf",
-  "precio_ref": 84.95,
-  "descuento": 29,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    84.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-06T08:32:05.556673+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 24.96,
-  "puntos": 94.4,
-  "publicado": "2026-12-06T21:04:46.340128+01:00"
  }
 ]
