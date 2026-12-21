@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-21T14:48:52.383625+00:00",
+ "cuando": "2026-12-21T14:57:32.500241+00:00",
  "mercado": {
+  "PS5 con lector": {
+   "mediana": 700,
+   "anuncios": 71
+  },
   "PS5 Pro": {
-   "mediana": 1050,
-   "anuncios": 11
+   "mediana": 1100,
+   "anuncios": 14
   },
   "PS5 Digital": {
-   "mediana": 688,
-   "anuncios": 24
-  },
-  "PS5 con lector": {
-   "mediana": 680,
-   "anuncios": 75
+   "mediana": 650,
+   "anuncios": 27
   }
  },
  "anuncios": {
@@ -6655,7 +6655,8 @@
    "nota": null,
    "subido": 1797802110382,
    "segunda_mano": true,
-   "detectado": "2026-12-20T22:49:02.234758+00:00"
+   "detectado": "2026-12-20T22:49:02.234758+00:00",
+   "fuera": "2026-12-21T14:57:32.500241+00:00"
   },
   "8z88yxn90rz3": {
    "tienda": "Wallapop",
@@ -7375,6 +7376,36 @@
    "subido": 1797856389955,
    "segunda_mano": true,
    "detectado": "2026-12-21T14:36:38.894468+00:00"
+  },
+  "mzn39y2190jn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "mzn39y2190jn",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 520.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1336804401",
+   "ciudad": "Los Tomillares",
+   "valoraciones": 6,
+   "ventas": 4,
+   "nota": null,
+   "subido": 1797864542354,
+   "segunda_mano": true,
+   "detectado": "2026-12-21T14:57:32.500241+00:00"
+  },
+  "wzyrd34g0265": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzyrd34g0265",
+   "titulo": "Consola PlayStation 5 Slim Lector de Disco",
+   "precio": 500.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-slim-lector-de-disco-1336802468",
+   "ciudad": "Albaida",
+   "valoraciones": 8,
+   "ventas": 5,
+   "nota": null,
+   "subido": 1797864142715,
+   "segunda_mano": true,
+   "detectado": "2026-12-21T14:57:32.500241+00:00"
   }
  }
 }
