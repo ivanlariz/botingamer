@@ -160,7 +160,7 @@ const SORTEO = {
   textoSorteo: "1 de enero",
 };
 const SORTEO_MAX_AMIGOS = 10;
-const SORTEO_TANDA = 8;   // participantes comprobados por cada /sorteo_lista (4 consultas a Telegram cada uno)
+const SORTEO_TANDA = 8;   // participantes por tanda del recuento (4 consultas a Telegram cada uno; el plan gratis da 50)
 const CANALES_EXTRA = ["@BotinGamerRetro", "@BotinGamerSwitch", "@BotinGamerPC"];
 
 const plano = (env, chat, texto, extra = {}) =>
@@ -291,7 +291,60 @@ function textosLista(lista) {
   return trozos;
 }
 
-// admin: /sorteo_estado · /sorteo_lista (repetir hasta que termine) · /sorteo_numero N
+// una tanda del recuento final; devuelve {lista} si ya está cerrada o {hechos, pendientes}
+async function sorteoRecuento(env) {
+  let lista = await env.ALERTAS.get("sorteo:lista", "json");
+  if (lista) return { lista, nueva: false };
+  let c = await env.ALERTAS.get("sorteo:cierre", "json");
+  if (!c) {
+    const todos = await participantes(env);
+    todos.sort((a, b) => (a[1].alta < b[1].alta ? -1 : a[1].alta > b[1].alta ? 1 : a[0] < b[0] ? -1 : 1));
+    c = { pend: todos.map(([id]) => id), filas: [], fuera: 0 };
+  }
+  for (const id of c.pend.splice(0, SORTEO_TANDA)) {
+    if (c.filas.some((f) => f.id === id)) continue;
+    const p = await env.ALERTAS.get("sp:" + id, "json");
+    const dentro = p && (await estaEn(env, env.CANAL || "@BotinGamer", id));
+    if (!dentro) { c.fuera++; continue; }
+    const pp = await papeletas(env, id, p);
+    c.filas.push({ id, nombre: nombrePublico(id, p), n: pp.total });
+  }
+  if (c.pend.length) {
+    await env.ALERTAS.put("sorteo:cierre", JSON.stringify(c));
+    return { hechos: c.filas.length + c.fuera, pendientes: c.pend.length };
+  }
+  let n = 1;
+  for (const f of c.filas) { f.desde = n; n += f.n; }
+  lista = { filas: c.filas, total: n - 1, fuera: c.fuera, cerrada: new Date().toISOString() };
+  await env.ALERTAS.put("sorteo:lista", JSON.stringify(lista));
+  await env.ALERTAS.delete("sorteo:cierre");
+  return { lista, nueva: true };
+}
+
+async function enviarLista(env, chat, lista) {
+  if (!lista.total) return plano(env, chat, "🎁 Sorteo cerrado: no hay participantes válidos.");
+  await plano(env, chat, `✅ Lista del sorteo cerrada: ${lista.filas.length} participantes, ${lista.total} papeletas (${lista.fuera} fuera por no seguir en el canal).
+
+` +
+    `1) Reenvía al canal ${textosLista(lista).length > 1 ? "los " + textosLista(lista).length + " mensajes" : "el mensaje"} de abajo.
+2) Graba el sorteo: random.org, del 1 al ${lista.total}.
+3) Escríbeme /sorteo_numero y el número que salga para saber de quién es.
+
+(Si necesitas la lista otra vez: /sorteo_lista)`);
+  for (const t of textosLista(lista)) await plano(env, chat, t);
+}
+
+// cron cada 2 min: tras el cierre hace el recuento solo y, al acabar, manda la lista al admin
+async function sorteoCierreAuto(env) {
+  if (Date.now() < SORTEO.fin || !env.ADMIN_ID) return;
+  if (await env.ALERTAS.get("sorteo:lista-enviada")) return;
+  const r = await sorteoRecuento(env);
+  if (!r.lista) return;
+  await env.ALERTAS.put("sorteo:lista-enviada", "1");
+  await enviarLista(env, env.ADMIN_ID, r.lista);
+}
+
+// admin: /sorteo_estado · /sorteo_lista (estado del recuento o la lista otra vez) · /sorteo_numero N
 async function sorteoAdmin(env, chat, orden, arg) {
   if (orden === "/sorteo_estado") {
     const lista = await participantes(env);
@@ -302,35 +355,9 @@ async function sorteoAdmin(env, chat, orden, arg) {
   }
   if (orden === "/sorteo_lista") {
     if (Date.now() < SORTEO.fin) return plano(env, chat, "Aún no ha terminado el plazo (" + SORTEO.textoFin + ").");
-    let lista = await env.ALERTAS.get("sorteo:lista", "json");
-    if (!lista) {
-      let c = await env.ALERTAS.get("sorteo:cierre", "json");
-      if (!c) {
-        const todos = await participantes(env);
-        todos.sort((a, b) => (a[1].alta < b[1].alta ? -1 : a[1].alta > b[1].alta ? 1 : a[0] < b[0] ? -1 : 1));
-        c = { pend: todos.map(([id]) => id), filas: [], fuera: 0 };
-      }
-      for (const id of c.pend.splice(0, SORTEO_TANDA)) {
-        const p = await env.ALERTAS.get("sp:" + id, "json");
-        const dentro = p && (await estaEn(env, env.CANAL || "@BotinGamer", id));
-        if (!dentro) { c.fuera++; continue; }
-        const pp = await papeletas(env, id, p);
-        c.filas.push({ id, nombre: nombrePublico(id, p), n: pp.total });
-      }
-      if (c.pend.length) {
-        await env.ALERTAS.put("sorteo:cierre", JSON.stringify(c));
-        return plano(env, chat, `⏳ Recuento: ${c.filas.length + c.fuera} comprobados, quedan ${c.pend.length}. Vuelve a mandar /sorteo_lista.`);
-      }
-      let n = 1;
-      for (const f of c.filas) { f.desde = n; n += f.n; }
-      lista = { filas: c.filas, total: n - 1, fuera: c.fuera, cerrada: new Date().toISOString() };
-      await env.ALERTAS.put("sorteo:lista", JSON.stringify(lista));
-      await env.ALERTAS.delete("sorteo:cierre");
-    }
-    if (!lista.total) return plano(env, chat, "No hay participantes válidos.");
-    await plano(env, chat, `✅ Lista cerrada: ${lista.filas.length} participantes, ${lista.total} papeletas (${lista.fuera} fuera por no seguir en el canal). Reenvía al canal los mensajes de abajo y luego graba el sorteo con random.org del 1 al ${lista.total}. Para saber de quién es un número: /sorteo_numero N`);
-    for (const t of textosLista(lista)) await plano(env, chat, t);
-    return;
+    const r = await sorteoRecuento(env);
+    if (r.pendientes) return plano(env, chat, `⏳ Recuento: ${r.hechos} comprobados, quedan ${r.pendientes}. Lo sigue haciendo solo cada 2 minutos; cuando acabe te llega la lista.`);
+    return enviarLista(env, chat, r.lista);
   }
   if (orden === "/sorteo_numero") {
     const lista = await env.ALERTAS.get("sorteo:lista", "json");
@@ -1246,6 +1273,7 @@ export default {
     return new Response("Botín Gamer · bot de alertas. Escríbenos en https://t.me/BotinGamerBot", { headers: { "content-type": "text/plain; charset=utf-8" } });
   },
   async scheduled(evento, env, ctx) {
+    if (evento.cron === "*/2 * * * *") return ctx.waitUntil(sorteoCierreAuto(env).catch(() => {}));
     ctx.waitUntil(Promise.all([repasar(env), repasarStock(env).catch(() => {}), lanzarMotor(env), publicarProgramados(env), crearEnlaces(env).catch(() => {})]));
   },
 };

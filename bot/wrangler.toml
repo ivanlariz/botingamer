@@ -15,7 +15,7 @@ IG_REF = "gamer-88710b"     # código de afiliado de Instant Gaming (?igr=)
 REPO = "ivanlariz/botingamer"
 
 [triggers]
-crons = ["*/15 * * * *"]
+crons = ["*/15 * * * *", "*/2 * * * *"]   # */2: recuento automático del sorteo tras el cierre (sale enseguida si no toca)
 
 # almacén KV de alertas (botingamer-bot-ALERTAS)
 [[kv_namespaces]]
