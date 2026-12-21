@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_63a1c904317beb60f3180bb1",
+  "titulo": "Hogwarts Legacy - PS5 - Standard - UK",
+  "precio": 22.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998481882&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/62ac77c0d61a8b001172ba88/ps4shol-1.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "5051895415535",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4a34594e",
+  "slug": "hogwarts-legacy-ps5-standard-uk-4a34594e",
+  "precio_ref": 57.95,
+  "ref": "tienda",
+  "descuento": 60,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    57.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-21T11:19:12.719722+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 35.05,
+  "puntos": 215.1,
+  "publicado": "2026-12-21T12:19:15.237187+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "76623",
   "titulo": "Clive 'n' Wrench",
@@ -11817,40 +11851,6 @@
   "ahorro": 39.05,
   "puntos": 210.3,
   "publicado": "2026-12-13T12:48:59.308699+01:00"
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_63a1c904317beb60f3180bb1",
-  "titulo": "Hogwarts Legacy - PS5 - Standard - UK",
-  "precio": 22.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998481882&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/62ac77c0d61a8b001172ba88/ps4shol-1.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "5051895415535",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4a34594e",
-  "slug": "hogwarts-legacy-ps5-standard-uk-4a34594e",
-  "precio_ref": 57.95,
-  "ref": "tienda",
-  "descuento": 60,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    57.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-13T11:18:01.573126+00:00",
-  "desde": "2026-12-09",
-  "ahorro": 35.05,
-  "puntos": 215.1,
-  "publicado": "2026-12-13T12:18:03.675769+01:00"
  },
  {
   "tienda": "TodoConsolas",
