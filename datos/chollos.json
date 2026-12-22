@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3512899966970",
+  "titulo": "Banishers Ghosts of New Eden Xbox Series (EU)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46313419587&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/280538-specific_photo1.jpg?20261013093251",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "3512899966970",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c4ddb46c",
+  "slug": "banishers-ghosts-of-new-eden-xbox-series-eu-c4ddb46c",
+  "fotos": [
+   "https://static.xtralife.com/conversions/NMCQ-K6W6590666-fullhd_w1920_h1080_q75-banishers-ghosts-of-new-eden-cover-1729195416.png"
+  ],
+  "precio_ref": 66.95,
+  "ref": "tienda",
+  "descuento": 70,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    66.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T18:53:35.860849+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 47.0,
+  "puntos": 271.0,
+  "publicado": "2026-12-22T23:48:33.501035+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B09W1B5S5W",
   "titulo": "SteelSeries Aerox 5 Wireless - Ratón gaming perforado RGB - Diseño ultraligero resistente al agua - 9 botones - Bluetooth/2,4 GHz - Sensor óptico TrueMove Air 18K DPI",
@@ -17535,39 +17572,5 @@
   "ahorro": 17.96,
   "puntos": 150.1,
   "publicado": "2026-12-08T13:12:00.519067+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1569110",
-  "titulo": "PS5 Elden Ring: Shadow Of The Erdtree",
-  "precio": 44.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1569110)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-elden-ring-shadow-of-the-erdtree-1569110.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_141086843/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3391892030983",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "eacc9080",
-  "slug": "ps5-elden-ring-shadow-of-the-erdtree-eacc9080",
-  "precio_ref": 69.95,
-  "ref": "tienda",
-  "descuento": 36,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    69.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-08T01:23:14.203582+00:00",
-  "desde": "2026-12-07",
-  "ahorro": 25.05,
-  "puntos": 117.4,
-  "publicado": "2026-12-08T13:05:42.302183+01:00"
  }
 ]
