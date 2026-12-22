@@ -1,5 +1,6 @@
 """Publica chollos en el canal de Telegram con el bot @BotinGamerBot."""
 import html
+import io
 import json
 import re
 
@@ -163,34 +164,47 @@ def publicar(c: dict) -> bool:
     return ok
 
 
+def mandar_foto(datos: dict, urls: list[str], texto: str) -> bool:
+    """Post con la foto de la tienda: primero la coge Telegram (entra donde a GitHub le dan 403) y, si no
+    puede, la bajamos y la subimos. Sin foto no se manda nada (petición 22-dic-2026)."""
+    base = f"https://api.telegram.org/bot{config.TOKEN}"
+    datos = {**datos, "caption": texto, "parse_mode": "HTML"}
+    for u in urls:
+        r = requests.post(f"{base}/sendPhoto", data={**datos, "photo": u}, timeout=40)
+        if r.ok:
+            return True
+        print(f"[telegram] Telegram no coge la foto ({r.status_code}): {r.text[:150]}")
+        img = tarjeta._foto(u)
+        if img:
+            jpg = io.BytesIO()
+            img.save(jpg, "JPEG", quality=90)
+            r = requests.post(f"{base}/sendPhoto", data=datos,
+                              files={"photo": ("foto.jpg", jpg.getvalue(), "image/jpeg")}, timeout=60)
+            if r.ok:
+                return True
+            print(f"[telegram] foto subida rechazada ({r.status_code}): {r.text[:150]}")
+    return False
+
+
 def enviar(c: dict, chat: str) -> bool:
     base = f"https://api.telegram.org/bot{config.TOKEN}"
     texto = texto_post(c)
-    botones = json.dumps(teclado(c))
-    if len(texto) <= 1024:
-        try:  # tarjeta generada: logo, foto, tienda y precio
-            png = tarjeta.generar(c)
-            r = requests.post(f"{base}/sendPhoto", data={
-                "chat_id": chat, "caption": texto, "parse_mode": "HTML", "reply_markup": botones},
-                files={"photo": ("chollo.png", png, "image/png")}, timeout=60)
-            if r.ok:
-                return True
-            print(f"[telegram] tarjeta rechazada ({r.status_code}): {r.text[:150]}")
-        except Exception as e:
-            print(f"[telegram] no pude generar la tarjeta: {type(e).__name__}: {e}")
-    if c.get("imagen") and len(texto) <= 1024:
-        r = requests.post(f"{base}/sendPhoto", data={
-            "chat_id": chat, "photo": c["imagen"], "caption": texto, "parse_mode": "HTML",
-            "reply_markup": botones}, timeout=30)
+    datos = {"chat_id": chat, "reply_markup": json.dumps(teclado(c))}
+    try:  # tarjeta generada: logo, foto, tienda y precio
+        png = tarjeta.generar(c)
+        r = requests.post(f"{base}/sendPhoto", data={**datos, "caption": texto, "parse_mode": "HTML"},
+                          files={"photo": ("chollo.png", png, "image/png")}, timeout=60)
         if r.ok:
             return True
-        print(f"[telegram] sendPhoto falló ({r.status_code}), pruebo solo texto")
-    r = requests.post(f"{base}/sendMessage", data={
-        "chat_id": chat, "text": texto, "parse_mode": "HTML",
-        "link_preview_options": '{"is_disabled": false}', "reply_markup": botones}, timeout=30)
-    if not r.ok:
-        print(f"[telegram] error {r.status_code}: {r.text[:200]}")
-    return r.ok
+        print(f"[telegram] tarjeta rechazada ({r.status_code}): {r.text[:150]}")
+    except tarjeta.SinFoto:
+        print("[telegram] sin foto para la tarjeta, pruebo la foto de la tienda")
+    except Exception as e:
+        print(f"[telegram] no pude generar la tarjeta: {type(e).__name__}: {e}")
+    if mandar_foto(datos, tarjeta.urls_foto(c), texto):
+        return True
+    print(f"[telegram] SIN FOTO, no se publica: {c['titulo'][:60]}")
+    return False
 
 
 def texto_gratis(j: dict) -> str:
@@ -210,22 +224,10 @@ def publicar_gratis(j: dict) -> bool:
     if not chat or not config.TOKEN:
         print(f"[telegram] sin destino (MODO={config.MODO}); no se publica el gratis: {j['titulo']}")
         return False
-    base = f"https://api.telegram.org/bot{config.TOKEN}"
     botones = json.dumps({"inline_keyboard": [
         [{"text": "🎁 Conseguir gratis", "url": j["url"]}],
         [{"text": "🗺️ Todos los juegos gratis", "url": f"{config.DOMINIO}/juegos-gratis/"}]]})
-    texto = texto_gratis(j)
-    if j.get("imagen"):
-        r = requests.post(f"{base}/sendPhoto", data={"chat_id": chat, "photo": j["imagen"], "caption": texto,
-                                                     "parse_mode": "HTML", "reply_markup": botones}, timeout=30)
-        if r.ok:
-            return True
-        print(f"[telegram] foto del gratis rechazada ({r.status_code}), pruebo solo texto")
-    r = requests.post(f"{base}/sendMessage", data={"chat_id": chat, "text": texto, "parse_mode": "HTML",
-                                                   "reply_markup": botones}, timeout=30)
-    if not r.ok:
-        print(f"[telegram] error gratis {r.status_code}: {r.text[:200]}")
-    return r.ok
+    return mandar_foto({"chat_id": chat, "reply_markup": botones}, [j["imagen"]] if j.get("imagen") else [], texto_gratis(j))
 
 
 def publicar_semana(lista: list[dict]) -> bool:

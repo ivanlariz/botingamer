@@ -271,6 +271,10 @@ def preparar(productos=None):
     # los publicados a mano con /amazon o /ali ya salieron en Telegram: solo van a la web
     cola += [c for c in nuevos if c["clave"] not in claves and not c.get("manual") and not c.get("repetido")]
     cola.sort(key=lambda c: c.get("puntos", 0), reverse=True)
+    fotos = {c["clave"]: c["fotos"] for c in nuevos if c.get("fotos")}   # otras fotos, también para los que ya esperaban
+    for c in cola:
+        if c["clave"] in fotos:
+            c["fotos"] = fotos[c["clave"]]
 
     # La web solo se publica cada ~2 h (límite de 500 despliegues/mes de Cloudflare Pages).
     # Si esta pasada publica, se genera la web y sus fichas cuentan como «en la web».
@@ -282,7 +286,8 @@ def preparar(productos=None):
     elegidos = []
     if en_horario() and config.MODO != "off":
         # solo chollos cuya ficha ya está (o va a estar) publicada, para no enlazar a un 404
-        candidatos = [c for c in cola if c["clave"] in en_web]
+        candidatos = [c for c in cola if c["clave"] in en_web
+                      and _fecha(c.get("sin_foto_hasta", "")) < datetime.now(timezone.utc)]
         if not hay_cupo():  # el principal va por delante de su ritmo diario: solo lo que va al canal de PC
             print(f"[cola] canal principal al día ({_ritmo_hoy()['n']} de {config.CHOLLOS_DIA}): espero")
             candidatos = [c for c in candidatos if telegram.solo_pc(c)]
@@ -375,7 +380,7 @@ def publicar():
     # El canal avisa solo del stock nuevo en tiendas. Se vacía la cola para que no se acumule.
     detector.guardar(stock.WALLAPOP_PENDIENTES, [])
     pendientes = detector.cargar(PENDIENTES, [])
-    hechos, rutas = 0, []
+    hechos, rutas, vuelven = 0, [], []
     for c in pendientes:
         if telegram.publicar(c):
             detector.marcar_publicado(c)
@@ -386,6 +391,10 @@ def publicar():
                 rutas.append(f"/c/{c['slug']}/")
             if c.get("con_ficha", True) and web.es_juego(c):
                 rutas.append(f"/juego/{web.slug_juego(web.nombre_juego(c['titulo']))}/")
+        elif not c.get("manual"):   # sin foto no sale: vuelve a la cola y se reintenta en 3 h (los manuales, en la próxima)
+            vuelven.append({**c, "sin_foto_hasta": (datetime.now(timezone.utc) + timedelta(hours=3)).isoformat()})
+    if vuelven:
+        detector.guardar(COLA, detector.cargar(COLA, []) + vuelven)
     detector.guardar(PENDIENTES, [])
     print(f"[publicar] {hechos}/{len(pendientes)} enviados")
     facebook.publicar_instagram()
@@ -432,7 +441,7 @@ def prueba():
     """Envía un post de ejemplo al canal de destino para comprobar el bot."""
     c = {"titulo": "🧪 PRUEBA · Mando DualSense (post de ejemplo)", "precio": 49.99,
          "precio_ref": 69.99, "descuento": 29, "minimo_historico": True,
-         "tienda": "Tienda de prueba", "slug": "prueba", "imagen": ""}
+         "tienda": "Tienda de prueba", "slug": "prueba", "imagen": f"{config.DOMINIO}/img/logo-512.png"}
     ok = telegram.publicar(c)
     print(f"[prueba] enviado: {ok}")
     if not ok:

@@ -239,19 +239,9 @@ def _destino(canal: str) -> str | None:
     return (config.CANAL_PRUEBAS or None) if config.MODO == "pruebas" else None
 
 
-def _mandar(chat: str, cuerpo: str, imagen: str, filas: list) -> bool:
-    base = f"https://api.telegram.org/bot{config.TOKEN}"
-    datos = {"chat_id": chat, "parse_mode": "HTML", "reply_markup": json.dumps({"inline_keyboard": filas})}
-    if imagen:
-        r = requests.post(f"{base}/sendPhoto", data={**datos, "photo": imagen, "caption": cuerpo}, timeout=40)
-        if r.ok:
-            return True
-        print(f"[segunda] foto rechazada ({r.status_code}), va solo texto")
-    r = requests.post(f"{base}/sendMessage", data={**datos, "text": cuerpo,
-                                                   "link_preview_options": '{"is_disabled": true}'}, timeout=30)
-    if not r.ok:
-        print(f"[segunda] error {r.status_code}: {r.text[:200]}")
-    return r.ok
+def _mandar(chat: str, cuerpo: str, imagenes: list[str], filas: list) -> bool:
+    return telegram.mandar_foto({"chat_id": chat, "reply_markup": json.dumps({"inline_keyboard": filas})},
+                                imagenes, cuerpo)
 
 
 def publicar(en_horario: bool) -> int:
@@ -280,13 +270,15 @@ def publicar(en_horario: bool) -> int:
     # si por la mañana se perdió una, no se acumulan: cada hora de la lista da derecho a una
     if listas and n < len(HORAS_LISTA) and ahora.hour >= HORAS_LISTA[n] and toca("retro"):
         lista = listas.pop(0)
-        if _mandar(_destino("retro"), texto_lista(lista), lista["juegos"][0]["imagen"], [mas]):
+        if _mandar(_destino("retro"), texto_lista(lista), [j["imagen"] for j in lista["juegos"] if j.get("imagen")][:4], [mas]):
             dia["listas"] += 1
             ultimo["retro"] = detector.ahora().isoformat()
             for d in lista["juegos"]:
                 estado.setdefault("avisado", {})[d["id"]] = hoy
             hechos = 1
             print(f"[segunda] selección «{lista['titulo']}» enviada ({len(lista['juegos'])} juegos)")
+        elif lista.get("fallos", 0) < 4:   # sin foto no sale: se reintenta
+            listas.append({**lista, "fallos": lista.get("fallos", 0) + 1})
     for canal in ("retro", "principal"):
         if hechos or not toca(canal):
             continue
@@ -300,12 +292,14 @@ def publicar(en_horario: bool) -> int:
             filas = [[{"text": f"🛒 Ver en TodoConsolas · {telegram.euros(a['precio'])}", "url": a["url"]}]]
             if canal == "retro":
                 filas.append(mas)
-            if _mandar(_destino(canal), texto(a, f["estado"] if f else ""), a["imagen"], filas):
+            if _mandar(_destino(canal), texto(a, f["estado"] if f else ""), [a["imagen"]], filas):
                 estado.setdefault("avisado", {})[a["id"]] = hoy
                 dia[canal] += 1
                 ultimo[canal] = detector.ahora().isoformat()
                 hechos = 1
                 print(f"[segunda] {a['tipo']} «{a['nombre']}» enviado a {canal}")
+            elif a.get("fallos", 0) < 4:
+                pend["ofertas"].append({**a, "fallos": a.get("fallos", 0) + 1})
             break
     detector.guardar(PENDIENTES, pend)
     detector.guardar(ESTADO, estado)

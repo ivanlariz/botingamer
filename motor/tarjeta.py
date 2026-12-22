@@ -25,6 +25,14 @@ ROJO = (214, 51, 51)
 VERDE = (31, 122, 77)
 
 
+# Fotos oficiales guardadas en el repositorio: un aviso de stock de consola nunca sale sin foto
+CONSOLAS = {"PS5 Digital": "ps5-digital.jpg", "PS5 con lector": "ps5-lector.jpg", "PS5 Pro": "ps5-pro.jpg"}
+
+
+class SinFoto(Exception):
+    """No hay foto del producto: la tarjeta no se hace (22-dic-2026: «que salgan siempre con las imágenes»)."""
+
+
 def logo_tienda(tienda: str) -> Image.Image | None:
     """Logo de la tienda (estatico/img/tiendas/<tienda>.png, ya preparado para fondo oscuro) o None."""
     nombre = re.sub(r"[^a-z0-9]", "", tienda.lower())
@@ -53,7 +61,7 @@ def _euros(v: float) -> str:
 def _bajar(url: str):
     """Descarga la foto imitando a Chrome (huella TLS con curl_cffi). ToysRus, tras Cloudflare, bloquea
     las IP de GitHub: si la descarga directa falla se repite por el proxy residencial (secreto PROXY_URL)."""
-    from motor.fuentes.stock_web import PROXY, cffi
+    from motor.fuentes.stock_web import PROXY, cffi, motivo
     cab = {"Accept": "image/avif,image/webp,image/*,*/*;q=0.8", "Accept-Language": "es-ES,es;q=0.9"}
     intentos = [None] + ([{"http": PROXY, "https": PROXY}] if PROXY else [])
     for proxies in intentos:
@@ -68,7 +76,7 @@ def _bajar(url: str):
                 return r
             print(f"[tarjeta] foto {'por proxy' if proxies else 'directa'}: HTTP {r.status_code}")
         except Exception as e:
-            print(f"[tarjeta] foto {'por proxy' if proxies else 'directa'}: {type(e).__name__}")
+            print(f"[tarjeta] foto {'por proxy' if proxies else 'directa'}: {motivo(e)}")
     raise IOError("foto no descargada")
 
 
@@ -84,9 +92,24 @@ def _foto(url: str) -> Image.Image | None:
             fondo = Image.new("RGBA", img.size, BLANCO + (255,))
             img = Image.alpha_composite(fondo, img)
         return img.convert("RGB")
-    except Exception as e:  # sin foto la tarjeta sale igual, con el título en el panel
+    except Exception as e:
         print(f"[tarjeta] no pude bajar la foto: {type(e).__name__}")
         return None
+
+
+def urls_foto(c: dict) -> list[str]:
+    """La foto de la tienda y, si falla, las del mismo producto (mismo EAN) en otras tiendas."""
+    return list(dict.fromkeys(u for u in [c.get("imagen"), *(c.get("fotos") or [])] if u))
+
+
+def foto_de(c: dict) -> Image.Image | None:
+    for u in urls_foto(c):
+        foto = _foto(u)
+        if foto:
+            return foto
+    if c.get("modelo") in CONSOLAS:
+        return Image.open(config.RAIZ / "recursos" / "consolas" / CONSOLAS[c["modelo"]]).convert("RGB")
+    return None
 
 
 def _pixeles(d: ImageDraw.ImageDraw, x0: int, y0: int, hacia_x: int, hacia_y: int):
@@ -118,6 +141,9 @@ def _moneda(d: ImageDraw.ImageDraw, cx: int, cy: int, r: int, llena: bool):
 
 
 def generar(c: dict) -> bytes:
+    foto = foto_de(c)
+    if foto is None:
+        raise SinFoto(c["titulo"][:60])
     img = Image.new("RGB", (W, H), AZUL_OSC)
     d = ImageDraw.Draw(img)
 
@@ -142,8 +168,7 @@ def generar(c: dict) -> bytes:
     # ---- panel con la foto
     px0, py0, px1, py1 = 40, 130, W - 40, 740
     d.rounded_rectangle((px0, py0, px1, py1), radius=30, fill=BLANCO)
-    foto = _foto(c.get("imagen", ""))
-    if foto and foto.width / foto.height > 1.4:
+    if foto.width / foto.height > 1.4:
         # portada apaisada (juegos digitales): llena todo el panel, recortada y con las esquinas redondas
         pw, ph = px1 - px0, py1 - py0
         k = max(pw / foto.width, ph / foto.height)
@@ -153,7 +178,7 @@ def generar(c: dict) -> bytes:
         mascara = Image.new("L", (pw, ph), 0)
         ImageDraw.Draw(mascara).rounded_rectangle((0, 0, pw - 1, ph - 1), radius=30, fill=255)
         img.paste(foto, (px0, py0), mascara)
-    elif foto:
+    else:
         # con «AHORRAS» arriba a la izquierda, la foto va debajo para que la etiqueta no la tape
         arriba = 100 if c["precio_ref"] - c["precio"] >= 1 else 25
         caja_w, caja_h = px1 - px0 - 50, py1 - py0 - arriba - 25
@@ -162,9 +187,6 @@ def generar(c: dict) -> bytes:
             k = min(caja_w * 0.8 / foto.width, caja_h * 0.8 / foto.height)
             foto = foto.resize((int(foto.width * k), int(foto.height * k)), Image.LANCZOS)
         img.paste(foto, (px0 + (px1 - px0 - foto.width) // 2, py0 + arriba + (caja_h - foto.height) // 2))
-    else:
-        ft = _ajusta(d, c["titulo"][:60], "Anton-Regular.ttf", 80, px1 - px0 - 80)
-        d.text(((px0 + px1) / 2, (py0 + py1) / 2), c["titulo"][:60], font=ft, fill=AZUL_OSC, anchor="mm")
 
     ahorro = c["precio_ref"] - c["precio"]
     if ahorro >= 1:
@@ -289,7 +311,7 @@ def resumen(chollos: list[dict], dia) -> bytes:
         # foto en panel blanco
         px, lado = 108, alto - 32
         d.rounded_rectangle((px, y + 16, px + lado, y + 16 + lado), radius=14, fill=BLANCO)
-        foto = _foto(c.get("imagen", ""))
+        foto = foto_de(c)
         if foto:
             foto.thumbnail((lado - 16, lado - 16), Image.LANCZOS)
             img.paste(foto, (px + (lado - foto.width) // 2, y + 16 + (lado - foto.height) // 2))
@@ -355,7 +377,7 @@ def portada_carrusel(chollos: list[dict], dia) -> bytes:
         fx = x0 + (i % cols) * (lado + hueco)
         fy = y0 + (i // cols) * (lado + hueco)
         d.rounded_rectangle((fx, fy, fx + lado, fy + lado), radius=18, fill=BLANCO)
-        foto = _foto(c.get("imagen", ""))
+        foto = foto_de(c)
         if foto:
             foto.thumbnail((lado - 24, lado - 24), Image.LANCZOS)
             img.paste(foto, (fx + (lado - foto.width) // 2, fy + (lado - foto.height) // 2))

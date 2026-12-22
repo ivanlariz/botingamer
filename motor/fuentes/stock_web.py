@@ -32,6 +32,15 @@ PROXY = "http://" + _p.group(1) if _p else ""
 HUELLAS = ["chrome", "safari", "edge"]   # si una tienda da 403, se reintenta imitando otro navegador
 CON_PROXY = {"TodoConsolas", "PcComponentes", "Coolmod", "Amazon", "Carrefour", "MediaMarkt"}
 
+
+def motivo(e: Exception) -> str:
+    """Tipo de fallo y código de curl o del proxy (407 = clave o saldo), nunca el texto: podría llevar la clave."""
+    t = str(e)
+    n = re.search(r"curl: \((\d+)\)", t)
+    h = re.search(r"response (\d{3})", t)
+    return type(e).__name__ + (f" curl {n.group(1)}" if n else "") + (f" HTTP {h.group(1)}" if h else "")
+
+
 DIGITAL, LECTOR, PRO = "PS5 Digital", "PS5 con lector", "PS5 Pro"
 MODELOS = [DIGITAL, LECTOR, PRO]
 PVP = {DIGITAL: 599.99, LECTOR: 649.99, PRO: 899.99}   # precio oficial de Sony en España (dic-2026)
@@ -192,7 +201,7 @@ def leer() -> list[dict]:
                 r = requests.get(url, headers=NAVEGADOR, timeout=40, proxies=proxies)
             r.encoding = "utf-8"
         except Exception as e:  # requests o curl_cffi: sin respuesta
-            resumen.setdefault(tienda, f"sin respuesta ({type(e).__name__})")
+            resumen.setdefault(tienda, f"sin respuesta ({motivo(e)})")
             continue
         if r.status_code != 200 or len(r.text) < 20000:
             resumen.setdefault(tienda, f"no deja leer (HTTP {r.status_code})")

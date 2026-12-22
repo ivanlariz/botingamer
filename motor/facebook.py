@@ -104,11 +104,20 @@ def preparar_instagram() -> None:
             carpeta = config.SITIO / "img" / "t"
             carpeta.mkdir(parents=True, exist_ok=True)
             (config.DATOS / "tarjetas_ig").mkdir(exist_ok=True)
-            fotos = [(f"carrusel-{hoy}.jpg", tarjeta.portada_carrusel(elegidos, ahora.date()))]
+            fotos, con_foto = [], []
             for c in elegidos:
                 jpg = io.BytesIO()
-                Image.open(io.BytesIO(tarjeta.generar(c))).convert("RGB").save(jpg, "JPEG", quality=88)
+                try:
+                    Image.open(io.BytesIO(tarjeta.generar(c))).convert("RGB").save(jpg, "JPEG", quality=88)
+                except tarjeta.SinFoto:   # sin foto no entra en el carrusel
+                    print(f"[instagram] sin foto, fuera del carrusel: {c['titulo'][:50]}")
+                    continue
                 fotos.append((f"{c['slug']}.jpg", jpg.getvalue()))
+                con_foto.append(c)
+            elegidos = con_foto
+            if len(elegidos) < 3:
+                raise tarjeta.SinFoto("menos de 3 chollos con foto")
+            fotos.insert(0, (f"carrusel-{hoy}.jpg", tarjeta.portada_carrusel(elegidos, ahora.date())))
             for nombre, datos in fotos:
                 (carpeta / nombre).write_bytes(datos)
                 # copia en datos/ (con la fecha delante) para que la web la siga sirviendo unos días

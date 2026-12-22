@@ -92,6 +92,10 @@ def analizar(productos: list[Producto]) -> list[dict]:
         if p.ean and p.precio >= config.PRECIO_MINIMO:
             tiendas = por_ean.setdefault(p.ean, {})
             tiendas[p.tienda] = min(p.precio, tiendas.get(p.tienda, p.precio))
+    fotos_ean = {}   # fotos de cada EAN por tienda: si la tienda del chollo no deja bajar la suya, vale la de otra
+    for p in productos:
+        if p.ean and p.imagen:
+            fotos_ean.setdefault(p.ean, {}).setdefault(p.tienda, p.imagen)
 
     for p in productos:
         if p.precio < config.PRECIO_MINIMO or not p.titulo:
@@ -156,6 +160,9 @@ def analizar(productos: list[Producto]) -> list[dict]:
             d["precio"], d["precio_sin_cupon"], d["cupon"] = precio, p.precio, cup["codigo"]
         if repetido:
             d["repetido"] = True
+        fotos = [u for t, u in (fotos_ean.get(p.ean, {}) if p.ean else {}).items() if t != p.tienda][:2]
+        if fotos:
+            d["fotos"] = fotos
         d["precio_ref"] = round(referencia, 2)
         d["ref"] = "tienda" if tienda_ref else ("pvp" if p.precio_antes and referencia == p.precio_antes else "historial")
         d["descuento"] = descuento

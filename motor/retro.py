@@ -21,7 +21,7 @@ from datetime import datetime, timedelta, timezone
 
 import requests
 
-from motor import config, detector
+from motor import config, detector, telegram
 from motor.fuentes.stock_web import CON_PROXY, PROXY, cffi
 
 ESTADO = config.DATOS / "retro.json"
@@ -302,18 +302,8 @@ def destino() -> str | None:
 
 
 def enviar(a: dict, chat: str) -> bool:
-    base = f"https://api.telegram.org/bot{config.TOKEN}"
-    datos = {"chat_id": chat, "parse_mode": "HTML", "reply_markup": json.dumps(botones(a))}
-    if a.get("imagen"):
-        r = requests.post(f"{base}/sendPhoto", data={**datos, "photo": a["imagen"], "caption": texto(a)}, timeout=40)
-        if r.ok:
-            return True
-        print(f"[retro] foto rechazada ({r.status_code}), va solo texto")
-    r = requests.post(f"{base}/sendMessage", data={**datos, "text": texto(a),
-                                                   "link_preview_options": '{"is_disabled": true}'}, timeout=30)
-    if not r.ok:
-        print(f"[retro] error {r.status_code}: {r.text[:200]}")
-    return r.ok
+    return telegram.mandar_foto({"chat_id": chat, "reply_markup": json.dumps(botones(a))},
+                                [a["imagen"]] if a.get("imagen") else [], texto(a))
 
 
 def publicar(en_horario: bool) -> int:
@@ -322,10 +312,11 @@ def publicar(en_horario: bool) -> int:
     chat = destino()
     if not pend or not chat or not config.TOKEN or not en_horario:
         return 0
-    pend.sort(key=lambda a: {"reserva": 0, "stock": 1, "bajada": 2}[a["tipo"]])
+    pend.sort(key=lambda a: (a.get("fallos", 0), {"reserva": 0, "stock": 1, "bajada": 2}[a["tipo"]]))
     a = pend.pop(0)
     ok = enviar(a, chat)
-    if ok or len(pend) >= MAX_PENDIENTES:
-        detector.guardar(PENDIENTES, pend)
+    if not ok and a.get("fallos", 0) < 8:   # sin foto no sale: se reintenta detrás de los demás
+        pend.append({**a, "fallos": a.get("fallos", 0) + 1})
+    detector.guardar(PENDIENTES, pend[:MAX_PENDIENTES] if ok else pend)
     print(f"[retro] {a['tipo']} «{a['nombre']}» {'enviado' if ok else 'NO enviado'} a {chat}")
     return int(ok)

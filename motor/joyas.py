@@ -14,7 +14,6 @@ import json
 import re
 from datetime import datetime, timedelta
 
-import requests
 
 from motor import config, detector, telegram
 
@@ -202,18 +201,8 @@ def botones(a: dict, retro: bool) -> dict:
 
 
 def _enviar(a: dict, chat: str, retro: bool) -> bool:
-    base = f"https://api.telegram.org/bot{config.TOKEN}"
-    datos = {"chat_id": chat, "parse_mode": "HTML", "reply_markup": json.dumps(botones(a, retro))}
-    if a.get("imagen"):
-        r = requests.post(f"{base}/sendPhoto", data={**datos, "photo": a["imagen"], "caption": texto(a)}, timeout=40)
-        if r.ok:
-            return True
-        print(f"[joyas] foto rechazada ({r.status_code}), va solo texto")
-    r = requests.post(f"{base}/sendMessage", data={**datos, "text": texto(a),
-                                                   "link_preview_options": '{"is_disabled": true}'}, timeout=30)
-    if not r.ok:
-        print(f"[joyas] error {r.status_code}: {r.text[:200]}")
-    return r.ok
+    return telegram.mandar_foto({"chat_id": chat, "reply_markup": json.dumps(botones(a, retro))},
+                                [a["imagen"]] if a.get("imagen") else [], texto(a))
 
 
 def _destino(retro: bool) -> str | None:
@@ -234,7 +223,7 @@ def publicar(en_horario: bool) -> int:
     cuenta = estado.get("_dia") if isinstance(estado.get("_dia"), dict) and estado["_dia"].get("dia") == hoy \
         else {"dia": hoy, "principal": 0, "retro": 0}
     orden = {"stock": 0, "nueva": 1, "bajada": 2}
-    pend.sort(key=lambda a: orden[a["tipo"]])
+    pend.sort(key=lambda a: (a.get("fallos", 0), orden[a["tipo"]]))
     for a in pend:
         canal = a.get("canal") or ("retro" if a.get("retro") and config.CANAL_RETRO else "principal")
         if cuenta[canal] >= MAX_DIA[canal]:
@@ -245,6 +234,8 @@ def publicar(en_horario: bool) -> int:
         ok = _enviar(a, chat, canal == "retro")
         print(f"[joyas] {a['tipo']} «{a['nombre']}» {'enviado' if ok else 'NO enviado'} a {chat}")
         pend.remove(a)
+        if not ok and a.get("fallos", 0) < 8:   # sin foto no sale: se reintenta detrás de los demás
+            pend.append({**a, "fallos": a.get("fallos", 0) + 1})
         if ok:
             cuenta[canal] += 1
             estado["_dia"] = cuenta
