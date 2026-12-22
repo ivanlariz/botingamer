@@ -1,48 +1,6 @@
 [
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "3307216284192",
-  "titulo": "Star Wars Outlaws KD PS5 (UK)",
-  "precio": 16.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=43139227508&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/250895-specific_photo1.jpg?20251230143240",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3307216284192",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "aed01fc5",
-  "slug": "star-wars-outlaws-kd-ps5-uk-aed01fc5",
-  "fotos": [
-   "https://static.xtralife.com/conversions/NMCQ-K7XN590025-fullhd_w1920_h1080_q75-star-wars-outlaws-cover-1729195370.png"
-  ],
-  "precio_ref": 78.95,
-  "ref": "tienda",
-  "descuento": 79,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    78.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-22T18:53:35.850523+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    16.95
-   ]
-  ],
-  "ahorro": 62.0,
-  "puntos": 327.3
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "3307216284710",
   "titulo": "Star Wars Outlaws KD Xbox Series (UK)",
   "precio": 19.95,
@@ -2358,6 +2316,38 @@
    ]
   ],
   "ahorro": 20.0,
+  "puntos": 185.7
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "94287",
+  "titulo": "Hunter x Hunter: Nen x Impact - Imp - Asia",
+  "precio": 39.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-94287)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fhunter-x-hunter-nen-x-impact-imp-asia%2F94287)",
+  "precio_antes": 79.95,
+  "imagen": "https://static.xtralife.com/conversions/60CN-3K5K577130-fullhd_w1920_h1080_q75-hunterxhunternenimpactnsw-portada-1724773507.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "8809560334967",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "290cf0d9",
+  "slug": "hunter-x-hunter-nen-x-impact-imp-asia-290cf0d9",
+  "precio_ref": 79.95,
+  "ref": "pvp",
+  "descuento": 50,
+  "minimo_historico": false,
+  "visto": "2026-12-22T19:33:31.633657+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    39.95
+   ]
+  ],
+  "ahorro": 40.0,
   "puntos": 185.7
  },
  {
