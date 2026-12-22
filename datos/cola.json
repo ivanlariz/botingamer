@@ -173,44 +173,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "78868",
-  "titulo": "The Many Pieces of Mr. Coo Edición Coleccionista",
-  "precio": 49.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78868)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthe-many-pieces-of-mr-coo-edicion-coleccionista%2F78868)",
-  "precio_antes": 99.99,
-  "imagen": "https://static.xtralife.com/conversions/3MC1-3D9D445209-fullhd_w1920_h1080_q75-mrcoocoleccionistaps5-1681807466.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "8437024411192",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "15f80309",
-  "slug": "the-many-pieces-of-mr-coo-edicion-coleccionista-15f80309",
-  "precio_ref": 99.99,
-  "ref": "pvp",
-  "descuento": 50,
-  "otras": [
-   [
-    "Wakkap",
-    89.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-22T11:18:43.284118+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    49.95
-   ]
-  ],
-  "ahorro": 50.04,
-  "puntos": 196.6
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "112490",
   "titulo": "EA SPORTS FC 27",
   "precio": 36.95,
@@ -2042,6 +2004,38 @@
   ],
   "ahorro": 49.96,
   "puntos": 129.7
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0H4S2G66B",
+  "titulo": "F1 25 2026 SEASON EDITION | Xbox Series X|S - Código de descarga",
+  "precio": 35.99,
+  "url_afiliado": "https://www.amazon.es/dp/B0H4S2G66B?tag=botingamer-21",
+  "precio_antes": 59.99,
+  "imagen": "https://m.media-amazon.com/images/I/71hZcMZuV4L._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "bbd9d665",
+  "slug": "f1-25-2026-season-edition-xbox-series-x-s-codigo-de-descarga-bbd9d665",
+  "precio_ref": 59.99,
+  "ref": "pvp",
+  "descuento": 40,
+  "minimo_historico": false,
+  "visto": "2026-12-22T14:37:06.952553+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    35.99
+   ]
+  ],
+  "ahorro": 24.0,
+  "puntos": 128.8
  },
  {
   "tienda": "Xtralife",
@@ -10805,6 +10799,44 @@
   "puntos": 35.8
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8721161648802",
+  "titulo": "Unicorn Academy Island of Magic PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-ps5%2F206345-unicorn_academy_island_of_magic_ps5_sp_272042-8721161648802.html",
+  "precio_antes": 24.95,
+  "imagen": "https://www.todoconsolas.com/431503-large_default/unicorn_academy_island_of_magic_ps5_sp_272042.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8721161648802",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "88ca558b",
+  "slug": "unicorn-academy-island-of-magic-ps5-sp-88ca558b",
+  "precio_ref": 24.95,
+  "ref": "pvp",
+  "descuento": 20,
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T14:37:06.955017+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    19.95
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 35.8
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "107835",
   "titulo": "My Sims Cozy Bundle",
@@ -11074,6 +11106,38 @@
   ],
   "ahorro": 6.08,
   "puntos": 35.2
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635620118",
+  "titulo": "MARVEL Cosmic Invasion Switch (SP)",
+  "precio": 27.95,
+  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-switch%2F186894-marvel_cosmic_invasion_switch_sp_251639-5056635620118.html",
+  "precio_antes": 33.95,
+  "imagen": "https://www.todoconsolas.com/377707-large_default/marvel_cosmic_invasion_switch_sp_251639.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5056635620118",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "242879ca",
+  "slug": "marvel-cosmic-invasion-switch-sp-242879ca",
+  "precio_ref": 33.95,
+  "ref": "pvp",
+  "descuento": 18,
+  "minimo_historico": false,
+  "visto": "2026-12-22T14:37:06.954622+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    27.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 35.0
  },
  {
   "tienda": "TodoConsolas",
