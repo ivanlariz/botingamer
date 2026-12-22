@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_675850e1b848880015595d4e",
+  "titulo": "Banishers Ghosts of New Eden - PS5 - Standard - UK",
+  "precio": 29.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998483722&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/64a69c4c00d239001044b9bb/banisher-pack2d-ps5-pegi.png",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "3512899966888",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3a2ce63d",
+  "slug": "banishers-ghosts-of-new-eden-ps5-standard-uk-3a2ce63d",
+  "precio_ref": 68.95,
+  "ref": "tienda",
+  "descuento": 57,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    68.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T17:34:01.647746+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 39.05,
+  "puntos": 210.3,
+  "publicado": "2026-12-22T19:03:27.984756+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "74725",
   "titulo": "Final Fantasy VII Remake: Rebirth",
@@ -13220,40 +13254,6 @@
   "ahorro": 34.0,
   "puntos": 213.3,
   "publicado": "2026-12-13T14:48:28.261482+01:00"
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_675850e1b848880015595d4e",
-  "titulo": "Banishers Ghosts of New Eden - PS5 - Standard - UK",
-  "precio": 29.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998483722&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/64a69c4c00d239001044b9bb/banisher-pack2d-ps5-pegi.png",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "3512899966888",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3a2ce63d",
-  "slug": "banishers-ghosts-of-new-eden-ps5-standard-uk-3a2ce63d",
-  "precio_ref": 68.95,
-  "ref": "tienda",
-  "descuento": 57,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    68.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-13T11:18:01.585476+00:00",
-  "desde": "2026-12-09",
-  "ahorro": 39.05,
-  "puntos": 210.3,
-  "publicado": "2026-12-13T12:48:59.308699+01:00"
  },
  {
   "tienda": "TodoConsolas",

@@ -20,7 +20,7 @@
   "ref": "pvp",
   "descuento": 64,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026203+00:00",
+  "visto": "2026-12-22T18:03:25.825243+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -61,12 +61,16 @@
   "descuento": 64,
   "otras": [
    [
+    "MediaMarkt",
+    27.7
+   ],
+   [
     "Wakkap",
     39.9
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026223+00:00",
+  "visto": "2026-12-22T18:03:25.825269+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -240,45 +244,6 @@
   ],
   "ahorro": 37.95,
   "puntos": 212.4
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_675850e1b848880015595d4e",
-  "titulo": "Banishers Ghosts of New Eden - PS5 - Standard - UK",
-  "precio": 29.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998483722&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/64a69c4c00d239001044b9bb/banisher-pack2d-ps5-pegi.png",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "3512899966888",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3a2ce63d",
-  "slug": "banishers-ghosts-of-new-eden-ps5-standard-uk-3a2ce63d",
-  "precio_ref": 68.95,
-  "ref": "tienda",
-  "descuento": 57,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    68.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-22T17:34:01.647746+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    29.9
-   ]
-  ],
-  "ahorro": 39.05,
-  "puntos": 210.3
  },
  {
   "tienda": "Xtralife",
@@ -793,7 +758,7 @@
   "ref": "pvp",
   "descuento": 53,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.047241+00:00",
+  "visto": "2026-12-22T18:03:25.852458+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -1223,16 +1188,16 @@
   "descuento": 51,
   "otras": [
    [
-    "TodoConsolas",
-    39.95
+    "MediaMarkt",
+    36.99
    ],
    [
-    "Wakkap",
-    47.9
+    "TodoConsolas",
+    39.95
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.048559+00:00",
+  "visto": "2026-12-22T18:03:25.854186+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -1277,12 +1242,12 @@
     39.95
    ],
    [
-    "Wakkap",
-    47.9
+    "MediaMarkt",
+    39.99
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.048589+00:00",
+  "visto": "2026-12-22T18:03:25.854224+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -2074,12 +2039,12 @@
   "descuento": 51,
   "otras": [
    [
-    "TodoConsolas",
-    29.95
+    "MediaMarkt",
+    29.99
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.021608+00:00",
+  "visto": "2026-12-22T18:03:25.819523+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -2120,8 +2085,8 @@
   "descuento": 51,
   "otras": [
    [
-    "TodoConsolas",
-    34.95
+    "MediaMarkt",
+    29.99
    ],
    [
     "Wakkap",
@@ -2129,7 +2094,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.021645+00:00",
+  "visto": "2026-12-22T18:03:25.819572+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -2175,7 +2140,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.023529+00:00",
+  "visto": "2026-12-22T18:03:25.822025+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -2214,10 +2179,14 @@
    [
     "TodoConsolas",
     29.95
+   ],
+   [
+    "MediaMarkt",
+    29.99
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.048538+00:00",
+  "visto": "2026-12-22T18:03:25.854158+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -2444,8 +2413,14 @@
   "precio_ref": 74.95,
   "ref": "pvp",
   "descuento": 47,
+  "otras": [
+   [
+    "MediaMarkt",
+    39.99
+   ]
+  ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.048504+00:00",
+  "visto": "2026-12-22T18:03:25.854112+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -2601,8 +2576,14 @@
   "precio_ref": 69.99,
   "ref": "pvp",
   "descuento": 47,
+  "otras": [
+   [
+    "MediaMarkt",
+    38.99
+   ]
+  ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.029669+00:00",
+  "visto": "2026-12-22T18:03:25.829693+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -2642,7 +2623,7 @@
   "ref": "pvp",
   "descuento": 47,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026142+00:00",
+  "visto": "2026-12-22T18:03:25.825168+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -2682,7 +2663,7 @@
   "ref": "pvp",
   "descuento": 47,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026162+00:00",
+  "visto": "2026-12-22T18:03:25.825194+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -2721,8 +2702,14 @@
   "precio_ref": 149.99,
   "ref": "pvp",
   "descuento": 40,
+  "otras": [
+   [
+    "MediaMarkt",
+    110.0
+   ]
+  ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.941513+00:00",
+  "visto": "2026-12-22T18:03:25.717276+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -2758,7 +2745,7 @@
   "ref": "pvp",
   "descuento": 40,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.944156+00:00",
+  "visto": "2026-12-22T18:03:25.720906+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -2794,7 +2781,7 @@
   "ref": "pvp",
   "descuento": 40,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.019452+00:00",
+  "visto": "2026-12-22T18:03:25.816628+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -2808,6 +2795,46 @@
   ],
   "ahorro": 60.0,
   "puntos": 164.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "105544",
+  "titulo": "Mortal Kombat: Legacy Kollection",
+  "precio": 27.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105544)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmortal-kombat-legacy-kollection%2F105544)",
+  "precio_antes": 54.95,
+  "imagen": "https://static.xtralife.com/conversions/RJC8-M494656229-fullhd_w1920_h1080_q75-mortal-kombat-legacy-kollection-st-sw2-1753786309.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch 2",
+  "ean": "5056635617934",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fdef3fd1",
+  "slug": "mortal-kombat-legacy-kollection-fdef3fd1",
+  "precio_ref": 54.95,
+  "ref": "pvp",
+  "descuento": 49,
+  "minimo_historico": true,
+  "visto": "2026-12-22T17:34:01.563575+00:00",
+  "desde": "2026-12-16",
+  "historial": [
+   [
+    "2026-12-04",
+    39.95
+   ],
+   [
+    "2026-12-04",
+    54.95
+   ],
+   [
+    "2026-12-16",
+    27.95
+   ]
+  ],
+  "ahorro": 27.0,
+  "puntos": 163.3
  },
  {
   "tienda": "Xtralife",
@@ -2829,8 +2856,14 @@
   "precio_ref": 54.95,
   "ref": "pvp",
   "descuento": 49,
+  "otras": [
+   [
+    "MediaMarkt",
+    29.99
+   ]
+  ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026096+00:00",
+  "visto": "2026-12-22T18:03:25.825107+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -2876,7 +2909,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026243+00:00",
+  "visto": "2026-12-22T18:03:25.825293+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -2915,8 +2948,14 @@
   "precio_ref": 54.95,
   "ref": "pvp",
   "descuento": 49,
+  "otras": [
+   [
+    "MediaMarkt",
+    29.99
+   ]
+  ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026287+00:00",
+  "visto": "2026-12-22T18:03:25.825352+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -2929,46 +2968,6 @@
    ],
    [
     "2026-12-21",
-    27.95
-   ]
-  ],
-  "ahorro": 27.0,
-  "puntos": 163.3
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "105544",
-  "titulo": "Mortal Kombat: Legacy Kollection",
-  "precio": 27.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105544)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmortal-kombat-legacy-kollection%2F105544)",
-  "precio_antes": 54.95,
-  "imagen": "https://static.xtralife.com/conversions/RJC8-M494656229-fullhd_w1920_h1080_q75-mortal-kombat-legacy-kollection-st-sw2-1753786309.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "5056635617934",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fdef3fd1",
-  "slug": "mortal-kombat-legacy-kollection-fdef3fd1",
-  "precio_ref": 54.95,
-  "ref": "pvp",
-  "descuento": 49,
-  "minimo_historico": true,
-  "visto": "2026-12-22T17:34:01.563575+00:00",
-  "desde": "2026-12-16",
-  "historial": [
-   [
-    "2026-12-04",
-    39.95
-   ],
-   [
-    "2026-12-04",
-    54.95
-   ],
-   [
-    "2026-12-16",
     27.95
    ]
   ],
@@ -2996,7 +2995,7 @@
   "ref": "pvp",
   "descuento": 52,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.043651+00:00",
+  "visto": "2026-12-22T18:03:25.847898+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -3036,7 +3035,7 @@
   "ref": "pvp",
   "descuento": 52,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.043671+00:00",
+  "visto": "2026-12-22T18:03:25.847925+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -3082,7 +3081,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.043691+00:00",
+  "visto": "2026-12-22T18:03:25.847951+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -3362,7 +3361,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.031084+00:00",
+  "visto": "2026-12-22T18:03:25.831521+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -4338,56 +4337,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "107008",
-  "titulo": "Code Vein II",
-  "precio": 27.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-107008)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcode-vein-ii%2F107008)",
-  "precio_antes": 51.99,
-  "imagen": "https://static.xtralife.com/conversions/5RCJ-312X666429-fullhd_w1920_h1080_q75-codeveinii-ps5-portada-1759228965.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "3391892038323",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f7b884e6",
-  "slug": "code-vein-ii-f7b884e6",
-  "precio_ref": 51.99,
-  "ref": "pvp",
-  "descuento": 46,
-  "otras": [
-   [
-    "TodoConsolas",
-    29.95
-   ],
-   [
-    "Wakkap",
-    44.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.030717+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    28.95
-   ],
-   [
-    "2026-12-07",
-    46.95
-   ],
-   [
-    "2026-12-21",
-    27.95
-   ]
-  ],
-  "ahorro": 24.04,
-  "puntos": 148.1
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "66018",
   "titulo": "Atomic Heart",
   "precio": 34.99,
@@ -4422,6 +4371,56 @@
    ]
   ],
   "ahorro": 27.96,
+  "puntos": 148.1
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "107008",
+  "titulo": "Code Vein II",
+  "precio": 27.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-107008)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcode-vein-ii%2F107008)",
+  "precio_antes": 51.99,
+  "imagen": "https://static.xtralife.com/conversions/5RCJ-312X666429-fullhd_w1920_h1080_q75-codeveinii-ps5-portada-1759228965.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "3391892038323",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f7b884e6",
+  "slug": "code-vein-ii-f7b884e6",
+  "precio_ref": 51.99,
+  "ref": "pvp",
+  "descuento": 46,
+  "otras": [
+   [
+    "MediaMarkt",
+    41.99
+   ],
+   [
+    "Wakkap",
+    44.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.831012+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    28.95
+   ],
+   [
+    "2026-12-07",
+    46.95
+   ],
+   [
+    "2026-12-21",
+    27.95
+   ]
+  ],
+  "ahorro": 24.04,
   "puntos": 148.1
  },
  {
@@ -4921,48 +4920,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "102962",
-  "titulo": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
-  "precio": 29.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-102962)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdemon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles-2%2F102962)",
-  "precio_antes": 54.95,
-  "imagen": "https://static.xtralife.com/conversions/RJC8-77WQ635849-fullhd_w1920_h1080_q75-demonslayerhinokami2-ps5-1741090855.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5055277055760",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e65b4c88",
-  "slug": "demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles-2-e65b4c88",
-  "precio_ref": 54.95,
-  "ref": "pvp",
-  "descuento": 45,
-  "otras": [
-   [
-    "Wakkap",
-    59.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.014712+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    56.95
-   ],
-   [
-    "2026-12-21",
-    29.95
-   ]
-  ],
-  "ahorro": 25.0,
-  "puntos": 146.6
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "75331",
   "titulo": "No More Heroes 3",
   "precio": 29.95,
@@ -5161,6 +5118,48 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "102962",
+  "titulo": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2",
+  "precio": 29.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-102962)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdemon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles-2%2F102962)",
+  "precio_antes": 54.95,
+  "imagen": "https://static.xtralife.com/conversions/RJC8-77WQ635849-fullhd_w1920_h1080_q75-demonslayerhinokami2-ps5-1741090855.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5055277055760",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e65b4c88",
+  "slug": "demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles-2-e65b4c88",
+  "precio_ref": 54.95,
+  "ref": "pvp",
+  "descuento": 45,
+  "otras": [
+   [
+    "Wakkap",
+    59.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.809750+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    56.95
+   ],
+   [
+    "2026-12-21",
+    29.95
+   ]
+  ],
+  "ahorro": 25.0,
+  "puntos": 146.6
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "108649",
   "titulo": "Atari Recharged Collection Vol. 4 - Imp - LRG",
   "precio": 29.95,
@@ -5317,48 +5316,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "103534",
-  "titulo": "RAIDOU Remastered: The Mystery of the Soulless Army",
-  "precio": 23.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-103534)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fraidou-remastered-the-mystery-of-the-soulless-army%2F103534)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/89CR-72KZ639142-fullhd_w1920_h1080_q75-raidou-remastered-ps5-portada-1743162486.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5055277055579",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "159b229c",
-  "slug": "raidou-remastered-the-mystery-of-the-soulless-army-159b229c",
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 47,
-  "otras": [
-   [
-    "Wakkap",
-    41.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.016889+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    46.95
-   ],
-   [
-    "2026-12-21",
-    23.95
-   ]
-  ],
-  "ahorro": 21.0,
-  "puntos": 145.3
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "79277",
   "titulo": "Los Pitufos 2: El Prisionero de la Piedra Verde",
   "precio": 23.95,
@@ -5429,6 +5386,48 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "103534",
+  "titulo": "RAIDOU Remastered: The Mystery of the Soulless Army",
+  "precio": 23.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-103534)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fraidou-remastered-the-mystery-of-the-soulless-army%2F103534)",
+  "precio_antes": 44.95,
+  "imagen": "https://static.xtralife.com/conversions/89CR-72KZ639142-fullhd_w1920_h1080_q75-raidou-remastered-ps5-portada-1743162486.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5055277055579",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "159b229c",
+  "slug": "raidou-remastered-the-mystery-of-the-soulless-army-159b229c",
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 47,
+  "otras": [
+   [
+    "Wakkap",
+    41.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.812524+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    46.95
+   ],
+   [
+    "2026-12-21",
+    23.95
+   ]
+  ],
+  "ahorro": 21.0,
+  "puntos": 145.3
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "75996",
   "titulo": "Assassin's Creed Mirage Deluxe Edition",
   "precio": 23.95,
@@ -5488,12 +5487,16 @@
   "descuento": 43,
   "otras": [
    [
+    "MediaMarkt",
+    38.99
+   ],
+   [
     "Wakkap",
     59.9
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.016909+00:00",
+  "visto": "2026-12-22T18:03:25.812550+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -5534,12 +5537,12 @@
   "descuento": 43,
   "otras": [
    [
-    "TodoConsolas",
-    39.95
+    "MediaMarkt",
+    38.99
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.021205+00:00",
+  "visto": "2026-12-22T18:03:25.819013+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -5580,8 +5583,8 @@
   "descuento": 43,
   "otras": [
    [
-    "TodoConsolas",
-    39.95
+    "MediaMarkt",
+    38.99
    ],
    [
     "Wakkap",
@@ -5589,7 +5592,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.029690+00:00",
+  "visto": "2026-12-22T18:03:25.829717+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -6153,14 +6156,8 @@
   "precio_ref": 51.99,
   "ref": "pvp",
   "descuento": 44,
-  "otras": [
-   [
-    "TodoConsolas",
-    29.95
-   ]
-  ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.911756+00:00",
+  "visto": "2026-12-22T18:03:25.679573+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -6637,8 +6634,8 @@
   "descuento": 44,
   "otras": [
    [
-    "TodoConsolas",
-    29.95
+    "MediaMarkt",
+    28.99
    ],
    [
     "Wakkap",
@@ -6646,7 +6643,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.001421+00:00",
+  "visto": "2026-12-22T18:03:25.793000+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -6689,10 +6686,14 @@
    [
     "Wakkap",
     51.9
+   ],
+   [
+    "MediaMarkt",
+    52.99
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.030583+00:00",
+  "visto": "2026-12-22T18:03:25.830858+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -7658,86 +7659,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "69930",
-  "titulo": "Elden Ring",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-69930)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Felden-ring%2F69930)",
-  "precio_antes": 36.99,
-  "imagen": "https://static.xtralife.com/conversions/D9C5-JD4Q378358-fullhd_w1920_h1080_q75-ps4eldenring-1642504967.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "3391892006681",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "398569eb",
-  "slug": "elden-ring-398569eb",
-  "precio_ref": 36.99,
-  "ref": "pvp",
-  "descuento": 46,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.889444+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ],
-   [
-    "2026-12-07",
-    32.95
-   ],
-   [
-    "2026-12-21",
-    19.99
-   ]
-  ],
-  "ahorro": 17.0,
-  "puntos": 133.0
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "85100",
-  "titulo": "Elden Ring",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-85100)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Felden-ring%2F85100)",
-  "precio_antes": 36.99,
-  "imagen": "https://static.xtralife.com/conversions/3MC2-D78W652628-fullhd_w1920_h1080_q75-asset-mms-90763500-1751876101.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "3391892017250",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8163bde6",
-  "slug": "elden-ring-8163bde6",
-  "precio_ref": 36.99,
-  "ref": "pvp",
-  "descuento": 46,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.938789+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ],
-   [
-    "2026-12-07",
-    29.99
-   ],
-   [
-    "2026-12-21",
-    19.99
-   ]
-  ],
-  "ahorro": 17.0,
-  "puntos": 133.0
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "70109",
   "titulo": "HOA",
   "precio": 19.95,
@@ -7776,26 +7697,32 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "63967",
-  "titulo": "It Takes Two",
+  "id_tienda": "69930",
+  "titulo": "Elden Ring",
   "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-63967)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fit-takes-two%2F63967)",
-  "precio_antes": 36.95,
-  "imagen": "https://static.xtralife.com/conversions/MYC3-NJX0314644-fullhd_w1920_h1080_q75-ps4-it-takes-two-1616491467.png",
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-69930)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Felden-ring%2F69930)",
+  "precio_antes": 36.99,
+  "imagen": "https://static.xtralife.com/conversions/D9C5-JD4Q378358-fullhd_w1920_h1080_q75-ps4eldenring-1642504967.png",
   "categoria": "Juegos",
   "plataforma": "PS4",
-  "ean": "5030943124698",
+  "ean": "3391892006681",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "1a13ecab",
-  "slug": "it-takes-two-1a13ecab",
-  "precio_ref": 36.95,
+  "clave": "398569eb",
+  "slug": "elden-ring-398569eb",
+  "precio_ref": 36.99,
   "ref": "pvp",
   "descuento": 46,
+  "otras": [
+   [
+    "MediaMarkt",
+    29.99
+   ]
+  ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.875140+00:00",
+  "visto": "2026-12-22T18:03:25.650879+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -7804,99 +7731,61 @@
    ],
    [
     "2026-12-07",
-    36.95
+    32.95
    ],
    [
     "2026-12-21",
     19.99
    ]
   ],
-  "ahorro": 16.96,
-  "puntos": 132.9
+  "ahorro": 17.0,
+  "puntos": 133.0
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "94199",
-  "titulo": "Reanimal",
+  "id_tienda": "85100",
+  "titulo": "Elden Ring",
   "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-94199)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Freanimal%2F94199)",
-  "precio_antes": 36.95,
-  "imagen": "https://static.xtralife.com/conversions/1MC2-D8XK657417-fullhd_w1920_h1080_q75-reanimal-ps5-1754402322.png",
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-85100)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Felden-ring%2F85100)",
+  "precio_antes": 36.99,
+  "imagen": "https://static.xtralife.com/conversions/3MC2-D78W652628-fullhd_w1920_h1080_q75-asset-mms-90763500-1751876101.png",
   "categoria": "Juegos",
   "plataforma": "PS5",
-  "ean": "9120131602766",
+  "ean": "3391892017250",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "e85c4489",
-  "slug": "reanimal-e85c4489",
-  "precio_ref": 36.95,
+  "clave": "8163bde6",
+  "slug": "elden-ring-8163bde6",
+  "precio_ref": 36.99,
   "ref": "pvp",
   "descuento": 46,
   "otras": [
    [
-    "Wakkap",
-    29.9
+    "MediaMarkt",
+    29.99
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.968194+00:00",
+  "visto": "2026-12-22T18:03:25.713861+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
     "2026-12-04",
-    35.95
+    19.99
+   ],
+   [
+    "2026-12-07",
+    29.99
    ],
    [
     "2026-12-21",
     19.99
    ]
   ],
-  "ahorro": 16.96,
-  "puntos": 132.9
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "105666",
-  "titulo": "Bob Esponja: Titanes de las mareas",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105666)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fbob-esponja-titanes-de-las-mareas%2F105666)",
-  "precio_antes": 36.95,
-  "imagen": "https://static.xtralife.com/conversions/PJC3-M661657130-fullhd_w1920_h1080_q75-bob-esponja-titanes-de-las-mareas-ps5-portada-1754316239.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "9120131603282",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fa8801e1",
-  "slug": "bob-esponja-titanes-de-las-mareas-fa8801e1",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 46,
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026528+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    34.95
-   ],
-   [
-    "2026-12-21",
-    19.99
-   ]
-  ],
-  "ahorro": 16.96,
-  "puntos": 132.9
+  "ahorro": 17.0,
+  "puntos": 133.0
  },
  {
   "tienda": "Xtralife",
@@ -8072,6 +7961,130 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "63967",
+  "titulo": "It Takes Two",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-63967)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fit-takes-two%2F63967)",
+  "precio_antes": 36.95,
+  "imagen": "https://static.xtralife.com/conversions/MYC3-NJX0314644-fullhd_w1920_h1080_q75-ps4-it-takes-two-1616491467.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5030943124698",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1a13ecab",
+  "slug": "it-takes-two-1a13ecab",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 46,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.632976+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ],
+   [
+    "2026-12-07",
+    36.95
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ]
+  ],
+  "ahorro": 16.96,
+  "puntos": 132.9
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "94199",
+  "titulo": "Reanimal",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-94199)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Freanimal%2F94199)",
+  "precio_antes": 36.95,
+  "imagen": "https://static.xtralife.com/conversions/1MC2-D8XK657417-fullhd_w1920_h1080_q75-reanimal-ps5-1754402322.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "9120131602766",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e85c4489",
+  "slug": "reanimal-e85c4489",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 46,
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.751529+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    35.95
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ]
+  ],
+  "ahorro": 16.96,
+  "puntos": 132.9
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "105666",
+  "titulo": "Bob Esponja: Titanes de las mareas",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105666)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fbob-esponja-titanes-de-las-mareas%2F105666)",
+  "precio_antes": 36.95,
+  "imagen": "https://static.xtralife.com/conversions/PJC3-M661657130-fullhd_w1920_h1080_q75-bob-esponja-titanes-de-las-mareas-ps5-portada-1754316239.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "9120131603282",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fa8801e1",
+  "slug": "bob-esponja-titanes-de-las-mareas-fa8801e1",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 46,
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.825657+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    34.95
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ]
+  ],
+  "ahorro": 16.96,
+  "puntos": 132.9
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "63422",
   "titulo": "The Ascent Deluxe Edition",
   "precio": 19.99,
@@ -8189,56 +8202,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "109883",
-  "titulo": "Echoes Of Aincrad",
-  "precio": 43.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-109883)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fechoes-of-aincrad%2F109883)",
-  "precio_antes": 71.99,
-  "imagen": "https://static.xtralife.com/conversions/98C1-MZQK691806-fullhd_w1920_h1080_q75-ps5echoesofaincard-1772791601.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "3391892041378",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6ee37a9f",
-  "slug": "echoes-of-aincrad-6ee37a9f",
-  "precio_ref": 71.99,
-  "ref": "pvp",
-  "descuento": 39,
-  "otras": [
-   [
-    "TodoConsolas",
-    45.95
-   ],
-   [
-    "Wakkap",
-    64.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.041604+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    44.95
-   ],
-   [
-    "2026-12-07",
-    64.95
-   ],
-   [
-    "2026-12-21",
-    43.95
-   ]
-  ],
-  "ahorro": 28.04,
-  "puntos": 131.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "68780",
   "titulo": "Beyond a Steel Sky Edición Utopía",
   "precio": 42.95,
@@ -8264,6 +8227,56 @@
    [
     "2026-12-04",
     42.95
+   ]
+  ],
+  "ahorro": 28.04,
+  "puntos": 131.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "109883",
+  "titulo": "Echoes Of Aincrad",
+  "precio": 43.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-109883)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fechoes-of-aincrad%2F109883)",
+  "precio_antes": 71.99,
+  "imagen": "https://static.xtralife.com/conversions/98C1-MZQK691806-fullhd_w1920_h1080_q75-ps5echoesofaincard-1772791601.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "3391892041378",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6ee37a9f",
+  "slug": "echoes-of-aincrad-6ee37a9f",
+  "precio_ref": 71.99,
+  "ref": "pvp",
+  "descuento": 39,
+  "otras": [
+   [
+    "MediaMarkt",
+    46.99
+   ],
+   [
+    "Wakkap",
+    64.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.845169+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    44.95
+   ],
+   [
+    "2026-12-07",
+    64.95
+   ],
+   [
+    "2026-12-21",
+    43.95
    ]
   ],
   "ahorro": 28.04,
@@ -9063,14 +9076,8 @@
   "precio_ref": 71.99,
   "ref": "pvp",
   "descuento": 38,
-  "otras": [
-   [
-    "TodoConsolas",
-    47.95
-   ]
-  ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.038820+00:00",
+  "visto": "2026-12-22T18:03:25.841557+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -9413,42 +9420,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "108525",
-  "titulo": "Sonic Racing CrossWorlds",
-  "precio": 39.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108525)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsonic-racing-crossworlds%2F108525)",
-  "precio_antes": 64.95,
-  "imagen": "https://static.xtralife.com/conversions/RJC8-P8KQ682511-fullhd_w1920_h1080_q75-switch2sonicracingcrossworlds-1768320408.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "5055277057504",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f25b904a",
-  "slug": "sonic-racing-crossworlds-f25b904a",
-  "precio_ref": 64.95,
-  "ref": "pvp",
-  "descuento": 38,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.036528+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    64.95
-   ],
-   [
-    "2026-12-21",
-    39.95
-   ]
-  ],
-  "ahorro": 25.0,
-  "puntos": 123.8
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "78414",
   "titulo": "Redemption Reapers",
   "precio": 39.95,
@@ -9697,6 +9668,42 @@
   "historial": [
    [
     "2026-12-04",
+    39.95
+   ]
+  ],
+  "ahorro": 25.0,
+  "puntos": 123.8
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "108525",
+  "titulo": "Sonic Racing CrossWorlds",
+  "precio": 39.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108525)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsonic-racing-crossworlds%2F108525)",
+  "precio_antes": 64.95,
+  "imagen": "https://static.xtralife.com/conversions/RJC8-P8KQ682511-fullhd_w1920_h1080_q75-switch2sonicracingcrossworlds-1768320408.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch 2",
+  "ean": "5055277057504",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f25b904a",
+  "slug": "sonic-racing-crossworlds-f25b904a",
+  "precio_ref": 64.95,
+  "ref": "pvp",
+  "descuento": 38,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.838552+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    64.95
+   ],
+   [
+    "2026-12-21",
     39.95
    ]
   ],
@@ -10075,114 +10082,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "100559",
-  "titulo": "Split Fiction",
-  "precio": 29.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-100559)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsplit-fiction%2F100559)",
-  "precio_antes": 49.95,
-  "imagen": "https://static.xtralife.com/conversions/98C1-DXW0618335-fullhd_w1920_h1080_q75-split-fiction-xbsx-portada-1734082965.png",
-  "categoria": "Juegos",
-  "plataforma": "Xbox Series",
-  "ean": "5030930125394",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "73aff1f3",
-  "slug": "split-fiction-73aff1f3",
-  "precio_ref": 49.95,
-  "ref": "pvp",
-  "descuento": 40,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.001441+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    44.95
-   ],
-   [
-    "2026-12-21",
-    29.95
-   ]
-  ],
-  "ahorro": 20.0,
-  "puntos": 121.8
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "105611",
-  "titulo": "Persona 3 Reload",
-  "precio": 29.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105611)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fpersona-3-reload%2F105611)",
-  "precio_antes": 49.95,
-  "imagen": "https://static.xtralife.com/conversions/7DC7-3XXM657632-fullhd_w1920_h1080_q75-persona-3-reload-nsw2-portada-1754552059.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "5055277056798",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "db115b71",
-  "slug": "persona-3-reload-db115b71",
-  "precio_ref": 49.95,
-  "ref": "pvp",
-  "descuento": 40,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026030+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    54.95
-   ],
-   [
-    "2026-12-21",
-    29.95
-   ]
-  ],
-  "ahorro": 20.0,
-  "puntos": 121.8
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "105607",
-  "titulo": "Yakuza Kiwami 3 & Dark Ties",
-  "precio": 29.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105607)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fyakuza-kiwami-3-dark-ties%2F105607)",
-  "precio_antes": 49.95,
-  "imagen": "https://static.xtralife.com/conversions/1MC2-RJ05665923-fullhd_w1920_h1080_q75-yakuza-3-kiwami-nsw2-portada-1758899666.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "5055277057313",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fb08ddbe",
-  "slug": "yakuza-kiwami-3-dark-ties-fb08ddbe",
-  "precio_ref": 49.95,
-  "ref": "pvp",
-  "descuento": 40,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026114+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    49.95
-   ],
-   [
-    "2026-12-21",
-    29.95
-   ]
-  ],
-  "ahorro": 20.0,
-  "puntos": 121.8
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "76052",
   "titulo": "Loop8: Summer of Gods",
   "precio": 29.95,
@@ -10303,6 +10202,120 @@
   "historial": [
    [
     "2026-12-04",
+    29.95
+   ]
+  ],
+  "ahorro": 20.0,
+  "puntos": 121.8
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "100559",
+  "titulo": "Split Fiction",
+  "precio": 29.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-100559)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsplit-fiction%2F100559)",
+  "precio_antes": 49.95,
+  "imagen": "https://static.xtralife.com/conversions/98C1-DXW0618335-fullhd_w1920_h1080_q75-split-fiction-xbsx-portada-1734082965.png",
+  "categoria": "Juegos",
+  "plataforma": "Xbox Series",
+  "ean": "5030930125394",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "73aff1f3",
+  "slug": "split-fiction-73aff1f3",
+  "precio_ref": 49.95,
+  "ref": "pvp",
+  "descuento": 40,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.793023+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    44.95
+   ],
+   [
+    "2026-12-21",
+    29.95
+   ]
+  ],
+  "ahorro": 20.0,
+  "puntos": 121.8
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "105611",
+  "titulo": "Persona 3 Reload",
+  "precio": 29.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105611)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fpersona-3-reload%2F105611)",
+  "precio_antes": 49.95,
+  "imagen": "https://static.xtralife.com/conversions/7DC7-3XXM657632-fullhd_w1920_h1080_q75-persona-3-reload-nsw2-portada-1754552059.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch 2",
+  "ean": "5055277056798",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "db115b71",
+  "slug": "persona-3-reload-db115b71",
+  "precio_ref": 49.95,
+  "ref": "pvp",
+  "descuento": 40,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.825021+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    54.95
+   ],
+   [
+    "2026-12-21",
+    29.95
+   ]
+  ],
+  "ahorro": 20.0,
+  "puntos": 121.8
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "105607",
+  "titulo": "Yakuza Kiwami 3 & Dark Ties",
+  "precio": 29.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105607)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fyakuza-kiwami-3-dark-ties%2F105607)",
+  "precio_antes": 49.95,
+  "imagen": "https://static.xtralife.com/conversions/1MC2-RJ05665923-fullhd_w1920_h1080_q75-yakuza-3-kiwami-nsw2-portada-1758899666.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch 2",
+  "ean": "5055277057313",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fb08ddbe",
+  "slug": "yakuza-kiwami-3-dark-ties-fb08ddbe",
+  "precio_ref": 49.95,
+  "ref": "pvp",
+  "descuento": 40,
+  "otras": [
+   [
+    "MediaMarkt",
+    58.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.825132+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    49.95
+   ],
+   [
+    "2026-12-21",
     29.95
    ]
   ],
@@ -11771,42 +11784,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "104137",
-  "titulo": "Auriculaes Recon 70 NS2 Blanco Turtle Beach",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104137)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculaes-recon-70-ns2-blanco-turtle-beach%2F104137)",
-  "precio_antes": 34.99,
-  "imagen": "https://static.xtralife.com/conversions/WJC8-XK2W645269-fullhd_w1920_h1080_q75-auriculares-recon-70-ns2-blanco-switch-portada-1747386155.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "0731855080007",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2f3773e7",
-  "slug": "auriculaes-recon-70-ns2-blanco-turtle-beach-2f3773e7",
-  "precio_ref": 34.99,
-  "ref": "pvp",
-  "descuento": 43,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.019168+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    34.99
-   ],
-   [
-    "2026-12-21",
-    19.99
-   ]
-  ],
-  "ahorro": 15.0,
-  "puntos": 119.2
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "26468",
   "titulo": "LEGO Harry Potter Collection",
   "precio": 19.99,
@@ -11846,99 +11823,45 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "77840",
-  "titulo": "Final Fantasy XVI",
+  "id_tienda": "104137",
+  "titulo": "Auriculaes Recon 70 NS2 Blanco Turtle Beach",
   "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-77840)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffinal-fantasy-xvi%2F77840)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/98CX-734D426154-fullhd_w1920_h1080_q75-ps5ffxvi-1670577295.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5021290096851",
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104137)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculaes-recon-70-ns2-blanco-turtle-beach%2F104137)",
+  "precio_antes": 34.99,
+  "imagen": "https://static.xtralife.com/conversions/WJC8-XK2W645269-fullhd_w1920_h1080_q75-auriculares-recon-70-ns2-blanco-switch-portada-1747386155.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "0731855080007",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "ce2f391d",
-  "slug": "final-fantasy-xvi-ce2f391d",
-  "precio_ref": 34.95,
+  "clave": "2f3773e7",
+  "slug": "auriculaes-recon-70-ns2-blanco-turtle-beach-2f3773e7",
+  "precio_ref": 34.99,
   "ref": "pvp",
   "descuento": 43,
   "otras": [
    [
-    "Wakkap",
-    34.9
+    "MediaMarkt",
+    24.99
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.912664+00:00",
+  "visto": "2026-12-22T18:03:25.816259+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
     "2026-12-04",
-    19.99
-   ],
-   [
-    "2026-12-07",
-    34.95
+    34.99
    ],
    [
     "2026-12-21",
     19.99
    ]
   ],
-  "ahorro": 14.96,
-  "puntos": 119.1
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "112510",
-  "titulo": "Dragon Ball: Sparking Zero - Neo Edition Deluxe",
-  "precio": 52.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-112510)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdragon-ball-sparking-zero-neo-edition-deluxe%2F112510)",
-  "precio_antes": 81.99,
-  "imagen": "https://static.xtralife.com/conversions/4MC2-M4Q1710675-fullhd_w1920_h1080_q75-ps5dbzsparkingdeluxe-1784885201.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "3391892041828",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "98643eb0",
-  "slug": "dragon-ball-sparking-zero-neo-edition-deluxe-98643eb0",
-  "precio_ref": 81.99,
-  "ref": "pvp",
-  "descuento": 35,
-  "otras": [
-   [
-    "TodoConsolas",
-    54.95
-   ],
-   [
-    "Wakkap",
-    59.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.048877+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    52.95
-   ],
-   [
-    "2026-12-07",
-    76.95
-   ],
-   [
-    "2026-12-21",
-    52.95
-   ]
-  ],
-  "ahorro": 29.04,
-  "puntos": 119.1
+  "ahorro": 15.0,
+  "puntos": 119.2
  },
  {
   "tienda": "Xtralife",
@@ -12932,6 +12855,102 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "77840",
+  "titulo": "Final Fantasy XVI",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-77840)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffinal-fantasy-xvi%2F77840)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/98CX-734D426154-fullhd_w1920_h1080_q75-ps5ffxvi-1670577295.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5021290096851",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ce2f391d",
+  "slug": "final-fantasy-xvi-ce2f391d",
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 43,
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.680608+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ],
+   [
+    "2026-12-07",
+    34.95
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ]
+  ],
+  "ahorro": 14.96,
+  "puntos": 119.1
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "112510",
+  "titulo": "Dragon Ball: Sparking Zero - Neo Edition Deluxe",
+  "precio": 52.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-112510)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdragon-ball-sparking-zero-neo-edition-deluxe%2F112510)",
+  "precio_antes": 81.99,
+  "imagen": "https://static.xtralife.com/conversions/4MC2-M4Q1710675-fullhd_w1920_h1080_q75-ps5dbzsparkingdeluxe-1784885201.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "3391892041828",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "98643eb0",
+  "slug": "dragon-ball-sparking-zero-neo-edition-deluxe-98643eb0",
+  "precio_ref": 81.99,
+  "ref": "pvp",
+  "descuento": 35,
+  "otras": [
+   [
+    "TodoConsolas",
+    54.95
+   ],
+   [
+    "Wakkap",
+    59.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.854417+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    52.95
+   ],
+   [
+    "2026-12-07",
+    76.95
+   ],
+   [
+    "2026-12-21",
+    52.95
+   ]
+  ],
+  "ahorro": 29.04,
+  "puntos": 119.1
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "75107",
   "titulo": "Farming Simulator 22: Edición Platinum",
   "precio": 19.99,
@@ -13021,8 +13040,14 @@
   "precio_ref": 72.95,
   "ref": "pvp",
   "descuento": 36,
+  "otras": [
+   [
+    "MediaMarkt",
+    47.99
+   ]
+  ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.044682+00:00",
+  "visto": "2026-12-22T18:03:25.849198+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -14793,52 +14818,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "113392",
-  "titulo": "The Crew Motorfest Edición Nintendo Switch 2 - GKC",
-  "precio": 28.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-113392)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthe-crew-motorfest-edicion-nintendo-switch-2-gkc%2F113392)",
-  "precio_antes": 46.95,
-  "imagen": "https://static.xtralife.com/conversions/JQC0-P6R3720626-fullhd_w1920_h1080_q75-switch2thecrewmotorfest-1789655504.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "3307216315216",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6df66be6",
-  "slug": "the-crew-motorfest-edicion-nintendo-switch-2-gkc-6df66be6",
-  "precio_ref": 46.95,
-  "ref": "pvp",
-  "descuento": 38,
-  "otras": [
-   [
-    "TodoConsolas",
-    29.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.050371+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    36.95
-   ],
-   [
-    "2026-12-07",
-    46.95
-   ],
-   [
-    "2026-12-21",
-    28.95
-   ]
-  ],
-  "ahorro": 18.0,
-  "puntos": 111.9
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "76002",
   "titulo": "Assassin's Creed Shadows",
   "precio": 28.95,
@@ -14869,6 +14848,52 @@
   "historial": [
    [
     "2026-12-04",
+    28.95
+   ]
+  ],
+  "ahorro": 18.0,
+  "puntos": 111.9
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "113392",
+  "titulo": "The Crew Motorfest Edición Nintendo Switch 2 - GKC",
+  "precio": 28.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-113392)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthe-crew-motorfest-edicion-nintendo-switch-2-gkc%2F113392)",
+  "precio_antes": 46.95,
+  "imagen": "https://static.xtralife.com/conversions/JQC0-P6R3720626-fullhd_w1920_h1080_q75-switch2thecrewmotorfest-1789655504.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch 2",
+  "ean": "3307216315216",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6df66be6",
+  "slug": "the-crew-motorfest-edicion-nintendo-switch-2-gkc-6df66be6",
+  "precio_ref": 46.95,
+  "ref": "pvp",
+  "descuento": 38,
+  "otras": [
+   [
+    "TodoConsolas",
+    29.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.856419+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    36.95
+   ],
+   [
+    "2026-12-07",
+    46.95
+   ],
+   [
+    "2026-12-21",
     28.95
    ]
   ],
@@ -14947,52 +14972,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "94197",
-  "titulo": "Dune: Awakening Edición Day One",
-  "precio": 32.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-94197)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdune-awakening-edicion-day-one%2F94197)",
-  "precio_antes": 51.99,
-  "imagen": "https://static.xtralife.com/conversions/89C4-XXYQ714229-fullhd_w1920_h1080_q75-dune-awakening-portada-ps5-1787123361.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "3391892045376",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ef256da6",
-  "slug": "dune-awakening-edicion-day-one-ef256da6",
-  "precio_ref": 51.99,
-  "ref": "pvp",
-  "descuento": 37,
-  "otras": [
-   [
-    "Wakkap",
-    44.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.048112+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    36.95
-   ],
-   [
-    "2026-12-07",
-    46.95
-   ],
-   [
-    "2026-12-21",
-    32.95
-   ]
-  ],
-  "ahorro": 19.04,
-  "puntos": 110.9
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "108579",
   "titulo": "PGA Tour 2K25 GKC",
   "precio": 19.99,
@@ -15021,6 +15000,56 @@
    ]
   ],
   "ahorro": 13.96,
+  "puntos": 110.9
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "94197",
+  "titulo": "Dune: Awakening Edición Day One",
+  "precio": 32.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-94197)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdune-awakening-edicion-day-one%2F94197)",
+  "precio_antes": 51.99,
+  "imagen": "https://static.xtralife.com/conversions/89C4-XXYQ714229-fullhd_w1920_h1080_q75-dune-awakening-portada-ps5-1787123361.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "3391892045376",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ef256da6",
+  "slug": "dune-awakening-edicion-day-one-ef256da6",
+  "precio_ref": 51.99,
+  "ref": "pvp",
+  "descuento": 37,
+  "otras": [
+   [
+    "MediaMarkt",
+    41.99
+   ],
+   [
+    "Wakkap",
+    44.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.853590+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    36.95
+   ],
+   [
+    "2026-12-07",
+    46.95
+   ],
+   [
+    "2026-12-21",
+    32.95
+   ]
+  ],
+  "ahorro": 19.04,
   "puntos": 110.9
  },
  {
@@ -15179,16 +15208,16 @@
   "descuento": 33,
   "otras": [
    [
-    "TodoConsolas",
-    59.95
-   ],
-   [
     "Wakkap",
     64.9
+   ],
+   [
+    "MediaMarkt",
+    66.1
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.046553+00:00",
+  "visto": "2026-12-22T18:03:25.851552+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -15238,78 +15267,6 @@
   ],
   "ahorro": 30.0,
   "puntos": 109.9
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "104021",
-  "titulo": "RAIDOU Remastered: The Mystery of the Soulless Army - Switch 2 Edition",
-  "precio": 27.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104021)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fraidou-remastered-the-mystery-of-the-soulless-army-switch-2-edition%2F104021)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/4MC6-4Q04642724-fullhd_w1920_h1080_q75-raidouremastered-nsw2-1745501770.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "5055277056026",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "337d7527",
-  "slug": "raidou-remastered-the-mystery-of-the-soulless-army-switch-2-337d7527",
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 38,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.018769+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    44.95
-   ],
-   [
-    "2026-12-21",
-    27.95
-   ]
-  ],
-  "ahorro": 17.0,
-  "puntos": 109.8
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "104022",
-  "titulo": "Sonic X Shadows Generations - Switch 2 Edition",
-  "precio": 27.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104022)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsonic-x-shadows-generations-switch-2-edition%2F104022)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/NMCQ-0N31642725-fullhd_w1920_h1080_q75-sonicxshadowgenerations-nsw2-1745501770.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "5055277055913",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d960fa12",
-  "slug": "sonic-x-shadows-generations-switch-2-edition-d960fa12",
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 38,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.018789+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    44.95
-   ],
-   [
-    "2026-12-21",
-    27.95
-   ]
-  ],
-  "ahorro": 17.0,
-  "puntos": 109.8
  },
  {
   "tienda": "Xtralife",
@@ -15425,6 +15382,84 @@
    ],
    [
     "2026-12-16",
+    27.95
+   ]
+  ],
+  "ahorro": 17.0,
+  "puntos": 109.8
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "104021",
+  "titulo": "RAIDOU Remastered: The Mystery of the Soulless Army - Switch 2 Edition",
+  "precio": 27.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104021)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fraidou-remastered-the-mystery-of-the-soulless-army-switch-2-edition%2F104021)",
+  "precio_antes": 44.95,
+  "imagen": "https://static.xtralife.com/conversions/4MC6-4Q04642724-fullhd_w1920_h1080_q75-raidouremastered-nsw2-1745501770.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch 2",
+  "ean": "5055277056026",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "337d7527",
+  "slug": "raidou-remastered-the-mystery-of-the-soulless-army-switch-2-337d7527",
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 38,
+  "otras": [
+   [
+    "MediaMarkt",
+    51.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.814890+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    44.95
+   ],
+   [
+    "2026-12-21",
+    27.95
+   ]
+  ],
+  "ahorro": 17.0,
+  "puntos": 109.8
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "104022",
+  "titulo": "Sonic X Shadows Generations - Switch 2 Edition",
+  "precio": 27.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104022)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsonic-x-shadows-generations-switch-2-edition%2F104022)",
+  "precio_antes": 44.95,
+  "imagen": "https://static.xtralife.com/conversions/NMCQ-0N31642725-fullhd_w1920_h1080_q75-sonicxshadowgenerations-nsw2-1745501770.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch 2",
+  "ean": "5055277055913",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d960fa12",
+  "slug": "sonic-x-shadows-generations-switch-2-edition-d960fa12",
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 38,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.815707+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    44.95
+   ],
+   [
+    "2026-12-21",
     27.95
    ]
   ],
@@ -16258,52 +16293,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "111624",
-  "titulo": "Madden NFL 27",
-  "precio": 49.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-111624)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmadden-nfl-27%2F111624)",
-  "precio_antes": 74.95,
-  "imagen": "https://static.xtralife.com/conversions/QJCK-X436706110-fullhd_w1920_h1080_q75-ps5easportsmadden27-1781104750.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5030936125558",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4ea8e030",
-  "slug": "madden-nfl-27-4ea8e030",
-  "precio_ref": 74.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "otras": [
-   [
-    "Wakkap",
-    59.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.047269+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    52.95
-   ],
-   [
-    "2026-12-07",
-    74.95
-   ],
-   [
-    "2026-12-21",
-    49.95
-   ]
-  ],
-  "ahorro": 25.0,
-  "puntos": 107.5
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "69102",
   "titulo": "Figura Nendoroid Kaine No.1690 NieR Replicant ver.1.22474487139 10cm",
   "precio": 49.99,
@@ -16464,83 +16453,49 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "112383",
-  "titulo": "Octopath Traveler",
-  "precio": 36.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-112383)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Foctopath-traveler%2F112383)",
-  "precio_antes": 56.95,
-  "imagen": "https://static.xtralife.com/conversions/JQC0-862K709696-fullhd_w1920_h1080_q75-switch2octopatrh1-1784013132.png",
+  "id_tienda": "111624",
+  "titulo": "Madden NFL 27",
+  "precio": 49.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-111624)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmadden-nfl-27%2F111624)",
+  "precio_antes": 74.95,
+  "imagen": "https://static.xtralife.com/conversions/QJCK-X436706110-fullhd_w1920_h1080_q75-ps5easportsmadden27-1781104750.png",
   "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "5021290103351",
+  "plataforma": "PS5",
+  "ean": "5030936125558",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "0577b2e5",
-  "slug": "octopath-traveler-0577b2e5",
-  "precio_ref": 56.95,
+  "clave": "4ea8e030",
+  "slug": "madden-nfl-27-4ea8e030",
+  "precio_ref": 74.95,
   "ref": "pvp",
-  "descuento": 35,
+  "descuento": 33,
+  "otras": [
+   [
+    "Wakkap",
+    59.9
+   ]
+  ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.048288+00:00",
+  "visto": "2026-12-22T18:03:25.852492+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
     "2026-12-04",
-    37.95
+    52.95
    ],
    [
     "2026-12-07",
-    56.95
+    74.95
    ],
    [
     "2026-12-21",
-    36.95
+    49.95
    ]
   ],
-  "ahorro": 20.0,
-  "puntos": 106.6
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "112384",
-  "titulo": "Octopath Traveler II",
-  "precio": 36.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-112384)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Foctopath-traveler-ii%2F112384)",
-  "precio_antes": 56.95,
-  "imagen": "https://static.xtralife.com/conversions/ZJC8-X4KP709695-fullhd_w1920_h1080_q75-switch2octopath2-1784013132.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "5021290103399",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7eaacdbc",
-  "slug": "octopath-traveler-ii-7eaacdbc",
-  "precio_ref": 56.95,
-  "ref": "pvp",
-  "descuento": 35,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.048314+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    37.95
-   ],
-   [
-    "2026-12-07",
-    56.95
-   ],
-   [
-    "2026-12-21",
-    36.95
-   ]
-  ],
-  "ahorro": 20.0,
-  "puntos": 106.6
+  "ahorro": 25.0,
+  "puntos": 107.5
  },
  {
   "tienda": "Xtralife",
@@ -16622,6 +16577,98 @@
    ],
    [
     "2026-12-16",
+    36.95
+   ]
+  ],
+  "ahorro": 20.0,
+  "puntos": 106.6
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "112383",
+  "titulo": "Octopath Traveler",
+  "precio": 36.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-112383)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Foctopath-traveler%2F112383)",
+  "precio_antes": 56.95,
+  "imagen": "https://static.xtralife.com/conversions/JQC0-862K709696-fullhd_w1920_h1080_q75-switch2octopatrh1-1784013132.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch 2",
+  "ean": "5021290103351",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0577b2e5",
+  "slug": "octopath-traveler-0577b2e5",
+  "precio_ref": 56.95,
+  "ref": "pvp",
+  "descuento": 35,
+  "otras": [
+   [
+    "MediaMarkt",
+    37.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.853828+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    37.95
+   ],
+   [
+    "2026-12-07",
+    56.95
+   ],
+   [
+    "2026-12-21",
+    36.95
+   ]
+  ],
+  "ahorro": 20.0,
+  "puntos": 106.6
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "112384",
+  "titulo": "Octopath Traveler II",
+  "precio": 36.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-112384)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Foctopath-traveler-ii%2F112384)",
+  "precio_antes": 56.95,
+  "imagen": "https://static.xtralife.com/conversions/ZJC8-X4KP709695-fullhd_w1920_h1080_q75-switch2octopath2-1784013132.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch 2",
+  "ean": "5021290103399",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7eaacdbc",
+  "slug": "octopath-traveler-ii-7eaacdbc",
+  "precio_ref": 56.95,
+  "ref": "pvp",
+  "descuento": 35,
+  "otras": [
+   [
+    "MediaMarkt",
+    37.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.853864+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    37.95
+   ],
+   [
+    "2026-12-07",
+    56.95
+   ],
+   [
+    "2026-12-21",
     36.95
    ]
   ],
@@ -16946,7 +16993,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026964+00:00",
+  "visto": "2026-12-22T18:03:25.826219+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -16998,42 +17045,6 @@
   ],
   "ahorro": 10.96,
   "puntos": 104.2
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "100586",
-  "titulo": "Sonic Team Racing: Crossworlds",
-  "precio": 29.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-100586)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsonic-team-racing-crossworlds%2F100586)",
-  "precio_antes": 46.95,
-  "imagen": "https://static.xtralife.com/conversions/3MC2-6WK1648869-fullhd_w1920_h1080_q75-sonic-team-racing-crossworlds-ps5-portada-1749636579.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5055277056453",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4f59758c",
-  "slug": "sonic-team-racing-crossworlds-4f59758c",
-  "precio_ref": 46.95,
-  "ref": "pvp",
-  "descuento": 36,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.001569+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    46.95
-   ],
-   [
-    "2026-12-21",
-    29.95
-   ]
-  ],
-  "ahorro": 17.0,
-  "puntos": 104.1
  },
  {
   "tienda": "Xtralife",
@@ -17107,6 +17118,48 @@
    ],
    [
     "2026-12-14",
+    29.95
+   ]
+  ],
+  "ahorro": 17.0,
+  "puntos": 104.1
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "100586",
+  "titulo": "Sonic Team Racing: Crossworlds",
+  "precio": 29.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-100586)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsonic-team-racing-crossworlds%2F100586)",
+  "precio_antes": 46.95,
+  "imagen": "https://static.xtralife.com/conversions/3MC2-6WK1648869-fullhd_w1920_h1080_q75-sonic-team-racing-crossworlds-ps5-portada-1749636579.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5055277056453",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4f59758c",
+  "slug": "sonic-team-racing-crossworlds-4f59758c",
+  "precio_ref": 46.95,
+  "ref": "pvp",
+  "descuento": 36,
+  "otras": [
+   [
+    "MediaMarkt",
+    46.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.793185+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    46.95
+   ],
+   [
+    "2026-12-21",
     29.95
    ]
   ],
@@ -17257,126 +17310,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "81995",
-  "titulo": "Bob Esponja: Cosmic Shake",
-  "precio": 22.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-81995)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fbob-esponja-cosmic-shake%2F81995)",
-  "precio_antes": 36.95,
-  "imagen": "https://static.xtralife.com/conversions/JQCP-168M464648-fullhd_w1920_h1080_q75-bobesponjaps5-1696840683.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "9120131600427",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8a665ea6",
-  "slug": "bob-esponja-cosmic-shake-8a665ea6",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 38,
-  "otras": [
-   [
-    "Wakkap",
-    37.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.926667+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    36.95
-   ],
-   [
-    "2026-12-21",
-    22.95
-   ]
-  ],
-  "ahorro": 14.0,
-  "puntos": 102.9
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "105025",
-  "titulo": "Lets Sing 2026",
-  "precio": 22.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105025)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flets-sing-2026%2F105025)",
-  "precio_antes": 36.95,
-  "imagen": "https://static.xtralife.com/conversions/4MC6-YKKW652073-fullhd_w1920_h1080_q75-lets-sing-2026-ps5-portada-1751446892.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "4020628554996",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c6edf309",
-  "slug": "lets-sing-2026-c6edf309",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 38,
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.023555+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    36.95
-   ],
-   [
-    "2026-12-21",
-    22.95
-   ]
-  ],
-  "ahorro": 14.0,
-  "puntos": 102.9
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "105027",
-  "titulo": "Lets Sing 2026",
-  "precio": 22.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105027)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flets-sing-2026%2F105027)",
-  "precio_antes": 36.95,
-  "imagen": "https://static.xtralife.com/conversions/XJC8-M44Q652076-fullhd_w1920_h1080_q75-lets-sing-2026-switch-portada-1751448351.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "4020628554972",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d1a31c9a",
-  "slug": "lets-sing-2026-d1a31c9a",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 38,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.023573+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    36.95
-   ],
-   [
-    "2026-12-21",
-    22.95
-   ]
-  ],
-  "ahorro": 14.0,
-  "puntos": 102.9
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "73048",
   "titulo": "Blazing Strike",
   "precio": 22.95,
@@ -17521,49 +17454,123 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "104734",
-  "titulo": "Anno 117 Pax Romana",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104734)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fanno-117-pax-romana%2F104734)",
-  "precio_antes": 32.95,
-  "imagen": "https://static.xtralife.com/conversions/RJC8-99K5668955-fullhd_w1920_h1080_q75-anno-117-ps5-portada-2-1760439760.png",
+  "id_tienda": "81995",
+  "titulo": "Bob Esponja: Cosmic Shake",
+  "precio": 22.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-81995)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fbob-esponja-cosmic-shake%2F81995)",
+  "precio_antes": 36.95,
+  "imagen": "https://static.xtralife.com/conversions/JQCP-168M464648-fullhd_w1920_h1080_q75-bobesponjaps5-1696840683.png",
   "categoria": "Juegos",
   "plataforma": "PS5",
-  "ean": "3307216304104",
+  "ean": "9120131600427",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "7a132847",
-  "slug": "anno-117-pax-romana-7a132847",
-  "precio_ref": 32.95,
+  "clave": "8a665ea6",
+  "slug": "bob-esponja-cosmic-shake-8a665ea6",
+  "precio_ref": 36.95,
   "ref": "pvp",
-  "descuento": 39,
+  "descuento": 38,
   "otras": [
    [
     "Wakkap",
-    56.9
+    37.9
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.021979+00:00",
+  "visto": "2026-12-22T18:03:25.698299+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
     "2026-12-04",
-    28.95
-   ],
-   [
-    "2026-12-07",
-    37.95
+    36.95
    ],
    [
     "2026-12-21",
-    19.99
+    22.95
    ]
   ],
-  "ahorro": 12.96,
-  "puntos": 102.8
+  "ahorro": 14.0,
+  "puntos": 102.9
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "105025",
+  "titulo": "Lets Sing 2026",
+  "precio": 22.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105025)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flets-sing-2026%2F105025)",
+  "precio_antes": 36.95,
+  "imagen": "https://static.xtralife.com/conversions/4MC6-YKKW652073-fullhd_w1920_h1080_q75-lets-sing-2026-ps5-portada-1751446892.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "4020628554996",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c6edf309",
+  "slug": "lets-sing-2026-c6edf309",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 38,
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.822075+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    36.95
+   ],
+   [
+    "2026-12-21",
+    22.95
+   ]
+  ],
+  "ahorro": 14.0,
+  "puntos": 102.9
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "105027",
+  "titulo": "Lets Sing 2026",
+  "precio": 22.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105027)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flets-sing-2026%2F105027)",
+  "precio_antes": 36.95,
+  "imagen": "https://static.xtralife.com/conversions/XJC8-M44Q652076-fullhd_w1920_h1080_q75-lets-sing-2026-switch-portada-1751448351.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "4020628554972",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d1a31c9a",
+  "slug": "lets-sing-2026-d1a31c9a",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 38,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.822098+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    36.95
+   ],
+   [
+    "2026-12-21",
+    22.95
+   ]
+  ],
+  "ahorro": 14.0,
+  "puntos": 102.9
  },
  {
   "tienda": "Xtralife",
@@ -17742,6 +17749,52 @@
    ]
   ],
   "ahorro": 12.05,
+  "puntos": 102.8
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "104734",
+  "titulo": "Anno 117 Pax Romana",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104734)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fanno-117-pax-romana%2F104734)",
+  "precio_antes": 32.95,
+  "imagen": "https://static.xtralife.com/conversions/RJC8-99K5668955-fullhd_w1920_h1080_q75-anno-117-ps5-portada-2-1760439760.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "3307216304104",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7a132847",
+  "slug": "anno-117-pax-romana-7a132847",
+  "precio_ref": 32.95,
+  "ref": "pvp",
+  "descuento": 39,
+  "otras": [
+   [
+    "Wakkap",
+    56.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.820001+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    28.95
+   ],
+   [
+    "2026-12-07",
+    37.95
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ]
+  ],
+  "ahorro": 12.96,
   "puntos": 102.8
  },
  {
@@ -18170,6 +18223,48 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "81330",
+  "titulo": "Red Dead Redemption + Undead Nightmare",
+  "precio": 28.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-81330)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fred-dead-redemption-undead-nightmare%2F81330)",
+  "precio_antes": 44.95,
+  "imagen": "https://static.xtralife.com/conversions/KXC7-83RN460020-fullhd_w1920_h1080_q75-reddeadredemptionps4-1691661758.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5026555435727",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5ba93365",
+  "slug": "red-dead-redemption-undead-nightmare-5ba93365",
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 36,
+  "otras": [
+   [
+    "MediaMarkt",
+    28.99
+   ],
+   [
+    "Wakkap",
+    49.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T17:34:01.468365+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    28.95
+   ]
+  ],
+  "ahorro": 16.0,
+  "puntos": 102.0
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "103535",
   "titulo": "RAIDOU Remastered: The Mystery of the Soulless Army",
   "precio": 28.95,
@@ -18189,7 +18284,7 @@
   "ref": "pvp",
   "descuento": 36,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.016862+00:00",
+  "visto": "2026-12-22T18:03:25.812489+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -18225,7 +18320,7 @@
   "ref": "pvp",
   "descuento": 36,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.018808+00:00",
+  "visto": "2026-12-22T18:03:25.815744+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -18234,48 +18329,6 @@
    ],
    [
     "2026-12-21",
-    28.95
-   ]
-  ],
-  "ahorro": 16.0,
-  "puntos": 102.0
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "81330",
-  "titulo": "Red Dead Redemption + Undead Nightmare",
-  "precio": 28.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-81330)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fred-dead-redemption-undead-nightmare%2F81330)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/KXC7-83RN460020-fullhd_w1920_h1080_q75-reddeadredemptionps4-1691661758.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5026555435727",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5ba93365",
-  "slug": "red-dead-redemption-undead-nightmare-5ba93365",
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 36,
-  "otras": [
-   [
-    "MediaMarkt",
-    28.99
-   ],
-   [
-    "Wakkap",
-    49.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-22T17:34:01.468365+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
     28.95
    ]
   ],
@@ -18384,7 +18437,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.010059+00:00",
+  "visto": "2026-12-22T18:03:25.803886+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -19244,7 +19297,7 @@
   "ref": "pvp",
   "descuento": 43,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.022096+00:00",
+  "visto": "2026-12-22T18:03:25.820154+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -19285,12 +19338,12 @@
   "descuento": 32,
   "otras": [
    [
-    "TodoConsolas",
-    49.95
+    "MediaMarkt",
+    45.99
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026076+00:00",
+  "visto": "2026-12-22T18:03:25.825082+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -19330,7 +19383,7 @@
   "ref": "pvp",
   "descuento": 32,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.038713+00:00",
+  "visto": "2026-12-22T18:03:25.841426+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -20385,46 +20438,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "104924",
-  "titulo": "Little Nightmares Enhanced Complete Edition (Tarjeta Llave)",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104924)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flittle-nightmares-enhanced-complete-edition-tarjeta-llave%2F104924)",
-  "precio_antes": 31.99,
-  "imagen": "https://static.xtralife.com/conversions/QJCW-MY9J652949-fullhd_w1920_h1080_q75-little-nightmares-enhanced-switch-2-portada-1751971494.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "3391892037685",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b5b6b219",
-  "slug": "little-nightmares-enhanced-complete-edition-tarjeta-llave-b5b6b219",
-  "precio_ref": 31.99,
-  "ref": "pvp",
-  "descuento": 38,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.023119+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    20.95
-   ],
-   [
-    "2026-12-07",
-    26.95
-   ],
-   [
-    "2026-12-21",
-    19.99
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 97.5
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "79699",
   "titulo": "Estuche de Mensajero GLOW  Kart Drift",
   "precio": 19.99,
@@ -20496,6 +20509,52 @@
    ]
   ],
   "ahorro": 12.95,
+  "puntos": 97.5
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "104924",
+  "titulo": "Little Nightmares Enhanced Complete Edition (Tarjeta Llave)",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104924)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flittle-nightmares-enhanced-complete-edition-tarjeta-llave%2F104924)",
+  "precio_antes": 31.99,
+  "imagen": "https://static.xtralife.com/conversions/QJCW-MY9J652949-fullhd_w1920_h1080_q75-little-nightmares-enhanced-switch-2-portada-1751971494.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch 2",
+  "ean": "3391892037685",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b5b6b219",
+  "slug": "little-nightmares-enhanced-complete-edition-tarjeta-llave-b5b6b219",
+  "precio_ref": 31.99,
+  "ref": "pvp",
+  "descuento": 38,
+  "otras": [
+   [
+    "MediaMarkt",
+    29.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.821491+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    20.95
+   ],
+   [
+    "2026-12-07",
+    26.95
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ]
+  ],
+  "ahorro": 12.0,
   "puntos": 97.5
  },
  {
@@ -20572,92 +20631,6 @@
   ],
   "ahorro": 12.91,
   "puntos": 97.4
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "90406",
-  "titulo": "Dragon Quest I-II HD-2D Remake",
-  "precio": 36.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-90406)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdragon-quest-i-ii-hd-2d-remake%2F90406)",
-  "precio_antes": 54.95,
-  "imagen": "https://static.xtralife.com/conversions/NMCQ-00J5647024-fullhd_w1920_h1080_q75-dragon-quest-i-ii-hd-2d-remake-switch-portada-1748355774.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5021290100657",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fe854f67",
-  "slug": "dragon-quest-i-ii-hd-2d-remake-fe854f67",
-  "precio_ref": 54.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.946162+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    37.95
-   ],
-   [
-    "2026-12-07",
-    54.95
-   ],
-   [
-    "2026-12-21",
-    36.95
-   ]
-  ],
-  "ahorro": 18.0,
-  "puntos": 97.2
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "106741",
-  "titulo": "Dragon Quest VII: Reimagined",
-  "precio": 36.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-106741)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdragon-quest-vii-reimagined%2F106741)",
-  "precio_antes": 54.95,
-  "imagen": "https://static.xtralife.com/conversions/5RCJ-3Y88664071-fullhd_w1920_h1080_q75-dragon-quest-vii-reimagined-switch-portada-1757934274.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5021290102071",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "52909963",
-  "slug": "dragon-quest-vii-reimagined-52909963",
-  "precio_ref": 54.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "otras": [
-   [
-    "TodoConsolas",
-    39.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.029717+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    37.95
-   ],
-   [
-    "2026-12-07",
-    54.95
-   ],
-   [
-    "2026-12-21",
-    36.95
-   ]
-  ],
-  "ahorro": 18.0,
-  "puntos": 97.2
  },
  {
   "tienda": "Xtralife",
@@ -20849,6 +20822,98 @@
   "historial": [
    [
     "2026-12-04",
+    36.95
+   ]
+  ],
+  "ahorro": 18.0,
+  "puntos": 97.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "90406",
+  "titulo": "Dragon Quest I-II HD-2D Remake",
+  "precio": 36.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-90406)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdragon-quest-i-ii-hd-2d-remake%2F90406)",
+  "precio_antes": 54.95,
+  "imagen": "https://static.xtralife.com/conversions/NMCQ-00J5647024-fullhd_w1920_h1080_q75-dragon-quest-i-ii-hd-2d-remake-switch-portada-1748355774.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5021290100657",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fe854f67",
+  "slug": "dragon-quest-i-ii-hd-2d-remake-fe854f67",
+  "precio_ref": 54.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "otras": [
+   [
+    "MediaMarkt",
+    37.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.723426+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    37.95
+   ],
+   [
+    "2026-12-07",
+    54.95
+   ],
+   [
+    "2026-12-21",
+    36.95
+   ]
+  ],
+  "ahorro": 18.0,
+  "puntos": 97.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "106741",
+  "titulo": "Dragon Quest VII: Reimagined",
+  "precio": 36.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-106741)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdragon-quest-vii-reimagined%2F106741)",
+  "precio_antes": 54.95,
+  "imagen": "https://static.xtralife.com/conversions/5RCJ-3Y88664071-fullhd_w1920_h1080_q75-dragon-quest-vii-reimagined-switch-portada-1757934274.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5021290102071",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "52909963",
+  "slug": "dragon-quest-vii-reimagined-52909963",
+  "precio_ref": 54.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "otras": [
+   [
+    "MediaMarkt",
+    37.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.829742+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    37.95
+   ],
+   [
+    "2026-12-07",
+    54.95
+   ],
+   [
+    "2026-12-21",
     36.95
    ]
   ],
@@ -22354,48 +22419,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "104743",
-  "titulo": "Sonic Racing CrossWorlds",
-  "precio": 29.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104743)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsonic-racing-crossworlds%2F104743)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/NMCQ-4XPW618362-fullhd_w1920_h1080_q75-sonic-team-racing-crossworlds-ps5-portada-1749636308.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5055277056378",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7aedd7c6",
-  "slug": "sonic-racing-crossworlds-7aedd7c6",
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "otras": [
-   [
-    "Wakkap",
-    32.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.022035+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    46.95
-   ],
-   [
-    "2026-12-21",
-    29.95
-   ]
-  ],
-  "ahorro": 15.0,
-  "puntos": 91.5
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "64252",
   "titulo": "Shin Megami Tensei III Nocturne HD Remaster",
   "precio": 29.95,
@@ -23364,6 +23387,52 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "104743",
+  "titulo": "Sonic Racing CrossWorlds",
+  "precio": 29.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104743)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsonic-racing-crossworlds%2F104743)",
+  "precio_antes": 44.95,
+  "imagen": "https://static.xtralife.com/conversions/NMCQ-4XPW618362-fullhd_w1920_h1080_q75-sonic-team-racing-crossworlds-ps5-portada-1749636308.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5055277056378",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7aedd7c6",
+  "slug": "sonic-racing-crossworlds-7aedd7c6",
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "otras": [
+   [
+    "Wakkap",
+    32.9
+   ],
+   [
+    "MediaMarkt",
+    41.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.820075+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    46.95
+   ],
+   [
+    "2026-12-21",
+    29.95
+   ]
+  ],
+  "ahorro": 15.0,
+  "puntos": 91.5
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "83694",
   "titulo": "Lampara Super Mario Bros Build A Level",
   "precio": 29.99,
@@ -23557,12 +23626,16 @@
   "descuento": 30,
   "otras": [
    [
+    "MediaMarkt",
+    45.99
+   ],
+   [
     "Wakkap",
     64.9
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.038686+00:00",
+  "visto": "2026-12-22T18:03:25.841402+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -23615,42 +23688,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "105798",
-  "titulo": "Reanimal Deluxe Edition",
-  "precio": 37.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105798)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Freanimal-deluxe-edition%2F105798)",
-  "precio_antes": 54.95,
-  "imagen": "https://static.xtralife.com/conversions/ZJCQ-M34J657601-fullhd_w1920_h1080_q75-reanimal-deluxe-edition-nsw2-portada-1754487589.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "9120131603428",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f0f25883",
-  "slug": "reanimal-deluxe-edition-f0f25883",
-  "precio_ref": 54.95,
-  "ref": "pvp",
-  "descuento": 31,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026945+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    54.95
-   ],
-   [
-    "2026-12-21",
-    37.95
-   ]
-  ],
-  "ahorro": 17.0,
-  "puntos": 89.6
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "66860",
   "titulo": "Disco Duro SSD Externo Seagate Xbox One Negro 500GB",
   "precio": 104.95,
@@ -23683,43 +23720,45 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "112125",
-  "titulo": "Shinobi: Art of Vengeance Edición Deluxe Edición Nintendo Switch 2",
-  "precio": 28.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-112125)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fshinobi-art-of-vengeance-edicion-deluxe-edicion-nintendo-switch-2%2F112125)",
-  "precio_antes": 42.95,
-  "imagen": "https://static.xtralife.com/conversions/89C4-2M2J707137-fullhd_w1920_h1080_q75-switch2shinobivengeance-1781867304.png",
+  "id_tienda": "105798",
+  "titulo": "Reanimal Deluxe Edition",
+  "precio": 37.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105798)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Freanimal-deluxe-edition%2F105798)",
+  "precio_antes": 54.95,
+  "imagen": "https://static.xtralife.com/conversions/ZJCQ-M34J657601-fullhd_w1920_h1080_q75-reanimal-deluxe-edition-nsw2-portada-1754487589.png",
   "categoria": "Juegos",
   "plataforma": "Switch 2",
-  "ean": "5055277057771",
+  "ean": "9120131603428",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "7e5c7f07",
-  "slug": "shinobi-art-of-vengeance-edicion-deluxe-edicion-nintendo-swi-7e5c7f07",
-  "precio_ref": 42.95,
+  "clave": "f0f25883",
+  "slug": "reanimal-deluxe-edition-f0f25883",
+  "precio_ref": 54.95,
   "ref": "pvp",
-  "descuento": 33,
+  "descuento": 31,
+  "otras": [
+   [
+    "MediaMarkt",
+    39.99
+   ]
+  ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.047534+00:00",
+  "visto": "2026-12-22T18:03:25.826194+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
     "2026-12-04",
-    29.95
-   ],
-   [
-    "2026-12-07",
-    42.95
+    54.95
    ],
    [
     "2026-12-21",
-    28.95
+    37.95
    ]
   ],
-  "ahorro": 14.0,
-  "puntos": 89.4
+  "ahorro": 17.0,
+  "puntos": 89.6
  },
  {
   "tienda": "Xtralife",
@@ -23786,6 +23825,46 @@
    [
     "2026-12-04",
     27.95
+   ]
+  ],
+  "ahorro": 14.0,
+  "puntos": 89.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "112125",
+  "titulo": "Shinobi: Art of Vengeance Edición Deluxe Edición Nintendo Switch 2",
+  "precio": 28.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-112125)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fshinobi-art-of-vengeance-edicion-deluxe-edicion-nintendo-switch-2%2F112125)",
+  "precio_antes": 42.95,
+  "imagen": "https://static.xtralife.com/conversions/89C4-2M2J707137-fullhd_w1920_h1080_q75-switch2shinobivengeance-1781867304.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch 2",
+  "ean": "5055277057771",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7e5c7f07",
+  "slug": "shinobi-art-of-vengeance-edicion-deluxe-edicion-nintendo-swi-7e5c7f07",
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.852842+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    29.95
+   ],
+   [
+    "2026-12-07",
+    42.95
+   ],
+   [
+    "2026-12-21",
+    28.95
    ]
   ],
   "ahorro": 14.0,
@@ -25302,10 +25381,14 @@
    [
     "Wakkap",
     22.9
+   ],
+   [
+    "MediaMarkt",
+    25.0
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.931965+00:00",
+  "visto": "2026-12-22T18:03:25.704926+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -25345,7 +25428,7 @@
   "ref": "pvp",
   "descuento": 35,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.022685+00:00",
+  "visto": "2026-12-22T18:03:25.820923+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -25385,7 +25468,7 @@
   "ref": "pvp",
   "descuento": 35,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.024349+00:00",
+  "visto": "2026-12-22T18:03:25.823115+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -25425,7 +25508,7 @@
   "ref": "pvp",
   "descuento": 35,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.025399+00:00",
+  "visto": "2026-12-22T18:03:25.824285+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -26322,48 +26405,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "75673",
-  "titulo": "Gothic 1 Remake",
-  "precio": 34.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-75673)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fgothic-1-remake%2F75673)",
-  "precio_antes": 49.95,
-  "imagen": "https://static.xtralife.com/conversions/JQCP-3W67410758-fullhd_w1920_h1080_q75-gothic1remakeps5-1661178003.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "9120080078612",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b5d2dd0c",
-  "slug": "gothic-1-remake-b5d2dd0c",
-  "precio_ref": 49.95,
-  "ref": "pvp",
-  "descuento": 30,
-  "otras": [
-   [
-    "Wakkap",
-    49.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.905433+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    56.95
-   ],
-   [
-    "2026-12-21",
-    34.95
-   ]
-  ],
-  "ahorro": 15.0,
-  "puntos": 83.2
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "65577",
   "titulo": "Teclado Gaming S.T.R.I.K.E. 2 Negro - Layout US",
   "precio": 34.99,
@@ -26526,6 +26567,52 @@
    ]
   ],
   "ahorro": 31.04,
+  "puntos": 83.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "75673",
+  "titulo": "Gothic 1 Remake",
+  "precio": 34.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-75673)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fgothic-1-remake%2F75673)",
+  "precio_antes": 49.95,
+  "imagen": "https://static.xtralife.com/conversions/JQCP-3W67410758-fullhd_w1920_h1080_q75-gothic1remakeps5-1661178003.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "9120080078612",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b5d2dd0c",
+  "slug": "gothic-1-remake-b5d2dd0c",
+  "precio_ref": 49.95,
+  "ref": "pvp",
+  "descuento": 30,
+  "otras": [
+   [
+    "MediaMarkt",
+    35.99
+   ],
+   [
+    "Wakkap",
+    49.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.671361+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    56.95
+   ],
+   [
+    "2026-12-21",
+    34.95
+   ]
+  ],
+  "ahorro": 15.0,
   "puntos": 83.2
  },
  {
@@ -26996,7 +27083,7 @@
   "ref": "pvp",
   "descuento": 31,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.933017+00:00",
+  "visto": "2026-12-22T18:03:25.706368+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -27035,8 +27122,14 @@
   "precio_ref": 41.99,
   "ref": "pvp",
   "descuento": 31,
+  "otras": [
+   [
+    "MediaMarkt",
+    33.99
+   ]
+  ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.043716+00:00",
+  "visto": "2026-12-22T18:03:25.847977+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -27075,8 +27168,14 @@
   "precio_ref": 41.99,
   "ref": "pvp",
   "descuento": 31,
+  "otras": [
+   [
+    "MediaMarkt",
+    38.99
+   ]
+  ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.047699+00:00",
+  "visto": "2026-12-22T18:03:25.853060+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -27113,12 +27212,12 @@
   "descuento": 31,
   "otras": [
    [
-    "TodoConsolas",
-    29.95
+    "MediaMarkt",
+    34.99
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.047725+00:00",
+  "visto": "2026-12-22T18:03:25.853085+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -27153,8 +27252,14 @@
   "precio_ref": 41.99,
   "ref": "pvp",
   "descuento": 31,
+  "otras": [
+   [
+    "MediaMarkt",
+    38.99
+   ]
+  ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.048253+00:00",
+  "visto": "2026-12-22T18:03:25.853775+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -27625,10 +27730,14 @@
    [
     "Wakkap",
     39.9
+   ],
+   [
+    "MediaMarkt",
+    39.99
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.019893+00:00",
+  "visto": "2026-12-22T18:03:25.817197+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -27804,42 +27913,6 @@
   ],
   "ahorro": 10.04,
   "puntos": 79.3
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "103328",
-  "titulo": "Rematch Core Wired Controller · Ghost Camo Black & Green",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-103328)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frematch-core-wired-controller-ghost-camo-black-green%2F103328)",
-  "precio_antes": 29.99,
-  "imagen": "https://static.xtralife.com/conversions/2MC4-W0ND644631-fullhd_w1920_h1080_q75-mando-rematch-core-con-cable-camuflaje-fantasma-negro-verde-portada-1747228664.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0840454400045",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "792486a3",
-  "slug": "rematch-core-wired-controller-ghost-camo-black-green-792486a3",
-  "precio_ref": 29.99,
-  "ref": "pvp",
-  "descuento": 33,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.015746+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    29.99
-   ],
-   [
-    "2026-12-21",
-    19.99
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 79.1
  },
  {
   "tienda": "TodoConsolas",
@@ -28137,39 +28210,45 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "114372",
-  "titulo": "Warhammer 40.000 Space Marine II",
+  "id_tienda": "103328",
+  "titulo": "Rematch Core Wired Controller · Ghost Camo Black & Green",
   "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-114372)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fwarhammer-40000-space-marine-ii%2F114372)",
-  "precio_antes": 29.95,
-  "imagen": "https://static.xtralife.com/conversions/89CR-24WK470393-fullhd_w1920_h1080_q75-ps5warhammer40spacemarine-1748935930.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "4020628533403",
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-103328)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frematch-core-wired-controller-ghost-camo-black-green%2F103328)",
+  "precio_antes": 29.99,
+  "imagen": "https://static.xtralife.com/conversions/2MC4-W0ND644631-fullhd_w1920_h1080_q75-mando-rematch-core-con-cable-camuflaje-fantasma-negro-verde-portada-1747228664.png",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0840454400045",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "a27dddc9",
-  "slug": "warhammer-40-000-space-marine-ii-a27dddc9",
-  "precio_ref": 29.95,
+  "clave": "792486a3",
+  "slug": "rematch-core-wired-controller-ghost-camo-black-green-792486a3",
+  "precio_ref": 29.99,
   "ref": "pvp",
   "descuento": 33,
+  "otras": [
+   [
+    "MediaMarkt",
+    22.99
+   ]
+  ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.050829+00:00",
+  "visto": "2026-12-22T18:03:25.811049+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
     "2026-12-04",
-    29.95
+    29.99
    ],
    [
     "2026-12-21",
     19.99
    ]
   ],
-  "ahorro": 9.96,
-  "puntos": 79.0
+  "ahorro": 10.0,
+  "puntos": 79.1
  },
  {
   "tienda": "Xtralife",
@@ -29535,6 +29614,42 @@
    ]
   ],
   "ahorro": 29.96,
+  "puntos": 79.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "114372",
+  "titulo": "Warhammer 40.000 Space Marine II",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-114372)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fwarhammer-40000-space-marine-ii%2F114372)",
+  "precio_antes": 29.95,
+  "imagen": "https://static.xtralife.com/conversions/89CR-24WK470393-fullhd_w1920_h1080_q75-ps5warhammer40spacemarine-1748935930.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "4020628533403",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a27dddc9",
+  "slug": "warhammer-40-000-space-marine-ii-a27dddc9",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.857046+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    29.95
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ]
+  ],
+  "ahorro": 9.96,
   "puntos": 79.0
  },
  {
@@ -31489,92 +31604,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "83273",
-  "titulo": "Assassin's Creed IV: Black Flag Resynced",
-  "precio": 39.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-83273)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fassassins-creed-iv-black-flag-resynced%2F83273)",
-  "precio_antes": 54.95,
-  "imagen": "https://static.xtralife.com/conversions/Y3C6-QJRR699172-fullhd_w1920_h1080_q75-ps5acblackflagresynced-1776953129.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "3307216308881",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "015f2046",
-  "slug": "assassin-s-creed-iv-black-flag-resynced-015f2046",
-  "precio_ref": 54.95,
-  "ref": "pvp",
-  "descuento": 27,
-  "otras": [
-   [
-    "Wakkap",
-    44.9
-   ],
-   [
-    "TodoConsolas",
-    44.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.967763+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    39.95
-   ],
-   [
-    "2026-12-07",
-    54.95
-   ],
-   [
-    "2026-12-21",
-    39.95
-   ]
-  ],
-  "ahorro": 15.0,
-  "puntos": 74.9
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "113099",
-  "titulo": "Metaphor Refantazio Edición Steelbook - GKC",
-  "precio": 39.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-113099)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmetaphor-refantazio-edicion-steelbook-gkc%2F113099)",
-  "precio_antes": 54.99,
-  "imagen": "https://static.xtralife.com/conversions/NMCZ-X5WJ715546-fullhd_w1920_h1080_q75-switch2metaphorsteelbook-1788335984.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "5055277058945",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "83e5d9a7",
-  "slug": "metaphor-refantazio-edicion-steelbook-gkc-83e5d9a7",
-  "precio_ref": 54.99,
-  "ref": "pvp",
-  "descuento": 27,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.049869+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    54.99
-   ],
-   [
-    "2026-12-21",
-    39.95
-   ]
-  ],
-  "ahorro": 15.04,
-  "puntos": 74.9
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "62619",
   "titulo": "Persona 5 Strikers Edición Limitada",
   "precio": 39.95,
@@ -32429,6 +32458,92 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "83273",
+  "titulo": "Assassin's Creed IV: Black Flag Resynced",
+  "precio": 39.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-83273)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fassassins-creed-iv-black-flag-resynced%2F83273)",
+  "precio_antes": 54.95,
+  "imagen": "https://static.xtralife.com/conversions/Y3C6-QJRR699172-fullhd_w1920_h1080_q75-ps5acblackflagresynced-1776953129.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "3307216308881",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "015f2046",
+  "slug": "assassin-s-creed-iv-black-flag-resynced-015f2046",
+  "precio_ref": 54.95,
+  "ref": "pvp",
+  "descuento": 27,
+  "otras": [
+   [
+    "MediaMarkt",
+    41.99
+   ],
+   [
+    "Wakkap",
+    44.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.750976+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    39.95
+   ],
+   [
+    "2026-12-07",
+    54.95
+   ],
+   [
+    "2026-12-21",
+    39.95
+   ]
+  ],
+  "ahorro": 15.0,
+  "puntos": 74.9
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "113099",
+  "titulo": "Metaphor Refantazio Edición Steelbook - GKC",
+  "precio": 39.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-113099)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmetaphor-refantazio-edicion-steelbook-gkc%2F113099)",
+  "precio_antes": 54.99,
+  "imagen": "https://static.xtralife.com/conversions/NMCZ-X5WJ715546-fullhd_w1920_h1080_q75-switch2metaphorsteelbook-1788335984.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch 2",
+  "ean": "5055277058945",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "83e5d9a7",
+  "slug": "metaphor-refantazio-edicion-steelbook-gkc-83e5d9a7",
+  "precio_ref": 54.99,
+  "ref": "pvp",
+  "descuento": 27,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.855700+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    54.99
+   ],
+   [
+    "2026-12-21",
+    39.95
+   ]
+  ],
+  "ahorro": 15.04,
+  "puntos": 74.9
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "23083",
   "titulo": "Splatoon 2",
   "precio": 39.99,
@@ -32672,42 +32787,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "106077",
-  "titulo": "Tales Of Xillia Remastered",
-  "precio": 29.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-106077)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ftales-of-xillia-remastered%2F106077)",
-  "precio_antes": 41.99,
-  "imagen": "https://static.xtralife.com/conversions/D9CQ-0ZK6659608-fullhd_w1920_h1080_q75-talesofxilliaremastered-ps5-1755762630.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "3391892031652",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "acd1b10f",
-  "slug": "tales-of-xillia-remastered-acd1b10f",
-  "precio_ref": 41.99,
-  "ref": "pvp",
-  "descuento": 29,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.027967+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    37.95
-   ],
-   [
-    "2026-12-21",
-    29.95
-   ]
-  ],
-  "ahorro": 12.04,
-  "puntos": 74.5
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "73049",
   "titulo": "Blazing Strike",
   "precio": 25.95,
@@ -32856,43 +32935,39 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "110347",
-  "titulo": "Little Nightmares II Edición Enhanced",
-  "precio": 21.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-110347)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flittle-nightmares-ii-edicion-enhanced%2F110347)",
-  "precio_antes": 31.99,
-  "imagen": "https://static.xtralife.com/conversions/ZJCQ-JYP5696420-fullhd_w1920_h1080_q75-switch2littlenightmares-2-1775575217.png",
+  "id_tienda": "106077",
+  "titulo": "Tales Of Xillia Remastered",
+  "precio": 29.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-106077)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ftales-of-xillia-remastered%2F106077)",
+  "precio_antes": 41.99,
+  "imagen": "https://static.xtralife.com/conversions/D9CQ-0ZK6659608-fullhd_w1920_h1080_q75-talesofxilliaremastered-ps5-1755762630.png",
   "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "3391892037609",
+  "plataforma": "PS5",
+  "ean": "3391892031652",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "b659a126",
-  "slug": "little-nightmares-ii-edicion-enhanced-b659a126",
-  "precio_ref": 31.99,
+  "clave": "acd1b10f",
+  "slug": "tales-of-xillia-remastered-acd1b10f",
+  "precio_ref": 41.99,
   "ref": "pvp",
-  "descuento": 31,
+  "descuento": 29,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.043384+00:00",
+  "visto": "2026-12-22T18:03:25.827497+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
     "2026-12-04",
-    24.95
-   ],
-   [
-    "2026-12-07",
-    28.95
+    37.95
    ],
    [
     "2026-12-21",
-    21.95
+    29.95
    ]
   ],
-  "ahorro": 10.04,
-  "puntos": 74.4
+  "ahorro": 12.04,
+  "puntos": 74.5
  },
  {
   "tienda": "Xtralife",
@@ -32932,6 +33007,46 @@
    ]
   ],
   "ahorro": 12.0,
+  "puntos": 74.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "110347",
+  "titulo": "Little Nightmares II Edición Enhanced",
+  "precio": 21.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-110347)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flittle-nightmares-ii-edicion-enhanced%2F110347)",
+  "precio_antes": 31.99,
+  "imagen": "https://static.xtralife.com/conversions/ZJCQ-JYP5696420-fullhd_w1920_h1080_q75-switch2littlenightmares-2-1775575217.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch 2",
+  "ean": "3391892037609",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b659a126",
+  "slug": "little-nightmares-ii-edicion-enhanced-b659a126",
+  "precio_ref": 31.99,
+  "ref": "pvp",
+  "descuento": 31,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.847500+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    24.95
+   ],
+   [
+    "2026-12-07",
+    28.95
+   ],
+   [
+    "2026-12-21",
+    21.95
+   ]
+  ],
+  "ahorro": 10.04,
   "puntos": 74.4
  },
  {
@@ -33005,6 +33120,38 @@
   "puntos": 73.7
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3307216315216",
+  "titulo": "The Crew Motorfest KC Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-switch-2%2F206865-the_crew_motorfest_kc_switch_2_sp_272584-3307216315216.html",
+  "precio_antes": 44.95,
+  "imagen": "https://www.todoconsolas.com/433771-large_default/the_crew_motorfest_kc_switch_2_sp_272584.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "3307216315216",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e936654e",
+  "slug": "the-crew-motorfest-kc-switch-2-sp-e936654e",
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "minimo_historico": false,
+  "visto": "2026-12-22T10:55:00.332792+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    29.95
+   ]
+  ],
+  "ahorro": 15.0,
+  "puntos": 73.2
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "111620",
   "titulo": "Hello Kitty Party Land Edición Day One",
@@ -33024,8 +33171,14 @@
   "precio_ref": 51.99,
   "ref": "pvp",
   "descuento": 27,
+  "otras": [
+   [
+    "MediaMarkt",
+    37.99
+   ]
+  ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.047200+00:00",
+  "visto": "2026-12-22T18:03:25.852405+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -33061,7 +33214,7 @@
   "ref": "pvp",
   "descuento": 27,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.047219+00:00",
+  "visto": "2026-12-22T18:03:25.852430+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -33074,38 +33227,6 @@
    ]
   ],
   "ahorro": 14.04,
-  "puntos": 73.2
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3307216315216",
-  "titulo": "The Crew Motorfest KC Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-switch-2%2F206865-the_crew_motorfest_kc_switch_2_sp_272584-3307216315216.html",
-  "precio_antes": 44.95,
-  "imagen": "https://www.todoconsolas.com/433771-large_default/the_crew_motorfest_kc_switch_2_sp_272584.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "3307216315216",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e936654e",
-  "slug": "the-crew-motorfest-kc-switch-2-sp-e936654e",
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "minimo_historico": false,
-  "visto": "2026-12-22T10:55:00.332792+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    29.95
-   ]
-  ],
-  "ahorro": 15.0,
   "puntos": 73.2
  },
  {
@@ -36252,7 +36373,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.880346+00:00",
+  "visto": "2026-12-22T18:03:25.639359+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -37184,6 +37305,44 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "94154",
+  "titulo": "Romancing Saga - Minstrel Song - Remastered International",
+  "precio": 28.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-94154)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fromancing-saga-minstrel-song-remastered-international%2F94154)",
+  "precio_antes": 39.95,
+  "imagen": "https://static.xtralife.com/conversions/PJC3-XZZD528333-fullhd_w1920_h1080_q75-ps4romancingsaga-1724155370.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "3760328374456",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "db25e107",
+  "slug": "romancing-saga-minstrel-song-remastered-international-db25e107",
+  "precio_ref": 39.95,
+  "ref": "pvp",
+  "descuento": 28,
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T17:34:01.503102+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    28.95
+   ]
+  ],
+  "ahorro": 11.0,
+  "puntos": 69.6
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "103504",
   "titulo": "EA Sports F1 2025",
   "precio": 27.95,
@@ -37203,7 +37362,7 @@
   "ref": "pvp",
   "descuento": 28,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.016732+00:00",
+  "visto": "2026-12-22T18:03:25.812331+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -37243,7 +37402,7 @@
   "ref": "pvp",
   "descuento": 28,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.046301+00:00",
+  "visto": "2026-12-22T18:03:25.851232+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -37256,44 +37415,6 @@
    ],
    [
     "2026-12-21",
-    28.95
-   ]
-  ],
-  "ahorro": 11.0,
-  "puntos": 69.6
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "94154",
-  "titulo": "Romancing Saga - Minstrel Song - Remastered International",
-  "precio": 28.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-94154)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fromancing-saga-minstrel-song-remastered-international%2F94154)",
-  "precio_antes": 39.95,
-  "imagen": "https://static.xtralife.com/conversions/PJC3-XZZD528333-fullhd_w1920_h1080_q75-ps4romancingsaga-1724155370.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "3760328374456",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "db25e107",
-  "slug": "romancing-saga-minstrel-song-remastered-international-db25e107",
-  "precio_ref": 39.95,
-  "ref": "pvp",
-  "descuento": 28,
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-22T17:34:01.503102+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
     28.95
    ]
   ],
@@ -37992,48 +38113,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "114362",
-  "titulo": "Football Manager 27",
-  "precio": 44.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-114362)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffootball-manager-27%2F114362)",
-  "precio_antes": 59.99,
-  "imagen": "https://static.xtralife.com/conversions/QJCK-9R48723728-fullhd_w1920_h1080_q75-ps5footballmanager-1793353152.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5055277059157",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5b5e7ea6",
-  "slug": "football-manager-27-5b5e7ea6",
-  "precio_ref": 59.99,
-  "ref": "pvp",
-  "descuento": 25,
-  "otras": [
-   [
-    "Wakkap",
-    52.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.050788+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    59.99
-   ],
-   [
-    "2026-12-21",
-    44.95
-   ]
-  ],
-  "ahorro": 15.04,
-  "puntos": 69.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "69028",
   "titulo": "Gear.Club 2 Unlimited Edición Ultimate",
   "precio": 24.95,
@@ -38190,39 +38269,49 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "105663",
-  "titulo": "Mando RGB inalámbrico Turtle Beach® Afterglow™ – Clear",
-  "precio": 44.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105663)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fafterglow-wireless-controller%2F105663)",
-  "precio_antes": 59.95,
-  "imagen": "https://static.xtralife.com/conversions/3MC2-WJ5Y689023-fullhd_w1920_h1080_q75-a-rendu-2-1771415650.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "0840454402308",
+  "id_tienda": "114362",
+  "titulo": "Football Manager 27",
+  "precio": 44.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-114362)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffootball-manager-27%2F114362)",
+  "precio_antes": 59.99,
+  "imagen": "https://static.xtralife.com/conversions/QJCK-9R48723728-fullhd_w1920_h1080_q75-ps5footballmanager-1793353152.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5055277059157",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "e58b14ec",
-  "slug": "mando-rgb-inalambrico-turtle-beach-afterglowtm-clear-e58b14ec",
-  "precio_ref": 59.95,
+  "clave": "5b5e7ea6",
+  "slug": "football-manager-27-5b5e7ea6",
+  "precio_ref": 59.99,
   "ref": "pvp",
   "descuento": 25,
+  "otras": [
+   [
+    "Wakkap",
+    52.9
+   ],
+   [
+    "MediaMarkt",
+    52.99
+   ]
+  ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026437+00:00",
+  "visto": "2026-12-22T18:03:25.856991+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
     "2026-12-04",
-    59.95
+    59.99
    ],
    [
     "2026-12-21",
-    44.99
+    44.95
    ]
   ],
-  "ahorro": 14.96,
-  "puntos": 69.3
+  "ahorro": 15.04,
+  "puntos": 69.4
  },
  {
   "tienda": "Xtralife",
@@ -38770,6 +38859,48 @@
    ]
   ],
   "ahorro": 12.04,
+  "puntos": 69.3
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "105663",
+  "titulo": "Mando RGB inalámbrico Turtle Beach® Afterglow™ – Clear",
+  "precio": 44.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105663)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fafterglow-wireless-controller%2F105663)",
+  "precio_antes": 59.95,
+  "imagen": "https://static.xtralife.com/conversions/3MC2-WJ5Y689023-fullhd_w1920_h1080_q75-a-rendu-2-1771415650.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "0840454402308",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e58b14ec",
+  "slug": "mando-rgb-inalambrico-turtle-beach-afterglowtm-clear-e58b14ec",
+  "precio_ref": 59.95,
+  "ref": "pvp",
+  "descuento": 25,
+  "otras": [
+   [
+    "MediaMarkt",
+    49.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.825535+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    59.95
+   ],
+   [
+    "2026-12-21",
+    44.99
+   ]
+  ],
+  "ahorro": 14.96,
   "puntos": 69.3
  },
  {
@@ -39441,42 +39572,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "111526",
-  "titulo": "Auriculares Inalámbricos Stealth 500 Negros para Nintendo Switch 2",
-  "precio": 69.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-111526)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-inalambricos-stealth-500-negros-para-nintendo-switch-2%2F111526)",
-  "precio_antes": 89.99,
-  "imagen": "https://static.xtralife.com/conversions/JQC0-PK45723208-fullhd_w1920_h1080_q75-auricularesstealth5001-1792655485.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "0840454402568",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8679c490",
-  "slug": "auriculares-inalambricos-stealth-500-negros-para-nintendo-sw-8679c490",
-  "precio_ref": 89.99,
-  "ref": "pvp",
-  "descuento": 22,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.046695+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    89.99
-   ],
-   [
-    "2026-12-21",
-    69.99
-   ]
-  ],
-  "ahorro": 20.0,
-  "puntos": 67.0
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "63870",
   "titulo": "Grand Theft Auto V",
   "precio": 24.99,
@@ -39782,6 +39877,42 @@
    ]
   ],
   "ahorro": 10.95,
+  "puntos": 67.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "111526",
+  "titulo": "Auriculares Inalámbricos Stealth 500 Negros para Nintendo Switch 2",
+  "precio": 69.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-111526)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-inalambricos-stealth-500-negros-para-nintendo-switch-2%2F111526)",
+  "precio_antes": 89.99,
+  "imagen": "https://static.xtralife.com/conversions/JQC0-PK45723208-fullhd_w1920_h1080_q75-auricularesstealth5001-1792655485.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "0840454402568",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8679c490",
+  "slug": "auriculares-inalambricos-stealth-500-negros-para-nintendo-sw-8679c490",
+  "precio_ref": 89.99,
+  "ref": "pvp",
+  "descuento": 22,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.851746+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    89.99
+   ],
+   [
+    "2026-12-21",
+    69.99
+   ]
+  ],
+  "ahorro": 20.0,
   "puntos": 67.0
  },
  {
@@ -42132,7 +42263,7 @@
   "ref": "pvp",
   "descuento": 24,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.001459+00:00",
+  "visto": "2026-12-22T18:03:25.793047+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -42172,7 +42303,7 @@
   "ref": "pvp",
   "descuento": 24,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.017191+00:00",
+  "visto": "2026-12-22T18:03:25.812916+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -42190,126 +42321,6 @@
   ],
   "ahorro": 12.0,
   "puntos": 61.6
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "80073",
-  "titulo": "John Carpenter's Toxic Commando",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-80073)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fjohn-carpenters-toxic-commando%2F80073)",
-  "precio_antes": 27.95,
-  "imagen": "https://static.xtralife.com/conversions/JQC5-QKKX659657-fullhd_w1920_h1080_q75-johncarpentertoxiccommando-xx-1755782341.png",
-  "categoria": "Juegos",
-  "plataforma": "Xbox Series",
-  "ean": "3512899969582",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ac191194",
-  "slug": "john-carpenter-s-toxic-commando-ac191194",
-  "precio_ref": 27.95,
-  "ref": "pvp",
-  "descuento": 28,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.967658+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    27.95
-   ],
-   [
-    "2026-12-21",
-    19.99
-   ]
-  ],
-  "ahorro": 7.96,
-  "puntos": 61.4
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "80072",
-  "titulo": "John Carpenter's Toxic Commando",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-80072)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fjohn-carpenters-toxic-commando%2F80072)",
-  "precio_antes": 27.95,
-  "imagen": "https://static.xtralife.com/conversions/2MC4-XRR3659658-fullhd_w1920_h1080_q75-johncarpentertoxiccommando-ps5-1755782341.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "3512899969483",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5dd2694b",
-  "slug": "john-carpenter-s-toxic-commando-5dd2694b",
-  "precio_ref": 27.95,
-  "ref": "pvp",
-  "descuento": 28,
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.967693+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    27.95
-   ],
-   [
-    "2026-12-21",
-    19.99
-   ]
-  ],
-  "ahorro": 7.96,
-  "puntos": 61.4
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "110920",
-  "titulo": "Gothic Classic",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-110920)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fgothic-classic%2F110920)",
-  "precio_antes": 27.95,
-  "imagen": "https://static.xtralife.com/conversions/89CR-Q76M700269-fullhd_w1920_h1080_q75-ps5gothicclassic-1777459025.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "9120131604524",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d30380d0",
-  "slug": "gothic-classic-d30380d0",
-  "precio_ref": 27.95,
-  "ref": "pvp",
-  "descuento": 28,
-  "otras": [
-   [
-    "Wakkap",
-    26.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.044736+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    27.95
-   ],
-   [
-    "2026-12-21",
-    19.99
-   ]
-  ],
-  "ahorro": 7.96,
-  "puntos": 61.4
  },
  {
   "tienda": "Xtralife",
@@ -42540,6 +42551,126 @@
    ]
   ],
   "ahorro": 5.09,
+  "puntos": 61.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "80073",
+  "titulo": "John Carpenter's Toxic Commando",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-80073)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fjohn-carpenters-toxic-commando%2F80073)",
+  "precio_antes": 27.95,
+  "imagen": "https://static.xtralife.com/conversions/JQC5-QKKX659657-fullhd_w1920_h1080_q75-johncarpentertoxiccommando-xx-1755782341.png",
+  "categoria": "Juegos",
+  "plataforma": "Xbox Series",
+  "ean": "3512899969582",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ac191194",
+  "slug": "john-carpenter-s-toxic-commando-ac191194",
+  "precio_ref": 27.95,
+  "ref": "pvp",
+  "descuento": 28,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.750852+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    27.95
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ]
+  ],
+  "ahorro": 7.96,
+  "puntos": 61.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "80072",
+  "titulo": "John Carpenter's Toxic Commando",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-80072)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fjohn-carpenters-toxic-commando%2F80072)",
+  "precio_antes": 27.95,
+  "imagen": "https://static.xtralife.com/conversions/2MC4-XRR3659658-fullhd_w1920_h1080_q75-johncarpentertoxiccommando-ps5-1755782341.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "3512899969483",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5dd2694b",
+  "slug": "john-carpenter-s-toxic-commando-5dd2694b",
+  "precio_ref": 27.95,
+  "ref": "pvp",
+  "descuento": 28,
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.750896+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    27.95
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ]
+  ],
+  "ahorro": 7.96,
+  "puntos": 61.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "110920",
+  "titulo": "Gothic Classic",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-110920)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fgothic-classic%2F110920)",
+  "precio_antes": 27.95,
+  "imagen": "https://static.xtralife.com/conversions/89CR-Q76M700269-fullhd_w1920_h1080_q75-ps5gothicclassic-1777459025.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "9120131604524",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d30380d0",
+  "slug": "gothic-classic-d30380d0",
+  "precio_ref": 27.95,
+  "ref": "pvp",
+  "descuento": 28,
+  "otras": [
+   [
+    "Wakkap",
+    26.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.849259+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    27.95
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ]
+  ],
+  "ahorro": 7.96,
   "puntos": 61.4
  },
  {
@@ -43079,42 +43210,6 @@
   ],
   "ahorro": 10.04,
   "puntos": 60.0
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "100588",
-  "titulo": "Sonic Team Racing: Crossworlds",
-  "precio": 29.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-100588)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsonic-team-racing-crossworlds%2F100588)",
-  "precio_antes": 39.95,
-  "imagen": "https://static.xtralife.com/conversions/KXC2-YP4N648868-fullhd_w1920_h1080_q75-sonic-team-racing-crossworlds-swirtch-portada-1749636552.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5055277056309",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e26b308c",
-  "slug": "sonic-team-racing-crossworlds-e26b308c",
-  "precio_ref": 39.95,
-  "ref": "pvp",
-  "descuento": 25,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.001588+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    39.95
-   ],
-   [
-    "2026-12-21",
-    29.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 59.9
  },
  {
   "tienda": "Xtralife",
@@ -44643,6 +44738,48 @@
    ]
   ],
   "ahorro": 9.0,
+  "puntos": 59.9
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "100588",
+  "titulo": "Sonic Team Racing: Crossworlds",
+  "precio": 29.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-100588)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsonic-team-racing-crossworlds%2F100588)",
+  "precio_antes": 39.95,
+  "imagen": "https://static.xtralife.com/conversions/KXC2-YP4N648868-fullhd_w1920_h1080_q75-sonic-team-racing-crossworlds-swirtch-portada-1749636552.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5055277056309",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e26b308c",
+  "slug": "sonic-team-racing-crossworlds-e26b308c",
+  "precio_ref": 39.95,
+  "ref": "pvp",
+  "descuento": 25,
+  "otras": [
+   [
+    "MediaMarkt",
+    38.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.793210+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    39.95
+   ],
+   [
+    "2026-12-21",
+    29.95
+   ]
+  ],
+  "ahorro": 10.0,
   "puntos": 59.9
  },
  {
@@ -47209,48 +47346,6 @@
   "puntos": 55.4
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "100661",
-  "titulo": "Roadcraft",
-  "precio": 27.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-100661)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Froadcraft%2F100661)",
-  "precio_antes": 36.95,
-  "imagen": "https://static.xtralife.com/conversions/D9CQ-N1XK623608-fullhd_w1920_h1080_q75-roadcraft-ps5-portada-1734514327.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "3512899968875",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "25cdaefb",
-  "slug": "roadcraft-25cdaefb",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 24,
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.001943+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    36.95
-   ],
-   [
-    "2026-12-21",
-    27.95
-   ]
-  ],
-  "ahorro": 9.0,
-  "puntos": 55.3
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1670319",
   "titulo": "Nintendo Switch 2 The Crew Motorfest (Game Key Card)",
@@ -47487,39 +47582,45 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "108943",
-  "titulo": "Metaphor: ReFantazio - GKC",
-  "precio": 32.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108943)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmetaphor-refantazio-gkc%2F108943)",
-  "precio_antes": 42.95,
-  "imagen": "https://static.xtralife.com/conversions/D9C7-5621715540-fullhd_w1920_h1080_q75-switch2metaphor-1788335157.png",
+  "id_tienda": "100661",
+  "titulo": "Roadcraft",
+  "precio": 27.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-100661)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Froadcraft%2F100661)",
+  "precio_antes": 36.95,
+  "imagen": "https://static.xtralife.com/conversions/D9CQ-N1XK623608-fullhd_w1920_h1080_q75-roadcraft-ps5-portada-1734514327.png",
   "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "5055277059010",
+  "plataforma": "PS5",
+  "ean": "3512899968875",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "664326ef",
-  "slug": "metaphor-refantazio-gkc-664326ef",
-  "precio_ref": 42.95,
+  "clave": "25cdaefb",
+  "slug": "roadcraft-25cdaefb",
+  "precio_ref": 36.95,
   "ref": "pvp",
-  "descuento": 23,
+  "descuento": 24,
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.038564+00:00",
+  "visto": "2026-12-22T18:03:25.793638+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
     "2026-12-04",
-    42.95
+    36.95
    ],
    [
     "2026-12-21",
-    32.95
+    27.95
    ]
   ],
-  "ahorro": 10.0,
-  "puntos": 55.2
+  "ahorro": 9.0,
+  "puntos": 55.3
  },
  {
   "tienda": "MediaMarkt",
@@ -47636,6 +47737,42 @@
    ]
   ],
   "ahorro": 8.09,
+  "puntos": 55.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "108943",
+  "titulo": "Metaphor: ReFantazio - GKC",
+  "precio": 32.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108943)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmetaphor-refantazio-gkc%2F108943)",
+  "precio_antes": 42.95,
+  "imagen": "https://static.xtralife.com/conversions/D9C7-5621715540-fullhd_w1920_h1080_q75-switch2metaphor-1788335157.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch 2",
+  "ean": "5055277059010",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "664326ef",
+  "slug": "metaphor-refantazio-gkc-664326ef",
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 23,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.841248+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    42.95
+   ],
+   [
+    "2026-12-21",
+    32.95
+   ]
+  ],
+  "ahorro": 10.0,
   "puntos": 55.2
  },
  {
@@ -48733,132 +48870,6 @@
   ],
   "ahorro": 7.0,
   "puntos": 54.1
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "60728",
-  "titulo": "Need for Speed Heat",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-60728)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fneed-for-speed-heat%2F60728)",
-  "precio_antes": 26.95,
-  "imagen": "https://static.xtralife.com/conversions/5RC8-498J239120-fullhd_w1920_h1080_q75-ps4-need-for-speed-heat-1566216875.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5030933122482",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6527c18f",
-  "slug": "need-for-speed-heat-6527c18f",
-  "precio_ref": 26.95,
-  "ref": "pvp",
-  "descuento": 26,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.869865+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ],
-   [
-    "2026-12-07",
-    26.95
-   ],
-   [
-    "2026-12-21",
-    19.99
-   ]
-  ],
-  "ahorro": 6.96,
-  "puntos": 53.9
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "76495",
-  "titulo": "Need For Speed Unbound",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-76495)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fneed-for-speed-unbound%2F76495)",
-  "precio_antes": 26.95,
-  "imagen": "https://static.xtralife.com/conversions/JQCP-Q5RD416673-fullhd_w1920_h1080_q75-needforspeedunbound-1668154632.png",
-  "categoria": "Juegos",
-  "plataforma": "PC",
-  "ean": "5030945125013",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "938854ca",
-  "slug": "need-for-speed-unbound-938854ca",
-  "precio_ref": 26.95,
-  "ref": "pvp",
-  "descuento": 26,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.903437+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ],
-   [
-    "2026-12-07",
-    29.95
-   ],
-   [
-    "2026-12-21",
-    19.99
-   ]
-  ],
-  "ahorro": 6.96,
-  "puntos": 53.9
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "76496",
-  "titulo": "Need For Speed Unbound",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-76496)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fneed-for-speed-unbound%2F76496)",
-  "precio_antes": 26.95,
-  "imagen": "https://static.xtralife.com/conversions/5RC8-WJR2416678-fullhd_w1920_h1080_q75-needforspeedunboundps5-1668154812.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5030940124936",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "cd917631",
-  "slug": "need-for-speed-unbound-cd917631",
-  "precio_ref": 26.95,
-  "ref": "pvp",
-  "descuento": 26,
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.905862+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ],
-   [
-    "2026-12-07",
-    26.95
-   ],
-   [
-    "2026-12-21",
-    19.99
-   ]
-  ],
-  "ahorro": 6.96,
-  "puntos": 53.9
  },
  {
   "tienda": "Xtralife",
@@ -50087,6 +50098,132 @@
   "puntos": 53.9
  },
  {
+  "tienda": "Xtralife",
+  "id_tienda": "60728",
+  "titulo": "Need for Speed Heat",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-60728)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fneed-for-speed-heat%2F60728)",
+  "precio_antes": 26.95,
+  "imagen": "https://static.xtralife.com/conversions/5RC8-498J239120-fullhd_w1920_h1080_q75-ps4-need-for-speed-heat-1566216875.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5030933122482",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6527c18f",
+  "slug": "need-for-speed-heat-6527c18f",
+  "precio_ref": 26.95,
+  "ref": "pvp",
+  "descuento": 26,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.626322+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ],
+   [
+    "2026-12-07",
+    26.95
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ]
+  ],
+  "ahorro": 6.96,
+  "puntos": 53.9
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "76495",
+  "titulo": "Need For Speed Unbound",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-76495)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fneed-for-speed-unbound%2F76495)",
+  "precio_antes": 26.95,
+  "imagen": "https://static.xtralife.com/conversions/JQCP-Q5RD416673-fullhd_w1920_h1080_q75-needforspeedunbound-1668154632.png",
+  "categoria": "Juegos",
+  "plataforma": "PC",
+  "ean": "5030945125013",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "938854ca",
+  "slug": "need-for-speed-unbound-938854ca",
+  "precio_ref": 26.95,
+  "ref": "pvp",
+  "descuento": 26,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.668731+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ],
+   [
+    "2026-12-07",
+    29.95
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ]
+  ],
+  "ahorro": 6.96,
+  "puntos": 53.9
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "76496",
+  "titulo": "Need For Speed Unbound",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-76496)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fneed-for-speed-unbound%2F76496)",
+  "precio_antes": 26.95,
+  "imagen": "https://static.xtralife.com/conversions/5RC8-WJR2416678-fullhd_w1920_h1080_q75-needforspeedunboundps5-1668154812.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5030940124936",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "cd917631",
+  "slug": "need-for-speed-unbound-cd917631",
+  "precio_ref": 26.95,
+  "ref": "pvp",
+  "descuento": 26,
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.671861+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ],
+   [
+    "2026-12-07",
+    26.95
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ]
+  ],
+  "ahorro": 6.96,
+  "puntos": 53.9
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1601915",
   "titulo": "PS5 Anno 117: Pax Romana",
@@ -50380,7 +50517,7 @@
   "ref": "pvp",
   "descuento": 23,
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.016752+00:00",
+  "visto": "2026-12-22T18:03:25.812355+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -51789,114 +51926,6 @@
   "puntos": 52.7
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "105665",
-  "titulo": "Mando Afterglow Wave Negro con Cable",
-  "precio": 24.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105665)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fafterglow-wave-wired-controller-black%2F105665)",
-  "precio_antes": 32.95,
-  "imagen": "https://static.xtralife.com/conversions/RJC8-P715688997-fullhd_w1920_h1080_q75-mandopdpnegro-1771414028.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "0840454402278",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "dc2853fb",
-  "slug": "mando-afterglow-wave-negro-con-cable-dc2853fb",
-  "precio_ref": 32.95,
-  "ref": "pvp",
-  "descuento": 24,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026415+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    32.95
-   ],
-   [
-    "2026-12-21",
-    24.99
-   ]
-  ],
-  "ahorro": 7.96,
-  "puntos": 52.6
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "105667",
-  "titulo": "Mando Afterglow Wave Azul con Cable",
-  "precio": 24.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105667)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fafterglow-wave-wired-controller-blue%2F105667)",
-  "precio_antes": 32.95,
-  "imagen": "https://static.xtralife.com/conversions/RJC8-PP79691500-fullhd_w1920_h1080_q75-mandowavebluecable-1772637669.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "0840454402285",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b7927dfb",
-  "slug": "mando-afterglow-wave-azul-con-cable-b7927dfb",
-  "precio_ref": 32.95,
-  "ref": "pvp",
-  "descuento": 24,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026463+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    32.95
-   ],
-   [
-    "2026-12-21",
-    24.99
-   ]
-  ],
-  "ahorro": 7.96,
-  "puntos": 52.6
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "105677",
-  "titulo": "Mando Afterglow Wave Gris con Cable",
-  "precio": 24.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105677)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fafterglow-wave-wired-controller-grey%2F105677)",
-  "precio_antes": 32.95,
-  "imagen": "https://static.xtralife.com/conversions/0MCW-88K3691501-fullhd_w1920_h1080_q75-mandowavegrey-1772637889.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "0840454402292",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e8de80a0",
-  "slug": "mando-afterglow-wave-gris-con-cable-e8de80a0",
-  "precio_ref": 32.95,
-  "ref": "pvp",
-  "descuento": 24,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026554+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    32.95
-   ],
-   [
-    "2026-12-21",
-    24.99
-   ]
-  ],
-  "ahorro": 7.96,
-  "puntos": 52.6
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1668462",
   "titulo": "Nintendo Switch 2 Hello Kitty Party Land Day One Edition (Game Key Card)",
@@ -52121,6 +52150,120 @@
   "historial": [
    [
     "2026-12-04",
+    24.99
+   ]
+  ],
+  "ahorro": 7.96,
+  "puntos": 52.6
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "105665",
+  "titulo": "Mando Afterglow Wave Negro con Cable",
+  "precio": 24.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105665)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fafterglow-wave-wired-controller-black%2F105665)",
+  "precio_antes": 32.95,
+  "imagen": "https://static.xtralife.com/conversions/RJC8-P715688997-fullhd_w1920_h1080_q75-mandopdpnegro-1771414028.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "0840454402278",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "dc2853fb",
+  "slug": "mando-afterglow-wave-negro-con-cable-dc2853fb",
+  "precio_ref": 32.95,
+  "ref": "pvp",
+  "descuento": 24,
+  "otras": [
+   [
+    "MediaMarkt",
+    27.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.825507+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    32.95
+   ],
+   [
+    "2026-12-21",
+    24.99
+   ]
+  ],
+  "ahorro": 7.96,
+  "puntos": 52.6
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "105667",
+  "titulo": "Mando Afterglow Wave Azul con Cable",
+  "precio": 24.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105667)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fafterglow-wave-wired-controller-blue%2F105667)",
+  "precio_antes": 32.95,
+  "imagen": "https://static.xtralife.com/conversions/RJC8-PP79691500-fullhd_w1920_h1080_q75-mandowavebluecable-1772637669.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "0840454402285",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b7927dfb",
+  "slug": "mando-afterglow-wave-azul-con-cable-b7927dfb",
+  "precio_ref": 32.95,
+  "ref": "pvp",
+  "descuento": 24,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.825570+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    32.95
+   ],
+   [
+    "2026-12-21",
+    24.99
+   ]
+  ],
+  "ahorro": 7.96,
+  "puntos": 52.6
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "105677",
+  "titulo": "Mando Afterglow Wave Gris con Cable",
+  "precio": 24.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105677)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fafterglow-wave-wired-controller-grey%2F105677)",
+  "precio_antes": 32.95,
+  "imagen": "https://static.xtralife.com/conversions/0MCW-88K3691501-fullhd_w1920_h1080_q75-mandowavegrey-1772637889.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "0840454402292",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e8de80a0",
+  "slug": "mando-afterglow-wave-gris-con-cable-e8de80a0",
+  "precio_ref": 32.95,
+  "ref": "pvp",
+  "descuento": 24,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.825707+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    32.95
+   ],
+   [
+    "2026-12-21",
     24.99
    ]
   ],
@@ -54520,78 +54663,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "103302",
-  "titulo": "Auriculares Stealth 500 Negro Multiplataforma",
-  "precio": 69.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-103302)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-stealth-500-negro-multiplataforma%2F103302)",
-  "precio_antes": 84.95,
-  "imagen": "https://static.xtralife.com/conversions/0MCW-947R644984-fullhd_w1920_h1080_q75-stealth-500-black-headset-portada-1747300944.png",
-  "categoria": "Accesorios",
-  "plataforma": "PC",
-  "ean": "0731855051052",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6d858a37",
-  "slug": "auriculares-stealth-500-negro-multiplataforma-6d858a37",
-  "precio_ref": 84.95,
-  "ref": "pvp",
-  "descuento": 18,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.015584+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    84.95
-   ],
-   [
-    "2026-12-21",
-    69.99
-   ]
-  ],
-  "ahorro": 14.96,
-  "puntos": 49.9
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "111529",
-  "titulo": "Auriculares Inalámbricos Stealth 500 Blancos",
-  "precio": 69.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-111529)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-inalambricos-stealth-500-blancos%2F111529)",
-  "precio_antes": 84.95,
-  "imagen": "https://static.xtralife.com/conversions/KXCM-762M720723-fullhd_w1920_h1080_q75-stealth500w1-1789720449.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "0840454402575",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "390383e0",
-  "slug": "auriculares-inalambricos-stealth-500-blancos-390383e0",
-  "precio_ref": 84.95,
-  "ref": "pvp",
-  "descuento": 18,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.046744+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    84.95
-   ],
-   [
-    "2026-12-21",
-    69.99
-   ]
-  ],
-  "ahorro": 14.96,
-  "puntos": 49.9
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "76531",
   "titulo": "Mario + Rabbids Chispas de Esperanza + Auriculares Gaming Airlite Mario con Cable",
   "precio": 69.95,
@@ -54659,6 +54730,84 @@
    ]
   ],
   "ahorro": 14.95,
+  "puntos": 49.9
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "103302",
+  "titulo": "Auriculares Stealth 500 Negro Multiplataforma",
+  "precio": 69.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-103302)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-stealth-500-negro-multiplataforma%2F103302)",
+  "precio_antes": 84.95,
+  "imagen": "https://static.xtralife.com/conversions/0MCW-947R644984-fullhd_w1920_h1080_q75-stealth-500-black-headset-portada-1747300944.png",
+  "categoria": "Accesorios",
+  "plataforma": "PC",
+  "ean": "0731855051052",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6d858a37",
+  "slug": "auriculares-stealth-500-negro-multiplataforma-6d858a37",
+  "precio_ref": 84.95,
+  "ref": "pvp",
+  "descuento": 18,
+  "otras": [
+   [
+    "MediaMarkt",
+    74.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.810831+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    84.95
+   ],
+   [
+    "2026-12-21",
+    69.99
+   ]
+  ],
+  "ahorro": 14.96,
+  "puntos": 49.9
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "111529",
+  "titulo": "Auriculares Inalámbricos Stealth 500 Blancos",
+  "precio": 69.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-111529)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-inalambricos-stealth-500-blancos%2F111529)",
+  "precio_antes": 84.95,
+  "imagen": "https://static.xtralife.com/conversions/KXCM-762M720723-fullhd_w1920_h1080_q75-stealth500w1-1789720449.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "0840454402575",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "390383e0",
+  "slug": "auriculares-inalambricos-stealth-500-blancos-390383e0",
+  "precio_ref": 84.95,
+  "ref": "pvp",
+  "descuento": 18,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.851801+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    84.95
+   ],
+   [
+    "2026-12-21",
+    69.99
+   ]
+  ],
+  "ahorro": 14.96,
   "puntos": 49.9
  },
  {
@@ -55110,82 +55259,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "100662",
-  "titulo": "Roadcraft",
-  "precio": 28.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-100662)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Froadcraft%2F100662)",
-  "precio_antes": 36.95,
-  "imagen": "https://static.xtralife.com/conversions/98C1-DW62623609-fullhd_w1920_h1080_q75-roadcraft-xbsx-portada-1734514327.png",
-  "categoria": "Juegos",
-  "plataforma": "Xbox Series",
-  "ean": "3512899968943",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "04795041",
-  "slug": "roadcraft-04795041",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 22,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.001961+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    36.95
-   ],
-   [
-    "2026-12-21",
-    28.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 48.3
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "114152",
-  "titulo": "It Takes Two -Switch 2 Game key card",
-  "precio": 28.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-114152)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fit-takes-two-switch-2-game-key-card%2F114152)",
-  "precio_antes": 36.95,
-  "imagen": "https://static.xtralife.com/conversions/WJCZ-QM6J721985-fullhd_w1920_h1080_q75-it-takes-two-nsw2-portada-1790950200.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "5030940125568",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "372e84dc",
-  "slug": "it-takes-two-switch-2-game-key-card-372e84dc",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 22,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.050638+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    28.95
-   ],
-   [
-    "2026-12-07",
-    39.95
-   ],
-   [
-    "2026-12-21",
-    28.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 48.3
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "104149",
   "titulo": "Star Wars Outlaws Gold Edition - Switch 2",
   "precio": 28.95,
@@ -55331,6 +55404,82 @@
    ]
   ],
   "ahorro": 40.05,
+  "puntos": 48.3
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "100662",
+  "titulo": "Roadcraft",
+  "precio": 28.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-100662)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Froadcraft%2F100662)",
+  "precio_antes": 36.95,
+  "imagen": "https://static.xtralife.com/conversions/98C1-DW62623609-fullhd_w1920_h1080_q75-roadcraft-xbsx-portada-1734514327.png",
+  "categoria": "Juegos",
+  "plataforma": "Xbox Series",
+  "ean": "3512899968943",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "04795041",
+  "slug": "roadcraft-04795041",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 22,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.793661+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    36.95
+   ],
+   [
+    "2026-12-21",
+    28.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 48.3
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "114152",
+  "titulo": "It Takes Two -Switch 2 Game key card",
+  "precio": 28.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-114152)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fit-takes-two-switch-2-game-key-card%2F114152)",
+  "precio_antes": 36.95,
+  "imagen": "https://static.xtralife.com/conversions/WJCZ-QM6J721985-fullhd_w1920_h1080_q75-it-takes-two-nsw2-portada-1790950200.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch 2",
+  "ean": "5030940125568",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "372e84dc",
+  "slug": "it-takes-two-switch-2-game-key-card-372e84dc",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 22,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.856796+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    28.95
+   ],
+   [
+    "2026-12-07",
+    39.95
+   ],
+   [
+    "2026-12-21",
+    28.95
+   ]
+  ],
+  "ahorro": 8.0,
   "puntos": 48.3
  },
  {
@@ -63983,78 +64132,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "105673",
-  "titulo": "Mando Inalámbrico Afterglow Wave - Violeta",
-  "precio": 44.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105673)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-inalambrico-afterglow-wave-violeta%2F105673)",
-  "precio_antes": 54.95,
-  "imagen": "https://static.xtralife.com/conversions/3MC2-WY42683960-fullhd_w1920_h1080_q75-afterglow-violeta-1769416640.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "0840454402346",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fefaefe4",
-  "slug": "mando-inalambrico-afterglow-wave-violeta-fefaefe4",
-  "precio_ref": 54.95,
-  "ref": "pvp",
-  "descuento": 18,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026574+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    54.95
-   ],
-   [
-    "2026-12-21",
-    44.99
-   ]
-  ],
-  "ahorro": 9.96,
-  "puntos": 43.1
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "105680",
-  "titulo": "Mando Inalámbrico Afterglow Wave - Negro",
-  "precio": 44.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105680)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-inalambrico-afterglow-wave-negro%2F105680)",
-  "precio_antes": 54.95,
-  "imagen": "https://static.xtralife.com/conversions/7DC7-KY7N683936-fullhd_w1920_h1080_q75-afterglow-negro-1769416000.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "0840454402322",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "dfadc316",
-  "slug": "mando-inalambrico-afterglow-wave-negro-dfadc316",
-  "precio_ref": 54.95,
-  "ref": "pvp",
-  "descuento": 18,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026605+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    54.95
-   ],
-   [
-    "2026-12-21",
-    44.99
-   ]
-  ],
-  "ahorro": 9.96,
-  "puntos": 43.1
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "91618",
   "titulo": "Artbook The Legend of Zelda BOTW Artbook Creating a Champion *Inglés*",
   "precio": 44.99,
@@ -64356,6 +64433,84 @@
    ]
   ],
   "ahorro": 9.95,
+  "puntos": 43.1
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "105673",
+  "titulo": "Mando Inalámbrico Afterglow Wave - Violeta",
+  "precio": 44.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105673)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-inalambrico-afterglow-wave-violeta%2F105673)",
+  "precio_antes": 54.95,
+  "imagen": "https://static.xtralife.com/conversions/3MC2-WY42683960-fullhd_w1920_h1080_q75-afterglow-violeta-1769416640.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "0840454402346",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fefaefe4",
+  "slug": "mando-inalambrico-afterglow-wave-violeta-fefaefe4",
+  "precio_ref": 54.95,
+  "ref": "pvp",
+  "descuento": 18,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.825732+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    54.95
+   ],
+   [
+    "2026-12-21",
+    44.99
+   ]
+  ],
+  "ahorro": 9.96,
+  "puntos": 43.1
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "105680",
+  "titulo": "Mando Inalámbrico Afterglow Wave - Negro",
+  "precio": 44.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105680)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-inalambrico-afterglow-wave-negro%2F105680)",
+  "precio_antes": 54.95,
+  "imagen": "https://static.xtralife.com/conversions/7DC7-KY7N683936-fullhd_w1920_h1080_q75-afterglow-negro-1769416000.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "0840454402322",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "dfadc316",
+  "slug": "mando-inalambrico-afterglow-wave-negro-dfadc316",
+  "precio_ref": 54.95,
+  "ref": "pvp",
+  "descuento": 18,
+  "otras": [
+   [
+    "MediaMarkt",
+    49.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.825769+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    54.95
+   ],
+   [
+    "2026-12-21",
+    44.99
+   ]
+  ],
+  "ahorro": 9.96,
   "puntos": 43.1
  },
  {
@@ -65567,42 +65722,6 @@
   "puntos": 40.9
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "105228",
-  "titulo": "Mando inalámbrico Rematch Mario Bricks Reveal",
-  "precio": 49.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105228)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-inalambrico-rematch-mario-bricks-reveal%2F105228)",
-  "precio_antes": 59.99,
-  "imagen": "https://static.xtralife.com/conversions/QJCW-DDDZ669289-fullhd_w1920_h1080_q75-sw-mando-pro-wireless-purple-afterglow-portada-1760539110.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch",
-  "ean": "0840454400816",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a0631f71",
-  "slug": "mando-inalambrico-rematch-mario-bricks-reveal-a0631f71",
-  "precio_ref": 59.99,
-  "ref": "pvp",
-  "descuento": 17,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.024315+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    59.99
-   ],
-   [
-    "2026-12-21",
-    49.99
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 40.8
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "3391892041248",
   "titulo": "The Blood of Dawnwalker PS5 (SP)",
@@ -66767,6 +66886,48 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "105228",
+  "titulo": "Mando inalámbrico Rematch Mario Bricks Reveal",
+  "precio": 49.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105228)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-inalambrico-rematch-mario-bricks-reveal%2F105228)",
+  "precio_antes": 59.99,
+  "imagen": "https://static.xtralife.com/conversions/QJCW-DDDZ669289-fullhd_w1920_h1080_q75-sw-mando-pro-wireless-purple-afterglow-portada-1760539110.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch",
+  "ean": "0840454400816",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a0631f71",
+  "slug": "mando-inalambrico-rematch-mario-bricks-reveal-a0631f71",
+  "precio_ref": 59.99,
+  "ref": "pvp",
+  "descuento": 17,
+  "otras": [
+   [
+    "MediaMarkt",
+    52.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.823071+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    59.99
+   ],
+   [
+    "2026-12-21",
+    49.99
+   ]
+  ],
+  "ahorro": 10.0,
+  "puntos": 40.8
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "66368",
   "titulo": "Pokémon Diamante Brillante",
   "precio": 49.95,
@@ -67679,78 +67840,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "105670",
-  "titulo": "Bob Esponja: Titanes de las mareas",
-  "precio": 29.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105670)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fbob-esponja-titanes-de-las-mareas%2F105670)",
-  "precio_antes": 36.95,
-  "imagen": "https://static.xtralife.com/conversions/ZJCQ-M99N657131-fullhd_w1920_h1080_q75-bob-esponja-titanes-de-las-mareas-sw2-portada-1754316485.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "9120131603329",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "89e8a42b",
-  "slug": "bob-esponja-titanes-de-las-mareas-89e8a42b",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026482+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    34.95
-   ],
-   [
-    "2026-12-21",
-    29.95
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 39.5
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "105720",
-  "titulo": "Reanimal",
-  "precio": 29.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105720)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Freanimal%2F105720)",
-  "precio_antes": 36.95,
-  "imagen": "https://static.xtralife.com/conversions/Y3C6-MK20657415-fullhd_w1920_h1080_q75-reanimal-nsw-1754402322.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "9120131603091",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2e30332f",
-  "slug": "reanimal-2e30332f",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026749+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    34.95
-   ],
-   [
-    "2026-12-21",
-    29.95
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 39.5
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "73096",
   "titulo": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
   "precio": 29.95,
@@ -68079,6 +68168,78 @@
    ],
    [
     "2026-12-16",
+    29.95
+   ]
+  ],
+  "ahorro": 7.0,
+  "puntos": 39.5
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "105670",
+  "titulo": "Bob Esponja: Titanes de las mareas",
+  "precio": 29.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105670)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fbob-esponja-titanes-de-las-mareas%2F105670)",
+  "precio_antes": 36.95,
+  "imagen": "https://static.xtralife.com/conversions/ZJCQ-M99N657131-fullhd_w1920_h1080_q75-bob-esponja-titanes-de-las-mareas-sw2-portada-1754316485.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch 2",
+  "ean": "9120131603329",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "89e8a42b",
+  "slug": "bob-esponja-titanes-de-las-mareas-89e8a42b",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.825594+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    34.95
+   ],
+   [
+    "2026-12-21",
+    29.95
+   ]
+  ],
+  "ahorro": 7.0,
+  "puntos": 39.5
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "105720",
+  "titulo": "Reanimal",
+  "precio": 29.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105720)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Freanimal%2F105720)",
+  "precio_antes": 36.95,
+  "imagen": "https://static.xtralife.com/conversions/Y3C6-MK20657415-fullhd_w1920_h1080_q75-reanimal-nsw-1754402322.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch 2",
+  "ean": "9120131603091",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2e30332f",
+  "slug": "reanimal-2e30332f",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.825947+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    34.95
+   ],
+   [
+    "2026-12-21",
     29.95
    ]
   ],
@@ -68640,42 +68801,6 @@
   "puntos": 39.0
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "69690",
-  "titulo": "Warhammer 40K: Space Marine 2",
-  "precio": 23.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-69690)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fwarhammer-40k-space-marine-2%2F69690)",
-  "precio_antes": 29.95,
-  "imagen": "https://static.xtralife.com/conversions/98C1-3024470392-fullhd_w1920_h1080_q75-xboxwarhammer40spacemarine-1702291914.png",
-  "categoria": "Juegos",
-  "plataforma": "Xbox Series",
-  "ean": "3512899968134",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0b377603",
-  "slug": "warhammer-40k-space-marine-2-0b377603",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 20,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.886455+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    29.95
-   ],
-   [
-    "2026-12-21",
-    23.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 38.9
- },
- {
   "tienda": "Amazon",
   "id_tienda": "B0CGWNBMSY",
   "titulo": "Skull & Co. Bolsa de Viaje Protectora para Steam Deck y OLED: Casco Rígido Portátil Multi-Camouflage",
@@ -68739,6 +68864,42 @@
   "historial": [
    [
     "2026-12-04",
+    23.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 38.9
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "69690",
+  "titulo": "Warhammer 40K: Space Marine 2",
+  "precio": 23.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-69690)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fwarhammer-40k-space-marine-2%2F69690)",
+  "precio_antes": 29.95,
+  "imagen": "https://static.xtralife.com/conversions/98C1-3024470392-fullhd_w1920_h1080_q75-xboxwarhammer40spacemarine-1702291914.png",
+  "categoria": "Juegos",
+  "plataforma": "Xbox Series",
+  "ean": "3512899968134",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0b377603",
+  "slug": "warhammer-40k-space-marine-2-0b377603",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 20,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.646931+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    29.95
+   ],
+   [
+    "2026-12-21",
     23.95
    ]
   ],
@@ -70682,42 +70843,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "109414",
-  "titulo": "Mando Rematch Mario Kart World Inalámbrico",
-  "precio": 54.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-109414)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frematch-wireless-mario-kart-world%2F109414)",
-  "precio_antes": 64.99,
-  "imagen": "https://static.xtralife.com/conversions/Y3C6-Q57P701170-fullhd_w1920_h1080_q75-mandomariokart1-1777991453.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "0840454402957",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "240a0305",
-  "slug": "mando-rematch-mario-kart-world-inalambrico-240a0305",
-  "precio_ref": 64.99,
-  "ref": "pvp",
-  "descuento": 15,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.040345+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    64.99
-   ],
-   [
-    "2026-12-21",
-    54.99
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 36.0
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "23909",
   "titulo": "I Am Setsuna",
   "precio": 54.95,
@@ -71456,6 +71581,48 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "109414",
+  "titulo": "Mando Rematch Mario Kart World Inalámbrico",
+  "precio": 54.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-109414)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frematch-wireless-mario-kart-world%2F109414)",
+  "precio_antes": 64.99,
+  "imagen": "https://static.xtralife.com/conversions/Y3C6-Q57P701170-fullhd_w1920_h1080_q75-mandomariokart1-1777991453.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "0840454402957",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "240a0305",
+  "slug": "mando-rematch-mario-kart-world-inalambrico-240a0305",
+  "precio_ref": 64.99,
+  "ref": "pvp",
+  "descuento": 15,
+  "otras": [
+   [
+    "MediaMarkt",
+    56.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.843520+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    64.99
+   ],
+   [
+    "2026-12-21",
+    54.99
+   ]
+  ],
+  "ahorro": 10.0,
+  "puntos": 36.0
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "107327",
   "titulo": "Atari Super Pocket INT",
   "precio": 54.95,
@@ -71492,150 +71659,6 @@
   ],
   "ahorro": 9.95,
   "puntos": 35.9
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "104692",
-  "titulo": "Airlite Fit Headset Black & White Headset",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104692)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-airlite-fit-headset-blanco-y-negro%2F104692)",
-  "precio_antes": 24.99,
-  "imagen": "https://static.xtralife.com/conversions/60CN-ZR57659893-fullhd_w1920_h1080_q75-s-l960-p-1755862859.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "0840454402179",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "86a534d8",
-  "slug": "airlite-fit-headset-black-white-headset-86a534d8",
-  "precio_ref": 24.99,
-  "ref": "pvp",
-  "descuento": 20,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.021694+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    24.99
-   ],
-   [
-    "2026-12-21",
-    19.99
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 35.8
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "105233",
-  "titulo": "Auriculares Airlite Fit Headset Charcoal Black",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105233)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-airlite-fit-headset-charcoal-black%2F105233)",
-  "precio_antes": 24.99,
-  "imagen": "https://static.xtralife.com/conversions/0MCW-X83P659629-fullhd_w1920_h1080_q75-airlite-fit-black-carcoal-nsw-2-portada-1755766153.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "0840454402216",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a4253de7",
-  "slug": "auriculares-airlite-fit-headset-charcoal-black-a4253de7",
-  "precio_ref": 24.99,
-  "ref": "pvp",
-  "descuento": 20,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.024183+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    24.99
-   ],
-   [
-    "2026-12-21",
-    19.99
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 35.8
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "105671",
-  "titulo": "Funda Deluxe Travel Case Donkey Kong",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105671)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffunda-deluxe-travel-case-donkey-kong-switch-2%2F105671)",
-  "precio_antes": 24.99,
-  "imagen": "https://static.xtralife.com/conversions/60CN-8P2M673607-fullhd_w1920_h1080_q75-funda-deluxe-travel-case-donkey-kong-portada-1763390743.png",
-  "categoria": "Catálogo Gaming",
-  "plataforma": "Switch 2",
-  "ean": "0840454402421",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a41fd5bc",
-  "slug": "funda-deluxe-travel-case-donkey-kong-a41fd5bc",
-  "precio_ref": 24.99,
-  "ref": "pvp",
-  "descuento": 20,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.026509+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    24.99
-   ],
-   [
-    "2026-12-21",
-    19.99
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 35.8
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "108498",
-  "titulo": "Auriculares Airlite Fit Edición Mario Star",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108498)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fairlite-fit-headset-mario-star%2F108498)",
-  "precio_antes": 24.99,
-  "imagen": "https://static.xtralife.com/conversions/5RCJ-22NW691521-fullhd_w1920_h1080_q75-s2auricularesmariostar-1772639383.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "0840454402735",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c326deb8",
-  "slug": "auriculares-airlite-fit-edicion-mario-star-c326deb8",
-  "precio_ref": 24.99,
-  "ref": "pvp",
-  "descuento": 20,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.036445+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    24.99
-   ],
-   [
-    "2026-12-21",
-    19.99
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 35.8
  },
  {
   "tienda": "TodoConsolas",
@@ -72343,49 +72366,171 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "107835",
-  "titulo": "My Sims Cozy Bundle",
+  "id_tienda": "104692",
+  "titulo": "Airlite Fit Headset Black & White Headset",
   "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-107835)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmy-sims-cozy-bundle%2F107835)",
-  "precio_antes": 24.95,
-  "imagen": "https://static.xtralife.com/conversions/1MC2-060R672712-fullhd_w1920_h1080_q75-my-sims-cozy-bundle-ps5-portada-1762858380.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5030936125442",
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104692)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-airlite-fit-headset-blanco-y-negro%2F104692)",
+  "precio_antes": 24.99,
+  "imagen": "https://static.xtralife.com/conversions/60CN-ZR57659893-fullhd_w1920_h1080_q75-s-l960-p-1755862859.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "0840454402179",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "246f39c3",
-  "slug": "my-sims-cozy-bundle-246f39c3",
-  "precio_ref": 24.95,
+  "clave": "86a534d8",
+  "slug": "airlite-fit-headset-black-white-headset-86a534d8",
+  "precio_ref": 24.99,
   "ref": "pvp",
   "descuento": 20,
   "otras": [
    [
-    "Wakkap",
-    36.9
+    "MediaMarkt",
+    21.99
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.033988+00:00",
+  "visto": "2026-12-22T18:03:25.819626+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
     "2026-12-04",
-    19.99
-   ],
-   [
-    "2026-12-07",
-    24.95
+    24.99
    ],
    [
     "2026-12-21",
     19.99
    ]
   ],
-  "ahorro": 4.96,
-  "puntos": 35.7
+  "ahorro": 5.0,
+  "puntos": 35.8
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "105233",
+  "titulo": "Auriculares Airlite Fit Headset Charcoal Black",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105233)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-airlite-fit-headset-charcoal-black%2F105233)",
+  "precio_antes": 24.99,
+  "imagen": "https://static.xtralife.com/conversions/0MCW-X83P659629-fullhd_w1920_h1080_q75-airlite-fit-black-carcoal-nsw-2-portada-1755766153.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "0840454402216",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a4253de7",
+  "slug": "auriculares-airlite-fit-headset-charcoal-black-a4253de7",
+  "precio_ref": 24.99,
+  "ref": "pvp",
+  "descuento": 20,
+  "otras": [
+   [
+    "MediaMarkt",
+    21.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.822883+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    24.99
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 35.8
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "105671",
+  "titulo": "Funda Deluxe Travel Case Donkey Kong",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105671)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffunda-deluxe-travel-case-donkey-kong-switch-2%2F105671)",
+  "precio_antes": 24.99,
+  "imagen": "https://static.xtralife.com/conversions/60CN-8P2M673607-fullhd_w1920_h1080_q75-funda-deluxe-travel-case-donkey-kong-portada-1763390743.png",
+  "categoria": "Catálogo Gaming",
+  "plataforma": "Switch 2",
+  "ean": "0840454402421",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a41fd5bc",
+  "slug": "funda-deluxe-travel-case-donkey-kong-a41fd5bc",
+  "precio_ref": 24.99,
+  "ref": "pvp",
+  "descuento": 20,
+  "otras": [
+   [
+    "MediaMarkt",
+    21.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.825629+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    24.99
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 35.8
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "108498",
+  "titulo": "Auriculares Airlite Fit Edición Mario Star",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108498)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fairlite-fit-headset-mario-star%2F108498)",
+  "precio_antes": 24.99,
+  "imagen": "https://static.xtralife.com/conversions/5RCJ-22NW691521-fullhd_w1920_h1080_q75-s2auricularesmariostar-1772639383.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "0840454402735",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c326deb8",
+  "slug": "auriculares-airlite-fit-edicion-mario-star-c326deb8",
+  "precio_ref": 24.99,
+  "ref": "pvp",
+  "descuento": 20,
+  "otras": [
+   [
+    "MediaMarkt",
+    21.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.838431+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    24.99
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 35.8
  },
  {
   "tienda": "Xtralife",
@@ -72893,6 +73038,52 @@
    ]
   ],
   "ahorro": 4.95,
+  "puntos": 35.7
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "107835",
+  "titulo": "My Sims Cozy Bundle",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-107835)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmy-sims-cozy-bundle%2F107835)",
+  "precio_antes": 24.95,
+  "imagen": "https://static.xtralife.com/conversions/1MC2-060R672712-fullhd_w1920_h1080_q75-my-sims-cozy-bundle-ps5-portada-1762858380.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5030936125442",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "246f39c3",
+  "slug": "my-sims-cozy-bundle-246f39c3",
+  "precio_ref": 24.95,
+  "ref": "pvp",
+  "descuento": 20,
+  "otras": [
+   [
+    "Wakkap",
+    36.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.835370+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ],
+   [
+    "2026-12-07",
+    24.95
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ]
+  ],
+  "ahorro": 4.96,
   "puntos": 35.7
  },
  {
@@ -85207,6 +85398,48 @@
   "puntos": 23.6
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893242621",
+  "titulo": "Hogwarts Legacy KD PS4 (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-ps4%2F87888-hogwarts_legacy_kd_ps4_sp_154395-5051893242621.html",
+  "precio_antes": 17.95,
+  "imagen": "https://www.todoconsolas.com/395536-large_default/hogwarts_legacy_kd_ps4_sp_154395.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "5051893242621",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0a8112e8",
+  "slug": "hogwarts-legacy-kd-ps4-sp-0a8112e8",
+  "precio_ref": 17.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "otras": [
+   [
+    "Xtralife",
+    15.99
+   ],
+   [
+    "Wakkap",
+    19.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T18:03:25.965433+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    14.95
+   ]
+  ],
+  "ahorro": 3.0,
+  "puntos": 23.6
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_69414cb63d1bc1385505beb6",
   "titulo": "Aureole Wings of Hope Celestial Edition - PS5 - Standard",
@@ -87654,42 +87887,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "105800",
-  "titulo": "Funda Deluxe Travel Case Stellar White",
-  "precio": 16.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105800)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffunda-deluxe-travel-case-stellar-white%2F105800)",
-  "precio_antes": 19.99,
-  "imagen": "https://static.xtralife.com/conversions/RJC8-ZQMQ673623-fullhd_w1920_h1080_q75-funda-deluxe-travel-case-white-portada-1763392312.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "0840454402384",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "446b7227",
-  "slug": "funda-deluxe-travel-case-stellar-white-446b7227",
-  "precio_ref": 19.99,
-  "ref": "pvp",
-  "descuento": 15,
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:47.027011+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ],
-   [
-    "2026-12-21",
-    16.99
-   ]
-  ],
-  "ahorro": 3.0,
-  "puntos": 20.8
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "64367",
   "titulo": "Asterix & Obelix XXL - Romastered",
   "precio": 16.99,
@@ -88062,6 +88259,42 @@
   "historial": [
    [
     "2026-12-04",
+    16.99
+   ]
+  ],
+  "ahorro": 3.0,
+  "puntos": 20.8
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "105800",
+  "titulo": "Funda Deluxe Travel Case Stellar White",
+  "precio": 16.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105800)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffunda-deluxe-travel-case-stellar-white%2F105800)",
+  "precio_antes": 19.99,
+  "imagen": "https://static.xtralife.com/conversions/RJC8-ZQMQ673623-fullhd_w1920_h1080_q75-funda-deluxe-travel-case-white-portada-1763392312.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "0840454402384",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "446b7227",
+  "slug": "funda-deluxe-travel-case-stellar-white-446b7227",
+  "precio_ref": 19.99,
+  "ref": "pvp",
+  "descuento": 15,
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:03:25.826281+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ],
+   [
+    "2026-12-21",
     16.99
    ]
   ],
@@ -89184,48 +89417,6 @@
   ],
   "ahorro": 2.05,
   "puntos": 19.0
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5051893242621",
-  "titulo": "Hogwarts Legacy KD PS4 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-ps4%2F87888-hogwarts_legacy_kd_ps4_sp_154395-5051893242621.html",
-  "precio_antes": 17.95,
-  "imagen": "https://www.todoconsolas.com/395536-large_default/hogwarts_legacy_kd_ps4_sp_154395.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "5051893242621",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0a8112e8",
-  "slug": "hogwarts-legacy-kd-ps4-sp-0a8112e8",
-  "precio_ref": 17.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "Xtralife",
-    15.99
-   ],
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-22T05:48:47.105612+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    14.95
-   ]
-  ],
-  "ahorro": 3.0,
-  "puntos": 18.9
  },
  {
   "tienda": "Xtralife",
