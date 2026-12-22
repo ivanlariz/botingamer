@@ -1,5 +1,32 @@
 [
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0FT3KTYBW",
+  "titulo": "Yakuza Kiwami 3 & Dark Ties - PS5",
+  "precio": 24.99,
+  "url_afiliado": "https://www.amazon.es/dp/B0FT3KTYBW?tag=botingamer-21",
+  "precio_antes": 59.99,
+  "imagen": "https://m.media-amazon.com/images/I/619ob1Gm16L._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "46dd41c4",
+  "slug": "yakuza-kiwami-3-dark-ties-ps5-46dd41c4",
+  "precio_ref": 59.99,
+  "ref": "pvp",
+  "descuento": 58,
+  "minimo_historico": false,
+  "visto": "2026-12-22T12:37:29.427516+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 35.0,
+  "puntos": 207.8,
+  "publicado": "2026-12-22T13:52:42.190974+01:00"
+ },
+ {
   "tienda": "Instant Gaming",
   "id_tienda": "14381",
   "titulo": "LEGO 2K Drive - XBOX One",
@@ -17492,39 +17519,5 @@
   "ahorro": 36.06,
   "puntos": 70.5,
   "publicado": "2026-12-07T19:03:32.220004+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1604320",
-  "titulo": "Xbox Series X Battlefield 6",
-  "precio": 15.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1604320)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_xbox-series-xors-battlefield-6-1604320.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_159404978/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Xbox Series",
-  "ean": "5030941125406",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d170aee9",
-  "slug": "xbox-series-x-battlefield-6-d170aee9",
-  "precio_ref": 54.95,
-  "ref": "tienda",
-  "descuento": 71,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    54.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-07T17:03:32.070769+00:00",
-  "desde": "2026-12-07",
-  "ahorro": 39.05,
-  "puntos": 262.0,
-  "publicado": "2026-12-07T18:48:27.974704+01:00"
  }
 ]
