@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_64f9b1cb62d3db765846993e",
+  "titulo": "Castlevania Advance Collection Harmony of Dissonance Cover Limited Run - PS4 - Standard - USA",
+  "precio": 54.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998483987&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/64f9b1cb62d3db765846993d/castlevania-advanced-collection-limited-run-games-ps4-cover-c-ddf1392a-0955-4f54-84ac-fdf9e041f89f-1200x-1.webp",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "0810105678284",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b9e6e8b9",
+  "slug": "castlevania-advance-collection-harmony-of-dissonance-cover-l-b9e6e8b9",
+  "precio_ref": 104.95,
+  "ref": "tienda",
+  "descuento": 48,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    104.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T17:34:01.648666+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 50.05,
+  "puntos": 188.8,
+  "fotos": [
+   "https://static.xtralife.com/conversions/MYCX-30PQ479621-fullhd_w1920_h1080_q75-castlevaniaadvanceeditionps4-1709715946.png"
+  ],
+  "publicado": "2026-12-22T21:35:21.125457+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "3307216284710",
   "titulo": "Star Wars Outlaws KD Xbox Series (UK)",
@@ -17498,39 +17535,5 @@
   "ahorro": 17.96,
   "puntos": 150.1,
   "publicado": "2026-12-08T12:15:06.218513+01:00"
- },
- {
-  "tienda": "PCbox",
-  "id_tienda": "79913",
-  "titulo": "Fuente Alimentación 1000W Asus ROG ROG-THOR-1000P3-GAMING 80 PLUS Platinum Negro",
-  "precio": 259.51,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-79913)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2F90ye00v3-b0na00-fuente-alimentacion-1000w-asus-rog-rog-thor-1000p3-gaming-80-pl)",
-  "precio_antes": 259.51,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3175544/90YE00V3-B0NA00_IMG_DEF.jpg?v=638929061664570000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4711387610596",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "191a6866",
-  "slug": "fuente-alimentacion-1000w-asus-rog-rog-thor-1000p3-gaming-80-191a6866",
-  "precio_ref": 375.58,
-  "ref": "tienda",
-  "descuento": 31,
-  "tienda_ref": "Beep",
-  "otras": [
-   [
-    "Beep",
-    375.58
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-08T11:11:51.115315+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 116.07,
-  "puntos": 147.6,
-  "publicado": "2026-12-08T12:11:53.094480+01:00"
  }
 ]
