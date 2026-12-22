@@ -4,7 +4,7 @@ No escribe en la tienda ni tiene claves suyas: deja datos/externos_precios.json 
 mu-plugin rdn-externos.php de RetrodelNorte lo lee cada hora y actualiza sus productos «external» por SKU.
 Qué productos: datos/externos.json = [{"sku", "tienda", "id"}].
   - Wakkap y Xtralife: de los catálogos que el motor ya lee en cada pasada.
-  - TodoConsolas: de su catálogo (motor/segunda.py lo baja cada 6 h) y, entre medias, abriendo fichas de
+  - TodoConsolas: de su catálogo (motor/fuentes/todoconsolas.py, cada 6 h) y, entre medias, abriendo fichas de
     una en una, porque casi todo son unidades sueltas y su web corta (429) si se pide mucho seguido.
   - AliExpress: detalle de esos productos por la API, cada 3 h.
   - eBay: cada anuncio por la API oficial, cada 3 h. Son piezas únicas: vendido o retirado = fuera.
@@ -16,7 +16,7 @@ from datetime import datetime, timedelta
 import requests
 
 from motor import config, detector, segunda
-from motor.fuentes import aliexpress, awin
+from motor.fuentes import aliexpress, awin, todoconsolas
 
 LISTA = config.DATOS / "externos.json"
 SALIDA = config.DATOS / "externos_precios.json"
@@ -34,10 +34,13 @@ def _hace(iso, horas) -> bool:
     return not iso or detector.ahora() - datetime.fromisoformat(iso) > timedelta(hours=horas)
 
 
-def _catalogos(leidos) -> dict[str, dict]:
-    """tienda -> {id: (precio, en stock, enlace o None)}, solo de los catálogos leídos enteros ahora."""
+def _catalogos(leidos, tc_visto: float = 0) -> dict[str, dict]:
+    """tienda -> {id: (precio, en stock, enlace o None)}, solo de los catálogos leídos enteros ahora
+    (el de TodoConsolas, solo si es una copia que aún no se ha mirado: una ficha abierta después manda más)."""
+    tc = todoconsolas.filas()
+    tc = tc if todoconsolas.cuando() != tc_visto else []
     out = {}
-    for tienda, filas in (("TodoConsolas", segunda.FILAS), ("Wakkap", awin.FILAS.get("Wakkap") or [])):
+    for tienda, filas in (("TodoConsolas", tc), ("Wakkap", awin.FILAS.get("Wakkap") or [])):
         if len(filas) >= MINIMO[tienda]:
             out[tienda] = {f["merchant_product_id"]: (awin._num(f["search_price"]),
                                                       str(f.get("in_stock", "")).strip().lower() not in ("0", "false", "no", "")
@@ -94,7 +97,9 @@ def revisar(leidos=None) -> None:
     ahora = detector.ahora().isoformat()
     datos = detector.cargar(SALIDA, {})
     prods = {x["sku"]: datos.get("productos", {}).get(x["sku"], {}) for x in lista}
-    cat = _catalogos(leidos)
+    cat = _catalogos(leidos, datos.get("tc", 0))
+    if "TodoConsolas" in cat:
+        datos["tc"] = todoconsolas.cuando()
     for x in lista:
         p, c = prods[x["sku"]], cat.get(x["tienda"])
         if c is None:

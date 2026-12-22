@@ -23,7 +23,6 @@ from motor.fuentes import awin, todoconsolas
 ESTADO = config.DATOS / "segunda.json"
 PENDIENTES = config.DATOS / "segunda_pendientes.json"
 CADA_HORAS = 6
-FILAS: list[dict] = []   # última lectura del catálogo en esta pasada (la usa motor/externos.py)
 
 BAJADA, FRENTE_A_NUEVO, REACONDICIONADO = 15, 30, 25   # % mínimo de cada tipo
 AHORRO_MINIMO = 5.0
@@ -150,7 +149,6 @@ def revisar(productos=None, forzar: bool = False) -> None:
     if len(filas) < 1000:
         print(f"[segunda] catálogo raro ({len(filas)} filas): se deja para la próxima")
         return
-    FILAS[:] = filas
     # las bajadas solo se ven el día que ocurren: las que siguen en la cola al mismo precio se conservan
     precios = {f["merchant_product_id"]: awin._num(f["search_price"]) for f in filas if f["in_stock"] == "1"}
     ofertas, baratos = analizar(filas, estado, productos)
