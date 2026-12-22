@@ -1,6 +1,39 @@
 [
  {
   "tienda": "TodoConsolas",
+  "id_tienda": "3391892045376",
+  "titulo": "Dune Awakening Day One Edition PS5 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-ps5%2F206392-dune_awakening_day_one_edition_ps5_sp_272107-3391892045376.html",
+  "precio_antes": 45.95,
+  "imagen": "https://www.todoconsolas.com/429908-large_default/dune_awakening_day_one_edition_ps5_sp_272107.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "3391892045376",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "19bea85d",
+  "slug": "dune-awakening-day-one-edition-ps5-sp-19bea85d",
+  "precio_ref": 45.95,
+  "ref": "pvp",
+  "descuento": 35,
+  "otras": [
+   [
+    "Wakkap",
+    44.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T14:49:20.118637+00:00",
+  "desde": "2026-12-21",
+  "ahorro": 16.0,
+  "puntos": 99.2,
+  "publicado": "2026-12-22T16:34:21.895933+01:00"
+ },
+ {
+  "tienda": "TodoConsolas",
   "id_tienda": "5055277057504",
   "titulo": "Sonic Racing CrossWorlds Switch 2 (SP)",
   "precio": 39.95,
@@ -17462,39 +17495,5 @@
   "ahorro": 113.29,
   "puntos": 170.6,
   "publicado": "2026-12-07T22:03:31.817320+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1604115",
-  "titulo": "Nintendo Switch The Elf on the Shelf: Héroes de la Navidad",
-  "precio": 14.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1604115)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-the-elf-on-the-shelf-heroes-de-la-navidad-1604115.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_159122861/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "5061005356245",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ebc88452",
-  "slug": "nintendo-switch-the-elf-on-the-shelf-heroes-de-la-navidad-ebc88452",
-  "precio_ref": 36.95,
-  "ref": "tienda",
-  "descuento": 60,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    36.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-07T20:48:29.867864+00:00",
-  "desde": "2026-12-07",
-  "ahorro": 22.05,
-  "puntos": 188.3,
-  "publicado": "2026-12-07T21:48:31.491114+01:00"
  }
 ]
