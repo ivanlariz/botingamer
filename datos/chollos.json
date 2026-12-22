@@ -1,5 +1,39 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1555290",
+  "titulo": "Monitor gaming - ASUS TUF VG328QA1A, 31.5\", Full-HD, 1 ms, 170Hz, Extreme Low Motion Blur™, Altavoces integrados, Negro,",
+  "precio": 194.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1555290)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-asus-vg328qa1a-315-full-hd-170hz-extreme-low-motion-blurtm-negro-1555290.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_106728361/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "4711081983767",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0affcfb7",
+  "slug": "monitor-gaming-asus-tuf-vg328qa1a-31-5-full-hd-1-ms-170hz-ex-0affcfb7",
+  "precio_ref": 249.85,
+  "ref": "tienda",
+  "descuento": 22,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    249.85
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T17:34:01.603401+00:00",
+  "desde": "2026-12-17",
+  "ahorro": 55.85,
+  "puntos": 88.9,
+  "publicado": "2026-12-22T18:34:03.143641+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "5061005357419",
   "titulo": "The Cat in the Hat: Caos En El Chaparron PS4 (SP)",
@@ -17456,32 +17490,5 @@
   "ahorro": 21.0,
   "puntos": 104.5,
   "publicado": "2026-12-08T11:03:35.038675+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1565763",
-  "titulo": "Auriculares gaming - Razer Blackshark V2 X, Diafragmas 50 mm TriForce, Micrófono Cardioide, Jack 3.5 mm, Blanco",
-  "precio": 39.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1565763)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-razer-blackshark-v2-x-diafragmas-50-mm-triforce-microfono-cardioide-jack-35-mm-blanco-1565763.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_135265322/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8886419379836",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "679355a1",
-  "slug": "auriculares-gaming-razer-blackshark-v2-x-diafragmas-50-mm-tr-679355a1",
-  "precio_ref": 70.4,
-  "ref": "historial",
-  "descuento": 43,
-  "minimo_historico": true,
-  "visto": "2026-12-08T05:18:26.505214+00:00",
-  "desde": "2026-12-07",
-  "ahorro": 30.41,
-  "puntos": 148.2,
-  "publicado": "2026-12-08T09:41:02.473368+01:00"
  }
 ]
