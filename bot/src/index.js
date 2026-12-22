@@ -196,8 +196,11 @@ function textoPapeletas(pp, enlace) {
     `El ${SORTEO.textoSorteo} sacamos el ganador en directo con random.org. Bases: https://botingamer.es/sorteo/`;
 }
 
-async function sorteoApuntar(env, chat, from) {
+async function sorteoApuntar(env, chat, from, origen = "") {
   const ahora = Date.now();
+  // origen («meta»…): viene de un anuncio (t.me/BotinGamerBot?start=sorteo_meta); se guarda para medirlo
+  if (origen && !(await env.ALERTAS.get("so:" + chat))) { await env.ALERTAS.put("so:" + chat, origen); await sumar(env, "sorteo:start:" + origen); }
+  origen = origen || (await env.ALERTAS.get("so:" + chat)) || "";
   if (ahora < SORTEO.inicio) return plano(env, chat, "🎁 El sorteo de Navidad aún no ha empezado. ¡Atento al canal @BotinGamer!");
   const clave = "sp:" + chat;
   let p = await env.ALERTAS.get(clave, "json");
@@ -213,7 +216,7 @@ async function sorteoApuntar(env, chat, from) {
   if (dentro === null) return plano(env, chat, "Ahora mismo no puedo comprobarlo. Prueba otra vez en un rato, por favor.");
   if (!dentro) {
     return plano(env, chat, "🎁 Para participar en el sorteo de " + SORTEO.premio + " primero únete al canal y luego vuelve a pulsar el botón 👇", {
-      reply_markup: { inline_keyboard: [[{ text: "1️⃣ Unirme a @BotinGamer", url: "https://t.me/BotinGamer" }], [{ text: "2️⃣ Ya estoy dentro: apúntame", callback_data: "sorteo" }]] },
+      reply_markup: { inline_keyboard: [[{ text: "1️⃣ Unirme a @BotinGamer", url: (origen === "meta" && (await env.ALERTAS.get("enlace:Sorteo Meta"))) || "https://t.me/BotinGamer" }], [{ text: "2️⃣ Ya estoy dentro: apúntame", callback_data: "sorteo" }]] },
     });
   }
   if (!p) {
@@ -222,6 +225,7 @@ async function sorteoApuntar(env, chat, from) {
     p = { nombre: (from && from.first_name) || "", usuario: (from && from.username) || "", enlace: r.result.invite_link, invitados: [], alta: new Date().toISOString() };
     await env.ALERTAS.put(clave, JSON.stringify(p));
     await sumar(env, "sorteo:apuntados");
+    if (origen) { p.origen = origen; await env.ALERTAS.put(clave, JSON.stringify(p)); await sumar(env, "sorteo:apuntados:" + origen); }
   }
   const pp = await papeletas(env, chat, p);
   const compartir = "https://t.me/share/url?url=" + encodeURIComponent(p.enlace) +
@@ -351,7 +355,7 @@ async function sorteoAdmin(env, chat, orden, arg) {
     const inv = lista.reduce((a, [, p]) => a + p.invitados.length, 0);
     const top = lista.sort((a, b) => b[1].invitados.length - a[1].invitados.length).slice(0, 5)
       .map(([id, p]) => `• ${p.usuario ? "@" + p.usuario : p.nombre || id}: ${p.invitados.length}`).join("\n");
-    return plano(env, chat, `🎁 Sorteo de Navidad\nApuntados: ${lista.length}\nAmigos invitados (siguen en el canal): ${inv}\n\nQuién más invita:\n${top || "—"}`);
+    return plano(env, chat, `🎁 Sorteo de Navidad\nApuntados: ${lista.length}\nAmigos invitados (siguen en el canal): ${inv}\nDesde el anuncio de Meta: ${(await env.ALERTAS.get("sorteo:start:meta")) || 0} abren el bot, ${(await env.ALERTAS.get("sorteo:apuntados:meta")) || 0} se apuntan, ${(await env.ALERTAS.get("alta:Sorteo Meta")) || 0} entran al canal\n\nQuién más invita:\n${top || "—"}`);
   }
   if (orden === "/sorteo_lista") {
     if (Date.now() < SORTEO.fin) return plano(env, chat, "Aún no ha terminado el plazo (" + SORTEO.textoFin + ").");
@@ -375,7 +379,7 @@ async function comando(env, chat, texto, from) {
   const arg = resto.join(" ");
   const orden = cmd.toLowerCase().replace(/@\w+$/, "");
 
-  if (orden === "/sorteo" || orden === "/papeletas" || (orden === "/start" && arg === "sorteo")) return sorteoApuntar(env, chat, from);
+  if (orden === "/sorteo" || orden === "/papeletas" || (orden === "/start" && /^sorteo(_\w+)?$/.test(arg))) return sorteoApuntar(env, chat, from, arg.startsWith("sorteo_") ? arg.slice(7) : "");
   if (["/sorteo_estado", "/sorteo_lista", "/sorteo_numero"].includes(orden) && esAdmin(env, chat)) return sorteoAdmin(env, chat, orden, arg);
 
   if (orden === "/start") {
@@ -1177,7 +1181,7 @@ async function rutasTiktok(env, url, req) {
 // ---------- enlaces de invitación con nombre (para medir anuncios) ----------
 // 14-dic-2026: cada anuncio lleva su propio enlace de invitación al canal; al entrar alguien por él,
 // Telegram manda un chat_member con invite_link.name y aquí se cuenta (KV «alta:<nombre>», «alta:<nombre>:<día>»).
-const ENLACES = ["Meta ads", "Google ads"];   // se crean solos (una vez) y se guardan en KV «enlace:<nombre>»
+const ENLACES = ["Meta ads", "Google ads", "Sorteo Meta"];   // «Sorteo Meta»: anuncio del sorteo (22-dic-2026); se crean solos (una vez) y se guardan en KV «enlace:<nombre>»
 
 const hoyMadrid = () => new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Madrid" });
 const sumar = async (env, clave) => env.ALERTAS.put(clave, String((parseInt(await env.ALERTAS.get(clave), 10) || 0) + 1));
