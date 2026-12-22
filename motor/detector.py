@@ -124,8 +124,8 @@ def analizar(productos: list[Producto]) -> list[dict]:
         cup = cupon_aliexpress(p.precio) if p.tienda == "AliExpress" and not p.cupon else None
         precio = round(p.precio - cup["descuento"], 2) if cup else p.precio
         referencia = p.precio_antes if p.precio_antes and p.precio_antes > p.precio else None
-        if referencia is None and p.tienda == "AliExpress" and previos_30:
-            # AliExpress no da un «antes» fiable: el más bajo que vimos en los 30 días anteriores (el «antes» legal)
+        if referencia is None and p.tienda in ("AliExpress", "TodoConsolas") and previos_30:
+            # ni AliExpress ni el catálogo de TodoConsolas dan un «antes» fiable: el más bajo que vimos en los 30 días anteriores (el «antes» legal)
             minimo_30 = min(previos_30)
             referencia = minimo_30 if minimo_30 > p.precio else None
         if referencia is None and len(precios) >= 3:

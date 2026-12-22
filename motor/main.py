@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 from collections import Counter
 
 from motor import config, consolas, corregir, detector, externos, gratis, indexnow, facebook, joyas, segunda, retro, stock, telegram, web, whatsapp, youtube
-from motor.fuentes import aliexpress, awin, instantgaming, manuales, playasia, stock_web, tiendas_extra, tradedoubler, wallapop
+from motor.fuentes import aliexpress, awin, instantgaming, manuales, playasia, stock_web, tiendas_extra, todoconsolas, tradedoubler, wallapop
 
 COLA = config.DATOS / "cola.json"
 ACTUALES = config.DATOS / "actuales.json"   # catálogo de chollos vigentes para la web (no se versiona)
@@ -83,10 +83,16 @@ def leer_fuentes():
         productos += instantgaming.leer()
     except Exception as e:
         print(f"[fuentes] Instant Gaming falló: {type(e).__name__}")
-    try:  # Amazon, Carrefour y TodoConsolas (cada ~2 h, con proxy)
+    try:  # catálogo de Awin, sin proxy
+        leidos = todoconsolas.leer()
+        productos += leidos
+        FEED_COMPLETO.update(p.tienda for p in leidos)
+    except Exception as e:
+        print(f"[fuentes] TodoConsolas falló: {type(e).__name__}")
+    try:  # Amazon y Carrefour (cada ~2 h, con proxy)
         productos += tiendas_extra.leer()
     except Exception as e:
-        print(f"[fuentes] Amazon/Carrefour/TodoConsolas fallaron: {type(e).__name__}: {e}")
+        print(f"[fuentes] Amazon/Carrefour fallaron: {type(e).__name__}: {e}")
     try:  # novedades de Switch en Play-Asia: las deja en propuestos.json, que lee manuales
         playasia.planificar()
     except Exception as e:

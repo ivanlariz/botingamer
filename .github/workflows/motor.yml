@@ -81,7 +81,7 @@ jobs:
         if: inputs.prueba_retro
         run: python -m motor.main prueba_retro
 
-      # catálogos de TradeDoubler ya bajados: solo dejan 3 descargas por versión cada 24 h
+      # catálogos ya bajados de TradeDoubler (solo dejan 3 descargas por versión cada 24 h) y TodoConsolas
       - uses: actions/cache/restore@v4
         if: ${{ !inputs.prueba && !inputs.prueba_retro }}
         continue-on-error: true
@@ -96,11 +96,11 @@ jobs:
 
       # con always(): si la pasada falla después de bajar un catálogo, la descarga no se pierde
       - uses: actions/cache/save@v4
-        if: ${{ always() && !inputs.prueba && !inputs.prueba_retro && hashFiles('cache/tradedoubler.json.gz') != '' }}
+        if: ${{ always() && !inputs.prueba && !inputs.prueba_retro && hashFiles('cache/**') != '' }}
         continue-on-error: true
         with:
           path: cache
-          key: tradedoubler-${{ hashFiles('cache/tradedoubler.json.gz') }}
+          key: tradedoubler-${{ hashFiles('cache/**') }}
 
       # la web va a GitHub Pages como artefacto (no se guarda en git); deploy-pages
       # espera a que esté publicada, así el post nunca enlaza a una ficha que aún no existe

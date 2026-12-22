@@ -59,6 +59,8 @@ def de_feeds(productos) -> list[dict]:
     trae también lo agotado, así que se confirma con su API."""
     salida = []
     for p in productos:
+        if p.tienda == "TodoConsolas":
+            continue   # su catálogo es de una vez al día: el stock se mira en la ficha (stock_web)
         modelo = modelo_de(p.titulo)
         if (not modelo or p.manual or p.precio < 300 or NO_CONSOLA.search(p.titulo)
                 or "consola" not in f"{p.titulo} {p.categoria}".lower()):

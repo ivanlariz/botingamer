@@ -6,33 +6,28 @@ Avisa de tres cosas (petición del usuario, 6-dic-2026):
   - bajadas: el precio cae bastante por debajo del PVP.
 Cada post compara tiendas: ❌ PVP y ✅ el precio de cada tienda donde lo hemos visto (mismo EAN).
 
-La base es el buscador de TodoConsolas (PrestaShop): el listado da nombre, precio, PVPR, imagen y el EAN
-al final de la URL; la ficha da la disponibilidad (schema.org PreOrder/InStock/OutOfStock) y la fecha de
-salida («RESERVA dd/mm/aa»). Para no gastar proxy, se revisa una vez por hora: el listado entero, la
-ficha de lo nuevo y unas pocas fichas de lo agotado o en reserva (por turnos).
+La base es el catálogo de TodoConsolas en Awin (motor/fuentes/todoconsolas.py), que se renueva una vez al
+día; desde el 22-dic-2026 ya no se lee su web con el proxy, salvo la ficha de una reserva nueva para saber
+la fecha de salida («RESERVA dd/mm/aa»): si no contesta, el aviso sale sin fecha.
 Estado en datos/retro.json; la primera vez solo se apunta lo que hay (sin avisos), salvo las reservas
 abiertas, que se van publicando poco a poco.
 """
 import html
 import json
 import re
-import time
 from datetime import datetime, timedelta, timezone
 
 import requests
 
 from motor import config, detector, telegram
+from motor.fuentes import todoconsolas
 from motor.fuentes.stock_web import CON_PROXY, PROXY, cffi
 
 ESTADO = config.DATOS / "retro.json"
 PENDIENTES = config.DATOS / "retro_pendientes.json"
 
-BUSQUEDAS = ["evercade"]                 # búsquedas en TodoConsolas (se pueden añadir más marcas)
+BUSCADOS = re.compile(r"evercade|hyper mega tech|super pocket", re.I)
 NO_VALE = re.compile(r"reacondicionad|funda|protector|set \d+ fundas", re.I)
-CADA_MINUTOS = 55                        # una revisión por hora
-FICHAS_POR_PASADA = 6                    # fichas de lo agotado / en reserva que se releen cada vez
-NUEVAS_POR_PASADA = 12                   # fichas de productos nuevos (la tienda corta con 429 si se piden muchas)
-PAUSA = 4.0                              # segundos entre fichas
 REBAJA_MINIMA = 20                       # % bajo el PVP para avisar de bajada
 DIAS_SIN_REPETIR = 7
 MAX_PENDIENTES = 20
@@ -75,32 +70,17 @@ def _num(txt: str | None) -> float | None:
     return float(m.group(0).replace(".", "").replace(",", ".")) if m else None
 
 
-def listado(s) -> dict[str, dict]:
-    """EAN -> producto, de todas las páginas del buscador."""
+def listado(filas: list[dict]) -> dict[str, dict]:
+    """EAN -> producto nuevo del catálogo, con su estado: reserva, stock o agotado."""
     vistos = {}
-    for q in BUSQUEDAS:
-        for pag in range(1, 11):
-            t = _get(s, f"https://www.todoconsolas.com/busqueda?s={q}&page={pag}")
-            if not t:
-                break
-            bloques = re.split(r"<article[^>]*js-product-miniature", t)[1:]
-            if not bloques:
-                break
-            for b in bloques:
-                u = re.search(r'href="(https://www\.todoconsolas\.com/[^"]+-(\d{8,14})\.html)"', b)
-                n = re.search(r'itemprop="name">([^<]+)', b)
-                pr = re.search(r'itemprop="price"[^>]*content="([^"]+)"', b)
-                if not (u and n and pr):
-                    continue
-                nombre = html.unescape(n.group(1)).strip()
-                if NO_VALE.search(nombre):
-                    continue
-                img = re.search(r'data-full-size-image-url\s*=\s*"([^"]+)"', b) or re.search(r'<img src\s*=\s*"([^"]+)"', b)
-                pvp = re.search(r'striketh[^>]*>([^<]+)', b)
-                vistos[u.group(2)] = {"nombre": nombre, "url": u.group(1), "precio": _num(pr.group(1)),
-                                      "pvp": _num(pvp.group(1)) if pvp else None, "imagen": img.group(1) if img else ""}
-            if len(bloques) < 24:
-                break
+    for f in filas:
+        nombre = html.unescape(f["product_name"] or "").strip()
+        precio, ean = todoconsolas._num(f["search_price"]), todoconsolas.ean(f)
+        if f["condition"] != "new" or not ean or not precio or not BUSCADOS.search(nombre) or NO_VALE.search(nombre):
+            continue
+        vistos[ean] = {"nombre": nombre, "url": f["merchant_deep_link"], "precio": precio,
+                       "pvp": todoconsolas._num(f["rrp_price"]), "imagen": f["merchant_image_url"],
+                       "estado": "agotado" if f["in_stock"] != "1" else "reserva" if f.get("pre_order") == "1" else "stock"}
     return vistos
 
 
@@ -142,7 +122,7 @@ def _otras_tiendas(productos, ean: str) -> list[dict]:
     """El mismo EAN en los feeds de la pasada (Xtralife, MediaMarkt...): sin peticiones extra."""
     mejor = {}
     for p in productos or []:
-        if p.ean and p.ean.lstrip("0") == ean.lstrip("0") and p.precio:
+        if p.tienda != "TodoConsolas" and p.ean and p.ean.lstrip("0") == ean.lstrip("0") and p.precio:
             if p.tienda not in mejor or p.precio < mejor[p.tienda]["precio"]:
                 mejor[p.tienda] = {"tienda": p.tienda, "precio": p.precio, "url": p.url_afiliado}
     return list(mejor.values())
@@ -164,51 +144,35 @@ def _aviso(tipo: str, ean: str, e: dict, s, productos) -> dict:
 
 
 def revisar(productos=None, forzar: bool = False):
-    """Una vez por hora: lee TodoConsolas, compara con lo visto y deja los avisos en retro_pendientes.json."""
+    """Con cada copia nueva del catálogo: compara con lo visto y deja los avisos en retro_pendientes.json."""
     estado = detector.cargar(ESTADO, {})
-    ultima = estado.get("_ultima")
-    if not forzar and ultima and _ahora() - datetime.fromisoformat(ultima) < timedelta(minutes=CADA_MINUTOS):
+    filas = todoconsolas.filas()
+    if not filas or (not forzar and estado.get("_catalogo") == todoconsolas.cuando()):
         return
+    actual = listado(filas)
+    if len(actual) < 20:
+        print(f"[retro] catálogo raro ({len(actual)} productos): se deja para la próxima")
+        return
+    claves = {k.lstrip("0"): k for k in estado if not k.startswith("_")}   # los EAN ya vistos, tal como estaban
+    actual = {claves.get(k, k): e for k, e in actual.items()}
     s = _sesion()
-    try:
-        actual = listado(s)
-    except Frenado:
-        print("[retro] TodoConsolas pide calma (429) en el listado: se deja para la próxima pasada")
-        return
-    if not actual:
-        print("[retro] TodoConsolas no devolvió nada")
-        return
-    primera = not estado.get("_base")   # hasta tener la ficha de todo, solo se avisa de reservas
+    primera = not estado.get("_base")   # la primera vez solo se avisa de reservas
     avisos = []
-
-    # 1) fichas a leer: lo nuevo (o sin ficha aún) + unas pocas de lo ya visto, por turnos
-    nuevos = [ean for ean in actual if not estado.get(ean, {}).get("estado")][:NUEVAS_POR_PASADA]
-    viejos = sorted((ean for ean in actual if ean in estado), key=lambda k: estado[k].get("revisado", ""))
-    # sobre todo lo agotado (puede volver) y lo que está en reserva; y algo de lo que está en stock (puede agotarse)
-    turno = [k for k in viejos if estado[k].get("estado") in ("agotado", "reserva")][:FICHAS_POR_PASADA - 2]
-    turno += [k for k in viejos if k not in turno][:FICHAS_POR_PASADA - len(turno)]
-    leidas = 0
-    try:
-        for ean in nuevos + turno:
-            if leidas:
-                time.sleep(PAUSA)
-            f = ficha(s, actual[ean]["url"])
-            leidas += 1
-            if f:
-                actual[ean].update(f)
-                actual[ean]["revisado"] = _ahora().isoformat()
-    except Frenado:
-        print(f"[retro] TodoConsolas pide calma (429) tras {leidas} fichas: el resto, en la próxima pasada")
+    nuevos = [ean for ean in actual if not estado.get(ean, {}).get("estado")]
+    for ean in nuevos:
+        if actual[ean]["estado"] == "reserva":
+            try:
+                actual[ean]["salida"] = (ficha(s, actual[ean]["url"]) or {}).get("salida", "")
+            except Frenado:
+                pass
+    for k, e in estado.items():   # lo que ya no viene en el catálogo está agotado
+        if not k.startswith("_") and k not in actual and e.get("estado"):
+            e["estado"] = "agotado"
 
     for ean, e in actual.items():
         previo = estado.get(ean, {})
-        e.setdefault("estado", previo.get("estado", ""))
         e.setdefault("salida", previo.get("salida", ""))
-        e.setdefault("revisado", previo.get("revisado", ""))
         e["avisado"] = previo.get("avisado", {})
-        if not e["estado"]:
-            estado[ean] = e
-            continue
         tipo = None
         if not previo.get("estado"):
             # nuevo en la tienda: si sale en reserva es la novedad que esperan los coleccionistas
@@ -233,15 +197,14 @@ def revisar(productos=None, forzar: bool = False):
         estado[ean] = e
 
     estado["_ultima"] = _ahora().isoformat()
-    if not estado.get("_base") and all(e.get("estado") for e in actual.values()):
-        estado["_base"] = _ahora().isoformat()   # ya conocemos todo: desde ahora se avisa de todo
+    estado["_catalogo"] = todoconsolas.cuando()
+    estado.setdefault("_base", _ahora().isoformat())
     detector.guardar(ESTADO, estado)
     if avisos:
         pend = detector.cargar(PENDIENTES, []) + avisos
         detector.guardar(PENDIENTES, pend[-MAX_PENDIENTES:])
     cuenta = {k: sum(1 for e in actual.values() if e.get("estado") == k) for k in ("reserva", "stock", "agotado")}
-    print(f"[retro] {len(actual)} productos ({cuenta}), {len(nuevos)} nuevos, "
-          f"{len(turno)} fichas por turno, {len(avisos)} avisos")
+    print(f"[retro] {len(actual)} productos ({cuenta}), {len(nuevos)} nuevos, {len(avisos)} avisos")
 
 
 # ---------- Telegram ----------

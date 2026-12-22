@@ -10,28 +10,20 @@ Además, tres veces al día en el canal retro, una selección de juegos retro po
 Antes de publicar se abre la ficha: si ya se ha vendido o tiene taras no sale, y se dice si está completo
 o es solo el juego. Estado en datos/segunda.json; cola en datos/segunda_pendientes.json.
 """
-import csv
-import gzip
 import hashlib
 import html
-import io
 import json
 import re
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-import requests
-
 from motor import config, detector, telegram
-from motor.fuentes import awin
+from motor.fuentes import awin, todoconsolas
 
-FEED = 101515
 ESTADO = config.DATOS / "segunda.json"
 PENDIENTES = config.DATOS / "segunda_pendientes.json"
 CADA_HORAS = 6
 FILAS: list[dict] = []   # última lectura del catálogo en esta pasada (la usa motor/externos.py)
-COLUMNAS = ("aw_product_id,aw_deep_link,merchant_deep_link,merchant_image_url,merchant_category,product_type,ean,"
-            "product_name,search_price,rrp_price,in_stock,pre_order,condition,merchant_product_id")
 
 BAJADA, FRENTE_A_NUEVO, REACONDICIONADO = 15, 30, 25   # % mínimo de cada tipo
 AHORRO_MINIMO = 5.0
@@ -60,14 +52,6 @@ def _limpio(nombre: str) -> tuple[str, str]:
     nombre = re.sub(r"^Reacondicionado:\s*", "", html.unescape(nombre)).strip()
     m = re.search(r"\s*\((SP|UK|USA|JP|FR|DE|IT|PT|EU)\)\s*$", nombre)
     return (nombre[: m.start()], EDICION[m.group(1)]) if m else (nombre, "")
-
-
-def descargar() -> list[dict]:
-    url = awin.URL.replace(awin.COLUMNAS.replace(",", "%2C"), COLUMNAS.replace(",", "%2C"))
-    r = requests.get(url.format(clave=config.AWIN_FEED_KEY, fid=FEED), timeout=180)
-    r.raise_for_status()
-    datos = gzip.decompress(r.content) if r.content[:2] == b"\x1f\x8b" else r.content
-    return list(csv.DictReader(io.StringIO(datos.decode("utf-8-sig", "replace"))))
 
 
 def _ean(txt: str) -> str:
@@ -162,7 +146,7 @@ def revisar(productos=None, forzar: bool = False) -> None:
     ultima = estado.get("ultima")
     if not forzar and ultima and detector.ahora() - datetime.fromisoformat(ultima) < timedelta(hours=CADA_HORAS):
         return
-    filas = descargar()
+    filas = todoconsolas.filas(horas=3)   # la copia que comparten todos los que usan el catálogo
     if len(filas) < 1000:
         print(f"[segunda] catálogo raro ({len(filas)} filas): se deja para la próxima")
         return

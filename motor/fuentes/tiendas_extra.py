@@ -4,7 +4,7 @@
     precio tachado que muestra la propia Amazon («Recomendado» o «Mediano»). Enlace con nuestra etiqueta.
   - Carrefour: la categoría de videojuegos y las ofertas de consolas; solo lo que vende Carrefour (no el
     marketplace) y con precio tachado. Aún sin afiliación: enlace normal y sin #publi.
-  - TodoConsolas: su página de «bajadas de precio» (PrestaShop), con PVP tachado y EAN. Afiliación por Awin (22-dic-2026).
+TodoConsolas ya no se lee aquí: va por su catálogo de Awin (motor/fuentes/todoconsolas.py, 22-dic-2026).
 
 Estas páginas se leen con el proxy residencial (las IP de GitHub están bloqueadas) y pesan ~1 MB cada una,
 así que solo se descargan cada CADA_MINUTOS; entre medias se reutiliza la última lectura (datos/tiendas_extra.json).
@@ -44,9 +44,6 @@ CARREFOUR = [
     "https://www.carrefour.es/gaming/consolas/oferta-consolas-ps5/cat33130256/c",
     "https://www.carrefour.es/gaming/consolas/oferta-consolas-switch/cat33130344/c",
 ]
-TODOCONSOLAS = "https://www.todoconsolas.com/index.php?controller=prices-drop&page={p}"
-TODOCONSOLAS_PAGINAS = 6
-
 CONSOLA = re.compile(r"\bconsola\b", re.I)
 ACCESORIO = re.compile(r"mando|auricular|cascos|rat[oó]n|teclado|funda|cargador|cable|volante|soporte|base de carga|"
                        r"tarjeta|micro ?sd|alfombrilla|silla|webcam|micr[oó]fono|joy-?con|protector", re.I)
@@ -156,48 +153,17 @@ def carrefour(s) -> list[Producto]:
     return productos
 
 
-def todoconsolas(s) -> list[Producto]:
-    from motor.blog import enlace_afiliado
-    productos, vistos = [], set()
-    for p in range(1, TODOCONSOLAS_PAGINAS + 1):
-        t = _get(s, "TodoConsolas", TODOCONSOLAS.format(p=p))
-        if not t:
-            break
-        bloques = re.split(r"<(?:article|div)[^>]*js-product-miniature", t)[1:]
-        for b in bloques:
-            u = re.search(r'href="(https://www\.todoconsolas\.com/[^"]+?-(\d{8,14})\.html)"', b)
-            n = re.search(r'itemprop="name"[^>]*>(?:<a[^>]*>)?([^<]+)', b)
-            pr = re.search(r'itemprop="price"[^>]*content="([^"]+)"', b) or re.search(r'class="price"[^>]*>([^<]+)', b)
-            pvp = re.search(r"striketh[^>]*>([^<]+)", b) or re.search(r"regular-price[^>]*>([^<]+)", b)
-            if not (u and n and pr and pvp) or u.group(2) in vistos:
-                continue
-            titulo = html.unescape(n.group(1)).strip()
-            if NO_VALE.search(titulo):
-                continue
-            img = re.search(r'data-full-size-image-url\s*=\s*"([^"]+)"', b) or re.search(r'<img src\s*=\s*"([^"]+)"', b)
-            vistos.add(u.group(2))
-            productos.append(Producto(
-                tienda="TodoConsolas", id_tienda=u.group(2), titulo=titulo,
-                precio=_num(pr.group(1)), precio_antes=_num(pvp.group(1)), ean=u.group(2).zfill(13),
-                url_afiliado=enlace_afiliado(u.group(1))[0], imagen=img.group(1) if img else "",
-                categoria=_categoria(titulo), plataforma=_plataforma(titulo),
-            ))
-        if len(bloques) < 24:
-            break
-    return productos
-
-
 def leer(forzar: bool = False) -> list[Producto]:
     cache = detector.cargar(CACHE, {})
     ahora = datetime.now(timezone.utc)
     if not forzar and cache.get("cuando") and \
             ahora - datetime.fromisoformat(cache["cuando"]) < timedelta(minutes=CADA_MINUTOS):
-        productos = [Producto(**p) for p in cache["productos"]]
+        productos = [Producto(**p) for p in cache["productos"] if p["tienda"] != "TodoConsolas"]
         print(f"[tiendas extra] {len(productos)} productos de la última lectura ({cache['cuando'][11:16]} UTC)")
         return productos
     s = _sesion()
     productos, cuenta = [], {}
-    for nombre, leer_tienda in [("Amazon", amazon), ("Carrefour", carrefour), ("TodoConsolas", todoconsolas)]:
+    for nombre, leer_tienda in [("Amazon", amazon), ("Carrefour", carrefour)]:
         try:
             lista = [p for p in leer_tienda(s) if p.precio]
         except Exception as e:   # una tienda caída no para las demás
