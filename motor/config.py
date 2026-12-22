@@ -105,7 +105,7 @@ TD_SITIO = 3510234
 # enlaces del blog a esa tienda se convierten solos en enlaces de afiliado.
 AWIN_ID = 1306523
 AFILIADOS_AWIN = {
-    "game.es": (131155, False), "carrefour.es": (25399, True), "todoconsolas.com": (106903, False),
+    "game.es": (131155, False), "carrefour.es": (25399, True), "todoconsolas.com": (106903, True),
     "pccomponentes.com": (20982, False), "wakkap.com": (17091, True),
 }
 AMAZON_TAG = "botingamer-21"
@@ -125,11 +125,11 @@ DESCUENTO_MAXIMO = 90        # por encima, casi siempre es un error del feed
 PRECIO_MINIMO = 5.0          # descarta baratijas
 # productos que no se publican (ni canal ni web): tienda -> regex del título («*» = todas las tiendas)
 # tiendas que salen sin enlace de afiliado (aún no aprobadas): su post no lleva #publi
-SIN_AFILIACION = {"TodoConsolas"}   # Carrefour aprobado en Awin el 10-dic-2026
+SIN_AFILIACION = set()   # aprobadas en Awin: Carrefour (10-dic-2026) y TodoConsolas (22-dic-2026)
 # Orden entre tiendas (petición 10-dic-2026): primero Carrefour (afiliado ya aprobado) y al final las
 # que aún no nos han aceptado en Awin. Al aprobar una, sácala de TIENDAS_SIN_APROBAR.
 TIENDAS_PRIORITARIAS = {"Carrefour"}
-TIENDAS_SIN_APROBAR = {"GAME", "TodoConsolas", "PcComponentes"}   # Fnac nos rechazó (14-dic-2026)
+TIENDAS_SIN_APROBAR = {"GAME", "PcComponentes"}   # Fnac nos rechazó (14-dic-2026)
 
 
 def rango_tienda(tienda: str) -> int:

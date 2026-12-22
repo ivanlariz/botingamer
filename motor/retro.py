@@ -149,7 +149,8 @@ def _otras_tiendas(productos, ean: str) -> list[dict]:
 
 
 def _aviso(tipo: str, ean: str, e: dict, s, productos) -> dict:
-    tiendas = [{"tienda": "TodoConsolas", "precio": e["precio"], "url": e["url"]}]
+    from motor.blog import enlace_afiliado
+    tiendas = [{"tienda": "TodoConsolas", "precio": e["precio"], "url": enlace_afiliado(e["url"])[0]}]
     tiendas += _otras_tiendas(productos, ean)
     try:
         a = amazon(s, ean, e["nombre"])
@@ -277,7 +278,7 @@ def texto(a: dict) -> str:
         l.append("⚠️ Las tiradas de Evercade suelen agotarse: si lo quieres, resérvalo pronto.")
     elif a["tipo"] == "stock":
         l.append("⚠️ Estaba agotado: suele durar poco.")
-    # #publi solo si algún botón lleva enlace de afiliado (TodoConsolas aún no está aprobada en Awin)
+    # #publi solo si algún botón lleva enlace de afiliado (TodoConsolas: aprobada en Awin el 22-dic-2026)
     afiliado = config.AFILIADOS_AWIN.get("todoconsolas.com", (0, False))[1]
     if afiliado or any(t["tienda"] != "TodoConsolas" for t in a["tiendas"][:3]):
         l += ["", "#publi #retro"]

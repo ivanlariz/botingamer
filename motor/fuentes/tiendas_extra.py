@@ -4,7 +4,7 @@
     precio tachado que muestra la propia Amazon («Recomendado» o «Mediano»). Enlace con nuestra etiqueta.
   - Carrefour: la categoría de videojuegos y las ofertas de consolas; solo lo que vende Carrefour (no el
     marketplace) y con precio tachado. Aún sin afiliación: enlace normal y sin #publi.
-  - TodoConsolas: su página de «bajadas de precio» (PrestaShop), con PVP tachado y EAN. Sin afiliación.
+  - TodoConsolas: su página de «bajadas de precio» (PrestaShop), con PVP tachado y EAN. Afiliación por Awin (22-dic-2026).
 
 Estas páginas se leen con el proxy residencial (las IP de GitHub están bloqueadas) y pesan ~1 MB cada una,
 así que solo se descargan cada CADA_MINUTOS; entre medias se reutiliza la última lectura (datos/tiendas_extra.json).
@@ -157,6 +157,7 @@ def carrefour(s) -> list[Producto]:
 
 
 def todoconsolas(s) -> list[Producto]:
+    from motor.blog import enlace_afiliado
     productos, vistos = [], set()
     for p in range(1, TODOCONSOLAS_PAGINAS + 1):
         t = _get(s, "TodoConsolas", TODOCONSOLAS.format(p=p))
@@ -178,7 +179,7 @@ def todoconsolas(s) -> list[Producto]:
             productos.append(Producto(
                 tienda="TodoConsolas", id_tienda=u.group(2), titulo=titulo,
                 precio=_num(pr.group(1)), precio_antes=_num(pvp.group(1)), ean=u.group(2).zfill(13),
-                url_afiliado=u.group(1), imagen=img.group(1) if img else "",
+                url_afiliado=enlace_afiliado(u.group(1))[0], imagen=img.group(1) if img else "",
                 categoria=_categoria(titulo), plataforma=_plataforma(titulo),
             ))
         if len(bloques) < 24:
