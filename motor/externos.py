@@ -7,8 +7,10 @@ Qué productos: datos/externos.json = [{"sku", "tienda", "id"}].
   - TodoConsolas: de su catálogo (motor/segunda.py lo baja cada 6 h) y, entre medias, abriendo fichas de
     una en una, porque casi todo son unidades sueltas y su web corta (429) si se pide mucho seguido.
   - AliExpress: detalle de esos productos por la API, cada 3 h.
+  - eBay: cada anuncio por la API oficial, cada 3 h. Son piezas únicas: vendido o retirado = fuera.
 Un catálogo que llega vacío o a medias no toca nada: se quedan los últimos datos buenos.
 """
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 
 import requests
@@ -22,6 +24,10 @@ WEB = "https://retrodelnorte.dosmedia.com"   # cambiar cuando la tienda pase a r
 MINIMO = {"TodoConsolas": 10000, "Wakkap": 5000, "Xtralife": 1000}   # menos filas = catálogo a medias
 HORAS_FICHA, FICHAS_POR_PASADA = 4, 2
 HORAS_ALI, FALTAS_ALI = 3, 3   # AliExpress a veces no devuelve un producto que sigue: hacen falta 3 seguidas
+
+
+HORAS_EBAY = 3
+EBAY = "https://api.ebay.com"
 
 
 def _hace(iso, horas) -> bool:
@@ -52,6 +58,33 @@ def _aliexpress(ids: list[str]) -> dict[str, float]:
         e = d.get("error_response") or {}
         print(f"[externos] AliExpress sin productos: {e.get('code') or r.get('resp_code')} {str(e.get('msg') or r.get('resp_msg'))[:90]}")
     return {str(p.get("product_id")): aliexpress._num(p.get("target_sale_price") or p.get("sale_price")) for p in productos}
+
+
+def _ebay(ids: list[str]) -> dict[str, tuple]:
+    """id -> (precio o None, a la venta). Lo que no se ha podido saber no sale: se queda como estaba."""
+    r = requests.post(f"{EBAY}/identity/v1/oauth2/token", auth=(config.EBAY_APP_ID, config.EBAY_CERT_ID), timeout=30,
+                      data={"grant_type": "client_credentials", "scope": f"{EBAY}/oauth/api_scope"})
+    r.raise_for_status()
+    cab = {"Authorization": "Bearer " + r.json()["access_token"], "X-EBAY-C-MARKETPLACE-ID": "EBAY_ES"}
+
+    def uno(i):
+        try:
+            r = requests.get(f"{EBAY}/buy/browse/v1/item/v1%7C{i}%7C0", headers=cab, timeout=30)
+            d = r.json()
+        except (requests.RequestException, ValueError):
+            return i, None
+        if r.status_code == 404:   # 11001: el anuncio ya no existe; cualquier otro 404 no dice nada
+            return i, (None, False) if any(e.get("errorId") == 11001 for e in d.get("errors") or []) else None
+        if r.status_code != 200 or d.get("price", {}).get("currency") != "EUR":
+            return i, None
+        fin = d.get("itemEndDate")
+        acabado = bool(fin) and datetime.fromisoformat(fin.replace("Z", "+00:00")) <= detector.ahora()
+        disp = (d.get("estimatedAvailabilities") or [{}])[0].get("estimatedAvailabilityStatus")
+        return i, (aliexpress._num(d["price"].get("value")),
+                   not acabado and disp != "OUT_OF_STOCK" and "FIXED_PRICE" in (d.get("buyingOptions") or []))
+
+    with ThreadPoolExecutor(5) as ex:
+        return {i: v for i, v in ex.map(uno, ids) if v}
 
 
 def revisar(leidos=None) -> None:
@@ -102,6 +135,22 @@ def revisar(leidos=None) -> None:
                     p.update(catalogo=p["faltas"] < FALTAS_ALI, visto=ahora)
         except Exception as e:
             print(f"[externos] AliExpress falló: {type(e).__name__}")
+
+    eb = [x for x in lista if x["tienda"] == "eBay"]
+    if eb and config.EBAY_APP_ID and config.EBAY_CERT_ID and _hace(datos.get("ebay"), HORAS_EBAY):
+        try:
+            visto = _ebay([x["id"] for x in eb])
+            if visto:
+                datos["ebay"] = ahora
+            for x in eb:
+                if x["id"] in visto:
+                    p, (precio, venta) = prods[x["sku"]], visto[x["id"]]
+                    if precio:
+                        p["precio"] = precio
+                    p.update(catalogo=venta, visto=ahora)
+            print(f"[externos] eBay: {len(visto)}/{len(eb)} anuncios leídos")
+        except Exception as e:
+            print(f"[externos] eBay falló: {type(e).__name__}")
 
     for p in prods.values():
         if "catalogo" in p:

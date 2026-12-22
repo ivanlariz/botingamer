@@ -77,6 +77,10 @@ AWIN_FEEDS = {
     39575: "Wakkap",   # aprobado 9-dic-2026
 }
 
+# eBay Developers (Browse API): precio y venta de las piezas de eBay de RetrodelNorte. Sin claves no se leen.
+EBAY_APP_ID = os.environ.get("EBAY_APP_ID", "").strip()
+EBAY_CERT_ID = os.environ.get("EBAY_CERT_ID", "").strip()
+
 # AliExpress Affiliates (Open Platform). Sin claves, la fuente no se lee.
 ALIEXPRESS_APP_KEY = os.environ.get("ALIEXPRESS_APP_KEY", "")
 ALIEXPRESS_APP_SECRET = os.environ.get("ALIEXPRESS_APP_SECRET", "")
