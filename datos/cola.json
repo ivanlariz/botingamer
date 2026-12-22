@@ -1,52 +1,6 @@
 [
  {
   "tienda": "Xtralife",
-  "id_tienda": "74725",
-  "titulo": "Final Fantasy VII Remake: Rebirth",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-74725)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffinal-fantasy-vii-remake-rebirth%2F74725)",
-  "precio_antes": 54.95,
-  "imagen": "https://static.xtralife.com/conversions/RJC5-Y3P9462678-fullhd_w1920_h1080_q75-finalfantasyxviirebirth-1694791619.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5021290098466",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "24c73dc1",
-  "slug": "final-fantasy-vii-remake-rebirth-24c73dc1",
-  "precio_ref": 54.95,
-  "ref": "pvp",
-  "descuento": 64,
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T05:48:46.898397+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ],
-   [
-    "2026-12-07",
-    54.95
-   ],
-   [
-    "2026-12-21",
-    19.99
-   ]
-  ],
-  "ahorro": 34.96,
-  "puntos": 229.3
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "105614",
   "titulo": "Battlefield 6",
   "precio": 19.99,
@@ -1937,6 +1891,49 @@
   ],
   "ahorro": 30.95,
   "puntos": 180.1
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_60264b2eb100343cb1b48cc9_used",
+  "titulo": "Ratchet y Clank Una Dimensión Aparte - PS5 - Standard - Used (segunda mano)",
+  "precio": 34.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998479972&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/60619a36a19e37fe1497e7ae/ratchet-clank-una-dimension-aparte-202121117104110-1.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "0711719826392",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c20371b0",
+  "slug": "ratchet-y-clank-una-dimension-aparte-ps5-standard-used-segun-c20371b0",
+  "precio_ref": 69.95,
+  "ref": "tienda",
+  "descuento": 50,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    69.95
+   ],
+   [
+    "MediaMarkt",
+    70.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T17:48:16.081258+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    34.9
+   ]
+  ],
+  "ahorro": 35.05,
+  "puntos": 179.2
  },
  {
   "tienda": "Xtralife",
@@ -4630,6 +4627,38 @@
    ]
   ],
   "ahorro": 30.05,
+  "puntos": 147.7
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "73101",
+  "titulo": "Teenage Mutant Ninja Turtles: Shredder's Revenge Signature Edition  - CIAB",
+  "precio": 39.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-73101)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fteenage-mutant-ninja-turtles-shredders-revenge-signature-edition-ciab%2F73101)",
+  "precio_antes": 69.99,
+  "imagen": "https://static.xtralife.com/conversions/2MCP-8D7Q398740-fullhd_w1920_h1080_q75-pctmntsignature-1654867617.png",
+  "categoria": "Juegos",
+  "plataforma": "PC",
+  "ean": "5060264377824",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3b458dfa",
+  "slug": "teenage-mutant-ninja-turtles-shredder-s-revenge-signature-ed-3b458dfa",
+  "precio_ref": 69.99,
+  "ref": "pvp",
+  "descuento": 43,
+  "minimo_historico": false,
+  "visto": "2026-12-22T17:48:15.808398+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    39.95
+   ]
+  ],
+  "ahorro": 30.04,
   "puntos": 147.7
  },
  {
