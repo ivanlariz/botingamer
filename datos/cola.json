@@ -11533,6 +11533,9 @@
   "envio_espana": false,
   "clave": "5f0dfd43",
   "slug": "nintendo-labo-set-de-personalizacion-5f0dfd43",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4770578/2512966_IMG_DEF.jpg?v=639322855093830000"
+  ],
   "precio_ref": 16.14,
   "ref": "tienda",
   "descuento": 57,
@@ -11544,7 +11547,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-22T11:18:43.222032+00:00",
+  "visto": "2026-12-22T23:34:03.413024+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -11553,10 +11556,7 @@
    ]
   ],
   "ahorro": 9.15,
-  "puntos": 132.1,
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4770578/2512966_IMG_DEF.jpg?v=639322855093830000"
-  ]
+  "puntos": 132.1
  },
  {
   "tienda": "Xtralife",
@@ -58052,48 +58052,6 @@
   "puntos": 58.0
  },
  {
-  "tienda": "PCbox",
-  "id_tienda": "78242",
-  "titulo": "ACCESORIO GAMEPAD KONTROLFREEK BY STEELSERIES Sports - Clutch Wht/Blk PS5 5100-PS5",
-  "precio": 10.84,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-78242)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2F5100-ps5-accesorio-gamepad-kontrolfreek-by-steelseries-sports---clutch-wht-blk-)",
-  "precio_antes": 10.84,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3569100/5100-PS5_IMG_DEF.jpg?v=639131258965930000",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "0810052985367",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ea116201",
-  "slug": "accesorio-gamepad-kontrolfreek-by-steelseries-sports-clutch-ea116201",
-  "precio_ref": 15.95,
-  "ref": "tienda",
-  "descuento": 32,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    15.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-22T11:18:43.482211+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    10.84
-   ]
-  ],
-  "ahorro": 5.11,
-  "puntos": 57.9,
-  "fotos": [
-   "https://static.xtralife.com/conversions/MYCX-4NP9578825-fullhd_w1920_h1080_q75-l-10261101-001jpg-1725878454.png"
-  ]
- },
- {
   "tienda": "Amazon",
   "id_tienda": "B0D4R1F2S1",
   "titulo": "Subsonic - Mando PS4 Inalámbrico para PS4, Slim, Pro y PC - Azul",
@@ -58127,6 +58085,48 @@
    ]
   ],
   "ahorro": 6.36,
+  "puntos": 57.9
+ },
+ {
+  "tienda": "PCbox",
+  "id_tienda": "78242",
+  "titulo": "ACCESORIO GAMEPAD KONTROLFREEK BY STEELSERIES Sports - Clutch Wht/Blk PS5 5100-PS5",
+  "precio": 10.84,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-78242)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2F5100-ps5-accesorio-gamepad-kontrolfreek-by-steelseries-sports---clutch-wht-blk-)",
+  "precio_antes": 10.84,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3569100/5100-PS5_IMG_DEF.jpg?v=639131258965930000",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0810052985367",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ea116201",
+  "slug": "accesorio-gamepad-kontrolfreek-by-steelseries-sports-clutch-ea116201",
+  "fotos": [
+   "https://static.xtralife.com/conversions/MYCX-4NP9578825-fullhd_w1920_h1080_q75-l-10261101-001jpg-1725878454.png"
+  ],
+  "precio_ref": 15.95,
+  "ref": "tienda",
+  "descuento": 32,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    15.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T23:34:03.645439+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    10.84
+   ]
+  ],
+  "ahorro": 5.11,
   "puntos": 57.9
  },
  {
@@ -67858,54 +67858,6 @@
   ]
  },
  {
-  "tienda": "PCbox",
-  "id_tienda": "2804",
-  "titulo": "ALFOMBRILLA NOX GAMING KROM KNOUT XL",
-  "precio": 14.19,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-2804)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fnxkromkntxl-alfombrilla-nox-gaming-krom-knout-xl)",
-  "precio_antes": 14.19,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/663400/NXKROMKNTXL_IMG_DEF.jpg?v=638516972775670000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8436532164224",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "12d43240",
-  "slug": "alfombrilla-nox-gaming-krom-knout-xl-12d43240",
-  "precio_ref": 19.47,
-  "ref": "historial",
-  "descuento": 27,
-  "minimo_historico": true,
-  "visto": "2026-12-22T11:18:43.486183+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-04",
-    19.82
-   ],
-   [
-    "2026-12-18",
-    14.19
-   ],
-   [
-    "2026-12-18",
-    22.02
-   ],
-   [
-    "2026-12-21",
-    19.12
-   ],
-   [
-    "2026-12-22",
-    14.19
-   ]
-  ],
-  "ahorro": 5.28,
-  "puntos": 49.6
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1665834",
   "titulo": "Xbox Series X S 007 First Light Edición Coleccionista + Máscara dorada",
@@ -71161,6 +71113,54 @@
   "puntos": 46.3
  },
  {
+  "tienda": "PCbox",
+  "id_tienda": "2804",
+  "titulo": "ALFOMBRILLA NOX GAMING KROM KNOUT XL",
+  "precio": 14.19,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-2804)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fnxkromkntxl-alfombrilla-nox-gaming-krom-knout-xl)",
+  "precio_antes": 14.19,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/663400/NXKROMKNTXL_IMG_DEF.jpg?v=638516972775670000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8436532164224",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "12d43240",
+  "slug": "alfombrilla-nox-gaming-krom-knout-xl-12d43240",
+  "precio_ref": 19.12,
+  "ref": "historial",
+  "descuento": 26,
+  "minimo_historico": true,
+  "visto": "2026-12-22T23:34:03.649432+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-04",
+    19.82
+   ],
+   [
+    "2026-12-18",
+    14.19
+   ],
+   [
+    "2026-12-18",
+    22.02
+   ],
+   [
+    "2026-12-21",
+    19.12
+   ],
+   [
+    "2026-12-22",
+    14.19
+   ]
+  ],
+  "ahorro": 4.93,
+  "puntos": 46.3
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "79300",
   "titulo": "Creature in the Well Edicion coleccionista",
@@ -72166,48 +72166,6 @@
   "puntos": 45.6
  },
  {
-  "tienda": "PCbox",
-  "id_tienda": "66171",
-  "titulo": "ACCESORIO GAMEPAD KONTROLFREEK BY STEELSERIES Grips XT Extra Thin PS5 XT-4777-PS5",
-  "precio": 14.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-66171)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fxt-4777-ps5-accesorio-gamepad-kontrolfreek-by-steelseries-grips-xt-extra-thin-p)",
-  "precio_antes": 14.9,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2528867/XT-4777-PS5_IMG_DEF.jpg?v=639131691892430000",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "0850007079956",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8795fb03",
-  "slug": "accesorio-gamepad-kontrolfreek-by-steelseries-grips-xt-extra-8795fb03",
-  "precio_ref": 19.99,
-  "ref": "tienda",
-  "descuento": 25,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-22T11:18:43.484400+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.9
-   ]
-  ],
-  "ahorro": 5.09,
-  "puntos": 45.2,
-  "fotos": [
-   "https://static.xtralife.com/conversions/0MCW-1PR2544726-fullhd_w1920_h1080_q75-xt-grips-front-ps5-1724400741.png"
-  ]
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_5ae1f3ade1674e000e4f780a_used",
   "titulo": "Dark Souls - PS4 - Remastered - Used (segunda mano)",
@@ -72848,6 +72806,48 @@
   "fotos": [
    "https://static.xtralife.com/conversions/Y3C1-3778454809-fullhd_w1920_h1080_q75-ps5payday3-1748935307.png"
   ]
+ },
+ {
+  "tienda": "PCbox",
+  "id_tienda": "66171",
+  "titulo": "ACCESORIO GAMEPAD KONTROLFREEK BY STEELSERIES Grips XT Extra Thin PS5 XT-4777-PS5",
+  "precio": 14.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-66171)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fxt-4777-ps5-accesorio-gamepad-kontrolfreek-by-steelseries-grips-xt-extra-thin-p)",
+  "precio_antes": 14.9,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2528867/XT-4777-PS5_IMG_DEF.jpg?v=639131691892430000",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0850007079956",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8795fb03",
+  "slug": "accesorio-gamepad-kontrolfreek-by-steelseries-grips-xt-extra-8795fb03",
+  "fotos": [
+   "https://static.xtralife.com/conversions/0MCW-1PR2544726-fullhd_w1920_h1080_q75-xt-grips-front-ps5-1724400741.png"
+  ],
+  "precio_ref": 19.99,
+  "ref": "tienda",
+  "descuento": 25,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    19.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T23:34:03.646668+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.9
+   ]
+  ],
+  "ahorro": 5.09,
+  "puntos": 45.2
  },
  {
   "tienda": "Xtralife",
