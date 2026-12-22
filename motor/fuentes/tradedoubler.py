@@ -27,8 +27,9 @@ from motor import config
 from motor.modelo import Producto
 
 API = "https://api.tradedoubler.com/1.0/productsUnlimited.json;compress=zip;fid={fid}?token={token}"
-API_VERSION = "https://api.tradedoubler.com/1.0/productsUnlimited/lastUpdated.json;fid={fid}?token={token}"
+API_VERSION = "https://api.tradedoubler.com/1.0/productsUnlimited/lastUpdated.json;{formato}fid={fid}?token={token}"
 REVISAR = 25 * 60          # cada cuánto se pregunta si hay versión nueva
+SIN_VERSION = 9 * 3600     # si no dicen la versión, se baja cada 9 h (menos de 3 veces al día)
 REINTENTO = 3 * 3600       # espera tras un fallo con la misma versión
 CADUCA = 24 * 3600         # una copia sin confirmar más tiempo que esto no se usa: los precios ya no serían de fiar
 
@@ -142,7 +143,10 @@ def leer_feed(fid: int, tienda: str, token: str, solo_gaming: bool = False) -> l
 
 def _version(fid: int, token: str) -> str:
     """Fecha de la última versión del catálogo (no gasta cuota de descargas)."""
-    r = requests.get(API_VERSION.format(fid=fid, token=token), timeout=30)
+    for formato in ("compress=zip;", ""):   # la fecha va por formato de fichero: primero el que bajamos
+        r = requests.get(API_VERSION.format(formato=formato, fid=fid, token=token), timeout=30)
+        if r.status_code != 404:
+            break
     r.raise_for_status()
     v = json.loads(r.content.decode("utf-8-sig")).get("lastUpdatedTime")
     if not v:
@@ -180,11 +184,12 @@ def _poner_al_dia(c: dict, fid: int, tienda: str, token: str, solo_gaming: bool,
         version = _version(fid, token)
     except Exception as e:
         print(f"[tradedoubler] {tienda}: no dice si hay versión nueva: {_motivo(e, token)}")
-        if "productos" in c:
-            return          # se sigue con la copia mientras no caduque
-        version = ""        # sin copia no hay nada que perder: se intenta bajar
+        if "productos" in c and ahora - c["confirmado"] < SIN_VERSION:
+            c["revisado"] = ahora
+            return
+        version = ""
     c["revisado"] = ahora
-    if "productos" in c and version == c.get("version"):
+    if version and "productos" in c and version == c.get("version"):
         c["confirmado"] = ahora
         return
     if version == c.get("fallo_version") and ahora - c.get("fallo", 0) < REINTENTO:
