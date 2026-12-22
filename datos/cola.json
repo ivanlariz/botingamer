@@ -1200,38 +1200,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "81490",
-  "titulo": "Overpass 2",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-81490)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Foverpass-2%2F81490)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/89CX-Q99Q460921-fullhd_w1920_h1080_q75-xboxoverpass2-1692890050.png",
-  "categoria": "Juegos",
-  "plataforma": "Xbox Series",
-  "ean": "3665962022728",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2c58e7c1",
-  "slug": "overpass-2-2c58e7c1",
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 56,
-  "minimo_historico": false,
-  "visto": "2026-12-22T01:19:09.156532+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ]
-  ],
-  "ahorro": 24.96,
-  "puntos": 182.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "80552",
   "titulo": "Farming Simulator 22: Premium Edition",
   "precio": 19.99,
@@ -23849,44 +23817,6 @@
   "puntos": 80.5
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "4012927150832",
-  "titulo": "Metal Gear Solid Delta Snake Eater Day One Edition PS5 (SP)",
-  "precio": 39.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/143756-metal_gear_solid_delta_snake_eater_day_one_edition_ps5_sp_207819-4012927150832.html",
-  "precio_antes": 59.95,
-  "imagen": "https://www.todoconsolas.com/369792-large_default/metal_gear_solid_delta_snake_eater_day_one_edition_ps5_sp_207819.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "4012927150832",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ee028a57",
-  "slug": "metal-gear-solid-delta-snake-eater-day-one-edition-ps5-sp-ee028a57",
-  "precio_ref": 59.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "otras": [
-   [
-    "Wakkap",
-    74.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-21T22:52:00.711391+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    39.95
-   ]
-  ],
-  "ahorro": 20.0,
-  "puntos": 80.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "112308",
   "titulo": "Just Dance 2026: Decades of Hits (Código de descarga)",
@@ -29118,38 +29048,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "3307216315216",
-  "titulo": "The Crew Motorfest KC Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/206865-the_crew_motorfest_kc_switch_2_sp_272584-3307216315216.html",
-  "precio_antes": 44.95,
-  "imagen": "https://www.todoconsolas.com/433771-large_default/the_crew_motorfest_kc_switch_2_sp_272584.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "3307216315216",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e936654e",
-  "slug": "the-crew-motorfest-kc-switch-2-sp-e936654e",
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "minimo_historico": false,
-  "visto": "2026-12-21T22:52:00.712007+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    29.95
-   ]
-  ],
-  "ahorro": 15.0,
-  "puntos": 73.2
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5030949125385",
   "titulo": "Split Fiction PS5 (SP)",
   "precio": 29.95,
@@ -29256,6 +29154,38 @@
    ]
   ],
   "ahorro": 14.04,
+  "puntos": 73.2
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3307216315216",
+  "titulo": "The Crew Motorfest KC Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch-2/206865-the_crew_motorfest_kc_switch_2_sp_272584-3307216315216.html",
+  "precio_antes": 44.95,
+  "imagen": "https://www.todoconsolas.com/433771-large_default/the_crew_motorfest_kc_switch_2_sp_272584.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "3307216315216",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e936654e",
+  "slug": "the-crew-motorfest-kc-switch-2-sp-e936654e",
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "minimo_historico": false,
+  "visto": "2026-12-22T10:55:00.332792+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    29.95
+   ]
+  ],
+  "ahorro": 15.0,
   "puntos": 73.2
  },
  {
@@ -46186,7 +46116,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-21T22:52:00.712588+00:00",
+  "visto": "2026-12-22T10:55:00.333719+00:00",
   "desde": "2026-12-08",
   "historial": [
    [
@@ -66599,38 +66529,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "3307216308881",
-  "titulo": "Assassins Creed Black Flag Resynced KD PS5 (SP)",
-  "precio": 44.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/200688-assassins_creed_black_flag_resynced_kd_ps5_sp_266086-3307216308881.html",
-  "precio_antes": 53.95,
-  "imagen": "https://www.todoconsolas.com/405142-large_default/assassins_creed_black_flag_resynced_kd_ps5_sp_266086.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3307216308881",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6d69407c",
-  "slug": "assassins-creed-black-flag-resynced-kd-ps5-sp-6d69407c",
-  "precio_ref": 53.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "minimo_historico": false,
-  "visto": "2026-12-21T22:52:00.712776+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    44.95
-   ]
-  ],
-  "ahorro": 9.0,
-  "puntos": 31.3
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5030942125474",
   "titulo": "Star Wars Zero Company PS5 (SP)",
   "precio": 44.95,
@@ -66651,6 +66549,38 @@
   "descuento": 17,
   "minimo_historico": false,
   "visto": "2026-12-22T02:49:11.761206+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    44.95
+   ]
+  ],
+  "ahorro": 9.0,
+  "puntos": 31.3
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3307216308881",
+  "titulo": "Assassins Creed Black Flag Resynced KD PS5 (SP)",
+  "precio": 44.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/200688-assassins_creed_black_flag_resynced_kd_ps5_sp_266086-3307216308881.html",
+  "precio_antes": 53.95,
+  "imagen": "https://www.todoconsolas.com/405142-large_default/assassins_creed_black_flag_resynced_kd_ps5_sp_266086.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "3307216308881",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6d69407c",
+  "slug": "assassins-creed-black-flag-resynced-kd-ps5-sp-6d69407c",
+  "precio_ref": 53.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": false,
+  "visto": "2026-12-22T10:55:00.334023+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -68451,38 +68381,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635622259",
-  "titulo": "The Rogue Prince of Persia PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/186913-the_rogue_prince_of_persia_ps5_sp_251744-5056635622259.html",
-  "precio_antes": 30.95,
-  "imagen": "https://www.todoconsolas.com/401504-large_default/the_rogue_prince_of_persia_ps5_sp_251744.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635622259",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e4ac4180",
-  "slug": "the-rogue-prince-of-persia-ps5-sp-e4ac4180",
-  "precio_ref": 30.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-21T22:52:00.711837+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    24.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 29.6
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635622860",
   "titulo": "Rayman 30th Anniversary Edition Switch (SP)",
   "precio": 24.95,
@@ -68535,6 +68433,38 @@
   "descuento": 19,
   "minimo_historico": false,
   "visto": "2026-12-22T04:36:54.432962+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    24.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 29.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635622259",
+  "titulo": "The Rogue Prince of Persia PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/186913-the_rogue_prince_of_persia_ps5_sp_251744-5056635622259.html",
+  "precio_antes": 30.95,
+  "imagen": "https://www.todoconsolas.com/401504-large_default/the_rogue_prince_of_persia_ps5_sp_251744.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635622259",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e4ac4180",
+  "slug": "the-rogue-prince-of-persia-ps5-sp-e4ac4180",
+  "precio_ref": 30.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-22T10:55:00.332529+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -69233,6 +69163,38 @@
  },
  {
   "tienda": "TodoConsolas",
+  "id_tienda": "5056635620118",
+  "titulo": "MARVEL Cosmic Invasion Switch (SP)",
+  "precio": 27.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/186894-marvel_cosmic_invasion_switch_sp_251639-5056635620118.html",
+  "precio_antes": 33.95,
+  "imagen": "https://www.todoconsolas.com/377707-large_default/marvel_cosmic_invasion_switch_sp_251639.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5056635620118",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "242879ca",
+  "slug": "marvel-cosmic-invasion-switch-sp-242879ca",
+  "precio_ref": 33.95,
+  "ref": "pvp",
+  "descuento": 18,
+  "minimo_historico": false,
+  "visto": "2026-12-22T01:48:58.297086+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    27.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 28.0
+ },
+ {
+  "tienda": "TodoConsolas",
   "id_tienda": "5056635629524",
   "titulo": "Two Point Hospital Full Health Collection KC Switch 2 (SP)",
   "precio": 27.95,
@@ -69252,7 +69214,7 @@
   "ref": "pvp",
   "descuento": 18,
   "minimo_historico": false,
-  "visto": "2026-12-21T22:52:00.712208+00:00",
+  "visto": "2026-12-22T10:55:00.333143+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -69290,39 +69252,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-21T22:52:00.712339+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    27.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 28.0
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635620118",
-  "titulo": "MARVEL Cosmic Invasion Switch (SP)",
-  "precio": 27.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/186894-marvel_cosmic_invasion_switch_sp_251639-5056635620118.html",
-  "precio_antes": 33.95,
-  "imagen": "https://www.todoconsolas.com/377707-large_default/marvel_cosmic_invasion_switch_sp_251639.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635620118",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "242879ca",
-  "slug": "marvel-cosmic-invasion-switch-sp-242879ca",
-  "precio_ref": 33.95,
-  "ref": "pvp",
-  "descuento": 18,
-  "minimo_historico": false,
-  "visto": "2026-12-22T01:48:58.297086+00:00",
+  "visto": "2026-12-22T10:55:00.333334+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -69884,38 +69814,6 @@
   "puntos": 26.8
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635609373",
-  "titulo": "Alan Wake 2 Deluxe Edition KD PS5 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/143611-alan_wake_2_deluxe_edition_kd_ps5_sp_207647-5056635609373.html",
-  "precio_antes": 35.95,
-  "imagen": "https://www.todoconsolas.com/422445-large_default/alan_wake_2_deluxe_edition_kd_ps5_sp_207647.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635609373",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9f0a60af",
-  "slug": "alan-wake-2-deluxe-edition-kd-ps5-sp-9f0a60af",
-  "precio_ref": 35.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "minimo_historico": false,
-  "visto": "2026-12-21T22:52:00.711863+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    29.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 26.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "65038",
   "titulo": "Figura POP! Takemura Cyberpunk 2077",
@@ -70017,6 +69915,38 @@
   "historial": [
    [
     "2026-12-16",
+    29.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 26.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635609373",
+  "titulo": "Alan Wake 2 Deluxe Edition KD PS5 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/143611-alan_wake_2_deluxe_edition_kd_ps5_sp_207647-5056635609373.html",
+  "precio_antes": 35.95,
+  "imagen": "https://www.todoconsolas.com/422445-large_default/alan_wake_2_deluxe_edition_kd_ps5_sp_207647.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635609373",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9f0a60af",
+  "slug": "alan-wake-2-deluxe-edition-kd-ps5-sp-9f0a60af",
+  "precio_ref": 35.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": false,
+  "visto": "2026-12-22T10:55:00.332570+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
     29.95
    ]
   ],
@@ -72552,38 +72482,6 @@
   "puntos": 23.6
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "8721082792561",
-  "titulo": "Nine Sols Switch (SP)",
-  "precio": 33.95,
-  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/185903-nine_sols_switch_sp_250779-8721082792561.html",
-  "precio_antes": 39.95,
-  "imagen": "https://www.todoconsolas.com/405150-large_default/nine_sols_switch_sp_250779.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "8721082792561",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3521adf6",
-  "slug": "nine-sols-switch-sp-3521adf6",
-  "precio_ref": 39.95,
-  "ref": "pvp",
-  "descuento": 15,
-  "minimo_historico": false,
-  "visto": "2026-12-21T22:52:00.711969+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    33.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 23.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "68182",
   "titulo": "Minecraft Dungeons Edición Ultimate",
@@ -72698,6 +72596,38 @@
    ]
   ],
   "ahorro": 5.04,
+  "puntos": 23.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8721082792561",
+  "titulo": "Nine Sols Switch (SP)",
+  "precio": 33.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-switch/185903-nine_sols_switch_sp_250779-8721082792561.html",
+  "precio_antes": 39.95,
+  "imagen": "https://www.todoconsolas.com/405150-large_default/nine_sols_switch_sp_250779.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "8721082792561",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3521adf6",
+  "slug": "nine-sols-switch-sp-3521adf6",
+  "precio_ref": 39.95,
+  "ref": "pvp",
+  "descuento": 15,
+  "minimo_historico": false,
+  "visto": "2026-12-22T10:55:00.332735+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    33.95
+   ]
+  ],
+  "ahorro": 6.0,
   "puntos": 23.4
  },
  {
