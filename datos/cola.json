@@ -43979,6 +43979,53 @@
   "puntos": 71.4
  },
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_614a0b24a72f1b000e5f6a37_used",
+  "titulo": "Gran Turismo 7 - PS5 - Standard - Used (segunda mano)",
+  "precio": 34.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998480719&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/614a0a2fa72f1b000c5f6a3c/s4gt7.jpeg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "0711719766094",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9b9aeddb",
+  "slug": "gran-turismo-7-ps5-standard-used-segunda-mano-9b9aeddb",
+  "fotos": [
+   "https://static.xtralife.com/conversions/KXC7-R45P347686-fullhd_w1920_h1080_q75-ps5gt7-1632227512.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_87723557/fee_1500_1500_png"
+  ],
+  "precio_ref": 47.95,
+  "ref": "tienda",
+  "descuento": 27,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    47.95
+   ],
+   [
+    "Xtralife",
+    64.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T21:33:39.178045+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    34.9
+   ]
+  ],
+  "ahorro": 13.05,
+  "puntos": 71.4
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "66354",
   "titulo": "Final Fantasy VII Remake Intergrade",
@@ -65325,58 +65372,6 @@
   "puntos": 50.4
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1674606",
-  "titulo": "Auriculares gaming - Turtle Beach Recon 70 Pacific Skyline Wired Headset, Sonido envolvente, Ligeros, Cable de 1.2m, Mini-Jack 3.5mm,",
-  "precio": 26.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1674606)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wired-headset-sonido-envolvente-ligeros-cable-de-12m-mini-jack-35mm-pacific-skyline-1674606.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_188565214/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0840454405651",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5cb26a64",
-  "slug": "auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wir-5cb26a64",
-  "precio_ref": 34.9,
-  "ref": "historial",
-  "descuento": 23,
-  "minimo_historico": true,
-  "visto": "2026-12-22T09:18:51.050847+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-04",
-    34.99
-   ],
-   [
-    "2026-12-11",
-    34.9
-   ],
-   [
-    "2026-12-13",
-    28.84
-   ],
-   [
-    "2026-12-15",
-    34.9
-   ],
-   [
-    "2026-12-16",
-    34.99
-   ],
-   [
-    "2026-12-22",
-    26.99
-   ]
-  ],
-  "ahorro": 7.91,
-  "puntos": 50.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "75685",
   "titulo": "Train Sim World 3",
@@ -65417,6 +65412,58 @@
   "fotos": [
    "https://assets.wakkap.com/image/6308910c910845001247550a/tsw3-ps4-packshot-pegi-2d.png"
   ]
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1674606",
+  "titulo": "Auriculares gaming - Turtle Beach Recon 70 Pacific Skyline Wired Headset, Sonido envolvente, Ligeros, Cable de 1.2m, Mini-Jack 3.5mm,",
+  "precio": 26.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1674606)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wired-headset-sonido-envolvente-ligeros-cable-de-12m-mini-jack-35mm-pacific-skyline-1674606.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_188565214/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0840454405651",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5cb26a64",
+  "slug": "auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wir-5cb26a64",
+  "precio_ref": 34.9,
+  "ref": "historial",
+  "descuento": 23,
+  "minimo_historico": true,
+  "visto": "2026-12-22T21:33:39.143730+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-04",
+    34.99
+   ],
+   [
+    "2026-12-11",
+    34.9
+   ],
+   [
+    "2026-12-13",
+    28.84
+   ],
+   [
+    "2026-12-15",
+    34.9
+   ],
+   [
+    "2026-12-16",
+    34.99
+   ],
+   [
+    "2026-12-22",
+    26.99
+   ]
+  ],
+  "ahorro": 7.91,
+  "puntos": 50.3
  },
  {
   "tienda": "Xtralife",
@@ -81986,65 +82033,6 @@
   "puntos": 39.4
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1670687",
-  "titulo": "Nintendo Switch Unicorn Academy: Island of Magic",
-  "precio": 29.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1670687)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-unicorn-academy-island-of-magic-1670687.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179682686/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "8721161648796",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "24b2b7ea",
-  "slug": "nintendo-switch-unicorn-academy-island-of-magic-24b2b7ea",
-  "precio_ref": 36.9,
-  "ref": "historial",
-  "descuento": 19,
-  "minimo_historico": true,
-  "visto": "2026-12-22T09:18:51.025462+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-04",
-    36.99
-   ],
-   [
-    "2026-12-11",
-    36.9
-   ],
-   [
-    "2026-12-13",
-    30.5
-   ],
-   [
-    "2026-12-15",
-    36.9
-   ],
-   [
-    "2026-12-15",
-    39.99
-   ],
-   [
-    "2026-12-16",
-    30.99
-   ],
-   [
-    "2026-12-22",
-    29.99
-   ]
-  ],
-  "ahorro": 6.91,
-  "puntos": 39.3,
-  "fotos": [
-   "https://static.xtralife.com/conversions/D9C7-3DNJ708413-fullhd_w1920_h1080_q75-switchacademiaunicornio-1782979091.png"
-  ]
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "78846",
   "titulo": "Shame Legacy - The Cult Edition",
@@ -82084,6 +82072,65 @@
   "fotos": [
    "https://assets.wakkap.com/image/64341f99fdf8af001007a6cc/shamelegacy-beauty-pegi-es.png"
   ]
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1670687",
+  "titulo": "Nintendo Switch Unicorn Academy: Island of Magic",
+  "precio": 29.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1670687)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-unicorn-academy-island-of-magic-1670687.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179682686/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "8721161648796",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "24b2b7ea",
+  "slug": "nintendo-switch-unicorn-academy-island-of-magic-24b2b7ea",
+  "fotos": [
+   "https://static.xtralife.com/conversions/D9C7-3DNJ708413-fullhd_w1920_h1080_q75-switchacademiaunicornio-1782979091.png"
+  ],
+  "precio_ref": 36.9,
+  "ref": "historial",
+  "descuento": 19,
+  "minimo_historico": true,
+  "visto": "2026-12-22T21:33:39.125914+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-04",
+    36.99
+   ],
+   [
+    "2026-12-11",
+    36.9
+   ],
+   [
+    "2026-12-13",
+    30.5
+   ],
+   [
+    "2026-12-15",
+    36.9
+   ],
+   [
+    "2026-12-15",
+    39.99
+   ],
+   [
+    "2026-12-16",
+    30.99
+   ],
+   [
+    "2026-12-22",
+    29.99
+   ]
+  ],
+  "ahorro": 6.91,
+  "puntos": 39.3
  },
  {
   "tienda": "MediaMarkt",
