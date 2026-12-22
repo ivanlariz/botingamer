@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "105653",
+  "titulo": "Barbie Rutas a caballo",
+  "precio": 12.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105653)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fbarbie-rutas-a-caballo%2F105653)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/0MCW-XKQZ657104-fullhd_w1920_h1080_q75-barbie-rutas-a-caballo-ps5-portada-1754301405.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5061005354852",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "28890660",
+  "slug": "barbie-rutas-a-caballo-28890660",
+  "precio_ref": 39.9,
+  "ref": "tienda",
+  "descuento": 67,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T17:34:01.564228+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 26.91,
+  "puntos": 223.0,
+  "fotos": [
+   "https://assets.wakkap.com/image/6891cdf5c3301ab50135d1d5/esp-first-party-rgb-ns-mb-3d.png"
+  ],
+  "publicado": "2026-12-22T22:57:05.444073+01:00"
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_64e35108ed65fc0010f9920b",
   "titulo": "The Walking Dead Destinies - PS5 - Standard",
@@ -17529,32 +17566,5 @@
   "ahorro": 18.05,
   "puntos": 117.9,
   "publicado": "2026-12-08T12:55:12.692483+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "74541",
-  "titulo": "Arkanoid: Eternal Battle Edición Limitada",
-  "precio": 16.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-74541)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Farkanoid-eternal-battle-edicion-limitada%2F74541)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/PJCN-MXK6417839-fullhd_w1920_h1080_q75-ps4arkanoid-1666005120.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "3760156489230",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0ab7ab94",
-  "slug": "arkanoid-eternal-battle-edicion-limitada-0ab7ab94",
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 51,
-  "minimo_historico": false,
-  "visto": "2026-12-08T09:03:36.555373+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 17.96,
-  "puntos": 150.1,
-  "publicado": "2026-12-08T12:48:22.207489+01:00"
  }
 ]
