@@ -81,9 +81,26 @@ jobs:
         if: inputs.prueba_retro
         run: python -m motor.main prueba_retro
 
+      # catálogos de TradeDoubler ya bajados: solo dejan 3 descargas por versión cada 24 h
+      - uses: actions/cache/restore@v4
+        if: ${{ !inputs.prueba && !inputs.prueba_retro }}
+        continue-on-error: true
+        with:
+          path: cache
+          key: tradedoubler-ultima
+          restore-keys: tradedoubler-
+
       - name: Detectar chollos y generar la web
         if: ${{ !inputs.prueba && !inputs.prueba_retro }}
         run: python -m motor.main preparar
+
+      # con always(): si la pasada falla después de bajar un catálogo, la descarga no se pierde
+      - uses: actions/cache/save@v4
+        if: ${{ always() && !inputs.prueba && !inputs.prueba_retro && hashFiles('cache/tradedoubler.json.gz') != '' }}
+        continue-on-error: true
+        with:
+          path: cache
+          key: tradedoubler-${{ hashFiles('cache/tradedoubler.json.gz') }}
 
       # la web va a GitHub Pages como artefacto (no se guarda en git); deploy-pages
       # espera a que esté publicada, así el post nunca enlaza a una ficha que aún no existe

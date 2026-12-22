@@ -6,12 +6,20 @@ config.TRADEDOUBLER_FEEDS (id del feed -> nombre de la tienda).
 
 Formato real (Xtralife, dic-2026): products[].offers[0].priceHistory[0].price.value
 es el precio actual; si hay rebaja, fields trae PreviousPrice (precio tachado).
+
+Cuota: TradeDoubler deja bajar cada versión de un fichero 3 veces en 24 h; después contesta 429 hasta
+que la tienda publica otra versión (nos cortó los 6 feeds el 22-dic-2026 por bajarlos en cada pasada).
+Por eso se pregunta antes por lastUpdated y solo se baja si ha cambiado; si no, vale la copia de
+config.COPIA_TD, que el workflow conserva entre pasadas con actions/cache.
 """
+import gzip
 import io
 import json
 import re
+import time
 import zipfile
 from collections import Counter
+from dataclasses import asdict
 
 import requests
 
@@ -19,6 +27,10 @@ from motor import config
 from motor.modelo import Producto
 
 API = "https://api.tradedoubler.com/1.0/productsUnlimited.json;compress=zip;fid={fid}?token={token}"
+API_VERSION = "https://api.tradedoubler.com/1.0/productsUnlimited/lastUpdated.json;fid={fid}?token={token}"
+REVISAR = 25 * 60          # cada cuánto se pregunta si hay versión nueva
+REINTENTO = 3 * 3600       # espera tras un fallo con la misma versión
+CADUCA = 24 * 3600         # una copia sin confirmar más tiempo que esto no se usa: los precios ya no serían de fiar
 
 PLATAFORMAS = ["Switch 2", "Switch", "PS5", "PS4", "Xbox Series", "Xbox One", "PC", "Retro"]
 
@@ -102,12 +114,13 @@ def _ean(p: dict, campos: dict) -> str:
     return ""
 
 
-def leer_feed(fid: int, tienda: str, token: str, solo_gaming: bool = False) -> list[Producto]:
+def leer_feed(fid: int, tienda: str, token: str, solo_gaming: bool = False) -> list[Producto] | None:
+    """Baja el catálogo. None = TradeDoubler aún lo está generando."""
     r = requests.get(API.format(fid=fid, token=token), timeout=180)
     r.raise_for_status()
     if r.status_code == 202:  # TradeDoubler aún está generando el fichero completo
         print(f"[tradedoubler] {tienda}: fichero en preparación, se reintenta en la próxima pasada")
-        return []
+        return None
     contenido = r.content
     if contenido[:2] == b"PK":
         with zipfile.ZipFile(io.BytesIO(contenido)) as z:
@@ -127,15 +140,87 @@ def leer_feed(fid: int, tienda: str, token: str, solo_gaming: bool = False) -> l
     return productos
 
 
+def _version(fid: int, token: str) -> str:
+    """Fecha de la última versión del catálogo (no gasta cuota de descargas)."""
+    r = requests.get(API_VERSION.format(fid=fid, token=token), timeout=30)
+    r.raise_for_status()
+    v = json.loads(r.content.decode("utf-8-sig")).get("lastUpdatedTime")
+    if not v:
+        raise ValueError("respuesta sin lastUpdatedTime")
+    return str(v)
+
+
+def _motivo(e: Exception, token: str) -> str:
+    """El porqué del fallo, sin la URL ni el token."""
+    r = getattr(e, "response", None)
+    extra = f" {r.status_code} {r.text[:160]!r}" if r is not None else ""
+    return f"{type(e).__name__}{extra}".replace(token, "***")
+
+
+def _cargar_copia() -> dict:
+    try:
+        return json.loads(gzip.decompress(config.COPIA_TD.read_bytes()))
+    except Exception:   # no hay copia o está rota: se empieza de cero
+        return {}
+
+
+def _guardar_copia(copia: dict) -> None:
+    config.COPIA_TD.parent.mkdir(parents=True, exist_ok=True)
+    config.COPIA_TD.write_bytes(gzip.compress(json.dumps(copia, ensure_ascii=False).encode(), 6))
+
+
+def _poner_al_dia(c: dict, fid: int, tienda: str, token: str, solo_gaming: bool, ahora: float) -> None:
+    """Actualiza la copia c de un feed: pregunta la versión y baja el catálogo solo si es otra.
+
+    c = {version, productos, confirmado: cuándo se supo por última vez que la copia era la vigente,
+         revisado, fallo: cuándo falló la descarga, fallo_version}"""
+    if ahora - c.get("revisado", 0) < REVISAR:
+        return
+    try:
+        version = _version(fid, token)
+    except Exception as e:
+        print(f"[tradedoubler] {tienda}: no dice si hay versión nueva: {_motivo(e, token)}")
+        if "productos" in c:
+            return          # se sigue con la copia mientras no caduque
+        version = ""        # sin copia no hay nada que perder: se intenta bajar
+    c["revisado"] = ahora
+    if "productos" in c and version == c.get("version"):
+        c["confirmado"] = ahora
+        return
+    if version == c.get("fallo_version") and ahora - c.get("fallo", 0) < REINTENTO:
+        return
+    try:
+        leidos = leer_feed(fid, tienda, token, solo_gaming)
+    except Exception as e:
+        c.update(fallo=ahora, fallo_version=version)
+        print(f"[tradedoubler] {tienda} falló (versión {version or '?'}): {_motivo(e, token)}")
+        return
+    if leidos is None:
+        c["revisado"] = 0   # en preparación: se vuelve a mirar en la próxima pasada
+        return
+    c.update(version=version, confirmado=ahora, productos=[asdict(p) for p in leidos])
+    c.pop("fallo", None)
+    c.pop("fallo_version", None)
+
+
 def leer() -> list[Producto]:
-    if not config.TRADEDOUBLER_TOKEN:
+    token = config.TRADEDOUBLER_TOKEN
+    if not token:
         return []
-    productos = []
+    copia = _cargar_copia()
+    productos, ahora = [], time.time()
     for fid, (tienda, solo_gaming) in config.TRADEDOUBLER_FEEDS.items():
-        try:
-            productos += leer_feed(fid, tienda, config.TRADEDOUBLER_TOKEN, solo_gaming)
-        except Exception as e:  # un feed caído no para los demás
-            r = getattr(e, "response", None)   # el motivo, sin la URL ni el token
-            motivo = f" {r.status_code} {r.text[:160]!r}".replace(config.TRADEDOUBLER_TOKEN, "***") if r is not None else ""
-            print(f"[tradedoubler] {tienda} falló: {type(e).__name__}{motivo}")
+        c = copia.setdefault(str(fid), {})
+        try:  # un feed caído no para los demás
+            _poner_al_dia(c, fid, tienda, token, solo_gaming, ahora)
+            if "productos" not in c:
+                print(f"[tradedoubler] {tienda}: sin catálogo todavía")
+            elif ahora - c["confirmado"] > CADUCA:
+                print(f"[tradedoubler] {tienda}: copia caducada (versión {c['version']}), no se usa")
+            else:
+                productos += [Producto(**p) for p in c["productos"]]
+                print(f"[tradedoubler] {tienda}: {len(c['productos'])} productos, versión {c['version'] or '?'}")
+        except Exception as e:
+            print(f"[tradedoubler] {tienda} falló: {_motivo(e, token)}")
+    _guardar_copia(copia)
     return productos

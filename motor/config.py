@@ -71,6 +71,8 @@ TRADEDOUBLER_FEEDS = {
     21529: ("ToysRus", True),
     258932: ("La Tienda de las Licencias", True),
 }
+# copia de los catálogos ya bajados (no se versiona: la conserva actions/cache entre pasadas)
+COPIA_TD = RAIZ / "cache" / "tradedoubler.json.gz"
 # Awin: clave de Crea-un-feed (secret AWIN_FEED_KEY) y feeds de las tiendas aprobadas (id del feed -> tienda)
 AWIN_FEED_KEY = os.environ.get("AWIN_FEED_KEY", "")
 AWIN_FEEDS = {
