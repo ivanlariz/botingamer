@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "64512",
+  "titulo": "Liftoff: Drone Racing Deluxe Edition",
+  "precio": 12.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64512)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fliftoff-drone-racing-deluxe-edition%2F64512)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/WJCQ-Z2WZ268337-fullhd_w1920_h1080_q75-liftoff-droneracing-ps4-eng-2d-rgb-1597412595.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "4041417840328",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7e3d95f3",
+  "slug": "liftoff-drone-racing-deluxe-edition-7e3d95f3",
+  "precio_ref": 39.9,
+  "ref": "tienda",
+  "descuento": 68,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T17:34:01.407986+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 26.95,
+  "puntos": 226.5,
+  "fotos": [
+   "https://assets.wakkap.com/image/6596c3619d9b5a001633d7da/ps4slrd-1.jpg"
+  ],
+  "publicado": "2026-12-22T22:18:32.806658+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "5055060953648",
   "titulo": "Exoprimal PS4 (SP)",
@@ -17516,39 +17553,5 @@
   "ahorro": 35.02,
   "puntos": 125.4,
   "publicado": "2026-12-08T12:34:00.563845+01:00"
- },
- {
-  "tienda": "PCbox",
-  "id_tienda": "92953",
-  "titulo": "Fuente Alimentación 750W Asus TUF-GAMING-750G-EVO 80 PLUS Gold Fully-Modular Negro",
-  "precio": 83.11,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-92953)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2F90ye00sb-b0na00-fuente-alimentacion-750w-asus--tuf-gaming-750g-evo-80-plus-gold)",
-  "precio_antes": 83.11,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4056197/90YE00SB-B0NA00_IMG_DEF.jpg?v=639191088049070000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4711636287876",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "462d79aa",
-  "slug": "fuente-alimentacion-750w-asus-tuf-gaming-750g-evo-80-plus-go-462d79aa",
-  "precio_ref": 128.6,
-  "ref": "tienda",
-  "descuento": 35,
-  "tienda_ref": "Beep",
-  "otras": [
-   [
-    "Beep",
-    128.6
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-08T11:11:51.111371+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 45.49,
-  "puntos": 134.4,
-  "publicado": "2026-12-08T12:18:22.059993+01:00"
  }
 ]
