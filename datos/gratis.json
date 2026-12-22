@@ -2,45 +2,32 @@
  "epic": [
   {
    "id": "epic-b2472cbf4aba450cb3b11381e23636a8",
+   "titulo": "Dungeon Clawler",
+   "tienda": "Epic Games Store",
+   "plataforma": "PC",
+   "imagen": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png?w=640&h=360&resize=1",
+   "url": "https://store.epicgames.com/es-ES/p/dungeon-clawler-e9f16f",
+   "valor": null,
+   "desde": "2026-12-22T16:00:00.000Z",
+   "hasta": "2026-12-23T16:00:00.000Z",
+   "estado": "ahora",
+   "desc": ""
+  },
+  {
+   "id": "epic-86cc1add6fcb4338a3507126ecb8c12b",
    "titulo": "Juego misterioso de Epic",
    "tienda": "Epic Games Store",
    "plataforma": "PC",
    "imagen": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5?w=640&h=360&resize=1",
    "url": "https://store.epicgames.com/es-ES/free-games",
    "valor": null,
-   "desde": "2026-12-22T16:00:00.000Z",
-   "hasta": "2026-12-23T16:00:00.000Z",
+   "desde": "2026-12-23T16:00:00.000Z",
+   "hasta": "2026-12-24T16:00:00.000Z",
    "estado": "pronto",
-   "desc": ""
-  },
-  {
-   "id": "epic-74af9838712c44f7a8c3fd70a42b8acb",
-   "titulo": "Demonic Mahjong",
-   "tienda": "Epic Games Store",
-   "plataforma": "PC",
-   "imagen": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png?w=640&h=360&resize=1",
-   "url": "https://store.epicgames.com/es-ES/p/demonic-mahjong-b2778d",
-   "valor": null,
-   "desde": "2026-12-21T16:00:00.000Z",
-   "hasta": "2026-12-22T16:00:00.000Z",
-   "estado": "ahora",
    "desc": ""
   }
  ],
  "gamerpower": [
-  {
-   "id": "gp-3900",
-   "titulo": "Bebok Invasion (Xbox)",
-   "tienda": "Xbox",
-   "plataforma": "PC",
-   "imagen": "https://www.gamerpower.com/offers/1b/6b27162120ac1.jpg",
-   "url": "https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway",
-   "valor": 4.49,
-   "desde": "2026-12-19T18:55:28Z",
-   "hasta": null,
-   "estado": "ahora",
-   "desc": ""
-  },
   {
    "id": "gp-3716",
    "titulo": "Dwarven Realms",
@@ -55,5 +42,5 @@
    "desc": ""
   }
  ],
- "leido": "2026-12-22T14:03:58.118323+00:00"
+ "leido": "2026-12-22T17:22:25.652456+00:00"
 }
