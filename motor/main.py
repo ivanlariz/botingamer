@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 
 from collections import Counter
 
-from motor import config, consolas, detector, gratis, indexnow, facebook, joyas, retro, stock, telegram, web, whatsapp, youtube
+from motor import config, consolas, detector, gratis, indexnow, facebook, joyas, segunda, retro, stock, telegram, web, whatsapp, youtube
 from motor.fuentes import aliexpress, awin, instantgaming, manuales, playasia, stock_web, tiendas_extra, tradedoubler, wallapop
 
 COLA = config.DATOS / "cola.json"
@@ -235,6 +235,10 @@ def preparar(productos=None):
         joyas.revisar(awin.FILAS.get("Wakkap"))
     except Exception as e:
         print(f"[joyas] falló: {type(e).__name__}: {e}")
+    try:  # segunda mano de TodoConsolas con oferta (cada 6 h): canal retro y, de vez en cuando, el principal
+        segunda.revisar(leidos)
+    except Exception as e:  # sin el texto del error: podría llevar la URL con la clave del feed
+        print(f"[segunda] falló: {type(e).__name__}")
     if leidos:  # para la web: una ficha que ya no es chollo pero sigue a la venta no sale «terminada»
         detector.guardar(web.DISPONIBLES, {p.clave: p.precio for p in leidos if p.precio})
     nuevos = detector.analizar(leidos)
@@ -351,6 +355,10 @@ def publicar():
             joyas.publicar(en_horario())
         except Exception as e:
             print(f"[joyas] no se pudo publicar: {type(e).__name__}: {e}")
+        try:
+            segunda.publicar(en_horario())
+        except Exception as e:
+            print(f"[segunda] no se pudo publicar: {type(e).__name__}")
         try:
             youtube.publicar(en_horario())
         except Exception as e:
