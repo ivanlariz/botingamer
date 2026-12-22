@@ -26,6 +26,8 @@ import requests
 
 CACHE = config.DATOS / "tiendas_extra.json"
 CADA_MINUTOS = 115
+CADUCA_HORAS = 6           # sin poder leer una tienda más tiempo que esto, sus precios dejan de usarse
+CADUCADAS: set[str] = set()   # tiendas sin lectura reciente: sus chollos salen de la cola
 
 # Amazon: nodo Videojuegos (599382031) + filtro p_8 (% de descuento), lo más vendido primero
 AMAZON = [
@@ -153,16 +155,26 @@ def carrefour(s) -> list[Producto]:
     return productos
 
 
+def _guardados(cache: dict, ahora: datetime, tienda: str) -> list[Producto]:
+    """La última lectura buena de una tienda, si no es demasiado vieja (un precio de hace días no es un chollo)."""
+    leido = cache.get("leido", {}).get(tienda)
+    if not leido or ahora - datetime.fromisoformat(leido) > timedelta(hours=CADUCA_HORAS):
+        CADUCADAS.add(tienda)
+        return []
+    return [Producto(**p) for p in cache.get("productos", []) if p["tienda"] == tienda]
+
+
 def leer(forzar: bool = False) -> list[Producto]:
     cache = detector.cargar(CACHE, {})
     ahora = datetime.now(timezone.utc)
+    CADUCADAS.clear()
     if not forzar and cache.get("cuando") and \
             ahora - datetime.fromisoformat(cache["cuando"]) < timedelta(minutes=CADA_MINUTOS):
-        productos = [Producto(**p) for p in cache["productos"] if p["tienda"] != "TodoConsolas"]
+        productos = _guardados(cache, ahora, "Amazon") + _guardados(cache, ahora, "Carrefour")
         print(f"[tiendas extra] {len(productos)} productos de la última lectura ({cache['cuando'][11:16]} UTC)")
         return productos
     s = _sesion()
-    productos, cuenta = [], {}
+    productos, cuenta, leido = [], {}, dict(cache.get("leido", {}))
     for nombre, leer_tienda in [("Amazon", amazon), ("Carrefour", carrefour)]:
         try:
             lista = [p for p in leer_tienda(s) if p.precio]
@@ -170,10 +182,12 @@ def leer(forzar: bool = False) -> list[Producto]:
             print(f"[{nombre}] falló: {type(e).__name__}: {e}")
             lista = []
         if not lista:   # bloqueada o caída: se mantiene lo de la última lectura
-            lista = [Producto(**p) for p in cache.get("productos", []) if p["tienda"] == nombre]
+            lista = _guardados(cache, ahora, nombre)
+        else:
+            leido[nombre] = ahora.isoformat()
         cuenta[nombre] = len(lista)
         productos += lista
-    detector.guardar(CACHE, {"cuando": ahora.isoformat(),
+    detector.guardar(CACHE, {"cuando": ahora.isoformat(), "leido": leido,
                              "productos": [{k: v for k, v in p.a_dict().items() if k not in ("clave", "slug")}
                                            for p in productos]})
     print(f"[tiendas extra] leídos: {cuenta}")

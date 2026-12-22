@@ -24,6 +24,7 @@ ESTADO = config.DATOS / "stock.json"                 # tienda|id -> última foto
 AVISOS = config.DATOS / "stock_avisos.json"          # avisos enviados (la web publica los de 48 h)
 PENDIENTES = config.DATOS / "stock_pendientes.json"  # avisos aún sin publicar en el canal
 HISTORIAL = config.DATOS / "stock_historial.json"    # día -> modelo -> tiendas que la tuvieron en stock
+SIN_LEER = timedelta(hours=3)      # una ficha que no se consigue leer en este tiempo no se enseña en la web
 REVISION = config.DATOS / "stock_revision.json"      # cuándo fue la última pasada y qué tiendas se leyeron
 
 AUSENTE_MIN = timedelta(hours=1)   # feeds: lo que falta menos de esto es un hipo del feed, no una reposición
@@ -134,7 +135,8 @@ def revisar(productos, fichas: list[dict], fichas_leidas=()) -> list[dict]:
 
     detector.guardar(ESTADO, estado)
     _historial(estado, ahora)
-    detector.guardar(REVISION, {"cuando": ahora.isoformat(), "tiendas": sorted(tiendas_leidas)})
+    leidas = {**detector.cargar(REVISION, {}).get("leidas", {}), **{t: ahora.isoformat() for t in tiendas_leidas}}
+    detector.guardar(REVISION, {"cuando": ahora.isoformat(), "tiendas": sorted(tiendas_leidas), "leidas": leidas})
     if avisos:
         detector.guardar(PENDIENTES, detector.cargar(PENDIENTES, []) + avisos)
         detector.guardar(AVISOS, (detector.cargar(AVISOS, []) + avisos)[-200:])
@@ -220,7 +222,14 @@ def recientes(horas: int = 48) -> list[dict]:
 
 def resumen_web() -> dict:
     """Lo que necesita la página /stock-ps5/: por modelo, la mejor oferta de cada tienda; y el historial."""
-    estado = detector.cargar(ESTADO, {})
+    rev = detector.cargar(REVISION, {})
+    limite = detector.ahora() - SIN_LEER
+
+    def al_dia(e):   # de una tienda que no se consigue leer no se dice ni «agotada» ni «en stock»
+        return (_iso(rev.get("leidas", {}).get(e.get("tienda")) if e.get("feed") else e.get("visto")) or
+                (detector.ahora() if e.get("feed") else limite)) > limite
+
+    estado = {k: e for k, e in detector.cargar(ESTADO, {}).items() if al_dia(e)}
     por_modelo = {m: {} for m in MODELOS}
     for e in estado.values():
         if e.get("modelo") not in por_modelo or "disponible" not in e or e["precio"] > PVP[e["modelo"]] * 1.6:
@@ -244,7 +253,7 @@ def resumen_web() -> dict:
         for t in {t for tiendas in h[d].values() for t in tiendas}:
             ultima[t] = d
     return {"filas": filas, "dias": len(dias), "dias_tienda": dias_tienda, "ultima": ultima,
-            "revision": detector.cargar(REVISION, {})}
+            "revision": {**rev, "tiendas": sorted({e["tienda"] for t in por_modelo.values() for e in t.values()})}}
 
 
 # ── Segunda mano (Wallapop) ──────────────────────────────────────────────────────────────

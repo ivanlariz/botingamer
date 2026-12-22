@@ -89,8 +89,9 @@ def leer_fuentes():
         FEED_COMPLETO.update(p.tienda for p in leidos)
     except Exception as e:
         print(f"[fuentes] TodoConsolas falló: {type(e).__name__}")
-    try:  # Amazon y Carrefour (cada ~2 h, con proxy)
+    try:  # Amazon y Carrefour (cada ~2 h)
         productos += tiendas_extra.leer()
+        FEED_COMPLETO.update(tiendas_extra.CADUCADAS)   # precios demasiado viejos: fuera de la cola
     except Exception as e:
         print(f"[fuentes] Amazon/Carrefour fallaron: {type(e).__name__}: {e}")
     try:  # novedades de Switch en Play-Asia: las deja en propuestos.json, que lee manuales

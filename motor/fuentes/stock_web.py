@@ -12,6 +12,8 @@ import re
 
 import requests
 
+from motor import config
+
 try:
     from curl_cffi import requests as cffi
 except ImportError:  # sin curl_cffi se usa requests normal
@@ -27,7 +29,7 @@ NAVEGADOR = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKi
 # Del secreto se saca solo usuario:clave@host:puerto, se pegue como se pegue: la línea de «Copiar»,
 # con http:// o el ejemplo entero de DataImpulse (curl -x "http://…" https://api.ipify.org/)
 _p = re.search(r"([^\s\"'/]+:[^\s\"'@/]+@[\w.-]+:\d+)", os.environ.get("PROXY_URL", ""))
-PROXY = "http://" + _p.group(1) if _p else ""
+PROXY = "http://" + _p.group(1) if _p and config.USAR_PROXY else ""
 # (el país, España, va en el propio usuario: «__cr.es», tal como lo da DataImpulse)
 HUELLAS = ["chrome", "safari", "edge"]   # si una tienda da 403, se reintenta imitando otro navegador
 CON_PROXY = {"TodoConsolas", "PcComponentes", "Coolmod", "Amazon", "Carrefour", "MediaMarkt"}
