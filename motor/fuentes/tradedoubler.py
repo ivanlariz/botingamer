@@ -135,5 +135,7 @@ def leer() -> list[Producto]:
         try:
             productos += leer_feed(fid, tienda, config.TRADEDOUBLER_TOKEN, solo_gaming)
         except Exception as e:  # un feed caído no para los demás
-            print(f"[tradedoubler] {tienda} falló: {type(e).__name__}")
+            r = getattr(e, "response", None)   # el motivo, sin la URL ni el token
+            motivo = f" {r.status_code} {r.text[:160]!r}".replace(config.TRADEDOUBLER_TOKEN, "***") if r is not None else ""
+            print(f"[tradedoubler] {tienda} falló: {type(e).__name__}{motivo}")
     return productos
