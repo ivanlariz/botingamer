@@ -133,44 +133,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "98780",
-  "titulo": "Care Bears: Unlock the Magic",
-  "precio": 12.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-98780)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcare-bears-unlock-the-magic%2F98780)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/4MC6-7W9K603861-fullhd_w1920_h1080_q75-care-bears-unlock-the-magic-ps5-portada-1732876581.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5016488142571",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2bd2d305",
-  "slug": "care-bears-unlock-the-magic-2bd2d305",
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 63,
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-22T11:18:43.399323+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    12.99
-   ]
-  ],
-  "ahorro": 21.96,
-  "puntos": 197.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "111627",
   "titulo": "Madden NFL 27",
   "precio": 34.95,
@@ -4357,6 +4319,46 @@
   ],
   "ahorro": 22.0,
   "puntos": 90.3
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1598148",
+  "titulo": "Portátil gaming - HP Victus 15-fa2027ns, 15.6\" Full HD, Intel® Core™ 7 240H, 16GB RAM, 1TB SSD, RTX™ 5060, Sin sistema operativo, Azul",
+  "precio": 999.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1598148)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_portatil-gaming-hp-victus-15-fa2027ns-156-full-hd-intel-coretm-7-240h-16gb-ram-1tb-ssd-rtxtm-5060-sin-sistema-operativo-azul-1598148.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_157358887/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0199251203718",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "923e2633",
+  "slug": "portatil-gaming-hp-victus-15-fa2027ns-15-6-full-hd-intel-cor-923e2633",
+  "precio_ref": 1199.0,
+  "ref": "historial",
+  "descuento": 17,
+  "minimo_historico": true,
+  "visto": "2026-12-22T13:34:46.724945+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-04",
+    1499.0
+   ],
+   [
+    "2026-12-11",
+    1199.0
+   ],
+   [
+    "2026-12-22",
+    999.0
+   ]
+  ],
+  "ahorro": 200.0,
+  "puntos": 90.2
  },
  {
   "tienda": "Xtralife",
@@ -13530,46 +13532,6 @@
   "puntos": 31.6
  },
  {
-  "tienda": "Beep",
-  "id_tienda": "70571",
-  "titulo": "Hiditec Auricular Gaming Vortex ARGB",
-  "precio": 26.69,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-70571)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fghe010004-hiditec-auricular-gaming-vortex-argb)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2749892/GHE010004-IMG-DEF.jpg?v=638707728260130000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8436545693773",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fc924ac2",
-  "slug": "hiditec-auricular-gaming-vortex-argb-fc924ac2",
-  "precio_ref": 32.05,
-  "ref": "historial",
-  "descuento": 17,
-  "minimo_historico": true,
-  "visto": "2026-12-22T01:34:19.874393+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-04",
-    40.45
-   ],
-   [
-    "2026-12-05",
-    32.05
-   ],
-   [
-    "2026-12-08",
-    26.69
-   ]
-  ],
-  "ahorro": 5.36,
-  "puntos": 31.5
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "5030942125474",
   "titulo": "Star Wars Zero Company PS5 (SP)",
@@ -13867,58 +13829,6 @@
   ],
   "ahorro": 4.96,
   "puntos": 30.3
- },
- {
-  "tienda": "Beep",
-  "id_tienda": "10402",
-  "titulo": "RATON GAMING LOGITECH G502 HERO | HIGH PERFORMANCE | 16000DPI",
-  "precio": 36.47,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-10402)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2F910-005471-raton-gaming-logitech-g502-hero-16000dpi)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/1297805/910-005471_IMG_DEF.jpg?v=638659009098400000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5099206080270",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a76e51a3",
-  "slug": "raton-gaming-logitech-g502-hero-high-performance-16000dpi-a76e51a3",
-  "precio_ref": 42.9,
-  "ref": "historial",
-  "descuento": 15,
-  "minimo_historico": true,
-  "visto": "2026-12-22T01:34:19.882536+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-04",
-    47.42
-   ],
-   [
-    "2026-12-08",
-    44.41
-   ],
-   [
-    "2026-12-12",
-    42.98
-   ],
-   [
-    "2026-12-15",
-    39.71
-   ],
-   [
-    "2026-12-16",
-    42.82
-   ],
-   [
-    "2026-12-18",
-    36.47
-   ]
-  ],
-  "ahorro": 6.43,
-  "puntos": 30.1
  },
  {
   "tienda": "TodoConsolas",
