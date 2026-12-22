@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "105348",
+  "titulo": "Life Is Strange Collection Edition",
+  "precio": 24.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105348)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flife-is-strange-collection-edition%2F105348)",
+  "precio_antes": 64.95,
+  "imagen": "https://static.xtralife.com/conversions/2MC4-XDYQ654182-fullhd_w1920_h1080_q75-life-is-strange-collection-edition-ps5-portada-1752654060.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5021290101098",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "13515dba",
+  "slug": "life-is-strange-collection-edition-13515dba",
+  "precio_ref": 64.95,
+  "ref": "pvp",
+  "descuento": 62,
+  "otras": [
+   [
+    "TodoConsolas",
+    34.95
+   ],
+   [
+    "Wakkap",
+    59.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T05:48:47.024667+00:00",
+  "desde": "2026-12-21",
+  "ahorro": 40.0,
+  "puntos": 230.2,
+  "publicado": "2026-12-22T12:35:01.927104+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B07CGNDZR3",
   "titulo": "Logitech G G305 Lightspeed Ratón Gaming Inalámbrico, Hero 12K, Negro",
@@ -17500,32 +17537,5 @@
   "ahorro": 207.38,
   "puntos": 299.0,
   "publicado": "2026-12-07T18:19:13.926284+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "114614",
-  "titulo": "Sonic Team Racing: Crossworlds + Mando con Cable Realmz Knuckles",
-  "precio": 24.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-114614)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsonic-team-racing-crossworlds-mando-con-cable-realmz-knuckles%2F114614)",
-  "precio_antes": 59.99,
-  "imagen": "https://static.xtralife.com/conversions/3MC4-28JQ728277-fullhd_w1920_h1080_q75-switchsrcmn-1796632140.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5eeebc6e",
-  "slug": "sonic-team-racing-crossworlds-mando-con-cable-realmz-knuckle-5eeebc6e",
-  "precio_ref": 59.99,
-  "ref": "pvp",
-  "descuento": 58,
-  "minimo_historico": false,
-  "visto": "2026-12-07T17:12:11.006987+00:00",
-  "desde": "2026-12-07",
-  "ahorro": 35.04,
-  "puntos": 207.9,
-  "publicado": "2026-12-07T18:12:12.129593+01:00"
  }
 ]
