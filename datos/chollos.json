@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_64b535acfad7b300156e9e43",
+  "titulo": "EA Sports FC 24 - PS5 - Standard",
+  "precio": 9.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998483777&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/64b53584fad7b300156e9e3f/ps4se24.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "5035225125110",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e846e885",
+  "slug": "ea-sports-fc-24-ps5-standard-e846e885",
+  "precio_ref": 26.95,
+  "ref": "tienda",
+  "descuento": 63,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    26.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T17:34:01.647941+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 17.05,
+  "puntos": 182.3,
+  "fotos": [
+   "https://static.xtralife.com/conversions/7DC4-6NY2457977-fullhd_w1920_h1080_q75-ps5fc24-1689274011.png"
+  ],
+  "publicado": "2026-12-22T23:18:27.837770+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "105653",
   "titulo": "Barbie Rutas a caballo",
@@ -17532,39 +17569,5 @@
   "ahorro": 17.96,
   "puntos": 150.1,
   "publicado": "2026-12-08T13:02:42.133072+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1545149",
-  "titulo": "PS4 R-Type Tactics I - II Cosmos",
-  "precio": 26.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1545149)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-r-type-tactics-i-ii-cosmos-1545149.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_100025866/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS4",
-  "ean": "0810100862152",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "cd2c9c61",
-  "slug": "ps4-r-type-tactics-i-ii-cosmos-cd2c9c61",
-  "precio_ref": 44.95,
-  "ref": "tienda",
-  "descuento": 40,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    44.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-08T09:03:36.644798+00:00",
-  "desde": "2026-12-07",
-  "ahorro": 18.05,
-  "puntos": 117.9,
-  "publicado": "2026-12-08T12:55:12.692483+01:00"
  }
 ]
