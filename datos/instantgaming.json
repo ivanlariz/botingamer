@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-22T06:32:51.804597+00:00",
+ "cuando": "2026-12-22T09:33:06.491036+00:00",
  "ofertas": [
   {
    "id": "12335",
@@ -8,6 +8,14 @@
    "precio": 11.99,
    "descuento": 59,
    "imagen": "https://gaming-cdn.com/images/products/12335/616x353/no-more-room-in-hell-2-pc-steam-cover.jpg?v=1787643061"
+  },
+  {
+   "id": "14586",
+   "url": "https://www.instant-gaming.com/es/14586-comprar-ea-sports-fc-24-2800-fc-points-2800-fc-pc-juego-ea-app/",
+   "titulo": "EA Sports FC 24 - 2800 FC Points - PC (EA App)",
+   "precio": 1.99,
+   "descuento": 92,
+   "imagen": "https://gaming-cdn.com/images/products/14586/616x353/ea-sports-fc-24-2800-fc-points-2800-fc-pc-juego-ea-app-cover.jpg?v=1718879654"
   },
   {
    "id": "1245",
@@ -24,6 +32,14 @@
    "precio": 10.99,
    "descuento": 39,
    "imagen": "https://gaming-cdn.com/images/products/23712/616x353/welcome-to-elderfield-pc-steam-cover.jpg?v=1789052380"
+  },
+  {
+   "id": "8842",
+   "url": "https://www.instant-gaming.com/es/8842-comprar-europa-universalis-iv-sounds-from-the-community-kairis-soundtrack-pc-mac-juego-steam/",
+   "titulo": "Europa Universalis IV: Sounds from the community - Kairis Soundtrack - PC & Mac (Steam)",
+   "precio": 0.99,
+   "descuento": 60,
+   "imagen": "https://gaming-cdn.com/images/products/8842/616x353/europa-universalis-iv-sounds-from-the-community-kairis-soundtrack-pc-mac-juego-steam-cover.jpg?v=1743430015"
   },
   {
    "id": "12962",
@@ -82,28 +98,12 @@
    "imagen": "https://gaming-cdn.com/images/products/18024/616x353/avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1783932162"
   },
   {
-   "id": "14586",
-   "url": "https://www.instant-gaming.com/es/14586-comprar-ea-sports-fc-24-2800-fc-points-2800-fc-pc-juego-ea-app/",
-   "titulo": "EA Sports FC 24 - 2800 FC Points - PC (EA App)",
-   "precio": 1.99,
-   "descuento": 92,
-   "imagen": "https://gaming-cdn.com/images/products/14586/616x353/ea-sports-fc-24-2800-fc-points-2800-fc-pc-juego-ea-app-cover.jpg?v=1718879654"
-  },
-  {
    "id": "8867",
    "url": "https://www.instant-gaming.com/es/8867-comprar-hearts-of-iron-iii-axis-minors-vehicle-pack-pc-juego-steam/",
    "titulo": "Hearts of Iron III: Axis Minors Vehicle Pack - PC (Steam)",
    "precio": 0.99,
    "descuento": 50,
    "imagen": "https://gaming-cdn.com/images/products/8867/616x353/hearts-of-iron-iii-axis-minors-vehicle-pack-pc-juego-steam-cover.jpg?v=1652800914"
-  },
-  {
-   "id": "8842",
-   "url": "https://www.instant-gaming.com/es/8842-comprar-europa-universalis-iv-sounds-from-the-community-kairis-soundtrack-pc-mac-juego-steam/",
-   "titulo": "Europa Universalis IV: Sounds from the community - Kairis Soundtrack - PC & Mac (Steam)",
-   "precio": 0.99,
-   "descuento": 60,
-   "imagen": "https://gaming-cdn.com/images/products/8842/616x353/europa-universalis-iv-sounds-from-the-community-kairis-soundtrack-pc-mac-juego-steam-cover.jpg?v=1743430015"
   },
   {
    "id": "9722",
