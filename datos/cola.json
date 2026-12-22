@@ -4253,7 +4253,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-22T06:03:46.741997+00:00",
+  "visto": "2026-12-22T18:19:25.628109+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -4422,6 +4422,38 @@
   ],
   "ahorro": 24.04,
   "puntos": 148.1
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0HC35PVTR",
+  "titulo": "Two Point Hospital: Full Health Collection - PS5",
+  "precio": 20.58,
+  "url_afiliado": "https://www.amazon.es/dp/B0HC35PVTR?tag=botingamer-21",
+  "precio_antes": 39.99,
+  "imagen": "https://m.media-amazon.com/images/I/81dLAEJHggL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b550ad77",
+  "slug": "two-point-hospital-full-health-collection-ps5-b550ad77",
+  "precio_ref": 39.99,
+  "ref": "pvp",
+  "descuento": 49,
+  "minimo_historico": false,
+  "visto": "2026-12-22T18:19:25.793928+00:00",
+  "desde": "2026-12-15",
+  "historial": [
+   [
+    "2026-12-15",
+    20.58
+   ]
+  ],
+  "ahorro": 19.41,
+  "puntos": 147.8
  },
  {
   "tienda": "Xtralife",
@@ -4626,38 +4658,6 @@
    ]
   ],
   "ahorro": 30.05,
-  "puntos": 147.7
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "73101",
-  "titulo": "Teenage Mutant Ninja Turtles: Shredder's Revenge Signature Edition  - CIAB",
-  "precio": 39.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-73101)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fteenage-mutant-ninja-turtles-shredders-revenge-signature-edition-ciab%2F73101)",
-  "precio_antes": 69.99,
-  "imagen": "https://static.xtralife.com/conversions/2MCP-8D7Q398740-fullhd_w1920_h1080_q75-pctmntsignature-1654867617.png",
-  "categoria": "Juegos",
-  "plataforma": "PC",
-  "ean": "5060264377824",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3b458dfa",
-  "slug": "teenage-mutant-ninja-turtles-shredder-s-revenge-signature-ed-3b458dfa",
-  "precio_ref": 69.99,
-  "ref": "pvp",
-  "descuento": 43,
-  "minimo_historico": false,
-  "visto": "2026-12-22T17:48:15.808398+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    39.95
-   ]
-  ],
-  "ahorro": 30.04,
   "puntos": 147.7
  },
  {
@@ -5952,7 +5952,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-22T06:03:46.741790+00:00",
+  "visto": "2026-12-22T18:19:25.627803+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -21943,7 +21943,7 @@
   "ref": "historial",
   "descuento": 29,
   "minimo_historico": true,
-  "visto": "2026-12-22T06:18:44.383275+00:00",
+  "visto": "2026-12-22T18:19:25.680832+00:00",
   "desde": "2026-12-21",
   "historial": [
    [
@@ -48723,85 +48723,6 @@
   "puntos": 54.2
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1598267",
-  "titulo": "Funda + Protector pantalla - Nintendo Case, Para Switch 2, Negro",
-  "precio": 19.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1598267)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_funda-protector-pantalla-nintendo-switch-2-negro-1598267.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_152254831/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0045496321437",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5383c0dc",
-  "slug": "funda-protector-pantalla-nintendo-case-para-switch-2-negro-5383c0dc",
-  "precio_ref": 26.9,
-  "ref": "tienda",
-  "descuento": 26,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    26.9
-   ],
-   [
-    "Xtralife",
-    27.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T06:18:44.407793+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    24.99
-   ],
-   [
-    "2026-12-11",
-    25.9
-   ],
-   [
-    "2026-12-13",
-    21.4
-   ],
-   [
-    "2026-12-15",
-    25.9
-   ],
-   [
-    "2026-12-16",
-    25.99
-   ],
-   [
-    "2026-12-16",
-    19.9
-   ],
-   [
-    "2026-12-18",
-    22.99
-   ],
-   [
-    "2026-12-18",
-    19.9
-   ],
-   [
-    "2026-12-21",
-    22.99
-   ],
-   [
-    "2026-12-21",
-    19.9
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 54.1
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "78713",
   "titulo": "Psikyo Shooting Library Vol1",
@@ -48866,6 +48787,85 @@
    [
     "2026-12-04",
     19.99
+   ]
+  ],
+  "ahorro": 7.0,
+  "puntos": 54.1
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1598267",
+  "titulo": "Funda + Protector pantalla - Nintendo Case, Para Switch 2, Negro",
+  "precio": 19.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1598267)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_funda-protector-pantalla-nintendo-switch-2-negro-1598267.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_152254831/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0045496321437",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5383c0dc",
+  "slug": "funda-protector-pantalla-nintendo-case-para-switch-2-negro-5383c0dc",
+  "precio_ref": 26.9,
+  "ref": "tienda",
+  "descuento": 26,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    26.9
+   ],
+   [
+    "Xtralife",
+    27.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:19:25.662997+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    24.99
+   ],
+   [
+    "2026-12-11",
+    25.9
+   ],
+   [
+    "2026-12-13",
+    21.4
+   ],
+   [
+    "2026-12-15",
+    25.9
+   ],
+   [
+    "2026-12-16",
+    25.99
+   ],
+   [
+    "2026-12-16",
+    19.9
+   ],
+   [
+    "2026-12-18",
+    22.99
+   ],
+   [
+    "2026-12-18",
+    19.9
+   ],
+   [
+    "2026-12-21",
+    22.99
+   ],
+   [
+    "2026-12-21",
+    19.9
    ]
   ],
   "ahorro": 7.0,
@@ -51926,88 +51926,6 @@
   "puntos": 52.7
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1668462",
-  "titulo": "Nintendo Switch 2 Hello Kitty Party Land Day One Edition (Game Key Card)",
-  "precio": 34.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668462)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-hello-kitty-party-land-day-one-edition-game-key-card-1668462.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178270152/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "3391892044867",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "299e2aec",
-  "slug": "nintendo-switch-2-hello-kitty-party-land-day-one-edition-gam-299e2aec",
-  "precio_ref": 44.9,
-  "ref": "historial",
-  "descuento": 22,
-  "otras": [
-   [
-    "TodoConsolas",
-    37.95
-   ],
-   [
-    "Xtralife",
-    37.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T06:18:44.411956+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    49.99
-   ],
-   [
-    "2026-12-07",
-    42.9
-   ],
-   [
-    "2026-12-09",
-    48.99
-   ],
-   [
-    "2026-12-09",
-    42.99
-   ],
-   [
-    "2026-12-11",
-    44.9
-   ],
-   [
-    "2026-12-13",
-    37.11
-   ],
-   [
-    "2026-12-15",
-    44.9
-   ],
-   [
-    "2026-12-15",
-    51.99
-   ],
-   [
-    "2026-12-16",
-    49.99
-   ],
-   [
-    "2026-12-21",
-    41.99
-   ],
-   [
-    "2026-12-21",
-    34.99
-   ]
-  ],
-  "ahorro": 9.91,
-  "puntos": 52.6
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "80653",
   "titulo": "SHINORUBI",
@@ -52268,6 +52186,84 @@
    ]
   ],
   "ahorro": 7.96,
+  "puntos": 52.6
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1668462",
+  "titulo": "Nintendo Switch 2 Hello Kitty Party Land Day One Edition (Game Key Card)",
+  "precio": 34.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668462)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-hello-kitty-party-land-day-one-edition-game-key-card-1668462.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178270152/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "3391892044867",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "299e2aec",
+  "slug": "nintendo-switch-2-hello-kitty-party-land-day-one-edition-gam-299e2aec",
+  "precio_ref": 44.9,
+  "ref": "historial",
+  "descuento": 22,
+  "otras": [
+   [
+    "Xtralife",
+    37.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:19:25.666533+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    49.99
+   ],
+   [
+    "2026-12-07",
+    42.9
+   ],
+   [
+    "2026-12-09",
+    48.99
+   ],
+   [
+    "2026-12-09",
+    42.99
+   ],
+   [
+    "2026-12-11",
+    44.9
+   ],
+   [
+    "2026-12-13",
+    37.11
+   ],
+   [
+    "2026-12-15",
+    44.9
+   ],
+   [
+    "2026-12-15",
+    51.99
+   ],
+   [
+    "2026-12-16",
+    49.99
+   ],
+   [
+    "2026-12-21",
+    41.99
+   ],
+   [
+    "2026-12-21",
+    34.99
+   ]
+  ],
+  "ahorro": 9.91,
   "puntos": 52.6
  },
  {
@@ -55073,45 +55069,6 @@
   "puntos": 48.9
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "69353",
-  "titulo": "TCA Yoke Pack Boeing Edition",
-  "precio": 429.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-69353)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ftca-yoke-pack-boeing-edition%2F69353)",
-  "precio_antes": 494.95,
-  "imagen": "https://static.xtralife.com/conversions/5RC8-ZYZ3355516-fullhd_w1920_h1080_q75-palancatcaboeing06-1636455325.png",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "3362934403065",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5b37b003",
-  "slug": "tca-yoke-pack-boeing-edition-5b37b003",
-  "precio_ref": 486.7,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    486.7
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-22T06:03:46.578133+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    429.99
-   ]
-  ],
-  "ahorro": 56.71,
-  "puntos": 48.7
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1623659",
   "titulo": "Nintendo Switch 2 Culdcept BEGINS",
@@ -55177,6 +55134,45 @@
    ]
   ],
   "ahorro": 9.15,
+  "puntos": 48.7
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "69353",
+  "titulo": "TCA Yoke Pack Boeing Edition",
+  "precio": 429.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-69353)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ftca-yoke-pack-boeing-edition%2F69353)",
+  "precio_antes": 494.95,
+  "imagen": "https://static.xtralife.com/conversions/5RC8-ZYZ3355516-fullhd_w1920_h1080_q75-palancatcaboeing06-1636455325.png",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "3362934403065",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5b37b003",
+  "slug": "tca-yoke-pack-boeing-edition-5b37b003",
+  "precio_ref": 486.7,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    486.7
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T18:19:25.394017+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    429.99
+   ]
+  ],
+  "ahorro": 56.71,
   "puntos": 48.7
  },
  {
@@ -57459,72 +57455,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1502155",
-  "titulo": "Nintendo Switch Plants VS Zombies Battle For Neighborville (Ed. Completa)",
-  "precio": 22.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1502155)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-plants-vs-zombies-battle-for-neighborville-ed-completa-1502155.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_113075731/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "5030936123837",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "eb90f65e",
-  "slug": "nintendo-switch-plants-vs-zombies-battle-for-neighborville-e-eb90f65e",
-  "precio_ref": 29.9,
-  "ref": "historial",
-  "descuento": 23,
-  "otras": [
-   [
-    "TodoConsolas",
-    24.95
-   ],
-   [
-    "Xtralife",
-    24.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-22T06:18:44.370349+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    29.99
-   ],
-   [
-    "2026-12-11",
-    29.9
-   ],
-   [
-    "2026-12-13",
-    24.71
-   ],
-   [
-    "2026-12-15",
-    29.9
-   ],
-   [
-    "2026-12-15",
-    30.99
-   ],
-   [
-    "2026-12-16",
-    29.99
-   ],
-   [
-    "2026-12-21",
-    22.99
-   ]
-  ],
-  "ahorro": 6.91,
-  "puntos": 47.6
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1668883",
   "titulo": "Auriculares gaming - Corsair HS35 V3, Inalámbricos, 30h autonomía, Transductores de neodimio 50 mm, Multiplataformas, Negro",
   "precio": 59.99,
@@ -57625,6 +57555,72 @@
    ]
   ],
   "ahorro": 13.06,
+  "puntos": 47.6
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1502155",
+  "titulo": "Nintendo Switch Plants VS Zombies Battle For Neighborville (Ed. Completa)",
+  "precio": 22.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1502155)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-plants-vs-zombies-battle-for-neighborville-ed-completa-1502155.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_113075731/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "5030936123837",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "eb90f65e",
+  "slug": "nintendo-switch-plants-vs-zombies-battle-for-neighborville-e-eb90f65e",
+  "precio_ref": 29.9,
+  "ref": "historial",
+  "descuento": 23,
+  "otras": [
+   [
+    "TodoConsolas",
+    24.95
+   ],
+   [
+    "Xtralife",
+    24.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-22T18:19:25.689774+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    29.99
+   ],
+   [
+    "2026-12-11",
+    29.9
+   ],
+   [
+    "2026-12-13",
+    24.71
+   ],
+   [
+    "2026-12-15",
+    29.9
+   ],
+   [
+    "2026-12-15",
+    30.99
+   ],
+   [
+    "2026-12-16",
+    29.99
+   ],
+   [
+    "2026-12-21",
+    22.99
+   ]
+  ],
+  "ahorro": 6.91,
   "puntos": 47.6
  },
  {
@@ -86222,49 +86218,6 @@
   "puntos": 22.7
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1620252",
-  "titulo": "PS5 WWE 2K26",
-  "precio": 23.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1620252)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-wwe-2k26-1620252.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_170329646/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "5026555439596",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "78887ae7",
-  "slug": "ps5-wwe-2k26-78887ae7",
-  "precio_ref": 27.95,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    27.95
-   ],
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-22T06:18:44.416004+00:00",
-  "desde": "2026-12-17",
-  "historial": [
-   [
-    "2026-12-17",
-    23.99
-   ]
-  ],
-  "ahorro": 3.96,
-  "puntos": 22.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "22551",
   "titulo": "Pack 6 Tarjetas amiibo Animal Crossing/Hello Kitty",
@@ -86301,6 +86254,49 @@
    ]
   ],
   "ahorro": 1.91,
+  "puntos": 22.4
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1620252",
+  "titulo": "PS5 WWE 2K26",
+  "precio": 23.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1620252)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-wwe-2k26-1620252.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_170329646/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5026555439596",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "78887ae7",
+  "slug": "ps5-wwe-2k26-78887ae7",
+  "precio_ref": 27.95,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    27.95
+   ],
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T18:19:25.669996+00:00",
+  "desde": "2026-12-17",
+  "historial": [
+   [
+    "2026-12-17",
+    23.99
+   ]
+  ],
+  "ahorro": 3.96,
   "puntos": 22.4
  },
  {
@@ -91752,7 +91748,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-22T06:03:46.742126+00:00",
+  "visto": "2026-12-22T18:19:25.628277+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -93440,45 +93436,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "107306",
-  "titulo": "Demon Slayer Custom Kit Tanjiro",
-  "precio": 12.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-107306)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdemon-slayer-custom-kit-tanjiro%2F107306)",
-  "precio_antes": 14.99,
-  "imagen": "https://static.xtralife.com/conversions/4MC6-5Y8R668659-fullhd_w1920_h1080_q75-demon-slayer-combo-kit-tanjiro-portada-1760363275.png",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "8436563094422",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "db9da48c",
-  "slug": "demon-slayer-custom-kit-tanjiro-db9da48c",
-  "precio_ref": 14.9,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    14.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-22T06:03:46.742717+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    12.99
-   ]
-  ],
-  "ahorro": 1.91,
-  "puntos": 13.9
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "18905",
   "titulo": "Figura Amiibo Dark Pit (Serie SSB)",
   "precio": 12.99,
@@ -93623,6 +93580,45 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-22T17:34:01.481393+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    12.99
+   ]
+  ],
+  "ahorro": 1.91,
+  "puntos": 13.9
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "107306",
+  "titulo": "Demon Slayer Custom Kit Tanjiro",
+  "precio": 12.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-107306)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdemon-slayer-custom-kit-tanjiro%2F107306)",
+  "precio_antes": 14.99,
+  "imagen": "https://static.xtralife.com/conversions/4MC6-5Y8R668659-fullhd_w1920_h1080_q75-demon-slayer-combo-kit-tanjiro-portada-1760363275.png",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "8436563094422",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "db9da48c",
+  "slug": "demon-slayer-custom-kit-tanjiro-db9da48c",
+  "precio_ref": 14.9,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    14.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T18:19:25.629186+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
