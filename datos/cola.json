@@ -12749,38 +12749,6 @@
   "puntos": 112.7
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B08B2625VB",
-  "titulo": "Playstation Marvel´S Spider-Man. Miles Morales",
-  "precio": 38.51,
-  "url_afiliado": "https://www.amazon.es/dp/B08B2625VB?tag=botingamer-21",
-  "precio_antes": 59.99,
-  "imagen": "https://m.media-amazon.com/images/I/81DN5b9LvKL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "940fca14",
-  "slug": "playstation-marvel-s-spider-man-miles-morales-940fca14",
-  "precio_ref": 59.99,
-  "ref": "pvp",
-  "descuento": 36,
-  "minimo_historico": false,
-  "visto": "2026-12-22T06:36:54.933747+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    38.51
-   ]
-  ],
-  "ahorro": 21.48,
-  "puntos": 112.1
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "76002",
   "titulo": "Assassin's Creed Shadows",
@@ -80449,6 +80417,42 @@
   ],
   "ahorro": 2.91,
   "puntos": 13.6
+ },
+ {
+  "tienda": "AliExpress",
+  "id_tienda": "1005009794039912",
+  "titulo": "SMAILWOLF RS7 Bluetooth ratón inalámbrico para juegos PAW3311 controlador macro ordenador portátil ordenador de escritorio juego de oficina 20000dpi",
+  "precio": 15.8,
+  "url_afiliado": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mSiVQWl6qVUL4TishQ0ldVFBn46icFMhtuWcjC3wxXezm9qUzvbNuUOE7psk1TtkQPGMuX7wJn1inT1NVxKqDY9i1vxo1VvFVIjEckUQs2TFAa78Aggx54tmnv7U7PthwsfyjKZdqf4pgZVgghaam82hVjahWIaydWCy8kD8cwrKCEQuL7vQvc79kowkeURQb78UAP8qopKzSZ4qbZuhgeIqc6P4Q0z35MVkpppVQdPkaWMjbeJekHP3cofva5vASCWYd8bmXeXPm3tyfdYzQzYzyOSu83w7PW7NA6hYizPDzyUy5EqkHRab0xtsXOZncQrner54g3cBBXSqj6Bw4c5rpqlCVTcmDaaR1o1dYVa4reg70YiCjexBM9VzNJLWmmX9Ut2UrC0Z4cmZoRL9Prgs88i4ECNiZ8HOw0xM24q4wNFhswkeEG2nhgPRMjy1SGDmwl6BSGrqxE8COkzf5n7Bl4GbhYID4XAvunMDP0UIUTyP67bL0kbpesRJcpnOHGqfk32I9FuC63xdhOyY6zqytiJprPJcNAoPmYlJT8vwn9KuOpzNWuJn6e6Okkbk580od3LKvk9MTzb2gc0Vzbwq8eMSB9f4emTmSTMi5cjzvphnML69ArIZUulmaiA6a69cabAPYPDdnjIkWYcXUyDGXfX60Z4ysxia5b4KycM0oC2LNM4nBOH4tkTDb81AjNB0fQtxTGny4",
+  "precio_antes": null,
+  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S5a75d1ea354e41cca23d503ef20ddd1bH.jpg",
+  "categoria": "Periféricos",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": true,
+  "envio_espana": false,
+  "clave": "47fe0ce7",
+  "slug": "smailwolf-rs7-bluetooth-raton-inalambrico-para-juegos-paw331-47fe0ce7",
+  "precio_ref": 17.59,
+  "ref": "historial",
+  "descuento": 10,
+  "minimo_historico": true,
+  "visto": "2026-12-22T08:04:29.691715+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
+    17.59
+   ],
+   [
+    "2026-12-22",
+    15.8
+   ]
+  ],
+  "ahorro": 1.79,
+  "puntos": 13.4
  },
  {
   "tienda": "Xtralife",
