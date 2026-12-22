@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 
 from collections import Counter
 
-from motor import config, consolas, detector, gratis, indexnow, facebook, joyas, segunda, retro, stock, telegram, web, whatsapp, youtube
+from motor import config, consolas, corregir, detector, gratis, indexnow, facebook, joyas, segunda, retro, stock, telegram, web, whatsapp, youtube
 from motor.fuentes import aliexpress, awin, instantgaming, manuales, playasia, stock_web, tiendas_extra, tradedoubler, wallapop
 
 COLA = config.DATOS / "cola.json"
@@ -355,6 +355,10 @@ def publicar():
             joyas.publicar(en_horario())
         except Exception as e:
             print(f"[joyas] no se pudo publicar: {type(e).__name__}: {e}")
+        try:  # correcciones de mensajes antiguos (enlaces, etiquetas): solo editar
+            corregir.pasar()
+        except Exception as e:
+            print(f"[corregir] falló: {type(e).__name__}")
         try:
             segunda.publicar(en_horario())
         except Exception as e:
