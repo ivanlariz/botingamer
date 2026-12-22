@@ -29,6 +29,7 @@ FEED = 101515
 ESTADO = config.DATOS / "segunda.json"
 PENDIENTES = config.DATOS / "segunda_pendientes.json"
 CADA_HORAS = 6
+FILAS: list[dict] = []   # última lectura del catálogo en esta pasada (la usa motor/externos.py)
 COLUMNAS = ("aw_product_id,aw_deep_link,merchant_deep_link,merchant_image_url,merchant_category,product_type,ean,"
             "product_name,search_price,rrp_price,in_stock,pre_order,condition,merchant_product_id")
 
@@ -165,6 +166,7 @@ def revisar(productos=None, forzar: bool = False) -> None:
     if len(filas) < 1000:
         print(f"[segunda] catálogo raro ({len(filas)} filas): se deja para la próxima")
         return
+    FILAS[:] = filas
     # las bajadas solo se ven el día que ocurren: las que siguen en la cola al mismo precio se conservan
     precios = {f["merchant_product_id"]: awin._num(f["search_price"]) for f in filas if f["in_stock"] == "1"}
     ofertas, baratos = analizar(filas, estado, productos)

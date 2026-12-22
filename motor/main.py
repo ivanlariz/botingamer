@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 
 from collections import Counter
 
-from motor import config, consolas, corregir, detector, gratis, indexnow, facebook, joyas, segunda, retro, stock, telegram, web, whatsapp, youtube
+from motor import config, consolas, corregir, detector, externos, gratis, indexnow, facebook, joyas, segunda, retro, stock, telegram, web, whatsapp, youtube
 from motor.fuentes import aliexpress, awin, instantgaming, manuales, playasia, stock_web, tiendas_extra, tradedoubler, wallapop
 
 COLA = config.DATOS / "cola.json"
@@ -239,6 +239,10 @@ def preparar(productos=None):
         segunda.revisar(leidos)
     except Exception as e:  # sin el texto del error: podría llevar la URL con la clave del feed
         print(f"[segunda] falló: {type(e).__name__}")
+    try:  # precio y stock de los productos de otras tiendas que enseña RetrodelNorte
+        externos.revisar(leidos)
+    except Exception as e:
+        print(f"[externos] falló: {type(e).__name__}")
     if leidos:  # para la web: una ficha que ya no es chollo pero sigue a la venta no sale «terminada»
         detector.guardar(web.DISPONIBLES, {p.clave: p.precio for p in leidos if p.precio})
     nuevos = detector.analizar(leidos)

@@ -1,0 +1,116 @@
+"""Productos de otras tiendas en RetrodelNorte (WooCommerce, petición 22-dic-2026): precio y stock al día.
+
+No escribe en la tienda ni tiene claves suyas: deja datos/externos_precios.json (público en GitHub) y el
+mu-plugin rdn-externos.php de RetrodelNorte lo lee cada hora y actualiza sus productos «external» por SKU.
+Qué productos: datos/externos.json = [{"sku", "tienda", "id"}].
+  - Wakkap y Xtralife: de los catálogos que el motor ya lee en cada pasada.
+  - TodoConsolas: de su catálogo (motor/segunda.py lo baja cada 6 h) y, entre medias, abriendo fichas de
+    una en una, porque casi todo son unidades sueltas y su web corta (429) si se pide mucho seguido.
+  - AliExpress: detalle de esos productos por la API, cada 3 h.
+Un catálogo que llega vacío o a medias no toca nada: se quedan los últimos datos buenos.
+"""
+from datetime import datetime, timedelta
+
+import requests
+
+from motor import config, detector, segunda
+from motor.fuentes import aliexpress, awin
+
+LISTA = config.DATOS / "externos.json"
+SALIDA = config.DATOS / "externos_precios.json"
+WEB = "https://retrodelnorte.dosmedia.com"   # cambiar cuando la tienda pase a retrodelnorte.com
+MINIMO = {"TodoConsolas": 10000, "Wakkap": 5000, "Xtralife": 1000}   # menos filas = catálogo a medias
+HORAS_FICHA, FICHAS_POR_PASADA = 4, 2
+HORAS_ALI, FALTAS_ALI = 3, 3   # AliExpress a veces no devuelve un producto que sigue: hacen falta 3 seguidas
+
+
+def _hace(iso, horas) -> bool:
+    return not iso or detector.ahora() - datetime.fromisoformat(iso) > timedelta(hours=horas)
+
+
+def _catalogos(leidos) -> dict[str, dict]:
+    """tienda -> {id: (precio, en stock, enlace o None)}, solo de los catálogos leídos enteros ahora."""
+    out = {}
+    for tienda, filas in (("TodoConsolas", segunda.FILAS), ("Wakkap", awin.FILAS.get("Wakkap") or [])):
+        if len(filas) >= MINIMO[tienda]:
+            out[tienda] = {f["merchant_product_id"]: (awin._num(f["search_price"]),
+                                                      str(f.get("in_stock", "")).strip().lower() not in ("0", "false", "no", "")
+                                                      and f.get("pre_order") != "1",
+                                                      f["aw_deep_link"], f.get("merchant_deep_link")) for f in filas}
+    xt = {str(p.id_tienda): (p.precio, True, None, None) for p in leidos or [] if p.tienda == "Xtralife"}
+    if len(xt) >= MINIMO["Xtralife"]:
+        out["Xtralife"] = xt
+    return out
+
+
+def _aliexpress(ids: list[str]) -> dict[str, float]:
+    d = aliexpress._llamar("aliexpress.affiliate.productdetail.get", product_ids=",".join(ids), country="ES",
+                           target_currency="EUR", target_language="ES", tracking_id=config.ALIEXPRESS_TRACKING_ID)
+    r = (d.get("aliexpress_affiliate_productdetail_get_response") or {}).get("resp_result") or {}
+    productos = ((r.get("result") or {}).get("products") or {}).get("product") or []
+    return {str(p.get("product_id")): aliexpress._num(p.get("target_sale_price") or p.get("sale_price")) for p in productos}
+
+
+def revisar(leidos=None) -> None:
+    lista = detector.cargar(LISTA, [])
+    if not lista:
+        return
+    ahora = detector.ahora().isoformat()
+    datos = detector.cargar(SALIDA, {})
+    prods = {x["sku"]: datos.get("productos", {}).get(x["sku"], {}) for x in lista}
+    cat = _catalogos(leidos)
+    for x in lista:
+        p, c = prods[x["sku"]], cat.get(x["tienda"])
+        if c is None:
+            continue
+        precio, stock, url, ficha = c.get(x["id"], (None, False, None, None))
+        p.update(catalogo=bool(stock and precio), visto=ahora)
+        if precio:
+            p["precio"] = precio
+        if url:
+            p["url"] = url
+        if ficha:
+            p["ficha"] = ficha
+
+    # TodoConsolas: las fichas que llevan más tiempo sin mirarse
+    turno = sorted((prods[x["sku"]] for x in lista if x["tienda"] == "TodoConsolas" and prods[x["sku"]].get("ficha")
+                    and prods[x["sku"]].get("catalogo")), key=lambda p: p.get("mirada") or "")
+    for p in [p for p in turno if _hace(p.get("mirada"), HORAS_FICHA)][:FICHAS_POR_PASADA]:
+        try:
+            f = segunda.ficha(p["ficha"])
+        except Exception as e:
+            print(f"[externos] ficha falló: {type(e).__name__}")
+            break
+        p["mirada"] = ahora          # aunque no conteste: así no se atasca siempre en la misma
+        if f:
+            p["vendido"], p["visto"] = f["vendido"], ahora
+
+    ali = [x for x in lista if x["tienda"] == "AliExpress"]
+    if ali and config.ALIEXPRESS_APP_KEY and _hace(datos.get("ali"), HORAS_ALI):
+        try:
+            precios = _aliexpress([x["id"] for x in ali])
+            if precios:
+                datos["ali"] = ahora
+                for x in ali:
+                    p, precio = prods[x["sku"]], precios.get(x["id"])
+                    p["faltas"] = 0 if precio else p.get("faltas", 0) + 1
+                    if precio:
+                        p["precio"] = precio
+                    p.update(catalogo=p["faltas"] < FALTAS_ALI, visto=ahora)
+        except Exception as e:
+            print(f"[externos] AliExpress falló: {type(e).__name__}")
+
+    for p in prods.values():
+        if "catalogo" in p:
+            p["stock"] = bool(p["catalogo"] and not p.get("vendido"))
+    datos.update(generado=ahora, productos=prods)
+    if _hace(datos.get("ping"), 1):   # la tienda aún no tiene visitas que despierten su cron
+        try:
+            requests.get(f"{WEB}/wp-cron.php?doing_wp_cron", timeout=20)
+            datos["ping"] = ahora
+        except requests.RequestException as e:
+            print(f"[externos] la tienda no contesta: {type(e).__name__}")
+    detector.guardar(SALIDA, datos)
+    con = [p for p in prods.values() if "stock" in p]
+    print(f"[externos] {len(con)}/{len(prods)} con datos, {sum(p['stock'] for p in con)} a la venta; "
+          f"catálogos leídos: {sorted(cat)}")
