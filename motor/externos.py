@@ -48,6 +48,9 @@ def _aliexpress(ids: list[str]) -> dict[str, float]:
                            target_currency="EUR", target_language="ES", tracking_id=config.ALIEXPRESS_TRACKING_ID)
     r = (d.get("aliexpress_affiliate_productdetail_get_response") or {}).get("resp_result") or {}
     productos = ((r.get("result") or {}).get("products") or {}).get("product") or []
+    if not productos:   # sin esto no se sabría por qué: la API contesta 200 también en los errores
+        e = d.get("error_response") or {}
+        print(f"[externos] AliExpress sin productos: {e.get('code') or r.get('resp_code')} {str(e.get('msg') or r.get('resp_msg'))[:90]}")
     return {str(p.get("product_id")): aliexpress._num(p.get("target_sale_price") or p.get("sale_price")) for p in productos}
 
 
