@@ -65103,6 +65103,44 @@
   "puntos": 33.4
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635630438",
+  "titulo": "Stupid Never Dies PS5 (SP)",
+  "precio": 34.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/209140-stupid_never_dies_ps5_sp_275340-5056635630438.html",
+  "precio_antes": 42.95,
+  "imagen": "https://www.todoconsolas.com/430122-large_default/stupid_never_dies_ps5_sp_275340.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635630438",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "867a93af",
+  "slug": "stupid-never-dies-ps5-sp-867a93af",
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "otras": [
+   [
+    "Wakkap",
+    42.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T10:36:34.111367+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    34.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 33.4
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "101475",
   "titulo": "Carmen Sandiego Edición 40º Aniversario",
@@ -71651,6 +71689,44 @@
   "historial": [
    [
     "2026-12-21",
+    24.95
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 24.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8424365731003",
+  "titulo": "Polloliebre y El Tesoro de Barbapico PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.todoconsolas.com/juegos-ps5/189774-polloliebre_y_el_tesoro_de_barbapico_ps5_sp_254616-8424365731003.html",
+  "precio_antes": 29.95,
+  "imagen": "https://www.todoconsolas.com/373057-large_default/polloliebre_y_el_tesoro_de_barbapico_ps5_sp_254616.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8424365731003",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0996ff2b",
+  "slug": "polloliebre-y-el-tesoro-de-barbapico-ps5-sp-0996ff2b",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "otras": [
+   [
+    "Wakkap",
+    27.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T10:36:34.111474+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
     24.95
    ]
   ],
