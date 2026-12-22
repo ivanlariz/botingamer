@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-22T13:37:44.189758+00:00",
+ "cuando": "2026-12-22T13:48:45.511314+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 79
-  },
-  "PS5 Pro": {
-   "mediana": 1200,
-   "anuncios": 7
+   "anuncios": 81
   },
   "PS5 Digital": {
    "mediana": 730,
-   "anuncios": 23
+   "anuncios": 22
+  },
+  "PS5 Pro": {
+   "mediana": 1150,
+   "anuncios": 8
   }
  },
  "anuncios": {
@@ -7162,7 +7162,8 @@
    "nota": null,
    "subido": 1797898511476,
    "segunda_mano": true,
-   "detectado": "2026-12-22T00:39:51.205479+00:00"
+   "detectado": "2026-12-22T00:39:51.205479+00:00",
+   "fuera": "2026-12-22T13:48:45.511314+00:00"
   },
   "pzpkvno789j3": {
    "tienda": "Wallapop",
