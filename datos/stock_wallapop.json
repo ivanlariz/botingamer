@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-22T14:18:39.367042+00:00",
+ "cuando": "2026-12-22T14:22:15.253825+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 81
-  },
   "PS5 Digital": {
-   "mediana": 730,
-   "anuncios": 22
+   "mediana": 650,
+   "anuncios": 20
+  },
+  "PS5 con lector": {
+   "mediana": 699,
+   "anuncios": 82
   },
   "PS5 Pro": {
-   "mediana": 1150,
-   "anuncios": 8
+   "mediana": 1100,
+   "anuncios": 9
   }
  },
  "anuncios": {
@@ -7698,6 +7698,51 @@
    "subido": 1797943694987,
    "segunda_mano": true,
    "detectado": "2026-12-22T13:34:05.402217+00:00"
+  },
+  "pzpkvl3r2kj3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pzpkvl3r2kj3",
+   "titulo": "Sony PlayStation 5 (PS5)",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-1337225598",
+   "ciudad": "Maracena",
+   "valoraciones": 27,
+   "ventas": 33,
+   "nota": null,
+   "subido": 1797948762319,
+   "segunda_mano": true,
+   "detectado": "2026-12-22T14:22:15.253825+00:00"
+  },
+  "qjwrmx93mg6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjwrmx93mg6o",
+   "titulo": "Sony PlayStation 5 Slim 1TB con lector",
+   "precio": 680.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-slim-1tb-con-lector-1337220853",
+   "ciudad": "Azuqueca de Henares",
+   "valoraciones": 23,
+   "ventas": 3,
+   "nota": null,
+   "subido": 1797948416641,
+   "segunda_mano": true,
+   "detectado": "2026-12-22T14:22:15.253825+00:00"
+  },
+  "qzmm2qnmdgzv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qzmm2qnmdgzv",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 400.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1337213208",
+   "ciudad": "Pozuelo de Calatrava",
+   "valoraciones": 28,
+   "ventas": 46,
+   "nota": null,
+   "subido": 1797947791788,
+   "segunda_mano": true,
+   "detectado": "2026-12-22T14:22:15.253825+00:00"
   }
  }
 }
