@@ -1,12 +1,12 @@
 {
- "cuando": "2026-12-22T18:34:41.814520+00:00",
+ "cuando": "2026-12-22T18:45:12.821127+00:00",
  "GAME": "ok · PS5 Digital: agotada · PS5 con lector: agotada · PS5 Digital: agotada · PS5 Pro: agotada · PS5 Pro: agotada · PS5 con lector: agotada",
  "PlayStation Direct": "ok · PS5 Digital: agotada · PS5 con lector: agotada · PS5 Pro: agotada · PS5 con lector: agotada",
- "TodoConsolas": "sin respuesta (ConnectionError)",
- "PcComponentes": "sin respuesta (ConnectionError)",
- "Coolmod": "sin respuesta (ConnectionError)",
- "Amazon": "sin respuesta (ConnectionError)",
+ "TodoConsolas": "sin respuesta (ConnectionError curl 7 HTTP 407)",
+ "PcComponentes": "sin respuesta (ConnectionError curl 7 HTTP 407)",
+ "Coolmod": "sin respuesta (ConnectionError curl 7 HTTP 407)",
+ "Amazon": "sin respuesta (ConnectionError curl 7 HTTP 407)",
  "El Corte Inglés": "ok · PS5 Digital: agotada · PS5 con lector: agotada · PS5 Pro: agotada · PS5 Digital: agotada",
- "Carrefour": "sin respuesta (ConnectionError)",
- "MediaMarkt": "sin respuesta (ConnectionError)"
+ "Carrefour": "sin respuesta (ConnectionError curl 7 HTTP 407)",
+ "MediaMarkt": "sin respuesta (ConnectionError curl 7 HTTP 407)"
 }
