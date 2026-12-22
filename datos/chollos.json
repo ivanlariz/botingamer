@@ -1,5 +1,32 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5055277057504",
+  "titulo": "Sonic Racing CrossWorlds Switch 2 (SP)",
+  "precio": 39.95,
+  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-switch-2%2F191764-sonic_racing_crossworlds_switch_2_sp_256678-5055277057504.html",
+  "precio_antes": 61.95,
+  "imagen": "https://www.todoconsolas.com/379187-large_default/sonic_racing_crossworlds_switch_2_sp_256678.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "5055277057504",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ff57ae92",
+  "slug": "sonic-racing-crossworlds-switch-2-sp-ff57ae92",
+  "precio_ref": 61.95,
+  "ref": "pvp",
+  "descuento": 36,
+  "minimo_historico": false,
+  "visto": "2026-12-22T14:49:20.117803+00:00",
+  "desde": "2026-12-21",
+  "ahorro": 22.0,
+  "puntos": 112.9,
+  "publicado": "2026-12-22T16:18:43.301128+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0H4S2G66B",
   "titulo": "F1 25 2026 SEASON EDITION | Xbox Series X|S - Código de descarga",
@@ -17469,39 +17496,5 @@
   "ahorro": 22.05,
   "puntos": 188.3,
   "publicado": "2026-12-07T21:48:31.491114+01:00"
- },
- {
-  "tienda": "Beep",
-  "id_tienda": "29757",
-  "titulo": "Asus AMD TUF GAMING B550M-PLUS WIFI II Socket AM4",
-  "precio": 139.39,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-29757)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2F90mb19y0-m0eay0-asus-amd--tuf-gaming-b550m-plus-wifi-ii-socket-am4)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4600346/90MB19Y0-M0EAY0_IMG_DEF.jpg?v=639290287402270000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4711081305705",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b91e78c2",
-  "slug": "asus-amd-tuf-gaming-b550m-plus-wifi-ii-socket-am4-b91e78c2",
-  "precio_ref": 158.91,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    158.91
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-07T11:18:48.209149+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 19.52,
-  "puntos": 36.3,
-  "publicado": "2026-12-07T20:48:25.588443+01:00"
  }
 ]
