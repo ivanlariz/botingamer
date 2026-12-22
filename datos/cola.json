@@ -1,53 +1,6 @@
 [
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5055060953648",
-  "titulo": "Exoprimal PS4 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546979&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/179415-specific_photo1.jpg?20260216114513",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "5055060953648",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7fe85828",
-  "slug": "exoprimal-ps4-sp-7fe85828",
-  "fotos": [
-   "https://static.xtralife.com/conversions/Y3C1-3XJP456728-fullhd_w1920_h1080_q75-ps4exoprimal-1688369927.png",
-   "https://assets.wakkap.com/image/64806dd384edb9001057475f/exoprimal-ps4-packshot-2d-spaita.jpg"
-  ],
-  "precio_ref": 54.9,
-  "ref": "tienda",
-  "descuento": 73,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    54.9
-   ],
-   [
-    "Xtralife",
-    56.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-22T18:53:35.828672+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    14.95
-   ]
-  ],
-  "ahorro": 39.95,
-  "puntos": 271.0
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "3512899966970",
   "titulo": "Banishers Ghosts of New Eden Xbox Series (EU)",
   "precio": 19.95,
@@ -2288,6 +2241,52 @@
   "descuento": 60,
   "minimo_historico": false,
   "visto": "2026-12-22T20:03:30.585590+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    13.99
+   ]
+  ],
+  "ahorro": 20.96,
+  "puntos": 185.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "79273",
+  "titulo": "Los Pitufos Kart",
+  "precio": 13.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79273)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flos-pitufos-kart%2F79273)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/3MC1-W716450158-fullhd_w1920_h1080_q75-pitufoskartss5-1683885427.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "3701529505461",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5e9427a8",
+  "slug": "los-pitufos-kart-5e9427a8",
+  "fotos": [
+   "https://assets.wakkap.com/image/645e0542fd1f490013900c1a/smurfs-kart-ps4-packshot-2d-spit.png",
+   "https://images.todoconsolas.com/specific_photos/1600/177972-specific_photo1.jpg?20251229112648"
+  ],
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 60,
+  "otras": [
+   [
+    "Wakkap",
+    24.9
+   ],
+   [
+    "TodoConsolas",
+    24.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-22T21:04:12.319973+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
