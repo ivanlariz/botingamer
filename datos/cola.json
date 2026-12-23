@@ -1,53 +1,6 @@
 [
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "3665962021837",
-  "titulo": "Gangs of Sherwood PS5 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040556979&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/224475-specific_photo1.jpg?20250902095533",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3665962021837",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ffe5b0cb",
-  "slug": "gangs-of-sherwood-ps5-sp-ffe5b0cb",
-  "fotos": [
-   "https://static.xtralife.com/conversions/5RC8-MN8Z465641-fullhd_w1920_h1080_q75-gangsofsherwoodps5-1698313340.png",
-   "https://assets.wakkap.com/image/65240ffd9ec9f50016b1bb95/ps5sgas.jpg"
-  ],
-  "precio_ref": 44.95,
-  "ref": "tienda",
-  "descuento": 67,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    44.95
-   ],
-   [
-    "Wakkap",
-    46.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T07:03:28.868434+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    14.95
-   ]
-  ],
-  "ahorro": 30.0,
-  "puntos": 230.1
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "4020628692506",
   "titulo": "Kings Bounty 2 Day One Edition Xbox Series (SP)",
   "precio": 19.95,
@@ -30273,6 +30226,42 @@
   "puntos": 87.5
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B093QD2KW4",
+  "titulo": "SteelSeries Rival 5 - Ratón USB gaming - Sensor óptico TrueMove Air de 18 000 CPI - 9 botones programables - 85 g de peso para competir",
+  "precio": 41.31,
+  "url_afiliado": "https://www.amazon.es/dp/B093QD2KW4?tag=botingamer-21",
+  "precio_antes": 58.74,
+  "imagen": "https://m.media-amazon.com/images/I/61kbsiOjlpS._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "bcd014fd",
+  "slug": "steelseries-rival-5-raton-usb-gaming-sensor-optico-truemove-bcd014fd",
+  "precio_ref": 58.74,
+  "ref": "pvp",
+  "descuento": 30,
+  "minimo_historico": true,
+  "visto": "2026-12-23T14:39:12.909529+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-17",
+    49.99
+   ],
+   [
+    "2026-12-23",
+    41.31
+   ]
+  ],
+  "ahorro": 17.43,
+  "puntos": 87.4
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "83236",
   "titulo": "Sea of Stars",
@@ -57712,6 +57701,42 @@
   ],
   "ahorro": 45.0,
   "puntos": 57.4
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0GL7NXR11",
+  "titulo": "YUNZII B98 Pro Teclado Gaming Mecánico Inalámbrico (Rosa, Candy)",
+  "precio": 66.11,
+  "url_afiliado": "https://www.amazon.es/dp/B0GL7NXR11?tag=botingamer-21",
+  "precio_antes": 82.64,
+  "imagen": "https://m.media-amazon.com/images/I/71JiYTFykgL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "bf03de8f",
+  "slug": "yunzii-b98-pro-teclado-gaming-mecanico-inalambrico-rosa-cand-bf03de8f",
+  "precio_ref": 82.64,
+  "ref": "pvp",
+  "descuento": 20,
+  "minimo_historico": true,
+  "visto": "2026-12-23T14:39:12.909416+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-14",
+    79.99
+   ],
+   [
+    "2026-12-23",
+    66.11
+   ]
+  ],
+  "ahorro": 16.53,
+  "puntos": 57.3
  },
  {
   "tienda": "Xtralife",
@@ -102221,274 +102246,6 @@
   ],
   "ahorro": 4.09,
   "puntos": 26.0
- },
- {
-  "tienda": "AliExpress",
-  "id_tienda": "1005008181867744",
-  "titulo": "Cinta de agarre para mando TALONGAMES, compatible con GameSir Tarantula Pro (inálfabrico) / Xbox / GameSir Tarantula 8K (para PC con conexión por cable).",
-  "precio": 18.49,
-  "url_afiliado": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4khwXBQwMuyZ1c6wf5FB8FAmXsr0pDRRioNXrdMplaenlnCVKxjeWYTmaYdUIpEILUpZFhf1zda4AThTdXVE8ETZjjEw0KSuAabc6TErAhsenKTfvsMwk7yp7vg67qEWATdxWCAWo9H8hOXDgNGxAL93KL4dFkdddPHx1qALOY8vUG5GVu4iehRBjwpcd0cm4mtKHoYcZbJ3IozmDu4wepP6YJj8CHvm3BdZqOsGSxuLjPzpfcnaJh5WMVlW6v24h35K03pmz6FgVmqOfTOX5mLjfPjxUB8DfOYyzIZji6iyO2TYIratEdBaFtljQ12pWWcQH5XRHYwgzWJcyyLoAyG95W7VNcM63UTULOGAsbhR08diyGwPZwjEXrbUFE3ikEobNNekNsPtvRrz8IuNcDAiAbpX9PpT3xFDy27WT8xNCHUZPLUPwQsdA4cLjHNDsERqRFn7ka7I6nb2wcg8hzcdVJ3y4hh348MlwrwjDWb2uvrEFDQ4x7dcFP50OsGz1sztH6i5km9PQatsQV1eESIkETaGNQEkejTS7FVUnbUBOj3iwLu9hPaPwht9cwHSkgsTMYV8SLUDttC1NhWGcjFmvb502VXdzqH5WYcOmGRlsiMrRLaOH1uxTaA81uDCuPfDLc4gOa81WuTwjyz6rABvUoRmfP4My65WuOeIYTXTaHPiB3KderIPda48xIrzRT8E3cDUqej7te",
-  "precio_antes": null,
-  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/Saf9cf6de9ec741daa759e2f5ed391988h.jpg",
-  "categoria": "Juegos y accesorios",
-  "plataforma": "Xbox One",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": true,
-  "envio_espana": false,
-  "clave": "08301668",
-  "slug": "cinta-de-agarre-para-mando-talongames-compatible-con-gamesir-08301668",
-  "precio_ref": 21.59,
-  "ref": "historial",
-  "descuento": 14,
-  "minimo_historico": true,
-  "visto": "2026-12-23T14:19:03.903515+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-21",
-    18.49
-   ],
-   [
-    "2026-12-21",
-    21.79
-   ],
-   [
-    "2026-12-21",
-    18.49
-   ],
-   [
-    "2026-12-21",
-    21.79
-   ],
-   [
-    "2026-12-21",
-    18.49
-   ],
-   [
-    "2026-12-21",
-    21.79
-   ],
-   [
-    "2026-12-21",
-    18.49
-   ],
-   [
-    "2026-12-21",
-    21.79
-   ],
-   [
-    "2026-12-21",
-    18.49
-   ],
-   [
-    "2026-12-21",
-    21.79
-   ],
-   [
-    "2026-12-21",
-    18.49
-   ],
-   [
-    "2026-12-21",
-    21.79
-   ],
-   [
-    "2026-12-21",
-    18.49
-   ],
-   [
-    "2026-12-21",
-    21.79
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-22",
-    21.79
-   ],
-   [
-    "2026-12-22",
-    21.59
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-22",
-    21.59
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-22",
-    21.59
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-22",
-    21.59
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-22",
-    21.59
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-22",
-    21.59
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-22",
-    21.59
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-22",
-    21.59
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-22",
-    21.59
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-22",
-    21.59
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ]
-  ],
-  "ahorro": 3.1,
-  "puntos": 25.7
  },
  {
   "tienda": "Xtralife",
