@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5016488132015",
+  "titulo": "Override Mech City Brawl Super Charged Mega Edition PS4 (SP)",
+  "precio": 9.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546499&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/94512-specific_photo1.jpg?20251209165243",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "5016488132015",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "13a98384",
+  "slug": "override-mech-city-brawl-super-charged-mega-edition-ps4-sp-13a98384",
+  "fotos": [
+   "https://assets.wakkap.com/image/6061c025a19e37c82a64b95c/override-mech-city-brawl-ps4.jpg"
+  ],
+  "precio_ref": 37.95,
+  "ref": "tienda",
+  "descuento": 74,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    37.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T07:03:28.847133+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 28.0,
+  "puntos": 249.2,
+  "publicado": "2026-12-23T11:18:23.969794+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B09DGFC44C",
   "titulo": "ASUS ROG Spatha X - Ratón Gaming Inalámbrico para MMO - Negro",
@@ -17557,32 +17594,5 @@
   "ahorro": 27.96,
   "puntos": 148.1,
   "publicado": "2026-12-08T15:33:48.236452+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "82948",
-  "titulo": "Gnosia",
-  "precio": 59.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-82948)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fgnosia%2F82948)",
-  "precio_antes": 99.95,
-  "imagen": "https://static.xtralife.com/conversions/0MCW-56PM470535-fullhd_w1920_h1080_q75-switchgnosia-1702379011.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "4573564400020",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7ffa2b7d",
-  "slug": "gnosia-7ffa2b7d",
-  "precio_ref": 99.95,
-  "ref": "pvp",
-  "descuento": 40,
-  "minimo_historico": false,
-  "visto": "2026-12-08T09:03:36.580222+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 40.0,
-  "puntos": 148.5,
-  "publicado": "2026-12-08T15:18:27.785685+01:00"
  }
 ]
