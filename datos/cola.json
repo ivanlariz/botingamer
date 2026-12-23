@@ -1,48 +1,6 @@
 [
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "3665962014068",
-  "titulo": "El Zorro The Chronicles PS5 (SP)",
-  "precio": 11.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546424&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/178915-specific_photo1.jpg?20240322082654",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3665962014068",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "986d3dca",
-  "slug": "el-zorro-the-chronicles-ps5-sp-986d3dca",
-  "fotos": [
-   "https://assets.wakkap.com/image/6274f83649ab770010d3bad6/pcdsztc.jpg"
-  ],
-  "precio_ref": 37.9,
-  "ref": "tienda",
-  "descuento": 68,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    37.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T07:03:28.846133+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    11.95
-   ]
-  ],
-  "ahorro": 25.95,
-  "puntos": 224.0
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635610058",
   "titulo": "Starship Troopers Extermination PS5 (UK)",
   "precio": 19.95,

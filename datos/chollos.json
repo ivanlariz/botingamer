@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3665962014068",
+  "titulo": "El Zorro The Chronicles PS5 (SP)",
+  "precio": 11.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546424&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/178915-specific_photo1.jpg?20240322082654",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "3665962014068",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "986d3dca",
+  "slug": "el-zorro-the-chronicles-ps5-sp-986d3dca",
+  "fotos": [
+   "https://assets.wakkap.com/image/6274f83649ab770010d3bad6/pcdsztc.jpg"
+  ],
+  "precio_ref": 37.9,
+  "ref": "tienda",
+  "descuento": 68,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    37.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T07:03:28.846133+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 25.95,
+  "puntos": 224.0,
+  "publicado": "2026-12-23T17:03:39.092436+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B093QD2KW4",
   "titulo": "SteelSeries Rival 5 - Ratón USB gaming - Sensor óptico TrueMove Air de 18 000 CPI - 9 botones programables - 85 g de peso para competir",
@@ -17621,39 +17658,5 @@
   "ahorro": 34.96,
   "puntos": 146.9,
   "publicado": "2026-12-08T19:18:37.847578+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1565416",
-  "titulo": "PS5 Cyberpunk 2077",
-  "precio": 33.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1565416)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-cyberpunk-2077-1565416.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_134289311/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3391892028096",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fb8bd052",
-  "slug": "ps5-cyberpunk-2077-fb8bd052",
-  "precio_ref": 52.95,
-  "ref": "tienda",
-  "descuento": 36,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    52.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-08T13:33:54.271568+00:00",
-  "desde": "2026-12-07",
-  "ahorro": 19.05,
-  "puntos": 107.9,
-  "publicado": "2026-12-08T19:05:03.986196+01:00"
  }
 ]
