@@ -1,48 +1,6 @@
 [
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "4020628647094",
-  "titulo": "Yum Yum Cookstar PS4 (SP)",
-  "precio": 9.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040553627&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/163067-specific_photo1.jpg?20260522125642",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "4020628647094",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e261cfc4",
-  "slug": "yum-yum-cookstar-ps4-sp-e261cfc4",
-  "fotos": [
-   "https://assets.wakkap.com/image/6334279cccda5f001685f006/ps4-box-3d-uk.png"
-  ],
-  "precio_ref": 38.9,
-  "ref": "tienda",
-  "descuento": 74,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    38.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T07:03:28.862528+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    9.95
-   ]
-  ],
-  "ahorro": 28.95,
-  "puntos": 251.6
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5016488132015",
   "titulo": "Override Mech City Brawl Super Charged Mega Edition PS4 (SP)",
   "precio": 9.95,

@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4020628647094",
+  "titulo": "Yum Yum Cookstar PS4 (SP)",
+  "precio": 9.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040553627&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/163067-specific_photo1.jpg?20260522125642",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "4020628647094",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e261cfc4",
+  "slug": "yum-yum-cookstar-ps4-sp-e261cfc4",
+  "fotos": [
+   "https://assets.wakkap.com/image/6334279cccda5f001685f006/ps4-box-3d-uk.png"
+  ],
+  "precio_ref": 38.9,
+  "ref": "tienda",
+  "descuento": 74,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    38.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T07:03:28.862528+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 28.95,
+  "puntos": 251.6,
+  "publicado": "2026-12-23T10:48:23.685574+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0DWFSLF8R",
   "titulo": "SteelSeries Apex Pro – Teclado Gaming Magnético Mini con Switches OmniPoint 3.0, Actuación Ajustable, Features Exclusivas Rapid Trigger + Rapid Tap + Quickset, Pantalla OLED (Layout US-QWERTY)",
@@ -17550,39 +17587,5 @@
   "ahorro": 15.05,
   "puntos": 111.0,
   "publicado": "2026-12-08T15:03:37.036022+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "64000",
-  "titulo": "Auriculares Gaming Victrix Gambit Wireless",
-  "precio": 79.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64000)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-gaming-victrix-gambit-wireless%2F64000)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/JQCP-9R0D350013-fullhd_w1920_h1080_q75-ps5victrixgaming-1633422486.png",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "0708056067557",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2a5379ad",
-  "slug": "auriculares-gaming-victrix-gambit-wireless-2a5379ad",
-  "precio_ref": 129.0,
-  "ref": "tienda",
-  "descuento": 38,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    129.0
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-08T09:03:36.543433+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 49.01,
-  "puntos": 148.7,
-  "publicado": "2026-12-08T14:48:23.546993+01:00"
  }
 ]
