@@ -2052,42 +2052,6 @@
   "puntos": 175.9
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B08B2625VB",
-  "titulo": "Playstation Marvel´S Spider-Man. Miles Morales",
-  "precio": 23.13,
-  "url_afiliado": "https://www.amazon.es/dp/B08B2625VB?tag=botingamer-21",
-  "precio_antes": 49.58,
-  "imagen": "https://m.media-amazon.com/images/I/81DN5b9LvKL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "940fca14",
-  "slug": "playstation-marvel-s-spider-man-miles-morales-940fca14",
-  "precio_ref": 49.58,
-  "ref": "pvp",
-  "descuento": 53,
-  "minimo_historico": true,
-  "visto": "2026-12-23T16:35:46.415710+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-22",
-    38.51
-   ],
-   [
-    "2026-12-23",
-    23.13
-   ]
-  ],
-  "ahorro": 26.45,
-  "puntos": 175.6
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "69125",
   "titulo": "Destroy all Humans 2: Reprobed",
@@ -7634,6 +7598,56 @@
   "historial": [
    [
     "2026-12-22",
+    14.95
+   ]
+  ],
+  "ahorro": 15.0,
+  "puntos": 138.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5060690797920",
+  "titulo": "Kusan City of Wolves PS5 (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=47112916535&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/256896-specific_photo1.jpg?20260116084506",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5060690797920",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "67bdb011",
+  "slug": "kusan-city-of-wolves-ps5-sp-67bdb011",
+  "fotos": [
+   "https://static.xtralife.com/conversions/RJC8-P813682713-fullhd_w1920_h1080_q75-ps5kusancityofwolves-1768487339.png",
+   "https://assets.wakkap.com/image/6968e4466c4ed9a250e188f3/kusa-efigs-ps5-front.jpg"
+  ],
+  "precio_ref": 29.95,
+  "ref": "historial",
+  "descuento": 50,
+  "otras": [
+   [
+    "Wakkap",
+    26.9
+   ],
+   [
+    "Xtralife",
+    31.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T19:18:53.714380+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-22",
+    29.95
+   ],
+   [
+    "2026-12-23",
     14.95
    ]
   ],
@@ -16449,6 +16463,38 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "102405",
+  "titulo": "Elden Ring: Nightreign Collector Edition",
+  "precio": 89.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-102405)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Felden-ring-nightreign-collector-edition%2F102405)",
+  "precio_antes": 129.95,
+  "imagen": "https://static.xtralife.com/conversions/1MC2-145D633199-fullhd_w1920_h1080_q75-grs-mockup-retails-collector-edition-es-3-1739375438.png",
+  "categoria": "Juegos",
+  "plataforma": "PC",
+  "ean": "3391892034790",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "51009f21",
+  "slug": "elden-ring-nightreign-collector-edition-51009f21",
+  "precio_ref": 129.95,
+  "ref": "pvp",
+  "descuento": 31,
+  "minimo_historico": false,
+  "visto": "2026-12-23T19:18:53.579348+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    89.95
+   ]
+  ],
+  "ahorro": 40.0,
+  "puntos": 115.1
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "108261",
   "titulo": "Hyperdevotion Noire: Goddess Black Heart (Limited edition) - Imp Asia",
   "precio": 74.95,
@@ -17446,7 +17492,7 @@
   "slug": "nickelodeon-kart-racers-3-slime-speedway-e7e48c6e",
   "fotos": [
    "https://assets.wakkap.com/image/62c81f1e1c6f9e6d59a43689/swisn3s-1.jpg",
-   "https://images.todoconsolas.com/specific_photos/1600/157005-specific_photo1.jpg?20220830114043"
+   "https://images.todoconsolas.com/specific_photos/1600/157005-specific_photo1.jpg?20261223115034"
   ],
   "precio_ref": 26.95,
   "ref": "pvp",
@@ -28463,7 +28509,10 @@
    ]
   ],
   "ahorro": 15.0,
-  "puntos": 91.5
+  "puntos": 91.5,
+  "fotos": [
+   "https://images.todoconsolas.com/specific_photos/1600/269905-specific_photo1.jpg?20260610115455"
+  ]
  },
  {
   "tienda": "Xtralife",
@@ -44820,7 +44869,10 @@
    ]
   ],
   "ahorro": 10.0,
-  "puntos": 71.9
+  "puntos": 71.9,
+  "fotos": [
+   "https://images.todoconsolas.com/specific_photos/1600/251745-specific_photo1.jpg?20260410140215"
+  ]
  },
  {
   "tienda": "TodoConsolas",
@@ -47142,6 +47194,48 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "103929",
+  "titulo": "Mandragora: Whispers Of The Witch Tree",
+  "precio": 23.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-103929)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmandragora-whispers-of-the-witch-tree%2F103929)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/ZJCQ-3NZ5645336-fullhd_w1920_h1080_q75-mandragora-whispers-of-the-witch-tree-portada-switch-1747410006.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5056635615145",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3588cf59",
+  "slug": "mandragora-whispers-of-the-witch-tree-3588cf59",
+  "fotos": [
+   "https://images.todoconsolas.com/specific_photos/1600/234937-specific_photo1.jpg?20251205100435"
+  ],
+  "precio_ref": 33.95,
+  "ref": "tienda",
+  "descuento": 29,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    33.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T19:18:53.585541+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    23.95
+   ]
+  ],
+  "ahorro": 10.0,
+  "puntos": 69.5
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "90564",
   "titulo": "Virgo Versus the Zodiac",
   "precio": 24.95,
@@ -47741,7 +47835,7 @@
   "clave": "845d3a10",
   "slug": "ufo-robot-grendizer-845d3a10",
   "fotos": [
-   "https://images.todoconsolas.com/specific_photos/1600/172887-specific_photo1.jpg?20240916130320"
+   "https://images.todoconsolas.com/specific_photos/1600/172887-specific_photo1.jpg?20261223115432"
   ],
   "precio_ref": 44.95,
   "ref": "pvp",
@@ -51579,6 +51673,48 @@
    ]
   ],
   "ahorro": 15.05,
+  "puntos": 63.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8436016712934",
+  "titulo": "Spirit Mancer Collectors Edition Switch (SP)",
+  "precio": 49.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46950147299&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/215954-specific_photo1.jpg?20261127140952",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "8436016712934",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "44015cce",
+  "slug": "spirit-mancer-collectors-edition-switch-sp-44015cce",
+  "fotos": [
+   "https://static.xtralife.com/conversions/3MC2-0902583926-fullhd_w1920_h1080_q75-spirit-mancer-switch-collectors-edition-portada-1727097022.png"
+  ],
+  "precio_ref": 64.95,
+  "ref": "tienda",
+  "descuento": 23,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    64.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T19:18:53.733448+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-23",
+    49.95
+   ]
+  ],
+  "ahorro": 15.0,
   "puntos": 63.8
  },
  {
@@ -61692,8 +61828,7 @@
   "clave": "cd917631",
   "slug": "need-for-speed-unbound-cd917631",
   "fotos": [
-   "https://assets.wakkap.com/image/63627137876c9647067ae4f8/ps5snun.jpg",
-   "https://images.todoconsolas.com/specific_photos/1600/163382-specific_photo1.jpg?20260223160308"
+   "https://assets.wakkap.com/image/63627137876c9647067ae4f8/ps5snun.jpg"
   ],
   "precio_ref": 26.95,
   "ref": "pvp",
@@ -67871,48 +68006,6 @@
   ],
   "ahorro": 13.05,
   "puntos": 50.2
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_67a0b965674d7d00107e54ba",
-  "titulo": "Goat Simulator Remastered - PS5 - Remastered",
-  "precio": 22.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998486021&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/67a0b964674d7d00107e54b9/ps5-pegi-000-1.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "9120131602919",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3428bbf4",
-  "slug": "goat-simulator-remastered-ps5-remastered-3428bbf4",
-  "fotos": [
-   "https://static.xtralife.com/conversions/60CN-91W8631815-fullhd_w1920_h1080_q75-goat-simulator-remastered-ps5-portada-1738231387.png"
-  ],
-  "precio_ref": 29.95,
-  "ref": "tienda",
-  "descuento": 24,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    29.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T18:03:35.613217+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    22.9
-   ]
-  ],
-  "ahorro": 7.05,
-  "puntos": 50.1
  },
  {
   "tienda": "Xtralife",
@@ -78498,48 +78591,6 @@
   "puntos": 43.5
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_63776680e332bb000f48eceb",
-  "titulo": "PlayStation VR2 - PS5 - Standard",
-  "precio": 399.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998482653&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/63776680e332bb000f48ecea/ps-psvr2.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "0711719454298",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ff7ef7fc",
-  "slug": "playstation-vr2-ps5-standard-ff7ef7fc",
-  "fotos": [
-   "https://static.xtralife.com/conversions/3MC1-DJZM422686-fullhd_w1920_h1080_q75-psvr2portada-1668767403.png"
-  ],
-  "precio_ref": 449.99,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    449.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T18:03:35.588805+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    399.9
-   ]
-  ],
-  "ahorro": 50.09,
-  "puntos": 43.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "24993",
   "titulo": "Bayonetta 3",
@@ -81186,7 +81237,7 @@
   "slug": "dragon-ball-fighterz-gen5-e5b748af",
   "fotos": [
    "https://assets.wakkap.com/image/60614991a19e371718b0b6b1/dragon-ball-fighter-z-ps4.jpg",
-   "https://images.todoconsolas.com/specific_photos/1600/200675-specific_photo1.jpg?20240307133706"
+   "https://images.todoconsolas.com/specific_photos/1600/200675-specific_photo1.jpg?20261223102904"
   ],
   "precio_ref": 21.99,
   "ref": "pvp",
@@ -85574,6 +85625,53 @@
   "historial": [
    [
     "2026-12-22",
+    17.95
+   ]
+  ],
+  "ahorro": 4.95,
+  "puntos": 39.2
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "9120131602919",
+  "titulo": "Goat Simulator Remastered PS5 (SP)",
+  "precio": 17.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=45989916524&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/230818-specific_photo1.jpg?20260915142518",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "9120131602919",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4672e3eb",
+  "slug": "goat-simulator-remastered-ps5-sp-4672e3eb",
+  "fotos": [
+   "https://static.xtralife.com/conversions/60CN-91W8631815-fullhd_w1920_h1080_q75-goat-simulator-remastered-ps5-portada-1738231387.png",
+   "https://assets.wakkap.com/image/67a0b964674d7d00107e54b9/ps5-pegi-000-1.jpg"
+  ],
+  "precio_ref": 22.9,
+  "ref": "tienda",
+  "descuento": 22,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    22.9
+   ],
+   [
+    "Xtralife",
+    29.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T19:18:53.732459+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-23",
     17.95
    ]
   ],
@@ -92543,48 +92641,6 @@
   "puntos": 35.0
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "66609",
-  "titulo": "Oddworld Colección",
-  "precio": 26.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-66609)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Foddworld-coleccion%2F66609)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/3MC1-ZXRZ314805-fullhd_w1920_h1080_q75-switchoddworld-1616578507.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "3760156487748",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f95a5cde",
-  "slug": "oddworld-coleccion-f95a5cde",
-  "fotos": [
-   "https://images.todoconsolas.com/specific_photos/1600/132773-specific_photo1.jpg?20260710124650"
-  ],
-  "precio_ref": 32.95,
-  "ref": "tienda",
-  "descuento": 18,
-  "tienda_ref": "TodoConsolas",
-  "otras": [
-   [
-    "TodoConsolas",
-    32.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T19:03:38.036714+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    26.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 35.0
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1544690",
   "titulo": "PS4 Clive N' Wrench (Edición Coleccionista)",
@@ -94615,6 +94671,41 @@
    ]
   ],
   "ahorro": 8.09,
+  "puntos": 33.1
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056208827234",
+  "titulo": "Valor Mortis Xbox Series (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=47203316906&a=1306523&m=106903",
+  "precio_antes": 35.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269905-specific_photo1.jpg?20260610115455",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "5056208827234",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ac177202",
+  "slug": "valor-mortis-xbox-series-sp-ac177202",
+  "fotos": [
+   "https://static.xtralife.com/conversions/ZJC8-XKMN706059-fullhd_w1920_h1080_q75-xboxvalormortis-1781092597.png"
+  ],
+  "precio_ref": 35.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": false,
+  "visto": "2026-12-23T19:18:53.730144+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    29.95
+   ]
+  ],
+  "ahorro": 6.0,
   "puntos": 33.1
  },
  {
@@ -105105,48 +105196,6 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-23T18:03:35.427395+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    29.95
-   ]
-  ],
-  "ahorro": 4.95,
-  "puntos": 25.0
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "107951",
-  "titulo": "EVERDARK: Undead Apocalypse",
-  "precio": 29.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-107951)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Feverdark-undead-apocalypse%2F107951)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/5RCJ-RPXY673846-fullhd_w1920_h1080_q75-everdark-undead-apocalypse-ps5-portada-1763545619.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "8436016712187",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "76603b5c",
-  "slug": "everdark-undead-apocalypse-76603b5c",
-  "fotos": [
-   "https://assets.wakkap.com/image/691dbe5a02458a6b130ad2d6/everdark-1440p-glamshot-esp.png"
-  ],
-  "precio_ref": 34.9,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T18:03:35.432317+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -118423,53 +118472,6 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-23T18:03:35.624630+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    26.9
-   ]
-  ],
-  "ahorro": 3.05,
-  "puntos": 14.0
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_6968e4476c4ed9a250e188f4",
-  "titulo": "Kusan City of Wolves - PS5 - Standard",
-  "precio": 26.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998487712&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/6968e4466c4ed9a250e188f3/kusa-efigs-ps5-front.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "5060690797920",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7250ed2e",
-  "slug": "kusan-city-of-wolves-ps5-standard-7250ed2e",
-  "fotos": [
-   "https://static.xtralife.com/conversions/RJC8-P813682713-fullhd_w1920_h1080_q75-ps5kusancityofwolves-1768487339.png",
-   "https://images.todoconsolas.com/specific_photos/1600/256896-specific_photo1.jpg?20260116084506"
-  ],
-  "precio_ref": 29.95,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "TodoConsolas",
-  "otras": [
-   [
-    "TodoConsolas",
-    29.95
-   ],
-   [
-    "Xtralife",
-    31.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T18:03:35.626259+00:00",
   "desde": "2026-12-09",
   "historial": [
    [
