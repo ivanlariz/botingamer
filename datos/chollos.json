@@ -1,5 +1,32 @@
 [
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0H2JT6X9C",
+  "titulo": "Corsair Paquete de Videojuegos 4 en 1 (2026) K55 Core RGB Teclado – Negro",
+  "precio": 57.84,
+  "url_afiliado": "https://www.amazon.es/dp/B0H2JT6X9C?tag=botingamer-21",
+  "precio_antes": 82.64,
+  "imagen": "https://m.media-amazon.com/images/I/71LxjaiQUhL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "38b8f5c0",
+  "slug": "corsair-paquete-de-videojuegos-4-en-1-2026-k55-core-rgb-tecl-38b8f5c0",
+  "precio_ref": 82.64,
+  "ref": "pvp",
+  "descuento": 30,
+  "minimo_historico": true,
+  "visto": "2026-12-23T10:48:28.312090+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 24.8,
+  "puntos": 97.5,
+  "publicado": "2026-12-23T11:48:30.770036+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "75352",
   "titulo": "FIFA 23",
@@ -17570,39 +17597,5 @@
   "ahorro": 30.04,
   "puntos": 147.7,
   "publicado": "2026-12-08T16:18:58.361571+01:00"
- },
- {
-  "tienda": "PCbox",
-  "id_tienda": "78142",
-  "titulo": "Fuente Alimentación 1000W Asus ROG STRIX-1000P-GAMING 80 PLUS Platinum Fully-Modular Black,Silver",
-  "precio": 200.59,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-78142)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2F90ye00w1-b0na00-fuente-alimentacion-1000w-asus-rog-strix-1000p-gaming-80-plus-p)",
-  "precio_antes": 200.59,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4040258/90YE00W1-B0NA00_IMG_DEF.jpg?v=639188256526830000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4711387594384",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5447406f",
-  "slug": "fuente-alimentacion-1000w-asus-rog-strix-1000p-gaming-80-plu-5447406f",
-  "precio_ref": 249.79,
-  "ref": "tienda",
-  "descuento": 20,
-  "tienda_ref": "Beep",
-  "otras": [
-   [
-    "Beep",
-    249.79
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-08T11:11:51.111301+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 49.2,
-  "puntos": 78.3,
-  "publicado": "2026-12-08T16:03:34.607715+01:00"
  }
 ]

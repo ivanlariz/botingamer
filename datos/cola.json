@@ -20,7 +20,7 @@
   "ref": "pvp",
   "descuento": 66,
   "minimo_historico": false,
-  "visto": "2026-12-22T22:35:28.959828+00:00",
+  "visto": "2026-12-23T10:48:28.312595+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -346,7 +346,7 @@
   "ref": "pvp",
   "descuento": 41,
   "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.959233+00:00",
+  "visto": "2026-12-23T10:48:28.311662+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -1291,42 +1291,6 @@
   ],
   "ahorro": 21.91,
   "puntos": 197.3
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0FT3KTYBW",
-  "titulo": "Yakuza Kiwami 3 & Dark Ties - PS5",
-  "precio": 20.65,
-  "url_afiliado": "https://www.amazon.es/dp/B0FT3KTYBW?tag=botingamer-21",
-  "precio_antes": 49.58,
-  "imagen": "https://m.media-amazon.com/images/I/619ob1Gm16L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "46dd41c4",
-  "slug": "yakuza-kiwami-3-dark-ties-ps5-46dd41c4",
-  "precio_ref": 49.58,
-  "ref": "pvp",
-  "descuento": 58,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958403+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    24.99
-   ],
-   [
-    "2026-12-22",
-    20.65
-   ]
-  ],
-  "ahorro": 28.93,
-  "puntos": 197.1
  },
  {
   "tienda": "Xtralife",
@@ -2924,6 +2888,38 @@
   "puntos": 176.5
  },
  {
+  "tienda": "Xtralife",
+  "id_tienda": "21211",
+  "titulo": "Volante TMX Force Feedback Thrustmaster XOne/XS/PC",
+  "precio": 139.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-21211)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fvolante-tmx-force-feedback-thrustmaster-xonexspc%2F21211)",
+  "precio_antes": 229.99,
+  "imagen": "https://static.xtralife.com/conversions/JQCP-57KM264712-fullhd_w1920_h1080_q75-volantexbox01-1592579184.png",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox One",
+  "ean": "3362934402211",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "78759bb5",
+  "slug": "volante-tmx-force-feedback-thrustmaster-xone-xs-pc-78759bb5",
+  "precio_ref": 229.99,
+  "ref": "pvp",
+  "descuento": 39,
+  "minimo_historico": false,
+  "visto": "2026-12-23T10:48:27.724127+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    139.99
+   ]
+  ],
+  "ahorro": 90.0,
+  "puntos": 175.9
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_60c23ddf45fe54000d28b5bd_used",
   "titulo": "Battlefield 2042 - PS4 - Standard - Used (segunda mano)",
@@ -4309,42 +4305,6 @@
   "puntos": 163.0
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0F3NZB5QX",
-  "titulo": "KARMA: The Dark World - Limited Edition - PS5",
-  "precio": 14.88,
-  "url_afiliado": "https://www.amazon.es/dp/B0F3NZB5QX?tag=botingamer-21",
-  "precio_antes": 33.05,
-  "imagen": "https://m.media-amazon.com/images/I/81+ZopLyeFL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "34081b96",
-  "slug": "karma-the-dark-world-limited-edition-ps5-34081b96",
-  "precio_ref": 33.05,
-  "ref": "pvp",
-  "descuento": 55,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958758+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-18",
-    18.0
-   ],
-   [
-    "2026-12-22",
-    14.88
-   ]
-  ],
-  "ahorro": 18.17,
-  "puntos": 162.4
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "4020628582197",
   "titulo": "Lets Sing 2025 Xbox One (SP)",
@@ -4555,74 +4515,6 @@
   "puntos": 159.8
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0F1G4KWH1",
-  "titulo": "Silent Hill f - Day One Edition - PS5",
-  "precio": 35.5,
-  "url_afiliado": "https://www.amazon.es/dp/B0F1G4KWH1?tag=botingamer-21",
-  "precio_antes": 66.11,
-  "imagen": "https://m.media-amazon.com/images/I/81fcuoGzO4L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "25656fcc",
-  "slug": "silent-hill-f-day-one-edition-ps5-25656fcc",
-  "precio_ref": 66.11,
-  "ref": "pvp",
-  "descuento": 46,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958630+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-21",
-    42.95
-   ],
-   [
-    "2026-12-22",
-    35.5
-   ]
-  ],
-  "ahorro": 30.61,
-  "puntos": 158.9
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0CJ3H9XD9",
-  "titulo": "Sony INZONE H5 Auriculares inalámbricos Gaming, 360 Spatial Sound, 28 H",
-  "precio": 73.55,
-  "url_afiliado": "https://www.amazon.es/dp/B0CJ3H9XD9?tag=botingamer-21",
-  "precio_antes": 123.14,
-  "imagen": "https://m.media-amazon.com/images/I/61WjB7qTt7L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7272324f",
-  "slug": "sony-inzone-h5-auriculares-inalambricos-gaming-360-spatial-s-7272324f",
-  "precio_ref": 123.14,
-  "ref": "pvp",
-  "descuento": 40,
-  "minimo_historico": false,
-  "visto": "2026-12-22T22:35:28.958995+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    73.55
-   ]
-  ],
-  "ahorro": 49.59,
-  "puntos": 157.0
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_6a4b69ae56edf60011520349",
   "titulo": "Custom Mech Wars - PS5 - Standard - Asia",
@@ -4818,7 +4710,7 @@
   "ref": "pvp",
   "descuento": 50,
   "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.957976+00:00",
+  "visto": "2026-12-23T10:48:28.311521+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -5942,58 +5834,6 @@
   ],
   "ahorro": 24.04,
   "puntos": 148.1
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0GN9H2SDS",
-  "titulo": "Rayman: 30th Anniversary Edition - PS5",
-  "precio": 13.6,
-  "url_afiliado": "https://www.amazon.es/dp/B0GN9H2SDS?tag=botingamer-21",
-  "precio_antes": 28.92,
-  "imagen": "https://m.media-amazon.com/images/I/810wdwN6moL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "97604ece",
-  "slug": "rayman-30th-anniversary-edition-ps5-97604ece",
-  "precio_ref": 28.92,
-  "ref": "pvp",
-  "descuento": 53,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958314+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-11",
-    24.99
-   ],
-   [
-    "2026-12-11",
-    19.9
-   ],
-   [
-    "2026-12-13",
-    16.45
-   ],
-   [
-    "2026-12-17",
-    18.93
-   ],
-   [
-    "2026-12-17",
-    16.45
-   ],
-   [
-    "2026-12-22",
-    13.6
-   ]
-  ],
-  "ahorro": 15.32,
-  "puntos": 148.0
  },
  {
   "tienda": "Xtralife",
@@ -7235,86 +7075,6 @@
   "puntos": 144.8
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0CJ3G7DBS",
-  "titulo": "Sony INZONE Buds, Auriculares True Wireless Gaming, Transceptor de Baja latencia, Compatible con PC y PS5, 360 Spatial Sound, Ligeros y cómodos, Noise Cancelling, Micrófono IA, 24 Horas batería",
-  "precio": 81.82,
-  "url_afiliado": "https://www.amazon.es/dp/B0CJ3G7DBS?tag=botingamer-21",
-  "precio_antes": 129.84,
-  "imagen": "https://m.media-amazon.com/images/I/61XrIQUmwAL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ed481df0",
-  "slug": "sony-inzone-buds-auriculares-true-wireless-gaming-transcepto-ed481df0",
-  "precio_ref": 129.84,
-  "ref": "pvp",
-  "descuento": 37,
-  "minimo_historico": false,
-  "visto": "2026-12-22T22:35:28.959677+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    81.82
-   ]
-  ],
-  "ahorro": 48.02,
-  "puntos": 144.0
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0FCDNJB22",
-  "titulo": "ANNO 117 Pax Romana PS5",
-  "precio": 16.52,
-  "url_afiliado": "https://www.amazon.es/dp/B0FCDNJB22?tag=botingamer-21",
-  "precio_antes": 33.05,
-  "imagen": "https://m.media-amazon.com/images/I/817ooBnaSpL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3a0b71a0",
-  "slug": "anno-117-pax-romana-ps5-3a0b71a0",
-  "precio_ref": 33.05,
-  "ref": "pvp",
-  "descuento": 50,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958461+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-09",
-    24.3
-   ],
-   [
-    "2026-12-10",
-    24.99
-   ],
-   [
-    "2026-12-14",
-    22.23
-   ],
-   [
-    "2026-12-21",
-    19.99
-   ],
-   [
-    "2026-12-22",
-    16.52
-   ]
-  ],
-  "ahorro": 16.53,
-  "puntos": 143.2
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "64002",
   "titulo": "Auriculares Gaming Victrix Gambit Wireless para Xbox Series/One",
@@ -7409,7 +7169,7 @@
   "ref": "pvp",
   "descuento": 35,
   "minimo_historico": false,
-  "visto": "2026-12-22T22:35:28.959354+00:00",
+  "visto": "2026-12-23T10:48:28.311799+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -8082,54 +7842,6 @@
   "puntos": 140.7
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0GTR8256K",
-  "titulo": "MOUSE: P.I. For Hire - PS5",
-  "precio": 14.27,
-  "url_afiliado": "https://www.amazon.es/dp/B0GTR8256K?tag=botingamer-21",
-  "precio_antes": 28.92,
-  "imagen": "https://m.media-amazon.com/images/I/71qI2FgqRwL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6696498c",
-  "slug": "mouse-p-i-for-hire-ps5-6696498c",
-  "precio_ref": 28.92,
-  "ref": "pvp",
-  "descuento": 51,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958228+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-12",
-    20.9
-   ],
-   [
-    "2026-12-13",
-    17.27
-   ],
-   [
-    "2026-12-14",
-    14.27
-   ],
-   [
-    "2026-12-14",
-    17.27
-   ],
-   [
-    "2026-12-22",
-    14.27
-   ]
-  ],
-  "ahorro": 14.65,
-  "puntos": 140.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "77057",
   "titulo": "R-Type Tactics I - II Cosmos Deluxe Edition",
@@ -8211,38 +7923,6 @@
   "puntos": 139.8
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0B7X66NR5",
-  "titulo": "SteelSeries Arctis Nova 1P - Cascos PS5 Con Cable y Multisistema - Controladores Hi-Fi - Audio espacial 360° - Almohadillas de espuma con memoria - Ultraligeros - PS5, PS4, PC, Xbox - Negro",
-  "precio": 33.05,
-  "url_afiliado": "https://www.amazon.es/dp/B0B7X66NR5?tag=botingamer-21",
-  "precio_antes": 57.84,
-  "imagen": "https://m.media-amazon.com/images/I/71DMJbdi6+L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "96be2506",
-  "slug": "steelseries-arctis-nova-1p-cascos-ps5-con-cable-y-multisiste-96be2506",
-  "precio_ref": 57.84,
-  "ref": "pvp",
-  "descuento": 43,
-  "minimo_historico": false,
-  "visto": "2026-12-22T22:35:28.959058+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    33.05
-   ]
-  ],
-  "ahorro": 24.79,
-  "puntos": 139.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "82806",
   "titulo": "Mad Stalker Limited Edition NTSC",
@@ -8283,42 +7963,6 @@
   ],
   "ahorro": 34.95,
   "puntos": 139.7
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0HC35PVTR",
-  "titulo": "Two Point Hospital: Full Health Collection - PS5",
-  "precio": 17.01,
-  "url_afiliado": "https://www.amazon.es/dp/B0HC35PVTR?tag=botingamer-21",
-  "precio_antes": 33.05,
-  "imagen": "https://m.media-amazon.com/images/I/81dLAEJHggL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b550ad77",
-  "slug": "two-point-hospital-full-health-collection-ps5-b550ad77",
-  "precio_ref": 33.05,
-  "ref": "pvp",
-  "descuento": 49,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958718+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-15",
-    20.58
-   ],
-   [
-    "2026-12-22",
-    17.01
-   ]
-  ],
-  "ahorro": 16.04,
-  "puntos": 138.9
  },
  {
   "tienda": "TodoConsolas",
@@ -8951,94 +8595,6 @@
  },
  {
   "tienda": "Amazon",
-  "id_tienda": "B0GX6QGFD8",
-  "titulo": "MotoGP 26 - PS5",
-  "precio": 22.31,
-  "url_afiliado": "https://www.amazon.es/dp/B0GX6QGFD8?tag=botingamer-21",
-  "precio_antes": 41.31,
-  "imagen": "https://m.media-amazon.com/images/I/51LD7xm3I6L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0b8333c2",
-  "slug": "motogp-26-ps5-0b8333c2",
-  "precio_ref": 41.31,
-  "ref": "pvp",
-  "descuento": 46,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958375+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-17",
-    28.99
-   ],
-   [
-    "2026-12-19",
-    26.99
-   ],
-   [
-    "2026-12-22",
-    22.31
-   ]
-  ],
-  "ahorro": 19.0,
-  "puntos": 137.8
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0H4QQHFXR",
-  "titulo": "Hot Wheels Infinite Rush - PS5",
-  "precio": 22.31,
-  "url_afiliado": "https://www.amazon.es/dp/B0H4QQHFXR?tag=botingamer-21",
-  "precio_antes": 41.31,
-  "imagen": "https://m.media-amazon.com/images/I/91KCIn1TV8L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c7b7dc10",
-  "slug": "hot-wheels-infinite-rush-ps5-c7b7dc10",
-  "precio_ref": 41.31,
-  "ref": "pvp",
-  "descuento": 46,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958601+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-14",
-    29.9
-   ],
-   [
-    "2026-12-14",
-    24.71
-   ],
-   [
-    "2026-12-14",
-    29.9
-   ],
-   [
-    "2026-12-15",
-    26.99
-   ],
-   [
-    "2026-12-22",
-    22.31
-   ]
-  ],
-  "ahorro": 19.0,
-  "puntos": 137.8
- },
- {
-  "tienda": "Amazon",
   "id_tienda": "B0H3VRRWQZ",
   "titulo": "Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack - Switch 2",
   "precio": 25.21,
@@ -9058,7 +8614,7 @@
   "ref": "pvp",
   "descuento": 45,
   "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958008+00:00",
+  "visto": "2026-12-23T10:48:28.311326+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -10389,38 +9945,6 @@
   "puntos": 133.0
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0DYWJJRDV",
-  "titulo": "Turtle Beach Recon 70 Mando con cable, Nintendo Switch 2",
-  "precio": 14.87,
-  "url_afiliado": "https://www.amazon.es/dp/B0DYWJJRDV?tag=botingamer-21",
-  "precio_antes": 28.92,
-  "imagen": "https://m.media-amazon.com/images/I/61ZlLrCZzzL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1747c3f1",
-  "slug": "turtle-beach-recon-70-mando-con-cable-nintendo-switch-2-1747c3f1",
-  "precio_ref": 28.92,
-  "ref": "pvp",
-  "descuento": 49,
-  "minimo_historico": false,
-  "visto": "2026-12-22T22:35:28.958096+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    14.87
-   ]
-  ],
-  "ahorro": 14.05,
-  "puntos": 132.9
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "67728",
   "titulo": "Payday 3 Edición Day One",
@@ -11571,142 +11095,6 @@
   ],
   "ahorro": 20.95,
   "puntos": 129.7
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0GZ45D83C",
-  "titulo": "Star Wars Galactic Racer PS5",
-  "precio": 28.84,
-  "url_afiliado": "https://www.amazon.es/dp/B0GZ45D83C?tag=botingamer-21",
-  "precio_antes": 49.58,
-  "imagen": "https://m.media-amazon.com/images/I/71PdlA6gx9L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "deac579a",
-  "slug": "star-wars-galactic-racer-ps5-deac579a",
-  "precio_ref": 49.58,
-  "ref": "pvp",
-  "descuento": 42,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958256+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-13",
-    35.45
-   ],
-   [
-    "2026-12-14",
-    34.9
-   ],
-   [
-    "2026-12-14",
-    28.84
-   ],
-   [
-    "2026-12-14",
-    34.9
-   ],
-   [
-    "2026-12-21",
-    39.99
-   ],
-   [
-    "2026-12-22",
-    28.84
-   ]
-  ],
-  "ahorro": 20.74,
-  "puntos": 129.3
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0GSW8D7HP",
-  "titulo": "Resonance : A Plague Tale Legacy - PS5",
-  "precio": 28.84,
-  "url_afiliado": "https://www.amazon.es/dp/B0GSW8D7HP?tag=botingamer-21",
-  "precio_antes": 49.58,
-  "imagen": "https://m.media-amazon.com/images/I/71pFCw9oK2L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f903f75a",
-  "slug": "resonance-a-plague-tale-legacy-ps5-f903f75a",
-  "precio_ref": 49.58,
-  "ref": "pvp",
-  "descuento": 42,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958543+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-16",
-    48.9
-   ],
-   [
-    "2026-12-18",
-    35.99
-   ],
-   [
-    "2026-12-18",
-    34.9
-   ],
-   [
-    "2026-12-22",
-    28.84
-   ]
-  ],
-  "ahorro": 20.74,
-  "puntos": 129.3
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0FJS35K4C",
-  "titulo": "Reanimal Deluxe Edition PS5",
-  "precio": 28.92,
-  "url_afiliado": "https://www.amazon.es/dp/B0FJS35K4C?tag=botingamer-21",
-  "precio_antes": 49.58,
-  "imagen": "https://m.media-amazon.com/images/I/61jd3E9YcEL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "82384e79",
-  "slug": "reanimal-deluxe-edition-ps5-82384e79",
-  "precio_ref": 49.58,
-  "ref": "pvp",
-  "descuento": 42,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958574+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-14",
-    39.99
-   ],
-   [
-    "2026-12-21",
-    34.99
-   ],
-   [
-    "2026-12-22",
-    28.92
-   ]
-  ],
-  "ahorro": 20.66,
-  "puntos": 129.2
  },
  {
   "tienda": "Xtralife",
@@ -17428,42 +16816,6 @@
   "puntos": 114.0
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0DYWSQ1BV",
-  "titulo": "Turtle Beach Atlas 200 Cascos multiplataforma con cable para PS5, PS4, PC",
-  "precio": 30.57,
-  "url_afiliado": "https://www.amazon.es/dp/B0DYWSQ1BV?tag=botingamer-21",
-  "precio_antes": 49.58,
-  "imagen": "https://m.media-amazon.com/images/I/71ahY8CiE7L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7a3f686a",
-  "slug": "turtle-beach-atlas-200-cascos-multiplataforma-con-cable-para-7a3f686a",
-  "precio_ref": 49.58,
-  "ref": "pvp",
-  "descuento": 38,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.959099+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-19",
-    36.99
-   ],
-   [
-    "2026-12-22",
-    30.57
-   ]
-  ],
-  "ahorro": 19.01,
-  "puntos": 113.9
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "84591",
   "titulo": "My Little Pony: Misterio en los Altos de Céfiro",
@@ -18602,7 +17954,7 @@
   "ref": "pvp",
   "descuento": 32,
   "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958824+00:00",
+  "visto": "2026-12-23T10:48:28.311098+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -23502,7 +22854,7 @@
   "ref": "pvp",
   "descuento": 40,
   "minimo_historico": false,
-  "visto": "2026-12-22T22:35:28.958852+00:00",
+  "visto": "2026-12-23T10:48:28.311148+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -23512,70 +22864,6 @@
   ],
   "ahorro": 11.57,
   "puntos": 101.3
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0GX1QKC33",
-  "titulo": "SteelSeries Arctis Nova Pro Wireless - Cascos Gaming Inalámbricos Multisistema (PC, PS, Móvil) - Premium Drivers - Controlador neodimio - Cancelación de Ruido - ClearCast Gen 2 - Negro",
-  "precio": 206.6,
-  "url_afiliado": "https://www.amazon.es/dp/B0GX1QKC33?tag=botingamer-21",
-  "precio_antes": 272.72,
-  "imagen": "https://m.media-amazon.com/images/I/61RJbRIgJtL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "59dc885f",
-  "slug": "steelseries-arctis-nova-pro-wireless-cascos-gaming-inalambri-59dc885f",
-  "precio_ref": 272.72,
-  "ref": "pvp",
-  "descuento": 24,
-  "minimo_historico": false,
-  "visto": "2026-12-22T22:35:28.959027+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    206.6
-   ]
-  ],
-  "ahorro": 66.12,
-  "puntos": 101.0
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0FG7FC586",
-  "titulo": "KontrolFreek FPS Freek Galaxy Black Grips para Mando Xbox | Palancas de Precisión para Xbox Series X|S & Xbox One | Aumento de Altura y Control | Negro",
-  "precio": 7.18,
-  "url_afiliado": "https://www.amazon.es/dp/B0FG7FC586?tag=botingamer-21",
-  "precio_antes": 14.04,
-  "imagen": "https://m.media-amazon.com/images/I/81aOnNSJUeL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2d3c6c90",
-  "slug": "kontrolfreek-fps-freek-galaxy-black-grips-para-mando-xbox-pa-2d3c6c90",
-  "precio_ref": 14.04,
-  "ref": "pvp",
-  "descuento": 49,
-  "minimo_historico": false,
-  "visto": "2026-12-22T22:35:28.959384+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    7.18
-   ]
-  ],
-  "ahorro": 6.86,
-  "puntos": 101.0
  },
  {
   "tienda": "Xtralife",
@@ -23639,6 +22927,38 @@
    ]
   ],
   "ahorro": 25.04,
+  "puntos": 101.0
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0FG7FC586",
+  "titulo": "KontrolFreek FPS Freek Galaxy Black Grips para Mando Xbox | Palancas de Precisión para Xbox Series X|S & Xbox One | Aumento de Altura y Control | Negro",
+  "precio": 7.18,
+  "url_afiliado": "https://www.amazon.es/dp/B0FG7FC586?tag=botingamer-21",
+  "precio_antes": 14.04,
+  "imagen": "https://m.media-amazon.com/images/I/81aOnNSJUeL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2d3c6c90",
+  "slug": "kontrolfreek-fps-freek-galaxy-black-grips-para-mando-xbox-pa-2d3c6c90",
+  "precio_ref": 14.04,
+  "ref": "pvp",
+  "descuento": 49,
+  "minimo_historico": false,
+  "visto": "2026-12-23T10:48:28.311893+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
+    7.18
+   ]
+  ],
+  "ahorro": 6.86,
   "puntos": 101.0
  },
  {
@@ -24259,42 +23579,6 @@
   ],
   "ahorro": 14.95,
   "puntos": 99.7
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0H4X5BDLX",
-  "titulo": "Polican: Vuelta a la Carga - PS5",
-  "precio": 20.42,
-  "url_afiliado": "https://www.amazon.es/dp/B0H4X5BDLX?tag=botingamer-21",
-  "precio_antes": 33.05,
-  "imagen": "https://m.media-amazon.com/images/I/819-VGjBK5L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6ed18b0e",
-  "slug": "polican-vuelta-a-la-carga-ps5-6ed18b0e",
-  "precio_ref": 33.05,
-  "ref": "pvp",
-  "descuento": 38,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958661+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-21",
-    24.71
-   ],
-   [
-    "2026-12-22",
-    20.42
-   ]
-  ],
-  "ahorro": 12.63,
-  "puntos": 99.3
  },
  {
   "tienda": "Xtralife",
@@ -25037,38 +24321,6 @@
   "puntos": 97.8
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B084871D8H",
-  "titulo": "Turtle Beach Auriculares para juegos Recon 70 Camo Green para Xbox Series X|S, Xbox One, PS5, PS4, Nintendo Switch y PC",
-  "precio": 17.7,
-  "url_afiliado": "https://www.amazon.es/dp/B084871D8H?tag=botingamer-21",
-  "precio_antes": 28.92,
-  "imagen": "https://m.media-amazon.com/images/I/710F8cX7dHL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e13f9ed6",
-  "slug": "turtle-beach-auriculares-para-juegos-recon-70-camo-green-par-e13f9ed6",
-  "precio_ref": 28.92,
-  "ref": "pvp",
-  "descuento": 39,
-  "minimo_historico": false,
-  "visto": "2026-12-22T22:35:28.959320+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    17.7
-   ]
-  ],
-  "ahorro": 11.22,
-  "puntos": 97.6
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "78644",
   "titulo": "Noob: The Factionless",
@@ -25572,47 +24824,35 @@
  },
  {
   "tienda": "Amazon",
-  "id_tienda": "B0H2JT6X9C",
-  "titulo": "Corsair Paquete de Videojuegos 4 en 1 (2026) K55 Core RGB Teclado – Negro",
-  "precio": 57.84,
-  "url_afiliado": "https://www.amazon.es/dp/B0H2JT6X9C?tag=botingamer-21",
-  "precio_antes": 82.64,
-  "imagen": "https://m.media-amazon.com/images/I/71LxjaiQUhL._AC_UY218_.jpg",
+  "id_tienda": "B084871D8H",
+  "titulo": "Turtle Beach Auriculares para juegos Recon 70 Camo Green para Xbox Series X|S, Xbox One, PS5, PS4, Nintendo Switch y PC",
+  "precio": 17.7,
+  "url_afiliado": "https://www.amazon.es/dp/B084871D8H?tag=botingamer-21",
+  "precio_antes": 28.92,
+  "imagen": "https://m.media-amazon.com/images/I/710F8cX7dHL._AC_UY218_.jpg",
   "categoria": "Accesorios",
-  "plataforma": "",
+  "plataforma": "Switch",
   "ean": "",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "38b8f5c0",
-  "slug": "corsair-paquete-de-videojuegos-4-en-1-2026-k55-core-rgb-tecl-38b8f5c0",
-  "precio_ref": 82.64,
+  "clave": "e13f9ed6",
+  "slug": "turtle-beach-auriculares-para-juegos-recon-70-camo-green-par-e13f9ed6",
+  "precio_ref": 28.92,
   "ref": "pvp",
-  "descuento": 30,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.959465+00:00",
+  "descuento": 39,
+  "minimo_historico": false,
+  "visto": "2026-12-23T10:48:28.311846+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
-    "2026-12-14",
-    69.99
-   ],
-   [
-    "2026-12-14",
-    57.84
-   ],
-   [
-    "2026-12-14",
-    69.99
-   ],
-   [
     "2026-12-22",
-    57.84
+    17.7
    ]
   ],
-  "ahorro": 24.8,
-  "puntos": 97.5
+  "ahorro": 11.22,
+  "puntos": 97.6
  },
  {
   "tienda": "Xtralife",
@@ -26864,66 +26104,6 @@
   "puntos": 95.6
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0FGK5M2BS",
-  "titulo": "EA SPORTS FC 26 Standard Edition PS5 | Disco | Videojuegos | English audio, Spanish subtitles",
-  "precio": 14.96,
-  "url_afiliado": "https://www.amazon.es/dp/B0FGK5M2BS?tag=botingamer-21",
-  "precio_antes": 24.79,
-  "imagen": "https://m.media-amazon.com/images/I/81WSUY9gyHL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1140b4c7",
-  "slug": "ea-sports-fc-26-standard-edition-ps5-disco-videojuegos-engli-1140b4c7",
-  "precio_ref": 24.79,
-  "ref": "pvp",
-  "descuento": 40,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958343+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-13",
-    29.9
-   ],
-   [
-    "2026-12-14",
-    24.71
-   ],
-   [
-    "2026-12-15",
-    21.77
-   ],
-   [
-    "2026-12-16",
-    24.77
-   ],
-   [
-    "2026-12-18",
-    16.66
-   ],
-   [
-    "2026-12-18",
-    24.77
-   ],
-   [
-    "2026-12-21",
-    18.1
-   ],
-   [
-    "2026-12-22",
-    14.96
-   ]
-  ],
-  "ahorro": 9.83,
-  "puntos": 95.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "94481",
   "titulo": "Dreadout 2",
@@ -27016,7 +26196,7 @@
   "ref": "pvp",
   "descuento": 25,
   "minimo_historico": false,
-  "visto": "2026-12-22T22:35:28.958879+00:00",
+  "visto": "2026-12-23T10:48:28.311193+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -29320,50 +28500,6 @@
   "puntos": 91.3
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0HGN54KVF",
-  "titulo": "Call of Duty®: Modern Warfare® 4 - Nintendo Switch™ 2 (código en la caja)",
-  "precio": 46.27,
-  "url_afiliado": "https://www.amazon.es/dp/B0HGN54KVF?tag=botingamer-21",
-  "precio_antes": 66.11,
-  "imagen": "https://m.media-amazon.com/images/I/61gZUU7xRiL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0a59fba7",
-  "slug": "call-of-duty-modern-warfare-4-nintendo-switchtm-2-codigo-en-0a59fba7",
-  "precio_ref": 66.11,
-  "ref": "pvp",
-  "descuento": 30,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.957941+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-14",
-    55.99
-   ],
-   [
-    "2026-12-14",
-    46.27
-   ],
-   [
-    "2026-12-14",
-    55.99
-   ],
-   [
-    "2026-12-22",
-    46.27
-   ]
-  ],
-  "ahorro": 19.84,
-  "puntos": 91.1
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "68080",
   "titulo": "Los Pitufos Operación Vilhoja Edición Collector",
@@ -29877,58 +29013,6 @@
   "puntos": 89.2
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0FDTLRZSH",
-  "titulo": "Turtle Beach Airlite Fit Cascos con cable para Nintendo Switch 2",
-  "precio": 12.39,
-  "url_afiliado": "https://www.amazon.es/dp/B0FDTLRZSH?tag=botingamer-21",
-  "precio_antes": 20.65,
-  "imagen": "https://m.media-amazon.com/images/I/71AQO1Vfl-L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "43dcfc69",
-  "slug": "turtle-beach-airlite-fit-cascos-con-cable-para-nintendo-swit-43dcfc69",
-  "precio_ref": 20.65,
-  "ref": "pvp",
-  "descuento": 40,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958040+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-08",
-    14.99
-   ],
-   [
-    "2026-12-13",
-    16.45
-   ],
-   [
-    "2026-12-14",
-    13.6
-   ],
-   [
-    "2026-12-14",
-    16.45
-   ],
-   [
-    "2026-12-18",
-    14.99
-   ],
-   [
-    "2026-12-22",
-    12.39
-   ]
-  ],
-  "ahorro": 8.26,
-  "puntos": 89.0
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_60ca0e6545fe54000d970b92",
   "titulo": "Rainbow Six Extraction - PS4 - Standard",
@@ -30347,66 +29431,6 @@
  },
  {
   "tienda": "Amazon",
-  "id_tienda": "B0H3VXBVX2",
-  "titulo": "Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack - PS5",
-  "precio": 24.71,
-  "url_afiliado": "https://www.amazon.es/dp/B0H3VXBVX2?tag=botingamer-21",
-  "precio_antes": 37.18,
-  "imagen": "https://m.media-amazon.com/images/I/81vbqfZv2yL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6ff64e11",
-  "slug": "toy-story-retro-roundup-toy-story-3-complete-edition-double-6ff64e11",
-  "precio_ref": 37.18,
-  "ref": "pvp",
-  "descuento": 34,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958434+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-08",
-    39.9
-   ],
-   [
-    "2026-12-09",
-    37.39
-   ],
-   [
-    "2026-12-09",
-    38.31
-   ],
-   [
-    "2026-12-10",
-    38.67
-   ],
-   [
-    "2026-12-10",
-    38.71
-   ],
-   [
-    "2026-12-11",
-    34.99
-   ],
-   [
-    "2026-12-16",
-    29.9
-   ],
-   [
-    "2026-12-22",
-    24.71
-   ]
-  ],
-  "ahorro": 12.47,
-  "puntos": 88.4
- },
- {
-  "tienda": "Amazon",
   "id_tienda": "B0H3VMH55H",
   "titulo": "Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack - Switch",
   "precio": 24.71,
@@ -30426,7 +29450,7 @@
   "ref": "pvp",
   "descuento": 34,
   "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.959141+00:00",
+  "visto": "2026-12-23T10:48:28.311428+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -39262,50 +38286,6 @@
   "puntos": 76.1
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0D87NXNSS",
-  "titulo": "Monopoly (Nintendo Switch)",
-  "precio": 16.45,
-  "url_afiliado": "https://www.amazon.es/dp/B0D87NXNSS?tag=botingamer-21",
-  "precio_antes": 24.79,
-  "imagen": "https://m.media-amazon.com/images/I/81MV140xmoL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0cf2d692",
-  "slug": "monopoly-nintendo-switch-0cf2d692",
-  "precio_ref": 24.79,
-  "ref": "pvp",
-  "descuento": 34,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958123+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-14",
-    19.9
-   ],
-   [
-    "2026-12-14",
-    16.45
-   ],
-   [
-    "2026-12-15",
-    19.9
-   ],
-   [
-    "2026-12-22",
-    16.45
-   ]
-  ],
-  "ahorro": 8.34,
-  "puntos": 76.0
- },
- {
   "tienda": "ToysRus",
   "id_tienda": "K1088441",
   "titulo": "LEGO - Super Mario - Set bebé Peach y Grand Prix - 72036",
@@ -39697,6 +38677,50 @@
    ]
   ],
   "ahorro": 9.0,
+  "puntos": 76.0
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0D87NXNSS",
+  "titulo": "Monopoly (Nintendo Switch)",
+  "precio": 16.45,
+  "url_afiliado": "https://www.amazon.es/dp/B0D87NXNSS?tag=botingamer-21",
+  "precio_antes": 24.79,
+  "imagen": "https://m.media-amazon.com/images/I/81MV140xmoL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0cf2d692",
+  "slug": "monopoly-nintendo-switch-0cf2d692",
+  "precio_ref": 24.79,
+  "ref": "pvp",
+  "descuento": 34,
+  "minimo_historico": true,
+  "visto": "2026-12-23T10:48:28.311475+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-14",
+    19.9
+   ],
+   [
+    "2026-12-14",
+    16.45
+   ],
+   [
+    "2026-12-15",
+    19.9
+   ],
+   [
+    "2026-12-22",
+    16.45
+   ]
+  ],
+  "ahorro": 8.34,
   "puntos": 76.0
  },
  {
@@ -49278,38 +48302,6 @@
   "puntos": 67.6
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0C9RSHR6S",
-  "titulo": "KontrolFreek CQC Classic Grips para Mando PS5 | 2 Gomas Protectoras Low-Rise para PlayStation 5 & PS4 | Agarre y Control Mejorados | Gris/Blanco",
-  "precio": 10.74,
-  "url_afiliado": "https://www.amazon.es/dp/B0C9RSHR6S?tag=botingamer-21",
-  "precio_antes": 16.52,
-  "imagen": "https://m.media-amazon.com/images/I/71BbcjB0D6L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ae3b8844",
-  "slug": "kontrolfreek-cqc-classic-grips-para-mando-ps5-2-gomas-protec-ae3b8844",
-  "precio_ref": 16.52,
-  "ref": "pvp",
-  "descuento": 35,
-  "minimo_historico": false,
-  "visto": "2026-12-22T22:35:28.958936+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    10.74
-   ]
-  ],
-  "ahorro": 5.78,
-  "puntos": 67.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "63870",
   "titulo": "Grand Theft Auto V",
@@ -49577,6 +48569,38 @@
    ]
   ],
   "ahorro": 20.0,
+  "puntos": 67.0
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0C9RSHR6S",
+  "titulo": "KontrolFreek CQC Classic Grips para Mando PS5 | 2 Gomas Protectoras Low-Rise para PlayStation 5 & PS4 | Agarre y Control Mejorados | Gris/Blanco",
+  "precio": 10.74,
+  "url_afiliado": "https://www.amazon.es/dp/B0C9RSHR6S?tag=botingamer-21",
+  "precio_antes": 16.52,
+  "imagen": "https://m.media-amazon.com/images/I/71BbcjB0D6L._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ae3b8844",
+  "slug": "kontrolfreek-cqc-classic-grips-para-mando-ps5-2-gomas-protec-ae3b8844",
+  "precio_ref": 16.52,
+  "ref": "pvp",
+  "descuento": 35,
+  "minimo_historico": false,
+  "visto": "2026-12-23T10:48:28.311281+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
+    10.74
+   ]
+  ],
+  "ahorro": 5.78,
   "puntos": 67.0
  },
  {
@@ -49952,58 +48976,6 @@
   ],
   "ahorro": 6.95,
   "puntos": 66.3
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0D669NGW7",
-  "titulo": "Alan Wake 2 Deluxe Edition - PS5",
-  "precio": 16.45,
-  "url_afiliado": "https://www.amazon.es/dp/B0D669NGW7?tag=botingamer-21",
-  "precio_antes": 23.88,
-  "imagen": "https://m.media-amazon.com/images/I/81g+jALGr-L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "aedbcfa8",
-  "slug": "alan-wake-2-deluxe-edition-ps5-aedbcfa8",
-  "precio_ref": 23.88,
-  "ref": "pvp",
-  "descuento": 31,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958285+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-08",
-    24.99
-   ],
-   [
-    "2026-12-08",
-    22.95
-   ],
-   [
-    "2026-12-11",
-    19.9
-   ],
-   [
-    "2026-12-14",
-    16.45
-   ],
-   [
-    "2026-12-14",
-    19.9
-   ],
-   [
-    "2026-12-22",
-    16.45
-   ]
-  ],
-  "ahorro": 7.43,
-  "puntos": 66.1
  },
  {
   "tienda": "Wakkap",
@@ -56984,50 +55956,6 @@
   "puntos": 59.1
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B09W19PZFF",
-  "titulo": "SteelSeries Aerox 5 - Raton Gaming Con Cable - Diseño ultraligero resistente al agua - RGB - Sensor óptico TrueMove Air 18K DPI",
-  "precio": 33.05,
-  "url_afiliado": "https://www.amazon.es/dp/B09W19PZFF?tag=botingamer-21",
-  "precio_antes": 43.72,
-  "imagen": "https://m.media-amazon.com/images/I/617bA+NKDdL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2f37693d",
-  "slug": "steelseries-aerox-5-raton-gaming-con-cable-diseno-ultraliger-2f37693d",
-  "precio_ref": 43.72,
-  "ref": "pvp",
-  "descuento": 24,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.959708+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-14",
-    39.99
-   ],
-   [
-    "2026-12-14",
-    33.05
-   ],
-   [
-    "2026-12-14",
-    39.99
-   ],
-   [
-    "2026-12-22",
-    33.05
-   ]
-  ],
-  "ahorro": 10.67,
-  "puntos": 59.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "94126",
   "titulo": "Under Defeat",
@@ -57057,6 +55985,50 @@
    ]
   ],
   "ahorro": 12.0,
+  "puntos": 59.0
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B09W19PZFF",
+  "titulo": "SteelSeries Aerox 5 - Raton Gaming Con Cable - Diseño ultraligero resistente al agua - RGB - Sensor óptico TrueMove Air 18K DPI",
+  "precio": 33.05,
+  "url_afiliado": "https://www.amazon.es/dp/B09W19PZFF?tag=botingamer-21",
+  "precio_antes": 43.72,
+  "imagen": "https://m.media-amazon.com/images/I/617bA+NKDdL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2f37693d",
+  "slug": "steelseries-aerox-5-raton-gaming-con-cable-diseno-ultraliger-2f37693d",
+  "precio_ref": 43.72,
+  "ref": "pvp",
+  "descuento": 24,
+  "minimo_historico": true,
+  "visto": "2026-12-23T10:48:28.312386+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-14",
+    39.99
+   ],
+   [
+    "2026-12-14",
+    33.05
+   ],
+   [
+    "2026-12-14",
+    39.99
+   ],
+   [
+    "2026-12-22",
+    33.05
+   ]
+  ],
+  "ahorro": 10.67,
   "puntos": 59.0
  },
  {
@@ -58057,7 +57029,7 @@
   "ref": "pvp",
   "descuento": 29,
   "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958792+00:00",
+  "visto": "2026-12-23T10:48:28.311047+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -71585,46 +70557,6 @@
   "puntos": 46.4
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0FPB8S5VZ",
-  "titulo": "Yooka Re-PlayLee - PS5",
-  "precio": 16.52,
-  "url_afiliado": "https://www.amazon.es/dp/B0FPB8S5VZ?tag=botingamer-21",
-  "precio_antes": 21.9,
-  "imagen": "https://m.media-amazon.com/images/I/81l29DwSvXL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f2f88b5e",
-  "slug": "yooka-re-playlee-ps5-f2f88b5e",
-  "precio_ref": 21.9,
-  "ref": "pvp",
-  "descuento": 25,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958688+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-14",
-    16.52
-   ],
-   [
-    "2026-12-15",
-    19.99
-   ],
-   [
-    "2026-12-22",
-    16.52
-   ]
-  ],
-  "ahorro": 5.38,
-  "puntos": 46.3
- },
- {
   "tienda": "PCbox",
   "id_tienda": "2804",
   "titulo": "ALFOMBRILLA NOX GAMING KROM KNOUT XL",
@@ -76307,42 +75239,6 @@
   "puntos": 44.6
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0FH5LR9YL",
-  "titulo": "Corsair K55 Core TKL Teclado Gaming RGB – Tenkeyless, 8 Zonas de RGB, Teclas Silenciosas de Membrana, Resistente a Derrames, Controles Multimedia, Sondeo 1000Hz – Diseño ES – Negro",
-  "precio": 33.05,
-  "url_afiliado": "https://www.amazon.es/dp/B0FH5LR9YL?tag=botingamer-21",
-  "precio_antes": 41.31,
-  "imagen": "https://m.media-amazon.com/images/I/716Q55P0v8L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e78750f7",
-  "slug": "corsair-k55-core-tkl-teclado-gaming-rgb-tenkeyless-8-zonas-d-e78750f7",
-  "precio_ref": 41.31,
-  "ref": "pvp",
-  "descuento": 20,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.959581+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-21",
-    39.99
-   ],
-   [
-    "2026-12-22",
-    33.05
-   ]
-  ],
-  "ahorro": 8.26,
-  "puntos": 44.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "80024",
   "titulo": "Jumanji: Aventuras Salvajes",
@@ -76468,6 +75364,42 @@
    ]
   ],
   "ahorro": 5.91,
+  "puntos": 44.5
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0FH5LR9YL",
+  "titulo": "Corsair K55 Core TKL Teclado Gaming RGB – Tenkeyless, 8 Zonas de RGB, Teclas Silenciosas de Membrana, Resistente a Derrames, Controles Multimedia, Sondeo 1000Hz – Diseño ES – Negro",
+  "precio": 33.05,
+  "url_afiliado": "https://www.amazon.es/dp/B0FH5LR9YL?tag=botingamer-21",
+  "precio_antes": 41.31,
+  "imagen": "https://m.media-amazon.com/images/I/716Q55P0v8L._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e78750f7",
+  "slug": "corsair-k55-core-tkl-teclado-gaming-rgb-tenkeyless-8-zonas-d-e78750f7",
+  "precio_ref": 41.31,
+  "ref": "pvp",
+  "descuento": 20,
+  "minimo_historico": true,
+  "visto": "2026-12-23T10:48:28.312242+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-21",
+    39.99
+   ],
+   [
+    "2026-12-22",
+    33.05
+   ]
+  ],
+  "ahorro": 8.26,
   "puntos": 44.5
  },
  {
@@ -80635,46 +79567,6 @@
   "puntos": 41.4
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B09W18L7WJ",
-  "titulo": "SteelSeries Aerox 9 Wireless - Ratón gaming RGB - Ultraligero resiste al agua - 18 botones - Bluetooth/2,4 GHz - Sensor TrueMove Air 18K DPI",
-  "precio": 62.32,
-  "url_afiliado": "https://www.amazon.es/dp/B09W18L7WJ?tag=botingamer-21",
-  "precio_antes": 74.37,
-  "imagen": "https://m.media-amazon.com/images/I/61oDoER3a5L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "21e408bd",
-  "slug": "steelseries-aerox-9-wireless-raton-gaming-rgb-ultraligero-re-21e408bd",
-  "precio_ref": 74.37,
-  "ref": "pvp",
-  "descuento": 16,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.959774+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-14",
-    62.32
-   ],
-   [
-    "2026-12-15",
-    75.41
-   ],
-   [
-    "2026-12-22",
-    62.32
-   ]
-  ],
-  "ahorro": 12.05,
-  "puntos": 41.1
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_6662d15a6737c61df0fb7972",
   "titulo": "One Step From EDEN Limited Run #417 - PS4 - Standard - USA",
@@ -80711,6 +79603,46 @@
    [
     "2026-12-09",
     64.9
+   ]
+  ],
+  "ahorro": 12.05,
+  "puntos": 41.1
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B09W18L7WJ",
+  "titulo": "SteelSeries Aerox 9 Wireless - Ratón gaming RGB - Ultraligero resiste al agua - 18 botones - Bluetooth/2,4 GHz - Sensor TrueMove Air 18K DPI",
+  "precio": 62.32,
+  "url_afiliado": "https://www.amazon.es/dp/B09W18L7WJ?tag=botingamer-21",
+  "precio_antes": 74.37,
+  "imagen": "https://m.media-amazon.com/images/I/61oDoER3a5L._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "21e408bd",
+  "slug": "steelseries-aerox-9-wireless-raton-gaming-rgb-ultraligero-re-21e408bd",
+  "precio_ref": 74.37,
+  "ref": "pvp",
+  "descuento": 16,
+  "minimo_historico": true,
+  "visto": "2026-12-23T10:48:28.312508+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-14",
+    62.32
+   ],
+   [
+    "2026-12-15",
+    75.41
+   ],
+   [
+    "2026-12-22",
+    62.32
    ]
   ],
   "ahorro": 12.05,
@@ -105458,7 +104390,7 @@
   "ref": "pvp",
   "descuento": 18,
   "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958068+00:00",
+  "visto": "2026-12-23T10:48:28.311368+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -112060,38 +110992,6 @@
   ],
   "ahorro": 2.05,
   "puntos": 19.0
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0FG7DXD7D",
-  "titulo": "KontrolFreek FPS Freek Aim Boost Kit Inferno | Grips para Mando PS5 | Palancas de Altura Mixta para PlayStation 5 & PS4 | Máxima Precisión FPS | Rojo",
-  "precio": 11.56,
-  "url_afiliado": "https://www.amazon.es/dp/B0FG7DXD7D?tag=botingamer-21",
-  "precio_antes": 13.81,
-  "imagen": "https://m.media-amazon.com/images/I/71ZYs6wcwyL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "45a426c5",
-  "slug": "kontrolfreek-fps-freek-aim-boost-kit-inferno-grips-para-mand-45a426c5",
-  "precio_ref": 13.81,
-  "ref": "pvp",
-  "descuento": 16,
-  "minimo_historico": false,
-  "visto": "2026-12-22T22:35:28.958967+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    11.56
-   ]
-  ],
-  "ahorro": 2.25,
-  "puntos": 18.9
  },
  {
   "tienda": "TodoConsolas",
