@@ -1,48 +1,6 @@
 [
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "4260458360026",
-  "titulo": "BlackGuards 2 Limited Day One Edition PS4 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547298&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/196303-specific_photo1.jpg?20260112092321",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "4260458360026",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "54d713ac",
-  "slug": "blackguards-2-limited-day-one-edition-ps4-sp-54d713ac",
-  "fotos": [
-   "https://assets.wakkap.com/image/606146dba19e371718b0b5b3/blackguards-2-ps4.jpg"
-  ],
-  "precio_ref": 39.9,
-  "ref": "tienda",
-  "descuento": 63,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T19:03:38.484329+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    14.95
-   ]
-  ],
-  "ahorro": 24.95,
-  "puntos": 205.1
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5026555367400",
   "titulo": "NBA 2K23 Xbox Series (SP)",
   "precio": 9.95,
@@ -1792,7 +1750,7 @@
   "ref": "pvp",
   "descuento": 47,
   "minimo_historico": false,
-  "visto": "2026-12-23T08:19:05.284825+00:00",
+  "visto": "2026-12-23T20:35:44.283237+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -11814,6 +11772,50 @@
    ]
   ],
   "ahorro": 40.0,
+  "puntos": 122.5
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0GVP719SW",
+  "titulo": "Mortal Shell II - PS5",
+  "precio": 23.83,
+  "url_afiliado": "https://www.amazon.es/dp/B0GVP719SW?tag=botingamer-21",
+  "precio_antes": 41.31,
+  "imagen": "https://m.media-amazon.com/images/I/81AC36qLoiL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "30b1b1a5",
+  "slug": "mortal-shell-ii-ps5-30b1b1a5",
+  "precio_ref": 41.31,
+  "ref": "pvp",
+  "descuento": 42,
+  "minimo_historico": true,
+  "visto": "2026-12-23T20:35:44.726868+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-14",
+    28.84
+   ],
+   [
+    "2026-12-14",
+    23.83
+   ],
+   [
+    "2026-12-14",
+    28.84
+   ],
+   [
+    "2026-12-23",
+    23.83
+   ]
+  ],
+  "ahorro": 17.48,
   "puntos": 122.5
  },
  {
@@ -28656,6 +28658,60 @@
    ]
   ],
   "ahorro": 14.96,
+  "puntos": 91.4
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1539634",
+  "titulo": "Mando Xbox - PDP Bundle Rematch & Airlite Radial White, Mando+ Auriculares, Blanco",
+  "precio": 39.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1539634)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_accesorios-xbox-series-pdp-bundle-rematch-and-airlite-radial-white-mando-auriculares-blanco-1539634.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_98037811/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Xbox One",
+  "ean": "0708056070304",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "45eecc32",
+  "slug": "mando-xbox-pdp-bundle-rematch-airlite-radial-white-mando-aur-45eecc32",
+  "fotos": [
+   "https://static.xtralife.com/conversions/1MCQ-D4Q9420155-fullhd_w1920_h1080_q75-bundlerematchairliteradialwhitep-1667561686.png"
+  ],
+  "precio_ref": 57.95,
+  "ref": "tienda",
+  "descuento": 31,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    57.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T20:35:44.512404+00:00",
+  "desde": "2026-12-15",
+  "historial": [
+   [
+    "2026-12-04",
+    39.9
+   ],
+   [
+    "2026-12-13",
+    44.55
+   ],
+   [
+    "2026-12-15",
+    53.9
+   ],
+   [
+    "2026-12-15",
+    39.9
+   ]
+  ],
+  "ahorro": 18.05,
   "puntos": 91.4
  },
  {
@@ -102852,274 +102908,6 @@
   ],
   "ahorro": 4.09,
   "puntos": 26.0
- },
- {
-  "tienda": "AliExpress",
-  "id_tienda": "1005008181867744",
-  "titulo": "Cinta de agarre para mando TALONGAMES, compatible con GameSir Tarantula Pro (inálfabrico) / Xbox / GameSir Tarantula 8K (para PC con conexión por cable).",
-  "precio": 18.49,
-  "url_afiliado": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4khwXBQwMuyZ1c6wf5FB8FAmXsr0pDRRioNXrdMplaenlnCVKxjeWYTmaYdUIpEILUpZFhf1zda4AThTdXVE8ETZjjEw0KSuAabc6TErAhsenKTfvsMwk7yp7vg67qEWATdxWCAWo9H8hOXDgNGxAL93KL4dFkdddPHx1qALOY8vUG5GVu4iehRBjwpcd0cm4mtKHoYcZbJ3IozmDu4wepP6YJj8CHvm3BdZqOtmMxicLHVzfOT1Tg2SLRSCOuRQmO4U1uCCMqKLQH9VTYchG7kafscdgAgWdGL5Zy8Dzaw94fdo4Z5pfF6ezPrjLEIxoN5YW3Oi4ZpB0DNp0psOT264njcw0EuBNVx7h3euMC5JJE8w729KqMALaZBk5gHHQFrDDsuG1HEAoUTCA2Yk7kUdHZA1IPDlwN60Hyzy6pRKFdwkaZJw0yHfmtrggN45jCUiLhKF1ZTbTyyavO4cJP65mirIFtoMCYJuvMrpzyPErJ4r9oxXwZIIFaUbZGjVEIRtcm6eDH8CnfxRkKfhljxcrjpC6tJfaiOfOPpH1HfPsWAu1JhDc0dx5xryohYhsnyOkd7RyFQ0Rwg0oPZ4YlSw5h279W4sQTHFIYKVnUw56TrKFrZnu8RSyP4e7QYXvKqNsKFm3sMkoXuiQriWUG23he6wRgplmVNH9vmIGrLX9WgbMzLWEBNXL10FW3Amua1EkDZUEntLx6",
-  "precio_antes": null,
-  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/Saf9cf6de9ec741daa759e2f5ed391988h.jpg",
-  "categoria": "Juegos y accesorios",
-  "plataforma": "Xbox One",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": true,
-  "envio_espana": false,
-  "clave": "08301668",
-  "slug": "cinta-de-agarre-para-mando-talongames-compatible-con-gamesir-08301668",
-  "precio_ref": 21.59,
-  "ref": "historial",
-  "descuento": 14,
-  "minimo_historico": true,
-  "visto": "2026-12-23T20:18:21.618137+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-21",
-    18.49
-   ],
-   [
-    "2026-12-21",
-    21.79
-   ],
-   [
-    "2026-12-21",
-    18.49
-   ],
-   [
-    "2026-12-21",
-    21.79
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-22",
-    21.79
-   ],
-   [
-    "2026-12-22",
-    21.59
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-22",
-    21.59
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-22",
-    21.59
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-22",
-    21.59
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-22",
-    21.59
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-22",
-    21.59
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-22",
-    21.59
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-22",
-    21.59
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-22",
-    21.59
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-22",
-    21.59
-   ],
-   [
-    "2026-12-22",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ],
-   [
-    "2026-12-23",
-    21.59
-   ],
-   [
-    "2026-12-23",
-    18.49
-   ]
-  ],
-  "ahorro": 3.1,
-  "puntos": 25.7
  },
  {
   "tienda": "Xtralife",

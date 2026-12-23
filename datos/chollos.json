@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4260458360026",
+  "titulo": "BlackGuards 2 Limited Day One Edition PS4 (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547298&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/196303-specific_photo1.jpg?20260112092321",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "4260458360026",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "54d713ac",
+  "slug": "blackguards-2-limited-day-one-edition-ps4-sp-54d713ac",
+  "fotos": [
+   "https://assets.wakkap.com/image/606146dba19e371718b0b5b3/blackguards-2-ps4.jpg"
+  ],
+  "precio_ref": 39.9,
+  "ref": "tienda",
+  "descuento": 63,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T19:03:38.484329+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 24.95,
+  "puntos": 205.1,
+  "publicado": "2026-12-23T21:35:47.214789+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0F1G4KWH1",
   "titulo": "Silent Hill f - Day One Edition - PS5",
@@ -17687,32 +17724,5 @@
   "ahorro": 25.0,
   "puntos": 146.6,
   "publicado": "2026-12-09T09:03:23.411266+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "81289",
-  "titulo": "Train Valley Collection - Deluxe Edition",
-  "precio": 29.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-81289)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ftrain-valley-collection-deluxe-edition%2F81289)",
-  "precio_antes": 54.95,
-  "imagen": "https://static.xtralife.com/conversions/D9C5-P6Q2459852-fullhd_w1920_h1080_q75-trainvalleydeluxecollectionps4-1691494475.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5060997482482",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "226acbe1",
-  "slug": "train-valley-collection-deluxe-edition-226acbe1",
-  "precio_ref": 54.95,
-  "ref": "pvp",
-  "descuento": 45,
-  "minimo_historico": false,
-  "visto": "2026-12-08T21:18:27.450569+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 25.0,
-  "puntos": 146.6,
-  "publicado": "2026-12-08T23:03:41.103685+01:00"
  }
 ]
