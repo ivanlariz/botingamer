@@ -1,48 +1,6 @@
 [
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5026555367400",
-  "titulo": "NBA 2K23 Xbox Series (SP)",
-  "precio": 9.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547088&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/157001-specific_photo1.jpg?20220712230629",
-  "categoria": "Videojuegos",
-  "plataforma": "Xbox Series",
-  "ean": "5026555367400",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c799b6a8",
-  "slug": "nba-2k23-xbox-series-sp-c799b6a8",
-  "fotos": [
-   "https://static.xtralife.com/conversions/3MC1-61ZD405279-fullhd_w1920_h1080_q75-nba2k23xboxseries-1657266763.png"
-  ],
-  "precio_ref": 29.95,
-  "ref": "tienda",
-  "descuento": 67,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    29.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T19:03:38.481618+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    9.95
-   ]
-  ],
-  "ahorro": 20.0,
-  "puntos": 204.0
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "9120131600915",
   "titulo": "Jagged Alliance 3 Console Ed PS5 (SP)",
   "precio": 22.95,
@@ -23227,6 +23185,38 @@
    [
     "2026-12-22",
     39.95
+   ]
+  ],
+  "ahorro": 20.0,
+  "puntos": 100.5
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "65576",
+  "titulo": "Auriculares Gaming F.R.E.Q. 4 Negros",
+  "precio": 39.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-65576)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-gaming-freq-4-negros%2F65576)",
+  "precio_antes": 59.99,
+  "imagen": "https://static.xtralife.com/conversions/0MCD-154K309071-fullhd_w1920_h1080_q75-auricularesfreq401-1612874145.png",
+  "categoria": "Accesorios",
+  "plataforma": "PC",
+  "ean": "4897093960207",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "77b0bed4",
+  "slug": "auriculares-gaming-f-r-e-q-4-negros-77b0bed4",
+  "precio_ref": 59.99,
+  "ref": "pvp",
+  "descuento": 33,
+  "minimo_historico": false,
+  "visto": "2026-12-23T21:03:31.718873+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    39.99
    ]
   ],
   "ahorro": 20.0,
