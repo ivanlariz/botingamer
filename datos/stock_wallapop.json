@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-23T00:48:27.020913+00:00",
+ "cuando": "2026-12-23T01:03:39.648605+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 650,
-   "anuncios": 67
+   "mediana": 680,
+   "anuncios": 69
   },
   "PS5 Digital": {
-   "mediana": 700,
-   "anuncios": 34
+   "mediana": 725,
+   "anuncios": 30
   },
   "PS5 Pro": {
-   "mediana": 1090,
-   "anuncios": 4
+   "mediana": 1020,
+   "anuncios": 6
   }
  },
  "anuncios": {
@@ -7865,6 +7865,51 @@
    "subido": 1797982455364,
    "segunda_mano": true,
    "detectado": "2026-12-23T00:03:47.265597+00:00"
+  },
+  "wzvgxwx797zl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzvgxwx797zl",
+   "titulo": "PlayStation 5 URGE Negociable",
+   "precio": 685.0,
+   "url": "https://es.wallapop.com/item/playstation-5-urge-negociable-1337385041",
+   "ciudad": "Murcia",
+   "valoraciones": 131,
+   "ventas": 89,
+   "nota": null,
+   "subido": 1797987423596,
+   "segunda_mano": true,
+   "detectado": "2026-12-23T01:03:39.648605+00:00"
+  },
+  "wzyrdmd8r565": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "wzyrdmd8r565",
+   "titulo": "PlayStation 5 Pro de 2TB",
+   "precio": 790.0,
+   "url": "https://es.wallapop.com/item/playstation-5-pro-de-2tb-1337384020",
+   "ciudad": "Ponferrada",
+   "valoraciones": 10,
+   "ventas": 11,
+   "nota": null,
+   "subido": 1797986409664,
+   "segunda_mano": true,
+   "detectado": "2026-12-23T01:03:39.648605+00:00"
+  },
+  "w67vqmqlo86x": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67vqmqlo86x",
+   "titulo": "PlayStation 5 Slim 1TB",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-1337383704",
+   "ciudad": "Estepona",
+   "valoraciones": 9,
+   "ventas": 15,
+   "nota": null,
+   "subido": 1797986045465,
+   "segunda_mano": true,
+   "detectado": "2026-12-23T01:03:39.648605+00:00"
   }
  }
 }
