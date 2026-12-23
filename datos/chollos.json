@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "9006113009108",
+  "titulo": "Warhammer: The End Times Vermintide PS4 (SP)",
+  "precio": 12.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546407&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/200614-specific_photo1.jpg?20260304135900",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "9006113009108",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "46da70bd",
+  "slug": "warhammer-the-end-times-vermintide-ps4-sp-46da70bd",
+  "fotos": [
+   "https://assets.wakkap.com/image/60614101a19e371718b0b393/warhammer-the-end-times-vermintide-pc.jpg"
+  ],
+  "precio_ref": 35.5,
+  "ref": "tienda",
+  "descuento": 64,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    35.5
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T19:03:38.474569+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 22.55,
+  "puntos": 202.2,
+  "publicado": "2026-12-23T23:48:37.433075+01:00"
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1625749",
   "titulo": "Portátil gaming - Lenovo LOQ Essential 15ARP11, 15.6\" Full-HD, AMD Ryzen™ 7 170, 16GB RAM, 512GB SSD, GeForce RTX™ 5050, Sin sistema operativo, Gris",
@@ -17703,39 +17740,5 @@
   "ahorro": 5.38,
   "puntos": 51.9,
   "publicado": "2026-12-09T11:03:23.915824+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "94948",
-  "titulo": "Like a Dragon: Pirate Yakuza in Hawaii",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-94948)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flike-a-dragon-pirate-yakuza-in-hawaii%2F94948)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/Y3C6-DMQ8583685-fullhd_w1920_h1080_q75-ps5ladpirateyakuza-1726839063.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5055277054978",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d68f859f",
-  "slug": "like-a-dragon-pirate-yakuza-in-hawaii-d68f859f",
-  "precio_ref": 59.99,
-  "ref": "tienda",
-  "descuento": 67,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    59.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T09:11:28.782840+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 40.0,
-  "puntos": 248.8,
-  "publicado": "2026-12-09T10:48:22.021207+01:00"
  }
 ]

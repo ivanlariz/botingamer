@@ -1,48 +1,6 @@
 [
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "9006113009108",
-  "titulo": "Warhammer: The End Times Vermintide PS4 (SP)",
-  "precio": 12.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546407&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/200614-specific_photo1.jpg?20260304135900",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "9006113009108",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "46da70bd",
-  "slug": "warhammer-the-end-times-vermintide-ps4-sp-46da70bd",
-  "fotos": [
-   "https://assets.wakkap.com/image/60614101a19e371718b0b393/warhammer-the-end-times-vermintide-pc.jpg"
-  ],
-  "precio_ref": 35.5,
-  "ref": "tienda",
-  "descuento": 64,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    35.5
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T19:03:38.474569+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    12.95
-   ]
-  ],
-  "ahorro": 22.55,
-  "puntos": 202.2
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "3701529503016",
   "titulo": "Alfred Hitchcock Vertigo Limited Edition PS4 (SP)",
   "precio": 17.95,
@@ -1823,7 +1781,7 @@
   "ref": "pvp",
   "descuento": 39,
   "minimo_historico": false,
-  "visto": "2026-12-23T10:48:27.724127+00:00",
+  "visto": "2026-12-23T22:48:34.418358+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -6237,38 +6195,6 @@
   ],
   "ahorro": 15.55,
   "puntos": 143.1
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0DB96KTGL",
-  "titulo": "Turtle Beach Stealth 700 Azul Cobalto Xbox Auriculares de Juego Inalámbricos con 80hr Batería, Altavoces de 60 mm, Transmisores Duales y Bluetooth para Xbox Series X o S, Xbox One, PC y móviles",
-  "precio": 107.43,
-  "url_afiliado": "https://www.amazon.es/dp/B0DB96KTGL?tag=botingamer-21",
-  "precio_antes": 165.28,
-  "imagen": "https://m.media-amazon.com/images/I/81bvctmKXtL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f8b9777d",
-  "slug": "turtle-beach-stealth-700-azul-cobalto-xbox-auriculares-de-ju-f8b9777d",
-  "precio_ref": 165.28,
-  "ref": "pvp",
-  "descuento": 35,
-  "minimo_historico": false,
-  "visto": "2026-12-23T10:48:28.311799+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    107.43
-   ]
-  ],
-  "ahorro": 57.85,
-  "puntos": 142.6
  },
  {
   "tienda": "TodoConsolas",
@@ -17489,46 +17415,6 @@
   "puntos": 111.9
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0GS6Y6WBG",
-  "titulo": "Scuf VALOR Mando Xbox Performance con Cable, TMR Anti‑Drift – Negro",
-  "precio": 67.68,
-  "url_afiliado": "https://www.amazon.es/dp/B0GS6Y6WBG?tag=botingamer-21",
-  "precio_antes": 99.17,
-  "imagen": "https://m.media-amazon.com/images/I/712XUv9MZaL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox One",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "45221d08",
-  "slug": "scuf-valor-mando-xbox-performance-con-cable-tmr-antidrift-ne-45221d08",
-  "precio_ref": 99.17,
-  "ref": "pvp",
-  "descuento": 32,
-  "minimo_historico": true,
-  "visto": "2026-12-23T10:48:28.311098+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-14",
-    67.68
-   ],
-   [
-    "2026-12-16",
-    81.89
-   ],
-   [
-    "2026-12-22",
-    67.68
-   ]
-  ],
-  "ahorro": 31.49,
-  "puntos": 111.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "80120",
   "titulo": "My Time at Sandrock Edición Coleccionista",
@@ -22459,70 +22345,6 @@
  },
  {
   "tienda": "Amazon",
-  "id_tienda": "B0FRV3NJNY",
-  "titulo": "Turtle Beach Afterglow Wave Cascos RGB con cable, Nintendo Switch 2",
-  "precio": 17.35,
-  "url_afiliado": "https://www.amazon.es/dp/B0FRV3NJNY?tag=botingamer-21",
-  "precio_antes": 28.92,
-  "imagen": "https://m.media-amazon.com/images/I/71ktTMAVMaL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "40d532bf",
-  "slug": "turtle-beach-afterglow-wave-cascos-rgb-con-cable-nintendo-sw-40d532bf",
-  "precio_ref": 28.92,
-  "ref": "pvp",
-  "descuento": 40,
-  "minimo_historico": false,
-  "visto": "2026-12-23T10:48:28.311148+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    17.35
-   ]
-  ],
-  "ahorro": 11.57,
-  "puntos": 101.3
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0FG7FC586",
-  "titulo": "KontrolFreek FPS Freek Galaxy Black Grips para Mando Xbox | Palancas de Precisión para Xbox Series X|S & Xbox One | Aumento de Altura y Control | Negro",
-  "precio": 7.18,
-  "url_afiliado": "https://www.amazon.es/dp/B0FG7FC586?tag=botingamer-21",
-  "precio_antes": 14.04,
-  "imagen": "https://m.media-amazon.com/images/I/81aOnNSJUeL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2d3c6c90",
-  "slug": "kontrolfreek-fps-freek-galaxy-black-grips-para-mando-xbox-pa-2d3c6c90",
-  "precio_ref": 14.04,
-  "ref": "pvp",
-  "descuento": 49,
-  "minimo_historico": false,
-  "visto": "2026-12-23T10:48:28.311893+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    7.18
-   ]
-  ],
-  "ahorro": 6.86,
-  "puntos": 101.0
- },
- {
-  "tienda": "Amazon",
   "id_tienda": "B0GX1QKC33",
   "titulo": "SteelSeries Arctis Nova Pro Wireless - Cascos Gaming Inalámbricos Multisistema (PC, PS, Móvil) - Premium Drivers - Controlador neodimio - Cancelación de Ruido - ClearCast Gen 2 - Negro",
   "precio": 206.6,
@@ -24121,38 +23943,6 @@
   ],
   "ahorro": 13.05,
   "puntos": 97.8
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B084871D8H",
-  "titulo": "Turtle Beach Auriculares para juegos Recon 70 Camo Green para Xbox Series X|S, Xbox One, PS5, PS4, Nintendo Switch y PC",
-  "precio": 17.7,
-  "url_afiliado": "https://www.amazon.es/dp/B084871D8H?tag=botingamer-21",
-  "precio_antes": 28.92,
-  "imagen": "https://m.media-amazon.com/images/I/710F8cX7dHL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e13f9ed6",
-  "slug": "turtle-beach-auriculares-para-juegos-recon-70-camo-green-par-e13f9ed6",
-  "precio_ref": 28.92,
-  "ref": "pvp",
-  "descuento": 39,
-  "minimo_historico": false,
-  "visto": "2026-12-23T10:48:28.311846+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    17.7
-   ]
-  ],
-  "ahorro": 11.22,
-  "puntos": 97.6
  },
  {
   "tienda": "Xtralife",
@@ -26296,38 +26086,6 @@
   ],
   "ahorro": 11.96,
   "puntos": 94.8
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0FPM14WB2",
-  "titulo": "Scuf VALOR PRO WIRELESS Mando Xbox Performance, TMR Anti‑Drift – Negro",
-  "precio": 130.57,
-  "url_afiliado": "https://www.amazon.es/dp/B0FPM14WB2?tag=botingamer-21",
-  "precio_antes": 173.55,
-  "imagen": "https://m.media-amazon.com/images/I/61HoAFAXALL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox One",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5d77aa07",
-  "slug": "scuf-valor-pro-wireless-mando-xbox-performance-tmr-antidrift-5d77aa07",
-  "precio_ref": 173.55,
-  "ref": "pvp",
-  "descuento": 25,
-  "minimo_historico": false,
-  "visto": "2026-12-23T10:48:28.311193+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    130.57
-   ]
-  ],
-  "ahorro": 42.98,
-  "puntos": 94.6
  },
  {
   "tienda": "Xtralife",
@@ -29664,42 +29422,6 @@
  },
  {
   "tienda": "Amazon",
-  "id_tienda": "B0H3VMH55H",
-  "titulo": "Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack - Switch",
-  "precio": 24.71,
-  "url_afiliado": "https://www.amazon.es/dp/B0H3VMH55H?tag=botingamer-21",
-  "precio_antes": 37.18,
-  "imagen": "https://m.media-amazon.com/images/I/71csenl0VOL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6087dd38",
-  "slug": "toy-story-retro-roundup-toy-story-3-complete-edition-double-6087dd38",
-  "precio_ref": 37.18,
-  "ref": "pvp",
-  "descuento": 34,
-  "minimo_historico": true,
-  "visto": "2026-12-23T10:48:28.311428+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-16",
-    29.9
-   ],
-   [
-    "2026-12-22",
-    24.71
-   ]
-  ],
-  "ahorro": 12.47,
-  "puntos": 88.4
- },
- {
-  "tienda": "Amazon",
   "id_tienda": "B0H3VXBVX2",
   "titulo": "Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack - PS5",
   "precio": 24.71,
@@ -29746,6 +29468,42 @@
     "2026-12-11",
     34.99
    ],
+   [
+    "2026-12-16",
+    29.9
+   ],
+   [
+    "2026-12-22",
+    24.71
+   ]
+  ],
+  "ahorro": 12.47,
+  "puntos": 88.4
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0H3VMH55H",
+  "titulo": "Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack - Switch",
+  "precio": 24.71,
+  "url_afiliado": "https://www.amazon.es/dp/B0H3VMH55H?tag=botingamer-21",
+  "precio_antes": 37.18,
+  "imagen": "https://m.media-amazon.com/images/I/71csenl0VOL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6087dd38",
+  "slug": "toy-story-retro-roundup-toy-story-3-complete-edition-double-6087dd38",
+  "precio_ref": 37.18,
+  "ref": "pvp",
+  "descuento": 34,
+  "minimo_historico": true,
+  "visto": "2026-12-23T22:48:35.011034+00:00",
+  "desde": "2026-12-22",
+  "historial": [
    [
     "2026-12-16",
     29.9
@@ -38797,50 +38555,6 @@
   "puntos": 76.1
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0D87NXNSS",
-  "titulo": "Monopoly (Nintendo Switch)",
-  "precio": 16.45,
-  "url_afiliado": "https://www.amazon.es/dp/B0D87NXNSS?tag=botingamer-21",
-  "precio_antes": 24.79,
-  "imagen": "https://m.media-amazon.com/images/I/81MV140xmoL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0cf2d692",
-  "slug": "monopoly-nintendo-switch-0cf2d692",
-  "precio_ref": 24.79,
-  "ref": "pvp",
-  "descuento": 34,
-  "minimo_historico": true,
-  "visto": "2026-12-23T10:48:28.311475+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-14",
-    19.9
-   ],
-   [
-    "2026-12-14",
-    16.45
-   ],
-   [
-    "2026-12-15",
-    19.9
-   ],
-   [
-    "2026-12-22",
-    16.45
-   ]
-  ],
-  "ahorro": 8.34,
-  "puntos": 76.0
- },
- {
   "tienda": "ToysRus",
   "id_tienda": "K1088441",
   "titulo": "LEGO - Super Mario - Set bebé Peach y Grand Prix - 72036",
@@ -39232,6 +38946,50 @@
    ]
   ],
   "ahorro": 9.0,
+  "puntos": 76.0
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0D87NXNSS",
+  "titulo": "Monopoly (Nintendo Switch)",
+  "precio": 16.45,
+  "url_afiliado": "https://www.amazon.es/dp/B0D87NXNSS?tag=botingamer-21",
+  "precio_antes": 24.79,
+  "imagen": "https://m.media-amazon.com/images/I/81MV140xmoL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0cf2d692",
+  "slug": "monopoly-nintendo-switch-0cf2d692",
+  "precio_ref": 24.79,
+  "ref": "pvp",
+  "descuento": 34,
+  "minimo_historico": true,
+  "visto": "2026-12-23T22:48:35.011075+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-14",
+    19.9
+   ],
+   [
+    "2026-12-14",
+    16.45
+   ],
+   [
+    "2026-12-15",
+    19.9
+   ],
+   [
+    "2026-12-22",
+    16.45
+   ]
+  ],
+  "ahorro": 8.34,
   "puntos": 76.0
  },
  {
@@ -49071,38 +48829,6 @@
   "puntos": 67.4
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0C9RSHR6S",
-  "titulo": "KontrolFreek CQC Classic Grips para Mando PS5 | 2 Gomas Protectoras Low-Rise para PlayStation 5 & PS4 | Agarre y Control Mejorados | Gris/Blanco",
-  "precio": 10.74,
-  "url_afiliado": "https://www.amazon.es/dp/B0C9RSHR6S?tag=botingamer-21",
-  "precio_antes": 16.52,
-  "imagen": "https://m.media-amazon.com/images/I/71BbcjB0D6L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ae3b8844",
-  "slug": "kontrolfreek-cqc-classic-grips-para-mando-ps5-2-gomas-protec-ae3b8844",
-  "precio_ref": 16.52,
-  "ref": "pvp",
-  "descuento": 35,
-  "minimo_historico": false,
-  "visto": "2026-12-23T10:48:28.311281+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    10.74
-   ]
-  ],
-  "ahorro": 5.78,
-  "puntos": 67.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "63870",
   "titulo": "Grand Theft Auto V",
@@ -58085,42 +57811,6 @@
   ],
   "ahorro": 6.95,
   "puntos": 58.0
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0D4R1F2S1",
-  "titulo": "Subsonic - Mando PS4 Inalámbrico para PS4, Slim, Pro y PC - Azul",
-  "precio": 15.95,
-  "url_afiliado": "https://www.amazon.es/dp/B0D4R1F2S1?tag=botingamer-21",
-  "precio_antes": 22.31,
-  "imagen": "https://m.media-amazon.com/images/I/5155PwTzpnL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "PS4",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d9761d5b",
-  "slug": "subsonic-mando-ps4-inalambrico-para-ps4-slim-pro-y-pc-azul-d9761d5b",
-  "precio_ref": 22.31,
-  "ref": "pvp",
-  "descuento": 29,
-  "minimo_historico": true,
-  "visto": "2026-12-23T10:48:28.311047+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-21",
-    19.3
-   ],
-   [
-    "2026-12-22",
-    15.95
-   ]
-  ],
-  "ahorro": 6.36,
-  "puntos": 57.9
  },
  {
   "tienda": "Xtralife",
@@ -81056,46 +80746,6 @@
   ],
   "ahorro": 5.04,
   "puntos": 41.4
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B09W18L7WJ",
-  "titulo": "SteelSeries Aerox 9 Wireless - Ratón gaming RGB - Ultraligero resiste al agua - 18 botones - Bluetooth/2,4 GHz - Sensor TrueMove Air 18K DPI",
-  "precio": 62.32,
-  "url_afiliado": "https://www.amazon.es/dp/B09W18L7WJ?tag=botingamer-21",
-  "precio_antes": 74.37,
-  "imagen": "https://m.media-amazon.com/images/I/61oDoER3a5L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "21e408bd",
-  "slug": "steelseries-aerox-9-wireless-raton-gaming-rgb-ultraligero-re-21e408bd",
-  "precio_ref": 74.37,
-  "ref": "pvp",
-  "descuento": 16,
-  "minimo_historico": true,
-  "visto": "2026-12-23T10:48:28.312508+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-14",
-    62.32
-   ],
-   [
-    "2026-12-15",
-    75.41
-   ],
-   [
-    "2026-12-22",
-    62.32
-   ]
-  ],
-  "ahorro": 12.05,
-  "puntos": 41.1
  },
  {
   "tienda": "Wakkap",
@@ -106226,7 +105876,7 @@
   "ref": "pvp",
   "descuento": 18,
   "minimo_historico": true,
-  "visto": "2026-12-23T10:48:28.311368+00:00",
+  "visto": "2026-12-23T22:48:35.010873+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
