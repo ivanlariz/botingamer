@@ -1,109 +1,5 @@
 [
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0FJXWB78M",
-  "titulo": "Battlefield 6 Standard Edition PS5 | Videojuegos | Castellano",
-  "precio": 12.39,
-  "url_afiliado": "https://www.amazon.es/dp/B0FJXWB78M?tag=botingamer-21",
-  "precio_antes": 49.58,
-  "imagen": "https://m.media-amazon.com/images/I/81-ZPHWE9VL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b082ef0f",
-  "slug": "battlefield-6-standard-edition-ps5-videojuegos-castellano-b082ef0f",
-  "precio_ref": 49.58,
-  "ref": "pvp",
-  "descuento": 75,
-  "minimo_historico": true,
-  "visto": "2026-12-22T22:35:28.958187+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-08",
-    69.99
-   ],
-   [
-    "2026-12-08",
-    24.7
-   ],
-   [
-    "2026-12-08",
-    69.99
-   ],
-   [
-    "2026-12-09",
-    24.7
-   ],
-   [
-    "2026-12-10",
-    33.99
-   ],
-   [
-    "2026-12-14",
-    16.32
-   ],
-   [
-    "2026-12-14",
-    19.75
-   ],
-   [
-    "2026-12-15",
-    18.99
-   ],
-   [
-    "2026-12-17",
-    33.99
-   ],
-   [
-    "2026-12-17",
-    34.65
-   ],
-   [
-    "2026-12-18",
-    40.95
-   ],
-   [
-    "2026-12-18",
-    47.21
-   ],
-   [
-    "2026-12-18",
-    40.9
-   ],
-   [
-    "2026-12-18",
-    17.49
-   ],
-   [
-    "2026-12-20",
-    29.9
-   ],
-   [
-    "2026-12-20",
-    17.49
-   ],
-   [
-    "2026-12-20",
-    29.9
-   ],
-   [
-    "2026-12-21",
-    14.99
-   ],
-   [
-    "2026-12-22",
-    12.39
-   ]
-  ],
-  "ahorro": 37.19,
-  "puntos": 273.2
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "7350002931745",
   "titulo": "Redemption Reapers PS5 (SP)",
@@ -2409,38 +2305,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "74666",
-  "titulo": "Potion Permit",
-  "precio": 13.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-74666)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fpotion-permit%2F74666)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/MYC3-KR9Q401851-fullhd_w1920_h1080_q75-potionpermitswitchpng-1655385628.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5060690796107",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "427ce31b",
-  "slug": "potion-permit-427ce31b",
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 60,
-  "minimo_historico": false,
-  "visto": "2026-12-22T20:03:30.585590+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    13.99
-   ]
-  ],
-  "ahorro": 20.96,
-  "puntos": 185.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "79273",
   "titulo": "Los Pitufos Kart",
   "precio": 13.99,
@@ -2475,6 +2339,38 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-22T21:04:12.319973+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    13.99
+   ]
+  ],
+  "ahorro": 20.96,
+  "puntos": 185.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "74666",
+  "titulo": "Potion Permit",
+  "precio": 13.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-74666)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fpotion-permit%2F74666)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/MYC3-KR9Q401851-fullhd_w1920_h1080_q75-potionpermitswitchpng-1655385628.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5060690796107",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "427ce31b",
+  "slug": "potion-permit-427ce31b",
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 60,
+  "minimo_historico": false,
+  "visto": "2026-12-23T08:03:59.988232+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -80441,6 +80337,118 @@
   "puntos": 42.5
  },
  {
+  "tienda": "AliExpress",
+  "id_tienda": "1005012690925485",
+  "titulo": "Consola de juegos portátil retro Miyoo Mini Plus, emulador de juegos clásicos con WiFi y RTC, estuche portátil, mini simulador de video, regalo de bolsillo para el tiempo libre de hombres, mujeres y niños.",
+  "precio": 73.15,
+  "url_afiliado": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4FFeJoNIAJ5uFcgBXSvD4hTkhUVms2nniKbqHMlzwrNkGbhv14Im3DD4NdGAMjrBArrM3aofUZJEJ2VJzj3eQCPFCY80ZVbgsFWl11WJ32okpegxmaeekoiujpB5snrOX7mkrevUtMjRUNSLXl06c6UkLXucJjfjKbZoke2Iv4KDDtMhVMAKwHgTKWkpk5V71LT49MgLgAjNy08OObHm3rhEt50KRaUvDRULw4SO42ayckMc9WcPxjqH0nqnBay9top8bJZKSrzUq57tjQJhWZ3CQ0zorEpIIPkIgkSuFDXmfe0jSUcgHnvPqEMoPZUuJPTiwNUpMZbrfyjB6q1guRcwIdjReV33uNe35ShSUpem3YH0FsXH40rA0CjERdoyECb2nkvCHtmXPjryntcOxRoxOlRyUtmK2MMxl0TbPtkxACwTABU5lSv7dUydu7xlOQdvGJwK87Zy2wPwWICKTnl95qE9zD4FL2Ea6fCrgbC5RuKRvRuKAW6ON14iBTkfi4mAomwAgzXmKRS5i4MCRccou0h5GbmhWZsHTKTJreR6UdRnCsmn4SI4pCEkhRSizhShE9xBa7czca3Kq8hKov6C9qKpjEu3tbupEpOFPTt6kNK1qU6Y6UfSxkePbyq1qltxk1MxLrYeFR8V1nWJVeGo7xcdHtz4hZjDdyHGWHRBmJ2yzZt8L6m4POFEU1Ks6tFNklyY651SYC",
+  "precio_antes": null,
+  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S7eabdb69d10c4fb7be1e5531ce4a2f62J.jpg",
+  "categoria": "Juegos y accesorios",
+  "plataforma": "Retro",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": true,
+  "envio_espana": false,
+  "clave": "f96dac72",
+  "slug": "consola-de-juegos-portatil-retro-miyoo-mini-plus-emulador-de-f96dac72",
+  "precio_ref": 84.54,
+  "ref": "historial",
+  "descuento": 13,
+  "minimo_historico": true,
+  "visto": "2026-12-23T08:04:00.249257+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-06",
+    98.39
+   ],
+   [
+    "2026-12-07",
+    105.69
+   ],
+   [
+    "2026-12-08",
+    104.99
+   ],
+   [
+    "2026-12-09",
+    94.69
+   ],
+   [
+    "2026-12-09",
+    94.39
+   ],
+   [
+    "2026-12-09",
+    83.99
+   ],
+   [
+    "2026-12-11",
+    84.69
+   ],
+   [
+    "2026-12-13",
+    95.39
+   ],
+   [
+    "2026-12-14",
+    84.69
+   ],
+   [
+    "2026-12-16",
+    84.39
+   ],
+   [
+    "2026-12-17",
+    84.99
+   ],
+   [
+    "2026-12-18",
+    79.39
+   ],
+   [
+    "2026-12-18",
+    78.69
+   ],
+   [
+    "2026-12-18",
+    88.69
+   ],
+   [
+    "2026-12-20",
+    76.69
+   ],
+   [
+    "2026-12-21",
+    77.39
+   ],
+   [
+    "2026-12-22",
+    73.15
+   ],
+   [
+    "2026-12-23",
+    77.39
+   ],
+   [
+    "2026-12-23",
+    73.15
+   ],
+   [
+    "2026-12-23",
+    77.39
+   ],
+   [
+    "2026-12-23",
+    73.15
+   ]
+  ],
+  "ahorro": 11.39,
+  "puntos": 42.5
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_681c80d567e0adcaafbca843",
   "titulo": "Sword of Elpisia - PS5 - Standard - USA",
@@ -122792,48 +122800,6 @@
   "puntos": 11.0
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "6922621506027",
-  "titulo": "Mando con Cable 8Bitdo Ultimate 2C Menta PC",
-  "precio": 17.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=47173215669&a=1306523&m=106903",
-  "precio_antes": 19.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/286147-specific_photo1.jpg?20261215091213",
-  "categoria": "Accesorios",
-  "plataforma": "PC",
-  "ean": "6922621506027",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "650ed7cd",
-  "slug": "mando-con-cable-8bitdo-ultimate-2c-menta-pc-650ed7cd",
-  "fotos": [
-   "https://assets.wakkap.com/TURQUESA%201-01M8C7GKXJXRGFECAW8H9C535G.jpg"
-  ],
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-22T19:49:13.359778+00:00",
-  "desde": "2026-12-17",
-  "historial": [
-   [
-    "2026-12-17",
-    17.95
-   ]
-  ],
-  "ahorro": 1.95,
-  "puntos": 10.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "63512",
   "titulo": "Nexomon: Extinction",
@@ -123581,6 +123547,48 @@
   "historial": [
    [
     "2026-12-22",
+    17.95
+   ]
+  ],
+  "ahorro": 1.95,
+  "puntos": 10.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "6922621506027",
+  "titulo": "Mando con Cable 8Bitdo Ultimate 2C Menta PC",
+  "precio": 17.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=47173215669&a=1306523&m=106903",
+  "precio_antes": 19.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/286147-specific_photo1.jpg?20261215091213",
+  "categoria": "Accesorios",
+  "plataforma": "PC",
+  "ean": "6922621506027",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "650ed7cd",
+  "slug": "mando-con-cable-8bitdo-ultimate-2c-menta-pc-650ed7cd",
+  "fotos": [
+   "https://assets.wakkap.com/TURQUESA%201-01M8C7GKXJXRGFECAW8H9C535G.jpg"
+  ],
+  "precio_ref": 19.9,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    19.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T08:04:00.289826+00:00",
+  "desde": "2026-12-17",
+  "historial": [
+   [
+    "2026-12-17",
     17.95
    ]
   ],

@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-23T07:48:04.818353+00:00",
+ "cuando": "2026-12-23T08:03:42.489387+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 659,
-   "anuncios": 74
+   "anuncios": 80
   },
   "PS5 Pro": {
-   "mediana": 1074,
-   "anuncios": 10
+   "mediana": 1000,
+   "anuncios": 11
   },
   "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 24
+   "mediana": 725,
+   "anuncios": 20
   }
  },
  "anuncios": {
@@ -7726,6 +7726,36 @@
    "subido": 1797986045465,
    "segunda_mano": true,
    "detectado": "2026-12-23T01:03:39.648605+00:00"
+  },
+  "wzyrddl18v65": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzyrddl18v65",
+   "titulo": "Consola Sony PlayStation 5 (PS5) + 2 Juegos",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5---2-juegos-1337413044",
+   "ciudad": "Errenteria",
+   "valoraciones": 22,
+   "ventas": 21,
+   "nota": null,
+   "subido": 1798009481464,
+   "segunda_mano": true,
+   "detectado": "2026-12-23T08:03:42.489387+00:00"
+  },
+  "nzxe33ldpp62": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nzxe33ldpp62",
+   "titulo": "PS5 Slim 1TB con lector de disco",
+   "precio": 500.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-1tb-con-lector-de-disco-1337403230",
+   "ciudad": "Telde",
+   "valoraciones": 11,
+   "ventas": 9,
+   "nota": null,
+   "subido": 1798001426192,
+   "segunda_mano": true,
+   "detectado": "2026-12-23T08:03:42.489387+00:00"
   }
  }
 }
