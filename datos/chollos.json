@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_6a4b69ae56edf60011520349",
+  "titulo": "Custom Mech Wars - PS5 - Standard - Asia",
+  "precio": 64.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488713&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/6a4b69ae56edf60011520348/s-l1600-7.webp",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "4570005941999",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0b5ad24f",
+  "slug": "custom-mech-wars-ps5-standard-asia-0b5ad24f",
+  "fotos": [
+   "https://static.xtralife.com/conversions/PJCN-84R5464826-fullhd_w1920_h1080_q75-ps5custommechwars-1697022704.png"
+  ],
+  "precio_ref": 109.95,
+  "ref": "tienda",
+  "descuento": 41,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    109.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T18:03:35.632969+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 45.05,
+  "puntos": 157.0,
+  "publicado": "2026-12-23T23:03:42.091077+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "9120131600915",
   "titulo": "Jagged Alliance 3 Console Ed PS5 (SP)",
@@ -17711,32 +17748,5 @@
   "ahorro": 63.31,
   "puntos": 70.8,
   "publicado": "2026-12-09T10:03:22.437620+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "103373",
-  "titulo": "Naruto X Boruto Ultimate Ninja Storm Connections Ultimate Edition",
-  "precio": 29.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-103373)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fnaruto-x-boruto-ultimate-ninja-storm-connections-ultimate-edition%2F103373)",
-  "precio_antes": 54.95,
-  "imagen": "https://static.xtralife.com/conversions/3MC2-6M1X638914-fullhd_w1920_h1080_q75-narutoborutoultimateninjastormconnectionsultimateps5-1743066926.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "3391892027785",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "329de5fd",
-  "slug": "naruto-x-boruto-ultimate-ninja-storm-connections-ultimate-ed-329de5fd",
-  "precio_ref": 54.95,
-  "ref": "pvp",
-  "descuento": 45,
-  "minimo_historico": false,
-  "visto": "2026-12-08T21:18:27.559187+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 25.0,
-  "puntos": 146.6,
-  "publicado": "2026-12-09T09:48:25.095290+01:00"
  }
 ]
