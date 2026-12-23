@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4260458360286",
+  "titulo": "Valhalla Hills Definitive Edition PS4 (SP)",
+  "precio": 11.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547315&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/200612-specific_photo1.jpg?20260204135456",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "4260458360286",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c85530eb",
+  "slug": "valhalla-hills-definitive-edition-ps4-sp-c85530eb",
+  "fotos": [
+   "https://assets.wakkap.com/image/606141a9a19e371718b0b3cf/valhalla-hills-definitive-edition-ps4.jpg"
+  ],
+  "precio_ref": 39.9,
+  "ref": "tienda",
+  "descuento": 70,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T07:03:28.858117+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 27.95,
+  "puntos": 235.6,
+  "publicado": "2026-12-23T13:03:29.931566+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B07DX45YD6",
   "titulo": "Newskill EOS Ratón Gaming RGB Sensor Óptico 16000 dpi Ajustables Negro",
@@ -17574,32 +17611,5 @@
   "ahorro": 80.95,
   "puntos": 110.2,
   "publicado": "2026-12-08T17:18:40.904616+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "62475",
-  "titulo": "Diablo IV",
-  "precio": 39.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-62475)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdiablo-iv%2F62475)",
-  "precio_antes": 69.95,
-  "imagen": "https://static.xtralife.com/conversions/1MCQ-R383426272-fullhd_w1920_h1080_q75-diabloivxbox-1670594964.png",
-  "categoria": "Juegos",
-  "plataforma": "Xbox Series",
-  "ean": "5030917298387",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2eead8c3",
-  "slug": "diablo-iv-2eead8c3",
-  "precio_ref": 69.95,
-  "ref": "pvp",
-  "descuento": 43,
-  "minimo_historico": false,
-  "visto": "2026-12-08T09:03:36.541956+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 30.0,
-  "puntos": 147.7,
-  "publicado": "2026-12-08T17:15:02.721913+01:00"
  }
 ]
