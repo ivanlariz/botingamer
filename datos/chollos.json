@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "7350002931738",
+  "titulo": "Redemption Reapers PS4 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547232&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/181958-specific_photo1.jpg?20260212094150",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "7350002931738",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "dce37bb2",
+  "slug": "redemption-reapers-ps4-sp-dce37bb2",
+  "fotos": [
+   "https://static.xtralife.com/conversions/WJCQ-P9WP440173-fullhd_w1920_h1080_q75-redemptionreapersps4-1677838028.png"
+  ],
+  "precio_ref": 64.95,
+  "ref": "tienda",
+  "descuento": 62,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    64.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T07:03:28.856953+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 40.0,
+  "puntos": 230.2,
+  "publicado": "2026-12-23T14:33:42.856511+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0FH5LR9YL",
   "titulo": "Corsair K55 Core TKL Teclado Gaming RGB – Tenkeyless, 8 Zonas de RGB, Teclas Silenciosas de Membrana, Resistente a Derrames, Controles Multimedia, Sondeo 1000Hz – Diseño ES – Negro",
@@ -17580,32 +17617,5 @@
   "ahorro": 20.05,
   "puntos": 109.7,
   "publicado": "2026-12-08T18:19:30.652067+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "77342",
-  "titulo": "Diablo IV",
-  "precio": 39.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-77342)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdiablo-iv%2F77342)",
-  "precio_antes": 69.95,
-  "imagen": "https://static.xtralife.com/conversions/5RC8-34N8426273-fullhd_w1920_h1080_q75-diabloivps5-1670595177.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5030917298301",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8721d894",
-  "slug": "diablo-iv-8721d894",
-  "precio_ref": 69.95,
-  "ref": "pvp",
-  "descuento": 43,
-  "minimo_historico": false,
-  "visto": "2026-12-08T09:03:36.563601+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 30.0,
-  "puntos": 147.7,
-  "publicado": "2026-12-08T18:03:34.680980+01:00"
  }
 ]

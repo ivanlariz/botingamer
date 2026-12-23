@@ -1,48 +1,6 @@
 [
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "7350002931738",
-  "titulo": "Redemption Reapers PS4 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547232&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/181958-specific_photo1.jpg?20260212094150",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "7350002931738",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "dce37bb2",
-  "slug": "redemption-reapers-ps4-sp-dce37bb2",
-  "fotos": [
-   "https://static.xtralife.com/conversions/WJCQ-P9WP440173-fullhd_w1920_h1080_q75-redemptionreapersps4-1677838028.png"
-  ],
-  "precio_ref": 64.95,
-  "ref": "tienda",
-  "descuento": 62,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    64.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T07:03:28.856953+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    24.95
-   ]
-  ],
-  "ahorro": 40.0,
-  "puntos": 230.2
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "3665962021837",
   "titulo": "Gangs of Sherwood PS5 (SP)",
   "precio": 14.95,
@@ -13130,7 +13088,7 @@
   "slug": "god-of-war-pshits-ps4-sp-a95a54b3",
   "fotos": [
    "https://static.xtralife.com/conversions/2MCP-J89N241843-fullhd_w1920_h1080_q75-ps4godofwarhits-1569852507.png",
-   "https://assets.wakkap.com/image/60613522a19e37183dda4b66/god-of-war-hits-ps4.jpg"
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_69840772/fee_1500_1500_png"
   ],
   "precio_ref": 19.95,
   "ref": "historial",
@@ -16138,6 +16096,92 @@
   ],
   "ahorro": 13.09,
   "puntos": 116.4
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1671527",
+  "titulo": "Nintendo Switch 2 Two Point Hospital: Full Health Collection (Game Key Card)",
+  "precio": 20.5,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1671527)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-two-point-hospital-full-health-collection-game-key-card-1671527.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_181048117/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "5056635629524",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "54c63155",
+  "slug": "nintendo-switch-2-two-point-hospital-full-health-collection-54c63155",
+  "fotos": [
+   "https://static.xtralife.com/conversions/60C7-0XMJ711728-fullhd_w1920_h1080_q75-switch2twopointhospital-1785321785.png",
+   "https://images.todoconsolas.com/specific_photos/1600/274076-specific_photo1.jpg?20260729095628"
+  ],
+  "precio_ref": 35.4,
+  "ref": "historial",
+  "descuento": 42,
+  "otras": [
+   [
+    "Xtralife",
+    26.95
+   ],
+   [
+    "TodoConsolas",
+    27.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.124943+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    33.9
+   ],
+   [
+    "2026-12-07",
+    39.99
+   ],
+   [
+    "2026-12-07",
+    36.9
+   ],
+   [
+    "2026-12-09",
+    39.99
+   ],
+   [
+    "2026-12-09",
+    36.9
+   ],
+   [
+    "2026-12-11",
+    24.9
+   ],
+   [
+    "2026-12-13",
+    20.58
+   ],
+   [
+    "2026-12-15",
+    24.9
+   ],
+   [
+    "2026-12-15",
+    39.99
+   ],
+   [
+    "2026-12-16",
+    30.99
+   ],
+   [
+    "2026-12-23",
+    20.5
+   ]
+  ],
+  "ahorro": 14.9,
+  "puntos": 116.2
  },
  {
   "tienda": "Xtralife",
@@ -19669,6 +19713,57 @@
   "puntos": 106.5
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1584987",
+  "titulo": "Consola retro - My Arcade Micro Player Street Fighter II, Pantalla color 2.75\", Altavoz incorporado, Naranja",
+  "precio": 31.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1584987)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_consola-retro-my-arcade-micro-player-street-fighter-ii-pantalla-color-275-altavoz-incorporado-naranja-1584987.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_146266960/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0845620041855",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e1ec5a20",
+  "slug": "consola-retro-my-arcade-micro-player-street-fighter-ii-panta-e1ec5a20",
+  "fotos": [
+   "https://static.xtralife.com/conversions/QJC9-R0J7461993-fullhd_w1920_h1080_q75-retrostreetfighteriimyarcade-1694072532.png",
+   "https://images.todoconsolas.com/specific_photos/1600/228519-specific_photo1.jpg?20250226143316"
+  ],
+  "precio_ref": 49.99,
+  "ref": "tienda",
+  "descuento": 36,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    49.99
+   ],
+   [
+    "TodoConsolas",
+    50.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.128357+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-17",
+    54.99
+   ],
+   [
+    "2026-12-23",
+    31.9
+   ]
+  ],
+  "ahorro": 18.09,
+  "puntos": 106.2
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "60632",
   "titulo": "Fate/Extella Link",
@@ -23146,6 +23241,84 @@
   "puntos": 100.3
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1667608",
+  "titulo": "PS5 Call of Duty: Modern Warfare 4",
+  "precio": 45.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1667608)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-call-of-duty-modern-warfare-4-1667608.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_187008333/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0196388879700",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8681009a",
+  "slug": "ps5-call-of-duty-modern-warfare-4-8681009a",
+  "fotos": [
+   "https://static.xtralife.com/conversions/NMCZ-8ZZD704291-fullhd_w1920_h1080_q75-ps5codmw4-1779987316.png",
+   "https://assets.wakkap.com/image/6a186d8a58b7c32bd3875d8f/ps5-codmw4-se-fpp-gallery-p-2000-1.jpg"
+  ],
+  "precio_ref": 67.85,
+  "ref": "historial",
+  "descuento": 32,
+  "otras": [
+   [
+    "Xtralife",
+    47.95
+   ],
+   [
+    "TodoConsolas",
+    49.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.114393+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    75.8
+   ],
+   [
+    "2026-12-07",
+    76.99
+   ],
+   [
+    "2026-12-09",
+    77.99
+   ],
+   [
+    "2026-12-11",
+    59.9
+   ],
+   [
+    "2026-12-13",
+    49.5
+   ],
+   [
+    "2026-12-15",
+    59.9
+   ],
+   [
+    "2026-12-15",
+    79.99
+   ],
+   [
+    "2026-12-16",
+    52.99
+   ],
+   [
+    "2026-12-23",
+    45.9
+   ]
+  ],
+  "ahorro": 21.95,
+  "puntos": 100.3
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "80152",
   "titulo": "Just Dance 2024 Edición Estándar (Código de descarga)",
@@ -25106,6 +25279,100 @@
   "puntos": 96.7
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1649658",
+  "titulo": "PS5 Star Wars Galactic Racer™",
+  "precio": 34.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1649658)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-star-wars-galactic-racertm-1649658.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175543386/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "4020628541538",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e702c627",
+  "slug": "ps5-star-wars-galactic-racertm-e702c627",
+  "fotos": [
+   "https://static.xtralife.com/conversions/MYCX-Q7WZ700565-fullhd_w1920_h1080_q75-ps5swgalacticracer-1777556572.png",
+   "https://assets.wakkap.com/image/69f35c4de35837f5bd74a528/sm-griffin-packshot-ps5-1920x1080-pegi.jpg"
+  ],
+  "precio_ref": 52.45,
+  "ref": "historial",
+  "descuento": 33,
+  "otras": [
+   [
+    "Xtralife",
+    34.95
+   ],
+   [
+    "TodoConsolas",
+    51.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.123229+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    56.99
+   ],
+   [
+    "2026-12-05",
+    51.99
+   ],
+   [
+    "2026-12-05",
+    54.99
+   ],
+   [
+    "2026-12-07",
+    52.9
+   ],
+   [
+    "2026-12-08",
+    51.99
+   ],
+   [
+    "2026-12-08",
+    52.9
+   ],
+   [
+    "2026-12-09",
+    53.99
+   ],
+   [
+    "2026-12-09",
+    54.99
+   ],
+   [
+    "2026-12-11",
+    42.9
+   ],
+   [
+    "2026-12-13",
+    35.45
+   ],
+   [
+    "2026-12-15",
+    42.9
+   ],
+   [
+    "2026-12-16",
+    42.99
+   ],
+   [
+    "2026-12-23",
+    34.9
+   ]
+  ],
+  "ahorro": 17.55,
+  "puntos": 96.4
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "76003",
   "titulo": "Assassin's Creed Shadows",
@@ -25708,6 +25975,100 @@
    ]
   ],
   "ahorro": 9.91,
+  "puntos": 95.6
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1577473",
+  "titulo": "PS5 Metal Gear Solid Δ: Snake Eater Day One Edition",
+  "precio": 45.5,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1577473)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps-5-metal-gear-solid-d-snake-eater-deluxe-edition-1577473.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_141879118/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "4012927150832",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e1cb4d5c",
+  "slug": "ps5-metal-gear-solid-snake-eater-day-one-edition-e1cb4d5c",
+  "fotos": [
+   "https://static.xtralife.com/conversions/PJC3-MX42652260-fullhd_w1920_h1080_q75-metal-gear-solid-snake-eater-ps5-d1-portada-1751534762.png",
+   "https://assets.wakkap.com/image/6668108a30cc91772da905c8/3d-mgsdse-ps5-packshot-pegi.png"
+  ],
+  "precio_ref": 66.34,
+  "ref": "historial",
+  "descuento": 31,
+  "otras": [
+   [
+    "TodoConsolas",
+    47.95
+   ],
+   [
+    "Xtralife",
+    72.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.143227+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    73.99
+   ],
+   [
+    "2026-12-07",
+    59.9
+   ],
+   [
+    "2026-12-09",
+    70.99
+   ],
+   [
+    "2026-12-09",
+    59.99
+   ],
+   [
+    "2026-12-11",
+    59.9
+   ],
+   [
+    "2026-12-13",
+    49.5
+   ],
+   [
+    "2026-12-15",
+    59.9
+   ],
+   [
+    "2026-12-15",
+    79.99
+   ],
+   [
+    "2026-12-17",
+    70.7
+   ],
+   [
+    "2026-12-18",
+    70.99
+   ],
+   [
+    "2026-12-21",
+    61.99
+   ],
+   [
+    "2026-12-23",
+    70.99
+   ],
+   [
+    "2026-12-23",
+    45.5
+   ]
+  ],
+  "ahorro": 20.84,
   "puntos": 95.6
  },
  {
@@ -29868,6 +30229,88 @@
   "puntos": 87.7
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1667981",
+  "titulo": "Nintendo Switch 2 Toy Story: Retro Roundup! + Story 3 Complete Edition Double Pack",
+  "precio": 30.5,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1667981)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-toy-story-retro-roundup-toy-story-3-complete-edition-double-pack-1667981.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179647886/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "5056635623423",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4b570b89",
+  "slug": "nintendo-switch-2-toy-story-retro-roundup-story-3-complete-e-4b570b89",
+  "fotos": [
+   "https://static.xtralife.com/conversions/WJCZ-Y5YW705197-fullhd_w1920_h1080_q75-toystoryretroroundup-sw2-1780483985.png",
+   "https://assets.wakkap.com/image/6a1ff70f3353871e8980032b/nsw-toystory-3d-pegi-es-1.png"
+  ],
+  "precio_ref": 44.9,
+  "ref": "historial",
+  "descuento": 32,
+  "otras": [
+   [
+    "Xtralife",
+    35.95
+   ],
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.148120+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    54.99
+   ],
+   [
+    "2026-12-07",
+    44.9
+   ],
+   [
+    "2026-12-09",
+    54.99
+   ],
+   [
+    "2026-12-09",
+    44.9
+   ],
+   [
+    "2026-12-11",
+    36.9
+   ],
+   [
+    "2026-12-13",
+    30.5
+   ],
+   [
+    "2026-12-15",
+    36.9
+   ],
+   [
+    "2026-12-15",
+    54.99
+   ],
+   [
+    "2026-12-16",
+    44.99
+   ],
+   [
+    "2026-12-23",
+    30.5
+   ]
+  ],
+  "ahorro": 14.4,
+  "puntos": 87.5
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "83236",
   "titulo": "Sea of Stars",
@@ -32061,6 +32504,95 @@
   "puntos": 83.1
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1449164",
+  "titulo": "Nintendo Switch Hollow Knight",
+  "precio": 20.5,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1449164)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-hollow-knight-1449164.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/pixelboxx-mss-80714586/fee_786_587_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "5060146467315",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "024bcdea",
+  "slug": "nintendo-switch-hollow-knight-024bcdea",
+  "fotos": [
+   "https://static.xtralife.com/conversions/1MC2-D5MQ652389-fullhd_w1920_h1080_q75-swhokn-portada-1751557743.png"
+  ],
+  "precio_ref": 30.99,
+  "ref": "historial",
+  "descuento": 34,
+  "otras": [
+   [
+    "Xtralife",
+    26.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.117130+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    33.99
+   ],
+   [
+    "2026-12-05",
+    30.99
+   ],
+   [
+    "2026-12-05",
+    31.99
+   ],
+   [
+    "2026-12-07",
+    30.99
+   ],
+   [
+    "2026-12-11",
+    24.9
+   ],
+   [
+    "2026-12-13",
+    20.58
+   ],
+   [
+    "2026-12-15",
+    24.9
+   ],
+   [
+    "2026-12-15",
+    34.99
+   ],
+   [
+    "2026-12-17",
+    30.2
+   ],
+   [
+    "2026-12-18",
+    30.99
+   ],
+   [
+    "2026-12-21",
+    30.2
+   ],
+   [
+    "2026-12-23",
+    31.99
+   ],
+   [
+    "2026-12-23",
+    20.5
+   ]
+  ],
+  "ahorro": 10.49,
+  "puntos": 83.0
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "94337",
   "titulo": "Rune Factory: Guardians of Azuma Edición Earth Dancer",
@@ -33163,8 +33695,8 @@
   "clave": "ba77d6ad",
   "slug": "stupid-never-dies-ba77d6ad",
   "fotos": [
-   "https://assets.wakkap.com/image/6a7c2c47521b7f6714fec99e/ps5-snd-2d-pegi.png",
-   "https://images.todoconsolas.com/specific_photos/1600/275340-specific_photo1.jpg?20260812165905"
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_181734523/fee_1500_1500_png",
+   "https://assets.wakkap.com/image/6a7c2c47521b7f6714fec99e/ps5-snd-2d-pegi.png"
   ],
   "precio_ref": 46.95,
   "ref": "pvp",
@@ -36870,6 +37402,80 @@
   "puntos": 76.9
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1669492",
+  "titulo": "Nintendo Switch 2 Hasbro Games Junior Collection (Game Key Card)",
+  "precio": 27.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1669492)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-hasbro-games-junior-collection-game-key-card-1669492.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179528498/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "5060963020328",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0bc7d7e4",
+  "slug": "nintendo-switch-2-hasbro-games-junior-collection-game-key-ca-0bc7d7e4",
+  "fotos": [
+   "https://static.xtralife.com/conversions/0MCP-5RN5707718-fullhd_w1920_h1080_q75-switch2hasbrogamesjunior-1782383803.png",
+   "https://images.todoconsolas.com/specific_photos/1600/271142-specific_photo1.jpg?20260625104208"
+  ],
+  "precio_ref": 39.9,
+  "ref": "historial",
+  "descuento": 30,
+  "otras": [
+   [
+    "Xtralife",
+    28.95
+   ],
+   [
+    "TodoConsolas",
+    29.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.149895+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    39.99
+   ],
+   [
+    "2026-12-11",
+    39.9
+   ],
+   [
+    "2026-12-13",
+    32.98
+   ],
+   [
+    "2026-12-15",
+    39.9
+   ],
+   [
+    "2026-12-15",
+    41.99
+   ],
+   [
+    "2026-12-17",
+    38.8
+   ],
+   [
+    "2026-12-18",
+    38.99
+   ],
+   [
+    "2026-12-23",
+    27.9
+   ]
+  ],
+  "ahorro": 12.0,
+  "puntos": 76.9
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "75697",
   "titulo": "Lies of P",
@@ -37192,6 +37798,88 @@
    ]
   ],
   "ahorro": 7.95,
+  "puntos": 76.7
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1624842",
+  "titulo": "Nintendo Switch 2 MOUSE: P.I. For Hire",
+  "precio": 27.1,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1624842)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-mouse-pi-for-hire-1624842.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_173475259/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "5056635621023",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d5913f8b",
+  "slug": "nintendo-switch-2-mouse-p-i-for-hire-d5913f8b",
+  "fotos": [
+   "https://static.xtralife.com/conversions/2MC4-210M693818-fullhd_w1920_h1080_q75-switch2piforhire-1774002352.png",
+   "https://images.todoconsolas.com/specific_photos/1600/262797-specific_photo1.jpg?20260320112432"
+  ],
+  "precio_ref": 38.99,
+  "ref": "historial",
+  "descuento": 30,
+  "otras": [
+   [
+    "TodoConsolas",
+    34.95
+   ],
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.139040+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    39.99
+   ],
+   [
+    "2026-12-05",
+    38.99
+   ],
+   [
+    "2026-12-11",
+    32.9
+   ],
+   [
+    "2026-12-13",
+    27.19
+   ],
+   [
+    "2026-12-15",
+    32.9
+   ],
+   [
+    "2026-12-15",
+    44.99
+   ],
+   [
+    "2026-12-16",
+    38.99
+   ],
+   [
+    "2026-12-17",
+    36.99
+   ],
+   [
+    "2026-12-23",
+    38.99
+   ],
+   [
+    "2026-12-23",
+    27.1
+   ]
+  ],
+  "ahorro": 11.89,
   "puntos": 76.7
  },
  {
@@ -47477,6 +48165,96 @@
   "puntos": 68.9
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1564574",
+  "titulo": "Nintendo Switch Bluey: El Videojuego",
+  "precio": 16.4,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1564574)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-bluey-el-videojuego-1564574.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_133540517/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "5061005350243",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b998f380",
+  "slug": "nintendo-switch-bluey-el-videojuego-b998f380",
+  "fotos": [
+   "https://static.xtralife.com/conversions/RJC5-YR34462915-fullhd_w1920_h1080_q75-switchblueygame-1695131160.png",
+   "https://assets.wakkap.com/image/6508358261c0ac0525fb8a60/spa-por-first-party-rgb-ps4-mb-2d.jpg"
+  ],
+  "precio_ref": 23.99,
+  "ref": "historial",
+  "descuento": 32,
+  "otras": [
+   [
+    "TodoConsolas",
+    19.95
+   ],
+   [
+    "Wakkap",
+    22.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.131174+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    25.99
+   ],
+   [
+    "2026-12-11",
+    19.9
+   ],
+   [
+    "2026-12-13",
+    16.45
+   ],
+   [
+    "2026-12-15",
+    29.99
+   ],
+   [
+    "2026-12-16",
+    24.99
+   ],
+   [
+    "2026-12-17",
+    23.6
+   ],
+   [
+    "2026-12-18",
+    23.99
+   ],
+   [
+    "2026-12-21",
+    24.99
+   ],
+   [
+    "2026-12-21",
+    23.6
+   ],
+   [
+    "2026-12-22",
+    23.99
+   ],
+   [
+    "2026-12-23",
+    24.99
+   ],
+   [
+    "2026-12-23",
+    16.4
+   ]
+  ],
+  "ahorro": 7.59,
+  "puntos": 68.8
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "68118",
   "titulo": "Nickelodeon All-Star Brawl",
@@ -47832,6 +48610,96 @@
   ],
   "ahorro": 13.95,
   "puntos": 67.6
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1624845",
+  "titulo": "PS5 MOUSE: P.I. For Hire",
+  "precio": 17.2,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1624845)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-mouse-pi-for-hire-1624845.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_173475297/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5056635621139",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c3644e89",
+  "slug": "ps5-mouse-p-i-for-hire-c3644e89",
+  "fotos": [
+   "https://static.xtralife.com/conversions/JQC5-10N0693817-fullhd_w1920_h1080_q75-ps5piforhire-1774002352.png",
+   "https://assets.wakkap.com/image/69bd31808248ef1c66a3eec3/nsw2-mouse-pi-3d-pegi.png"
+  ],
+  "precio_ref": 24.99,
+  "ref": "historial",
+  "descuento": 31,
+  "otras": [
+   [
+    "Xtralife",
+    23.95
+   ],
+   [
+    "TodoConsolas",
+    24.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.115447+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    29.99
+   ],
+   [
+    "2026-12-07",
+    24.9
+   ],
+   [
+    "2026-12-09",
+    29.99
+   ],
+   [
+    "2026-12-09",
+    24.99
+   ],
+   [
+    "2026-12-11",
+    20.9
+   ],
+   [
+    "2026-12-13",
+    17.27
+   ],
+   [
+    "2026-12-15",
+    20.9
+   ],
+   [
+    "2026-12-15",
+    34.99
+   ],
+   [
+    "2026-12-16",
+    25.99
+   ],
+   [
+    "2026-12-17",
+    24.99
+   ],
+   [
+    "2026-12-23",
+    25.99
+   ],
+   [
+    "2026-12-23",
+    17.2
+   ]
+  ],
+  "ahorro": 7.79,
+  "puntos": 67.4
  },
  {
   "tienda": "Xtralife",
@@ -54245,6 +55113,100 @@
   "puntos": 59.7
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1668226",
+  "titulo": "PS5 Minecraft Dungeons II Deluxe Edition",
+  "precio": 34.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668226)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-minecraft-dungeons-ii-deluxe-edition-1668226.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185547639/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5056635624499",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "124cdf87",
+  "slug": "ps5-minecraft-dungeons-ii-deluxe-edition-124cdf87",
+  "fotos": [
+   "https://static.xtralife.com/conversions/4MC2-MKYX705568-fullhd_w1920_h1080_q75-minecraftdungeonsii-ps5-1780911619.png",
+   "https://assets.wakkap.com/image/6a2684e2dbedb230e2cc14a3/ps5-minecraft-2d-pegi-es-st.png"
+  ],
+  "precio_ref": 45.95,
+  "ref": "historial",
+  "descuento": 24,
+  "otras": [
+   [
+    "TodoConsolas",
+    34.95
+   ],
+   [
+    "Xtralife",
+    35.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.124059+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    47.99
+   ],
+   [
+    "2026-12-05",
+    46.99
+   ],
+   [
+    "2026-12-07",
+    47.99
+   ],
+   [
+    "2026-12-07",
+    44.9
+   ],
+   [
+    "2026-12-09",
+    46.99
+   ],
+   [
+    "2026-12-11",
+    44.9
+   ],
+   [
+    "2026-12-13",
+    37.11
+   ],
+   [
+    "2026-12-15",
+    44.9
+   ],
+   [
+    "2026-12-15",
+    49.99
+   ],
+   [
+    "2026-12-16",
+    47.99
+   ],
+   [
+    "2026-12-21",
+    42.2
+   ],
+   [
+    "2026-12-22",
+    42.99
+   ],
+   [
+    "2026-12-23",
+    34.9
+   ]
+  ],
+  "ahorro": 11.05,
+  "puntos": 59.7
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "81399",
   "titulo": "The Walking Dead: Destinies",
@@ -57860,6 +58822,112 @@
    [
     "2026-12-22",
     27.95
+   ]
+  ],
+  "ahorro": 9.0,
+  "puntos": 55.3
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1669491",
+  "titulo": "Nintendo Switch Hasbro Games Junior Collection",
+  "precio": 27.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1669491)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-hasbro-games-junior-collection-1669491.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179528494/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "5061005359574",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d3312964",
+  "slug": "nintendo-switch-hasbro-games-junior-collection-d3312964",
+  "fotos": [
+   "https://static.xtralife.com/conversions/D9C7-3MY5707719-fullhd_w1920_h1080_q75-switchhasbrogamesjunior-1782383803.png",
+   "https://images.todoconsolas.com/specific_photos/1600/271141-specific_photo1.jpg?20260625104149"
+  ],
+  "precio_ref": 36.9,
+  "ref": "historial",
+  "descuento": 24,
+  "otras": [
+   [
+    "Xtralife",
+    28.95
+   ],
+   [
+    "TodoConsolas",
+    29.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.138694+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    39.99
+   ],
+   [
+    "2026-12-05",
+    38.99
+   ],
+   [
+    "2026-12-07",
+    34.9
+   ],
+   [
+    "2026-12-09",
+    38.99
+   ],
+   [
+    "2026-12-09",
+    37.99
+   ],
+   [
+    "2026-12-09",
+    38.99
+   ],
+   [
+    "2026-12-11",
+    36.9
+   ],
+   [
+    "2026-12-13",
+    30.5
+   ],
+   [
+    "2026-12-15",
+    36.9
+   ],
+   [
+    "2026-12-15",
+    41.99
+   ],
+   [
+    "2026-12-16",
+    35.99
+   ],
+   [
+    "2026-12-16",
+    34.99
+   ],
+   [
+    "2026-12-17",
+    35.99
+   ],
+   [
+    "2026-12-18",
+    34.5
+   ],
+   [
+    "2026-12-21",
+    34.99
+   ],
+   [
+    "2026-12-23",
+    27.9
    ]
   ],
   "ahorro": 9.0,
@@ -64055,6 +65123,116 @@
   "puntos": 51.9
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1668461",
+  "titulo": "Nintendo Switch Hello Kitty Party Land Day One Edition",
+  "precio": 34.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668461)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-hello-kitty-party-land-day-one-edition-1668461.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178270500/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "3391892044829",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6ba53874",
+  "slug": "nintendo-switch-hello-kitty-party-land-day-one-edition-6ba53874",
+  "fotos": [
+   "https://static.xtralife.com/conversions/1MC6-3XRR706086-fullhd_w1920_h1080_q75-switchhellokittypartyland-1781098124.png",
+   "https://images.todoconsolas.com/specific_photos/1600/269923-specific_photo1.jpg?20260610140647"
+  ],
+  "precio_ref": 44.49,
+  "ref": "historial",
+  "descuento": 22,
+  "otras": [
+   [
+    "TodoConsolas",
+    37.95
+   ],
+   [
+    "Xtralife",
+    37.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.112889+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    49.99
+   ],
+   [
+    "2026-12-05",
+    44.99
+   ],
+   [
+    "2026-12-07",
+    45.99
+   ],
+   [
+    "2026-12-07",
+    39.9
+   ],
+   [
+    "2026-12-09",
+    44.99
+   ],
+   [
+    "2026-12-09",
+    43.99
+   ],
+   [
+    "2026-12-09",
+    44.99
+   ],
+   [
+    "2026-12-11",
+    43.9
+   ],
+   [
+    "2026-12-13",
+    36.28
+   ],
+   [
+    "2026-12-15",
+    43.9
+   ],
+   [
+    "2026-12-15",
+    51.99
+   ],
+   [
+    "2026-12-16",
+    44.99
+   ],
+   [
+    "2026-12-20",
+    45.99
+   ],
+   [
+    "2026-12-21",
+    40.99
+   ],
+   [
+    "2026-12-21",
+    37.99
+   ],
+   [
+    "2026-12-23",
+    42.99
+   ],
+   [
+    "2026-12-23",
+    34.9
+   ]
+  ],
+  "ahorro": 9.59,
+  "puntos": 51.9
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "66863",
   "titulo": "Nave StarCraft: Protoss Carrier Edición Limitada Réplica 18cm",
@@ -66531,6 +67709,62 @@
   ],
   "ahorro": 25.46,
   "puntos": 49.1
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1679614",
+  "titulo": "REACONDICIONADO Seminuevo Muy bueno Joystick - Thrustmaster SimTask FarmStick, XBOX SERIES/PC, Simulación para Farming Simulator y Construcción",
+  "precio": 80.07,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1679614)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_reacondicionado-seminuevo-muy-bueno-joystick-thrustmaster-simtask-farmstick-xbox-seriespc-simulacion-para-farming-simulator-y-construccion-1679614.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_160831602/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Xbox Series",
+  "ean": "2400008536958",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ca30db19",
+  "slug": "reacondicionado-seminuevo-muy-bueno-joystick-thrustmaster-si-ca30db19",
+  "precio_ref": 96.9,
+  "ref": "historial",
+  "descuento": 17,
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.115544+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    101.15
+   ],
+   [
+    "2026-12-07",
+    96.9
+   ],
+   [
+    "2026-12-13",
+    80.08
+   ],
+   [
+    "2026-12-15",
+    96.9
+   ],
+   [
+    "2026-12-16",
+    97.75
+   ],
+   [
+    "2026-12-18",
+    92.65
+   ],
+   [
+    "2026-12-23",
+    80.07
+   ]
+  ],
+  "ahorro": 16.83,
+  "puntos": 49.0
  },
  {
   "tienda": "MediaMarkt",
@@ -69461,6 +70695,100 @@
   "puntos": 47.8
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1668511",
+  "titulo": "Nintendo Switch Sesame Street: Amigos y Risas",
+  "precio": 14.7,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668511)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-sesame-street-amigos-y-risas-1668511.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178343843/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "5061005358065",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1791f9f7",
+  "slug": "nintendo-switch-sesame-street-amigos-y-risas-1791f9f7",
+  "fotos": [
+   "https://static.xtralife.com/conversions/RJCK-N2MZ706549-fullhd_w1920_h1080_q75-switchsesamestreet-1781532066.png",
+   "https://images.todoconsolas.com/specific_photos/1600/270000-specific_photo1.jpg?20260611110822"
+  ],
+  "precio_ref": 19.99,
+  "ref": "historial",
+  "descuento": 26,
+  "otras": [
+   [
+    "TodoConsolas",
+    19.95
+   ],
+   [
+    "Xtralife",
+    19.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.148469+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ],
+   [
+    "2026-12-07",
+    29.99
+   ],
+   [
+    "2026-12-11",
+    17.9
+   ],
+   [
+    "2026-12-13",
+    14.79
+   ],
+   [
+    "2026-12-15",
+    17.9
+   ],
+   [
+    "2026-12-16",
+    21.99
+   ],
+   [
+    "2026-12-17",
+    19.99
+   ],
+   [
+    "2026-12-21",
+    14.99
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ],
+   [
+    "2026-12-22",
+    21.99
+   ],
+   [
+    "2026-12-22",
+    19.99
+   ],
+   [
+    "2026-12-23",
+    21.99
+   ],
+   [
+    "2026-12-23",
+    14.7
+   ]
+  ],
+  "ahorro": 5.29,
+  "puntos": 47.8
+ },
+ {
   "tienda": "ToysRus",
   "id_tienda": "K1101749",
   "titulo": "LEGO Star Wars - AT-AT - 75440",
@@ -69820,6 +71148,108 @@
    ]
   ],
   "ahorro": 13.06,
+  "puntos": 47.6
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1668255",
+  "titulo": "PS5 Barbie™ Rewind",
+  "precio": 19.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668255)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-barbietm-rewind-1668255.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178048953/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5056635623713",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8044ac4e",
+  "slug": "ps5-barbietm-rewind-8044ac4e",
+  "fotos": [
+   "https://static.xtralife.com/conversions/QJCK-XZ3R705627-fullhd_w1920_h1080_q75-ps5barbierewind-1780917353.png",
+   "https://assets.wakkap.com/image/6a26b6f53353879a7980041b/ps5-barbierewind-2d-pegi.png"
+  ],
+  "precio_ref": 26.17,
+  "ref": "historial",
+  "descuento": 24,
+  "otras": [
+   [
+    "TodoConsolas",
+    19.95
+   ],
+   [
+    "Xtralife",
+    24.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.136787+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    31.99
+   ],
+   [
+    "2026-12-07",
+    29.9
+   ],
+   [
+    "2026-12-09",
+    31.99
+   ],
+   [
+    "2026-12-11",
+    31.9
+   ],
+   [
+    "2026-12-13",
+    26.36
+   ],
+   [
+    "2026-12-15",
+    31.9
+   ],
+   [
+    "2026-12-15",
+    34.99
+   ],
+   [
+    "2026-12-16",
+    25.99
+   ],
+   [
+    "2026-12-17",
+    24.5
+   ],
+   [
+    "2026-12-18",
+    24.99
+   ],
+   [
+    "2026-12-21",
+    25.99
+   ],
+   [
+    "2026-12-21",
+    24.5
+   ],
+   [
+    "2026-12-22",
+    24.99
+   ],
+   [
+    "2026-12-23",
+    25.99
+   ],
+   [
+    "2026-12-23",
+    19.9
+   ]
+  ],
+  "ahorro": 6.27,
   "puntos": 47.6
  },
  {
@@ -76345,6 +77775,72 @@
    [
     "2026-12-04",
     10.95
+   ]
+  ],
+  "ahorro": 4.0,
+  "puntos": 43.5
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1565186",
+  "titulo": "PS4 Shadow of the Tomb Raider",
+  "precio": 10.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1565186)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-shadow-of-the-tomb-raider-1565186.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_134297668/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS4",
+  "ean": "4020628597290",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d5bcebe8",
+  "slug": "ps4-shadow-of-the-tomb-raider-d5bcebe8",
+  "fotos": [
+   "https://static.xtralife.com/conversions/4MCP-ZNX4467208-fullhd_w1920_h1080_q75-ps4shadowtombraider-1699957372.png",
+   "https://images.todoconsolas.com/specific_photos/1600/191634-specific_photo3.jpg?20260930105150"
+  ],
+  "precio_ref": 14.9,
+  "ref": "historial",
+  "descuento": 27,
+  "otras": [
+   [
+    "TodoConsolas",
+    14.95
+   ],
+   [
+    "Xtralife",
+    17.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.141242+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ],
+   [
+    "2026-12-11",
+    14.9
+   ],
+   [
+    "2026-12-13",
+    12.31
+   ],
+   [
+    "2026-12-16",
+    14.9
+   ],
+   [
+    "2026-12-16",
+    14.99
+   ],
+   [
+    "2026-12-23",
+    10.9
    ]
   ],
   "ahorro": 4.0,
@@ -84564,6 +86060,80 @@
   "puntos": 37.5
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1671529",
+  "titulo": "Nintendo Switch 2 Starsand Island Day One Edition",
+  "precio": 32.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1671529)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-starsand-island-1671529.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185549347/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "5056635624703",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a743c21d",
+  "slug": "nintendo-switch-2-starsand-island-day-one-edition-a743c21d",
+  "fotos": [
+   "https://static.xtralife.com/conversions/1MC6-3RJM711742-fullhd_w1920_h1080_q75-switch2starlandisland-1785324060.png",
+   "https://images.todoconsolas.com/specific_photos/1600/274078-specific_photo1.jpg?20261006113955"
+  ],
+  "precio_ref": 39.95,
+  "ref": "historial",
+  "descuento": 18,
+  "otras": [
+   [
+    "Xtralife",
+    32.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.138894+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    44.99
+   ],
+   [
+    "2026-12-07",
+    39.9
+   ],
+   [
+    "2026-12-09",
+    44.99
+   ],
+   [
+    "2026-12-09",
+    39.99
+   ],
+   [
+    "2026-12-11",
+    39.9
+   ],
+   [
+    "2026-12-13",
+    32.98
+   ],
+   [
+    "2026-12-15",
+    39.9
+   ],
+   [
+    "2026-12-15",
+    44.99
+   ],
+   [
+    "2026-12-23",
+    32.9
+   ]
+  ],
+  "ahorro": 7.05,
+  "puntos": 37.5
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "62591",
   "titulo": "Banda Sonora CD Final Fantasy X (4)",
@@ -85728,6 +87298,151 @@
   ],
   "ahorro": 3.91,
   "puntos": 36.6
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1675410",
+  "titulo": "Nintendo Switch 2 Disney Dreamlight Valley Cozy Edition (Código de descarga)",
+  "precio": 35.4,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1675410)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-disney-dreamlight-valley-cozy-edition-codigo-de-descarga-1675410.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_184464707/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "5056635628886",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f477183b",
+  "slug": "nintendo-switch-2-disney-dreamlight-valley-cozy-edition-codi-f477183b",
+  "fotos": [
+   "https://static.xtralife.com/conversions/QJCK-97JP720922-fullhd_w1920_h1080_q75-switchdisneydreamlightvalley-1789981356.png"
+  ],
+  "precio_ref": 42.9,
+  "ref": "historial",
+  "descuento": 17,
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.113885+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    49.99
+   ],
+   [
+    "2026-12-11",
+    42.9
+   ],
+   [
+    "2026-12-13",
+    35.45
+   ],
+   [
+    "2026-12-15",
+    42.9
+   ],
+   [
+    "2026-12-15",
+    49.99
+   ],
+   [
+    "2026-12-16",
+    39.99
+   ],
+   [
+    "2026-12-23",
+    35.4
+   ]
+  ],
+  "ahorro": 7.5,
+  "puntos": 36.4
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1671528",
+  "titulo": "PS5 Starsand Island Day One Edition",
+  "precio": 29.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1671528)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-starsand-island-1671528.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185549286/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5056635624741",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "08bec41b",
+  "slug": "ps5-starsand-island-day-one-edition-08bec41b",
+  "fotos": [
+   "https://static.xtralife.com/conversions/5RC0-43ZM711743-fullhd_w1920_h1080_q75-ps5starsandilsnad-1785324060.png",
+   "https://assets.wakkap.com/image/6a6a1c3e521b7fe34400031f/beauty-shot-starsand-ps5-pegi-es2.png"
+  ],
+  "precio_ref": 36.45,
+  "ref": "historial",
+  "descuento": 18,
+  "otras": [
+   [
+    "TodoConsolas",
+    29.95
+   ],
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.138842+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    36.99
+   ],
+   [
+    "2026-12-11",
+    36.9
+   ],
+   [
+    "2026-12-13",
+    30.5
+   ],
+   [
+    "2026-12-15",
+    36.9
+   ],
+   [
+    "2026-12-15",
+    39.99
+   ],
+   [
+    "2026-12-16",
+    34.99
+   ],
+   [
+    "2026-12-17",
+    37.99
+   ],
+   [
+    "2026-12-19",
+    35.99
+   ],
+   [
+    "2026-12-20",
+    34.99
+   ],
+   [
+    "2026-12-21",
+    33.99
+   ],
+   [
+    "2026-12-23",
+    29.9
+   ]
+  ],
+  "ahorro": 6.55,
+  "puntos": 36.4
  },
  {
   "tienda": "Wakkap",
@@ -91152,6 +92867,88 @@
   "puntos": 34.0
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1646869",
+  "titulo": "PS5 Gothic 2 Classic",
+  "precio": 21.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1646869)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-gothic-2-classic-1646869.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175448539/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "9120131604890",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b43c4742",
+  "slug": "ps5-gothic-2-classic-b43c4742",
+  "fotos": [
+   "https://static.xtralife.com/conversions/98C1-ZK79700268-fullhd_w1920_h1080_q75-ps5gothiciicomplete-1777459025.png",
+   "https://assets.wakkap.com/image/69f1f50c20478e5e235d2db6/xbs-pegi-17.jpg"
+  ],
+  "precio_ref": 26.9,
+  "ref": "historial",
+  "descuento": 19,
+  "otras": [
+   [
+    "Wakkap",
+    26.9
+   ],
+   [
+    "TodoConsolas",
+    26.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.136290+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    28.99
+   ],
+   [
+    "2026-12-07",
+    26.9
+   ],
+   [
+    "2026-12-09",
+    27.99
+   ],
+   [
+    "2026-12-11",
+    26.9
+   ],
+   [
+    "2026-12-13",
+    22.23
+   ],
+   [
+    "2026-12-15",
+    26.9
+   ],
+   [
+    "2026-12-15",
+    29.99
+   ],
+   [
+    "2026-12-17",
+    26.1
+   ],
+   [
+    "2026-12-18",
+    26.99
+   ],
+   [
+    "2026-12-23",
+    21.9
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 34.0
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "77013",
   "titulo": "Figura POP! Bulbasaur Pokémon Edición Plata 9 cm",
@@ -91585,53 +93382,6 @@
    ]
   ],
   "ahorro": 20.04,
-  "puntos": 33.5
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "8436016712835",
-  "titulo": "Long Gone Days Collectors Edition PS5 (SP)",
-  "precio": 59.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=43794318252&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/257679-specific_photo1.jpg?20260123121738",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "8436016712835",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ead8a483",
-  "slug": "long-gone-days-collectors-edition-ps5-sp-ead8a483",
-  "fotos": [
-   "https://static.xtralife.com/conversions/89CR-Z5N9683986-fullhd_w1920_h1080_q75-ps5longgonedarkcollector-1769421078.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_169841735/fee_1500_1500_png"
-  ],
-  "precio_ref": 69.9,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    69.9
-   ],
-   [
-    "Xtralife",
-    69.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T07:03:28.875911+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    59.95
-   ]
-  ],
-  "ahorro": 9.95,
   "puntos": 33.5
  },
  {
@@ -97125,6 +98875,64 @@
   "puntos": 29.8
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1675196",
+  "titulo": "PS5 The Alters Complete Edition",
+  "precio": 33.8,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1675196)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-the-alters-complete-edition-1675196.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_184381530/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5061078712115",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a79ae156",
+  "slug": "ps5-the-alters-complete-edition-a79ae156",
+  "fotos": [
+   "https://static.xtralife.com/conversions/WJCZ-Q7N5720593-fullhd_w1920_h1080_q75-ps5thealters-1789651947.png",
+   "https://assets.wakkap.com/image/67fe40b18ebdc947fec21bff/the-alters-ps5.jpg"
+  ],
+  "precio_ref": 39.99,
+  "ref": "historial",
+  "descuento": 15,
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ],
+   [
+    "Xtralife",
+    36.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.152383+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    39.99
+   ],
+   [
+    "2026-12-11",
+    34.9
+   ],
+   [
+    "2026-12-16",
+    39.99
+   ],
+   [
+    "2026-12-23",
+    33.8
+   ]
+  ],
+  "ahorro": 6.19,
+  "puntos": 29.6
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "5061078711361",
   "titulo": "Bendy Double Pack Switch (SP)",
@@ -97447,53 +99255,6 @@
    ]
   ],
   "ahorro": 7.05,
-  "puntos": 29.2
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635625465",
-  "titulo": "Teenage Mutant Ninja Turtles: Splintered Fate Legendary Edition Switch 2 (SP)",
-  "precio": 42.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=45391445426&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/273994-specific_photo1.jpg?20260929084856",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch 2",
-  "ean": "5056635625465",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c0b9d3a8",
-  "slug": "teenage-mutant-ninja-turtles-splintered-fate-legendary-editi-c0b9d3a8",
-  "fotos": [
-   "https://static.xtralife.com/conversions/PJCD-P02N711569-fullhd_w1920_h1080_q75-switch2tortugasninjasplintered-1785249129.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180988008/fee_1500_1500_png"
-  ],
-  "precio_ref": 49.99,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "MediaMarkt",
-    49.99
-   ],
-   [
-    "Xtralife",
-    49.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T07:03:28.885117+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    42.95
-   ]
-  ],
-  "ahorro": 7.04,
   "puntos": 29.2
  },
  {
@@ -97915,48 +99676,6 @@
   ],
   "ahorro": 3.95,
   "puntos": 28.8
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "26401",
-  "titulo": "Hollow Knight",
-  "precio": 26.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-26401)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fhollow-knight%2F26401)",
-  "precio_antes": 29.95,
-  "imagen": "https://static.xtralife.com/conversions/1MC2-D5MQ652389-fullhd_w1920_h1080_q75-swhokn-portada-1751557743.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5060146467315",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4e12e834",
-  "slug": "hollow-knight-4e12e834",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/pixelboxx-mss-80714586/fee_786_587_png"
-  ],
-  "precio_ref": 31.99,
-  "ref": "tienda",
-  "descuento": 16,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    31.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T05:48:31.394718+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    26.99
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 28.7
  },
  {
   "tienda": "TodoConsolas",
@@ -98830,6 +100549,84 @@
    ]
   ],
   "ahorro": 14.95,
+  "puntos": 27.7
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1669771",
+  "titulo": "Xbox Series X Dragon's Dogma 2 Dark Arisen",
+  "precio": 39.7,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1669771)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_xbox-series-x-dragons-dogma-2-dark-arisen-1669771.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179682848/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Xbox Series",
+  "ean": "5055060912638",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "aa43cd81",
+  "slug": "xbox-series-x-dragon-s-dogma-2-dark-arisen-aa43cd81",
+  "fotos": [
+   "https://static.xtralife.com/conversions/0MCP-50PZ708166-fullhd_w1920_h1080_q75-xboxdragonsdogma2arisen-1782745446.png"
+  ],
+  "precio_ref": 45.95,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    45.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.137017+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    49.99
+   ],
+   [
+    "2026-12-07",
+    44.99
+   ],
+   [
+    "2026-12-09",
+    45.99
+   ],
+   [
+    "2026-12-11",
+    49.9
+   ],
+   [
+    "2026-12-13",
+    41.24
+   ],
+   [
+    "2026-12-15",
+    49.9
+   ],
+   [
+    "2026-12-16",
+    46.99
+   ],
+   [
+    "2026-12-21",
+    43.6
+   ],
+   [
+    "2026-12-23",
+    43.99
+   ],
+   [
+    "2026-12-23",
+    39.7
+   ]
+  ],
+  "ahorro": 6.25,
   "puntos": 27.7
  },
  {
@@ -100636,48 +102433,6 @@
    [
     "2026-12-04",
     39.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 25.3
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "7350002936801",
-  "titulo": "Cotton Reboot! Switch 2 (SP)",
-  "precio": 41.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=45175863166&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/271663-specific_photo1.jpg?20260629155826",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch 2",
-  "ean": "7350002936801",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8ea30062",
-  "slug": "cotton-reboot-switch-2-sp-8ea30062",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179616634/fee_1500_1500_png"
-  ],
-  "precio_ref": 47.95,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    47.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T07:03:28.899880+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    41.95
    ]
   ],
   "ahorro": 6.0,
@@ -106056,6 +107811,52 @@
   "puntos": 23.5
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1676317",
+  "titulo": "Nintendo Switch FARLANDS",
+  "precio": 34.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1676317)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-farlands-1676317.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185435131/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "8436016713399",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c4113fbd",
+  "slug": "nintendo-switch-farlands-c4113fbd",
+  "fotos": [
+   "https://static.xtralife.com/conversions/4MC2-PYRM721930-fullhd_w1920_h1080_q75-farlands-nsw-portada-1790860354.png"
+  ],
+  "precio_ref": 39.99,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    39.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T13:33:40.114009+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-18",
+    39.99
+   ],
+   [
+    "2026-12-23",
+    34.9
+   ]
+  ],
+  "ahorro": 5.09,
+  "puntos": 23.5
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "68182",
   "titulo": "Minecraft Dungeons Edición Ultimate",
@@ -110465,53 +112266,6 @@
  },
  {
   "tienda": "Wakkap",
-  "id_tienda": "pv_69de12a83088b75bb74a643d",
-  "titulo": "MARVEL MaXimum Collection - PS5 - Standard",
-  "precio": 29.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488231&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/69de1282313705bb4ecdf670/juego-marvel-maximum-collection-para-nintendo-switch-preventa.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "7350002937655",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4bf138eb",
-  "slug": "marvel-maximum-collection-ps5-standard-4bf138eb",
-  "fotos": [
-   "https://static.xtralife.com/conversions/RJC8-YR3P697178-fullhd_w1920_h1080_q75-marvel-maximum-ps5-pegi-2d-front-1776094854.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175543073/fee_1500_1500_png"
-  ],
-  "precio_ref": 33.95,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "TodoConsolas",
-  "otras": [
-   [
-    "TodoConsolas",
-    33.95
-   ],
-   [
-    "Xtralife",
-    34.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T05:48:31.649366+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    29.9
-   ]
-  ],
-  "ahorro": 4.05,
-  "puntos": 19.4
- },
- {
-  "tienda": "Wakkap",
   "id_tienda": "pv_6a4f5b4956edf66aee521c69",
   "titulo": "Cotton Reboot! High Tension! - PS5 - Standard",
   "precio": 29.9,
@@ -110649,53 +112403,6 @@
    ]
   ],
   "ahorro": 3.0,
-  "puntos": 19.4
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635624741",
-  "titulo": "Starsand Island Day One Edition PS5 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=45411912754&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/274077-specific_photo1.jpg?20261006114122",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635624741",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7a8ed517",
-  "slug": "starsand-island-day-one-edition-ps5-sp-7a8ed517",
-  "fotos": [
-   "https://static.xtralife.com/conversions/5RC0-43ZM711743-fullhd_w1920_h1080_q75-ps5starsandilsnad-1785324060.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185549286/fee_1500_1500_png"
-  ],
-  "precio_ref": 33.99,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    33.99
-   ],
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T07:03:28.904091+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-18",
-    29.95
-   ]
-  ],
-  "ahorro": 4.04,
   "puntos": 19.4
  },
  {
@@ -113625,48 +115332,6 @@
    [
     "2026-12-18",
     30.99
-   ]
-  ],
-  "ahorro": 4.0,
-  "puntos": 17.7
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "7350002936665",
-  "titulo": "Cotton Reboot! High Tension! Switch (SP)",
-  "precio": 33.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=45175863183&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/271661-specific_photo1.jpg?20260629155226",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "7350002936665",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "026b9d05",
-  "slug": "cotton-reboot-high-tension-switch-sp-026b9d05",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179616620/fee_1500_1500_png"
-  ],
-  "precio_ref": 37.95,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    37.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T07:03:28.900042+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    33.95
    ]
   ],
   "ahorro": 4.0,
