@@ -4625,46 +4625,6 @@
   "puntos": 149.9
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0CH3NDFR5",
-  "titulo": "Snakebyte Mando con cable Gamepad Pro X SB918858 para Xbox/PC, blanco",
-  "precio": 37.18,
-  "url_afiliado": "https://www.amazon.es/dp/B0CH3NDFR5?tag=botingamer-21",
-  "precio_antes": 66.11,
-  "imagen": "https://m.media-amazon.com/images/I/715-y-71UfL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox One",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2c3c1c1a",
-  "slug": "snakebyte-mando-con-cable-gamepad-pro-x-sb918858-para-xbox-p-2c3c1c1a",
-  "precio_ref": 66.11,
-  "ref": "pvp",
-  "descuento": 44,
-  "minimo_historico": true,
-  "visto": "2026-12-23T20:48:20.082412+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-22",
-    37.18
-   ],
-   [
-    "2026-12-23",
-    52.29
-   ],
-   [
-    "2026-12-23",
-    37.18
-   ]
-  ],
-  "ahorro": 28.93,
-  "puntos": 149.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "64000",
   "titulo": "Auriculares Gaming Victrix Gambit Wireless",
@@ -85627,80 +85587,6 @@
   "puntos": 39.1
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1673073",
-  "titulo": "Funda Nintendo Switch 2 - HORI Reversible Travel Pouch, Para 2, Negro",
-  "precio": 23.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1673073)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_funda-nintendo-switch-2-hori-reversible-travel-pouch-para-nintendo-switch-2-negro-1673073.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185311643/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "4961818040045",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0b9cd446",
-  "slug": "funda-nintendo-switch-2-hori-reversible-travel-pouch-para-2-0b9cd446",
-  "fotos": [
-   "https://static.xtralife.com/conversions/5RCJ-N6XN645298-fullhd_w1920_h1080_q75-bolsa-de-viaje-reversible-negra-para-nintendo-switch-2-portada-1747403948.png",
-   "https://assets.wakkap.com/image/6824902a67e0ad3dfdbc7ed1/sw2abtr.jpg"
-  ],
-  "precio_ref": 29.99,
-  "ref": "historial",
-  "descuento": 20,
-  "otras": [
-   [
-    "TodoConsolas",
-    26.95
-   ],
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-23T10:07:30.875210+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-04",
-    32.99
-   ],
-   [
-    "2026-12-09",
-    31.99
-   ],
-   [
-    "2026-12-13",
-    26.44
-   ],
-   [
-    "2026-12-15",
-    31.99
-   ],
-   [
-    "2026-12-16",
-    28.99
-   ],
-   [
-    "2026-12-16",
-    29.99
-   ],
-   [
-    "2026-12-18",
-    26.99
-   ],
-   [
-    "2026-12-23",
-    23.99
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 38.9
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "69690",
   "titulo": "Warhammer 40K: Space Marine 2",
@@ -91356,6 +91242,80 @@
   ],
   "ahorro": 4.95,
   "puntos": 35.7
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1673073",
+  "titulo": "Funda Nintendo Switch 2 - HORI Reversible Travel Pouch, Para 2, Negro",
+  "precio": 23.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1673073)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_funda-nintendo-switch-2-hori-reversible-travel-pouch-para-nintendo-switch-2-negro-1673073.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185311643/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "4961818040045",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0b9cd446",
+  "slug": "funda-nintendo-switch-2-hori-reversible-travel-pouch-para-2-0b9cd446",
+  "fotos": [
+   "https://static.xtralife.com/conversions/5RCJ-N6XN645298-fullhd_w1920_h1080_q75-bolsa-de-viaje-reversible-negra-para-nintendo-switch-2-portada-1747403948.png",
+   "https://assets.wakkap.com/image/6824902a67e0ad3dfdbc7ed1/sw2abtr.jpg"
+  ],
+  "precio_ref": 29.49,
+  "ref": "historial",
+  "descuento": 19,
+  "otras": [
+   [
+    "TodoConsolas",
+    26.95
+   ],
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T22:18:31.368652+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    32.99
+   ],
+   [
+    "2026-12-09",
+    31.99
+   ],
+   [
+    "2026-12-13",
+    26.44
+   ],
+   [
+    "2026-12-15",
+    31.99
+   ],
+   [
+    "2026-12-16",
+    28.99
+   ],
+   [
+    "2026-12-16",
+    29.99
+   ],
+   [
+    "2026-12-18",
+    26.99
+   ],
+   [
+    "2026-12-23",
+    23.99
+   ]
+  ],
+  "ahorro": 5.5,
+  "puntos": 35.6
  },
  {
   "tienda": "Xtralife",
@@ -108833,53 +108793,6 @@
   "puntos": 23.1
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635626127",
-  "titulo": "Trails in the Sky 2nd Chapter Switch 2 (SP)",
-  "precio": 54.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=44206673517&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/261933-specific_photo1.jpg?20260918111541",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch 2",
-  "ean": "5056635626127",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ee0da7ec",
-  "slug": "trails-in-the-sky-2nd-chapter-switch-2-sp-ee0da7ec",
-  "fotos": [
-   "https://static.xtralife.com/conversions/89CR-QX5R692716-fullhd_w1920_h1080_q75-s2trailsinthesky2-1773303102.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172987042/fee_1500_1500_png"
-  ],
-  "precio_ref": 61.95,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    61.95
-   ],
-   [
-    "MediaMarkt",
-    64.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T10:07:30.979113+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    54.95
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 22.9
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_65cb5a3cf4ec31271bccb12b",
   "titulo": "Spirit Hunter Death Mark 2 - PS5 - Standard - Europe",
@@ -108919,6 +108832,53 @@
    ]
   ],
   "ahorro": 7.05,
+  "puntos": 22.9
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635626127",
+  "titulo": "Trails in the Sky 2nd Chapter Switch 2 (SP)",
+  "precio": 54.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44206673517&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/261933-specific_photo1.jpg?20260918111541",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch 2",
+  "ean": "5056635626127",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ee0da7ec",
+  "slug": "trails-in-the-sky-2nd-chapter-switch-2-sp-ee0da7ec",
+  "fotos": [
+   "https://static.xtralife.com/conversions/89CR-QX5R692716-fullhd_w1920_h1080_q75-s2trailsinthesky2-1773303102.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172987042/fee_1500_1500_png"
+  ],
+  "precio_ref": 61.95,
+  "ref": "tienda",
+  "descuento": 11,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    61.95
+   ],
+   [
+    "MediaMarkt",
+    64.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T22:18:31.558024+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
+    54.95
+   ]
+  ],
+  "ahorro": 7.0,
   "puntos": 22.9
  },
  {
@@ -120807,48 +120767,6 @@
   "puntos": 13.3
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "77025",
-  "titulo": "Assassin's Creed Ezio Collection - CIAB",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-77025)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fassassins-creed-ezio-collection-ciab%2F77025)",
-  "precio_antes": 16.99,
-  "imagen": "https://static.xtralife.com/conversions/WJC8-PX5Y678678-fullhd_w1920_h1080_q75-ac-ec-sw-ciab-1766143167.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "3307216259374",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1a1c73a2",
-  "slug": "assassin-s-creed-ezio-collection-ciab-1a1c73a2",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_151588677/fee_1500_1500_png"
-  ],
-  "precio_ref": 16.99,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    16.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T10:07:30.733474+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 2.0,
-  "puntos": 13.2
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "5055277046744",
   "titulo": "Soul Hackers 2 PS5 (UK)",
@@ -121347,6 +121265,48 @@
    [
     "2026-12-22",
     14.95
+   ]
+  ],
+  "ahorro": 2.0,
+  "puntos": 13.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "77025",
+  "titulo": "Assassin's Creed Ezio Collection - CIAB",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-77025)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fassassins-creed-ezio-collection-ciab%2F77025)",
+  "precio_antes": 16.99,
+  "imagen": "https://static.xtralife.com/conversions/WJC8-PX5Y678678-fullhd_w1920_h1080_q75-ac-ec-sw-ciab-1766143167.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "3307216259374",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1a1c73a2",
+  "slug": "assassin-s-creed-ezio-collection-ciab-1a1c73a2",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_151588677/fee_1500_1500_png"
+  ],
+  "precio_ref": 16.99,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    16.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T22:18:31.042313+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
    ]
   ],
   "ahorro": 2.0,
