@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893242942",
+  "titulo": "Suicide Squad Kill the Justice League Xbox Series (SP)",
+  "precio": 9.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43155567545&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/251654-specific_photo1.jpg?20251113130206",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "5051893242942",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f2e906e6",
+  "slug": "suicide-squad-kill-the-justice-league-xbox-series-sp-f2e906e6",
+  "fotos": [
+   "https://static.xtralife.com/conversions/2MCP-2NN2467499-fullhd_w1920_h1080_q75-suicidesquadpxbox-1706710073.png"
+  ],
+  "precio_ref": 34.95,
+  "ref": "tienda",
+  "descuento": 72,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T07:03:28.889650+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 25.0,
+  "puntos": 234.6,
+  "publicado": "2026-12-23T13:48:27.940746+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "65578",
   "titulo": "Teclado Gaming Mecánico S.T.R.I.K.E. 4 - Layout US",
@@ -17577,39 +17614,5 @@
   "ahorro": 20.05,
   "puntos": 109.7,
   "publicado": "2026-12-08T17:48:27.582116+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1606106",
-  "titulo": "Auriculares gaming - Turtle Beach Stealth™ Pro Headset, Circumaurales, Bluetooth, Cancelación de Ruido, 12h Autonomía, Negro",
-  "precio": 239.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1606106)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-turtle-beach-stealthtm-pro-headset-circumaurales-bluetooth-cancelacion-de-ruido-12h-autonomia-negro-1606106.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_173592215/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0731855033669",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c7cda226",
-  "slug": "auriculares-gaming-turtle-beach-stealthtm-pro-headset-circum-c7cda226",
-  "precio_ref": 319.95,
-  "ref": "tienda",
-  "descuento": 25,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    319.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-08T09:03:36.655914+00:00",
-  "desde": "2026-12-07",
-  "ahorro": 80.95,
-  "puntos": 110.2,
-  "publicado": "2026-12-08T17:18:40.904616+01:00"
  }
 ]
