@@ -1,48 +1,6 @@
 [
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "4020628611644",
-  "titulo": "Lets Sing 2024 Xbox One (SP)",
-  "precio": 9.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=43767771700&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/185838-specific_photo1.jpg?20260311141044",
-  "categoria": "Videojuegos",
-  "plataforma": "Xbox One",
-  "ean": "4020628611644",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "978e051f",
-  "slug": "lets-sing-2024-xbox-one-sp-978e051f",
-  "fotos": [
-   "https://static.xtralife.com/conversions/KXC7-89KD462119-fullhd_w1920_h1080_q75-xboxletssing24-1694161593.png"
-  ],
-  "precio_ref": 39.95,
-  "ref": "tienda",
-  "descuento": 75,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    39.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T07:03:28.863385+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    9.95
-   ]
-  ],
-  "ahorro": 30.0,
-  "puntos": 257.5
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "4020628647094",
   "titulo": "Yum Yum Cookstar PS4 (SP)",
   "precio": 9.95,
@@ -2221,6 +2179,38 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "74666",
+  "titulo": "Potion Permit",
+  "precio": 13.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-74666)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fpotion-permit%2F74666)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/MYC3-KR9Q401851-fullhd_w1920_h1080_q75-potionpermitswitchpng-1655385628.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5060690796107",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "427ce31b",
+  "slug": "potion-permit-427ce31b",
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 60,
+  "minimo_historico": false,
+  "visto": "2026-12-23T08:03:59.988232+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    13.99
+   ]
+  ],
+  "ahorro": 20.96,
+  "puntos": 185.4
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "79273",
   "titulo": "Los Pitufos Kart",
   "precio": 13.99,
@@ -2254,39 +2244,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-22T21:04:12.319973+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    13.99
-   ]
-  ],
-  "ahorro": 20.96,
-  "puntos": 185.4
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "74666",
-  "titulo": "Potion Permit",
-  "precio": 13.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-74666)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fpotion-permit%2F74666)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/MYC3-KR9Q401851-fullhd_w1920_h1080_q75-potionpermitswitchpng-1655385628.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5060690796107",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "427ce31b",
-  "slug": "potion-permit-427ce31b",
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 60,
-  "minimo_historico": false,
-  "visto": "2026-12-23T08:03:59.988232+00:00",
+  "visto": "2026-12-23T09:11:22.104999+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -102635,6 +102593,274 @@
   ],
   "ahorro": 4.09,
   "puntos": 26.0
+ },
+ {
+  "tienda": "AliExpress",
+  "id_tienda": "1005008181867744",
+  "titulo": "Cinta de agarre para mando TALONGAMES, compatible con GameSir Tarantula Pro (inálfabrico) / Xbox / GameSir Tarantula 8K (para PC con conexión por cable).",
+  "precio": 18.49,
+  "url_afiliado": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4khwXBQwMuyZ1c6wf5FB8FAmXsr0pDRRioNXrdMplaenlnCVKxjeWYTmaYdUIpEILUpZFhf1zda4AThTdXVE8ETZjjEw0KSuAabc6TErAhsenKTfvsMwk7yp7vg67qEWATdxWCAWo9H8hOXDgNGxAL93KL4dFkdddPHx1qALOY8vUG5GVu4iehRBjwpcd0cm4mtKHoYcZbJ3IozmDu4wepP6YJj8CHvm3BdZqOsvCqmTQSOaAqQ00gd9kO8tI2f2OfVWx9kigav2AWgPamnvIShqBIRYCuXsX2ppqfQvCvAXsmaH3bSckyPzGbNzEmGeBvQEfE8Kb0wuOsejzBhOwq7fZJpxuTlZmNd1qw4VckIcLDaFLutZlweYMUBtv0gXmOWZMlWSSw7SuCamENMsKzHrwvYLt4aWPztNZ67rOa7iJgeAnZEtLWPKq92iqSjj4YbYG5SShjoNWJSxhjipAGL6MK7kiKKbBpHG0oEkWYQu1XWnAKaYB52UxF9wZ7dfxtritWQBwoaZVcAaywwsi1QVKGETZFBAuMr9HH3Hl3KPGMZPA9TuHM9Qw6Tu89Hx43npC9iu1golg7Y1eiSqYF0IS9GmcVjsW89fKXIAHpXZ2vuHi6t1S8NSSgAp6dAOh1rT7jecKRIOXNlWu1LzRT69NG9mh94IqpPOF50LrNk9fG7gautExrdnfLQm8QcQYfCeLsVblFyU9P",
+  "precio_antes": null,
+  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/Saf9cf6de9ec741daa759e2f5ed391988h.jpg",
+  "categoria": "Juegos y accesorios",
+  "plataforma": "Xbox One",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": true,
+  "envio_espana": false,
+  "clave": "08301668",
+  "slug": "cinta-de-agarre-para-mando-talongames-compatible-con-gamesir-08301668",
+  "precio_ref": 21.59,
+  "ref": "historial",
+  "descuento": 14,
+  "minimo_historico": true,
+  "visto": "2026-12-23T09:11:22.298722+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-21",
+    18.49
+   ],
+   [
+    "2026-12-21",
+    21.79
+   ],
+   [
+    "2026-12-21",
+    18.49
+   ],
+   [
+    "2026-12-21",
+    21.79
+   ],
+   [
+    "2026-12-21",
+    18.49
+   ],
+   [
+    "2026-12-21",
+    21.79
+   ],
+   [
+    "2026-12-21",
+    18.49
+   ],
+   [
+    "2026-12-21",
+    21.79
+   ],
+   [
+    "2026-12-21",
+    18.49
+   ],
+   [
+    "2026-12-21",
+    21.79
+   ],
+   [
+    "2026-12-21",
+    18.49
+   ],
+   [
+    "2026-12-21",
+    21.79
+   ],
+   [
+    "2026-12-21",
+    18.49
+   ],
+   [
+    "2026-12-21",
+    21.79
+   ],
+   [
+    "2026-12-21",
+    18.49
+   ],
+   [
+    "2026-12-21",
+    21.79
+   ],
+   [
+    "2026-12-21",
+    18.49
+   ],
+   [
+    "2026-12-21",
+    21.79
+   ],
+   [
+    "2026-12-21",
+    18.49
+   ],
+   [
+    "2026-12-21",
+    21.79
+   ],
+   [
+    "2026-12-21",
+    18.49
+   ],
+   [
+    "2026-12-21",
+    21.79
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-22",
+    21.79
+   ],
+   [
+    "2026-12-22",
+    21.59
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-22",
+    21.59
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-22",
+    21.59
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-22",
+    21.59
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-22",
+    21.59
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-22",
+    21.59
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-22",
+    21.59
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-22",
+    21.59
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-22",
+    21.59
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-22",
+    21.59
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ]
+  ],
+  "ahorro": 3.1,
+  "puntos": 25.7
  },
  {
   "tienda": "Xtralife",

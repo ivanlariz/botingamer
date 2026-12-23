@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4020628611644",
+  "titulo": "Lets Sing 2024 Xbox One (SP)",
+  "precio": 9.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43767771700&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/185838-specific_photo1.jpg?20260311141044",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox One",
+  "ean": "4020628611644",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "978e051f",
+  "slug": "lets-sing-2024-xbox-one-sp-978e051f",
+  "fotos": [
+   "https://static.xtralife.com/conversions/KXC7-89KD462119-fullhd_w1920_h1080_q75-xboxletssing24-1694161593.png"
+  ],
+  "precio_ref": 39.95,
+  "ref": "tienda",
+  "descuento": 75,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    39.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T07:03:28.863385+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 30.0,
+  "puntos": 257.5,
+  "publicado": "2026-12-23T10:11:23.699009+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0DW9HD99H",
   "titulo": "SteelSeries Apex Pro TKL Gen 3 Blanco - Teclado Mecanico Gaming - HyperMagnetic Interruptores OmniPoint 3.0 - Accionamiento Ajustable - Rapid Trigger - Preajustes - Rapid Tap - RGB - OLED - UK QWERTY",
@@ -17551,39 +17588,5 @@
   "ahorro": 10.09,
   "puntos": 115.5,
   "publicado": "2026-12-08T14:18:25.748377+01:00"
- },
- {
-  "tienda": "PCbox",
-  "id_tienda": "41091",
-  "titulo": "Fuente Alimentación 750W Asus TUF Gaming 750W Gold 80 PLUS Gold Fully-Modular Negro",
-  "precio": 103.79,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-41091)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2F90ye00s3-b0na00-asus--tuf-gaming-750w-gold-750w-13-5-cm-80-plus-goldmodular)",
-  "precio_antes": 103.79,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4274547/90YE00S3-B0NA00_IMG_DEF.jpg?v=639230310786300000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4711081786733",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5eec5f6a",
-  "slug": "fuente-alimentacion-750w-asus-tuf-gaming-750w-gold-80-plus-g-5eec5f6a",
-  "precio_ref": 134.12,
-  "ref": "tienda",
-  "descuento": 23,
-  "tienda_ref": "Beep",
-  "otras": [
-   [
-    "Beep",
-    134.12
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-08T11:11:51.115178+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 30.33,
-  "puntos": 79.2,
-  "publicado": "2026-12-08T14:03:27.021067+01:00"
  }
 ]
