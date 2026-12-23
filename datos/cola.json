@@ -1016,38 +1016,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "74666",
-  "titulo": "Potion Permit",
-  "precio": 13.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-74666)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fpotion-permit%2F74666)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/MYC3-KR9Q401851-fullhd_w1920_h1080_q75-potionpermitswitchpng-1655385628.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5060690796107",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "427ce31b",
-  "slug": "potion-permit-427ce31b",
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 60,
-  "minimo_historico": false,
-  "visto": "2026-12-23T08:03:59.988232+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    13.99
-   ]
-  ],
-  "ahorro": 20.96,
-  "puntos": 185.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "79273",
   "titulo": "Los Pitufos Kart",
   "precio": 13.99,
@@ -1082,6 +1050,38 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-23T09:11:22.104999+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    13.99
+   ]
+  ],
+  "ahorro": 20.96,
+  "puntos": 185.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "74666",
+  "titulo": "Potion Permit",
+  "precio": 13.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-74666)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fpotion-permit%2F74666)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/MYC3-KR9Q401851-fullhd_w1920_h1080_q75-potionpermitswitchpng-1655385628.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5060690796107",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "427ce31b",
+  "slug": "potion-permit-427ce31b",
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 60,
+  "minimo_historico": false,
+  "visto": "2026-12-23T20:18:21.159955+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -3707,42 +3707,6 @@
   ],
   "ahorro": 21.95,
   "puntos": 159.8
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0F1G4KWH1",
-  "titulo": "Silent Hill f - Day One Edition - PS5",
-  "precio": 35.5,
-  "url_afiliado": "https://www.amazon.es/dp/B0F1G4KWH1?tag=botingamer-21",
-  "precio_antes": 66.11,
-  "imagen": "https://m.media-amazon.com/images/I/81fcuoGzO4L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "25656fcc",
-  "slug": "silent-hill-f-day-one-edition-ps5-25656fcc",
-  "precio_ref": 66.11,
-  "ref": "pvp",
-  "descuento": 46,
-  "minimo_historico": true,
-  "visto": "2026-12-23T16:35:46.415860+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-21",
-    42.95
-   ],
-   [
-    "2026-12-22",
-    35.5
-   ]
-  ],
-  "ahorro": 30.61,
-  "puntos": 158.9
  },
  {
   "tienda": "Amazon",
@@ -20179,6 +20143,38 @@
    [
     "2026-12-04",
     24.95
+   ]
+  ],
+  "ahorro": 15.0,
+  "puntos": 105.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "65575",
+  "titulo": "Auriculares Gaming F.R.E.Q. 2 Negros",
+  "precio": 24.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-65575)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-gaming-freq-2-negros%2F65575)",
+  "precio_antes": 39.99,
+  "imagen": "https://static.xtralife.com/conversions/ZJC2-ZX1Z309063-fullhd_w1920_h1080_q75-auricularesfreq203-1612874144.png",
+  "categoria": "Accesorios",
+  "plataforma": "PC",
+  "ean": "4897093960184",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "36606acc",
+  "slug": "auriculares-gaming-f-r-e-q-2-negros-36606acc",
+  "precio_ref": 39.99,
+  "ref": "pvp",
+  "descuento": 38,
+  "minimo_historico": false,
+  "visto": "2026-12-23T20:18:21.112844+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    24.99
    ]
   ],
   "ahorro": 15.0,
@@ -102858,6 +102854,274 @@
   "puntos": 26.0
  },
  {
+  "tienda": "AliExpress",
+  "id_tienda": "1005008181867744",
+  "titulo": "Cinta de agarre para mando TALONGAMES, compatible con GameSir Tarantula Pro (inálfabrico) / Xbox / GameSir Tarantula 8K (para PC con conexión por cable).",
+  "precio": 18.49,
+  "url_afiliado": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4khwXBQwMuyZ1c6wf5FB8FAmXsr0pDRRioNXrdMplaenlnCVKxjeWYTmaYdUIpEILUpZFhf1zda4AThTdXVE8ETZjjEw0KSuAabc6TErAhsenKTfvsMwk7yp7vg67qEWATdxWCAWo9H8hOXDgNGxAL93KL4dFkdddPHx1qALOY8vUG5GVu4iehRBjwpcd0cm4mtKHoYcZbJ3IozmDu4wepP6YJj8CHvm3BdZqOtmMxicLHVzfOT1Tg2SLRSCOuRQmO4U1uCCMqKLQH9VTYchG7kafscdgAgWdGL5Zy8Dzaw94fdo4Z5pfF6ezPrjLEIxoN5YW3Oi4ZpB0DNp0psOT264njcw0EuBNVx7h3euMC5JJE8w729KqMALaZBk5gHHQFrDDsuG1HEAoUTCA2Yk7kUdHZA1IPDlwN60Hyzy6pRKFdwkaZJw0yHfmtrggN45jCUiLhKF1ZTbTyyavO4cJP65mirIFtoMCYJuvMrpzyPErJ4r9oxXwZIIFaUbZGjVEIRtcm6eDH8CnfxRkKfhljxcrjpC6tJfaiOfOPpH1HfPsWAu1JhDc0dx5xryohYhsnyOkd7RyFQ0Rwg0oPZ4YlSw5h279W4sQTHFIYKVnUw56TrKFrZnu8RSyP4e7QYXvKqNsKFm3sMkoXuiQriWUG23he6wRgplmVNH9vmIGrLX9WgbMzLWEBNXL10FW3Amua1EkDZUEntLx6",
+  "precio_antes": null,
+  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/Saf9cf6de9ec741daa759e2f5ed391988h.jpg",
+  "categoria": "Juegos y accesorios",
+  "plataforma": "Xbox One",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": true,
+  "envio_espana": false,
+  "clave": "08301668",
+  "slug": "cinta-de-agarre-para-mando-talongames-compatible-con-gamesir-08301668",
+  "precio_ref": 21.59,
+  "ref": "historial",
+  "descuento": 14,
+  "minimo_historico": true,
+  "visto": "2026-12-23T20:18:21.618137+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-21",
+    18.49
+   ],
+   [
+    "2026-12-21",
+    21.79
+   ],
+   [
+    "2026-12-21",
+    18.49
+   ],
+   [
+    "2026-12-21",
+    21.79
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-22",
+    21.79
+   ],
+   [
+    "2026-12-22",
+    21.59
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-22",
+    21.59
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-22",
+    21.59
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-22",
+    21.59
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-22",
+    21.59
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-22",
+    21.59
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-22",
+    21.59
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-22",
+    21.59
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-22",
+    21.59
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-22",
+    21.59
+   ],
+   [
+    "2026-12-22",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ],
+   [
+    "2026-12-23",
+    21.59
+   ],
+   [
+    "2026-12-23",
+    18.49
+   ]
+  ],
+  "ahorro": 3.1,
+  "puntos": 25.7
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "81287",
   "titulo": "Train Valley Collection",
@@ -122960,48 +123224,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "6922621506027",
-  "titulo": "Mando con Cable 8Bitdo Ultimate 2C Menta PC",
-  "precio": 17.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=47173215669&a=1306523&m=106903",
-  "precio_antes": 19.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/286147-specific_photo1.jpg?20261215091213",
-  "categoria": "Accesorios",
-  "plataforma": "PC",
-  "ean": "6922621506027",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "650ed7cd",
-  "slug": "mando-con-cable-8bitdo-ultimate-2c-menta-pc-650ed7cd",
-  "fotos": [
-   "https://assets.wakkap.com/TURQUESA%201-01M8C7GKXJXRGFECAW8H9C535G.jpg"
-  ],
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T08:04:00.289826+00:00",
-  "desde": "2026-12-17",
-  "historial": [
-   [
-    "2026-12-17",
-    17.95
-   ]
-  ],
-  "ahorro": 1.95,
-  "puntos": 10.8
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5021290092723",
   "titulo": "Forspoken PS5 (SP)",
   "precio": 17.95,
@@ -123795,6 +124017,48 @@
   "historial": [
    [
     "2026-12-22",
+    17.95
+   ]
+  ],
+  "ahorro": 1.95,
+  "puntos": 10.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "6922621506027",
+  "titulo": "Mando con Cable 8Bitdo Ultimate 2C Menta PC",
+  "precio": 17.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=47173215669&a=1306523&m=106903",
+  "precio_antes": 19.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/286147-specific_photo1.jpg?20261215091213",
+  "categoria": "Accesorios",
+  "plataforma": "PC",
+  "ean": "6922621506027",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "650ed7cd",
+  "slug": "mando-con-cable-8bitdo-ultimate-2c-menta-pc-650ed7cd",
+  "fotos": [
+   "https://assets.wakkap.com/TURQUESA%201-01M8C7GKXJXRGFECAW8H9C535G.jpg"
+  ],
+  "precio_ref": 19.9,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    19.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T20:18:21.676744+00:00",
+  "desde": "2026-12-17",
+  "historial": [
+   [
+    "2026-12-17",
     17.95
    ]
   ],
