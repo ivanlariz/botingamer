@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "7350002931745",
+  "titulo": "Redemption Reapers PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547233&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/181959-specific_photo1.jpg?20260717115509",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "7350002931745",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6e7b1962",
+  "slug": "redemption-reapers-ps5-sp-6e7b1962",
+  "fotos": [
+   "https://static.xtralife.com/conversions/WJCQ-DQ85458397-fullhd_w1920_h1080_q75-redemptionreaperss5-1689838246.png"
+  ],
+  "precio_ref": 64.95,
+  "ref": "tienda",
+  "descuento": 69,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    64.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T07:03:28.856997+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 45.0,
+  "puntos": 264.2,
+  "publicado": "2026-12-23T09:19:06.961025+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0FJXWB78M",
   "titulo": "Battlefield 6 Standard Edition PS5 | Videojuegos | Castellano",
@@ -17545,32 +17582,5 @@
   "ahorro": 14.05,
   "puntos": 116.6,
   "publicado": "2026-12-08T13:18:31.042609+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "83314",
-  "titulo": "Dustborn Edición Deluxe",
-  "precio": 16.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-83314)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdustborn-edicion-deluxe%2F83314)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/5RCJ-470X475359-fullhd_w1920_h1080_q75-xboxduskborn-1706001579.png",
-  "categoria": "Juegos",
-  "plataforma": "Xbox Series",
-  "ean": "3701403100997",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8c471eb0",
-  "slug": "dustborn-edicion-deluxe-8c471eb0",
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 51,
-  "minimo_historico": false,
-  "visto": "2026-12-08T09:03:36.581234+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 17.96,
-  "puntos": 150.1,
-  "publicado": "2026-12-08T13:12:00.519067+01:00"
  }
 ]

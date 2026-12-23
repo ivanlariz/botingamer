@@ -1,48 +1,6 @@
 [
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "7350002931745",
-  "titulo": "Redemption Reapers PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547233&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/181959-specific_photo1.jpg?20260717115509",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "7350002931745",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6e7b1962",
-  "slug": "redemption-reapers-ps5-sp-6e7b1962",
-  "fotos": [
-   "https://static.xtralife.com/conversions/WJCQ-DQ85458397-fullhd_w1920_h1080_q75-redemptionreaperss5-1689838246.png"
-  ],
-  "precio_ref": 64.95,
-  "ref": "tienda",
-  "descuento": 69,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    64.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T07:03:28.856997+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    19.95
-   ]
-  ],
-  "ahorro": 45.0,
-  "puntos": 264.2
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "3499550363326",
   "titulo": "Warhammer 40.000 Inquisitor Martyr PS4 (SP)",
   "precio": 14.95,
@@ -3059,6 +3017,38 @@
   ],
   "ahorro": 30.95,
   "puntos": 180.1
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "90207",
+  "titulo": "DREDGE Complete Collectors Edition",
+  "precio": 49.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-90207)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdredge-complete-collectors-edition%2F90207)",
+  "precio_antes": 94.95,
+  "imagen": "https://static.xtralife.com/conversions/ZJCQ-R8PY512982-fullhd_w1920_h1080_q75-dredgeps5-1717756302.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "4041417871346",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6c932985",
+  "slug": "dredge-complete-collectors-edition-6c932985",
+  "precio_ref": 94.95,
+  "ref": "pvp",
+  "descuento": 47,
+  "minimo_historico": false,
+  "visto": "2026-12-23T08:19:05.284825+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    49.95
+   ]
+  ],
+  "ahorro": 45.0,
+  "puntos": 179.9
  },
  {
   "tienda": "Xtralife",
@@ -80334,118 +80324,6 @@
    ]
   ],
   "ahorro": 11.21,
-  "puntos": 42.5
- },
- {
-  "tienda": "AliExpress",
-  "id_tienda": "1005012690925485",
-  "titulo": "Consola de juegos portátil retro Miyoo Mini Plus, emulador de juegos clásicos con WiFi y RTC, estuche portátil, mini simulador de video, regalo de bolsillo para el tiempo libre de hombres, mujeres y niños.",
-  "precio": 73.15,
-  "url_afiliado": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4FFeJoNIAJ5uFcgBXSvD4hTkhUVms2nniKbqHMlzwrNkGbhv14Im3DD4NdGAMjrBArrM3aofUZJEJ2VJzj3eQCPFCY80ZVbgsFWl11WJ32okpegxmaeekoiujpB5snrOX7mkrevUtMjRUNSLXl06c6UkLXucJjfjKbZoke2Iv4KDDtMhVMAKwHgTKWkpk5V71LT49MgLgAjNy08OObHm3rhEt50KRaUvDRULw4SO42ayckMc9WcPxjqH0nqnBay9top8bJZKSrzUq57tjQJhWZ3CQ0zorEpIIPkIgkSuFDXmfe0jSUcgHnvPqEMoPZUuJPTiwNUpMZbrfyjB6q1guRcwIdjReV33uNe35ShSUpem3YH0FsXH40rA0CjERdoyECb2nkvCHtmXPjryntcOxRoxOlRyUtmK2MMxl0TbPtkxACwTABU5lSv7dUydu7xlOQdvGJwK87Zy2wPwWICKTnl95qE9zD4FL2Ea6fCrgbC5RuKRvRuKAW6ON14iBTkfi4mAomwAgzXmKRS5i4MCRccou0h5GbmhWZsHTKTJreR6UdRnCsmn4SI4pCEkhRSizhShE9xBa7czca3Kq8hKov6C9qKpjEu3tbupEpOFPTt6kNK1qU6Y6UfSxkePbyq1qltxk1MxLrYeFR8V1nWJVeGo7xcdHtz4hZjDdyHGWHRBmJ2yzZt8L6m4POFEU1Ks6tFNklyY651SYC",
-  "precio_antes": null,
-  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S7eabdb69d10c4fb7be1e5531ce4a2f62J.jpg",
-  "categoria": "Juegos y accesorios",
-  "plataforma": "Retro",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": true,
-  "envio_espana": false,
-  "clave": "f96dac72",
-  "slug": "consola-de-juegos-portatil-retro-miyoo-mini-plus-emulador-de-f96dac72",
-  "precio_ref": 84.54,
-  "ref": "historial",
-  "descuento": 13,
-  "minimo_historico": true,
-  "visto": "2026-12-23T08:04:00.249257+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-06",
-    98.39
-   ],
-   [
-    "2026-12-07",
-    105.69
-   ],
-   [
-    "2026-12-08",
-    104.99
-   ],
-   [
-    "2026-12-09",
-    94.69
-   ],
-   [
-    "2026-12-09",
-    94.39
-   ],
-   [
-    "2026-12-09",
-    83.99
-   ],
-   [
-    "2026-12-11",
-    84.69
-   ],
-   [
-    "2026-12-13",
-    95.39
-   ],
-   [
-    "2026-12-14",
-    84.69
-   ],
-   [
-    "2026-12-16",
-    84.39
-   ],
-   [
-    "2026-12-17",
-    84.99
-   ],
-   [
-    "2026-12-18",
-    79.39
-   ],
-   [
-    "2026-12-18",
-    78.69
-   ],
-   [
-    "2026-12-18",
-    88.69
-   ],
-   [
-    "2026-12-20",
-    76.69
-   ],
-   [
-    "2026-12-21",
-    77.39
-   ],
-   [
-    "2026-12-22",
-    73.15
-   ],
-   [
-    "2026-12-23",
-    77.39
-   ],
-   [
-    "2026-12-23",
-    73.15
-   ],
-   [
-    "2026-12-23",
-    77.39
-   ],
-   [
-    "2026-12-23",
-    73.15
-   ]
-  ],
-  "ahorro": 11.39,
   "puntos": 42.5
  },
  {
