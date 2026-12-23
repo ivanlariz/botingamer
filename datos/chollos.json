@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3760156487052",
+  "titulo": "Asterix & Obelix Coleccion XXL PS4 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43742698052&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/125584-specific_photo1.jpg?20260310162428",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "3760156487052",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d8ca798d",
+  "slug": "asterix-obelix-coleccion-xxl-ps4-sp-d8ca798d",
+  "fotos": [
+   "https://assets.wakkap.com/image/60613a9ca19e3719726beaef/captura-de-pantalla-2020-10-20-a-las-12-16.jpg"
+  ],
+  "precio_ref": 59.9,
+  "ref": "tienda",
+  "descuento": 58,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    59.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T07:03:28.891571+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 34.95,
+  "puntos": 207.8,
+  "publicado": "2026-12-23T18:48:29.019274+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "105024",
   "titulo": "Lets Sing 2026 + 2 micros",
@@ -17647,38 +17684,5 @@
   "ahorro": 25.0,
   "puntos": 146.6,
   "publicado": "2026-12-08T21:18:42.943017+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3391892031652",
-  "titulo": "Tales of Xillia Remastered PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-ps5%2F179087-tales_of_xillia_remastered_ps5_sp_243471-3391892031652.html",
-  "precio_antes": 37.95,
-  "imagen": "https://www.todoconsolas.com/380003-large_default/tales_of_xillia_remastered_ps5_sp_243471.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3391892031652",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1b1b780c",
-  "slug": "tales-of-xillia-remastered-ps5-sp-1b1b780c",
-  "precio_ref": 37.95,
-  "ref": "pvp",
-  "descuento": 47,
-  "otras": [
-   [
-    "Xtralife",
-    37.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-08T18:36:56.615445+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 18.0,
-  "puntos": 138.4,
-  "publicado": "2026-12-08T20:48:20.922464+01:00"
  }
 ]
