@@ -9844,38 +9844,6 @@
   "puntos": 135.1
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B09DGFC44C",
-  "titulo": "ASUS ROG Spatha X - Ratón Gaming Inalámbrico para MMO - Negro",
-  "precio": 100.62,
-  "url_afiliado": "https://www.amazon.es/dp/B09DGFC44C?tag=botingamer-21",
-  "precio_antes": 151.7,
-  "imagen": "https://m.media-amazon.com/images/I/71WaCVjJ8zL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4b74645c",
-  "slug": "asus-rog-spatha-x-raton-gaming-inalambrico-para-mmo-negro-4b74645c",
-  "precio_ref": 151.7,
-  "ref": "pvp",
-  "descuento": 34,
-  "minimo_historico": false,
-  "visto": "2026-12-22T22:35:28.959801+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    100.62
-   ]
-  ],
-  "ahorro": 51.08,
-  "puntos": 134.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "25934",
   "titulo": "SNK Heroines Tag Team Frenzy",
@@ -29205,57 +29173,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "711719570240",
-  "titulo": "The Last of Us Parte II Remastered PS5 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547322&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/193301-specific_photo1.jpg?20260107140608",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "0711719570240",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "972bf5f7",
-  "slug": "the-last-of-us-parte-ii-remastered-ps5-sp-972bf5f7",
-  "fotos": [
-   "https://static.xtralife.com/conversions/5RCJ-4J7N469804-fullhd_w1920_h1080_q75-lastofus-1701778700.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_134678196/fee_1500_1500_png"
-  ],
-  "precio_ref": 44.95,
-  "ref": "tienda",
-  "descuento": 33,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    44.95
-   ],
-   [
-    "MediaMarkt",
-    45.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-23T07:03:28.858295+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-22",
-    34.95
-   ],
-   [
-    "2026-12-23",
-    29.95
-   ]
-  ],
-  "ahorro": 15.0,
-  "puntos": 91.5
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5055377605193",
   "titulo": "Pretty Girls Game Collection 3 Switch (EU)",
   "precio": 29.95,
@@ -34349,73 +34266,6 @@
   "puntos": 81.9
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1537884",
-  "titulo": "Auriculares gaming - FR-TEC Bifrost, Luz LED RGB, Micrófono flexible, Negro y Morado",
-  "precio": 19.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1537884)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-fr-tec-bifrost-luz-led-rgb-microfono-flexible-negro-y-morado-1537884.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_99475413/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8436563093975",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "bbe5bd2c",
-  "slug": "auriculares-gaming-fr-tec-bifrost-luz-led-rgb-microfono-flex-bbe5bd2c",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/615925/FT2022_IMG_DEF.jpg?v=638467431139870000",
-   "https://pcbox.vteximg.com.br/arquivos/ids/615925/FT2022_IMG_DEF.jpg?v=638467431139870000"
-  ],
-  "precio_ref": 30.0,
-  "ref": "tienda",
-  "descuento": 34,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "Beep",
-    30.0
-   ],
-   [
-    "PCbox",
-    30.0
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-23T05:48:31.581973+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    24.99
-   ],
-   [
-    "2026-12-13",
-    20.65
-   ],
-   [
-    "2026-12-15",
-    24.99
-   ],
-   [
-    "2026-12-17",
-    19.9
-   ],
-   [
-    "2026-12-21",
-    24.99
-   ],
-   [
-    "2026-12-21",
-    19.9
-   ]
-  ],
-  "ahorro": 10.1,
-  "puntos": 81.8
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_62a1c036910786001080c95d",
   "titulo": "F1 Manager 2022 - PS4 - Standard",
@@ -38121,100 +37971,6 @@
   ],
   "ahorro": 22.0,
   "puntos": 78.4
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1670319",
-  "titulo": "Nintendo Switch 2 The Crew Motorfest (Game Key Card)",
-  "precio": 25.6,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1670319)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-the-crew-motorfest-game-key-card-1670319.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180161567/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "3307216315216",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fa9aa7fb",
-  "slug": "nintendo-switch-2-the-crew-motorfest-game-key-card-fa9aa7fb",
-  "fotos": [
-   "https://static.xtralife.com/conversions/JQC0-P6R3720626-fullhd_w1920_h1080_q75-switch2thecrewmotorfest-1789655504.png",
-   "https://images.todoconsolas.com/specific_photos/1600/272584-specific_photo1.jpg?20260831095510"
-  ],
-  "precio_ref": 36.99,
-  "ref": "historial",
-  "descuento": 31,
-  "otras": [
-   [
-    "Xtralife",
-    28.95
-   ],
-   [
-    "TodoConsolas",
-    29.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-23T09:53:43.509113+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-04",
-    36.99
-   ],
-   [
-    "2026-12-07",
-    48.99
-   ],
-   [
-    "2026-12-07",
-    36.9
-   ],
-   [
-    "2026-12-09",
-    40.99
-   ],
-   [
-    "2026-12-09",
-    36.99
-   ],
-   [
-    "2026-12-11",
-    36.9
-   ],
-   [
-    "2026-12-13",
-    30.5
-   ],
-   [
-    "2026-12-15",
-    51.99
-   ],
-   [
-    "2026-12-17",
-    40.4
-   ],
-   [
-    "2026-12-18",
-    40.99
-   ],
-   [
-    "2026-12-21",
-    31.99
-   ],
-   [
-    "2026-12-21",
-    27.99
-   ],
-   [
-    "2026-12-22",
-    25.6
-   ]
-  ],
-  "ahorro": 11.39,
-  "puntos": 78.0
  },
  {
   "tienda": "MediaMarkt",
@@ -53764,60 +53520,6 @@
   ],
   "ahorro": 14.64,
   "puntos": 60.5
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1681360",
-  "titulo": "Auriculares gaming - Turtle Beach Stealth 700 Gen 3, Transductores de 60mm, Tecnología inalámbrica 2.4 GHz, Micrófono con reducción ruido, Negro",
-  "precio": 166.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1681360)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-turtle-beach-stealth-700-gen-3-transductores-de-60mm-tecnologia-inalambrica-de-24-ghz-microfono-con-reduccion-de-ruido-negro-1681360.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_191628807/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0731855051021",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "305708a6",
-  "slug": "auriculares-gaming-turtle-beach-stealth-700-gen-3-transducto-305708a6",
-  "fotos": [
-   "https://static.xtralife.com/conversions/Y3C6-KR81644755-fullhd_w1920_h1080_q75-stealth-700-gen-3-black-headset-portada-1747237403.png"
-  ],
-  "precio_ref": 199.99,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    199.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-23T05:48:31.592665+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-18",
-    179.0
-   ],
-   [
-    "2026-12-21",
-    166.0
-   ],
-   [
-    "2026-12-22",
-    169.0
-   ],
-   [
-    "2026-12-22",
-    166.0
-   ]
-  ],
-  "ahorro": 33.99,
-  "puntos": 60.4
  },
  {
   "tienda": "Wakkap",
@@ -80125,74 +79827,6 @@
   "puntos": 42.2
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1604909",
-  "titulo": "Auriculares gaming - Logitech G G321, Lightspeed-Bluetooth, Micrófono 16 kHz con varilla abatible, 20hs batería, PC, PS4-PS5, Nintendo Switch, Negro",
-  "precio": 34.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1604909)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-logitech-g-g321-lightspeed-bluetooth-microfono-16-khz-con-varilla-abatible-20hs-bateria-pc-ps4-ps5-nintendo-switch-negro-1604909.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_162260352/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "5099206133303",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f584c8c2",
-  "slug": "auriculares-gaming-logitech-g-g321-lightspeed-bluetooth-micr-f584c8c2",
-  "precio_ref": 42.99,
-  "ref": "historial",
-  "descuento": 19,
-  "minimo_historico": true,
-  "visto": "2026-12-23T05:48:31.583442+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    44.99
-   ],
-   [
-    "2026-12-09",
-    42.99
-   ],
-   [
-    "2026-12-13",
-    35.53
-   ],
-   [
-    "2026-12-15",
-    42.99
-   ],
-   [
-    "2026-12-16",
-    44.99
-   ],
-   [
-    "2026-12-16",
-    34.9
-   ],
-   [
-    "2026-12-18",
-    44.99
-   ],
-   [
-    "2026-12-18",
-    34.9
-   ],
-   [
-    "2026-12-21",
-    44.99
-   ],
-   [
-    "2026-12-21",
-    34.9
-   ]
-  ],
-  "ahorro": 8.09,
-  "puntos": 41.9
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "5056635627292",
   "titulo": "Coffee Talk Tokyo Switch 2 (SP)",
@@ -85682,6 +85316,80 @@
   "puntos": 38.9
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1673073",
+  "titulo": "Funda Nintendo Switch 2 - HORI Reversible Travel Pouch, Para 2, Negro",
+  "precio": 23.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1673073)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_funda-nintendo-switch-2-hori-reversible-travel-pouch-para-nintendo-switch-2-negro-1673073.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185311643/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "4961818040045",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0b9cd446",
+  "slug": "funda-nintendo-switch-2-hori-reversible-travel-pouch-para-2-0b9cd446",
+  "fotos": [
+   "https://static.xtralife.com/conversions/5RCJ-N6XN645298-fullhd_w1920_h1080_q75-bolsa-de-viaje-reversible-negra-para-nintendo-switch-2-portada-1747403948.png",
+   "https://assets.wakkap.com/image/6824902a67e0ad3dfdbc7ed1/sw2abtr.jpg"
+  ],
+  "precio_ref": 29.99,
+  "ref": "historial",
+  "descuento": 20,
+  "otras": [
+   [
+    "TodoConsolas",
+    26.95
+   ],
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T10:07:30.875210+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    32.99
+   ],
+   [
+    "2026-12-09",
+    31.99
+   ],
+   [
+    "2026-12-13",
+    26.44
+   ],
+   [
+    "2026-12-15",
+    31.99
+   ],
+   [
+    "2026-12-16",
+    28.99
+   ],
+   [
+    "2026-12-16",
+    29.99
+   ],
+   [
+    "2026-12-18",
+    26.99
+   ],
+   [
+    "2026-12-23",
+    23.99
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 38.9
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "75525",
   "titulo": "Cartucho Blaze Evercade TheC64 Collection 1",
@@ -88559,89 +88267,6 @@
    ]
   ],
   "ahorro": 10.0,
-  "puntos": 36.0
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1598267",
-  "titulo": "Funda + Protector pantalla - Nintendo Case, Para Switch 2, Negro",
-  "precio": 19.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1598267)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_funda-protector-pantalla-nintendo-switch-2-negro-1598267.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_152254831/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0045496321437",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5383c0dc",
-  "slug": "funda-protector-pantalla-nintendo-case-para-switch-2-negro-5383c0dc",
-  "fotos": [
-   "https://static.xtralife.com/conversions/WJC8-X8D0640320-fullhd_w1920_h1080_q75-nsw2-carryingcase-1743692843.png",
-   "https://assets.wakkap.com/image/67ee6a37377457683c89cbff/84701483630622-1.jpg"
-  ],
-  "precio_ref": 24.95,
-  "ref": "tienda",
-  "descuento": 20,
-  "tienda_ref": "TodoConsolas",
-  "otras": [
-   [
-    "TodoConsolas",
-    24.95
-   ],
-   [
-    "Wakkap",
-    26.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-23T06:35:03.931014+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    24.99
-   ],
-   [
-    "2026-12-11",
-    25.9
-   ],
-   [
-    "2026-12-13",
-    21.4
-   ],
-   [
-    "2026-12-15",
-    25.9
-   ],
-   [
-    "2026-12-16",
-    25.99
-   ],
-   [
-    "2026-12-16",
-    19.9
-   ],
-   [
-    "2026-12-18",
-    22.99
-   ],
-   [
-    "2026-12-18",
-    19.9
-   ],
-   [
-    "2026-12-21",
-    22.99
-   ],
-   [
-    "2026-12-21",
-    19.9
-   ]
-  ],
-  "ahorro": 5.05,
   "puntos": 36.0
  },
  {
@@ -108412,6 +108037,53 @@
   "puntos": 22.9
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635626127",
+  "titulo": "Trails in the Sky 2nd Chapter Switch 2 (SP)",
+  "precio": 54.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44206673517&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/261933-specific_photo1.jpg?20260918111541",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch 2",
+  "ean": "5056635626127",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ee0da7ec",
+  "slug": "trails-in-the-sky-2nd-chapter-switch-2-sp-ee0da7ec",
+  "fotos": [
+   "https://static.xtralife.com/conversions/89CR-QX5R692716-fullhd_w1920_h1080_q75-s2trailsinthesky2-1773303102.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172987042/fee_1500_1500_png"
+  ],
+  "precio_ref": 61.95,
+  "ref": "tienda",
+  "descuento": 11,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    61.95
+   ],
+   [
+    "MediaMarkt",
+    64.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T10:07:30.979113+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
+    54.95
+   ]
+  ],
+  "ahorro": 7.0,
+  "puntos": 22.9
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_6aec8ea3bea4b807ad5dbc11",
   "titulo": "Slave Zero X - PS5 - Standard - UK",
@@ -108797,6 +108469,50 @@
    ]
   ],
   "ahorro": 2.04,
+  "puntos": 22.2
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1600895",
+  "titulo": "Ratón gaming - Trust GXT 929, Inalámbrica, 4.800 dpi, Ultraligero, Iluminación RGB, Negro",
+  "precio": 15.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1600895)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-trust-gxt-929-inalambrica-4800-dpi-ultraligero-iluminacion-rgb-negro-1600895.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166115820/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8713439253078",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e1b39c65",
+  "slug": "raton-gaming-trust-gxt-929-inalambrica-4-800-dpi-ultraligero-e1b39c65",
+  "precio_ref": 18.99,
+  "ref": "historial",
+  "descuento": 16,
+  "minimo_historico": true,
+  "visto": "2026-12-23T10:07:30.888101+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-17",
+    18.99
+   ],
+   [
+    "2026-12-17",
+    15.99
+   ],
+   [
+    "2026-12-22",
+    19.99
+   ],
+   [
+    "2026-12-23",
+    15.99
+   ]
+  ],
+  "ahorro": 3.0,
   "puntos": 22.2
  },
  {
@@ -120871,6 +120587,48 @@
    [
     "2026-12-22",
     14.95
+   ]
+  ],
+  "ahorro": 2.0,
+  "puntos": 13.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "77025",
+  "titulo": "Assassin's Creed Ezio Collection - CIAB",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-77025)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fassassins-creed-ezio-collection-ciab%2F77025)",
+  "precio_antes": 16.99,
+  "imagen": "https://static.xtralife.com/conversions/WJC8-PX5Y678678-fullhd_w1920_h1080_q75-ac-ec-sw-ciab-1766143167.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "3307216259374",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1a1c73a2",
+  "slug": "assassin-s-creed-ezio-collection-ciab-1a1c73a2",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_151588677/fee_1500_1500_png"
+  ],
+  "precio_ref": 16.99,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    16.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T10:07:30.733474+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
    ]
   ],
   "ahorro": 2.0,
