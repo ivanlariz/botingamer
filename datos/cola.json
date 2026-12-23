@@ -35761,48 +35761,6 @@
   "puntos": 79.2
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5021290090866",
-  "titulo": "Final Fantasy VII Remake PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-ps5%2F50560-final_fantasy_vii_remake_ps5_sp_131218-5021290090866.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/373225-large_default/final_fantasy_vii_remake_ps5_sp_131218.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5021290090866",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "29176c37",
-  "slug": "final-fantasy-vii-remake-ps5-sp-29176c37",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "otras": [
-   [
-    "Wakkap",
-    24.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-22T16:42:57.100414+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    19.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 79.1,
-  "fotos": [
-   "https://static.xtralife.com/conversions/98CX-QR2W311642-fullhd_w1920_h1080_q75-ps5finalfantasyviiremakeintergrade-1614338134.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_88796942/fee_1500_1500_png"
-  ]
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "9024",
   "titulo": "Call of Duty: Modern Warfare 3",
@@ -36373,6 +36331,52 @@
    ],
    [
     "2026-12-23",
+    19.95
+   ]
+  ],
+  "ahorro": 10.0,
+  "puntos": 79.1
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5021290090866",
+  "titulo": "Final Fantasy VII Remake PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040554949&a=1306523&m=106903",
+  "precio_antes": 29.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/131218-specific_photo1.jpg?20251218082824",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5021290090866",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "29176c37",
+  "slug": "final-fantasy-vii-remake-ps5-sp-29176c37",
+  "fotos": [
+   "https://static.xtralife.com/conversions/98CX-QR2W311642-fullhd_w1920_h1080_q75-ps5finalfantasyviiremakeintergrade-1614338134.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_88796942/fee_1500_1500_png"
+  ],
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "otras": [
+   [
+    "Xtralife",
+    19.99
+   ],
+   [
+    "Wakkap",
+    24.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T04:48:42.485575+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
     19.95
    ]
   ],
