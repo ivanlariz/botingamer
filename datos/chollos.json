@@ -1,5 +1,47 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3665962005523",
+  "titulo": "Blood Bowl 3 Brutal Edition Super Deluxe PS5 (SP)",
+  "precio": 17.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040556945&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/224479-specific_photo1.jpg?20250108092519",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "3665962005523",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5c91b46d",
+  "slug": "blood-bowl-3-brutal-edition-super-deluxe-ps5-sp-5c91b46d",
+  "fotos": [
+   "https://static.xtralife.com/conversions/4MCP-5Q1Q429513-fullhd_w1920_h1080_q75-ps5bloodbowl3-1671720961.png",
+   "https://assets.wakkap.com/image/63a590b71299b600107f1b96/ps4sbb3-1.jpg"
+  ],
+  "precio_ref": 54.9,
+  "ref": "tienda",
+  "descuento": 67,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    54.9
+   ],
+   [
+    "Xtralife",
+    54.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T07:03:28.868371+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 36.95,
+  "puntos": 243.6,
+  "publicado": "2026-12-23T12:03:27.086217+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0H2JT6X9C",
   "titulo": "Corsair Paquete de Videojuegos 4 en 1 (2026) K55 Core RGB Teclado – Negro",
@@ -17570,32 +17612,5 @@
   "ahorro": 48.4,
   "puntos": 78.0,
   "publicado": "2026-12-08T16:34:10.624849+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "26236",
-  "titulo": "Figuras God of War Pack Ultimate Kratos & Atreus (13-18 cm)",
-  "precio": 39.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-26236)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffiguras-god-of-war-pack-ultimate-kratos-atreus-13-18-cm%2F26236)",
-  "precio_antes": 69.99,
-  "imagen": "https://static.xtralife.com/conversions/EMYC-2RQ672108-fullhd_w1920_h1080_q75-kratos-y-hijo-1551197198.png",
-  "categoria": "Catálogo Figuras",
-  "plataforma": "",
-  "ean": "0634482493267",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b50bc0e3",
-  "slug": "figuras-god-of-war-pack-ultimate-kratos-atreus-13-18-cm-b50bc0e3",
-  "precio_ref": 69.99,
-  "ref": "pvp",
-  "descuento": 43,
-  "minimo_historico": false,
-  "visto": "2026-12-08T09:03:36.539229+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 30.04,
-  "puntos": 147.7,
-  "publicado": "2026-12-08T16:18:58.361571+01:00"
  }
 ]

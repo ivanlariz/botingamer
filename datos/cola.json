@@ -33,53 +33,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "3665962005523",
-  "titulo": "Blood Bowl 3 Brutal Edition Super Deluxe PS5 (SP)",
-  "precio": 17.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040556945&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/224479-specific_photo1.jpg?20250108092519",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3665962005523",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5c91b46d",
-  "slug": "blood-bowl-3-brutal-edition-super-deluxe-ps5-sp-5c91b46d",
-  "fotos": [
-   "https://static.xtralife.com/conversions/4MCP-5Q1Q429513-fullhd_w1920_h1080_q75-ps5bloodbowl3-1671720961.png",
-   "https://assets.wakkap.com/image/63a590b71299b600107f1b96/ps4sbb3-1.jpg"
-  ],
-  "precio_ref": 54.9,
-  "ref": "tienda",
-  "descuento": 67,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    54.9
-   ],
-   [
-    "Xtralife",
-    54.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T07:03:28.868371+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    17.95
-   ]
-  ],
-  "ahorro": 36.95,
-  "puntos": 243.6
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "4260458360286",
   "titulo": "Valhalla Hills Definitive Edition PS4 (SP)",
   "precio": 11.95,
@@ -95086,52 +95039,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "8424365731003",
-  "titulo": "Polloliebre y El Tesoro de Barbapico PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=43487340788&a=1306523&m=106903",
-  "precio_antes": 29.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/254616-specific_photo1.jpg?20251217135051",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "8424365731003",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0996ff2b",
-  "slug": "polloliebre-y-el-tesoro-de-barbapico-ps5-sp-0996ff2b",
-  "fotos": [
-   "https://static.xtralife.com/conversions/Y3C6-X7ZN678287-fullhd_w1920_h1080_q75-pollolibre-ps5-1765981666.png",
-   "https://assets.wakkap.com/image/6944425268470c9834e9ee4d/ps5-chickenhare-3d-esp.png"
-  ],
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "Wakkap",
-    27.9
-   ],
-   [
-    "Xtralife",
-    39.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-22T22:48:31.486025+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 30.5
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5030932124050",
   "titulo": "Need for Speed Hot Pursuit Remastered Switch (SP)",
   "precio": 24.95,
@@ -96220,6 +96127,52 @@
   "historial": [
    [
     "2026-12-16",
+    24.95
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 30.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8424365731003",
+  "titulo": "Polloliebre y El Tesoro de Barbapico PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43487340788&a=1306523&m=106903",
+  "precio_antes": 29.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/254616-specific_photo1.jpg?20251217135051",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8424365731003",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0996ff2b",
+  "slug": "polloliebre-y-el-tesoro-de-barbapico-ps5-sp-0996ff2b",
+  "fotos": [
+   "https://static.xtralife.com/conversions/Y3C6-X7ZN678287-fullhd_w1920_h1080_q75-pollolibre-ps5-1765981666.png",
+   "https://assets.wakkap.com/image/6944425268470c9834e9ee4d/ps5-chickenhare-3d-esp.png"
+  ],
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "otras": [
+   [
+    "Wakkap",
+    27.9
+   ],
+   [
+    "Xtralife",
+    39.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T11:03:25.586168+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
     24.95
    ]
   ],
