@@ -465,6 +465,22 @@
    "usado": true
   },
   {
+   "id": "PO53482",
+   "nombre": "Volante Logitech G920 Driving Force Xbox One",
+   "edicion": "",
+   "precio": 189.95,
+   "canal": "principal",
+   "plataforma": "Xbox One",
+   "url": "https://www.awin1.com/pclick.php?p=42332806530&a=1306523&m=106903",
+   "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=38248",
+   "imagen": "https://images.todoconsolas.com/specific_photos/1600/66885-specific_photo1.jpg?20210126143317",
+   "categoria": "Accesorio",
+   "tipo": "nuevo",
+   "ref": 289.0,
+   "rebaja": 34,
+   "usado": true
+  },
+  {
    "id": "PO139762",
    "nombre": "Nintendo Switch Lite Turquesa",
    "edicion": "",
@@ -674,6 +690,107 @@
   }
  ],
  "listas": [
+  {
+   "titulo": "PS2",
+   "juegos": [
+    {
+     "id": "PO230331",
+     "nombre": "007 Nightfire PS2 (NL)",
+     "edicion": "",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "PS2",
+     "url": "https://www.awin1.com/pclick.php?p=46680819603&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=193143",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/127415-specific_photo1.jpg?20260128102715",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO118167",
+     "nombre": "Stolen PS2",
+     "edicion": "inglesa",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "PS2",
+     "url": "https://www.awin1.com/pclick.php?p=45279401222&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=57665",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/14892-specific_photo1.jpg?20260714103414",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO0343",
+     "nombre": "Harly Davidson Motor Cycles PS2",
+     "edicion": "española",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "PS2",
+     "url": "https://www.awin1.com/pclick.php?p=41040557204&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=1682",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/12807-specific_photo1.png?00000000000000",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO136675",
+     "nombre": "Vietcong Purple Haze PS2",
+     "edicion": "inglesa",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "PS2",
+     "url": "https://www.awin1.com/pclick.php?p=41040551291&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=90514",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/156562-specific_photo1.jpg?20260714113350",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO249066",
+     "nombre": "Dalmatians 3 PS2",
+     "edicion": "inglesa",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "PS2",
+     "url": "https://www.awin1.com/pclick.php?p=46120925680&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=212681",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/57437-specific_photo1.jpg?20260925124718",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO3633",
+     "nombre": "Zoo Puzzle PS2",
+     "edicion": "española",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "PS2",
+     "url": "https://www.awin1.com/pclick.php?p=43478281321&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=29975",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/34149-specific_photo1.jpg?20260224100106",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO21269",
+     "nombre": "Sbk 09 PS2",
+     "edicion": "española",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "PS2",
+     "url": "https://www.awin1.com/pclick.php?p=43662191520&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=40067",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/27937-specific_photo1.jpg?00000000000000",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO169852",
+     "nombre": "Stock Car Speddway PS2",
+     "edicion": "inglesa",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "PS2",
+     "url": "https://www.awin1.com/pclick.php?p=41040552016&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=127981",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/192142-specific_photo1.jpg?20231130133345",
+     "categoria": "Videojuego"
+    }
+   ]
+  },
   {
    "titulo": "RETRO",
    "juegos": [
