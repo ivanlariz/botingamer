@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "65382",
+  "titulo": "Dungeons & Dragons: Dark Alliance Edición Day One",
+  "precio": 9.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-65382)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdungeons-dragons-dark-alliance-edicion-day-one%2F65382)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/PJCN-YWZ6313449-fullhd_w1920_h1080_q75-ps4dungeonsdragonsdarkalliance-1615909911.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "4020628701352",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "18366b81",
+  "slug": "dungeons-dragons-dark-alliance-edicion-day-one-18366b81",
+  "fotos": [
+   "https://assets.wakkap.com/image/60be214345fe54000f01f6de/xbxsdal.jpeg"
+  ],
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 67,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T05:48:31.401502+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 19.91,
+  "puntos": 203.7,
+  "publicado": "2026-12-23T17:18:34.402950+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "3665962014068",
   "titulo": "El Zorro The Chronicles PS5 (SP)",
@@ -17631,32 +17668,5 @@
   "ahorro": 35.0,
   "puntos": 146.9,
   "publicado": "2026-12-08T19:24:15.065246+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "69496",
-  "titulo": "Maquillaje Resident Evil Kit \"Zombie\"",
-  "precio": 49.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-69496)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmaquillaje-resident-evil-kit-zombie%2F69496)",
-  "precio_antes": 84.95,
-  "imagen": "https://static.xtralife.com/conversions/3MC1-KJYJ390713-fullhd_w1920_h1080_q75-portadamakeup-1649159881.png",
-  "categoria": "Catálogo Merchandising",
-  "plataforma": "",
-  "ean": "0764294502304",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6c93ed4f",
-  "slug": "maquillaje-resident-evil-kit-zombie-6c93ed4f",
-  "precio_ref": 84.95,
-  "ref": "pvp",
-  "descuento": 41,
-  "minimo_historico": false,
-  "visto": "2026-12-08T09:03:36.549955+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 34.96,
-  "puntos": 146.9,
-  "publicado": "2026-12-08T19:18:37.847578+01:00"
  }
 ]
