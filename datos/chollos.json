@@ -1,6 +1,33 @@
 [
  {
   "tienda": "Amazon",
+  "id_tienda": "B0DWFSLF8R",
+  "titulo": "SteelSeries Apex Pro – Teclado Gaming Magnético Mini con Switches OmniPoint 3.0, Actuación Ajustable, Features Exclusivas Rapid Trigger + Rapid Tap + Quickset, Pantalla OLED (Layout US-QWERTY)",
+  "precio": 114.25,
+  "url_afiliado": "https://www.amazon.es/dp/B0DWFSLF8R?tag=botingamer-21",
+  "precio_antes": 181.81,
+  "imagen": "https://m.media-amazon.com/images/I/61aNMxBfK6L._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "24559b52",
+  "slug": "steelseries-apex-pro-teclado-gaming-magnetico-mini-con-switc-24559b52",
+  "precio_ref": 181.81,
+  "ref": "pvp",
+  "descuento": 37,
+  "minimo_historico": true,
+  "visto": "2026-12-22T22:35:28.959499+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 67.56,
+  "puntos": 156.4,
+  "publicado": "2026-12-23T10:36:10.902993+01:00"
+ },
+ {
+  "tienda": "Amazon",
   "id_tienda": "B083M9CBD5",
   "titulo": "SteelSeries Apex 3 - Teclado RGB para gaming - Iluminación RGB de 10 zonas - Resistencia al agua IP32 - Reposamuñecas magnético superior - Teclado QWERTZ Alemán",
   "precio": 35.2,
@@ -17557,39 +17584,5 @@
   "ahorro": 49.01,
   "puntos": 148.7,
   "publicado": "2026-12-08T14:48:23.546993+01:00"
- },
- {
-  "tienda": "PCbox",
-  "id_tienda": "96265",
-  "titulo": "SISTEMA DE REFRIGERACION LIQUIDA ASUS PARA CPU TUF GAMING LC III 360 ARGB",
-  "precio": 99.21,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-96265)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2F90rc0191-b0eay0-sistema-de-refrigeracion-liquida-asus-para-cpu-tuf-gaming-lc-ii)",
-  "precio_antes": 99.21,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4114004/90RC0191-B0EAY0_IMG_DEF.jpg?v=639201414696300000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4711387929070",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e1860757",
-  "slug": "sistema-de-refrigeracion-liquida-asus-para-cpu-tuf-gaming-lc-e1860757",
-  "precio_ref": 129.53,
-  "ref": "tienda",
-  "descuento": 23,
-  "tienda_ref": "Beep",
-  "otras": [
-   [
-    "Beep",
-    129.53
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-08T11:11:51.115410+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 30.32,
-  "puntos": 79.2,
-  "publicado": "2026-12-08T14:33:55.732111+01:00"
  }
 ]
