@@ -11,7 +11,7 @@
     "precio": 8.99,
     "descuento": 82,
     "imagen": "https://gaming-cdn.com/images/products/15004/616x353/ea-sports-fc-24-5900-fc-points-5900-fc-pc-juego-ea-app-cover.jpg?v=1718719089",
-    "visto": "2026-12-18T20:19:47.836581+00:00"
+    "visto": "2026-12-23T04:18:47.771360+00:00"
    }
   }
  },
@@ -27,24 +27,13 @@
     "precio": 14.99,
     "descuento": 79,
     "imagen": "https://gaming-cdn.com/images/products/21925/616x353/spellcasters-chronicles-architect-pack-pc-steam-cover.jpg?v=1772191078",
-    "visto": "2026-12-23T04:03:27.714931+00:00"
+    "visto": "2026-12-23T04:18:47.771706+00:00"
    }
   }
  },
  "gotham-knights": {
   "nombre": "Gotham Knights",
   "ofertas": {
-   "620409af": {
-    "clave": "620409af",
-    "slug": "gotham-knights-xbox-series-x-s-620409af",
-    "titulo": "Gotham Knights - XBOX Series X|S",
-    "tienda": "Instant Gaming",
-    "plataforma": "Xbox Series",
-    "precio": 9.99,
-    "descuento": 87,
-    "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180",
-    "visto": "2026-12-23T04:03:27.714975+00:00"
-   },
    "c86ade0b": {
     "clave": "c86ade0b",
     "slug": "gotham-knights-edicion-deluxe-c86ade0b",
@@ -54,7 +43,18 @@
     "precio": 39.95,
     "descuento": 56,
     "imagen": "https://static.xtralife.com/conversions/RJC5-757W394806-fullhd_w1920_h1080_q75-portadagothamxboxseriesdeluxeedition-1652181595.png",
-    "visto": "2026-12-23T04:03:27.269880+00:00"
+    "visto": "2026-12-23T04:18:47.424618+00:00"
+   },
+   "620409af": {
+    "clave": "620409af",
+    "slug": "gotham-knights-xbox-series-x-s-620409af",
+    "titulo": "Gotham Knights - XBOX Series X|S",
+    "tienda": "Instant Gaming",
+    "plataforma": "Xbox Series",
+    "precio": 9.99,
+    "descuento": 87,
+    "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180",
+    "visto": "2026-12-19T08:36:49.629480+00:00"
    }
   }
  },
@@ -70,7 +70,7 @@
     "precio": 9.99,
     "descuento": 88,
     "imagen": "https://gaming-cdn.com/images/products/9901/616x353/battlefield-2042-cross-gen-ultimate-cross-gen-ultimate-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739373913",
-    "visto": "2026-12-18T19:34:15.820475+00:00"
+    "visto": "2026-12-23T04:18:47.771656+00:00"
    }
   }
  },
@@ -86,7 +86,7 @@
     "precio": 9.95,
     "descuento": 72,
     "imagen": "https://static.xtralife.com/conversions/RJC5-KQP5269061-fullhd_w1920_h1080_q75-ps5justdance2021-1598456626.png",
-    "visto": "2026-12-23T04:03:27.266654+00:00"
+    "visto": "2026-12-23T04:18:47.422132+00:00"
    }
   }
  },
@@ -102,7 +102,7 @@
     "precio": 19.99,
     "descuento": 65,
     "imagen": "https://static.xtralife.com/conversions/Y3C1-QPM7462125-fullhd_w1920_h1080_q75-switchletssing24micro-1694161594.png",
-    "visto": "2026-12-23T04:03:27.353534+00:00"
+    "visto": "2026-12-23T04:18:47.487949+00:00"
    }
   }
  },
@@ -118,7 +118,7 @@
     "precio": 19.99,
     "descuento": 65,
     "imagen": "https://static.xtralife.com/conversions/4MCP-YPK7415878-fullhd_w1920_h1080_q75-letssing2023ps5micros-1664463730.png",
-    "visto": "2026-12-23T04:03:27.320458+00:00"
+    "visto": "2026-12-23T04:18:47.462639+00:00"
    },
    "9d2f4498": {
     "clave": "9d2f4498",
@@ -129,7 +129,7 @@
     "precio": 9.99,
     "descuento": 73,
     "imagen": "https://static.xtralife.com/conversions/7DC4-340X415860-fullhd_w1920_h1080_q75-letssing2023ps5-1664459354.png",
-    "visto": "2026-12-23T04:03:27.318670+00:00"
+    "visto": "2026-12-23T04:18:47.461335+00:00"
    }
   }
  },
@@ -145,7 +145,7 @@
     "precio": 13.99,
     "descuento": 69,
     "imagen": "https://static.xtralife.com/conversions/EMYC-QPRX233642-fullhd_w1920_h1080_q75-neverwinterxo-1559312253.png",
-    "visto": "2026-12-23T04:03:27.259360+00:00"
+    "visto": "2026-12-23T04:18:47.416584+00:00"
    }
   }
  },
@@ -161,7 +161,7 @@
     "precio": 17.99,
     "descuento": 49,
     "imagen": "https://static.xtralife.com/conversions/MYC3-KZZ0403590-fullhd_w1920_h1080_q75-xiiswitch-1656410838.png",
-    "visto": "2026-12-23T04:03:27.307269+00:00"
+    "visto": "2026-12-23T04:18:47.452556+00:00"
    },
    "11a1d67a": {
     "clave": "11a1d67a",
@@ -172,7 +172,7 @@
     "precio": 15.99,
     "descuento": 54,
     "imagen": "https://static.xtralife.com/conversions/2MCP-8N7R403588-fullhd_w1920_h1080_q75-xiips5-1656410838.png",
-    "visto": "2026-12-23T04:03:27.303317+00:00"
+    "visto": "2026-12-23T04:18:47.449672+00:00"
    },
    "6d5df435": {
     "clave": "6d5df435",
@@ -183,7 +183,7 @@
     "precio": 13.95,
     "descuento": 69,
     "imagen": "https://static.xtralife.com/conversions/60CY-N220263648-fullhd_w1920_h1080_q75-xboxxiiilimited-1591785746.png",
-    "visto": "2026-12-23T04:03:27.261217+00:00"
+    "visto": "2026-12-23T04:18:47.417933+00:00"
    }
   }
  },
@@ -199,7 +199,7 @@
     "precio": 19.99,
     "descuento": 64,
     "imagen": "https://static.xtralife.com/conversions/JQCP-MWYN325413-fullhd_w1920_h1080_q75-ps5lostjudgment-1620633360.png",
-    "visto": "2026-12-23T04:03:27.276422+00:00"
+    "visto": "2026-12-23T04:18:47.429738+00:00"
    },
    "9fbe1970": {
     "clave": "9fbe1970",
@@ -226,7 +226,7 @@
     "precio": 9.99,
     "descuento": 80,
     "imagen": "https://gaming-cdn.com/images/products/13400/616x353/dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739359692",
-    "visto": "2026-12-19T09:33:59.878721+00:00"
+    "visto": "2026-12-23T04:18:47.771417+00:00"
    },
    "ec066003": {
     "clave": "ec066003",
@@ -253,7 +253,7 @@
     "precio": 29.99,
     "descuento": 62,
     "imagen": "https://static.xtralife.com/conversions/89CX-9RQ9299580-fullhd_w1920_h1080_q75-ps4back4blooddeluxe-1608292399.png",
-    "visto": "2026-12-23T04:03:27.275080+00:00"
+    "visto": "2026-12-23T04:18:47.428632+00:00"
    },
    "b2bf4a84": {
     "clave": "b2bf4a84",
@@ -264,7 +264,7 @@
     "precio": 29.99,
     "descuento": 62,
     "imagen": "https://static.xtralife.com/conversions/NMCX-9QR6299584-fullhd_w1920_h1080_q75-ps5back4deaddeluxe-1608293252.png",
-    "visto": "2026-12-23T04:03:27.273793+00:00"
+    "visto": "2026-12-23T04:18:47.427653+00:00"
    },
    "c63a7e0d": {
     "clave": "c63a7e0d",
@@ -275,7 +275,7 @@
     "precio": 12.99,
     "descuento": 77,
     "imagen": "https://static.xtralife.com/conversions/98CX-J1ZR299579-fullhd_w1920_h1080_q75-ps5back4dead-1608292399.png",
-    "visto": "2026-12-23T04:03:27.273232+00:00"
+    "visto": "2026-12-23T04:18:47.427241+00:00"
    }
   }
  },
@@ -291,7 +291,7 @@
     "precio": 24.95,
     "descuento": 64,
     "imagen": "https://static.xtralife.com/conversions/7DC7-15RN590612-fullhd_w1920_h1080_q75-nba-2k25-cover-1729195411.png",
-    "visto": "2026-12-23T04:03:27.441492+00:00"
+    "visto": "2026-12-23T04:18:47.553882+00:00"
    }
   }
  },
@@ -307,7 +307,7 @@
     "precio": 12.99,
     "descuento": 71,
     "imagen": "https://static.xtralife.com/conversions/PJC3-D69R508076-fullhd_w1920_h1080_q75-flinttreasureps5-1712313240.png",
-    "visto": "2026-12-23T04:03:27.377427+00:00"
+    "visto": "2026-12-23T04:18:47.505759+00:00"
    }
   }
  },
@@ -323,7 +323,7 @@
     "precio": 16.99,
     "descuento": 69,
     "imagen": "https://static.xtralife.com/conversions/KXC7-K377417231-fullhd_w1920_h1080_q75-xboxwanteddead-1665494843.png",
-    "visto": "2026-12-23T04:03:27.315652+00:00"
+    "visto": "2026-12-23T04:18:47.458965+00:00"
    }
   }
  },
@@ -339,7 +339,7 @@
     "precio": 99.99,
     "descuento": 55,
     "imagen": "https://static.xtralife.com/conversions/WJCQ-P4Z4446334-fullhd_w1920_h1080_q75-streetfighter6collectorportada-1681989282.png",
-    "visto": "2026-12-23T04:03:27.329816+00:00"
+    "visto": "2026-12-23T04:18:47.469815+00:00"
    },
    "72e9337d": {
     "clave": "72e9337d",
@@ -366,7 +366,7 @@
     "precio": 14.99,
     "descuento": 73,
     "imagen": "https://static.xtralife.com/conversions/MYCX-4Z58584279-fullhd_w1920_h1080_q75-ps4yakuzalikeadragongaiden-1727350764.png",
-    "visto": "2026-12-23T04:03:27.285273+00:00"
+    "visto": "2026-12-23T04:18:47.436325+00:00"
    }
   }
  },
@@ -420,7 +420,7 @@
     "precio": 99.99,
     "descuento": 64,
     "imagen": "https://static.xtralife.com/conversions/MYC3-Q253460857-fullhd_w1920_h1080_q75-tekken8collectorcontent-1692804309.png",
-    "visto": "2026-12-23T04:03:27.350701+00:00"
+    "visto": "2026-12-23T04:18:47.485828+00:00"
    },
    "1e18736a": {
     "clave": "1e18736a",
@@ -447,7 +447,7 @@
     "precio": 42.95,
     "descuento": 39,
     "imagen": "https://static.xtralife.com/conversions/MYC3-44MM345875-fullhd_w1920_h1080_q75-xboxbeyondskyutopia2-1630656546.png",
-    "visto": "2026-12-23T04:03:27.283604+00:00"
+    "visto": "2026-12-23T04:18:47.435016+00:00"
    },
    "f3c2e43d": {
     "clave": "f3c2e43d",
@@ -458,24 +458,13 @@
     "precio": 39.95,
     "descuento": 72,
     "imagen": "https://static.xtralife.com/conversions/RJC5-RR4W345878-fullhd_w1920_h1080_q75-ps4beyondskyutopia2-1630656547.png",
-    "visto": "2026-12-23T04:03:27.280527+00:00"
+    "visto": "2026-12-23T04:18:47.432703+00:00"
    }
   }
  },
  "exoprimal": {
   "nombre": "Exoprimal",
   "ofertas": {
-   "cf09f269": {
-    "clave": "cf09f269",
-    "slug": "exoprimal-cf09f269",
-    "titulo": "Exoprimal",
-    "tienda": "Xtralife",
-    "plataforma": "PS5",
-    "precio": 19.99,
-    "descuento": 56,
-    "imagen": "https://static.xtralife.com/conversions/JQCP-KR62456726-fullhd_w1920_h1080_q75-ps5exoprimal-1688369927.png",
-    "visto": "2026-12-23T04:03:27.291337+00:00"
-   },
    "0e3685b5": {
     "clave": "0e3685b5",
     "slug": "exoprimal-xbox-one-xbox-series-x-s-0e3685b5",
@@ -485,7 +474,18 @@
     "precio": 14.99,
     "descuento": 75,
     "imagen": "https://gaming-cdn.com/images/products/13905/616x353/exoprimal-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739358080",
-    "visto": "2026-12-19T13:04:16.928268+00:00"
+    "visto": "2026-12-23T04:18:47.771631+00:00"
+   },
+   "cf09f269": {
+    "clave": "cf09f269",
+    "slug": "exoprimal-cf09f269",
+    "titulo": "Exoprimal",
+    "tienda": "Xtralife",
+    "plataforma": "PS5",
+    "precio": 19.99,
+    "descuento": 56,
+    "imagen": "https://static.xtralife.com/conversions/JQCP-KR62456726-fullhd_w1920_h1080_q75-ps5exoprimal-1688369927.png",
+    "visto": "2026-12-23T04:18:47.440838+00:00"
    }
   }
  },
@@ -501,7 +501,7 @@
     "precio": 14.99,
     "descuento": 70,
     "imagen": "https://gaming-cdn.com/images/products/17983/616x353/lego-horizon-adventures-digital-deluxe-edition-digital-deluxe-edition-pc-juego-steam-us-ca-cover.jpg?v=1731918412",
-    "visto": "2026-12-23T04:03:27.714864+00:00"
+    "visto": "2026-12-23T04:18:47.771444+00:00"
    }
   }
  },
@@ -517,7 +517,7 @@
     "precio": 69.95,
     "descuento": 53,
     "imagen": "https://static.xtralife.com/conversions/MYC3-R8XD406128-fullhd_w1920_h1080_q75-switchoddworldsoulstormcollector-1657792253.png",
-    "visto": "2026-12-23T04:03:27.307737+00:00"
+    "visto": "2026-12-23T04:18:47.452899+00:00"
    },
    "5383729a": {
     "clave": "5383729a",
@@ -544,7 +544,7 @@
     "precio": 99.99,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/0MCW-5K4R476046-fullhd_w1920_h1080_q75-southparksnowdaycollector-1706630432.png",
-    "visto": "2026-12-23T04:03:27.370063+00:00"
+    "visto": "2026-12-23T04:18:47.500463+00:00"
    },
    "0db11e6c": {
     "clave": "0db11e6c",
@@ -555,7 +555,7 @@
     "precio": 99.99,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/0MCW-5K4R476046-fullhd_w1920_h1080_q75-southparksnowdaycollector-1706630432.png",
-    "visto": "2026-12-23T04:03:27.367695+00:00"
+    "visto": "2026-12-23T04:18:47.498591+00:00"
    },
    "43e10dcb": {
     "clave": "43e10dcb",
@@ -566,7 +566,7 @@
     "precio": 99.99,
     "descuento": 33,
     "imagen": "https://static.xtralife.com/conversions/0MCW-5K4R476046-fullhd_w1920_h1080_q75-southparksnowdaycollector-1706630432.png",
-    "visto": "2026-12-23T04:03:27.360864+00:00"
+    "visto": "2026-12-23T04:18:47.493518+00:00"
    },
    "c381c2f5": {
     "clave": "c381c2f5",
@@ -577,7 +577,7 @@
     "precio": 99.99,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/0MCW-5K4R476046-fullhd_w1920_h1080_q75-southparksnowdaycollector-1706630432.png",
-    "visto": "2026-12-23T04:03:27.358129+00:00"
+    "visto": "2026-12-23T04:18:47.491482+00:00"
    }
   }
  },
@@ -593,7 +593,7 @@
     "precio": 24.95,
     "descuento": 62,
     "imagen": "https://static.xtralife.com/conversions/JQC5-NQ2Y594007-fullhd_w1920_h1080_q75-ps5endermagnolias-1730886456.png",
-    "visto": "2026-12-23T04:03:27.450134+00:00"
+    "visto": "2026-12-23T04:18:47.560473+00:00"
    },
    "74096172": {
     "clave": "74096172",
@@ -604,7 +604,7 @@
     "precio": 24.95,
     "descuento": 62,
     "imagen": "https://static.xtralife.com/conversions/2MC4-0XK5594008-fullhd_w1920_h1080_q75-switchendermagnolia-1730886456.png",
-    "visto": "2026-12-23T04:03:27.450100+00:00"
+    "visto": "2026-12-23T04:18:47.560441+00:00"
    }
   }
  },
@@ -620,7 +620,7 @@
     "precio": 24.95,
     "descuento": 62,
     "imagen": "https://static.xtralife.com/conversions/2MC4-XDYQ654182-fullhd_w1920_h1080_q75-life-is-strange-collection-edition-ps5-portada-1752654060.png",
-    "visto": "2026-12-23T04:03:27.512751+00:00"
+    "visto": "2026-12-23T04:18:47.607729+00:00"
    }
   }
  },
@@ -636,7 +636,7 @@
     "precio": 14.99,
     "descuento": 67,
     "imagen": "https://static.xtralife.com/conversions/60CY-Z062415596-fullhd_w1920_h1080_q75-alfredhitchcocklimitadaswitch-1664293039.png",
-    "visto": "2026-12-23T04:03:27.304873+00:00"
+    "visto": "2026-12-23T04:18:47.450807+00:00"
    }
   }
  },
@@ -652,7 +652,7 @@
     "precio": 14.99,
     "descuento": 67,
     "imagen": "https://static.xtralife.com/conversions/NMCX-3Y6D453249-fullhd_w1920_h1080_q75-harvestmoonps4-1686045748.png",
-    "visto": "2026-12-23T04:03:27.331176+00:00"
+    "visto": "2026-12-23T04:18:47.470873+00:00"
    },
    "7d6dbb03": {
     "clave": "7d6dbb03",
@@ -663,7 +663,7 @@
     "precio": 21.95,
     "descuento": 51,
     "imagen": "https://static.xtralife.com/conversions/98CX-MW43453244-fullhd_w1920_h1080_q75-harvestmoonps5-1686043971.png",
-    "visto": "2026-12-23T04:03:27.320423+00:00"
+    "visto": "2026-12-23T04:18:47.462611+00:00"
    }
   }
  },
@@ -679,7 +679,7 @@
     "precio": 19.99,
     "descuento": 64,
     "imagen": "https://static.xtralife.com/conversions/98CX-44D2345903-fullhd_w1920_h1080_q75-ps5disciples-1630665289.png",
-    "visto": "2026-12-23T04:03:27.278966+00:00"
+    "visto": "2026-12-23T04:18:47.431566+00:00"
    }
   }
  },
@@ -695,7 +695,7 @@
     "precio": 19.99,
     "descuento": 64,
     "imagen": "https://static.xtralife.com/conversions/5RC8-7Z0X388723-fullhd_w1920_h1080_q75-ps5relayer-1648034109.png",
-    "visto": "2026-12-23T04:03:27.295528+00:00"
+    "visto": "2026-12-23T04:18:47.443913+00:00"
    },
    "ac7323ae": {
     "clave": "ac7323ae",
@@ -706,7 +706,7 @@
     "precio": 17.95,
     "descuento": 66,
     "imagen": "https://static.xtralife.com/conversions/1MCQ-ZJ6P388722-fullhd_w1920_h1080_q75-ps4relayer-1648034109.png",
-    "visto": "2026-12-23T04:03:27.291596+00:00"
+    "visto": "2026-12-23T04:18:47.441032+00:00"
    },
    "2f078709": {
     "clave": "2f078709",
@@ -733,7 +733,7 @@
     "precio": 19.99,
     "descuento": 64,
     "imagen": "https://static.xtralife.com/conversions/RJC5-Y3P9462678-fullhd_w1920_h1080_q75-finalfantasyxviirebirth-1694791619.png",
-    "visto": "2026-12-23T04:03:27.306051+00:00"
+    "visto": "2026-12-23T04:18:47.451686+00:00"
    }
   }
  },
@@ -749,7 +749,7 @@
     "precio": 19.99,
     "descuento": 64,
     "imagen": "https://static.xtralife.com/conversions/Y3C6-YW3K514948-fullhd_w1920_h1080_q75-testdriveps5-1719301982.png",
-    "visto": "2026-12-23T04:03:27.382605+00:00"
+    "visto": "2026-12-23T04:18:47.509742+00:00"
    }
   }
  },
@@ -765,7 +765,7 @@
     "precio": 19.99,
     "descuento": 62,
     "imagen": "https://static.xtralife.com/conversions/7DC4-XWZ9411236-fullhd_w1920_h1080_q75-atlasfallenps5-1666624479.png",
-    "visto": "2026-12-23T04:03:27.310958+00:00"
+    "visto": "2026-12-23T04:18:47.455416+00:00"
    }
   }
  },
@@ -781,7 +781,7 @@
     "precio": 13.99,
     "descuento": 65,
     "imagen": "https://static.xtralife.com/conversions/E60C-PQRP63387-fullhd_w1920_h1080_q75-E60CPQRP63387-original-portada20408-1537461721.png",
-    "visto": "2026-12-23T04:03:27.433481+00:00"
+    "visto": "2026-12-23T04:18:47.547700+00:00"
    }
   }
  },
@@ -797,7 +797,7 @@
     "precio": 99.99,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/89CR-K038594096-fullhd_w1920_h1080_q75-tekken6gambit-1730994334.png",
-    "visto": "2026-12-23T04:03:27.450196+00:00"
+    "visto": "2026-12-23T04:18:47.560528+00:00"
    }
   }
  },
@@ -813,7 +813,7 @@
     "precio": 29.99,
     "descuento": 57,
     "imagen": "https://gaming-cdn.com/images/products/6358/616x353/vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-cover.jpg?v=1780989267",
-    "visto": "2026-12-19T10:19:27.489683+00:00"
+    "visto": "2026-12-23T04:18:47.771576+00:00"
    }
   }
  },
@@ -829,7 +829,7 @@
     "precio": 32.95,
     "descuento": 40,
     "imagen": "https://static.xtralife.com/conversions/PJCN-MXX3417804-fullhd_w1920_h1080_q75-ps4clivenwrenchc-1665999570.png",
-    "visto": "2026-12-23T04:03:27.322651+00:00"
+    "visto": "2026-12-23T04:18:47.464269+00:00"
    },
    "192be669": {
     "clave": "192be669",
@@ -840,7 +840,7 @@
     "precio": 32.95,
     "descuento": 40,
     "imagen": "https://static.xtralife.com/conversions/KXC7-K11N417802-fullhd_w1920_h1080_q75-ps5clivenwrenchcollector-1665999570.png",
-    "visto": "2026-12-23T04:03:27.316164+00:00"
+    "visto": "2026-12-23T04:18:47.459387+00:00"
    },
    "5eaea21a": {
     "clave": "5eaea21a",
@@ -851,7 +851,7 @@
     "precio": 11.99,
     "descuento": 66,
     "imagen": "https://static.xtralife.com/conversions/ZJC2-MWW8417805-fullhd_w1920_h1080_q75-clivenwrenchestandarps4-1666172800.png",
-    "visto": "2026-12-23T04:03:27.313957+00:00"
+    "visto": "2026-12-23T04:18:47.457693+00:00"
    },
    "003d75f5": {
     "clave": "003d75f5",
@@ -878,7 +878,7 @@
     "precio": 11.99,
     "descuento": 66,
     "imagen": "https://static.xtralife.com/conversions/KXC7-QQ2J445814-fullhd_w1920_h1080_q75-goodbyeworld-1681891329.png",
-    "visto": "2026-12-23T04:03:27.336953+00:00"
+    "visto": "2026-12-23T04:18:47.475216+00:00"
    },
    "833f0d62": {
     "clave": "833f0d62",
@@ -905,7 +905,7 @@
     "precio": 16.99,
     "descuento": 62,
     "imagen": "https://static.xtralife.com/conversions/1MC2-PWQ4514524-fullhd_w1920_h1080_q75-looneytunesps4-1718790658.png",
-    "visto": "2026-12-23T04:03:27.385548+00:00"
+    "visto": "2026-12-23T04:18:47.512006+00:00"
    },
    "24fbd312": {
     "clave": "24fbd312",
@@ -916,7 +916,7 @@
     "precio": 17.99,
     "descuento": 60,
     "imagen": "https://static.xtralife.com/conversions/5RCJ-KQ8Z514525-fullhd_w1920_h1080_q75-looneytunesnsw-1718790658.png",
-    "visto": "2026-12-23T04:03:27.380468+00:00"
+    "visto": "2026-12-23T04:18:47.508079+00:00"
    }
   }
  },
@@ -932,7 +932,7 @@
     "precio": 19.99,
     "descuento": 60,
     "imagen": "https://static.xtralife.com/conversions/KXC2-NWW6474599-fullhd_w1920_h1080_q75-ps5underthenightinbrithceles-1705318615.png",
-    "visto": "2026-12-23T04:03:27.361736+00:00"
+    "visto": "2026-12-23T04:18:47.494229+00:00"
    }
   }
  },
@@ -964,7 +964,7 @@
     "precio": 12.99,
     "descuento": 52,
     "imagen": "https://static.xtralife.com/conversions/JQCP-Z37K380840-fullhd_w1920_h1080_q75-ps4breathedge-1643883833.png",
-    "visto": "2026-12-23T04:03:27.290863+00:00"
+    "visto": "2026-12-23T04:18:47.440503+00:00"
    },
    "9bd2cd5e": {
     "clave": "9bd2cd5e",
@@ -975,7 +975,7 @@
     "precio": 9.99,
     "descuento": 67,
     "imagen": "https://static.xtralife.com/conversions/ZJC2-N37P380839-fullhd_w1920_h1080_q75-ps5breathedge-1643883833.png",
-    "visto": "2026-12-23T04:03:27.288199+00:00"
+    "visto": "2026-12-23T04:18:47.438411+00:00"
    }
   }
  },
@@ -991,7 +991,7 @@
     "precio": 22.95,
     "descuento": 58,
     "imagen": "https://static.xtralife.com/conversions/5RC8-RMNW447101-fullhd_w1920_h1080_q75-plateupps5coleccionista-1682330099.png",
-    "visto": "2026-12-23T04:03:27.330624+00:00"
+    "visto": "2026-12-23T04:18:47.470468+00:00"
    }
   }
  },
@@ -1007,7 +1007,7 @@
     "precio": 14.99,
     "descuento": 62,
     "imagen": "https://static.xtralife.com/conversions/JQCP-0M76270482-fullhd_w1920_h1080_q75-switchlolsurpries-1600251313.png",
-    "visto": "2026-12-23T04:03:27.273374+00:00"
+    "visto": "2026-12-23T04:18:47.427351+00:00"
    }
   }
  },
@@ -1023,7 +1023,7 @@
     "precio": 17.99,
     "descuento": 60,
     "imagen": "https://static.xtralife.com/conversions/PJC3-9RWX642955-fullhd_w1920_h1080_q75-hotdps5v2-1745831729.png",
-    "visto": "2026-12-23T04:03:27.433349+00:00"
+    "visto": "2026-12-23T04:18:47.547603+00:00"
    }
   }
  },
@@ -1039,7 +1039,7 @@
     "precio": 17.99,
     "descuento": 60,
     "imagen": "https://static.xtralife.com/conversions/D9CQ-DPQ9595855-fullhd_w1920_h1080_q75-asterix-y-obelix-xxl2-ps5-portada-1731601873.png",
-    "visto": "2026-12-23T04:03:27.433545+00:00"
+    "visto": "2026-12-23T04:18:47.547748+00:00"
    }
   }
  },
@@ -1055,7 +1055,7 @@
     "precio": 19.99,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/KXC7-63M9395986-fullhd_w1920_h1080_q75-portadaheroland-1652961099.png",
-    "visto": "2026-12-23T04:03:27.304397+00:00"
+    "visto": "2026-12-23T04:18:47.450459+00:00"
    },
    "97559d9e": {
     "clave": "97559d9e",
@@ -1066,7 +1066,7 @@
     "precio": 12.99,
     "descuento": 63,
     "imagen": "https://static.xtralife.com/conversions/JQCP-1DNN465377-fullhd_w1920_h1080_q75-herolandpackps4-1697800666.png",
-    "visto": "2026-12-23T04:03:27.264058+00:00"
+    "visto": "2026-12-23T04:18:47.420154+00:00"
    }
   }
  },
@@ -1082,7 +1082,7 @@
     "precio": 17.99,
     "descuento": 49,
     "imagen": "https://static.xtralife.com/conversions/89CX-7Q69415190-fullhd_w1920_h1080_q75-curseofthesearatsps5-1663941325.png",
-    "visto": "2026-12-23T04:03:27.314869+00:00"
+    "visto": "2026-12-23T04:18:47.458391+00:00"
    },
    "c0bc5c51": {
     "clave": "c0bc5c51",
@@ -1093,7 +1093,7 @@
     "precio": 12.99,
     "descuento": 63,
     "imagen": "https://static.xtralife.com/conversions/3MC1-6N9J415199-fullhd_w1920_h1080_q75-curseofthesearatsswitch-1663946862.png",
-    "visto": "2026-12-23T04:03:27.311367+00:00"
+    "visto": "2026-12-23T04:18:47.455718+00:00"
    }
   }
  },
@@ -1109,7 +1109,7 @@
     "precio": 12.99,
     "descuento": 63,
     "imagen": "https://static.xtralife.com/conversions/MYCX-33JR479924-fullhd_w1920_h1080_q75-ps5rugrats-1709913711.png",
-    "visto": "2026-12-23T04:03:27.371133+00:00"
+    "visto": "2026-12-23T04:18:47.501245+00:00"
    },
    "8ad68bfc": {
     "clave": "8ad68bfc",
@@ -1120,7 +1120,7 @@
     "precio": 17.99,
     "descuento": 49,
     "imagen": "https://static.xtralife.com/conversions/1MC2-QQND479925-fullhd_w1920_h1080_q75-switchrugrats-1709913717.png",
-    "visto": "2026-12-23T04:03:27.366818+00:00"
+    "visto": "2026-12-23T04:18:47.497940+00:00"
    }
   }
  },
@@ -1136,7 +1136,7 @@
     "precio": 12.99,
     "descuento": 63,
     "imagen": "https://static.xtralife.com/conversions/4MC6-7W9K603861-fullhd_w1920_h1080_q75-care-bears-unlock-the-magic-ps5-portada-1732876581.png",
-    "visto": "2026-12-23T04:03:27.464235+00:00"
+    "visto": "2026-12-23T04:18:47.570735+00:00"
    }
   }
  },
@@ -1152,7 +1152,7 @@
     "precio": 49.95,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/3MC1-3D9D445209-fullhd_w1920_h1080_q75-mrcoocoleccionistaps5-1681807466.png",
-    "visto": "2026-12-23T04:03:27.328733+00:00"
+    "visto": "2026-12-23T04:18:47.468879+00:00"
    },
    "209b7ef2": {
     "clave": "209b7ef2",
@@ -1163,7 +1163,7 @@
     "precio": 64.95,
     "descuento": 35,
     "imagen": "https://static.xtralife.com/conversions/ZJC2-PM7P445211-fullhd_w1920_h1080_q75-mrcoocoleccionistaswitch-1681807637.png",
-    "visto": "2026-12-23T04:03:27.326052+00:00"
+    "visto": "2026-12-23T04:18:47.466893+00:00"
    }
   }
  },
@@ -1179,7 +1179,7 @@
     "precio": 26.95,
     "descuento": 55,
     "imagen": "https://static.xtralife.com/conversions/MYCX-611N626699-fullhd_w1920_h1080_q75-ps5sonicwingsreunion-1736264538.png",
-    "visto": "2026-12-23T04:03:27.476181+00:00"
+    "visto": "2026-12-23T04:18:47.579630+00:00"
    }
   }
  },
@@ -1195,7 +1195,7 @@
     "precio": 29.95,
     "descuento": 54,
     "imagen": "https://static.xtralife.com/conversions/MYC3-4NXJ344180-fullhd_w1920_h1080_q75-xsx-call-of-duty-vanguard-1629450030.png",
-    "visto": "2026-12-23T04:03:27.283202+00:00"
+    "visto": "2026-12-23T04:18:47.434696+00:00"
    }
   }
  },
@@ -1211,7 +1211,7 @@
     "precio": 29.95,
     "descuento": 54,
     "imagen": "https://static.xtralife.com/conversions/0MCD-XXQM423829-fullhd_w1920_h1080_q75-mugensoulsswitch-1669305825.png",
-    "visto": "2026-12-23T04:03:27.321037+00:00"
+    "visto": "2026-12-23T04:18:47.463083+00:00"
    }
   }
  },
@@ -1227,7 +1227,7 @@
     "precio": 29.95,
     "descuento": 54,
     "imagen": "https://static.xtralife.com/conversions/3MC2-6Q13644245-fullhd_w1920_h1080_q75-assaultsuitsvalken-nsw-1747057110.png",
-    "visto": "2026-12-23T04:03:27.421904+00:00"
+    "visto": "2026-12-23T04:18:47.538966+00:00"
    }
   }
  },
@@ -1243,7 +1243,7 @@
     "precio": 18.99,
     "descuento": 58,
     "imagen": "https://static.xtralife.com/conversions/1MC2-49R0585571-fullhd_w1920_h1080_q75-honkai-star-rail-ps5-portada-1728038930.png",
-    "visto": "2026-12-23T04:03:27.363587+00:00"
+    "visto": "2026-12-23T04:18:47.495591+00:00"
    }
   }
  },
@@ -1259,7 +1259,7 @@
     "precio": 9.99,
     "descuento": 64,
     "imagen": "https://gaming-cdn.com/images/products/14683/616x353/the-expanse-a-telltale-series-deluxe-edition-deluxe-edition-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1749408972",
-    "visto": "2026-12-23T04:03:27.715016+00:00"
+    "visto": "2026-12-19T17:03:45.848247+00:00"
    }
   }
  },
@@ -1275,7 +1275,7 @@
     "precio": 39.95,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/60CN-3K5K577130-fullhd_w1920_h1080_q75-hunterxhunternenimpactnsw-portada-1724773507.png",
-    "visto": "2026-12-23T04:03:27.419658+00:00"
+    "visto": "2026-12-23T04:18:47.537289+00:00"
    }
   }
  },
@@ -1291,7 +1291,7 @@
     "precio": 19.99,
     "descuento": 64,
     "imagen": "https://static.xtralife.com/conversions/RJC8-MXZ1656734-fullhd_w1920_h1080_q75-battlefied6-ps5-1754032666.png",
-    "visto": "2026-12-23T04:03:27.515063+00:00"
+    "visto": "2026-12-23T04:18:47.609593+00:00"
    },
    "8b00f9d0": {
     "clave": "8b00f9d0",
@@ -1302,7 +1302,7 @@
     "precio": 19.99,
     "descuento": 64,
     "imagen": "https://static.xtralife.com/conversions/5RCJ-W7RZ656733-fullhd_w1920_h1080_q75-battlefied6-xx-1754033739.png",
-    "visto": "2026-12-23T04:03:27.515028+00:00"
+    "visto": "2026-12-23T04:18:47.609494+00:00"
    },
    "ea5b5bd1": {
     "clave": "ea5b5bd1",
@@ -1313,7 +1313,7 @@
     "precio": 36.95,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/XJC8-MWP9656744-fullhd_w1920_h1080_q75-battlefied6phantom-ps5-1754032645.png",
-    "visto": "2026-12-23T04:03:27.514945+00:00"
+    "visto": "2026-12-23T04:18:47.609443+00:00"
    },
    "2054b638": {
     "clave": "2054b638",
@@ -1324,7 +1324,7 @@
     "precio": 36.95,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/QJCW-M23R656743-fullhd_w1920_h1080_q75-battlefied6phantom-xx-1754033695.png",
-    "visto": "2026-12-23T04:03:27.514908+00:00"
+    "visto": "2026-12-23T04:18:47.609415+00:00"
    }
   }
  },
@@ -1340,7 +1340,7 @@
     "precio": 13.99,
     "descuento": 60,
     "imagen": "https://static.xtralife.com/conversions/MYC3-KR9Q401851-fullhd_w1920_h1080_q75-potionpermitswitchpng-1655385628.png",
-    "visto": "2026-12-23T04:03:27.312209+00:00"
+    "visto": "2026-12-23T04:18:47.456355+00:00"
    }
   }
  },
@@ -1356,7 +1356,7 @@
     "precio": 13.99,
     "descuento": 60,
     "imagen": "https://static.xtralife.com/conversions/3MC1-W716450158-fullhd_w1920_h1080_q75-pitufoskartss5-1683885427.png",
-    "visto": "2026-12-23T04:03:27.340627+00:00"
+    "visto": "2026-12-23T04:18:47.478055+00:00"
    }
   }
  },
@@ -1372,7 +1372,7 @@
     "precio": 29.95,
     "descuento": 52,
     "imagen": "https://static.xtralife.com/conversions/7DC4-K3Z2455755-fullhd_w1920_h1080_q75-fatesamurairemnants5-1687506833.png",
-    "visto": "2026-12-23T04:03:27.345570+00:00"
+    "visto": "2026-12-23T04:18:47.481872+00:00"
    },
    "bf03afae": {
     "clave": "bf03afae",
@@ -1410,7 +1410,7 @@
     "precio": 129.95,
     "descuento": 38,
     "imagen": "https://static.xtralife.com/conversions/ZJCQ-J330700236-fullhd_w1920_h1080_q75-thebloodofthedawnwalker-collector-pc-1777449575.png",
-    "visto": "2026-12-23T04:03:27.547213+00:00"
+    "visto": "2026-12-23T04:18:47.634107+00:00"
    },
    "18084ef8": {
     "clave": "18084ef8",
@@ -1421,7 +1421,7 @@
     "precio": 119.95,
     "descuento": 43,
     "imagen": "https://static.xtralife.com/conversions/RJC8-YW4X700164-fullhd_w1920_h1080_q75-thebloodofthedawnwalker-collector-s5-1777448240.png",
-    "visto": "2026-12-23T04:03:27.547176+00:00"
+    "visto": "2026-12-23T04:18:47.634075+00:00"
    },
    "2bdd0d68": {
     "clave": "2bdd0d68",
@@ -1432,7 +1432,7 @@
     "precio": 139.99,
     "descuento": 33,
     "imagen": "https://static.xtralife.com/conversions/0MCW-M97K700165-fullhd_w1920_h1080_q75-thebloodofthedawnwalker-collector-xx-1777448240.png",
-    "visto": "2026-12-23T04:03:27.547142+00:00"
+    "visto": "2026-12-23T04:18:47.634045+00:00"
    },
    "2cfb709d": {
     "clave": "2cfb709d",
@@ -1459,7 +1459,7 @@
     "precio": 19.99,
     "descuento": 56,
     "imagen": "https://static.xtralife.com/conversions/89CX-Q99Q460921-fullhd_w1920_h1080_q75-xboxoverpass2-1692890050.png",
-    "visto": "2026-12-23T04:03:27.346101+00:00"
+    "visto": "2026-12-23T04:18:47.482306+00:00"
    }
   }
  },
@@ -1475,7 +1475,7 @@
     "precio": 19.99,
     "descuento": 56,
     "imagen": "https://static.xtralife.com/conversions/5RC8-23PY456068-fullhd_w1920_h1080_q75-farmingsimulator22ps5-1687864367.png",
-    "visto": "2026-12-23T04:03:27.350858+00:00"
+    "visto": "2026-12-23T04:18:47.485945+00:00"
    }
   }
  },
@@ -1491,7 +1491,7 @@
     "precio": 19.99,
     "descuento": 56,
     "imagen": "https://static.xtralife.com/conversions/ZJC2-09X4454490-fullhd_w1920_h1080_q75-ps5justdance2024-1686729326.png",
-    "visto": "2026-12-23T04:03:27.359310+00:00"
+    "visto": "2026-12-23T04:18:47.492364+00:00"
    }
   }
  },
@@ -1507,7 +1507,7 @@
     "precio": 19.99,
     "descuento": 56,
     "imagen": "https://static.xtralife.com/conversions/ZJCQ-R8QX512600-fullhd_w1920_h1080_q75-xboxtourdefrance2024-1717582232.png",
-    "visto": "2026-12-23T04:03:27.380200+00:00"
+    "visto": "2026-12-23T04:18:47.507868+00:00"
    }
   }
  },
@@ -1523,7 +1523,7 @@
     "precio": 19.99,
     "descuento": 56,
     "imagen": "https://static.xtralife.com/conversions/WJC8-JP79595151-fullhd_w1920_h1080_q75-sifu-ps5-portada-1731083482.png",
-    "visto": "2026-12-23T04:03:27.433732+00:00"
+    "visto": "2026-12-23T04:18:47.547894+00:00"
    }
   }
  },
@@ -1539,7 +1539,7 @@
     "precio": 15.99,
     "descuento": 58,
     "imagen": "https://gaming-cdn.com/images/products/20130/616x353/little-big-adventure-twinsen-s-quest-digital-deluxe-edition-pc-steam-cover.jpg?v=1755532080",
-    "visto": "2026-12-23T04:03:27.714796+00:00"
+    "visto": "2026-12-23T04:18:47.771330+00:00"
    }
   }
  },
@@ -1582,7 +1582,7 @@
     "precio": 16.99,
     "descuento": 57,
     "imagen": "https://static.xtralife.com/conversions/PJCN-833Z458889-fullhd_w1920_h1080_q75-heavydutychallenges5-1690362707.png",
-    "visto": "2026-12-23T04:03:27.354305+00:00"
+    "visto": "2026-12-23T04:18:47.488536+00:00"
    }
   }
  },
@@ -1598,7 +1598,7 @@
     "precio": 16.99,
     "descuento": 57,
     "imagen": "https://static.xtralife.com/conversions/RJC8-JY8Q595853-fullhd_w1920_h1080_q75-asterix-y-obelix-xxl3-crystal-menhir-ps4-portada-1731601165.png",
-    "visto": "2026-12-23T04:03:27.433299+00:00"
+    "visto": "2026-12-23T04:18:47.547563+00:00"
    }
   }
  },
@@ -1614,7 +1614,7 @@
     "precio": 49.95,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/ZJCQ-R8PY512982-fullhd_w1920_h1080_q75-dredgeps5-1717756302.png",
-    "visto": "2026-12-23T04:03:27.379088+00:00"
+    "visto": "2026-12-23T04:18:47.507022+00:00"
    },
    "0ea91ebd": {
     "clave": "0ea91ebd",
@@ -1641,7 +1641,7 @@
     "precio": 7.99,
     "descuento": 65,
     "imagen": "https://gaming-cdn.com/images/products/20483/616x353/lumo-2-pc-steam-cover.jpg?v=1761026369",
-    "visto": "2026-12-23T04:03:27.714829+00:00"
+    "visto": "2026-12-23T04:18:47.771523+00:00"
    }
   }
  },
@@ -1657,7 +1657,7 @@
     "precio": 11.99,
     "descuento": 60,
     "imagen": "https://static.xtralife.com/conversions/E98C-RZ7463810-fullhd_w1920_h1080_q75-E98CRZ7463810-original-portada24602-1537461854.png",
-    "visto": "2026-12-23T04:03:27.257312+00:00"
+    "visto": "2026-12-23T04:18:47.415081+00:00"
    }
   }
  },
@@ -1673,7 +1673,7 @@
     "precio": 36.95,
     "descuento": 51,
     "imagen": "https://static.xtralife.com/conversions/D9C7-34M0710749-fullhd_w1920_h1080_q75-ps4fc27bolsa-1784903580.png",
-    "visto": "2026-12-23T04:03:27.553911+00:00"
+    "visto": "2026-12-23T04:18:47.639446+00:00"
    },
    "1b016d4f": {
     "clave": "1b016d4f",
@@ -1684,7 +1684,7 @@
     "precio": 36.95,
     "descuento": 51,
     "imagen": "https://static.xtralife.com/conversions/98C0-3K47710750-fullhd_w1920_h1080_q75-ps5fc27bolsa-1784903581.png",
-    "visto": "2026-12-23T04:03:27.553862+00:00"
+    "visto": "2026-12-23T04:18:47.639406+00:00"
    },
    "9d2aae80": {
     "clave": "9d2aae80",
@@ -1695,7 +1695,7 @@
     "precio": 27.95,
     "descuento": 51,
     "imagen": "https://static.xtralife.com/conversions/60C7-023R710753-fullhd_w1920_h1080_q75-switch1fc27bolsa-1784903634.png",
-    "visto": "2026-12-23T04:03:27.553827+00:00"
+    "visto": "2026-12-23T04:18:47.639376+00:00"
    },
    "c27a39b0": {
     "clave": "c27a39b0",
@@ -1706,7 +1706,7 @@
     "precio": 39.95,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/89C4-273W710751-fullhd_w1920_h1080_q75-xboxfc27bolsa-1784903581.png",
-    "visto": "2026-12-23T04:03:27.553771+00:00"
+    "visto": "2026-12-23T04:18:47.639330+00:00"
    },
    "fe809850": {
     "clave": "fe809850",
@@ -1733,7 +1733,7 @@
     "precio": 9.99,
     "descuento": 62,
     "imagen": "https://static.xtralife.com/conversions/2MCP-3X7M349364-fullhd_w1920_h1080_q75-xboxdestroyallhumansreprobed-1632990491.png",
-    "visto": "2026-12-23T04:03:27.282450+00:00"
+    "visto": "2026-12-23T04:18:47.434095+00:00"
    }
   }
  },
@@ -1749,7 +1749,7 @@
     "precio": 99.99,
     "descuento": 41,
     "imagen": "https://static.xtralife.com/conversions/MYCX-09ZY471361-fullhd_w1920_h1080_q75-outcasps5-1702910397.png",
-    "visto": "2026-12-23T04:03:27.367151+00:00"
+    "visto": "2026-12-23T04:18:47.498216+00:00"
    }
   }
  },
@@ -1765,7 +1765,7 @@
     "precio": 44.95,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/7DC4-XZ4X411438-fullhd_w1920_h1080_q75-asterixobelixcollector-1661770721.png",
-    "visto": "2026-12-23T04:03:27.318597+00:00"
+    "visto": "2026-12-23T04:18:47.461280+00:00"
    }
   }
  },
@@ -1781,7 +1781,7 @@
     "precio": 44.95,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/XJC8-958K470500-fullhd_w1920_h1080_q75-switchonlight-1702375029.png",
-    "visto": "2026-12-23T04:03:27.361545+00:00"
+    "visto": "2026-12-23T04:18:47.494081+00:00"
    }
   }
  },
@@ -1797,7 +1797,7 @@
     "precio": 14.99,
     "descuento": 57,
     "imagen": "https://static.xtralife.com/conversions/Y3C1-85Z3275130-fullhd_w1920_h1080_q75-ps4profedecolegio-1602571295.png",
-    "visto": "2026-12-23T04:03:27.266614+00:00"
+    "visto": "2026-12-23T04:18:47.422103+00:00"
    }
   }
  },
@@ -1813,7 +1813,7 @@
     "precio": 14.99,
     "descuento": 57,
     "imagen": "https://static.xtralife.com/conversions/ZJC2-JPPP467497-fullhd_w1920_h1080_q75-suicidesquadps5-1706710179.png",
-    "visto": "2026-12-23T04:03:27.267565+00:00"
+    "visto": "2026-12-23T04:18:47.422817+00:00"
    }
   }
  },
@@ -1829,7 +1829,7 @@
     "precio": 14.99,
     "descuento": 57,
     "imagen": "https://static.xtralife.com/conversions/Y3C1-Q402464404-fullhd_w1920_h1080_q75-puipuiswitch-1696417149.png",
-    "visto": "2026-12-23T04:03:27.283572+00:00"
+    "visto": "2026-12-23T04:18:47.434981+00:00"
    }
   }
  },
@@ -1845,7 +1845,7 @@
     "precio": 14.99,
     "descuento": 57,
     "imagen": "https://static.xtralife.com/conversions/60CY-6X3P392265-fullhd_w1920_h1080_q75-xboxtortugasninja-1650464016.png",
-    "visto": "2026-12-23T04:03:27.293644+00:00"
+    "visto": "2026-12-23T04:18:47.442527+00:00"
    }
   }
  },
@@ -1861,7 +1861,7 @@
     "precio": 14.99,
     "descuento": 57,
     "imagen": "https://static.xtralife.com/conversions/ZJC2-08N3448970-fullhd_w1920_h1080_q75-s4alchemiccutiecover-1683286390.png",
-    "visto": "2026-12-23T04:03:27.335271+00:00"
+    "visto": "2026-12-23T04:18:47.473924+00:00"
    }
   }
  },
@@ -1877,7 +1877,7 @@
     "precio": 18.99,
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/RJC5-PY9R457786-fullhd_w1920_h1080_q75-supercrazyrhythmcastlesw-1689145856.png",
-    "visto": "2026-12-23T04:03:27.353413+00:00"
+    "visto": "2026-12-23T04:18:47.487851+00:00"
    },
    "d8ff4293": {
     "clave": "d8ff4293",
@@ -1888,7 +1888,7 @@
     "precio": 14.99,
     "descuento": 57,
     "imagen": "https://static.xtralife.com/conversions/1MCQ-M9RY457784-fullhd_w1920_h1080_q75-supercrazyrhythmcastles5-1689145856.png",
-    "visto": "2026-12-23T04:03:27.352398+00:00"
+    "visto": "2026-12-23T04:18:47.487105+00:00"
    },
    "75c3d0d8": {
     "clave": "75c3d0d8",
@@ -1899,7 +1899,7 @@
     "precio": 18.99,
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/5RC8-2M3D457785-fullhd_w1920_h1080_q75-supercrazyrhythmcastlexb-1689145856.png",
-    "visto": "2026-12-23T04:03:27.350436+00:00"
+    "visto": "2026-12-23T04:18:47.485624+00:00"
    },
    "78bf1b48": {
     "clave": "78bf1b48",
@@ -1926,7 +1926,7 @@
     "precio": 17.99,
     "descuento": 55,
     "imagen": "https://static.xtralife.com/conversions/KXC2-Z82K595865-fullhd_w1920_h1080_q75-asterix-y-obelix-xxl-ps5-portada-1731602544.png",
-    "visto": "2026-12-23T04:03:27.433618+00:00"
+    "visto": "2026-12-23T04:18:47.547803+00:00"
    }
   }
  },
@@ -1942,7 +1942,7 @@
     "precio": 54.95,
     "descuento": 45,
     "imagen": "https://static.xtralife.com/conversions/3MC1-NJWX465576-fullhd_w1920_h1080_q75-valisswitch-1698229305.png",
-    "visto": "2026-12-23T04:03:27.365069+00:00"
+    "visto": "2026-12-23T04:18:47.496665+00:00"
    }
   }
  },
@@ -1958,7 +1958,7 @@
     "precio": 29.95,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/JQC5-0QKM509132-fullhd_w1920_h1080_q75-undyingswitch-1713798022.png",
-    "visto": "2026-12-23T04:03:27.377895+00:00"
+    "visto": "2026-12-23T04:18:47.506122+00:00"
    }
   }
  },
@@ -1974,7 +1974,7 @@
     "precio": 11.99,
     "descuento": 59,
     "imagen": "https://gaming-cdn.com/images/products/12335/616x353/no-more-room-in-hell-2-pc-steam-cover.jpg?v=1787643061",
-    "visto": "2026-12-23T04:03:27.714614+00:00"
+    "visto": "2026-12-20T10:36:14.455389+00:00"
    }
   }
  },
@@ -1990,7 +1990,7 @@
     "precio": 39.95,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/60CN-M5YP590023-fullhd_w1920_h1080_q75-ratchet-and-clank-rift-apart-nordic-cover-1729195370.png",
-    "visto": "2026-12-23T04:03:27.434454+00:00"
+    "visto": "2026-12-23T04:18:47.548469+00:00"
    }
   }
  },
@@ -2006,7 +2006,7 @@
     "precio": 39.95,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/ZJCQ-X528473377-fullhd_w1920_h1080_q75-goblinswitch-1704192998.png",
-    "visto": "2026-12-23T04:03:27.337229+00:00"
+    "visto": "2026-12-23T04:18:47.475424+00:00"
    }
   }
  },
@@ -2038,7 +2038,7 @@
     "precio": 34.95,
     "descuento": 53,
     "imagen": "https://static.xtralife.com/conversions/XJC2-9Y03706111-fullhd_w1920_h1080_q75-switch2easportsmadden27-1781104750.png",
-    "visto": "2026-12-23T04:03:27.551608+00:00"
+    "visto": "2026-12-23T04:18:47.637601+00:00"
    }
   }
  },
@@ -2054,7 +2054,7 @@
     "precio": 29.99,
     "descuento": 40,
     "imagen": "https://static.xtralife.com/conversions/3MC1-JR8P398512-fullhd_w1920_h1080_q75-ps4f1manager22-1654768898.png",
-    "visto": "2026-12-23T04:03:27.304149+00:00"
+    "visto": "2026-12-23T04:18:47.450287+00:00"
    },
    "21112918": {
     "clave": "21112918",
@@ -2065,7 +2065,7 @@
     "precio": 9.99,
     "descuento": 60,
     "imagen": "https://static.xtralife.com/conversions/PJCN-6WRX398513-fullhd_w1920_h1080_q75-ps5f1manager22-1654768898.png",
-    "visto": "2026-12-23T04:03:27.301691+00:00"
+    "visto": "2026-12-23T04:18:47.448386+00:00"
    }
   }
  },
@@ -2081,24 +2081,13 @@
     "precio": 9.95,
     "descuento": 60,
     "imagen": "https://static.xtralife.com/conversions/0MCD-3QKX443691-fullhd_w1920_h1080_q75-rainbowsixextractionguardianps4-1680529777.png",
-    "visto": "2026-12-23T04:03:27.324220+00:00"
+    "visto": "2026-12-23T04:18:47.465467+00:00"
    }
   }
  },
  "survivor-castaway-island": {
   "nombre": "Survivor - Castaway Island",
   "ofertas": {
-   "46ed0807": {
-    "clave": "46ed0807",
-    "slug": "survivor-castaway-island-46ed0807",
-    "titulo": "Survivor - Castaway Island",
-    "tienda": "Xtralife",
-    "plataforma": "PS5",
-    "precio": 18.99,
-    "descuento": 46,
-    "imagen": "https://static.xtralife.com/conversions/5RC8-M83Q458751-fullhd_w1920_h1080_q75-ps5survivorcastaway-1690283148.png",
-    "visto": "2026-12-23T04:03:27.349090+00:00"
-   },
    "04ce86cd": {
     "clave": "04ce86cd",
     "slug": "survivor-castaway-island-xbox-one-xbox-series-x-s-04ce86cd",
@@ -2108,7 +2097,18 @@
     "precio": 9.99,
     "descuento": 60,
     "imagen": "https://gaming-cdn.com/images/products/15963/616x353/survivor-castaway-island-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739354224",
-    "visto": "2026-12-20T12:19:20.135267+00:00"
+    "visto": "2026-12-23T04:18:47.771497+00:00"
+   },
+   "46ed0807": {
+    "clave": "46ed0807",
+    "slug": "survivor-castaway-island-46ed0807",
+    "titulo": "Survivor - Castaway Island",
+    "tienda": "Xtralife",
+    "plataforma": "PS5",
+    "precio": 18.99,
+    "descuento": 46,
+    "imagen": "https://static.xtralife.com/conversions/5RC8-M83Q458751-fullhd_w1920_h1080_q75-ps5survivorcastaway-1690283148.png",
+    "visto": "2026-12-23T04:18:47.484608+00:00"
    }
   }
  },
@@ -2124,7 +2124,7 @@
     "precio": 27.95,
     "descuento": 51,
     "imagen": "https://static.xtralife.com/conversions/2MC4-WN44648122-fullhd_w1920_h1080_q75-final-fantasy-tactics-ivalice-chronicles-ps5-portada-1749132575.png",
-    "visto": "2026-12-23T04:03:27.507611+00:00"
+    "visto": "2026-12-23T04:18:47.603644+00:00"
    },
    "650753ba": {
     "clave": "650753ba",
@@ -2135,7 +2135,7 @@
     "precio": 27.95,
     "descuento": 51,
     "imagen": "https://static.xtralife.com/conversions/JQC5-3R5P648121-fullhd_w1920_h1080_q75-final-fantasy-tactics-ivalice-chronicles-switch-portada-1749132575.png",
-    "visto": "2026-12-23T04:03:27.507546+00:00"
+    "visto": "2026-12-23T04:18:47.603591+00:00"
    }
   }
  },
@@ -2167,7 +2167,7 @@
     "precio": 12.95,
     "descuento": 57,
     "imagen": "https://static.xtralife.com/conversions/PJCN-WPP2330092-fullhd_w1920_h1080_q75-kinddomhearts3-1621941450.png",
-    "visto": "2026-12-23T04:03:27.268300+00:00"
+    "visto": "2026-12-23T04:18:47.423407+00:00"
    }
   }
  },
@@ -2183,7 +2183,7 @@
     "precio": 12.99,
     "descuento": 57,
     "imagen": "https://static.xtralife.com/conversions/1MCQ-7PJ0332285-fullhd_w1920_h1080_q75-ps5tribesofmidgrad-1623321724.png",
-    "visto": "2026-12-23T04:03:27.279814+00:00"
+    "visto": "2026-12-23T04:18:47.432197+00:00"
    }
   }
  },
@@ -2199,7 +2199,7 @@
     "precio": 12.99,
     "descuento": 57,
     "imagen": "https://static.xtralife.com/conversions/XJC8-9952468603-fullhd_w1920_h1080_q75-contraoperationsswitch-1700837329.png",
-    "visto": "2026-12-23T04:03:27.359410+00:00"
+    "visto": "2026-12-23T04:18:47.492424+00:00"
    }
   }
  },
@@ -2215,7 +2215,7 @@
     "precio": 22.95,
     "descuento": 51,
     "imagen": "https://static.xtralife.com/conversions/0MCW-909W644558-fullhd_w1920_h1080_q75-civilization-vii-1748428885.png",
-    "visto": "2026-12-23T04:03:27.504662+00:00"
+    "visto": "2026-12-23T04:18:47.601326+00:00"
    }
   }
  },
@@ -2231,7 +2231,7 @@
     "precio": 49.95,
     "descuento": 44,
     "imagen": "https://static.xtralife.com/conversions/PJCN-8932465656-fullhd_w1920_h1080_q75-ps4strayspecial-1698316325.png",
-    "visto": "2026-12-23T04:03:27.366022+00:00"
+    "visto": "2026-12-23T04:18:47.497375+00:00"
    }
   }
  },
@@ -2247,7 +2247,7 @@
     "precio": 27.95,
     "descuento": 49,
     "imagen": "https://static.xtralife.com/conversions/Y3C1-QPD0461967-fullhd_w1920_h1080_q75-ps4anonymouscode-1694013331.png",
-    "visto": "2026-12-23T04:03:27.310627+00:00"
+    "visto": "2026-12-23T04:18:47.455182+00:00"
    }
   }
  },
@@ -2263,7 +2263,7 @@
     "precio": 24.95,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/3MC1-4PK2268446-fullhd_w1920_h1080_q75-ps4metroexodusaurora-1597657557.png",
-    "visto": "2026-12-23T04:03:27.266222+00:00"
+    "visto": "2026-12-23T04:18:47.421795+00:00"
    },
    "392d08f2": {
     "clave": "392d08f2",
@@ -2290,7 +2290,7 @@
     "precio": 19.95,
     "descuento": 56,
     "imagen": "https://static.xtralife.com/conversions/1MCQ-93PN457964-fullhd_w1920_h1080_q75-ps5uforobotest-1689260685.png",
-    "visto": "2026-12-23T04:03:27.337598+00:00"
+    "visto": "2026-12-23T04:18:47.475701+00:00"
    },
    "9e8f89de": {
     "clave": "9e8f89de",
@@ -2301,7 +2301,7 @@
     "precio": 21.95,
     "descuento": 51,
     "imagen": "https://static.xtralife.com/conversions/5RC8-M4K6457965-fullhd_w1920_h1080_q75-ps4uforobotest-1689260685.png",
-    "visto": "2026-12-23T04:03:27.328326+00:00"
+    "visto": "2026-12-23T04:18:47.468592+00:00"
    }
   }
  },
@@ -2317,7 +2317,7 @@
     "precio": 21.95,
     "descuento": 51,
     "imagen": "https://static.xtralife.com/conversions/1MCQ-0988447100-fullhd_w1920_h1080_q75-plateupswitchcoleccionista-1682329971.png",
-    "visto": "2026-12-23T04:03:27.339034+00:00"
+    "visto": "2026-12-23T04:18:47.476796+00:00"
    }
   }
  },
@@ -2333,7 +2333,7 @@
     "precio": 36.95,
     "descuento": 43,
     "imagen": "https://static.xtralife.com/conversions/0MCW-JZDP664073-fullhd_w1920_h1080_q75-dragon-quest-vii-reimagined-ps5-portada-1757934275.png",
-    "visto": "2026-12-23T04:03:27.520987+00:00"
+    "visto": "2026-12-23T04:18:47.614143+00:00"
    },
    "3c2a9c98": {
     "clave": "3c2a9c98",
@@ -2344,7 +2344,7 @@
     "precio": 36.95,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/2MC4-75P3664080-fullhd_w1920_h1080_q75-dragonquestviireimagined-nsw2-1757934707.png",
-    "visto": "2026-12-23T04:03:27.520953+00:00"
+    "visto": "2026-12-23T04:18:47.614112+00:00"
    }
   }
  },
@@ -2360,7 +2360,7 @@
     "precio": 18.99,
     "descuento": 52,
     "imagen": "https://static.xtralife.com/conversions/MYC3-Q9JZ460567-fullhd_w1920_h1080_q75-ps4talisman-1692687377.png",
-    "visto": "2026-12-23T04:03:27.354674+00:00"
+    "visto": "2026-12-23T04:18:47.488789+00:00"
    }
   }
  },
@@ -2376,7 +2376,7 @@
     "precio": 29.95,
     "descuento": 40,
     "imagen": "https://static.xtralife.com/conversions/7DC7-3XXM657632-fullhd_w1920_h1080_q75-persona-3-reload-nsw2-portada-1754552059.png",
-    "visto": "2026-12-23T04:03:27.514712+00:00"
+    "visto": "2026-12-23T04:18:47.609269+00:00"
    },
    "09c967e4": {
     "clave": "09c967e4",
@@ -2387,24 +2387,13 @@
     "precio": 29.95,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/JQCP-1212461236-fullhd_w1920_h1080_q75-ps5persona5reload-1693234899.png",
-    "visto": "2026-12-23T04:03:27.341733+00:00"
+    "visto": "2026-12-23T04:18:47.478860+00:00"
    }
   }
  },
  "lego-2k-drive": {
   "nombre": "LEGO 2K Drive",
   "ofertas": {
-   "bd16f9c7": {
-    "clave": "bd16f9c7",
-    "slug": "lego-2k-drive-bd16f9c7",
-    "titulo": "LEGO 2K Drive",
-    "tienda": "Xtralife",
-    "plataforma": "PS4",
-    "precio": 11.99,
-    "descuento": 56,
-    "imagen": "https://static.xtralife.com/conversions/Y3C1-XRKN442733-fullhd_w1920_h1080_q75-ps4legodrive-1679651321.png",
-    "visto": "2026-12-23T04:03:27.325834+00:00"
-   },
    "c1c54ab0": {
     "clave": "c1c54ab0",
     "slug": "lego-2k-drive-xbox-one-c1c54ab0",
@@ -2414,7 +2403,18 @@
     "precio": 9.99,
     "descuento": 47,
     "imagen": "https://gaming-cdn.com/images/products/14381/616x353/lego-2k-drive-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1738595057",
-    "visto": "2026-12-22T02:04:08.967215+00:00"
+    "visto": "2026-12-23T04:18:47.771470+00:00"
+   },
+   "bd16f9c7": {
+    "clave": "bd16f9c7",
+    "slug": "lego-2k-drive-bd16f9c7",
+    "titulo": "LEGO 2K Drive",
+    "tienda": "Xtralife",
+    "plataforma": "PS4",
+    "precio": 11.99,
+    "descuento": 56,
+    "imagen": "https://static.xtralife.com/conversions/Y3C1-XRKN442733-fullhd_w1920_h1080_q75-ps4legodrive-1679651321.png",
+    "visto": "2026-12-23T04:18:47.466728+00:00"
    }
   }
  },
@@ -2430,7 +2430,7 @@
     "precio": 11.99,
     "descuento": 56,
     "imagen": "https://static.xtralife.com/conversions/60CY-RK52460014-fullhd_w1920_h1080_q75-papermansw-1691657647.png",
-    "visto": "2026-12-23T04:03:27.361053+00:00"
+    "visto": "2026-12-23T04:18:47.493656+00:00"
    },
    "4054b1ee": {
     "clave": "4054b1ee",
@@ -2457,7 +2457,7 @@
     "precio": 27.95,
     "descuento": 49,
     "imagen": "https://static.xtralife.com/conversions/7DC7-3ZK4656745-fullhd_w1920_h1080_q75-octopath-traveller-0-switch-2-portada-1753976733.png",
-    "visto": "2026-12-23T04:03:27.514822+00:00"
+    "visto": "2026-12-23T04:18:47.609352+00:00"
    }
   }
  },
@@ -2473,7 +2473,7 @@
     "precio": 27.95,
     "descuento": 49,
     "imagen": "https://static.xtralife.com/conversions/7DC7-3JN4656789-fullhd_w1920_h1080_q75-octopath-traveller-0-switch-portada-1753984022.png",
-    "visto": "2026-12-23T04:03:27.515169+00:00"
+    "visto": "2026-12-23T04:18:47.609683+00:00"
    },
    "ec764438": {
     "clave": "ec764438",
@@ -2484,7 +2484,7 @@
     "precio": 27.95,
     "descuento": 49,
     "imagen": "https://static.xtralife.com/conversions/XJC8-MD99656788-fullhd_w1920_h1080_q75-octopath-traveller-0-ps5-portada-1753983896.png",
-    "visto": "2026-12-23T04:03:27.515097+00:00"
+    "visto": "2026-12-23T04:18:47.609622+00:00"
    }
   }
  },
@@ -2500,7 +2500,7 @@
     "precio": 7.99,
     "descuento": 60,
     "imagen": "https://gaming-cdn.com/images/products/11341/616x353/dolmen-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1740580546",
-    "visto": "2026-12-23T04:03:27.714897+00:00"
+    "visto": "2026-12-23T04:18:47.771754+00:00"
    }
   }
  },
@@ -2516,7 +2516,7 @@
     "precio": 22.95,
     "descuento": 49,
     "imagen": "https://static.xtralife.com/conversions/0MCD-8KQX454801-fullhd_w1920_h1080_q75-ps5lospitufos2-1686841194.png",
-    "visto": "2026-12-23T04:03:27.339864+00:00"
+    "visto": "2026-12-23T04:18:47.477462+00:00"
    },
    "92c190eb": {
     "clave": "92c190eb",
@@ -2527,7 +2527,7 @@
     "precio": 23.95,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/89CX-QX6D458756-fullhd_w1920_h1080_q75-switchlospitufos-1690284025.png",
-    "visto": "2026-12-23T04:03:27.331879+00:00"
+    "visto": "2026-12-23T04:18:47.471397+00:00"
    }
   }
  },
@@ -2543,7 +2543,7 @@
     "precio": 19.95,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/RJC5-ZYM9447124-fullhd_w1920_h1080_q75-crosstailsswitch-1682333932.png",
-    "visto": "2026-12-23T04:03:27.331040+00:00"
+    "visto": "2026-12-23T04:18:47.470766+00:00"
    },
    "61b291b1": {
     "clave": "61b291b1",
@@ -2570,7 +2570,7 @@
     "precio": 19.99,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/ED9C-WJNX70497-fullhd_w1920_h1080_q75-swhene-26533-5060146466813-hello-neighbor-hide-and-seek-1548161769.png",
-    "visto": "2026-12-23T04:03:27.256998+00:00"
+    "visto": "2026-12-23T04:18:47.414801+00:00"
    }
   }
  },
@@ -2586,7 +2586,7 @@
     "precio": 19.99,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/KXC7-JQYP307712-fullhd_w1920_h1080_q75-ps5spacebasestartopia-1612177863.png",
-    "visto": "2026-12-23T04:03:27.276596+00:00"
+    "visto": "2026-12-23T04:18:47.429865+00:00"
    }
   }
  },
@@ -2602,7 +2602,7 @@
     "precio": 9.99,
     "descuento": 57,
     "imagen": "https://static.xtralife.com/conversions/JQCP-36YW411566-fullhd_w1920_h1080_q75-letssingabbaps5-1661848777.png",
-    "visto": "2026-12-23T04:03:27.306385+00:00"
+    "visto": "2026-12-23T04:18:47.451927+00:00"
    }
   }
  },
@@ -2618,7 +2618,7 @@
     "precio": 16.99,
     "descuento": 51,
     "imagen": "https://static.xtralife.com/conversions/D9C5-K562426500-fullhd_w1920_h1080_q75-ps4everforwardadviento-1670747529.png",
-    "visto": "2026-12-23T04:03:27.289571+00:00"
+    "visto": "2026-12-23T04:18:47.439451+00:00"
    }
   }
  },
@@ -2634,7 +2634,7 @@
     "precio": 9.99,
     "descuento": 50,
     "imagen": "https://gaming-cdn.com/images/products/14275/616x353/arkanoid-eternal-battle-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1738596133",
-    "visto": "2026-12-23T04:03:27.714725+00:00"
+    "visto": "2026-12-23T04:18:47.771730+00:00"
    },
    "0ab7ab94": {
     "clave": "0ab7ab94",
@@ -2645,7 +2645,7 @@
     "precio": 16.99,
     "descuento": 51,
     "imagen": "https://static.xtralife.com/conversions/PJCN-MXK6417839-fullhd_w1920_h1080_q75-ps4arkanoid-1666005120.png",
-    "visto": "2026-12-23T04:03:27.302036+00:00"
+    "visto": "2026-12-23T04:18:47.448645+00:00"
    }
   }
  },
@@ -2661,7 +2661,7 @@
     "precio": 16.99,
     "descuento": 51,
     "imagen": "https://static.xtralife.com/conversions/5RC8-N3NW413705-fullhd_w1920_h1080_q75-ps4garfield-1663166034.png",
-    "visto": "2026-12-23T04:03:27.312091+00:00"
+    "visto": "2026-12-23T04:18:47.456264+00:00"
    }
   }
  },
@@ -2677,7 +2677,7 @@
     "precio": 16.99,
     "descuento": 51,
     "imagen": "https://static.xtralife.com/conversions/5RCJ-470X475359-fullhd_w1920_h1080_q75-xboxduskborn-1706001579.png",
-    "visto": "2026-12-23T04:03:27.370410+00:00"
+    "visto": "2026-12-23T04:18:47.500708+00:00"
    }
   }
  },
@@ -2693,7 +2693,7 @@
     "precio": 16.99,
     "descuento": 51,
     "imagen": "https://static.xtralife.com/conversions/KXC2-YXWP645456-fullhd_w1920_h1080_q75-marsupilamihoobadventure-ps4-1747645023.png",
-    "visto": "2026-12-23T04:03:27.433263+00:00"
+    "visto": "2026-12-23T04:18:47.547534+00:00"
    }
   }
  },
@@ -2709,7 +2709,7 @@
     "precio": 59.95,
     "descuento": 40,
     "imagen": "https://static.xtralife.com/conversions/0MCW-56PM470535-fullhd_w1920_h1080_q75-switchgnosia-1702379011.png",
-    "visto": "2026-12-23T04:03:27.367599+00:00"
+    "visto": "2026-12-23T04:18:47.498520+00:00"
    },
    "2bf755e1": {
     "clave": "2bf755e1",
@@ -2720,7 +2720,7 @@
     "precio": 39.95,
     "descuento": 43,
     "imagen": "https://static.xtralife.com/conversions/MYCX-0587470531-fullhd_w1920_h1080_q75-ps5gnosia-1702378739.png",
-    "visto": "2026-12-23T04:03:27.365511+00:00"
+    "visto": "2026-12-23T04:18:47.496991+00:00"
    }
   }
  },
@@ -2736,7 +2736,7 @@
     "precio": 34.99,
     "descuento": 44,
     "imagen": "https://static.xtralife.com/conversions/WJCQ-MWK8419916-fullhd_w1920_h1080_q75-atomicheartps5-1667466921.png",
-    "visto": "2026-12-23T04:03:27.271313+00:00"
+    "visto": "2026-12-23T04:18:47.425770+00:00"
    }
   }
  },
@@ -2752,7 +2752,7 @@
     "precio": 39.95,
     "descuento": 43,
     "imagen": "https://static.xtralife.com/conversions/5RC8-34N8426273-fullhd_w1920_h1080_q75-diabloivps5-1670595177.png",
-    "visto": "2026-12-23T04:03:27.323831+00:00"
+    "visto": "2026-12-23T04:18:47.465171+00:00"
    },
    "2eead8c3": {
     "clave": "2eead8c3",
@@ -2763,7 +2763,7 @@
     "precio": 39.95,
     "descuento": 43,
     "imagen": "https://static.xtralife.com/conversions/1MCQ-R383426272-fullhd_w1920_h1080_q75-diabloivxbox-1670594964.png",
-    "visto": "2026-12-23T04:03:27.265982+00:00"
+    "visto": "2026-12-23T04:18:47.421607+00:00"
    }
   }
  },
@@ -2779,7 +2779,7 @@
     "precio": 39.95,
     "descuento": 43,
     "imagen": "https://static.xtralife.com/conversions/2MCP-8D7Q398740-fullhd_w1920_h1080_q75-pctmntsignature-1654867617.png",
-    "visto": "2026-12-23T04:03:27.295236+00:00"
+    "visto": "2026-12-23T04:18:47.443710+00:00"
    }
   }
  },
@@ -2795,7 +2795,7 @@
     "precio": 39.95,
     "descuento": 43,
     "imagen": "https://static.xtralife.com/conversions/0MCD-MNP2460356-fullhd_w1920_h1080_q75-codmw3xx-1692344933.png",
-    "visto": "2026-12-23T04:03:27.350918+00:00"
+    "visto": "2026-12-23T04:18:47.486008+00:00"
    }
   }
  },
@@ -2811,7 +2811,7 @@
     "precio": 39.99,
     "descuento": 43,
     "imagen": "https://static.xtralife.com/conversions/QJCW-X2DQ475694-fullhd_w1920_h1080_q75-forzaxboxseries-1706193683.png",
-    "visto": "2026-12-23T04:03:27.270527+00:00"
+    "visto": "2026-12-23T04:18:47.425145+00:00"
    }
   }
  },
@@ -2843,7 +2843,7 @@
     "precio": 49.95,
     "descuento": 41,
     "imagen": "https://static.xtralife.com/conversions/7DC4-XZ4X411438-fullhd_w1920_h1080_q75-asterixobelixcollector-1661770721.png",
-    "visto": "2026-12-23T04:03:27.317549+00:00"
+    "visto": "2026-12-23T04:18:47.460504+00:00"
    },
    "69d958fb": {
     "clave": "69d958fb",
@@ -2886,7 +2886,7 @@
     "precio": 29.95,
     "descuento": 45,
     "imagen": "https://static.xtralife.com/conversions/3MC1-6YMR407053-fullhd_w1920_h1080_q75-ps5nomoreheroes3-1658306978.png",
-    "visto": "2026-12-23T04:03:27.312335+00:00"
+    "visto": "2026-12-23T04:18:47.456458+00:00"
    }
   }
  },
@@ -2902,7 +2902,7 @@
     "precio": 29.95,
     "descuento": 45,
     "imagen": "https://static.xtralife.com/conversions/D9C5-P6Q2459852-fullhd_w1920_h1080_q75-trainvalleydeluxecollectionps4-1691494475.png",
-    "visto": "2026-12-23T04:03:27.360173+00:00"
+    "visto": "2026-12-23T04:18:47.493006+00:00"
    },
    "937cf880": {
     "clave": "937cf880",
@@ -2913,7 +2913,7 @@
     "precio": 29.95,
     "descuento": 45,
     "imagen": "https://static.xtralife.com/conversions/KXC7-832D459853-fullhd_w1920_h1080_q75-traivalleyswitchdeluxecollection-1691494612.png",
-    "visto": "2026-12-23T04:03:27.350609+00:00"
+    "visto": "2026-12-23T04:18:47.485758+00:00"
    }
   }
  },
@@ -2929,7 +2929,7 @@
     "precio": 29.95,
     "descuento": 45,
     "imagen": "https://static.xtralife.com/conversions/4MCP-4NXQ413959-fullhd_w1920_h1080_q75-ps5justdance23-1663227021.png",
-    "visto": "2026-12-23T04:03:27.350762+00:00"
+    "visto": "2026-12-23T04:18:47.485874+00:00"
    }
   }
  },
@@ -2945,7 +2945,7 @@
     "precio": 29.95,
     "descuento": 45,
     "imagen": "https://static.xtralife.com/conversions/KXC2-3MP1513001-fullhd_w1920_h1080_q75-ps5annomutationem-1717759742.png",
-    "visto": "2026-12-23T04:03:27.379121+00:00"
+    "visto": "2026-12-23T04:18:47.507050+00:00"
    }
   }
  },
@@ -2961,7 +2961,7 @@
     "precio": 29.95,
     "descuento": 45,
     "imagen": "https://static.xtralife.com/conversions/3MC2-6M1X638914-fullhd_w1920_h1080_q75-narutoborutoultimateninjastormconnectionsultimateps5-1743066926.png",
-    "visto": "2026-12-23T04:03:27.498299+00:00"
+    "visto": "2026-12-23T04:18:47.596282+00:00"
    },
    "f095a398": {
     "clave": "f095a398",
@@ -2972,7 +2972,7 @@
     "precio": 79.95,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/QJC9-RZDX460680-fullhd_w1920_h1080_q75-narutoxborutocollectorps5-1692718515.png",
-    "visto": "2026-12-23T04:03:27.355005+00:00"
+    "visto": "2026-12-23T04:18:47.489076+00:00"
    },
    "1d19f0d9": {
     "clave": "1d19f0d9",
@@ -2983,7 +2983,7 @@
     "precio": 64.95,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/7DC4-6YD7460682-fullhd_w1920_h1080_q75-narutoxborutocollectorps4-1692718591.png",
-    "visto": "2026-12-23T04:03:27.351331+00:00"
+    "visto": "2026-12-23T04:18:47.486326+00:00"
    }
   }
  },
@@ -2999,7 +2999,7 @@
     "precio": 24.95,
     "descuento": 44,
     "imagen": "https://static.xtralife.com/conversions/5RCJ-8P43482082-fullhd_w1920_h1080_q75-switchsince-1710771954.png",
-    "visto": "2026-12-23T04:03:27.371637+00:00"
+    "visto": "2026-12-23T04:18:47.501615+00:00"
    },
    "f7f0eae9": {
     "clave": "f7f0eae9",
@@ -3010,7 +3010,7 @@
     "precio": 23.95,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/1MC2-QX3D482081-fullhd_w1920_h1080_q75-ps4since-1710771954.png",
-    "visto": "2026-12-23T04:03:27.370711+00:00"
+    "visto": "2026-12-23T04:18:47.500917+00:00"
    }
   }
  },
@@ -3026,7 +3026,7 @@
     "precio": 17.99,
     "descuento": 49,
     "imagen": "https://static.xtralife.com/conversions/0MCD-Y57Z330382-fullhd_w1920_h1080_q75-xboxmarsupilamilimited-1622105672.png",
-    "visto": "2026-12-23T04:03:27.277414+00:00"
+    "visto": "2026-12-23T04:18:47.430449+00:00"
    },
    "8c66c858": {
     "clave": "8c66c858",
@@ -3053,7 +3053,7 @@
     "precio": 17.99,
     "descuento": 49,
     "imagen": "https://static.xtralife.com/conversions/3MC1-J9KD403013-fullhd_w1920_h1080_q75-thequestforexcaliburpuydufoups4-1655977750.png",
-    "visto": "2026-12-23T04:03:27.309902+00:00"
+    "visto": "2026-12-23T04:18:47.454639+00:00"
    },
    "d854ce75": {
     "clave": "d854ce75",
@@ -3064,7 +3064,7 @@
     "precio": 17.99,
     "descuento": 49,
     "imagen": "https://static.xtralife.com/conversions/XJC6-DX81397420-fullhd_w1920_h1080_q75-3701529500343-1653989867.png",
-    "visto": "2026-12-23T04:03:27.301537+00:00"
+    "visto": "2026-12-23T04:18:47.448263+00:00"
    }
   }
  },
@@ -3080,7 +3080,7 @@
     "precio": 17.99,
     "descuento": 49,
     "imagen": "https://static.xtralife.com/conversions/ZJC2-JZNX461538-fullhd_w1920_h1080_q75-ps5operationwolf-1693471899.png",
-    "visto": "2026-12-23T04:03:27.316576+00:00"
+    "visto": "2026-12-23T04:18:47.459770+00:00"
    },
    "16bcb798": {
     "clave": "16bcb798",
@@ -3107,7 +3107,7 @@
     "precio": 99.95,
     "descuento": 35,
     "imagen": "https://static.xtralife.com/conversions/D9C5-Z4YJ455083-fullhd_w1920_h1080_q75-ysnordicps5-1687170765.png",
-    "visto": "2026-12-23T04:03:27.342822+00:00"
+    "visto": "2026-12-23T04:18:47.479797+00:00"
    }
   }
  },
@@ -3139,7 +3139,7 @@
     "precio": 12.99,
     "descuento": 52,
     "imagen": "https://static.xtralife.com/conversions/89CX-Q5Z0460741-fullhd_w1920_h1080_q75-ravensburgerswitch-1692776026.png",
-    "visto": "2026-12-23T04:03:27.359851+00:00"
+    "visto": "2026-12-23T04:18:47.492749+00:00"
    }
   }
  },
@@ -3155,7 +3155,7 @@
     "precio": 36.95,
     "descuento": 43,
     "imagen": "https://static.xtralife.com/conversions/QJCW-88DZ647025-fullhd_w1920_h1080_q75-dragon-quest-i-ii-hd-2d-remake-switch-2-portada-1748356139.png",
-    "visto": "2026-12-23T04:03:27.506868+00:00"
+    "visto": "2026-12-23T04:18:47.603063+00:00"
    },
    "50ca716e": {
     "clave": "50ca716e",
@@ -3166,7 +3166,7 @@
     "precio": 36.95,
     "descuento": 43,
     "imagen": "https://static.xtralife.com/conversions/7DC7-XXDP647027-fullhd_w1920_h1080_q75-dragon-quest-i-ii-hd-2d-remake-ps5-portada-1748356139.png",
-    "visto": "2026-12-23T04:03:27.499635+00:00"
+    "visto": "2026-12-23T04:18:47.597317+00:00"
    },
    "72860a1e": {
     "clave": "72860a1e",
@@ -3209,7 +3209,7 @@
     "precio": 14.99,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/3MC1-83KK328958-fullhd_w1920_h1080_q75-kita-nsw-pegi-front-1621328154.png",
-    "visto": "2026-12-23T04:03:27.278749+00:00"
+    "visto": "2026-12-23T04:18:47.431404+00:00"
    }
   }
  },
@@ -3225,7 +3225,7 @@
     "precio": 14.99,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/0MCD-J3R1435343-fullhd_w1920_h1080_q75-ps5endlessdungeons-1675159219.png",
-    "visto": "2026-12-23T04:03:27.322791+00:00"
+    "visto": "2026-12-23T04:18:47.464379+00:00"
    }
   }
  },
@@ -3241,7 +3241,7 @@
     "precio": 14.99,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/4MCP-55KP434743-fullhd_w1920_h1080_q75-switchysmemoire-1674648023.png",
-    "visto": "2026-12-23T04:03:27.330679+00:00"
+    "visto": "2026-12-23T04:18:47.470510+00:00"
    }
   }
  },
@@ -3257,7 +3257,7 @@
     "precio": 14.99,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/JQC5-49YQ526763-fullhd_w1920_h1080_q75-sunsoftportada-ps5-1722605807.png",
-    "visto": "2026-12-23T04:03:27.391580+00:00"
+    "visto": "2026-12-23T04:18:47.516571+00:00"
    }
   }
  },
@@ -3322,7 +3322,7 @@
     "precio": 19.99,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/4MC6-D19M579656-fullhd_w1920_h1080_q75-switchcivilizationvii-1748428693.png",
-    "visto": "2026-12-23T04:03:27.419965+00:00"
+    "visto": "2026-12-23T04:18:47.537515+00:00"
    },
    "76784259": {
     "clave": "76784259",
@@ -3360,7 +3360,7 @@
     "precio": 11.99,
     "descuento": 52,
     "imagen": "https://static.xtralife.com/conversions/89CX-Z00M455827-fullhd_w1920_h1080_q75-ps4transformersexpedition-1687589689.png",
-    "visto": "2026-12-23T04:03:27.339723+00:00"
+    "visto": "2026-12-23T04:18:47.477358+00:00"
    }
   }
  },
@@ -3376,7 +3376,7 @@
     "precio": 34.95,
     "descuento": 42,
     "imagen": "https://static.xtralife.com/conversions/89CR-PZ26637930-fullhd_w1920_h1080_q75-supertechnosworldriverps5-1748618730.png",
-    "visto": "2026-12-23T04:03:27.489227+00:00"
+    "visto": "2026-12-23T04:18:47.589321+00:00"
    },
    "e6b7d43f": {
     "clave": "e6b7d43f",
@@ -3387,7 +3387,7 @@
     "precio": 34.95,
     "descuento": 39,
     "imagen": "https://static.xtralife.com/conversions/WJC8-64YP637931-fullhd_w1920_h1080_q75-supertechnosworldrivernsw-1748618921.png",
-    "visto": "2026-12-23T04:03:27.489194+00:00"
+    "visto": "2026-12-23T04:18:47.589291+00:00"
    }
   }
  },
@@ -3403,7 +3403,7 @@
     "precio": 8.99,
     "descuento": 55,
     "imagen": "https://static.xtralife.com/conversions/XJC6-91K8240242-fullhd_w1920_h1080_q75-xboxriskofrain2-1567605496.png",
-    "visto": "2026-12-23T04:03:27.263052+00:00"
+    "visto": "2026-12-23T04:18:47.419300+00:00"
    },
    "74f06bde": {
     "clave": "74f06bde",
@@ -3430,7 +3430,7 @@
     "precio": 29.95,
     "descuento": 43,
     "imagen": "https://static.xtralife.com/conversions/NMCX-P772377253-fullhd_w1920_h1080_q75-switchdeathendrequest-1641832371.png",
-    "visto": "2026-12-23T04:03:27.286640+00:00"
+    "visto": "2026-12-23T04:18:47.437291+00:00"
    }
   }
  },
@@ -3446,7 +3446,7 @@
     "precio": 29.95,
     "descuento": 43,
     "imagen": "https://static.xtralife.com/conversions/KXC7-P4JY454140-fullhd_w1920_h1080_q75-ps4ghosttrick-1686609141.png",
-    "visto": "2026-12-23T04:03:27.346499+00:00"
+    "visto": "2026-12-23T04:18:47.482599+00:00"
    }
   }
  },
@@ -3527,7 +3527,7 @@
     "precio": 27.95,
     "descuento": 49,
     "imagen": "https://static.xtralife.com/conversions/RJC8-M494656229-fullhd_w1920_h1080_q75-mortal-kombat-legacy-kollection-st-sw2-1753786309.png",
-    "visto": "2026-12-23T04:03:27.514325+00:00"
+    "visto": "2026-12-23T04:18:47.608949+00:00"
    },
    "45f69de3": {
     "clave": "45f69de3",
@@ -3538,7 +3538,7 @@
     "precio": 35.95,
     "descuento": 55,
     "imagen": "https://static.xtralife.com/conversions/0MCW-X7JQ656230-fullhd_w1920_h1080_q75-mortal-kombat-legacy-kollection-dx-sw2-1753786309.png",
-    "visto": "2026-12-23T04:03:27.514268+00:00"
+    "visto": "2026-12-23T04:18:47.608905+00:00"
    },
    "e634a53f": {
     "clave": "e634a53f",
@@ -3549,7 +3549,7 @@
     "precio": 22.95,
     "descuento": 49,
     "imagen": "https://static.xtralife.com/conversions/98C1-857K656232-fullhd_w1920_h1080_q75-mortal-kombat-legacy-kollection-st-sw-1753786309.png",
-    "visto": "2026-12-23T04:03:27.514222+00:00"
+    "visto": "2026-12-23T04:18:47.608868+00:00"
    },
    "f6e77b58": {
     "clave": "f6e77b58",
@@ -3560,7 +3560,7 @@
     "precio": 32.95,
     "descuento": 49,
     "imagen": "https://static.xtralife.com/conversions/5RCJ-W631656228-fullhd_w1920_h1080_q75-mortal-kombat-legacy-kollection-dx-ps5-1753786308.png",
-    "visto": "2026-12-23T04:03:27.514153+00:00"
+    "visto": "2026-12-23T04:18:47.608815+00:00"
    },
    "c6589567": {
     "clave": "c6589567",
@@ -3571,7 +3571,7 @@
     "precio": 28.95,
     "descuento": 55,
     "imagen": "https://static.xtralife.com/conversions/D9CQ-0JKR656231-fullhd_w1920_h1080_q75-mortal-kombat-legacy-kollection-dx-sw-1753786309.png",
-    "visto": "2026-12-23T04:03:27.514120+00:00"
+    "visto": "2026-12-23T04:18:47.608788+00:00"
    },
    "718a753e": {
     "clave": "718a753e",
@@ -3582,7 +3582,7 @@
     "precio": 22.95,
     "descuento": 49,
     "imagen": "https://static.xtralife.com/conversions/2MC4-XY75656224-fullhd_w1920_h1080_q75-mortal-kombat-legacy-kollection-st-ps5-1753784794.png",
-    "visto": "2026-12-23T04:03:27.514082+00:00"
+    "visto": "2026-12-23T04:18:47.608756+00:00"
    }
   }
  },
@@ -3598,7 +3598,7 @@
     "precio": 36.95,
     "descuento": 41,
     "imagen": "https://static.xtralife.com/conversions/4MC6-MZXW478823-fullhd_w1920_h1080_q75-deadislandps5-1709303626.png",
-    "visto": "2026-12-23T04:03:27.365988+00:00"
+    "visto": "2026-12-23T04:18:47.497349+00:00"
    }
   }
  },
@@ -3614,7 +3614,7 @@
     "precio": 24.95,
     "descuento": 44,
     "imagen": "https://static.xtralife.com/conversions/2MCP-44R0256971-fullhd_w1920_h1080_q75-switchsnkheroines-1586353057.png",
-    "visto": "2026-12-23T04:03:27.256418+00:00"
+    "visto": "2026-12-23T04:18:47.414356+00:00"
    }
   }
  },
@@ -3630,7 +3630,7 @@
     "precio": 24.95,
     "descuento": 44,
     "imagen": "https://static.xtralife.com/conversions/ZJC2-N533377888-fullhd_w1920_h1080_q75-switchchocobogp-1642148071.png",
-    "visto": "2026-12-23T04:03:27.282694+00:00"
+    "visto": "2026-12-23T04:18:47.434289+00:00"
    }
   }
  },
@@ -3646,7 +3646,7 @@
     "precio": 24.95,
     "descuento": 44,
     "imagen": "https://static.xtralife.com/conversions/WJCQ-XZ8X406136-fullhd_w1920_h1080_q75-switchoddworldsoulstormlimited-1657792652.png",
-    "visto": "2026-12-23T04:03:27.314912+00:00"
+    "visto": "2026-12-23T04:18:47.458422+00:00"
    }
   }
  },
@@ -3662,7 +3662,7 @@
     "precio": 24.95,
     "descuento": 44,
     "imagen": "https://static.xtralife.com/conversions/XJC8-9RJW474136-fullhd_w1920_h1080_q75-switchbatenkaitos-1704875759.png",
-    "visto": "2026-12-23T04:03:27.360736+00:00"
+    "visto": "2026-12-23T04:18:47.493420+00:00"
    }
   }
  },
@@ -3678,7 +3678,7 @@
     "precio": 24.95,
     "descuento": 44,
     "imagen": "https://static.xtralife.com/conversions/KXC2-M0XW509466-fullhd_w1920_h1080_q75-flintlockps5portada-1714387024.png",
-    "visto": "2026-12-23T04:03:27.366621+00:00"
+    "visto": "2026-12-23T04:18:47.497798+00:00"
    }
   }
  },
@@ -3694,7 +3694,7 @@
     "precio": 24.95,
     "descuento": 44,
     "imagen": "https://static.xtralife.com/conversions/60CY-R2J5465749-fullhd_w1920_h1080_q75-evolandswitchdefinitiva-1698396310.png",
-    "visto": "2026-12-23T04:03:27.366945+00:00"
+    "visto": "2026-12-23T04:18:47.498057+00:00"
    }
   }
  },
@@ -3726,7 +3726,7 @@
     "precio": 39.95,
     "descuento": 40,
     "imagen": "https://static.xtralife.com/conversions/KXC7-N6NQ241535-fullhd_w1920_h1080_q75-tloup2cuadro1-1569485682.png",
-    "visto": "2026-12-23T04:03:27.262120+00:00"
+    "visto": "2026-12-23T04:18:47.418601+00:00"
    }
   }
  },
@@ -3742,7 +3742,7 @@
     "precio": 19.95,
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/2MCP-YYQ0379247-fullhd_w1920_h1080_q75-ps5hoa-1643190121.png",
-    "visto": "2026-12-23T04:03:27.294561+00:00"
+    "visto": "2026-12-23T04:18:47.443209+00:00"
    }
   }
  },
@@ -3796,7 +3796,7 @@
     "precio": 19.99,
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/MYC3-NJX0314644-fullhd_w1920_h1080_q75-ps4-it-takes-two-1616491467.png",
-    "visto": "2026-12-23T04:03:27.268014+00:00"
+    "visto": "2026-12-23T04:18:47.423187+00:00"
    }
   }
  },
@@ -3812,7 +3812,7 @@
     "precio": 19.99,
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/Y3C1-3778454809-fullhd_w1920_h1080_q75-ps5payday3-1748935307.png",
-    "visto": "2026-12-23T04:03:27.279192+00:00"
+    "visto": "2026-12-23T04:18:47.431737+00:00"
    }
   }
  },
@@ -3828,7 +3828,7 @@
     "precio": 19.99,
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/XJC6-WYX2386389-fullhd_w1920_h1080_q75-ps5matchpointtennis-1647872262.png",
-    "visto": "2026-12-23T04:03:27.288057+00:00"
+    "visto": "2026-12-23T04:18:47.438309+00:00"
    }
   }
  },
@@ -3844,7 +3844,7 @@
     "precio": 19.99,
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/Y3C6-92PN471597-fullhd_w1920_h1080_q75-matoanomaliesps5-1703059661.png",
-    "visto": "2026-12-23T04:03:27.315322+00:00"
+    "visto": "2026-12-23T04:18:47.458719+00:00"
    },
    "ec653ab5": {
     "clave": "ec653ab5",
@@ -3855,7 +3855,7 @@
     "precio": 19.99,
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/MYCX-02D2471598-fullhd_w1920_h1080_q75-matoanomaliesxbox-1703059839.png",
-    "visto": "2026-12-23T04:03:27.314499+00:00"
+    "visto": "2026-12-23T04:18:47.458114+00:00"
    }
   }
  },
@@ -3871,7 +3871,7 @@
     "precio": 19.99,
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/Y3C1-QNK5460654-fullhd_w1920_h1080_q75-xboxghostrunner2-1692714803.png",
-    "visto": "2026-12-23T04:03:27.344841+00:00"
+    "visto": "2026-12-23T04:18:47.481333+00:00"
    }
   }
  },
@@ -3903,7 +3903,7 @@
     "precio": 26.95,
     "descuento": 43,
     "imagen": "https://static.xtralife.com/conversions/KXC2-QDKN675554-fullhd_w1920_h1080_q75-kingodm-come-2-ps5-standard-portada-1764342603.png",
-    "visto": "2026-12-23T04:03:27.529912+00:00"
+    "visto": "2026-12-23T04:18:47.621204+00:00"
    }
   }
  },
@@ -3935,7 +3935,7 @@
     "precio": 49.95,
     "descuento": 38,
     "imagen": "https://static.xtralife.com/conversions/D9CQ-W566532976-fullhd_w1920_h1080_q75-afterpartynsw-portada-1724313917.png",
-    "visto": "2026-12-23T04:03:27.391220+00:00"
+    "visto": "2026-12-23T04:18:47.516308+00:00"
    }
   }
  },
@@ -4011,7 +4011,7 @@
     "precio": 18.99,
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/2MCP-WQM8410535-fullhd_w1920_h1080_q75-atari50ps4-1660907463.png",
-    "visto": "2026-12-23T04:03:27.306931+00:00"
+    "visto": "2026-12-23T04:18:47.452318+00:00"
    }
   }
  },
@@ -4027,7 +4027,7 @@
     "precio": 18.99,
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/MYCX-37D6487578-fullhd_w1920_h1080_q75-bornofbreadsw-1711446855.png",
-    "visto": "2026-12-23T04:03:27.373940+00:00"
+    "visto": "2026-12-23T04:18:47.503277+00:00"
    }
   }
  },
@@ -4043,7 +4043,7 @@
     "precio": 29.95,
     "descuento": 40,
     "imagen": "https://static.xtralife.com/conversions/98C1-DXW0618335-fullhd_w1920_h1080_q75-split-fiction-xbsx-portada-1734082965.png",
-    "visto": "2026-12-23T04:03:27.474418+00:00"
+    "visto": "2026-12-23T04:18:47.578142+00:00"
    },
    "a865d6f5": {
     "clave": "a865d6f5",
@@ -4054,7 +4054,7 @@
     "precio": 27.95,
     "descuento": 44,
     "imagen": "https://static.xtralife.com/conversions/ZJCQ-4ZK4621118-fullhd_w1920_h1080_q75-ps5splitfiction-1734362116.png",
-    "visto": "2026-12-23T04:03:27.474375+00:00"
+    "visto": "2026-12-23T04:18:47.578114+00:00"
    }
   }
  },
@@ -4086,7 +4086,7 @@
     "precio": 15.99,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/MYC3-ZD9Z440569-fullhd_w1920_h1080_q75-switchtinsoldiers-1678186849.png",
-    "visto": "2026-12-23T04:03:27.331332+00:00"
+    "visto": "2026-12-23T04:18:47.471004+00:00"
    },
    "b029ceb1": {
     "clave": "b029ceb1",
@@ -4113,7 +4113,7 @@
     "precio": 39.95,
     "descuento": 39,
     "imagen": "https://static.xtralife.com/conversions/7DC4-337Z423558-fullhd_w1920_h1080_q75-battletoadsnes-1669191850.png",
-    "visto": "2026-12-23T04:03:27.297572+00:00"
+    "visto": "2026-12-23T04:18:47.445416+00:00"
    }
   }
  },
@@ -4129,7 +4129,7 @@
     "precio": 13.99,
     "descuento": 48,
     "imagen": "https://static.xtralife.com/conversions/89CR-5M03526492-fullhd_w1920_h1080_q75-atinystickertalensw-1722504832.png",
-    "visto": "2026-12-23T04:03:27.415654+00:00"
+    "visto": "2026-12-23T04:18:47.534182+00:00"
    }
   }
  },
@@ -4145,7 +4145,7 @@
     "precio": 25.95,
     "descuento": 42,
     "imagen": "https://static.xtralife.com/conversions/4MC6-8N91595153-fullhd_w1920_h1080_q75-sifu-switch-portada-1731083482.png",
-    "visto": "2026-12-23T04:03:27.433763+00:00"
+    "visto": "2026-12-23T04:18:47.547920+00:00"
    }
   }
  },
@@ -4193,7 +4193,7 @@
     "precio": 39.95,
     "descuento": 38,
     "imagen": "https://static.xtralife.com/conversions/MYC3-ZNWY440165-fullhd_w1920_h1080_q75-redemptionreapersswitch-1677837720.png",
-    "visto": "2026-12-23T04:03:27.343509+00:00"
+    "visto": "2026-12-23T04:18:47.480343+00:00"
    }
   }
  },
@@ -4209,7 +4209,7 @@
     "precio": 39.95,
     "descuento": 38,
     "imagen": "https://static.xtralife.com/conversions/RJC5-Y28K461299-fullhd_w1920_h1080_q75-ps5blazeinthedeepblue-1693293402.png",
-    "visto": "2026-12-23T04:03:27.350996+00:00"
+    "visto": "2026-12-23T04:18:47.486074+00:00"
    },
    "3c6ed9e1": {
     "clave": "3c6ed9e1",
@@ -4220,7 +4220,7 @@
     "precio": 39.95,
     "descuento": 38,
     "imagen": "https://static.xtralife.com/conversions/0MCD-M1W6461300-fullhd_w1920_h1080_q75-switchblazeinthedeepblue-1693293402.png",
-    "visto": "2026-12-23T04:03:27.349337+00:00"
+    "visto": "2026-12-23T04:18:47.484792+00:00"
    }
   }
  },
@@ -4236,7 +4236,7 @@
     "precio": 39.95,
     "descuento": 38,
     "imagen": "https://static.xtralife.com/conversions/NMCX-RW7X461935-fullhd_w1920_h1080_q75-ps4macross-1693995280.png",
-    "visto": "2026-12-23T04:03:27.354136+00:00"
+    "visto": "2026-12-23T04:18:47.488410+00:00"
    }
   }
  },
@@ -4252,7 +4252,7 @@
     "precio": 39.95,
     "descuento": 38,
     "imagen": "https://static.xtralife.com/conversions/ZJC2-JW39460651-fullhd_w1920_h1080_q75-switchliberated-1692714547.png",
-    "visto": "2026-12-23T04:03:27.356407+00:00"
+    "visto": "2026-12-23T04:18:47.490210+00:00"
    }
   }
  },
@@ -4268,7 +4268,7 @@
     "precio": 39.95,
     "descuento": 38,
     "imagen": "https://static.xtralife.com/conversions/XJC6-34WN460602-fullhd_w1920_h1080_q75-switchrpgtime-1692696926.png",
-    "visto": "2026-12-23T04:03:27.358325+00:00"
+    "visto": "2026-12-23T04:18:47.491627+00:00"
    }
   }
  },
@@ -4284,7 +4284,7 @@
     "precio": 39.95,
     "descuento": 38,
     "imagen": "https://static.xtralife.com/conversions/3MC1-N624465655-fullhd_w1920_h1080_q75-gungravegoreswitch-1698316293.png",
-    "visto": "2026-12-23T04:03:27.358652+00:00"
+    "visto": "2026-12-23T04:18:47.491841+00:00"
    },
    "4fef92b1": {
     "clave": "4fef92b1",
@@ -4311,7 +4311,7 @@
     "precio": 39.95,
     "descuento": 38,
     "imagen": "https://static.xtralife.com/conversions/60CN-9JR9631613-fullhd_w1920_h1080_q75-freedom-wars-remastered-ps5-portada-1738079276.png",
-    "visto": "2026-12-23T04:03:27.489841+00:00"
+    "visto": "2026-12-23T04:18:47.589857+00:00"
    }
   }
  },
@@ -4327,7 +4327,7 @@
     "precio": 39.99,
     "descuento": 38,
     "imagen": "https://static.xtralife.com/conversions/MYC3-1PXP435664-fullhd_w1920_h1080_q75-xboxresidentevil4estandardigital-1675337682.png",
-    "visto": "2026-12-23T04:03:27.324549+00:00"
+    "visto": "2026-12-23T04:18:47.465710+00:00"
    },
    "08bd6f72": {
     "clave": "08bd6f72",
@@ -4354,7 +4354,7 @@
     "precio": 12.99,
     "descuento": 48,
     "imagen": "https://static.xtralife.com/conversions/ZJC2-7319433943-fullhd_w1920_h1080_q75-helloneighborxbox-1674119931.png",
-    "visto": "2026-12-23T04:03:27.298890+00:00"
+    "visto": "2026-12-23T04:18:47.446370+00:00"
    }
   }
  },
@@ -4370,7 +4370,7 @@
     "precio": 29.95,
     "descuento": 40,
     "imagen": "https://static.xtralife.com/conversions/PJCN-QJ99452908-fullhd_w1920_h1080_q75-xboxloop8-1685632782.png",
-    "visto": "2026-12-23T04:03:27.319630+00:00"
+    "visto": "2026-12-23T04:18:47.462038+00:00"
    },
    "22eca66d": {
     "clave": "22eca66d",
@@ -4397,7 +4397,7 @@
     "precio": 29.95,
     "descuento": 40,
     "imagen": "https://static.xtralife.com/conversions/ZJC2-M089425033-fullhd_w1920_h1080_q75-talesoftheneonseaswitchcollectors-1669888396.png",
-    "visto": "2026-12-23T04:03:27.327682+00:00"
+    "visto": "2026-12-23T04:18:47.468097+00:00"
    }
   }
  },
@@ -4413,7 +4413,7 @@
     "precio": 29.95,
     "descuento": 40,
     "imagen": "https://static.xtralife.com/conversions/NMCX-38ZW447290-fullhd_w1920_h1080_q75-sensesmidnightps5-1682409660.png",
-    "visto": "2026-12-23T04:03:27.348742+00:00"
+    "visto": "2026-12-23T04:18:47.484339+00:00"
    },
    "e7cd697f": {
     "clave": "e7cd697f",
@@ -4451,7 +4451,7 @@
     "precio": 29.95,
     "descuento": 40,
     "imagen": "https://static.xtralife.com/conversions/Y3C6-YK6M518909-fullhd_w1920_h1080_q75-switchrecolit-1721123653.png",
-    "visto": "2026-12-23T04:03:27.388425+00:00"
+    "visto": "2026-12-23T04:18:47.514240+00:00"
    }
   }
  },
@@ -4467,7 +4467,7 @@
     "precio": 9.49,
     "descuento": 51,
     "imagen": "https://gaming-cdn.com/images/products/23128/616x353/gaucho-and-the-grassland-pc-steam-cover.jpg?v=1783075161",
-    "visto": "2026-12-23T04:03:27.714690+00:00"
+    "visto": "2026-12-23T04:18:47.771681+00:00"
    }
   }
  },
@@ -4483,7 +4483,7 @@
     "precio": 9.95,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/VKXC-JN7R63920-fullhd_w1920_h1080_q75-portada25359-1542974593.png",
-    "visto": "2026-12-23T04:03:27.255820+00:00"
+    "visto": "2026-12-23T04:18:47.413842+00:00"
    }
   }
  },
@@ -4499,7 +4499,7 @@
     "precio": 9.99,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/60CY-J826307706-fullhd_w1920_h1080_q75-nsw-code-realize-winter-miracles-1612176830.png",
-    "visto": "2026-12-23T04:03:27.274350+00:00"
+    "visto": "2026-12-23T04:18:47.428102+00:00"
    }
   }
  },
@@ -4515,7 +4515,7 @@
     "precio": 9.99,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/JQCP-3R43413946-fullhd_w1920_h1080_q75-meteoheroesps4-1663226521.png",
-    "visto": "2026-12-23T04:03:27.310914+00:00"
+    "visto": "2026-12-23T04:18:47.455380+00:00"
    }
   }
  },
@@ -4531,7 +4531,7 @@
     "precio": 9.99,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/5RC8-N118410697-fullhd_w1920_h1080_q75-autonautsps4-1661160330.png",
-    "visto": "2026-12-23T04:03:27.311112+00:00"
+    "visto": "2026-12-23T04:18:47.455533+00:00"
    }
   }
  },
@@ -4547,7 +4547,7 @@
     "precio": 9.99,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/89CX-0M83419814-fullhd_w1920_h1080_q75-titanquestps4-1667392101.png",
-    "visto": "2026-12-23T04:03:27.318357+00:00"
+    "visto": "2026-12-23T04:18:47.461107+00:00"
    }
   }
  },
@@ -4563,7 +4563,7 @@
     "precio": 9.99,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/PJCN-0QM5435984-fullhd_w1920_h1080_q75-omegabotps5-1675675040.png",
-    "visto": "2026-12-23T04:03:27.332461+00:00"
+    "visto": "2026-12-23T04:18:47.471831+00:00"
    }
   }
  },
@@ -4654,7 +4654,7 @@
     "precio": 26.95,
     "descuento": 48,
     "imagen": "https://static.xtralife.com/conversions/98C1-7DQW667118-fullhd_w1920_h1080_q75-my-hero-academia-alls-justice-ps5-portada-1759416393.png",
-    "visto": "2026-12-23T04:03:27.523290+00:00"
+    "visto": "2026-12-23T04:18:47.615913+00:00"
    },
    "e5a68433": {
     "clave": "e5a68433",
@@ -4681,7 +4681,7 @@
     "precio": 9.99,
     "descuento": 50,
     "imagen": "https://gaming-cdn.com/images/products/10495/616x353/olliolli-world-xbox-one-xbox-series-x-s-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739378249",
-    "visto": "2026-12-23T04:03:27.714758+00:00"
+    "visto": "2026-12-21T16:20:30.523739+00:00"
    }
   }
  },
@@ -4697,7 +4697,7 @@
     "precio": 9.99,
     "descuento": 50,
     "imagen": "https://gaming-cdn.com/images/products/17789/616x353/unknown-9-awakening-pc-juego-steam-us-ca-cover.jpg?v=1729239308",
-    "visto": "2026-12-19T14:18:43.965662+00:00"
+    "visto": "2026-12-23T04:18:47.771389+00:00"
    }
   }
  },
@@ -5190,7 +5190,7 @@
     "precio": 17.99,
     "descuento": 60,
     "imagen": "https://static.xtralife.com/conversions/98C1-K1X3639870-fullhd_w1920_h1080_q75-edenszero-ps5-1743588334.png",
-    "visto": "2026-12-23T04:03:27.500024+00:00"
+    "visto": "2026-12-23T04:18:47.597619+00:00"
    }
   }
  },
@@ -5206,7 +5206,7 @@
     "precio": 43.95,
     "descuento": 39,
     "imagen": "https://static.xtralife.com/conversions/98C1-MZQK691806-fullhd_w1920_h1080_q75-ps5echoesofaincard-1772791601.png",
-    "visto": "2026-12-23T04:03:27.542047+00:00"
+    "visto": "2026-12-23T04:18:47.630089+00:00"
    }
   }
  },
@@ -5586,7 +5586,7 @@
     "precio": 27.95,
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/5RCJ-312X666429-fullhd_w1920_h1080_q75-codeveinii-ps5-portada-1759228965.png",
-    "visto": "2026-12-23T04:03:27.522657+00:00"
+    "visto": "2026-12-23T04:18:47.615412+00:00"
    }
   }
  },
@@ -5715,7 +5715,7 @@
     "precio": 19.99,
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/3MC2-D78W652628-fullhd_w1920_h1080_q75-asset-mms-90763500-1751876101.png",
-    "visto": "2026-12-23T04:03:27.372089+00:00"
+    "visto": "2026-12-23T04:18:47.501942+00:00"
    },
    "398569eb": {
     "clave": "398569eb",
@@ -5726,7 +5726,7 @@
     "precio": 19.99,
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/D9C5-JD4Q378358-fullhd_w1920_h1080_q75-ps4eldenring-1642504967.png",
-    "visto": "2026-12-23T04:03:27.291281+00:00"
+    "visto": "2026-12-23T04:18:47.440796+00:00"
    },
    "0dd0723b": {
     "clave": "0dd0723b",
@@ -5796,7 +5796,7 @@
     "precio": 15.99,
     "descuento": 84,
     "imagen": "https://gaming-cdn.com/images/products/15005/616x353/ea-sports-fc-24-12000-fc-points-12000-fc-pc-juego-ea-app-cover.jpg?v=1718719093",
-    "visto": "2026-12-20T08:18:49.327899+00:00"
+    "visto": "2026-12-23T04:18:47.771550+00:00"
    }
   }
  },
@@ -5812,7 +5812,7 @@
     "precio": 16.99,
     "descuento": 74,
     "imagen": "https://gaming-cdn.com/images/products/14383/616x353/lego-2k-drive-awesome-edition-awesome-edition-xbox-series-x-s-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1738595099",
-    "visto": "2026-12-20T04:19:19.405900+00:00"
+    "visto": "2026-12-23T04:18:47.771607+00:00"
    }
   }
  },
@@ -5828,7 +5828,7 @@
     "precio": 14.99,
     "descuento": 63,
     "imagen": "https://gaming-cdn.com/images/products/14238/616x353/hot-wheels-unleashed-2-turbocharged-pc-juego-steam-cover.jpg?v=1697807166",
-    "visto": "2026-12-23T04:03:27.714654+00:00"
+    "visto": "2026-12-23T04:18:47.771292+00:00"
    }
   }
  },
@@ -9141,7 +9141,7 @@
     "precio": 7.99,
     "descuento": 60,
     "imagen": "https://static.xtralife.com/conversions/1MCQ-8QZX405422-fullhd_w1920_h1080_q75-skullbonesxbox-1662651199.png",
-    "visto": "2026-12-23T04:03:27.305731+00:00"
+    "visto": "2026-12-23T04:18:47.451455+00:00"
    },
    "1bf20878": {
     "clave": "1bf20878",
@@ -10141,7 +10141,7 @@
     "precio": 32.95,
     "descuento": 42,
     "imagen": "https://static.xtralife.com/conversions/NMCQ-KM9X593033-fullhd_w1920_h1080_q75-sniper-elite-resistance-ps5-portada-1730797170.png",
-    "visto": "2026-12-23T04:03:27.449891+00:00"
+    "visto": "2026-12-23T04:18:47.560273+00:00"
    },
    "1adb5513": {
     "clave": "1adb5513",
@@ -10328,7 +10328,7 @@
     "precio": 19.99,
     "descuento": 76,
     "imagen": "https://static.xtralife.com/conversions/EMYC-2WYQ68507-fullhd_w1920_h1080_q75-ps4-ace-combat-7-deluxe-1546001180.png",
-    "visto": "2026-12-23T04:03:27.258161+00:00"
+    "visto": "2026-12-23T04:18:47.415696+00:00"
    }
   }
  },
@@ -10344,7 +10344,7 @@
     "precio": 12.99,
     "descuento": 71,
     "imagen": "https://static.xtralife.com/conversions/1MCQ-50X4296834-fullhd_w1920_h1080_q75-ps4bugsnax-1607947343.png",
-    "visto": "2026-12-23T04:03:27.269916+00:00"
+    "visto": "2026-12-23T04:18:47.424651+00:00"
    }
   }
  },
@@ -10376,7 +10376,7 @@
     "precio": 9.99,
     "descuento": 71,
     "imagen": "https://static.xtralife.com/conversions/D9C5-JK7K381476-fullhd_w1920_h1080_q75-ps5evildead-1644312760.png",
-    "visto": "2026-12-23T04:03:27.290735+00:00"
+    "visto": "2026-12-23T04:18:47.440408+00:00"
    }
   }
  },
@@ -10392,7 +10392,7 @@
     "precio": 12.95,
     "descuento": 68,
     "imagen": "https://static.xtralife.com/conversions/WJCQ-Z2WZ268337-fullhd_w1920_h1080_q75-liftoff-droneracing-ps4-eng-2d-rgb-1597412595.png",
-    "visto": "2026-12-23T04:03:27.266258+00:00"
+    "visto": "2026-12-23T04:18:47.421822+00:00"
    }
   }
  },
@@ -10408,7 +10408,7 @@
     "precio": 12.99,
     "descuento": 67,
     "imagen": "https://static.xtralife.com/conversions/0MCW-XKQZ657104-fullhd_w1920_h1080_q75-barbie-rutas-a-caballo-ps5-portada-1754301405.png",
-    "visto": "2026-12-23T04:03:27.515342+00:00"
+    "visto": "2026-12-23T04:18:47.609822+00:00"
    }
   }
  },
@@ -10424,7 +10424,7 @@
     "precio": 28.95,
     "descuento": 59,
     "imagen": "https://static.xtralife.com/conversions/D9CQ-N3QP617649-fullhd_w1920_h1080_q75-ps4bleachrebirthhofsouls-1733759494.png",
-    "visto": "2026-12-23T04:03:27.386590+00:00"
+    "visto": "2026-12-23T04:18:47.512780+00:00"
    }
   }
  },
@@ -10440,7 +10440,7 @@
     "precio": 26.95,
     "descuento": 58,
     "imagen": "https://static.xtralife.com/conversions/JQCP-34W3407324-fullhd_w1920_h1080_q75-ps5fifa23-1658331020.png",
-    "visto": "2026-12-23T04:03:27.311002+00:00"
+    "visto": "2026-12-23T04:18:47.455450+00:00"
    }
   }
  },
@@ -10456,7 +10456,7 @@
     "precio": 19.99,
     "descuento": 60,
     "imagen": "https://static.xtralife.com/conversions/JQC5-3D84646145-fullhd_w1920_h1080_q75-no-heroes-here-limited-edition-portada-1747905656.png",
-    "visto": "2026-12-23T04:03:27.361253+00:00"
+    "visto": "2026-12-23T04:18:47.493846+00:00"
    }
   }
  },
@@ -10472,7 +10472,7 @@
     "precio": 9.99,
     "descuento": 67,
     "imagen": "https://static.xtralife.com/conversions/PJCN-YWZ6313449-fullhd_w1920_h1080_q75-ps4dungeonsdragonsdarkalliance-1615909911.png",
-    "visto": "2026-12-23T04:03:27.270043+00:00"
+    "visto": "2026-12-23T04:18:47.424754+00:00"
    }
   }
  },
@@ -10520,7 +10520,7 @@
     "precio": 12.95,
     "descuento": 63,
     "imagen": "https://static.xtralife.com/conversions/ZJC2-QJQ7265778-fullhd_w1920_h1080_q75-ps4warborn-1594289732.png",
-    "visto": "2026-12-23T04:03:27.270559+00:00"
+    "visto": "2026-12-23T04:18:47.425172+00:00"
    }
   }
  },
@@ -10536,7 +10536,7 @@
     "precio": 12.99,
     "descuento": 63,
     "imagen": "https://static.xtralife.com/conversions/V4MC-KR3159629-fullhd_w1920_h1080_q75-V4MCKR3159629-original-portada17487-1537341957.png",
-    "visto": "2026-12-23T04:03:27.250600+00:00"
+    "visto": "2026-12-23T04:18:47.409765+00:00"
    }
   }
  },
@@ -10552,7 +10552,7 @@
     "precio": 15.95,
     "descuento": 60,
     "imagen": "https://static.xtralife.com/conversions/ZJC2-NMP7381344-fullhd_w1920_h1080_q75-ps4dcsupermascotas-1644227875.png",
-    "visto": "2026-12-23T04:03:27.290255+00:00"
+    "visto": "2026-12-23T04:18:47.440056+00:00"
    }
   }
  },
@@ -10568,7 +10568,7 @@
     "precio": 15.99,
     "descuento": 60,
     "imagen": "https://static.xtralife.com/conversions/4MCP-5QDQ429535-fullhd_w1920_h1080_q75-dcjusticeleaguecosmicchaosps4-1671726387.png",
-    "visto": "2026-12-23T04:03:27.337307+00:00"
+    "visto": "2026-12-23T04:18:47.475488+00:00"
    }
   }
  },
@@ -10584,7 +10584,7 @@
     "precio": 9.99,
     "descuento": 64,
     "imagen": "https://static.xtralife.com/conversions/5RCJ-47D3475504-fullhd_w1920_h1080_q75-golazops5-1706096574.png",
-    "visto": "2026-12-23T04:03:27.365835+00:00"
+    "visto": "2026-12-23T04:18:47.497240+00:00"
    }
   }
  },
@@ -10600,7 +10600,7 @@
     "precio": 12.99,
     "descuento": 61,
     "imagen": "https://static.xtralife.com/conversions/EWJC-RNZ172678-fullhd_w1920_h1080_q75-ricos4-1551955743.png",
-    "visto": "2026-12-23T04:03:27.259508+00:00"
+    "visto": "2026-12-23T04:18:47.416675+00:00"
    }
   }
  },
@@ -10616,7 +10616,7 @@
     "precio": 10.95,
     "descuento": 62,
     "imagen": "https://static.xtralife.com/conversions/4MCP-PW9D252482-fullhd_w1920_h1080_q75-ps4aviciiencore-1581954096.png",
-    "visto": "2026-12-23T04:03:27.266189+00:00"
+    "visto": "2026-12-23T04:18:47.421768+00:00"
    }
   }
  },
@@ -10632,7 +10632,7 @@
     "precio": 16.99,
     "descuento": 57,
     "imagen": "https://static.xtralife.com/conversions/Y3C6-73ZJ638124-fullhd_w1920_h1080_q75-connectank-ps4-preorder-3-1742819002.png",
-    "visto": "2026-12-23T04:03:27.360583+00:00"
+    "visto": "2026-12-23T04:18:47.493308+00:00"
    }
   }
  },
@@ -10648,7 +10648,7 @@
     "precio": 28.95,
     "descuento": 52,
     "imagen": "https://static.xtralife.com/conversions/2MC4-8RDY638123-fullhd_w1920_h1080_q75-connectank-noble-limited-edition-ps4-preorder-1-1742819002.png",
-    "visto": "2026-12-23T04:03:27.356803+00:00"
+    "visto": "2026-12-23T04:18:47.490522+00:00"
    }
   }
  },
@@ -10664,7 +10664,7 @@
     "precio": 19.99,
     "descuento": 55,
     "imagen": "https://static.xtralife.com/conversions/2MCP-141M267238-fullhd_w1920_h1080_q75-les-tuniques-bleues-ps4-packshot-2d-pegi-en-1595950287.png",
-    "visto": "2026-12-23T04:03:27.266457+00:00"
+    "visto": "2026-12-23T04:18:47.421976+00:00"
    }
   }
  },
@@ -10680,7 +10680,7 @@
     "precio": 14.95,
     "descuento": 57,
     "imagen": "https://static.xtralife.com/conversions/WJC8-JW03590224-fullhd_w1920_h1080_q75-clash-artifacts-of-chaos-zeno-edition-cover-1729195384.png",
-    "visto": "2026-12-23T04:03:27.437309+00:00"
+    "visto": "2026-12-23T04:18:47.550756+00:00"
    }
   }
  },
@@ -10696,7 +10696,7 @@
     "precio": 20.95,
     "descuento": 53,
     "imagen": "https://static.xtralife.com/conversions/JQCP-0YZ5269876-fullhd_w1920_h1080_q75-ps5thewalkingdeadonslaught-1599475451.png",
-    "visto": "2026-12-23T04:03:27.270654+00:00"
+    "visto": "2026-12-23T04:18:47.425244+00:00"
    }
   }
  },
@@ -10712,7 +10712,7 @@
     "precio": 19.95,
     "descuento": 53,
     "imagen": "https://static.xtralife.com/conversions/D9C5-Z84N456778-fullhd_w1920_h1080_q75-avatarairbenders5-1688382146.png",
-    "visto": "2026-12-23T04:03:27.351170+00:00"
+    "visto": "2026-12-23T04:18:47.486205+00:00"
    },
    "2e194789": {
     "clave": "2e194789",
@@ -10723,7 +10723,7 @@
     "precio": 22.95,
     "descuento": 42,
     "imagen": "https://static.xtralife.com/conversions/98CX-M2KY456779-fullhd_w1920_h1080_q75-avatarairbenders4-1688382146.png",
-    "visto": "2026-12-23T04:03:27.349046+00:00"
+    "visto": "2026-12-23T04:18:47.484574+00:00"
    }
   }
  },
@@ -10739,7 +10739,7 @@
     "precio": 9.99,
     "descuento": 60,
     "imagen": "https://static.xtralife.com/conversions/Y3C1-Q9YD457962-fullhd_w1920_h1080_q75-enchantedportalss5-1689259658.png",
-    "visto": "2026-12-23T04:03:27.352655+00:00"
+    "visto": "2026-12-23T04:18:47.487293+00:00"
    }
   }
  },
@@ -10755,7 +10755,7 @@
     "precio": 9.99,
     "descuento": 60,
     "imagen": "https://static.xtralife.com/conversions/XJC8-2M4X508801-fullhd_w1920_h1080_q75-gigantosaurusdinops4-1713340294.png",
-    "visto": "2026-12-23T04:03:27.383035+00:00"
+    "visto": "2026-12-23T04:18:47.510093+00:00"
    },
    "18f6eb4d": {
     "clave": "18f6eb4d",
@@ -10766,7 +10766,7 @@
     "precio": 9.99,
     "descuento": 56,
     "imagen": "https://static.xtralife.com/conversions/QJCW-KMZ4508800-fullhd_w1920_h1080_q75-gigantosaurusdinops5-1713340294.png",
-    "visto": "2026-12-23T04:03:27.378789+00:00"
+    "visto": "2026-12-23T04:18:47.506779+00:00"
    }
   }
  },
@@ -10782,7 +10782,7 @@
     "precio": 14.95,
     "descuento": 55,
     "imagen": "https://static.xtralife.com/conversions/0MCW-K42N634177-fullhd_w1920_h1080_q75-secret-files-tunguska-cover-1740052387.png",
-    "visto": "2026-12-23T04:03:27.492290+00:00"
+    "visto": "2026-12-23T04:18:47.591700+00:00"
    }
   }
  },
@@ -10798,7 +10798,7 @@
     "precio": 17.95,
     "descuento": 53,
     "imagen": "https://static.xtralife.com/conversions/5RC8-0Q5Q269925-fullhd_w1920_h1080_q75-ps4gijoeblackout-1599491509.png",
-    "visto": "2026-12-23T04:03:27.269383+00:00"
+    "visto": "2026-12-23T04:18:47.424266+00:00"
    }
   }
  },
@@ -10814,7 +10814,7 @@
     "precio": 20.95,
     "descuento": 51,
     "imagen": "https://static.xtralife.com/conversions/2MCP-N9JW443360-fullhd_w1920_h1080_q75-akkaarrhps4definitiva-1680183207.png",
-    "visto": "2026-12-23T04:03:27.326177+00:00"
+    "visto": "2026-12-23T04:18:47.467006+00:00"
    }
   }
  },
@@ -10862,7 +10862,7 @@
     "precio": 19.99,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/89CR-2J1R474960-fullhd_w1920_h1080_q75-seaofstarsps4-1705654508.png",
-    "visto": "2026-12-23T04:03:27.367328+00:00"
+    "visto": "2026-12-23T04:18:47.498341+00:00"
    }
   }
  },
@@ -10878,7 +10878,7 @@
     "precio": 19.99,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/KXC2-6P8W638386-fullhd_w1920_h1080_q75-puzzle-bobble-3d-vacation-odyssey-ps5-1-1742829512.png",
-    "visto": "2026-12-23T04:03:27.368844+00:00"
+    "visto": "2026-12-23T04:18:47.499458+00:00"
    }
   }
  },
@@ -10894,7 +10894,7 @@
     "precio": 33.95,
     "descuento": 45,
     "imagen": "https://static.xtralife.com/conversions/D9CQ-DXQ5590041-fullhd_w1920_h1080_q75-skull-and-bones-cover-1729195371.png",
-    "visto": "2026-12-23T04:03:27.436073+00:00"
+    "visto": "2026-12-23T04:18:47.549807+00:00"
    }
   }
  },
@@ -10926,7 +10926,7 @@
     "precio": 66.95,
     "descuento": 39,
     "imagen": "https://static.xtralife.com/conversions/NMCQ-2544673082-fullhd_w1920_h1080_q75-wonder-boy-asha-in-monsterland-collector-edition-ps4-portada-1763037682.png",
-    "visto": "2026-12-23T04:03:27.360429+00:00"
+    "visto": "2026-12-23T04:18:47.493193+00:00"
    }
   }
  },
@@ -10942,7 +10942,7 @@
     "precio": 66.95,
     "descuento": 39,
     "imagen": "https://static.xtralife.com/conversions/89CR-7PZX646581-fullhd_w1920_h1080_q75-wonder-boy-collection-collectors-ps4-portada-1747989640.png",
-    "visto": "2026-12-23T04:03:27.363115+00:00"
+    "visto": "2026-12-23T04:18:47.495245+00:00"
    }
   }
  },
@@ -10958,7 +10958,7 @@
     "precio": 19.99,
     "descuento": 49,
     "imagen": "https://static.xtralife.com/conversions/E89C-5QM163609-fullhd_w1920_h1080_q75-E89C5QM163609-original-portada22999-1537461789.png",
-    "visto": "2026-12-23T04:03:27.252789+00:00"
+    "visto": "2026-12-23T04:18:47.411440+00:00"
    }
   }
  },
@@ -10974,7 +10974,7 @@
     "precio": 29.95,
     "descuento": 45,
     "imagen": "https://static.xtralife.com/conversions/KXC2-P1J4684038-fullhd_w1920_h1080_q75-swarcv4i-1769431969.png",
-    "visto": "2026-12-23T04:03:27.533723+00:00"
+    "visto": "2026-12-23T04:18:47.623892+00:00"
    }
   }
  },
@@ -11006,7 +11006,7 @@
     "precio": 26.95,
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/XJC8-5XXJ514659-fullhd_w1920_h1080_q75-ps5justdance2025-1718891531.png",
-    "visto": "2026-12-23T04:03:27.385494+00:00"
+    "visto": "2026-12-23T04:18:47.511940+00:00"
    }
   }
  },
@@ -11022,7 +11022,7 @@
     "precio": 23.95,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/0MCD-M2YY460975-fullhd_w1920_h1080_q75-ps5acmiragedeluxe-1692948099.png",
-    "visto": "2026-12-23T04:03:27.314956+00:00"
+    "visto": "2026-12-23T04:18:47.458455+00:00"
    }
   }
  },
@@ -11038,7 +11038,7 @@
     "precio": 20.95,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/Y3C1-ZX2K339432-fullhd_w1920_h1080_q75-ps4asterixslapthemalllimited-1625746050.png",
-    "visto": "2026-12-23T04:03:27.281191+00:00"
+    "visto": "2026-12-23T04:18:47.433212+00:00"
    }
   }
  },
@@ -11070,7 +11070,7 @@
     "precio": 14.99,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/3MC1-X8K2366214-fullhd_w1920_h1080_q75-ps4hoteltransilvaniaaventuras-1639407122.png",
-    "visto": "2026-12-23T04:03:27.289190+00:00"
+    "visto": "2026-12-23T04:18:47.439159+00:00"
    }
   }
  },
@@ -11086,7 +11086,7 @@
     "precio": 14.99,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/RJC8-N0Q9471544-fullhd_w1920_h1080_q75-ps4broforce-1703002160.png",
-    "visto": "2026-12-23T04:03:27.360331+00:00"
+    "visto": "2026-12-23T04:18:47.493139+00:00"
    }
   }
  },
@@ -11102,7 +11102,7 @@
     "precio": 14.99,
     "descuento": 50,
     "imagen": "https://static.xtralife.com/conversions/5RCJ-W55R657137-fullhd_w1920_h1080_q75-nier-replicant-uk-ps4-portada-1754322334.png",
-    "visto": "2026-12-23T04:03:27.515831+00:00"
+    "visto": "2026-12-23T04:18:47.610227+00:00"
    }
   }
  },
@@ -11118,7 +11118,7 @@
     "precio": 34.95,
     "descuento": 42,
     "imagen": "https://static.xtralife.com/conversions/89CX-3JN2347116-fullhd_w1920_h1080_q75-ps4arkultimatesurvivor-1631706561.png",
-    "visto": "2026-12-23T04:03:27.285688+00:00"
+    "visto": "2026-12-23T04:18:47.436620+00:00"
    }
   }
  },
@@ -11134,7 +11134,7 @@
     "precio": 8.95,
     "descuento": 55,
     "imagen": "https://static.xtralife.com/conversions/VY3C-NQ0R63658-fullhd_w1920_h1080_q75-VY3CNQ0R63658-original-portada23370-1537461806.png",
-    "visto": "2026-12-23T04:03:27.253136+00:00"
+    "visto": "2026-12-23T04:18:47.411712+00:00"
    }
   }
  },
@@ -11150,7 +11150,7 @@
     "precio": 8.99,
     "descuento": 55,
     "imagen": "https://static.xtralife.com/conversions/MYCX-9D90525734-fullhd_w1920_h1080_q75-earthfalldeluxeps4-1722326303.png",
-    "visto": "2026-12-23T04:03:27.388894+00:00"
+    "visto": "2026-12-23T04:18:47.514590+00:00"
    }
   }
  },
@@ -11166,7 +11166,7 @@
     "precio": 19.99,
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/1MCQ-84D1409853-fullhd_w1920_h1080_q75-theascentcybereditionps4-1659963803.png",
-    "visto": "2026-12-23T04:03:27.263856+00:00"
+    "visto": "2026-12-23T04:18:47.419936+00:00"
    },
    "2c9d7710": {
     "clave": "2c9d7710",
@@ -11193,7 +11193,7 @@
     "precio": 21.95,
     "descuento": 45,
     "imagen": "https://static.xtralife.com/conversions/WJCQ-X1J9410681-fullhd_w1920_h1080_q75-bratz-1661157027.png",
-    "visto": "2026-12-23T04:03:27.313003+00:00"
+    "visto": "2026-12-23T04:18:47.456967+00:00"
    }
   }
  },
@@ -11209,7 +11209,7 @@
     "precio": 18.95,
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/QJC9-RXWQ457918-fullhd_w1920_h1080_q75-ps4racingretro-1689240460.png",
-    "visto": "2026-12-23T04:03:27.350953+00:00"
+    "visto": "2026-12-23T04:18:47.486039+00:00"
    }
   }
  },
@@ -11225,7 +11225,7 @@
     "precio": 18.99,
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/98CX-7MN9435850-fullhd_w1920_h1080_q75-shadowwarrior4ps5-1675440317.png",
-    "visto": "2026-12-23T04:03:27.326711+00:00"
+    "visto": "2026-12-23T04:18:47.467396+00:00"
    }
   }
  },
@@ -11241,7 +11241,7 @@
     "precio": 28.95,
     "descuento": 42,
     "imagen": "https://static.xtralife.com/conversions/QJC9-YDQ4317730-fullhd_w1920_h1080_q75-ps4powerrangersuper-1618573646.png",
-    "visto": "2026-12-23T04:03:27.275696+00:00"
+    "visto": "2026-12-23T04:18:47.429124+00:00"
    }
   }
  },
@@ -11257,7 +11257,7 @@
     "precio": 15.95,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/98CX-1Z2D266148-fullhd_w1920_h1080_q75-ps4tinkuna-1594721096.png",
-    "visto": "2026-12-23T04:03:27.265246+00:00"
+    "visto": "2026-12-23T04:18:47.421087+00:00"
    }
   }
  },
@@ -11273,7 +11273,7 @@
     "precio": 13.95,
     "descuento": 48,
     "imagen": "https://static.xtralife.com/conversions/QJC9-YDP7317607-fullhd_w1920_h1080_q75-ps4solarisoffworldcombat-1618498047.png",
-    "visto": "2026-12-23T04:03:27.277352+00:00"
+    "visto": "2026-12-23T04:18:47.430423+00:00"
    }
   }
  },
@@ -11289,7 +11289,7 @@
     "precio": 17.95,
     "descuento": 45,
     "imagen": "https://static.xtralife.com/conversions/3MC1-2N46265798-fullhd_w1920_h1080_q75-ps4zenegon-1594295668.png",
-    "visto": "2026-12-23T04:03:27.265583+00:00"
+    "visto": "2026-12-23T04:18:47.421320+00:00"
    }
   }
  },
@@ -11305,7 +11305,7 @@
     "precio": 29.95,
     "descuento": 40,
     "imagen": "https://static.xtralife.com/conversions/JQC5-3M6N643071-fullhd_w1920_h1080_q75-maddennfl26-ps5-1745999166.png",
-    "visto": "2026-12-23T04:03:27.503007+00:00"
+    "visto": "2026-12-23T04:18:47.600044+00:00"
    }
   }
  },
@@ -11321,7 +11321,7 @@
     "precio": 22.95,
     "descuento": 42,
     "imagen": "https://static.xtralife.com/conversions/5RC8-RN2K444756-fullhd_w1920_h1080_q75-ps4crashteamrumble-1681456821.png",
-    "visto": "2026-12-23T04:03:27.338435+00:00"
+    "visto": "2026-12-23T04:18:47.476346+00:00"
    }
   }
  },
@@ -11577,7 +11577,7 @@
     "precio": 44.95,
     "descuento": 38,
     "imagen": "https://static.xtralife.com/conversions/1MC2-9RK0701137-fullhd_w1920_h1080_q75-ps5swgalacticracerdeluxe-1777977423.png",
-    "visto": "2026-12-23T04:03:27.547686+00:00"
+    "visto": "2026-12-23T04:18:47.634511+00:00"
    }
   }
  },
@@ -11743,7 +11743,7 @@
     "precio": 41.95,
     "descuento": 37,
     "imagen": "https://static.xtralife.com/conversions/1MC6-Q412718588-fullhd_w1920_h1080_q75-switch2diuablovi-1789400195.png",
-    "visto": "2026-12-23T04:03:27.556051+00:00"
+    "visto": "2026-12-23T04:18:47.641199+00:00"
    }
   }
  },
@@ -11871,7 +11871,7 @@
     "precio": 7.99,
     "descuento": 67,
     "imagen": "https://static.xtralife.com/conversions/60CN-ZYJ5650153-fullhd_w1920_h1080_q75-dreamworks-la-casa-de-munecas-de-gabby-listos-para-la-fiesta-ps4-portada-1750425382.png",
-    "visto": "2026-12-23T04:03:27.509488+00:00"
+    "visto": "2026-12-23T04:18:47.605145+00:00"
    }
   }
  },
@@ -11903,7 +11903,7 @@
     "precio": 25.95,
     "descuento": 42,
     "imagen": "https://static.xtralife.com/conversions/1MC2-R2WQ661299-fullhd_w1920_h1080_q75-survivalkidsnsw2-1756460133.png",
-    "visto": "2026-12-23T04:03:27.518723+00:00"
+    "visto": "2026-12-23T04:18:47.612376+00:00"
    }
   }
  },
@@ -11983,7 +11983,7 @@
     "precio": 22.95,
     "descuento": 58,
     "imagen": "https://static.xtralife.com/conversions/NMCQ-1DD0652074-fullhd_w1920_h1080_q75-lets-sing-2026-2-micros-switch-portada-1751447925.png",
-    "visto": "2026-12-23T04:03:27.510790+00:00"
+    "visto": "2026-12-23T04:18:47.606161+00:00"
    },
    "a36e055d": {
     "clave": "a36e055d",
@@ -11994,7 +11994,7 @@
     "precio": 27.95,
     "descuento": 51,
     "imagen": "https://static.xtralife.com/conversions/60CN-ZPP6652072-fullhd_w1920_h1080_q75-lets-sing-2026-2-micros-ps5-portada-1751446462.png",
-    "visto": "2026-12-23T04:03:27.510755+00:00"
+    "visto": "2026-12-23T04:18:47.606127+00:00"
    }
   }
  },
@@ -12106,7 +12106,7 @@
     "precio": 19.99,
     "descuento": 52,
     "imagen": "https://static.xtralife.com/conversions/JQC5-1989696970-fullhd_w1920_h1080_q75-ps5blueynamco-1775828171.png",
-    "visto": "2026-12-23T04:03:27.545700+00:00"
+    "visto": "2026-12-23T04:18:47.632938+00:00"
    },
    "a9bca281": {
     "clave": "a9bca281",
@@ -12117,7 +12117,7 @@
     "precio": 19.99,
     "descuento": 52,
     "imagen": "https://static.xtralife.com/conversions/PJC3-85PR696968-fullhd_w1920_h1080_q75-switch2blueynamco-1775828171.png",
-    "visto": "2026-12-23T04:03:27.545665+00:00"
+    "visto": "2026-12-23T04:18:47.632909+00:00"
    },
    "7b3b11e9": {
     "clave": "7b3b11e9",
@@ -12128,7 +12128,7 @@
     "precio": 19.99,
     "descuento": 52,
     "imagen": "https://static.xtralife.com/conversions/ZJCQ-J5X6696969-fullhd_w1920_h1080_q75-switchblueynamco-1775828171.png",
-    "visto": "2026-12-23T04:03:27.545619+00:00"
+    "visto": "2026-12-23T04:18:47.632881+00:00"
    }
   }
  },
@@ -12160,7 +12160,7 @@
     "precio": 29.95,
     "descuento": 45,
     "imagen": "https://static.xtralife.com/conversions/RJC8-77WQ635849-fullhd_w1920_h1080_q75-demonslayerhinokami2-ps5-1741090855.png",
-    "visto": "2026-12-23T04:03:27.495997+00:00"
+    "visto": "2026-12-23T04:18:47.594545+00:00"
    }
   }
  },
@@ -12176,7 +12176,7 @@
     "precio": 23.95,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/89CR-72KZ639142-fullhd_w1920_h1080_q75-raidou-remastered-ps5-portada-1743162486.png",
-    "visto": "2026-12-23T04:03:27.499600+00:00"
+    "visto": "2026-12-23T04:18:47.597277+00:00"
    }
   }
  },
@@ -12192,7 +12192,7 @@
     "precio": 28.95,
     "descuento": 44,
     "imagen": "https://static.xtralife.com/conversions/5RC8-2RQQ456573-fullhd_w1920_h1080_q75-rtypeboxswitchdeluxe-1688132462.png",
-    "visto": "2026-12-23T04:03:27.328002+00:00"
+    "visto": "2026-12-23T04:18:47.468350+00:00"
    }
   }
  },
@@ -12208,7 +12208,7 @@
     "precio": 27.95,
     "descuento": 44,
     "imagen": "https://static.xtralife.com/conversions/5RCJ-3ZRP665924-fullhd_w1920_h1080_q75-yakuza-3-kiwami-ps5-portada-1758899829.png",
-    "visto": "2026-12-23T04:03:27.522463+00:00"
+    "visto": "2026-12-23T04:18:47.615252+00:00"
    },
    "fb08ddbe": {
     "clave": "fb08ddbe",
@@ -12219,7 +12219,7 @@
     "precio": 29.95,
     "descuento": 40,
     "imagen": "https://static.xtralife.com/conversions/1MC2-RJ05665923-fullhd_w1920_h1080_q75-yakuza-3-kiwami-nsw2-portada-1758899666.png",
-    "visto": "2026-12-23T04:03:27.514860+00:00"
+    "visto": "2026-12-23T04:18:47.609377+00:00"
    }
   }
  },
@@ -12235,7 +12235,7 @@
     "precio": 19.99,
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/1MC2-D8XK657417-fullhd_w1920_h1080_q75-reanimal-ps5-1754402322.png",
-    "visto": "2026-12-23T04:03:27.419888+00:00"
+    "visto": "2026-12-23T04:18:47.537455+00:00"
    }
   }
  },
@@ -12251,7 +12251,7 @@
     "precio": 19.99,
     "descuento": 46,
     "imagen": "https://static.xtralife.com/conversions/PJC3-M661657130-fullhd_w1920_h1080_q75-bob-esponja-titanes-de-las-mareas-ps5-portada-1754316239.png",
-    "visto": "2026-12-23T04:03:27.515586+00:00"
+    "visto": "2026-12-23T04:18:47.610025+00:00"
    }
   }
  },
@@ -12267,7 +12267,7 @@
     "precio": 44.95,
     "descuento": 38,
     "imagen": "https://static.xtralife.com/conversions/JQC5-K95X686365-fullhd_w1920_h1080_q75-switchdigimonstory-1770377567.png",
-    "visto": "2026-12-23T04:03:27.537137+00:00"
+    "visto": "2026-12-23T04:18:47.626175+00:00"
    }
   }
  },
@@ -12283,7 +12283,7 @@
     "precio": 39.95,
     "descuento": 38,
     "imagen": "https://static.xtralife.com/conversions/RJC8-P8KQ682511-fullhd_w1920_h1080_q75-switch2sonicracingcrossworlds-1768320408.png",
-    "visto": "2026-12-23T04:03:27.532458+00:00"
+    "visto": "2026-12-23T04:18:47.623096+00:00"
    }
   }
  },
@@ -12299,7 +12299,7 @@
     "precio": 52.95,
     "descuento": 47,
     "imagen": "https://static.xtralife.com/conversions/JQC5-3287641802-fullhd_w1920_h1080_q75-mandragoralimitada-1744796092.png",
-    "visto": "2026-12-23T04:03:27.501984+00:00"
+    "visto": "2026-12-23T04:18:47.599151+00:00"
    }
   }
  }
