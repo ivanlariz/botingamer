@@ -1,5 +1,41 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "105024",
+  "titulo": "Lets Sing 2026 + 2 micros",
+  "precio": 22.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105024)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flets-sing-2026-2-micros%2F105024)",
+  "precio_antes": 54.95,
+  "imagen": "https://static.xtralife.com/conversions/NMCQ-1DD0652074-fullhd_w1920_h1080_q75-lets-sing-2026-2-micros-switch-portada-1751447925.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "4020628555450",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "07a87dfb",
+  "slug": "lets-sing-2026-2-micros-07a87dfb",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_158180670/fee_1500_1500_png"
+  ],
+  "precio_ref": 54.95,
+  "ref": "pvp",
+  "descuento": 58,
+  "otras": [
+   [
+    "MediaMarkt",
+    69.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-23T05:48:31.540758+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 32.0,
+  "puntos": 202.8,
+  "publicado": "2026-12-23T18:18:37.944943+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "5056635610058",
   "titulo": "Starship Troopers Extermination PS5 (UK)",
@@ -17644,39 +17680,5 @@
   "ahorro": 18.0,
   "puntos": 138.4,
   "publicado": "2026-12-08T20:48:20.922464+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1666688",
-  "titulo": "PS5 Captain Tsubasa 2: World Fighters",
-  "precio": 42.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1666688)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-captain-tsubasa-2-world-fighters-1666688.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_176041644/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3391892041057",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "91a3ace9",
-  "slug": "ps5-captain-tsubasa-2-world-fighters-91a3ace9",
-  "precio_ref": 64.95,
-  "ref": "tienda",
-  "descuento": 34,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    64.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-08T13:33:54.278511+00:00",
-  "desde": "2026-12-07",
-  "ahorro": 22.05,
-  "puntos": 106.7,
-  "publicado": "2026-12-08T19:33:54.104757+01:00"
  }
 ]
