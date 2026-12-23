@@ -1,5 +1,32 @@
 [
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0CJ3H9XD9",
+  "titulo": "Sony INZONE H5 Auriculares inalámbricos Gaming, 360 Spatial Sound, 28 H",
+  "precio": 73.55,
+  "url_afiliado": "https://www.amazon.es/dp/B0CJ3H9XD9?tag=botingamer-21",
+  "precio_antes": 123.14,
+  "imagen": "https://m.media-amazon.com/images/I/61WjB7qTt7L._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7272324f",
+  "slug": "sony-inzone-h5-auriculares-inalambricos-gaming-360-spatial-s-7272324f",
+  "precio_ref": 123.14,
+  "ref": "pvp",
+  "descuento": 40,
+  "minimo_historico": false,
+  "visto": "2026-12-23T16:35:46.415814+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 49.59,
+  "puntos": 157.0,
+  "publicado": "2026-12-23T22:18:37.168338+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "5026555367400",
   "titulo": "NBA 2K23 Xbox Series (SP)",
@@ -17701,38 +17728,5 @@
   "ahorro": 44.28,
   "puntos": 240.2,
   "publicado": "2026-12-09T09:34:08.611183+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555438315",
-  "titulo": "Sid Meiers Civilization VII PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-ps5%2F151470-sid_meiers_civilization_vii_ps5_sp_215253-5026555438315.html",
-  "precio_antes": 37.95,
-  "imagen": "https://www.todoconsolas.com/375307-large_default/sid_meiers_civilization_vii_ps5_sp_215253.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5026555438315",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1301831b",
-  "slug": "sid-meiers-civilization-vii-ps5-sp-1301831b",
-  "precio_ref": 37.95,
-  "ref": "pvp",
-  "descuento": 47,
-  "otras": [
-   [
-    "Xtralife",
-    21.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.039332+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 18.0,
-  "puntos": 138.4,
-  "publicado": "2026-12-09T09:18:20.817722+01:00"
  }
 ]
