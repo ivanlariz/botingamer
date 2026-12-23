@@ -1,5 +1,32 @@
 [
  {
+  "tienda": "Amazon",
+  "id_tienda": "B07DX45YD6",
+  "titulo": "Newskill EOS Ratón Gaming RGB Sensor Óptico 16000 dpi Ajustables Negro",
+  "precio": 20.65,
+  "url_afiliado": "https://www.amazon.es/dp/B07DX45YD6?tag=botingamer-21",
+  "precio_antes": 61.12,
+  "imagen": "https://m.media-amazon.com/images/I/41MR5klKd6L._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "17315d27",
+  "slug": "newskill-eos-raton-gaming-rgb-sensor-optico-16000-dpi-ajusta-17315d27",
+  "precio_ref": 61.12,
+  "ref": "pvp",
+  "descuento": 66,
+  "minimo_historico": false,
+  "visto": "2026-12-23T10:48:28.312595+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 40.47,
+  "puntos": 245.8,
+  "publicado": "2026-12-23T12:48:57.297075+01:00"
+ },
+ {
   "tienda": "PCbox",
   "id_tienda": "71294",
   "titulo": "Asus AMD TUF GAMING B850M-PLUS Socket AM5",
@@ -17574,39 +17601,5 @@
   "ahorro": 30.0,
   "puntos": 147.7,
   "publicado": "2026-12-08T17:15:02.721913+01:00"
- },
- {
-  "tienda": "PCbox",
-  "id_tienda": "95797",
-  "titulo": "SISTEMA DE REFRIGERACION LIQUIDA ASUS PARA CPU TUF GAMING LC III 360 ARGB WHITE EDITION",
-  "precio": 109.82,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-95797)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2F90rc0192-b0eay0-sistema-de-refrigeracion-liquida-asus-para-cpu-tuf-gaming-lc-ii)",
-  "precio_antes": 109.82,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4549743/90RC0192-B0EAY0_IMG_DEF.jpg?v=639278782640900000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4711387929087",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f18cd890",
-  "slug": "sistema-de-refrigeracion-liquida-asus-para-cpu-tuf-gaming-lc-f18cd890",
-  "precio_ref": 140.14,
-  "ref": "tienda",
-  "descuento": 22,
-  "tienda_ref": "Beep",
-  "otras": [
-   [
-    "Beep",
-    140.14
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-08T11:11:51.115376+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 30.32,
-  "puntos": 75.8,
-  "publicado": "2026-12-08T17:03:27.873524+01:00"
  }
 ]
