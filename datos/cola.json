@@ -92440,41 +92440,6 @@
   ]
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635620118",
-  "titulo": "MARVEL Cosmic Invasion Switch (SP)",
-  "precio": 27.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-switch%2F186894-marvel_cosmic_invasion_switch_sp_251639-5056635620118.html",
-  "precio_antes": 33.95,
-  "imagen": "https://www.todoconsolas.com/377707-large_default/marvel_cosmic_invasion_switch_sp_251639.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5056635620118",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "242879ca",
-  "slug": "marvel-cosmic-invasion-switch-sp-242879ca",
-  "precio_ref": 33.95,
-  "ref": "pvp",
-  "descuento": 18,
-  "minimo_historico": false,
-  "visto": "2026-12-22T14:37:06.954622+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    27.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 35.0,
-  "fotos": [
-   "https://static.xtralife.com/conversions/98C1-2PN7673020-fullhd_w1920_h1080_q75-marvel-cosmic-invasion-nsw-portada-1763025757.png"
-  ]
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "25299",
   "titulo": "Wild Guns Reloaded - Import USA -",
@@ -92703,6 +92668,41 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-23T00:48:46.694382+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    27.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 35.0
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635620118",
+  "titulo": "MARVEL Cosmic Invasion Switch (SP)",
+  "precio": 27.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43216393327&a=1306523&m=106903",
+  "precio_antes": 33.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/251639-specific_photo1.jpg?20260108113300",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "5056635620118",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "242879ca",
+  "slug": "marvel-cosmic-invasion-switch-sp-242879ca",
+  "fotos": [
+   "https://static.xtralife.com/conversions/98C1-2PN7673020-fullhd_w1920_h1080_q75-marvel-cosmic-invasion-nsw-portada-1763025757.png"
+  ],
+  "precio_ref": 33.95,
+  "ref": "pvp",
+  "descuento": 18,
+  "minimo_historico": false,
+  "visto": "2026-12-23T02:48:29.256454+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
