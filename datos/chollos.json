@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4020628692506",
+  "titulo": "Kings Bounty 2 Day One Edition Xbox Series (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546695&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/130762-specific_photo1.jpg?20251126122436",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "4020628692506",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a9e69193",
+  "slug": "kings-bounty-2-day-one-edition-xbox-series-sp-a9e69193",
+  "fotos": [
+   "https://static.xtralife.com/conversions/4MCP-Q56R317561-fullhd_w1920_h1080_q75-xboxkingsbountry2-1618491654.png"
+  ],
+  "precio_ref": 54.95,
+  "ref": "tienda",
+  "descuento": 64,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    54.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T07:03:28.849657+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 35.0,
+  "puntos": 229.3,
+  "publicado": "2026-12-23T16:33:26.929708+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0H3VRRWQZ",
   "titulo": "Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack - Switch 2",
@@ -17618,32 +17655,5 @@
   "ahorro": 19.05,
   "puntos": 107.9,
   "publicado": "2026-12-08T19:05:03.986196+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "64334",
-  "titulo": "Forza Motorsport",
-  "precio": 39.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64334)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fforza-motorsport%2F64334)",
-  "precio_antes": 69.95,
-  "imagen": "https://static.xtralife.com/conversions/QJCW-X2DQ475694-fullhd_w1920_h1080_q75-forzaxboxseries-1706193683.png",
-  "categoria": "Juegos",
-  "plataforma": "Xbox Series",
-  "ean": "0196388160228",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c5fa082b",
-  "slug": "forza-motorsport-c5fa082b",
-  "precio_ref": 69.95,
-  "ref": "pvp",
-  "descuento": 43,
-  "minimo_historico": false,
-  "visto": "2026-12-08T09:03:36.543620+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 29.96,
-  "puntos": 147.6,
-  "publicado": "2026-12-08T19:01:54.588948+01:00"
  }
 ]

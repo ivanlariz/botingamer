@@ -1,48 +1,6 @@
 [
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "4020628692506",
-  "titulo": "Kings Bounty 2 Day One Edition Xbox Series (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546695&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/130762-specific_photo1.jpg?20251126122436",
-  "categoria": "Videojuegos",
-  "plataforma": "Xbox Series",
-  "ean": "4020628692506",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a9e69193",
-  "slug": "kings-bounty-2-day-one-edition-xbox-series-sp-a9e69193",
-  "fotos": [
-   "https://static.xtralife.com/conversions/4MCP-Q56R317561-fullhd_w1920_h1080_q75-xboxkingsbountry2-1618491654.png"
-  ],
-  "precio_ref": 54.95,
-  "ref": "tienda",
-  "descuento": 64,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    54.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T07:03:28.849657+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    19.95
-   ]
-  ],
-  "ahorro": 35.0,
-  "puntos": 229.3
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "3665962014068",
   "titulo": "El Zorro The Chronicles PS5 (SP)",
   "precio": 11.95,
