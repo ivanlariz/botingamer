@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "75352",
+  "titulo": "FIFA 23",
+  "precio": 26.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-75352)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffifa-23%2F75352)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/JQCP-34W3407324-fullhd_w1920_h1080_q75-ps5fifa23-1658331020.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5030938124283",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f9e26f5f",
+  "slug": "fifa-23-f9e26f5f",
+  "fotos": [
+   "https://assets.wakkap.com/image/62e25756053c010016a6c5ba/ps4sf23.jpg"
+  ],
+  "precio_ref": 64.9,
+  "ref": "tienda",
+  "descuento": 58,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    64.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T05:48:31.425436+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 37.95,
+  "puntos": 212.4,
+  "publicado": "2026-12-23T11:35:07.896932+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "5016488132015",
   "titulo": "Override Mech City Brawl Super Charged Mega Edition PS4 (SP)",
@@ -17567,32 +17604,5 @@
   "ahorro": 49.2,
   "puntos": 78.3,
   "publicado": "2026-12-08T16:03:34.607715+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "66018",
-  "titulo": "Atomic Heart",
-  "precio": 34.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-66018)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fatomic-heart%2F66018)",
-  "precio_antes": 62.95,
-  "imagen": "https://static.xtralife.com/conversions/WJCQ-MWK8419916-fullhd_w1920_h1080_q75-atomicheartps5-1667466921.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "3512899959415",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "907f83d4",
-  "slug": "atomic-heart-907f83d4",
-  "precio_ref": 62.95,
-  "ref": "pvp",
-  "descuento": 44,
-  "minimo_historico": false,
-  "visto": "2026-12-08T09:03:36.543883+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 27.96,
-  "puntos": 148.1,
-  "publicado": "2026-12-08T15:33:48.236452+01:00"
  }
 ]

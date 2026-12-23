@@ -459,48 +459,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "75352",
-  "titulo": "FIFA 23",
-  "precio": 26.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-75352)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffifa-23%2F75352)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/JQCP-34W3407324-fullhd_w1920_h1080_q75-ps5fifa23-1658331020.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5030938124283",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f9e26f5f",
-  "slug": "fifa-23-f9e26f5f",
-  "fotos": [
-   "https://assets.wakkap.com/image/62e25756053c010016a6c5ba/ps4sf23.jpg"
-  ],
-  "precio_ref": 64.9,
-  "ref": "tienda",
-  "descuento": 58,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    64.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T05:48:31.425436+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    26.95
-   ]
-  ],
-  "ahorro": 37.95,
-  "puntos": 212.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "81444",
   "titulo": "Naruto X Boruto Ultimate Ninja Storm Connections Edición Coleccionista",
   "precio": 64.95,
@@ -2201,7 +2159,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-22T22:18:25.605835+00:00",
+  "visto": "2026-12-23T10:35:06.069727+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -93556,48 +93514,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056208827142",
-  "titulo": "Valor Mortis PS5 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=44989102075&a=1306523&m=106903",
-  "precio_antes": 35.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269904-specific_photo1.jpg?20260610115438",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056208827142",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "13de0007",
-  "slug": "valor-mortis-ps5-sp-13de0007",
-  "fotos": [
-   "https://static.xtralife.com/conversions/JQC0-82Q6706060-fullhd_w1920_h1080_q75-ps5valormortis-1781092597.png",
-   "https://assets.wakkap.com/image/6a292902538f4f00107bbf55/valor-mortis-ps5-3d-pegi.png"
-  ],
-  "precio_ref": 35.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-22T22:18:25.913304+00:00",
-  "desde": "2026-12-16",
-  "historial": [
-   [
-    "2026-12-16",
-    29.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 33.1
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635609373",
   "titulo": "Alan Wake 2 Deluxe Edition KD PS5 (SP)",
   "precio": 29.95,
@@ -93736,6 +93652,48 @@
    ]
   ],
   "ahorro": 8.09,
+  "puntos": 33.1
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056208827142",
+  "titulo": "Valor Mortis PS5 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44989102075&a=1306523&m=106903",
+  "precio_antes": 35.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269904-specific_photo1.jpg?20260610115438",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056208827142",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "13de0007",
+  "slug": "valor-mortis-ps5-sp-13de0007",
+  "fotos": [
+   "https://static.xtralife.com/conversions/JQC0-82Q6706060-fullhd_w1920_h1080_q75-ps5valormortis-1781092597.png",
+   "https://assets.wakkap.com/image/6a292902538f4f00107bbf55/valor-mortis-ps5-3d-pegi.png"
+  ],
+  "precio_ref": 35.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T10:35:06.313338+00:00",
+  "desde": "2026-12-16",
+  "historial": [
+   [
+    "2026-12-16",
+    29.95
+   ]
+  ],
+  "ahorro": 6.0,
   "puntos": 33.1
  },
  {
