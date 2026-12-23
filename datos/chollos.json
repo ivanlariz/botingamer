@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "91135",
+  "titulo": "Bleach: Rebirth of Souls",
+  "precio": 28.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-91135)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fbleach-rebirth-of-souls%2F91135)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/D9CQ-N3QP617649-fullhd_w1920_h1080_q75-ps4bleachrebirthhofsouls-1733759494.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "3391892033038",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "36201f67",
+  "slug": "bleach-rebirth-of-souls-36201f67",
+  "fotos": [
+   "https://assets.wakkap.com/image/668fcc29a2a98800161948d5/ps4sbrs-1.jpg"
+  ],
+  "precio_ref": 69.9,
+  "ref": "tienda",
+  "descuento": 59,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    69.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-23T05:48:31.470338+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 40.95,
+  "puntos": 220.5,
+  "publicado": "2026-12-23T10:29:46.480819+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0GNM9S22Q",
   "titulo": "Steelseries Aerox 3 Wireless Gen 2: Ratón Gaming de 68 g, Tasa de Sondeo: 4K, Sensor Óptico: 26 000 dpi, Batería: 200 h, Clasificación IP54, 80 M de Clics, RGB, Deslizadores 100% PTFE, Shadow",
@@ -17554,39 +17591,5 @@
   "ahorro": 30.32,
   "puntos": 79.2,
   "publicado": "2026-12-08T14:33:55.732111+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1601769",
-  "titulo": "Nintendo Switch Super Dragon Ball Heroes (Código en la caja)",
-  "precio": 10.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1601769)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-super-dragon-ball-heroes-codigo-en-la-caja-1601769.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_157356595/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "3391892037883",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e67c1692",
-  "slug": "nintendo-switch-super-dragon-ball-heroes-codigo-en-la-caja-e67c1692",
-  "precio_ref": 20.99,
-  "ref": "tienda",
-  "descuento": 48,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    20.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-08T05:18:26.498230+00:00",
-  "desde": "2026-12-07",
-  "ahorro": 10.09,
-  "puntos": 115.5,
-  "publicado": "2026-12-08T14:18:25.748377+01:00"
  }
 ]
