@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5055377606121",
+  "titulo": "Pretty Girls Game Collection 4 PS4 (EU)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41560778556&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/219683-specific_photo1.jpg?20260220084931",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "5055377606121",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7cef4600",
+  "slug": "pretty-girls-game-collection-4-ps4-eu-7cef4600",
+  "fotos": [
+   "https://static.xtralife.com/conversions/5RCJ-X18N527598-fullhd_w1920_h1080_q75-pretty-girls-game-collection-iv-portada-ps4png-1723450491.png"
+  ],
+  "precio_ref": 54.95,
+  "ref": "tienda",
+  "descuento": 55,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    54.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T07:18:26.925657+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 30.0,
+  "puntos": 188.9,
+  "publicado": "2026-12-24T12:03:28.266144+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "65416",
   "titulo": "Nioh Collection",
@@ -17753,32 +17790,5 @@
   "ahorro": 16.96,
   "puntos": 141.5,
   "publicado": "2026-12-09T16:18:26.742691+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "64002",
-  "titulo": "Auriculares Gaming Victrix Gambit Wireless para Xbox Series/One",
-  "precio": 79.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64002)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-gaming-victrix-gambit-wireless-para-xbox-seriesone%2F64002)",
-  "precio_antes": 126.95,
-  "imagen": "https://static.xtralife.com/conversions/ZJC2-WRQ9289491-fullhd_w1920_h1080_q75-xboxvictrixgambit-1606473345.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0708056067533",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c9900c46",
-  "slug": "auriculares-gaming-victrix-gambit-wireless-para-xbox-series-c9900c46",
-  "precio_ref": 126.95,
-  "ref": "pvp",
-  "descuento": 37,
-  "minimo_historico": false,
-  "visto": "2026-12-09T09:33:48.781278+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 46.96,
-  "puntos": 143.2,
-  "publicado": "2026-12-09T15:34:24.339325+01:00"
  }
 ]
