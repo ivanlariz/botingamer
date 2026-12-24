@@ -1413,46 +1413,6 @@
   "puntos": 175.9
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B08B2625VB",
-  "titulo": "Playstation Marvel´S Spider-Man. Miles Morales",
-  "precio": 23.06,
-  "url_afiliado": "https://www.amazon.es/dp/B08B2625VB?tag=botingamer-21",
-  "precio_antes": 49.58,
-  "imagen": "https://m.media-amazon.com/images/I/81DN5b9LvKL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "940fca14",
-  "slug": "playstation-marvel-s-spider-man-miles-morales-940fca14",
-  "precio_ref": 49.58,
-  "ref": "pvp",
-  "descuento": 53,
-  "minimo_historico": true,
-  "visto": "2026-12-24T16:35:59.821823+00:00",
-  "desde": "2026-12-24",
-  "historial": [
-   [
-    "2026-12-22",
-    38.51
-   ],
-   [
-    "2026-12-23",
-    23.13
-   ],
-   [
-    "2026-12-24",
-    23.06
-   ]
-  ],
-  "ahorro": 26.52,
-  "puntos": 175.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "69125",
   "titulo": "Destroy all Humans 2: Reprobed",
@@ -59198,57 +59158,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "106997",
-  "titulo": "Crimson Desert Day 1 Edition",
-  "precio": 46.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-106997)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcrimson-desert-day-1-edition%2F106997)",
-  "precio_antes": 42.95,
-  "imagen": "https://static.xtralife.com/conversions/Y3C6-5RD3666224-fullhd_w1920_h1080_q75-crimson-desert-ps5-portada-1759152643.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "4020628551148",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "11d2f4ad",
-  "slug": "crimson-desert-day-1-edition-11d2f4ad",
-  "fotos": [
-   "https://assets.wakkap.com/image/68d67e85a7a8eb9d3987a9bf/ps5-crimsondesert-day1.jpg",
-   "https://images.todoconsolas.com/specific_photos/1600/247101-specific_photo1.jpg?20260928134125"
-  ],
-  "precio_ref": 59.95,
-  "ref": "tienda",
-  "descuento": 22,
-  "tienda_ref": "TodoConsolas",
-  "otras": [
-   [
-    "TodoConsolas",
-    59.95
-   ],
-   [
-    "Wakkap",
-    69.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T05:33:54.234808+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-04",
-    59.95
-   ],
-   [
-    "2026-12-14",
-    46.95
-   ]
-  ],
-  "ahorro": 13.0,
-  "puntos": 58.1
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "78980",
   "titulo": "PlateUp!",
   "precio": 17.99,
@@ -59286,6 +59195,57 @@
    ]
   ],
   "ahorro": 6.96,
+  "puntos": 58.1
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "106997",
+  "titulo": "Crimson Desert Day 1 Edition",
+  "precio": 46.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-106997)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcrimson-desert-day-1-edition%2F106997)",
+  "precio_antes": 42.95,
+  "imagen": "https://static.xtralife.com/conversions/Y3C6-5RD3666224-fullhd_w1920_h1080_q75-crimson-desert-ps5-portada-1759152643.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "4020628551148",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "11d2f4ad",
+  "slug": "crimson-desert-day-1-edition-11d2f4ad",
+  "fotos": [
+   "https://assets.wakkap.com/image/68d67e85a7a8eb9d3987a9bf/ps5-crimsondesert-day1.jpg",
+   "https://images.todoconsolas.com/specific_photos/1600/247101-specific_photo1.jpg?20260928134125"
+  ],
+  "precio_ref": 59.95,
+  "ref": "tienda",
+  "descuento": 22,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    59.95
+   ],
+   [
+    "Wakkap",
+    69.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T17:48:15.778280+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-04",
+    59.95
+   ],
+   [
+    "2026-12-14",
+    46.95
+   ]
+  ],
+  "ahorro": 13.0,
   "puntos": 58.1
  },
  {
@@ -93702,52 +93662,6 @@
   "puntos": 34.9
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1680471",
-  "titulo": "Ratón gaming - Turtle Beach Burst II Air, Conexión Inalámbrica, 26000 DPI, Bluetooth, Blanco",
-  "precio": 91.5,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1680471)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-turtle-beach-burst-ii-air-conexion-inalambrica-26000-dpi-bluetooth-blanco-1680471.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_191481637/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0731855721016",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "87057796",
-  "slug": "raton-gaming-turtle-beach-burst-ii-air-conexion-inalambrica-87057796",
-  "fotos": [
-   "https://static.xtralife.com/conversions/D9CQ-4D6P644313-fullhd_w1920_h1080_q75-burst-ii-air-1747063083.png"
-  ],
-  "precio_ref": 104.95,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    104.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T05:33:54.278190+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-17",
-    96.99
-   ],
-   [
-    "2026-12-23",
-    91.5
-   ]
-  ],
-  "ahorro": 13.45,
-  "puntos": 34.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "24697",
   "titulo": "Caos en Deponia",
@@ -93818,6 +93732,52 @@
    ]
   ],
   "ahorro": 3.0,
+  "puntos": 34.7
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1680471",
+  "titulo": "Ratón gaming - Turtle Beach Burst II Air, Conexión Inalámbrica, 26000 DPI, Bluetooth, Blanco",
+  "precio": 91.5,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1680471)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-turtle-beach-burst-ii-air-conexion-inalambrica-26000-dpi-bluetooth-blanco-1680471.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_191481637/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0731855721016",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "87057796",
+  "slug": "raton-gaming-turtle-beach-burst-ii-air-conexion-inalambrica-87057796",
+  "fotos": [
+   "https://static.xtralife.com/conversions/D9CQ-4D6P644313-fullhd_w1920_h1080_q75-burst-ii-air-1747063083.png"
+  ],
+  "precio_ref": 104.95,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    104.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T17:48:15.863889+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-17",
+    96.99
+   ],
+   [
+    "2026-12-23",
+    91.5
+   ]
+  ],
+  "ahorro": 13.45,
   "puntos": 34.7
  },
  {
@@ -123635,53 +123595,6 @@
   "puntos": 11.0
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5021290092723",
-  "titulo": "Forspoken PS5 (SP)",
-  "precio": 17.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040555761&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/144496-specific_photo1.jpg?20260224160728",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5021290092723",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "51c67045",
-  "slug": "forspoken-ps5-sp-51c67045",
-  "fotos": [
-   "https://static.xtralife.com/conversions/NMCX-4DNQ385904-fullhd_w1920_h1080_q75-ps5forspoken-1647433500.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_92541997/fee_1500_1500_png"
-  ],
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ],
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T05:33:54.372999+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    17.95
-   ]
-  ],
-  "ahorro": 1.95,
-  "puntos": 10.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "63512",
   "titulo": "Nexomon: Extinction",
@@ -124471,6 +124384,53 @@
   "historial": [
    [
     "2026-12-17",
+    17.95
+   ]
+  ],
+  "ahorro": 1.95,
+  "puntos": 10.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5021290092723",
+  "titulo": "Forspoken PS5 (SP)",
+  "precio": 17.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040555761&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/144496-specific_photo1.jpg?20260224160728",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5021290092723",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "51c67045",
+  "slug": "forspoken-ps5-sp-51c67045",
+  "fotos": [
+   "https://static.xtralife.com/conversions/NMCX-4DNQ385904-fullhd_w1920_h1080_q75-ps5forspoken-1647433500.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_92541997/fee_1500_1500_png"
+  ],
+  "precio_ref": 19.9,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    19.9
+   ],
+   [
+    "Xtralife",
+    19.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T17:48:16.017908+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
     17.95
    ]
   ],
