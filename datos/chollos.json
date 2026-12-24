@@ -1,5 +1,35 @@
 [
  {
+  "tienda": "Beep",
+  "id_tienda": "71294",
+  "titulo": "Asus AMD TUF GAMING B850M-PLUS Socket AM5",
+  "precio": 177.4,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-71294)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2F90mb1ix0-m0eay0-placa-amd--asus-tuf-gaming-b850m-plus-socket-am5)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4753072/90MB1IX0-M0EAY0_IMG_DEF.jpg?v=639319984282300000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "4711387775172",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8ab6fc42",
+  "slug": "asus-amd-tuf-gaming-b850m-plus-socket-am5-8ab6fc42",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4753072/90MB1IX0-M0EAY0_IMG_DEF.jpg?v=639319984282300000"
+  ],
+  "precio_ref": 242.93,
+  "ref": "historial",
+  "descuento": 27,
+  "minimo_historico": true,
+  "visto": "2026-12-24T01:33:35.430456+00:00",
+  "desde": "2026-12-24",
+  "ahorro": 65.53,
+  "puntos": 113.3,
+  "publicado": "2026-12-24T10:03:27.506798+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0GXG28WBW",
   "titulo": "The G-Lab Keyz Elite 400 HE BW - Teclado Gaming Magnético 96% RGB QWERTY ES",
@@ -17734,32 +17764,5 @@
   "ahorro": 41.5,
   "puntos": 123.7,
   "publicado": "2026-12-09T13:18:24.024738+01:00"
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0GMS2G4GQ",
-  "titulo": "Turtle Beach Rematch Mando inalámbrico: Mario & Luigi, Nintendo Switch 2",
-  "precio": 39.99,
-  "url_afiliado": "https://www.amazon.es/dp/B0GMS2G4GQ?tag=botingamer-21",
-  "precio_antes": 64.99,
-  "imagen": "https://m.media-amazon.com/images/I/61sP0xyyhKL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2274ca2b",
-  "slug": "turtle-beach-rematch-mando-inalambrico-mario-luigi-nintendo-2274ca2b",
-  "precio_ref": 64.99,
-  "ref": "pvp",
-  "descuento": 38,
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.038370+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 25.0,
-  "puntos": 123.8,
-  "publicado": "2026-12-09T12:48:00.230335+01:00"
  }
 ]
