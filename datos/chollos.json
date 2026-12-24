@@ -1,5 +1,46 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "90209",
+  "titulo": "LEGO Horizon Adventures",
+  "precio": 11.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-90209)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flego-horizon-adventures%2F90209)",
+  "precio_antes": 36.95,
+  "imagen": "https://static.xtralife.com/conversions/4MC6-D04Q585031-fullhd_w1920_h1080_q75-ps5legohorizonadventures-1727856741.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "0711719584698",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a9ab5f26",
+  "slug": "lego-horizon-adventures-a9ab5f26",
+  "fotos": [
+   "https://assets.wakkap.com/image/66fc021835ee221d1e916109/ps5-lha-pksht-ft-rgb-es-240918-1.jpg",
+   "https://images.todoconsolas.com/specific_photos/1600/216609-specific_photo1.jpg?20260715110120"
+  ],
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 68,
+  "otras": [
+   [
+    "TodoConsolas",
+    15.95
+   ],
+   [
+    "Wakkap",
+    22.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T01:03:38.602701+00:00",
+  "desde": "2026-12-24",
+  "ahorro": 24.96,
+  "puntos": 221.4,
+  "publicado": "2026-12-24T10:18:22.777083+01:00"
+ },
+ {
   "tienda": "Beep",
   "id_tienda": "71294",
   "titulo": "Asus AMD TUF GAMING B850M-PLUS Socket AM5",
@@ -17737,32 +17778,5 @@
   "ahorro": 30.96,
   "puntos": 166.3,
   "publicado": "2026-12-09T14:03:32.806986+01:00"
- },
- {
-  "tienda": "Beep",
-  "id_tienda": "92953",
-  "titulo": "Fuente Alimentación 750W Asus TUF-GAMING-750G-EVO 80 PLUS Gold Fully-Modular Negro",
-  "precio": 83.11,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-92953)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2F90ye00sb-b0na00-fuente-alimentacion-750w-asus--tuf-gaming-750g-evo-80-plus-gold)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4056197/90YE00SB-B0NA00_IMG_DEF.jpg?v=639191088049070000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4711636287876",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5854c1af",
-  "slug": "fuente-alimentacion-750w-asus-tuf-gaming-750g-evo-80-plus-go-5854c1af",
-  "precio_ref": 124.61,
-  "ref": "historial",
-  "descuento": 33,
-  "minimo_historico": true,
-  "visto": "2026-12-09T01:48:20.201596+00:00",
-  "desde": "2026-12-09",
-  "ahorro": 41.5,
-  "puntos": 123.7,
-  "publicado": "2026-12-09T13:18:24.024738+01:00"
  }
 ]

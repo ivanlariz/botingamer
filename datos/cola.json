@@ -1,55 +1,5 @@
 [
  {
-  "tienda": "Xtralife",
-  "id_tienda": "90209",
-  "titulo": "LEGO Horizon Adventures",
-  "precio": 11.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-90209)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flego-horizon-adventures%2F90209)",
-  "precio_antes": 36.95,
-  "imagen": "https://static.xtralife.com/conversions/4MC6-D04Q585031-fullhd_w1920_h1080_q75-ps5legohorizonadventures-1727856741.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "0711719584698",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a9ab5f26",
-  "slug": "lego-horizon-adventures-a9ab5f26",
-  "fotos": [
-   "https://assets.wakkap.com/image/66fc021835ee221d1e916109/ps5-lha-pksht-ft-rgb-es-240918-1.jpg",
-   "https://images.todoconsolas.com/specific_photos/1600/216609-specific_photo1.jpg?20260715110120"
-  ],
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 68,
-  "otras": [
-   [
-    "TodoConsolas",
-    15.95
-   ],
-   [
-    "Wakkap",
-    22.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:03:38.602701+00:00",
-  "desde": "2026-12-24",
-  "historial": [
-   [
-    "2026-12-04",
-    36.95
-   ],
-   [
-    "2026-12-24",
-    11.99
-   ]
-  ],
-  "ahorro": 24.96,
-  "puntos": 221.4
- },
- {
   "tienda": "Amazon",
   "id_tienda": "B08B4HHNNM",
   "titulo": "Playstation Sackboy: Una Aventura a lo Grande - PlayStation 5",
@@ -24156,38 +24106,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "65576",
-  "titulo": "Auriculares Gaming F.R.E.Q. 4 Negros",
-  "precio": 39.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-65576)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-gaming-freq-4-negros%2F65576)",
-  "precio_antes": 59.99,
-  "imagen": "https://static.xtralife.com/conversions/0MCD-154K309071-fullhd_w1920_h1080_q75-auricularesfreq401-1612874145.png",
-  "categoria": "Accesorios",
-  "plataforma": "PC",
-  "ean": "4897093960207",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "77b0bed4",
-  "slug": "auriculares-gaming-f-r-e-q-4-negros-77b0bed4",
-  "precio_ref": 59.99,
-  "ref": "pvp",
-  "descuento": 33,
-  "minimo_historico": false,
-  "visto": "2026-12-23T21:03:31.718873+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    39.99
-   ]
-  ],
-  "ahorro": 20.0,
-  "puntos": 100.5
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "65584",
   "titulo": "Mando Gaming C.A.T. 7 con Cable",
   "precio": 39.99,
@@ -24585,6 +24503,38 @@
    [
     "2026-12-22",
     39.95
+   ]
+  ],
+  "ahorro": 20.0,
+  "puntos": 100.5
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "65576",
+  "titulo": "Auriculares Gaming F.R.E.Q. 4 Negros",
+  "precio": 39.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-65576)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-gaming-freq-4-negros%2F65576)",
+  "precio_antes": 59.99,
+  "imagen": "https://static.xtralife.com/conversions/0MCD-154K309071-fullhd_w1920_h1080_q75-auricularesfreq401-1612874145.png",
+  "categoria": "Accesorios",
+  "plataforma": "PC",
+  "ean": "4897093960207",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "77b0bed4",
+  "slug": "auriculares-gaming-f-r-e-q-4-negros-77b0bed4",
+  "precio_ref": 59.99,
+  "ref": "pvp",
+  "descuento": 33,
+  "minimo_historico": false,
+  "visto": "2026-12-24T09:18:21.099894+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    39.99
    ]
   ],
   "ahorro": 20.0,
