@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-24T16:48:10.140003+00:00",
+ "cuando": "2026-12-24T17:03:42.606420+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 80
-  },
   "PS5 Digital": {
-   "mediana": 730,
-   "anuncios": 25
+   "mediana": 708,
+   "anuncios": 26
+  },
+  "PS5 con lector": {
+   "mediana": 718,
+   "anuncios": 82
   },
   "PS5 Pro": {
    "mediana": 1030,
-   "anuncios": 5
+   "anuncios": 3
   }
  },
  "anuncios": {
@@ -7646,7 +7646,8 @@
    "nota": null,
    "subido": 1798128502512,
    "segunda_mano": true,
-   "detectado": "2026-12-24T16:35:42.755063+00:00"
+   "detectado": "2026-12-24T16:35:42.755063+00:00",
+   "fuera": "2026-12-24T17:03:42.606420+00:00"
   },
   "3zl0ee0nr4zx": {
    "tienda": "Wallapop",
@@ -7707,6 +7708,21 @@
    "subido": 1798122112634,
    "segunda_mano": true,
    "detectado": "2026-12-24T16:35:42.755063+00:00"
+  },
+  "p61599k7d2z5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "p61599k7d2z5",
+   "titulo": "Consola PlayStation 5 (PS5)Digital",
+   "precio": 585.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-digital-1337833431",
+   "ciudad": "Chiclana de la Frontera",
+   "valoraciones": 14,
+   "ventas": 2,
+   "nota": null,
+   "subido": 1798131519045,
+   "segunda_mano": true,
+   "detectado": "2026-12-24T17:03:42.606420+00:00"
   }
  }
 }

@@ -1,5 +1,41 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "111627",
+  "titulo": "Madden NFL 27",
+  "precio": 34.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-111627)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmadden-nfl-27%2F111627)",
+  "precio_antes": 74.95,
+  "imagen": "https://static.xtralife.com/conversions/XJC2-9Y03706111-fullhd_w1920_h1080_q75-switch2easportsmadden27-1781104750.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch 2",
+  "ean": "5030942125559",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "bcc87399",
+  "slug": "madden-nfl-27-bcc87399",
+  "fotos": [
+   "https://images.todoconsolas.com/specific_photos/1600/269922-specific_photo1.jpg?20260709085803"
+  ],
+  "precio_ref": 74.95,
+  "ref": "pvp",
+  "descuento": 53,
+  "otras": [
+   [
+    "TodoConsolas",
+    69.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T06:07:38.971331+00:00",
+  "desde": "2026-12-21",
+  "ahorro": 40.0,
+  "puntos": 196.8,
+  "publicado": "2026-12-24T18:04:20.828475+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0DQL98CXY",
   "titulo": "Screamer PS5",
@@ -17874,32 +17910,5 @@
   "ahorro": 10.0,
   "puntos": 79.1,
   "publicado": "2026-12-10T09:32:55.284915+01:00"
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0F333W54P",
-  "titulo": "Orzly Protector de pantalla para Nintendo Switch (Switch 2 2025 (7.9 pulgadas)",
-  "precio": 7.12,
-  "url_afiliado": "https://www.amazon.es/dp/B0F333W54P?tag=botingamer-21",
-  "precio_antes": 11.91,
-  "imagen": "https://m.media-amazon.com/images/I/71GdvFeKavL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8b0cd48d",
-  "slug": "orzly-protector-de-pantalla-para-nintendo-switch-switch-2-20-8b0cd48d",
-  "precio_ref": 11.91,
-  "ref": "pvp",
-  "descuento": 40,
-  "minimo_historico": false,
-  "visto": "2026-12-10T00:48:11.681205+00:00",
-  "desde": "2026-12-09",
-  "ahorro": 4.79,
-  "puntos": 70.2,
-  "publicado": "2026-12-10T09:12:55.508965+01:00"
  }
 ]
