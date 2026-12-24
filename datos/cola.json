@@ -20366,7 +20366,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.419339+00:00",
+  "visto": "2026-12-24T14:03:25.504511+00:00",
   "desde": "2026-12-23",
   "historial": [
    [
@@ -27195,7 +27195,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.418433+00:00",
+  "visto": "2026-12-24T14:03:25.502863+00:00",
   "desde": "2026-12-23",
   "historial": [
    [
@@ -31873,7 +31873,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.406242+00:00",
+  "visto": "2026-12-24T14:03:25.527212+00:00",
   "desde": "2026-12-23",
   "historial": [
    [
@@ -34140,7 +34140,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.415143+00:00",
+  "visto": "2026-12-24T14:03:25.496999+00:00",
   "desde": "2026-12-23",
   "historial": [
    [
@@ -35135,7 +35135,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.443728+00:00",
+  "visto": "2026-12-24T14:03:25.581502+00:00",
   "desde": "2026-12-18",
   "historial": [
    [
@@ -36163,48 +36163,6 @@
   ],
   "ahorro": 10.0,
   "puntos": 79.1
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "76828",
-  "titulo": "Thrustmaster TCA Sidestick X Airbus Edition - XBX/XBS/PC",
-  "precio": 99.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-76828)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthrustmaster-tca-sidestick-x-airbus-edition-xbxxbspc%2F76828)",
-  "precio_antes": 114.95,
-  "imagen": "https://static.xtralife.com/conversions/0MCD-XZ56419148-fullhd_w1920_h1080_q75-thrustmastertcasidestickxedicionairbus-1666883293.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "3362934403164",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e02a42bb",
-  "slug": "thrustmaster-tca-sidestick-x-airbus-edition-xbx-xbs-pc-e02a42bb",
-  "fotos": [
-   "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDExMjM2fGltYWdlL2pwZWd8YURjMkwyZzNPUzh4TkRnNE5qUTJNRE01TVRRMU5BfDFhOTllYzc2ZGQ0MTA3NmI3YWMwNjc0YjZhYTlkZjE3MzY5NGIxMmU4ZjJkZmFhNTZjZTJkYTkyMzI2YzA3MTY"
-  ],
-  "precio_ref": 129.99,
-  "ref": "tienda",
-  "descuento": 23,
-  "tienda_ref": "ToysRus",
-  "otras": [
-   [
-    "ToysRus",
-    129.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T01:48:48.238151+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    99.99
-   ]
-  ],
-  "ahorro": 30.0,
-  "puntos": 79.0
  },
  {
   "tienda": "Xtralife",
@@ -38072,6 +38030,48 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "76828",
+  "titulo": "Thrustmaster TCA Sidestick X Airbus Edition - XBX/XBS/PC",
+  "precio": 99.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-76828)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthrustmaster-tca-sidestick-x-airbus-edition-xbxxbspc%2F76828)",
+  "precio_antes": 114.95,
+  "imagen": "https://static.xtralife.com/conversions/0MCD-XZ56419148-fullhd_w1920_h1080_q75-thrustmastertcasidestickxedicionairbus-1666883293.png",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "3362934403164",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e02a42bb",
+  "slug": "thrustmaster-tca-sidestick-x-airbus-edition-xbx-xbs-pc-e02a42bb",
+  "fotos": [
+   "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDExMjM2fGltYWdlL2pwZWd8YURjMkwyZzNPUzh4TkRnNE5qUTJNRE01TVRRMU5BfDFhOTllYzc2ZGQ0MTA3NmI3YWMwNjc0YjZhYTlkZjE3MzY5NGIxMmU4ZjJkZmFhNTZjZTJkYTkyMzI2YzA3MTY"
+  ],
+  "precio_ref": 129.99,
+  "ref": "tienda",
+  "descuento": 23,
+  "tienda_ref": "ToysRus",
+  "otras": [
+   [
+    "ToysRus",
+    129.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T14:03:25.214156+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    99.99
+   ]
+  ],
+  "ahorro": 30.0,
+  "puntos": 79.0
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "71552",
   "titulo": "JoJo's Bizarre Adventure: All Star Battle R",
   "precio": 19.99,
@@ -38348,7 +38348,7 @@
   "ref": "historial",
   "descuento": 25,
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.444039+00:00",
+  "visto": "2026-12-24T14:03:25.582021+00:00",
   "desde": "2026-12-18",
   "historial": [
    [
@@ -38571,6 +38571,48 @@
   "puntos": 77.5
  },
  {
+  "tienda": "Xtralife",
+  "id_tienda": "75100",
+  "titulo": "Arcadegeddon",
+  "precio": 8.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-75100)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Farcadegeddon%2F75100)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/QJC9-8WPR405701-fullhd_w1920_h1080_q75-ps4armagedon-1657553282.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5060760887780",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1fff6ce2",
+  "slug": "arcadegeddon-1fff6ce2",
+  "fotos": [
+   "https://assets.wakkap.com/image/62cc2049faac9c36f4fb6652/ydray-arc-ps4-boxshot-3d-pegi.png"
+  ],
+  "precio_ref": 14.9,
+  "ref": "tienda",
+  "descuento": 40,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    14.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T06:07:38.825042+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    8.99
+   ]
+  ],
+  "ahorro": 5.91,
+  "puntos": 77.3
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1577473",
   "titulo": "PS5 Metal Gear Solid Δ: Snake Eater Day One Edition",
@@ -38605,7 +38647,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.403548+00:00",
+  "visto": "2026-12-24T14:03:25.522709+00:00",
   "desde": "2026-12-23",
   "historial": [
    [
@@ -38662,48 +38704,6 @@
    ]
   ],
   "ahorro": 16.49,
-  "puntos": 77.3
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "75100",
-  "titulo": "Arcadegeddon",
-  "precio": 8.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-75100)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Farcadegeddon%2F75100)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/QJC9-8WPR405701-fullhd_w1920_h1080_q75-ps4armagedon-1657553282.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5060760887780",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1fff6ce2",
-  "slug": "arcadegeddon-1fff6ce2",
-  "fotos": [
-   "https://assets.wakkap.com/image/62cc2049faac9c36f4fb6652/ydray-arc-ps4-boxshot-3d-pegi.png"
-  ],
-  "precio_ref": 14.9,
-  "ref": "tienda",
-  "descuento": 40,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    14.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T06:07:38.825042+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    8.99
-   ]
-  ],
-  "ahorro": 5.91,
   "puntos": 77.3
  },
  {
@@ -39899,54 +39899,6 @@
   "puntos": 76.1
  },
  {
-  "tienda": "ToysRus",
-  "id_tienda": "K1088441",
-  "titulo": "LEGO - Super Mario - Set bebé Peach y Grand Prix - 72036",
-  "precio": 59.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1088441)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Super-Mario-Set-beb%C3%A9-Peach-y-Grand-Prix-72036%2Fp%2FK1088441%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-  "precio_antes": null,
-  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDIxMzA5fGltYWdlL2pwZWd8YURFMEwyaGlaaTh4TmpNeU1UWTFNemsyTkRnek1BfGQ3NzRkYjE5MmRjMmYwODc5MTM0Yjg5NTQxMGNiNDQxYTUxNDEyMjJmYmU4NTA2ODFjOGRlNDI2Mzc4OTEyMGM",
-  "categoria": "ToysRUs > Fantasía y Aventuras > Construcciones & Escenarios > Lego (core) > Lego Otras Lineas",
-  "plataforma": "",
-  "ean": "5702017816531",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "62850a3d",
-  "slug": "lego-super-mario-set-bebe-peach-y-grand-prix-72036-62850a3d",
-  "precio_ref": 79.9,
-  "ref": "historial",
-  "descuento": 25,
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.443481+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-04",
-    79.99
-   ],
-   [
-    "2026-12-07",
-    63.99
-   ],
-   [
-    "2026-12-09",
-    79.9
-   ],
-   [
-    "2026-12-10",
-    79.99
-   ],
-   [
-    "2026-12-18",
-    59.99
-   ]
-  ],
-  "ahorro": 19.91,
-  "puntos": 76.0
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "5016488138161",
   "titulo": "Among Us Crewmate Edition Xbox One (SP)",
@@ -40334,6 +40286,54 @@
    ]
   ],
   "ahorro": 8.34,
+  "puntos": 76.0
+ },
+ {
+  "tienda": "ToysRus",
+  "id_tienda": "K1088441",
+  "titulo": "LEGO - Super Mario - Set bebé Peach y Grand Prix - 72036",
+  "precio": 59.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1088441)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Super-Mario-Set-beb%C3%A9-Peach-y-Grand-Prix-72036%2Fp%2FK1088441%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "precio_antes": null,
+  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDIxMzA5fGltYWdlL2pwZWd8YURFMEwyaGlaaTh4TmpNeU1UWTFNemsyTkRnek1BfGQ3NzRkYjE5MmRjMmYwODc5MTM0Yjg5NTQxMGNiNDQxYTUxNDEyMjJmYmU4NTA2ODFjOGRlNDI2Mzc4OTEyMGM",
+  "categoria": "ToysRUs > Fantasía y Aventuras > Construcciones & Escenarios > Lego (core) > Lego Otras Lineas",
+  "plataforma": "",
+  "ean": "5702017816531",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "62850a3d",
+  "slug": "lego-super-mario-set-bebe-peach-y-grand-prix-72036-62850a3d",
+  "precio_ref": 79.9,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2026-12-24T14:03:25.581068+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    79.99
+   ],
+   [
+    "2026-12-07",
+    63.99
+   ],
+   [
+    "2026-12-09",
+    79.9
+   ],
+   [
+    "2026-12-10",
+    79.99
+   ],
+   [
+    "2026-12-18",
+    59.99
+   ]
+  ],
+  "ahorro": 19.91,
   "puntos": 76.0
  },
  {
@@ -42007,54 +42007,6 @@
   "puntos": 74.8
  },
  {
-  "tienda": "ToysRus",
-  "id_tienda": "K1039760",
-  "titulo": "LEGO Super Mario - Set de Expansión: Desafío en las nubes del Gran Spike  - 71409",
-  "precio": 56.24,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1039760)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Super-Mario-Set-de-Expansi%C3%B3n%3A-Desaf%C3%ADo-en-las-nubes-del-Gran-Spike-71409%2Fp%2FK1039760%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-  "precio_antes": null,
-  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE5MzIyfGltYWdlL2pwZWd8YUdNMEwyZzRZaTh4Tmpjek5EY3hNVGcwTURjNU9BfDEyYTU1MGI3YzVlZjMwYmFhZGZhNzFkMWY4ZTQ0MDU4MWFiY2NmMWJiZjNlN2FkYWNiYTJmNmZkNjdjZTMyM2U",
-  "categoria": "ToysRUs > Fantasía y Aventuras > Construcciones & Escenarios > Lego (core) > Lego Otras Lineas",
-  "plataforma": "",
-  "ean": "5702017155296",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6f3ec581",
-  "slug": "lego-super-mario-set-de-expansion-desafio-en-las-nubes-del-g-6f3ec581",
-  "precio_ref": 74.9,
-  "ref": "historial",
-  "descuento": 25,
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.442529+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-04",
-    74.99
-   ],
-   [
-    "2026-12-07",
-    59.99
-   ],
-   [
-    "2026-12-09",
-    74.9
-   ],
-   [
-    "2026-12-10",
-    74.99
-   ],
-   [
-    "2026-12-18",
-    56.24
-   ]
-  ],
-  "ahorro": 18.66,
-  "puntos": 74.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "73049",
   "titulo": "Blazing Strike",
@@ -42334,6 +42286,54 @@
   "puntos": 74.5
  },
  {
+  "tienda": "ToysRus",
+  "id_tienda": "K1039760",
+  "titulo": "LEGO Super Mario - Set de Expansión: Desafío en las nubes del Gran Spike  - 71409",
+  "precio": 56.24,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1039760)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Super-Mario-Set-de-Expansi%C3%B3n%3A-Desaf%C3%ADo-en-las-nubes-del-Gran-Spike-71409%2Fp%2FK1039760%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "precio_antes": null,
+  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE5MzIyfGltYWdlL2pwZWd8YUdNMEwyZzRZaTh4Tmpjek5EY3hNVGcwTURjNU9BfDEyYTU1MGI3YzVlZjMwYmFhZGZhNzFkMWY4ZTQ0MDU4MWFiY2NmMWJiZjNlN2FkYWNiYTJmNmZkNjdjZTMyM2U",
+  "categoria": "ToysRUs > Fantasía y Aventuras > Construcciones & Escenarios > Lego (core) > Lego Otras Lineas",
+  "plataforma": "",
+  "ean": "5702017155296",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6f3ec581",
+  "slug": "lego-super-mario-set-de-expansion-desafio-en-las-nubes-del-g-6f3ec581",
+  "precio_ref": 74.9,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2026-12-24T14:03:25.579430+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    74.99
+   ],
+   [
+    "2026-12-07",
+    59.99
+   ],
+   [
+    "2026-12-09",
+    74.9
+   ],
+   [
+    "2026-12-10",
+    74.99
+   ],
+   [
+    "2026-12-18",
+    56.24
+   ]
+  ],
+  "ahorro": 18.66,
+  "puntos": 74.5
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "110347",
   "titulo": "Little Nightmares II Edición Enhanced",
@@ -42577,7 +42577,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.407195+00:00",
+  "visto": "2026-12-24T14:03:25.528837+00:00",
   "desde": "2026-12-23",
   "historial": [
    [
@@ -46065,7 +46065,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.401021+00:00",
+  "visto": "2026-12-24T14:03:25.540682+00:00",
   "desde": "2026-12-23",
   "historial": [
    [
@@ -50043,7 +50043,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.396728+00:00",
+  "visto": "2026-12-24T14:03:25.533420+00:00",
   "desde": "2026-12-23",
   "historial": [
    [
@@ -50447,7 +50447,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.414077+00:00",
+  "visto": "2026-12-24T14:03:25.519148+00:00",
   "desde": "2026-12-23",
   "historial": [
    [
@@ -50943,61 +50943,6 @@
   "puntos": 66.7
  },
  {
-  "tienda": "Beep",
-  "id_tienda": "80448",
-  "titulo": "COOLBOX GAMING VENTILADOR INFINITY ARGB 120MM BLAN",
-  "precio": 5.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-80448)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fcoo-va-12ar02w-coolbox-gaming-ventilador-infinity-argb-120mm-blan)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4796770/COO-VA-12AR02W_IMG_DEF.jpg?v=639332955164100000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8436624420726",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f100880b",
-  "slug": "coolbox-gaming-ventilador-infinity-argb-120mm-blan-f100880b",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4796770/COO-VA-12AR02W_IMG_DEF.jpg?v=639332955164100000"
-  ],
-  "precio_ref": 10.02,
-  "ref": "historial",
-  "descuento": 41,
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.435707+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-04",
-    9.97
-   ],
-   [
-    "2026-12-11",
-    24.71
-   ],
-   [
-    "2026-12-12",
-    18.8
-   ],
-   [
-    "2026-12-15",
-    10.06
-   ],
-   [
-    "2026-12-16",
-    9.97
-   ],
-   [
-    "2026-12-23",
-    5.95
-   ]
-  ],
-  "ahorro": 4.07,
-  "puntos": 66.5
- },
- {
   "tienda": "PCbox",
   "id_tienda": "80448",
   "titulo": "COOLBOX GAMING VENTILADOR INFINITY ARGB 120MM BLAN",
@@ -51097,6 +51042,61 @@
    ]
   ],
   "ahorro": 7.0,
+  "puntos": 66.5
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "80448",
+  "titulo": "COOLBOX GAMING VENTILADOR INFINITY ARGB 120MM BLAN",
+  "precio": 5.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-80448)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fcoo-va-12ar02w-coolbox-gaming-ventilador-infinity-argb-120mm-blan)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4796770/COO-VA-12AR02W_IMG_DEF.jpg?v=639332955164100000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8436624420726",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f100880b",
+  "slug": "coolbox-gaming-ventilador-infinity-argb-120mm-blan-f100880b",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4796770/COO-VA-12AR02W_IMG_DEF.jpg?v=639332955164100000"
+  ],
+  "precio_ref": 10.02,
+  "ref": "historial",
+  "descuento": 41,
+  "minimo_historico": true,
+  "visto": "2026-12-24T14:03:25.567409+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    9.97
+   ],
+   [
+    "2026-12-11",
+    24.71
+   ],
+   [
+    "2026-12-12",
+    18.8
+   ],
+   [
+    "2026-12-15",
+    10.06
+   ],
+   [
+    "2026-12-16",
+    9.97
+   ],
+   [
+    "2026-12-23",
+    5.95
+   ]
+  ],
+  "ahorro": 4.07,
   "puntos": 66.5
  },
  {
@@ -51766,66 +51766,6 @@
   "puntos": 65.1
  },
  {
-  "tienda": "Beep",
-  "id_tienda": "10402",
-  "titulo": "RATON GAMING LOGITECH G502 HERO | HIGH PERFORMANCE | 16000DPI",
-  "precio": 31.63,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-10402)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2F910-005471-raton-gaming-logitech-g502-hero-16000dpi)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/1297805/910-005471_IMG_DEF.jpg?v=638659009098400000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5099206080270",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a76e51a3",
-  "slug": "raton-gaming-logitech-g502-hero-high-performance-16000dpi-a76e51a3",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_92392294/fee_1500_1500_png",
-   "https://pcbox.vteximg.com.br/arquivos/ids/1297805/910-005471_IMG_DEF.jpg?v=638659009098400000"
-  ],
-  "precio_ref": 42.82,
-  "ref": "historial",
-  "descuento": 26,
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.441322+00:00",
-  "desde": "2026-12-24",
-  "historial": [
-   [
-    "2026-12-04",
-    47.42
-   ],
-   [
-    "2026-12-08",
-    44.41
-   ],
-   [
-    "2026-12-12",
-    42.98
-   ],
-   [
-    "2026-12-15",
-    39.71
-   ],
-   [
-    "2026-12-16",
-    42.82
-   ],
-   [
-    "2026-12-18",
-    36.47
-   ],
-   [
-    "2026-12-24",
-    31.63
-   ]
-  ],
-  "ahorro": 11.19,
-  "puntos": 65.0
- },
- {
   "tienda": "PCbox",
   "id_tienda": "10402",
   "titulo": "RATON GAMING LOGITECH G502 HERO | HIGH PERFORMANCE | 16000DPI",
@@ -51886,52 +51826,64 @@
   "puntos": 65.0
  },
  {
-  "tienda": "ToysRus",
-  "id_tienda": "K1105857",
-  "titulo": "LEGO Star Wars - Batalla contra el Droide Centinela en el Palacio Hutt - 75451",
-  "precio": 37.49,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1105857)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Star-Wars-Batalla-contra-el-Droide-Centinela-en-el-Palacio-Hutt-75451%2Fp%2FK1105857%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "tienda": "Beep",
+  "id_tienda": "10402",
+  "titulo": "RATON GAMING LOGITECH G502 HERO | HIGH PERFORMANCE | 16000DPI",
+  "precio": 31.63,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-10402)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2F910-005471-raton-gaming-logitech-g502-hero-16000dpi)",
   "precio_antes": null,
-  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE4Mzg2fGltYWdlL2pwZWd8YURNMEwyaGhZaTh6TURVMU9UTTVNVEkxTWpVeE1BfGIwNDJiYzI3ZmFmZjBkMDcxZWE2MzUxMTdlNjJiZWY4NDc1MTcyZmUyMTMyODliY2I4MzU2NjQzM2NkZDIzYTU",
-  "categoria": "ToysRUs > Fantasía y Aventuras > Acción > Licencias Lego > Lego Star Wars",
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/1297805/910-005471_IMG_DEF.jpg?v=638659009098400000",
+  "categoria": "",
   "plataforma": "",
-  "ean": "5702018063088",
+  "ean": "5099206080270",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "8f6ceb1f",
-  "slug": "lego-star-wars-batalla-contra-el-droide-centinela-en-el-pala-8f6ceb1f",
-  "precio_ref": 49.9,
+  "clave": "a76e51a3",
+  "slug": "raton-gaming-logitech-g502-hero-high-performance-16000dpi-a76e51a3",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_92392294/fee_1500_1500_png",
+   "https://pcbox.vteximg.com.br/arquivos/ids/1297805/910-005471_IMG_DEF.jpg?v=638659009098400000"
+  ],
+  "precio_ref": 42.82,
   "ref": "historial",
-  "descuento": 25,
+  "descuento": 26,
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.444860+00:00",
-  "desde": "2026-12-18",
+  "visto": "2026-12-24T14:03:25.577301+00:00",
+  "desde": "2026-12-24",
   "historial": [
    [
     "2026-12-04",
-    49.99
+    47.42
    ],
    [
-    "2026-12-07",
-    39.99
+    "2026-12-08",
+    44.41
    ],
    [
-    "2026-12-09",
-    49.9
+    "2026-12-12",
+    42.98
    ],
    [
-    "2026-12-10",
-    49.99
+    "2026-12-15",
+    39.71
+   ],
+   [
+    "2026-12-16",
+    42.82
    ],
    [
     "2026-12-18",
-    37.49
+    36.47
+   ],
+   [
+    "2026-12-24",
+    31.63
    ]
   ],
-  "ahorro": 12.41,
-  "puntos": 64.9
+  "ahorro": 11.19,
+  "puntos": 65.0
  },
  {
   "tienda": "MediaMarkt",
@@ -52040,6 +51992,54 @@
    ]
   ],
   "ahorro": 10.05,
+  "puntos": 64.9
+ },
+ {
+  "tienda": "ToysRus",
+  "id_tienda": "K1105857",
+  "titulo": "LEGO Star Wars - Batalla contra el Droide Centinela en el Palacio Hutt - 75451",
+  "precio": 37.49,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1105857)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Star-Wars-Batalla-contra-el-Droide-Centinela-en-el-Palacio-Hutt-75451%2Fp%2FK1105857%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "precio_antes": null,
+  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE4Mzg2fGltYWdlL2pwZWd8YURNMEwyaGhZaTh6TURVMU9UTTVNVEkxTWpVeE1BfGIwNDJiYzI3ZmFmZjBkMDcxZWE2MzUxMTdlNjJiZWY4NDc1MTcyZmUyMTMyODliY2I4MzU2NjQzM2NkZDIzYTU",
+  "categoria": "ToysRUs > Fantasía y Aventuras > Acción > Licencias Lego > Lego Star Wars",
+  "plataforma": "",
+  "ean": "5702018063088",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8f6ceb1f",
+  "slug": "lego-star-wars-batalla-contra-el-droide-centinela-en-el-pala-8f6ceb1f",
+  "precio_ref": 49.9,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2026-12-24T14:03:25.583364+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    49.99
+   ],
+   [
+    "2026-12-07",
+    39.99
+   ],
+   [
+    "2026-12-09",
+    49.9
+   ],
+   [
+    "2026-12-10",
+    49.99
+   ],
+   [
+    "2026-12-18",
+    37.49
+   ]
+  ],
+  "ahorro": 12.41,
   "puntos": 64.9
  },
  {
@@ -53449,84 +53449,6 @@
   "puntos": 62.7
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1667608",
-  "titulo": "PS5 Call of Duty: Modern Warfare 4",
-  "precio": 45.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1667608)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-call-of-duty-modern-warfare-4-1667608.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_187008333/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "0196388879700",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8681009a",
-  "slug": "ps5-call-of-duty-modern-warfare-4-8681009a",
-  "fotos": [
-   "https://static.xtralife.com/conversions/NMCZ-8ZZD704291-fullhd_w1920_h1080_q75-ps5codmw4-1779987316.png",
-   "https://assets.wakkap.com/image/6a186d8a58b7c32bd3875d8f/ps5-codmw4-se-fpp-gallery-p-2000-1.jpg"
-  ],
-  "precio_ref": 59.9,
-  "ref": "historial",
-  "descuento": 23,
-  "otras": [
-   [
-    "Xtralife",
-    47.95
-   ],
-   [
-    "TodoConsolas",
-    49.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.413515+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-04",
-    75.8
-   ],
-   [
-    "2026-12-07",
-    76.99
-   ],
-   [
-    "2026-12-09",
-    77.99
-   ],
-   [
-    "2026-12-11",
-    59.9
-   ],
-   [
-    "2026-12-13",
-    49.5
-   ],
-   [
-    "2026-12-15",
-    59.9
-   ],
-   [
-    "2026-12-15",
-    79.99
-   ],
-   [
-    "2026-12-16",
-    52.99
-   ],
-   [
-    "2026-12-23",
-    45.9
-   ]
-  ],
-  "ahorro": 14.0,
-  "puntos": 62.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "77942",
   "titulo": "Figura POP! Addams Miércoles 9cm",
@@ -53645,6 +53567,84 @@
    ]
   ],
   "ahorro": 9.05,
+  "puntos": 62.3
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1667608",
+  "titulo": "PS5 Call of Duty: Modern Warfare 4",
+  "precio": 45.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1667608)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-call-of-duty-modern-warfare-4-1667608.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_187008333/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0196388879700",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8681009a",
+  "slug": "ps5-call-of-duty-modern-warfare-4-8681009a",
+  "fotos": [
+   "https://static.xtralife.com/conversions/NMCZ-8ZZD704291-fullhd_w1920_h1080_q75-ps5codmw4-1779987316.png",
+   "https://assets.wakkap.com/image/6a186d8a58b7c32bd3875d8f/ps5-codmw4-se-fpp-gallery-p-2000-1.jpg"
+  ],
+  "precio_ref": 59.9,
+  "ref": "historial",
+  "descuento": 23,
+  "otras": [
+   [
+    "Xtralife",
+    47.95
+   ],
+   [
+    "TodoConsolas",
+    49.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T14:03:25.518013+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    75.8
+   ],
+   [
+    "2026-12-07",
+    76.99
+   ],
+   [
+    "2026-12-09",
+    77.99
+   ],
+   [
+    "2026-12-11",
+    59.9
+   ],
+   [
+    "2026-12-13",
+    49.5
+   ],
+   [
+    "2026-12-15",
+    59.9
+   ],
+   [
+    "2026-12-15",
+    79.99
+   ],
+   [
+    "2026-12-16",
+    52.99
+   ],
+   [
+    "2026-12-23",
+    45.9
+   ]
+  ],
+  "ahorro": 14.0,
   "puntos": 62.3
  },
  {
@@ -62337,7 +62337,7 @@
   "ref": "historial",
   "descuento": 20,
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.442273+00:00",
+  "visto": "2026-12-24T14:03:25.578980+00:00",
   "desde": "2026-12-18",
   "historial": [
    [
@@ -64764,100 +64764,6 @@
   "puntos": 52.9
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1668226",
-  "titulo": "PS5 Minecraft Dungeons II Deluxe Edition",
-  "precio": 34.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668226)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-minecraft-dungeons-ii-deluxe-edition-1668226.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185547639/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "5056635624499",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "124cdf87",
-  "slug": "ps5-minecraft-dungeons-ii-deluxe-edition-124cdf87",
-  "fotos": [
-   "https://static.xtralife.com/conversions/4MC2-MKYX705568-fullhd_w1920_h1080_q75-minecraftdungeonsii-ps5-1780911619.png",
-   "https://assets.wakkap.com/image/6a2684e2dbedb230e2cc14a3/ps5-minecraft-2d-pegi-es-st.png"
-  ],
-  "precio_ref": 44.9,
-  "ref": "historial",
-  "descuento": 22,
-  "otras": [
-   [
-    "TodoConsolas",
-    34.95
-   ],
-   [
-    "Xtralife",
-    35.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.418863+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-04",
-    47.99
-   ],
-   [
-    "2026-12-05",
-    46.99
-   ],
-   [
-    "2026-12-07",
-    47.99
-   ],
-   [
-    "2026-12-07",
-    44.9
-   ],
-   [
-    "2026-12-09",
-    46.99
-   ],
-   [
-    "2026-12-11",
-    44.9
-   ],
-   [
-    "2026-12-13",
-    37.11
-   ],
-   [
-    "2026-12-15",
-    44.9
-   ],
-   [
-    "2026-12-15",
-    49.99
-   ],
-   [
-    "2026-12-16",
-    47.99
-   ],
-   [
-    "2026-12-21",
-    42.2
-   ],
-   [
-    "2026-12-22",
-    42.99
-   ],
-   [
-    "2026-12-23",
-    34.9
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 52.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "25648",
   "titulo": "Okami HD - Import - Japanese",
@@ -65700,50 +65606,98 @@
   "puntos": 52.8
  },
  {
-  "tienda": "ToysRus",
-  "id_tienda": "K1108740",
-  "titulo": "Hot Wheels - Super Mario Galaxy - Moto Radiocontrol de Mario",
-  "precio": 51.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1108740)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FHot-Wheels-Super-Mario-Galaxy-Moto-Radiocontrol-de-Mario%2Fp%2FK1108740%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "tienda": "MediaMarkt",
+  "id_tienda": "1668226",
+  "titulo": "PS5 Minecraft Dungeons II Deluxe Edition",
+  "precio": 34.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668226)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-minecraft-dungeons-ii-deluxe-edition-1668226.html)",
   "precio_antes": null,
-  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3NTk1fGltYWdlL2pwZWd8YUdZM0wyZzBaaTh6TVRBek9EYzBOekExTURBeE5BfDhkZDE3MDgwYzg3YTA3NzExNDlhODY4ZTJjNGIyNmRjNWI1YmYxNDc4MzI3NmY3MWU4YWI1MDk2MjMwN2Q4MTQ",
-  "categoria": "ToysRUs > Fantasía y Aventuras > Vehiculos y Pistas > Radio Control > Misc R > c",
-  "plataforma": "",
-  "ean": "0194735379675",
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185547639/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5056635624499",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "b1e8b1df",
-  "slug": "hot-wheels-super-mario-galaxy-moto-radiocontrol-de-mario-b1e8b1df",
+  "clave": "124cdf87",
+  "slug": "ps5-minecraft-dungeons-ii-deluxe-edition-124cdf87",
   "fotos": [
-   "https://static.xtralife.com/conversions/RJC8-YD96696392-fullhd_w1920_h1080_q75-hr-mattjml15-1775575116.png"
+   "https://static.xtralife.com/conversions/4MC2-MKYX705568-fullhd_w1920_h1080_q75-minecraftdungeonsii-ps5-1780911619.png",
+   "https://assets.wakkap.com/image/6a2684e2dbedb230e2cc14a3/ps5-minecraft-2d-pegi-es-st.png"
   ],
-  "precio_ref": 64.95,
-  "ref": "tienda",
-  "descuento": 20,
-  "tienda_ref": "Xtralife",
+  "precio_ref": 44.9,
+  "ref": "historial",
+  "descuento": 22,
   "otras": [
    [
+    "TodoConsolas",
+    34.95
+   ],
+   [
     "Xtralife",
-    64.95
+    35.95
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.445163+00:00",
-  "desde": "2026-12-18",
+  "visto": "2026-12-24T14:03:25.503662+00:00",
+  "desde": "2026-12-23",
   "historial": [
    [
     "2026-12-04",
-    64.99
+    47.99
    ],
    [
-    "2026-12-18",
-    51.99
+    "2026-12-05",
+    46.99
+   ],
+   [
+    "2026-12-07",
+    47.99
+   ],
+   [
+    "2026-12-07",
+    44.9
+   ],
+   [
+    "2026-12-09",
+    46.99
+   ],
+   [
+    "2026-12-11",
+    44.9
+   ],
+   [
+    "2026-12-13",
+    37.11
+   ],
+   [
+    "2026-12-15",
+    44.9
+   ],
+   [
+    "2026-12-15",
+    49.99
+   ],
+   [
+    "2026-12-16",
+    47.99
+   ],
+   [
+    "2026-12-21",
+    42.2
+   ],
+   [
+    "2026-12-22",
+    42.99
+   ],
+   [
+    "2026-12-23",
+    34.9
    ]
   ],
-  "ahorro": 12.96,
-  "puntos": 52.7
+  "ahorro": 10.0,
+  "puntos": 52.8
  },
  {
   "tienda": "Xtralife",
@@ -66365,6 +66319,52 @@
   "puntos": 52.7
  },
  {
+  "tienda": "ToysRus",
+  "id_tienda": "K1108740",
+  "titulo": "Hot Wheels - Super Mario Galaxy - Moto Radiocontrol de Mario",
+  "precio": 51.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1108740)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FHot-Wheels-Super-Mario-Galaxy-Moto-Radiocontrol-de-Mario%2Fp%2FK1108740%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "precio_antes": null,
+  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3NTk1fGltYWdlL2pwZWd8YUdZM0wyZzBaaTh6TVRBek9EYzBOekExTURBeE5BfDhkZDE3MDgwYzg3YTA3NzExNDlhODY4ZTJjNGIyNmRjNWI1YmYxNDc4MzI3NmY3MWU4YWI1MDk2MjMwN2Q4MTQ",
+  "categoria": "ToysRUs > Fantasía y Aventuras > Vehiculos y Pistas > Radio Control > Misc R > c",
+  "plataforma": "",
+  "ean": "0194735379675",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b1e8b1df",
+  "slug": "hot-wheels-super-mario-galaxy-moto-radiocontrol-de-mario-b1e8b1df",
+  "fotos": [
+   "https://static.xtralife.com/conversions/RJC8-YD96696392-fullhd_w1920_h1080_q75-hr-mattjml15-1775575116.png"
+  ],
+  "precio_ref": 64.95,
+  "ref": "tienda",
+  "descuento": 20,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    64.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T14:03:25.583849+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    64.99
+   ],
+   [
+    "2026-12-18",
+    51.99
+   ]
+  ],
+  "ahorro": 12.96,
+  "puntos": 52.7
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "102555",
   "titulo": "Super Mario Maker Nintendo Selects - Imp UK",
@@ -66972,7 +66972,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.400822+00:00",
+  "visto": "2026-12-24T14:03:25.540365+00:00",
   "desde": "2026-12-23",
   "historial": [
    [
@@ -69451,7 +69451,7 @@
   "ref": "historial",
   "descuento": 27,
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.440758+00:00",
+  "visto": "2026-12-24T14:03:25.576315+00:00",
   "desde": "2026-12-23",
   "historial": [
    [
@@ -69725,6 +69725,48 @@
   "puntos": 48.6
  },
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_6662e1506737c60016fb942e",
+  "titulo": "Super Mario RPG - NSW - Standard - UK",
+  "precio": 34.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998483604&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/64942551d215380013770e28/super-mario-rpg-remake-20236211715248-4.jpg",
+  "categoria": "game",
+  "plataforma": "",
+  "ean": "0045496479947",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ec41b7d6",
+  "slug": "super-mario-rpg-nsw-standard-uk-ec41b7d6",
+  "fotos": [
+   "https://static.xtralife.com/conversions/RJC8-J392590399-fullhd_w1920_h1080_q75-super-mario-rpg-cover-1729195397.png"
+  ],
+  "precio_ref": 43.95,
+  "ref": "tienda",
+  "descuento": 21,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    43.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T06:07:39.045498+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    34.9
+   ]
+  ],
+  "ahorro": 9.05,
+  "puntos": 48.5
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1668461",
   "titulo": "Nintendo Switch Hello Kitty Party Land Day One Edition",
@@ -69759,7 +69801,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.412721+00:00",
+  "visto": "2026-12-24T14:03:25.516566+00:00",
   "desde": "2026-12-23",
   "historial": [
    [
@@ -69832,48 +69874,6 @@
    ]
   ],
   "ahorro": 9.09,
-  "puntos": 48.5
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_6662e1506737c60016fb942e",
-  "titulo": "Super Mario RPG - NSW - Standard - UK",
-  "precio": 34.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998483604&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/64942551d215380013770e28/super-mario-rpg-remake-20236211715248-4.jpg",
-  "categoria": "game",
-  "plataforma": "",
-  "ean": "0045496479947",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ec41b7d6",
-  "slug": "super-mario-rpg-nsw-standard-uk-ec41b7d6",
-  "fotos": [
-   "https://static.xtralife.com/conversions/RJC8-J392590399-fullhd_w1920_h1080_q75-super-mario-rpg-cover-1729195397.png"
-  ],
-  "precio_ref": 43.95,
-  "ref": "tienda",
-  "descuento": 21,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    43.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T06:07:39.045498+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    34.9
-   ]
-  ],
-  "ahorro": 9.05,
   "puntos": 48.5
  },
  {
@@ -71938,100 +71938,6 @@
   "puntos": 47.9
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1668511",
-  "titulo": "Nintendo Switch Sesame Street: Amigos y Risas",
-  "precio": 14.7,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668511)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-sesame-street-amigos-y-risas-1668511.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178343843/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "5061005358065",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1791f9f7",
-  "slug": "nintendo-switch-sesame-street-amigos-y-risas-1791f9f7",
-  "fotos": [
-   "https://static.xtralife.com/conversions/RJCK-N2MZ706549-fullhd_w1920_h1080_q75-switchsesamestreet-1781532066.png",
-   "https://images.todoconsolas.com/specific_photos/1600/270000-specific_photo1.jpg?20260611110822"
-  ],
-  "precio_ref": 19.99,
-  "ref": "historial",
-  "descuento": 26,
-  "otras": [
-   [
-    "TodoConsolas",
-    19.95
-   ],
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.406421+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ],
-   [
-    "2026-12-07",
-    29.99
-   ],
-   [
-    "2026-12-11",
-    17.9
-   ],
-   [
-    "2026-12-13",
-    14.79
-   ],
-   [
-    "2026-12-15",
-    17.9
-   ],
-   [
-    "2026-12-16",
-    21.99
-   ],
-   [
-    "2026-12-17",
-    19.99
-   ],
-   [
-    "2026-12-21",
-    14.99
-   ],
-   [
-    "2026-12-21",
-    19.99
-   ],
-   [
-    "2026-12-22",
-    21.99
-   ],
-   [
-    "2026-12-22",
-    19.99
-   ],
-   [
-    "2026-12-23",
-    21.99
-   ],
-   [
-    "2026-12-23",
-    14.7
-   ]
-  ],
-  "ahorro": 5.29,
-  "puntos": 47.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "79288",
   "titulo": "Art of Rally Edición Deluxe",
@@ -72375,6 +72281,100 @@
    ]
   ],
   "ahorro": 7.0,
+  "puntos": 47.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1668511",
+  "titulo": "Nintendo Switch Sesame Street: Amigos y Risas",
+  "precio": 14.7,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668511)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-sesame-street-amigos-y-risas-1668511.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178343843/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "5061005358065",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1791f9f7",
+  "slug": "nintendo-switch-sesame-street-amigos-y-risas-1791f9f7",
+  "fotos": [
+   "https://static.xtralife.com/conversions/RJCK-N2MZ706549-fullhd_w1920_h1080_q75-switchsesamestreet-1781532066.png",
+   "https://images.todoconsolas.com/specific_photos/1600/270000-specific_photo1.jpg?20260611110822"
+  ],
+  "precio_ref": 19.99,
+  "ref": "historial",
+  "descuento": 26,
+  "otras": [
+   [
+    "TodoConsolas",
+    19.95
+   ],
+   [
+    "Xtralife",
+    19.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T14:03:25.527525+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ],
+   [
+    "2026-12-07",
+    29.99
+   ],
+   [
+    "2026-12-11",
+    17.9
+   ],
+   [
+    "2026-12-13",
+    14.79
+   ],
+   [
+    "2026-12-15",
+    17.9
+   ],
+   [
+    "2026-12-16",
+    21.99
+   ],
+   [
+    "2026-12-17",
+    19.99
+   ],
+   [
+    "2026-12-21",
+    14.99
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ],
+   [
+    "2026-12-22",
+    21.99
+   ],
+   [
+    "2026-12-22",
+    19.99
+   ],
+   [
+    "2026-12-23",
+    21.99
+   ],
+   [
+    "2026-12-23",
+    14.7
+   ]
+  ],
+  "ahorro": 5.29,
   "puntos": 47.8
  },
  {
@@ -72874,54 +72874,6 @@
   "puntos": 46.6
  },
  {
-  "tienda": "ToysRus",
-  "id_tienda": "K1097438",
-  "titulo": "LEGO Superhéroes - Iron Man y Máquina de Guerra vs. Drones de Hammer - 76320",
-  "precio": 16.49,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1097438)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Superh%C3%A9roes-Iron-Man-y-M%C3%A1quina-de-Guerra-vs-Drones-de-Hammer-76320%2Fp%2FK1097438%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-  "precio_antes": null,
-  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3OTMxfGltYWdlL2pwZWd8YUdWaUwyZ3dPQzh5TmpZME1EWTBOak0zTXpRd05nfDE4NDFlYWZmNTExMGIxNDdhZTRlNDliMDMzYzEzNWFiMmMxYTExNjRjNTQ2MzI5YmM2NzdiMjBlZWRiMjAxOTQ",
-  "categoria": "ToysRUs > Fantasía y Aventuras > Acción > Licencias Lego > Lego Marvel Super Heroes",
-  "plataforma": "",
-  "ean": "5702017817927",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8dac183f",
-  "slug": "lego-superheroes-iron-man-y-maquina-de-guerra-vs-drones-de-h-8dac183f",
-  "precio_ref": 21.9,
-  "ref": "historial",
-  "descuento": 25,
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.443702+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-04",
-    21.99
-   ],
-   [
-    "2026-12-07",
-    17.59
-   ],
-   [
-    "2026-12-09",
-    21.9
-   ],
-   [
-    "2026-12-10",
-    21.99
-   ],
-   [
-    "2026-12-18",
-    16.49
-   ]
-  ],
-  "ahorro": 5.41,
-  "puntos": 46.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "95750",
   "titulo": "XIII - Limited Edition - Imp",
@@ -72951,6 +72903,54 @@
    ]
   ],
   "ahorro": 4.96,
+  "puntos": 46.4
+ },
+ {
+  "tienda": "ToysRus",
+  "id_tienda": "K1097438",
+  "titulo": "LEGO Superhéroes - Iron Man y Máquina de Guerra vs. Drones de Hammer - 76320",
+  "precio": 16.49,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1097438)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Superh%C3%A9roes-Iron-Man-y-M%C3%A1quina-de-Guerra-vs-Drones-de-Hammer-76320%2Fp%2FK1097438%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "precio_antes": null,
+  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3OTMxfGltYWdlL2pwZWd8YUdWaUwyZ3dPQzh5TmpZME1EWTBOak0zTXpRd05nfDE4NDFlYWZmNTExMGIxNDdhZTRlNDliMDMzYzEzNWFiMmMxYTExNjRjNTQ2MzI5YmM2NzdiMjBlZWRiMjAxOTQ",
+  "categoria": "ToysRUs > Fantasía y Aventuras > Acción > Licencias Lego > Lego Marvel Super Heroes",
+  "plataforma": "",
+  "ean": "5702017817927",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8dac183f",
+  "slug": "lego-superheroes-iron-man-y-maquina-de-guerra-vs-drones-de-h-8dac183f",
+  "precio_ref": 21.9,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2026-12-24T14:03:25.581453+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    21.99
+   ],
+   [
+    "2026-12-07",
+    17.59
+   ],
+   [
+    "2026-12-09",
+    21.9
+   ],
+   [
+    "2026-12-10",
+    21.99
+   ],
+   [
+    "2026-12-18",
+    16.49
+   ]
+  ],
+  "ahorro": 5.41,
   "puntos": 46.4
  },
  {
@@ -74490,108 +74490,6 @@
   "puntos": 45.2
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1668255",
-  "titulo": "PS5 Barbie™ Rewind",
-  "precio": 19.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668255)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-barbietm-rewind-1668255.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178048953/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "5056635623713",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8044ac4e",
-  "slug": "ps5-barbietm-rewind-8044ac4e",
-  "fotos": [
-   "https://static.xtralife.com/conversions/QJCK-XZ3R705627-fullhd_w1920_h1080_q75-ps5barbierewind-1780917353.png",
-   "https://assets.wakkap.com/image/6a26b6f53353879a7980041b/ps5-barbierewind-2d-pegi.png"
-  ],
-  "precio_ref": 25.99,
-  "ref": "historial",
-  "descuento": 23,
-  "otras": [
-   [
-    "TodoConsolas",
-    19.95
-   ],
-   [
-    "Xtralife",
-    24.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.399788+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-04",
-    31.99
-   ],
-   [
-    "2026-12-07",
-    29.9
-   ],
-   [
-    "2026-12-09",
-    31.99
-   ],
-   [
-    "2026-12-11",
-    31.9
-   ],
-   [
-    "2026-12-13",
-    26.36
-   ],
-   [
-    "2026-12-15",
-    31.9
-   ],
-   [
-    "2026-12-15",
-    34.99
-   ],
-   [
-    "2026-12-16",
-    25.99
-   ],
-   [
-    "2026-12-17",
-    24.5
-   ],
-   [
-    "2026-12-18",
-    24.99
-   ],
-   [
-    "2026-12-21",
-    25.99
-   ],
-   [
-    "2026-12-21",
-    24.5
-   ],
-   [
-    "2026-12-22",
-    24.99
-   ],
-   [
-    "2026-12-23",
-    25.99
-   ],
-   [
-    "2026-12-23",
-    19.9
-   ]
-  ],
-  "ahorro": 6.09,
-  "puntos": 45.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "16391",
   "titulo": "Rabbids Invasion",
@@ -75013,6 +74911,108 @@
    ]
   ],
   "ahorro": 5.04,
+  "puntos": 45.0
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1668255",
+  "titulo": "PS5 Barbie™ Rewind",
+  "precio": 19.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668255)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-barbietm-rewind-1668255.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178048953/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5056635623713",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8044ac4e",
+  "slug": "ps5-barbietm-rewind-8044ac4e",
+  "fotos": [
+   "https://static.xtralife.com/conversions/QJCK-XZ3R705627-fullhd_w1920_h1080_q75-ps5barbierewind-1780917353.png",
+   "https://assets.wakkap.com/image/6a26b6f53353879a7980041b/ps5-barbierewind-2d-pegi.png"
+  ],
+  "precio_ref": 25.99,
+  "ref": "historial",
+  "descuento": 23,
+  "otras": [
+   [
+    "TodoConsolas",
+    19.95
+   ],
+   [
+    "Xtralife",
+    24.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T14:03:25.538604+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    31.99
+   ],
+   [
+    "2026-12-07",
+    29.9
+   ],
+   [
+    "2026-12-09",
+    31.99
+   ],
+   [
+    "2026-12-11",
+    31.9
+   ],
+   [
+    "2026-12-13",
+    26.36
+   ],
+   [
+    "2026-12-15",
+    31.9
+   ],
+   [
+    "2026-12-15",
+    34.99
+   ],
+   [
+    "2026-12-16",
+    25.99
+   ],
+   [
+    "2026-12-17",
+    24.5
+   ],
+   [
+    "2026-12-18",
+    24.99
+   ],
+   [
+    "2026-12-21",
+    25.99
+   ],
+   [
+    "2026-12-21",
+    24.5
+   ],
+   [
+    "2026-12-22",
+    24.99
+   ],
+   [
+    "2026-12-23",
+    25.99
+   ],
+   [
+    "2026-12-23",
+    19.9
+   ]
+  ],
+  "ahorro": 6.09,
   "puntos": 45.0
  },
  {
@@ -77897,54 +77897,6 @@
   "puntos": 44.5
  },
  {
-  "tienda": "ToysRus",
-  "id_tienda": "K1100588",
-  "titulo": "LEGO Star Wars - Hogar de Grogu - 75443",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1100588)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Star-Wars-Hogar-de-Grogu-75443%2Fp%2FK1100588%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-  "precio_antes": null,
-  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3MzQwfGltYWdlL2pwZWd8YURBeUwyZzFPUzh5T0RReE9UazBOVFU1TkRreE1BfDc2ZjcxNjZhYTliMDgwODNkNzYwYzBhZmRkOGQ3MGVlODA3NjNhOGNkYWZlNmM4MmQzMGExMTIzM2M0MDMyZWE",
-  "categoria": "ToysRUs > Fantasía y Aventuras > Acción > Licencias Lego > Lego Star Wars",
-  "plataforma": "",
-  "ean": "5702018063019",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c7c0519b",
-  "slug": "lego-star-wars-hogar-de-grogu-75443-c7c0519b",
-  "precio_ref": 19.9,
-  "ref": "historial",
-  "descuento": 25,
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.443974+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ],
-   [
-    "2026-12-07",
-    15.99
-   ],
-   [
-    "2026-12-09",
-    19.9
-   ],
-   [
-    "2026-12-10",
-    19.99
-   ],
-   [
-    "2026-12-18",
-    14.99
-   ]
-  ],
-  "ahorro": 4.91,
-  "puntos": 44.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "15910",
   "titulo": "Assassin's Creed: Unity",
@@ -78642,6 +78594,54 @@
   "puntos": 44.4
  },
  {
+  "tienda": "ToysRus",
+  "id_tienda": "K1100588",
+  "titulo": "LEGO Star Wars - Hogar de Grogu - 75443",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1100588)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Star-Wars-Hogar-de-Grogu-75443%2Fp%2FK1100588%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "precio_antes": null,
+  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3MzQwfGltYWdlL2pwZWd8YURBeUwyZzFPUzh5T0RReE9UazBOVFU1TkRreE1BfDc2ZjcxNjZhYTliMDgwODNkNzYwYzBhZmRkOGQ3MGVlODA3NjNhOGNkYWZlNmM4MmQzMGExMTIzM2M0MDMyZWE",
+  "categoria": "ToysRUs > Fantasía y Aventuras > Acción > Licencias Lego > Lego Star Wars",
+  "plataforma": "",
+  "ean": "5702018063019",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c7c0519b",
+  "slug": "lego-star-wars-hogar-de-grogu-75443-c7c0519b",
+  "precio_ref": 19.9,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2026-12-24T14:03:25.581898+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ],
+   [
+    "2026-12-07",
+    15.99
+   ],
+   [
+    "2026-12-09",
+    19.9
+   ],
+   [
+    "2026-12-10",
+    19.99
+   ],
+   [
+    "2026-12-18",
+    14.99
+   ]
+  ],
+  "ahorro": 4.91,
+  "puntos": 44.4
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "24933",
   "titulo": "SNES Consola SupaRetroN HD Gaming - Grey",
@@ -79238,49 +79238,6 @@
   "puntos": 43.7
  },
  {
-  "tienda": "Beep",
-  "id_tienda": "81285",
-  "titulo": "Caja MARS GAMING MCV-ONE RGB Negro",
-  "precio": 56.56,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-81285)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fmcvone-caja-mars-gaming--mcv-one-rgb-negro)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3383718/MCVONE_IMG_DEF.jpg?v=639042522619400000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8435693110873",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "91257c5d",
-  "slug": "caja-mars-gaming-mcv-one-rgb-negro-91257c5d",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/3383718/MCVONE_IMG_DEF.jpg?v=639042522619400000"
-  ],
-  "precio_ref": 68.52,
-  "ref": "historial",
-  "descuento": 17,
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.436679+00:00",
-  "desde": "2026-12-24",
-  "historial": [
-   [
-    "2026-12-04",
-    69.04
-   ],
-   [
-    "2026-12-17",
-    68.52
-   ],
-   [
-    "2026-12-24",
-    56.56
-   ]
-  ],
-  "ahorro": 11.96,
-  "puntos": 43.6
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "95706",
   "titulo": "Marvel Spider-Man Miles Morales (Nordic)",
@@ -79313,70 +79270,53 @@
   "puntos": 43.6
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1565186",
-  "titulo": "PS4 Shadow of the Tomb Raider",
-  "precio": 10.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1565186)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-shadow-of-the-tomb-raider-1565186.html)",
+  "tienda": "Beep",
+  "id_tienda": "81285",
+  "titulo": "Caja MARS GAMING MCV-ONE RGB Negro",
+  "precio": 56.56,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-81285)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fmcvone-caja-mars-gaming--mcv-one-rgb-negro)",
   "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_134297668/fee_1500_1500_png",
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3383718/MCVONE_IMG_DEF.jpg?v=639042522619400000",
   "categoria": "",
-  "plataforma": "PS4",
-  "ean": "4020628597290",
+  "plataforma": "",
+  "ean": "8435693110873",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "d5bcebe8",
-  "slug": "ps4-shadow-of-the-tomb-raider-d5bcebe8",
+  "clave": "91257c5d",
+  "slug": "caja-mars-gaming-mcv-one-rgb-negro-91257c5d",
   "fotos": [
-   "https://static.xtralife.com/conversions/4MCP-ZNX4467208-fullhd_w1920_h1080_q75-ps4shadowtombraider-1699957372.png",
-   "https://images.todoconsolas.com/specific_photos/1600/191634-specific_photo3.jpg?20260930105150"
+   "https://pcbox.vteximg.com.br/arquivos/ids/3383718/MCVONE_IMG_DEF.jpg?v=639042522619400000"
   ],
-  "precio_ref": 14.9,
+  "precio_ref": 68.52,
   "ref": "historial",
-  "descuento": 27,
+  "descuento": 17,
   "otras": [
    [
-    "TodoConsolas",
-    14.95
-   ],
-   [
-    "Xtralife",
-    17.99
+    "PCbox",
+    69.04
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.402369+00:00",
-  "desde": "2026-12-23",
+  "visto": "2026-12-24T14:03:25.569070+00:00",
+  "desde": "2026-12-24",
   "historial": [
    [
     "2026-12-04",
-    14.99
+    69.04
    ],
    [
-    "2026-12-11",
-    14.9
+    "2026-12-17",
+    68.52
    ],
    [
-    "2026-12-13",
-    12.31
-   ],
-   [
-    "2026-12-16",
-    14.9
-   ],
-   [
-    "2026-12-16",
-    14.99
-   ],
-   [
-    "2026-12-23",
-    10.9
+    "2026-12-24",
+    56.56
    ]
   ],
-  "ahorro": 4.0,
-  "puntos": 43.5
+  "ahorro": 11.96,
+  "puntos": 43.6
  },
  {
   "tienda": "Xtralife",
@@ -79456,6 +79396,72 @@
    [
     "2026-12-04",
     10.95
+   ]
+  ],
+  "ahorro": 4.0,
+  "puntos": 43.5
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1565186",
+  "titulo": "PS4 Shadow of the Tomb Raider",
+  "precio": 10.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1565186)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-shadow-of-the-tomb-raider-1565186.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_134297668/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS4",
+  "ean": "4020628597290",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d5bcebe8",
+  "slug": "ps4-shadow-of-the-tomb-raider-d5bcebe8",
+  "fotos": [
+   "https://static.xtralife.com/conversions/4MCP-ZNX4467208-fullhd_w1920_h1080_q75-ps4shadowtombraider-1699957372.png",
+   "https://images.todoconsolas.com/specific_photos/1600/191634-specific_photo3.jpg?20260930105150"
+  ],
+  "precio_ref": 14.9,
+  "ref": "historial",
+  "descuento": 27,
+  "otras": [
+   [
+    "TodoConsolas",
+    14.95
+   ],
+   [
+    "Xtralife",
+    17.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T14:03:25.543008+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ],
+   [
+    "2026-12-11",
+    14.9
+   ],
+   [
+    "2026-12-13",
+    12.31
+   ],
+   [
+    "2026-12-16",
+    14.9
+   ],
+   [
+    "2026-12-16",
+    14.99
+   ],
+   [
+    "2026-12-23",
+    10.9
    ]
   ],
   "ahorro": 4.0,
@@ -80888,50 +80894,6 @@
   "puntos": 43.0
  },
  {
-  "tienda": "ToysRus",
-  "id_tienda": "K1107357",
-  "titulo": "Carrera 1.First - Circuito Mario Kart World - Mario vs Yoshi",
-  "precio": 29.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1107357)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FCarrera-1-First-Circuito-Mario-Kart-World-Mario-vs-Yoshi%2Fp%2FK1107357%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-  "precio_antes": null,
-  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3NDY0fGltYWdlL2pwZWd8YUdabUwyZ3lZUzh6TVRJek56azVNVE13TVRFMU1BfDY4OWU2NzQzMDdiNmVkYTU1OWI0OTc1NzE2ZTNlNzYzMTQ2YTA1MTg1OTBlMjA0OTc0ZjMyNzdiYmEyNTlkNDY",
-  "categoria": "ToysRUs > Fantasía y Aventuras > Vehiculos y Pistas > Circuitos > Carrera Go Cars",
-  "plataforma": "",
-  "ean": "4007486630673",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "499704d1",
-  "slug": "carrera-1-first-circuito-mario-kart-world-mario-vs-yoshi-499704d1",
-  "precio_ref": 37.49,
-  "ref": "historial",
-  "descuento": 20,
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.445240+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-04",
-    39.99
-   ],
-   [
-    "2026-12-11",
-    34.99
-   ],
-   [
-    "2026-12-18",
-    39.99
-   ],
-   [
-    "2026-12-18",
-    29.99
-   ]
-  ],
-  "ahorro": 7.5,
-  "puntos": 42.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "23526",
   "titulo": "Lock's Quest",
@@ -81054,6 +81016,50 @@
    ]
   ],
   "ahorro": 6.0,
+  "puntos": 42.8
+ },
+ {
+  "tienda": "ToysRus",
+  "id_tienda": "K1107357",
+  "titulo": "Carrera 1.First - Circuito Mario Kart World - Mario vs Yoshi",
+  "precio": 29.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1107357)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FCarrera-1-First-Circuito-Mario-Kart-World-Mario-vs-Yoshi%2Fp%2FK1107357%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "precio_antes": null,
+  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3NDY0fGltYWdlL2pwZWd8YUdabUwyZ3lZUzh6TVRJek56azVNVE13TVRFMU1BfDY4OWU2NzQzMDdiNmVkYTU1OWI0OTc1NzE2ZTNlNzYzMTQ2YTA1MTg1OTBlMjA0OTc0ZjMyNzdiYmEyNTlkNDY",
+  "categoria": "ToysRUs > Fantasía y Aventuras > Vehiculos y Pistas > Circuitos > Carrera Go Cars",
+  "plataforma": "",
+  "ean": "4007486630673",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "499704d1",
+  "slug": "carrera-1-first-circuito-mario-kart-world-mario-vs-yoshi-499704d1",
+  "precio_ref": 37.49,
+  "ref": "historial",
+  "descuento": 20,
+  "minimo_historico": true,
+  "visto": "2026-12-24T14:03:25.583999+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    39.99
+   ],
+   [
+    "2026-12-11",
+    34.99
+   ],
+   [
+    "2026-12-18",
+    39.99
+   ],
+   [
+    "2026-12-18",
+    29.99
+   ]
+  ],
+  "ahorro": 7.5,
   "puntos": 42.8
  },
  {
@@ -85548,72 +85554,6 @@
   "puntos": 39.5
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1540528",
-  "titulo": "Alfombrilla gaming - Logitech G G840, Base antideslizante, Negro",
-  "precio": 29.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1540528)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_alfombrilla-gaming-logitech-g-g840-base-antideslizante-negro-1540528.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_97534904/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5099206104310",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ec811749",
-  "slug": "alfombrilla-gaming-logitech-g-g840-base-antideslizante-negro-ec811749",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/520096/943-000778_IMG_DEF.jpg?v=638461806546370000",
-   "https://pcbox.vteximg.com.br/arquivos/ids/520096/943-000778_IMG_DEF.jpg?v=638461806546370000"
-  ],
-  "precio_ref": 36.99,
-  "ref": "historial",
-  "descuento": 19,
-  "otras": [
-   [
-    "Beep",
-    39.58
-   ],
-   [
-    "PCbox",
-    39.58
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T13:33:32.981850+00:00",
-  "desde": "2026-12-24",
-  "historial": [
-   [
-    "2026-12-04",
-    36.99
-   ],
-   [
-    "2026-12-13",
-    30.57
-   ],
-   [
-    "2026-12-15",
-    36.99
-   ],
-   [
-    "2026-12-17",
-    33.99
-   ],
-   [
-    "2026-12-21",
-    36.99
-   ],
-   [
-    "2026-12-24",
-    29.99
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 39.5
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "711719816294",
   "titulo": "Nioh Collection PS5 (SP)",
@@ -87595,80 +87535,6 @@
   "puntos": 37.5
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1671529",
-  "titulo": "Nintendo Switch 2 Starsand Island Day One Edition",
-  "precio": 32.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1671529)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-starsand-island-1671529.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185549347/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "5056635624703",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a743c21d",
-  "slug": "nintendo-switch-2-starsand-island-day-one-edition-a743c21d",
-  "fotos": [
-   "https://static.xtralife.com/conversions/1MC6-3RJM711742-fullhd_w1920_h1080_q75-switch2starlandisland-1785324060.png",
-   "https://images.todoconsolas.com/specific_photos/1600/274078-specific_photo1.jpg?20261006113955"
-  ],
-  "precio_ref": 39.9,
-  "ref": "historial",
-  "descuento": 18,
-  "otras": [
-   [
-    "Xtralife",
-    32.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.400928+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-04",
-    44.99
-   ],
-   [
-    "2026-12-07",
-    39.9
-   ],
-   [
-    "2026-12-09",
-    44.99
-   ],
-   [
-    "2026-12-09",
-    39.99
-   ],
-   [
-    "2026-12-11",
-    39.9
-   ],
-   [
-    "2026-12-13",
-    32.98
-   ],
-   [
-    "2026-12-15",
-    39.9
-   ],
-   [
-    "2026-12-15",
-    44.99
-   ],
-   [
-    "2026-12-23",
-    32.9
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 37.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "62591",
   "titulo": "Banda Sonora CD Final Fantasy X (4)",
@@ -88135,6 +88001,80 @@
    ]
   ],
   "ahorro": 8.0,
+  "puntos": 37.4
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1671529",
+  "titulo": "Nintendo Switch 2 Starsand Island Day One Edition",
+  "precio": 32.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1671529)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-starsand-island-1671529.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185549347/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "5056635624703",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a743c21d",
+  "slug": "nintendo-switch-2-starsand-island-day-one-edition-a743c21d",
+  "fotos": [
+   "https://static.xtralife.com/conversions/1MC6-3RJM711742-fullhd_w1920_h1080_q75-switch2starlandisland-1785324060.png",
+   "https://images.todoconsolas.com/specific_photos/1600/274078-specific_photo1.jpg?20261006113955"
+  ],
+  "precio_ref": 39.9,
+  "ref": "historial",
+  "descuento": 18,
+  "otras": [
+   [
+    "Xtralife",
+    32.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T14:03:25.540549+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    44.99
+   ],
+   [
+    "2026-12-07",
+    39.9
+   ],
+   [
+    "2026-12-09",
+    44.99
+   ],
+   [
+    "2026-12-09",
+    39.99
+   ],
+   [
+    "2026-12-11",
+    39.9
+   ],
+   [
+    "2026-12-13",
+    32.98
+   ],
+   [
+    "2026-12-15",
+    39.9
+   ],
+   [
+    "2026-12-15",
+    44.99
+   ],
+   [
+    "2026-12-23",
+    32.9
+   ]
+  ],
+  "ahorro": 7.0,
   "puntos": 37.4
  },
  {
@@ -88781,7 +88721,7 @@
   "ref": "historial",
   "descuento": 17,
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.413255+00:00",
+  "visto": "2026-12-24T14:03:25.517523+00:00",
   "desde": "2026-12-23",
   "historial": [
    [
@@ -93692,88 +93632,6 @@
   "puntos": 34.2
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1646869",
-  "titulo": "PS5 Gothic 2 Classic",
-  "precio": 21.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1646869)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-gothic-2-classic-1646869.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175448539/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "9120131604890",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b43c4742",
-  "slug": "ps5-gothic-2-classic-b43c4742",
-  "fotos": [
-   "https://static.xtralife.com/conversions/98C1-ZK79700268-fullhd_w1920_h1080_q75-ps5gothiciicomplete-1777459025.png",
-   "https://assets.wakkap.com/image/69f1f50c20478e5e235d2db6/xbs-pegi-17.jpg"
-  ],
-  "precio_ref": 26.9,
-  "ref": "historial",
-  "descuento": 19,
-  "otras": [
-   [
-    "Wakkap",
-    26.9
-   ],
-   [
-    "TodoConsolas",
-    26.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.399519+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-04",
-    28.99
-   ],
-   [
-    "2026-12-07",
-    26.9
-   ],
-   [
-    "2026-12-09",
-    27.99
-   ],
-   [
-    "2026-12-11",
-    26.9
-   ],
-   [
-    "2026-12-13",
-    22.23
-   ],
-   [
-    "2026-12-15",
-    26.9
-   ],
-   [
-    "2026-12-15",
-    29.99
-   ],
-   [
-    "2026-12-17",
-    26.1
-   ],
-   [
-    "2026-12-18",
-    26.99
-   ],
-   [
-    "2026-12-23",
-    21.9
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 34.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "74920",
   "titulo": "Super Bomberman R 2",
@@ -94305,6 +94163,88 @@
   "puntos": 34.0
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1646869",
+  "titulo": "PS5 Gothic 2 Classic",
+  "precio": 21.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1646869)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-gothic-2-classic-1646869.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175448539/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "9120131604890",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b43c4742",
+  "slug": "ps5-gothic-2-classic-b43c4742",
+  "fotos": [
+   "https://static.xtralife.com/conversions/98C1-ZK79700268-fullhd_w1920_h1080_q75-ps5gothiciicomplete-1777459025.png",
+   "https://assets.wakkap.com/image/69f1f50c20478e5e235d2db6/xbs-pegi-17.jpg"
+  ],
+  "precio_ref": 26.9,
+  "ref": "historial",
+  "descuento": 19,
+  "otras": [
+   [
+    "Wakkap",
+    26.9
+   ],
+   [
+    "TodoConsolas",
+    26.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T14:03:25.538136+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    28.99
+   ],
+   [
+    "2026-12-07",
+    26.9
+   ],
+   [
+    "2026-12-09",
+    27.99
+   ],
+   [
+    "2026-12-11",
+    26.9
+   ],
+   [
+    "2026-12-13",
+    22.23
+   ],
+   [
+    "2026-12-15",
+    26.9
+   ],
+   [
+    "2026-12-15",
+    29.99
+   ],
+   [
+    "2026-12-17",
+    26.1
+   ],
+   [
+    "2026-12-18",
+    26.99
+   ],
+   [
+    "2026-12-23",
+    21.9
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 34.0
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "77013",
   "titulo": "Figura POP! Bulbasaur Pokémon Edición Plata 9 cm",
@@ -94653,48 +94593,6 @@
   "puntos": 33.6
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "63492",
-  "titulo": "Volante Add-On Open Wheel Thrustmaster",
-  "precio": 154.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-63492)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fvolante-add-on-open-wheel-thrustmaster%2F63492)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/ZJC2-QD14261154-fullhd_w1920_h1080_q75-openwheeladdon01-1589464737.png",
-  "categoria": "Accesorios",
-  "plataforma": "PC",
-  "ean": "3362934001872",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "264c3d84",
-  "slug": "volante-add-on-open-wheel-thrustmaster-264c3d84",
-  "fotos": [
-   "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDExMjk3fGltYWdlL2pwZWd8YUdGa0wyaGlNaTh4TkRnNE5UY3lOekEzTmpNNE1nfDc1YzVlNmFmMTNhMTVhNGU3MDRlYTY0YmRhZjFmNDRhMDBmZjFlOThhMGZjYmUzZDYwOGZkZWY0NWI0NmM3YzA"
-  ],
-  "precio_ref": 174.99,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "ToysRus",
-  "otras": [
-   [
-    "ToysRus",
-    174.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T01:48:48.204565+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    154.95
-   ]
-  ],
-  "ahorro": 20.04,
-  "puntos": 33.5
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "5906213246028",
   "titulo": "Laysara Summit Kingdom Collectors Edition PS5 (SP)",
@@ -94739,6 +94637,48 @@
    ]
   ],
   "ahorro": 9.95,
+  "puntos": 33.5
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "63492",
+  "titulo": "Volante Add-On Open Wheel Thrustmaster",
+  "precio": 154.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-63492)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fvolante-add-on-open-wheel-thrustmaster%2F63492)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/ZJC2-QD14261154-fullhd_w1920_h1080_q75-openwheeladdon01-1589464737.png",
+  "categoria": "Accesorios",
+  "plataforma": "PC",
+  "ean": "3362934001872",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "264c3d84",
+  "slug": "volante-add-on-open-wheel-thrustmaster-264c3d84",
+  "fotos": [
+   "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDExMjk3fGltYWdlL2pwZWd8YUdGa0wyaGlNaTh4TkRnNE5UY3lOekEzTmpNNE1nfDc1YzVlNmFmMTNhMTVhNGU3MDRlYTY0YmRhZjFmNDRhMDBmZjFlOThhMGZjYmUzZDYwOGZkZWY0NWI0NmM3YzA"
+  ],
+  "precio_ref": 174.99,
+  "ref": "tienda",
+  "descuento": 11,
+  "tienda_ref": "ToysRus",
+  "otras": [
+   [
+    "ToysRus",
+    174.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T14:03:25.150768+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    154.95
+   ]
+  ],
+  "ahorro": 20.04,
   "puntos": 33.5
  },
  {
@@ -94861,92 +94801,6 @@
   ],
   "ahorro": 3.91,
   "puntos": 33.4
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1671528",
-  "titulo": "PS5 Starsand Island Day One Edition",
-  "precio": 29.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1671528)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-starsand-island-1671528.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185549286/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "5056635624741",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "08bec41b",
-  "slug": "ps5-starsand-island-day-one-edition-08bec41b",
-  "fotos": [
-   "https://static.xtralife.com/conversions/5RC0-43ZM711743-fullhd_w1920_h1080_q75-ps5starsandilsnad-1785324060.png",
-   "https://assets.wakkap.com/image/6a6a1c3e521b7fe34400031f/beauty-shot-starsand-ps5-pegi-es2.png"
-  ],
-  "precio_ref": 35.99,
-  "ref": "historial",
-  "descuento": 17,
-  "otras": [
-   [
-    "TodoConsolas",
-    29.95
-   ],
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.400902+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-04",
-    36.99
-   ],
-   [
-    "2026-12-11",
-    36.9
-   ],
-   [
-    "2026-12-13",
-    30.5
-   ],
-   [
-    "2026-12-15",
-    36.9
-   ],
-   [
-    "2026-12-15",
-    39.99
-   ],
-   [
-    "2026-12-16",
-    34.99
-   ],
-   [
-    "2026-12-17",
-    37.99
-   ],
-   [
-    "2026-12-19",
-    35.99
-   ],
-   [
-    "2026-12-20",
-    34.99
-   ],
-   [
-    "2026-12-21",
-    33.99
-   ],
-   [
-    "2026-12-23",
-    29.9
-   ]
-  ],
-  "ahorro": 6.09,
-  "puntos": 33.3
  },
  {
   "tienda": "Xtralife",
@@ -95092,6 +94946,92 @@
    ]
   ],
   "ahorro": 7.0,
+  "puntos": 33.3
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1671528",
+  "titulo": "PS5 Starsand Island Day One Edition",
+  "precio": 29.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1671528)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-starsand-island-1671528.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185549286/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5056635624741",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "08bec41b",
+  "slug": "ps5-starsand-island-day-one-edition-08bec41b",
+  "fotos": [
+   "https://static.xtralife.com/conversions/5RC0-43ZM711743-fullhd_w1920_h1080_q75-ps5starsandilsnad-1785324060.png",
+   "https://assets.wakkap.com/image/6a6a1c3e521b7fe34400031f/beauty-shot-starsand-ps5-pegi-es2.png"
+  ],
+  "precio_ref": 35.99,
+  "ref": "historial",
+  "descuento": 17,
+  "otras": [
+   [
+    "TodoConsolas",
+    29.95
+   ],
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T14:03:25.540501+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    36.99
+   ],
+   [
+    "2026-12-11",
+    36.9
+   ],
+   [
+    "2026-12-13",
+    30.5
+   ],
+   [
+    "2026-12-15",
+    36.9
+   ],
+   [
+    "2026-12-15",
+    39.99
+   ],
+   [
+    "2026-12-16",
+    34.99
+   ],
+   [
+    "2026-12-17",
+    37.99
+   ],
+   [
+    "2026-12-19",
+    35.99
+   ],
+   [
+    "2026-12-20",
+    34.99
+   ],
+   [
+    "2026-12-21",
+    33.99
+   ],
+   [
+    "2026-12-23",
+    29.9
+   ]
+  ],
+  "ahorro": 6.09,
   "puntos": 33.3
  },
  {
@@ -96774,7 +96714,7 @@
   "ref": "historial",
   "descuento": 17,
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.436466+00:00",
+  "visto": "2026-12-24T14:03:25.568700+00:00",
   "desde": "2026-12-08",
   "historial": [
    [
@@ -101375,84 +101315,6 @@
   "puntos": 27.9
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1669771",
-  "titulo": "Xbox Series X Dragon's Dogma 2 Dark Arisen",
-  "precio": 39.7,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1669771)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_xbox-series-x-dragons-dogma-2-dark-arisen-1669771.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179682848/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Xbox Series",
-  "ean": "5055060912638",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "aa43cd81",
-  "slug": "xbox-series-x-dragon-s-dogma-2-dark-arisen-aa43cd81",
-  "fotos": [
-   "https://static.xtralife.com/conversions/0MCP-50PZ708166-fullhd_w1920_h1080_q75-xboxdragonsdogma2arisen-1782745446.png"
-  ],
-  "precio_ref": 45.95,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    45.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.399916+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-04",
-    49.99
-   ],
-   [
-    "2026-12-07",
-    44.99
-   ],
-   [
-    "2026-12-09",
-    45.99
-   ],
-   [
-    "2026-12-11",
-    49.9
-   ],
-   [
-    "2026-12-13",
-    41.24
-   ],
-   [
-    "2026-12-15",
-    49.9
-   ],
-   [
-    "2026-12-16",
-    46.99
-   ],
-   [
-    "2026-12-21",
-    43.6
-   ],
-   [
-    "2026-12-23",
-    43.99
-   ],
-   [
-    "2026-12-23",
-    39.7
-   ]
-  ],
-  "ahorro": 6.25,
-  "puntos": 27.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "19071",
   "titulo": "For Honor",
@@ -101680,6 +101542,84 @@
    ]
   ],
   "ahorro": 14.95,
+  "puntos": 27.7
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1669771",
+  "titulo": "Xbox Series X Dragon's Dogma 2 Dark Arisen",
+  "precio": 39.7,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1669771)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_xbox-series-x-dragons-dogma-2-dark-arisen-1669771.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179682848/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Xbox Series",
+  "ean": "5055060912638",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "aa43cd81",
+  "slug": "xbox-series-x-dragon-s-dogma-2-dark-arisen-aa43cd81",
+  "fotos": [
+   "https://static.xtralife.com/conversions/0MCP-50PZ708166-fullhd_w1920_h1080_q75-xboxdragonsdogma2arisen-1782745446.png"
+  ],
+  "precio_ref": 45.95,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    45.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T14:03:25.538831+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    49.99
+   ],
+   [
+    "2026-12-07",
+    44.99
+   ],
+   [
+    "2026-12-09",
+    45.99
+   ],
+   [
+    "2026-12-11",
+    49.9
+   ],
+   [
+    "2026-12-13",
+    41.24
+   ],
+   [
+    "2026-12-15",
+    49.9
+   ],
+   [
+    "2026-12-16",
+    46.99
+   ],
+   [
+    "2026-12-21",
+    43.6
+   ],
+   [
+    "2026-12-23",
+    43.99
+   ],
+   [
+    "2026-12-23",
+    39.7
+   ]
+  ],
+  "ahorro": 6.25,
   "puntos": 27.7
  },
  {
@@ -108648,52 +108588,6 @@
   "puntos": 23.6
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1676317",
-  "titulo": "Nintendo Switch FARLANDS",
-  "precio": 34.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1676317)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-farlands-1676317.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185435131/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "8436016713399",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c4113fbd",
-  "slug": "nintendo-switch-farlands-c4113fbd",
-  "fotos": [
-   "https://static.xtralife.com/conversions/4MC2-PYRM721930-fullhd_w1920_h1080_q75-farlands-nsw-portada-1790860354.png"
-  ],
-  "precio_ref": 39.99,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    39.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.413321+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-18",
-    39.99
-   ],
-   [
-    "2026-12-23",
-    34.9
-   ]
-  ],
-  "ahorro": 5.09,
-  "puntos": 23.5
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_69414cb63d1bc1385505beb6",
   "titulo": "Aureole Wings of Hope Celestial Edition - PS5 - Standard",
@@ -108813,6 +108707,52 @@
   "historial": [
    [
     "2026-12-09",
+    34.9
+   ]
+  ],
+  "ahorro": 5.09,
+  "puntos": 23.5
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1676317",
+  "titulo": "Nintendo Switch FARLANDS",
+  "precio": 34.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1676317)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-farlands-1676317.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185435131/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "8436016713399",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c4113fbd",
+  "slug": "nintendo-switch-farlands-c4113fbd",
+  "fotos": [
+   "https://static.xtralife.com/conversions/4MC2-PYRM721930-fullhd_w1920_h1080_q75-farlands-nsw-portada-1790860354.png"
+  ],
+  "precio_ref": 39.99,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    39.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T14:03:25.517637+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-18",
+    39.99
+   ],
+   [
+    "2026-12-23",
     34.9
    ]
   ],
@@ -109114,49 +109054,6 @@
   "puntos": 23.4
  },
  {
-  "tienda": "Beep",
-  "id_tienda": "78809",
-  "titulo": "MOUSE MARS GAMING WIRELESS Y BLUETOOTH MMT3 RGB BASE DE RECARGA MAGNETICA 14400 DPI COLOR NEGRO",
-  "precio": 21.18,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-78809)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fmmt3-mouse-mars-gaming-wireless-y-bluetooth-mmt3-rgb-base-de-recarga-magnetica-)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3244498/MMT3_IMG_DEF.jpg?v=638972700097330000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8435693110910",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "936164cc",
-  "slug": "mouse-mars-gaming-wireless-y-bluetooth-mmt3-rgb-base-de-reca-936164cc",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/3244498/MMT3_IMG_DEF.jpg?v=638972700097330000"
-  ],
-  "precio_ref": 24.91,
-  "ref": "historial",
-  "descuento": 15,
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.441597+00:00",
-  "desde": "2026-12-24",
-  "historial": [
-   [
-    "2026-12-04",
-    24.91
-   ],
-   [
-    "2026-12-10",
-    25.22
-   ],
-   [
-    "2026-12-24",
-    21.18
-   ]
-  ],
-  "ahorro": 3.73,
-  "puntos": 23.3
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "5021290100039",
   "titulo": "Romancing Saga 2 Revenge of the Seven Switch (SP)",
@@ -109196,6 +109093,55 @@
    ]
   ],
   "ahorro": 5.0,
+  "puntos": 23.3
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "78809",
+  "titulo": "MOUSE MARS GAMING WIRELESS Y BLUETOOTH MMT3 RGB BASE DE RECARGA MAGNETICA 14400 DPI COLOR NEGRO",
+  "precio": 21.18,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-78809)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fmmt3-mouse-mars-gaming-wireless-y-bluetooth-mmt3-rgb-base-de-recarga-magnetica-)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3244498/MMT3_IMG_DEF.jpg?v=638972700097330000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8435693110910",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "936164cc",
+  "slug": "mouse-mars-gaming-wireless-y-bluetooth-mmt3-rgb-base-de-reca-936164cc",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/3244498/MMT3_IMG_DEF.jpg?v=638972700097330000"
+  ],
+  "precio_ref": 24.91,
+  "ref": "historial",
+  "descuento": 15,
+  "otras": [
+   [
+    "PCbox",
+    24.91
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T14:03:25.577805+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    24.91
+   ],
+   [
+    "2026-12-10",
+    25.22
+   ],
+   [
+    "2026-12-24",
+    21.18
+   ]
+  ],
+  "ahorro": 3.73,
   "puntos": 23.3
  },
  {
@@ -109723,49 +109669,6 @@
   "puntos": 22.2
  },
  {
-  "tienda": "Beep",
-  "id_tienda": "78653",
-  "titulo": "Mars Gaming Auriculares gaming MH-Prow Blanco",
-  "precio": 18.55,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-78653)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fmhprow-headset-mars-gaming-mhpro-argb-jack-3-5mm-alimentacion-usb-control-volum)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3670943/MHPROW_IMG_DEF.jpg?v=639120368007870000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8435693111405",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f90f22a9",
-  "slug": "mars-gaming-auriculares-gaming-mh-prow-blanco-f90f22a9",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/3670943/MHPROW_IMG_DEF.jpg?v=639120368007870000"
-  ],
-  "precio_ref": 21.89,
-  "ref": "historial",
-  "descuento": 15,
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.441504+00:00",
-  "desde": "2026-12-24",
-  "historial": [
-   [
-    "2026-12-04",
-    21.89
-   ],
-   [
-    "2026-12-16",
-    22.24
-   ],
-   [
-    "2026-12-24",
-    18.55
-   ]
-  ],
-  "ahorro": 3.34,
-  "puntos": 22.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "64003",
   "titulo": "Cable Cargador Nintendo Switch/Lite",
@@ -110041,6 +109944,55 @@
    ]
   ],
   "ahorro": 2.96,
+  "puntos": 22.0
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "78653",
+  "titulo": "Mars Gaming Auriculares gaming MH-Prow Blanco",
+  "precio": 18.55,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-78653)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fmhprow-headset-mars-gaming-mhpro-argb-jack-3-5mm-alimentacion-usb-control-volum)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3670943/MHPROW_IMG_DEF.jpg?v=639120368007870000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8435693111405",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f90f22a9",
+  "slug": "mars-gaming-auriculares-gaming-mh-prow-blanco-f90f22a9",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/3670943/MHPROW_IMG_DEF.jpg?v=639120368007870000"
+  ],
+  "precio_ref": 21.89,
+  "ref": "historial",
+  "descuento": 15,
+  "otras": [
+   [
+    "PCbox",
+    22.24
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T14:03:25.577630+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    21.89
+   ],
+   [
+    "2026-12-16",
+    22.24
+   ],
+   [
+    "2026-12-24",
+    18.55
+   ]
+  ],
+  "ahorro": 3.34,
   "puntos": 22.0
  },
  {
@@ -117563,58 +117515,6 @@
   "puntos": 15.4
  },
  {
-  "tienda": "ToysRus",
-  "id_tienda": "K1104963",
-  "titulo": "MAX Premium - Cápsula Sorpresa Colección Retro S2",
-  "precio": 9.74,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1104963)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FMAX-Premium-C%C3%A1psula-Sorpresa-Colecci%C3%B3n-Retro-S2%2Fp%2FK1104963%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-  "precio_antes": null,
-  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE0NDEyfGltYWdlL2pwZWd8YURBMEwyZzRZaTh6TURjME56TTNOVFU1T1RZME5nfDg4NjlkY2RkYTg5OWJiYmM0N2JmZDFiMWFiZGRlMjE1YjY5M2ViMjg1MzI2NWVjMWY5ZTNjMmY1NDljZTBhNzA",
-  "categoria": "ToysRUs > Fantasía y Aventuras > Construcciones & Escenarios > Otras Construcciones > Otras Construcciones",
-  "plataforma": "",
-  "ean": "4894680050259",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b96d739c",
-  "slug": "max-premium-capsula-sorpresa-coleccion-retro-s2-b96d739c",
-  "precio_ref": 11.49,
-  "ref": "historial",
-  "descuento": 15,
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.444977+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-04",
-    12.99
-   ],
-   [
-    "2026-12-06",
-    9.99
-   ],
-   [
-    "2026-12-07",
-    12.99
-   ],
-   [
-    "2026-12-08",
-    9.99
-   ],
-   [
-    "2026-12-09",
-    12.99
-   ],
-   [
-    "2026-12-18",
-    9.74
-   ]
-  ],
-  "ahorro": 1.75,
-  "puntos": 15.2
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "84026",
   "titulo": "Cartucho Evercade Piko Collection 4",
@@ -117701,6 +117601,58 @@
    ]
   ],
   "ahorro": 3.0,
+  "puntos": 15.2
+ },
+ {
+  "tienda": "ToysRus",
+  "id_tienda": "K1104963",
+  "titulo": "MAX Premium - Cápsula Sorpresa Colección Retro S2",
+  "precio": 9.74,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1104963)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FMAX-Premium-C%C3%A1psula-Sorpresa-Colecci%C3%B3n-Retro-S2%2Fp%2FK1104963%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
+  "precio_antes": null,
+  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE0NDEyfGltYWdlL2pwZWd8YURBMEwyZzRZaTh6TURjME56TTNOVFU1T1RZME5nfDg4NjlkY2RkYTg5OWJiYmM0N2JmZDFiMWFiZGRlMjE1YjY5M2ViMjg1MzI2NWVjMWY5ZTNjMmY1NDljZTBhNzA",
+  "categoria": "ToysRUs > Fantasía y Aventuras > Construcciones & Escenarios > Otras Construcciones > Otras Construcciones",
+  "plataforma": "",
+  "ean": "4894680050259",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b96d739c",
+  "slug": "max-premium-capsula-sorpresa-coleccion-retro-s2-b96d739c",
+  "precio_ref": 11.49,
+  "ref": "historial",
+  "descuento": 15,
+  "minimo_historico": true,
+  "visto": "2026-12-24T14:03:25.583538+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    12.99
+   ],
+   [
+    "2026-12-06",
+    9.99
+   ],
+   [
+    "2026-12-07",
+    12.99
+   ],
+   [
+    "2026-12-08",
+    9.99
+   ],
+   [
+    "2026-12-09",
+    12.99
+   ],
+   [
+    "2026-12-18",
+    9.74
+   ]
+  ],
+  "ahorro": 1.75,
   "puntos": 15.2
  },
  {
@@ -117897,7 +117849,7 @@
   "ref": "historial",
   "descuento": 16,
   "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.444116+00:00",
+  "visto": "2026-12-24T14:03:25.582131+00:00",
   "desde": "2026-12-18",
   "historial": [
    [
@@ -118156,48 +118108,6 @@
   ],
   "ahorro": 1.95,
   "puntos": 14.1
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "67239",
-  "titulo": "Figura Super Mario Mario & Friends pack 6 cm",
-  "precio": 26.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-67239)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffigura-super-mario-mario-friends-pack-6-cm%2F67239)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/D9C5-2P7W329676-fullhd_w1920_h1080_q75-supermario6friends-1621596099.png",
-  "categoria": "Catálogo Figuras",
-  "plataforma": "",
-  "ean": "0192995400900",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "34bed5e9",
-  "slug": "figura-super-mario-mario-friends-pack-6-cm-34bed5e9",
-  "fotos": [
-   "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDkyNjF8aW1hZ2UvanBlZ3xhRGN4TDJnd01pOHhNamMxTkRZMU1EYzVNVGsyTmd8Y2ZiMzA2ZjVmMGU0NTZiN2U1MDk4ZDlmNThkYmY2YmUzZjExMTYzOTZkYmI2MTQ0OTFmZjNiNTI5ODY4MzlmNg"
-  ],
-  "precio_ref": 29.99,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "ToysRus",
-  "otras": [
-   [
-    "ToysRus",
-    29.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T01:48:48.212176+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    26.95
-   ]
-  ],
-  "ahorro": 3.04,
-  "puntos": 14.0
  },
  {
   "tienda": "Xtralife",
@@ -118693,6 +118603,48 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-24T09:33:27.194224+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    26.95
+   ]
+  ],
+  "ahorro": 3.04,
+  "puntos": 14.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "67239",
+  "titulo": "Figura Super Mario Mario & Friends pack 6 cm",
+  "precio": 26.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-67239)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffigura-super-mario-mario-friends-pack-6-cm%2F67239)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/D9C5-2P7W329676-fullhd_w1920_h1080_q75-supermario6friends-1621596099.png",
+  "categoria": "Catálogo Figuras",
+  "plataforma": "",
+  "ean": "0192995400900",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "34bed5e9",
+  "slug": "figura-super-mario-mario-friends-pack-6-cm-34bed5e9",
+  "fotos": [
+   "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDkyNjF8aW1hZ2UvanBlZ3xhRGN4TDJnd01pOHhNamMxTkRZMU1EYzVNVGsyTmd8Y2ZiMzA2ZjVmMGU0NTZiN2U1MDk4ZDlmNThkYmY2YmUzZjExMTYzOTZkYmI2MTQ0OTFmZjNiNTI5ODY4MzlmNg"
+  ],
+  "precio_ref": 29.99,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "ToysRus",
+  "otras": [
+   [
+    "ToysRus",
+    29.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T14:03:25.165362+00:00",
   "desde": "2026-12-04",
   "historial": [
    [

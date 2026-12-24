@@ -369,22 +369,6 @@
    "usado": true
   },
   {
-   "id": "PO53482",
-   "nombre": "Volante Logitech G920 Driving Force Xbox One",
-   "edicion": "",
-   "precio": 189.95,
-   "canal": "principal",
-   "plataforma": "Xbox One",
-   "url": "https://www.awin1.com/pclick.php?p=42332806530&a=1306523&m=106903",
-   "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=38248",
-   "imagen": "https://images.todoconsolas.com/specific_photos/1600/66885-specific_photo1.jpg?20210126143317",
-   "categoria": "Accesorio",
-   "tipo": "nuevo",
-   "ref": 289.0,
-   "rebaja": 34,
-   "usado": true
-  },
-  {
    "id": "PO252716",
    "nombre": "Star Wars Jedi Knight Jedi Academy Switch",
    "edicion": "americana",
@@ -591,9 +575,158 @@
    "ref": 109.99,
    "rebaja": 45,
    "usado": true
+  },
+  {
+   "id": "PO159602",
+   "nombre": "TT Isle Of Man Ride On The Edge 2 PS4",
+   "edicion": "española",
+   "precio": 9.95,
+   "canal": "principal",
+   "plataforma": "PS4",
+   "url": "https://www.awin1.com/pclick.php?p=46857314976&a=1306523&m=106903",
+   "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=116969",
+   "imagen": "https://images.todoconsolas.com/specific_photos/1600/181287-specific_photo1.jpg?20261204134928",
+   "categoria": "Videojuego",
+   "tipo": "nuevo",
+   "ref": 59.9,
+   "rebaja": 83,
+   "usado": true
+  },
+  {
+   "id": "PO222727",
+   "nombre": "The Outer Worlds 2 Premium Edition PS5",
+   "edicion": "española",
+   "precio": 39.95,
+   "canal": "principal",
+   "plataforma": "PS5",
+   "url": "https://www.awin1.com/pclick.php?p=45561628888&a=1306523&m=106903",
+   "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=185164",
+   "imagen": "https://images.todoconsolas.com/specific_photos/1600/237076-specific_photo1.jpg?20251024133442",
+   "categoria": "Videojuego",
+   "tipo": "nuevo",
+   "ref": 89.9,
+   "rebaja": 56,
+   "usado": true
+  },
+  {
+   "id": "PO144419",
+   "nombre": "Call of Duty: Modern Warfare II KD PS5",
+   "edicion": "española",
+   "precio": 25.95,
+   "canal": "principal",
+   "plataforma": "PS5",
+   "url": "https://www.awin1.com/pclick.php?p=46989087875&a=1306523&m=106903",
+   "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=98943",
+   "imagen": "https://images.todoconsolas.com/specific_photos/1600/154939-specific_photo1.jpg?20260428104121",
+   "categoria": "Videojuego",
+   "tipo": "nuevo",
+   "ref": 74.9,
+   "rebaja": 65,
+   "usado": true
   }
  ],
  "listas": [
+  {
+   "titulo": "MSX",
+   "juegos": [
+    {
+     "id": "PO245539",
+     "nombre": "Temptations MSX",
+     "edicion": "",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "MSX",
+     "url": "https://www.awin1.com/pclick.php?p=45578448471&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=209098",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/275143-specific_photo1.jpg?20260811210042",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO241482",
+     "nombre": "Storm MSX",
+     "edicion": "",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "MSX",
+     "url": "https://www.awin1.com/pclick.php?p=45099542833&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=205056",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/270543-specific_photo1.jpg?20260619125025",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO202179",
+     "nombre": "California Games MSX",
+     "edicion": "",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "MSX",
+     "url": "https://www.awin1.com/pclick.php?p=41738929970&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=163726",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/227041-specific_photo1.jpg?20250214121701",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO202167",
+     "nombre": "Desolator MSX",
+     "edicion": "",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "MSX",
+     "url": "https://www.awin1.com/pclick.php?p=41738929799&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=163753",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/227029-specific_photo1.jpg?20250214121749",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO245496",
+     "nombre": "James Bond 007 MSX",
+     "edicion": "",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "MSX",
+     "url": "https://www.awin1.com/pclick.php?p=45590168962&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=209183",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/275100-specific_photo1.jpg?20260812175037",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO245505",
+     "nombre": "Colt 36 MSX",
+     "edicion": "",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "MSX",
+     "url": "https://www.awin1.com/pclick.php?p=45590168949&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=209182",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/275109-specific_photo1.jpg?20260812180020",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO245528",
+     "nombre": "Stardust MSX",
+     "edicion": "",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "MSX",
+     "url": "https://www.awin1.com/pclick.php?p=45578448443&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=209082",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/275132-specific_photo1.jpg?20260811204811",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO241728",
+     "nombre": "Perico Delgado MSX",
+     "edicion": "",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "MSX",
+     "url": "https://www.awin1.com/pclick.php?p=45129502920&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=205401",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/270834-specific_photo1.jpg?20260622181315",
+     "categoria": "Videojuego"
+    }
+   ]
+  },
   {
    "titulo": "RETRO",
    "juegos": [
