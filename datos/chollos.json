@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "65416",
+  "titulo": "Nioh Collection",
+  "precio": 30.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-65416)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fnioh-collection%2F65416)",
+  "precio_antes": 69.95,
+  "imagen": "https://static.xtralife.com/conversions/PJCN-KJ3M303529-fullhd_w1920_h1080_q75-ps5niohcollection-1609843469.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "0711719816294",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "cad19f08",
+  "slug": "nioh-collection-cad19f08",
+  "fotos": [
+   "https://assets.wakkap.com/image/606144c0a19e3719726bef1b/nioh-collection-ps5.jpg",
+   "https://images.todoconsolas.com/specific_photos/1600/125804-specific_photo1.jpg?20251203134230"
+  ],
+  "precio_ref": 69.95,
+  "ref": "pvp",
+  "descuento": 56,
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T01:03:38.418850+00:00",
+  "desde": "2026-12-24",
+  "ahorro": 39.0,
+  "puntos": 206.6,
+  "publicado": "2026-12-24T11:35:27.013950+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0H89Y1JST",
   "titulo": "EA SPORTS FC 27 Standard Edition | XBOX Series X|S and XBOX One - Código de descarga",
@@ -17743,43 +17780,5 @@
   "ahorro": 46.96,
   "puntos": 143.2,
   "publicado": "2026-12-09T15:34:24.339325+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1543753",
-  "titulo": "Auriculares gaming - SteelSeries Arctis Nova 1, Circumaurales, Controladores HI-FI, Cancelación de ruido, Blanco",
-  "precio": 33.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1543753)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-steel-series-arctis-nova-1-circumaurales-controladores-hi-fi-blanco-1543753.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_100445904/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5707119048002",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e3c460a8",
-  "slug": "auriculares-gaming-steelseries-arctis-nova-1-circumaurales-c-e3c460a8",
-  "precio_ref": 64.95,
-  "ref": "tienda",
-  "descuento": 48,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    64.95
-   ],
-   [
-    "Beep",
-    69.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-09T09:11:28.886630+00:00",
-  "desde": "2026-12-09",
-  "ahorro": 30.96,
-  "puntos": 166.3,
-  "publicado": "2026-12-09T14:45:04.088484+01:00"
  }
 ]
