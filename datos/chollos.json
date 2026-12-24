@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3701529501685",
+  "titulo": "Asterix & Obelix XXXL: The Ram From Hibernia Limited Edition PS4 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546854&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/156619-specific_photo1.jpg?20220914134642",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "3701529501685",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f5e0b6d3",
+  "slug": "asterix-obelix-xxxl-the-ram-from-hibernia-limited-edition-ps-f5e0b6d3",
+  "fotos": [
+   "https://static.xtralife.com/conversions/NMCX-1WZQ419212-fullhd_w1920_h1080_q75-asterixyobelixps4limitada-1666947758.png"
+  ],
+  "precio_ref": 44.95,
+  "ref": "tienda",
+  "descuento": 56,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    44.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T07:18:26.906668+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 25.0,
+  "puntos": 182.5,
+  "publicado": "2026-12-24T17:18:27.942755+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "17487",
   "titulo": "Bladestorm: Nightmare",
@@ -17864,32 +17901,5 @@
   "ahorro": 4.79,
   "puntos": 70.2,
   "publicado": "2026-12-10T09:12:55.508965+01:00"
- },
- {
-  "tienda": "AliExpress",
-  "id_tienda": "1005006056219650",
-  "titulo": "Dinofire-controlador inalámbrico Bluetooth RGB para Nintendo Switch/Switch OLED/Lite, mando de PC con cable móvil, Joystick multifunción",
-  "precio": 22.79,
-  "url_afiliado": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4Fc3eYdpP2AHbEOIhdmoZtNhxI7j4uZp0xfSC75Ih4FDWmR1AbchsxpTI65v1gZIqpeaXuHfxfZHklaV9sI4FyEIOGHSYWbW89yl7BTVjOuYmSzaZISKz6DbFq0Av7WygU4SEOcrkRLp0LBIAFvF4RB901tND5voc1eCRlu2yAXsgMbwexruzRkSjJbSQH4ChCzndXrDSsrMh0Hz94GLAFeDhGT5Z60JAk1fFjwxburUElX5RezZVquiGxPsh8YBdx3NSUeNzBOELnaYJBqM1i4HjcQvyFg0gJlgzOGiftmxXRpsMgAxIMz3ih7cJwCZmbQcglToJyvjPISqxbIFJQ3Nn0jSUvkiG6r07KoGP6rXPCCowFFSvTWwA6vxLgVb8nsKUa0worBxZL6NA8Mc8ukokXl92xWuHwMk5llT9lWr09vCV8eMB23xmv3Rz3BLqXPzcJcEcVFtF1rSsGcthj0Stnbx1U3G1LIWQh7ltGf8a6E7Giq79SLEr17H05EtzK5mXKwm6QbzpjjEmcRneRBrS4GVwVozOccqrZLRv9KSw5xqOE0Txpe5GWzsPRkNEGgJaXtiEtq2NGki6OCpVhLD59j2Oioqrj5vZiTvhpAJczLU1XnlzBBaoNTOM7GlfXDppoOClgK3fBBlazJkBbxrubukuVdR6pWOGaBq9H1enOluOTFd94jR0sGqnkCDObbQjfVbleWymU",
-  "precio_antes": null,
-  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S361b19323598419f8d43176a50bbb23ch.jpg",
-  "categoria": "Juegos y accesorios",
-  "plataforma": "Switch",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": true,
-  "envio_espana": false,
-  "clave": "5a2709d8",
-  "slug": "dinofire-controlador-inalambrico-bluetooth-rgb-para-nintendo-5a2709d8",
-  "precio_ref": 29.59,
-  "ref": "historial",
-  "descuento": 23,
-  "minimo_historico": true,
-  "visto": "2026-12-10T06:33:58.093476+00:00",
-  "desde": "2026-12-10",
-  "ahorro": 6.8,
-  "puntos": 61.4,
-  "publicado": "2026-12-10T09:01:43.498481+01:00"
  }
 ]
