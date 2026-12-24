@@ -1,13 +1,13 @@
 {
- "cuando": "2026-12-24T06:07:23.923272+00:00",
+ "cuando": "2026-12-24T06:18:41.263026+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 78
+   "anuncios": 79
   },
   "PS5 Digital": {
-   "mediana": 639,
-   "anuncios": 21
+   "mediana": 634,
+   "anuncios": 20
   },
   "PS5 Pro": {
    "mediana": 1099,
@@ -7765,6 +7765,21 @@
    "subido": 1798087399074,
    "segunda_mano": true,
    "detectado": "2026-12-24T05:13:39.061402+00:00"
+  },
+  "3zlmooqqlnjx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zlmooqqlnjx",
+   "titulo": "PS5 (PlayStation 5) con Lector y 2 Juegos",
+   "precio": 599.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-con-lector-y-2-juegos-1337691945",
+   "ciudad": "Camargo",
+   "valoraciones": 32,
+   "ventas": 27,
+   "nota": null,
+   "subido": 1798090934318,
+   "segunda_mano": true,
+   "detectado": "2026-12-24T06:18:41.263026+00:00"
   }
  }
 }
