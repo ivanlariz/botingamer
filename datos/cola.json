@@ -2447,47 +2447,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "64365",
-  "titulo": "My Universe - Profe De Colegio",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64365)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmy-universe-profe-de-colegio%2F64365)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/Y3C1-85Z3275130-fullhd_w1920_h1080_q75-ps4profedecolegio-1602571295.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "3760156485867",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "eac7c897",
-  "slug": "my-universe-profe-de-colegio-eac7c897",
-  "fotos": [
-   "https://assets.wakkap.com/image/60613875a19e3719726bea0d/my-universe-profe-switch.jpg"
-  ],
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 57,
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T16:35:46.078843+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 19.96,
-  "puntos": 173.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "96088",
   "titulo": "Clash: Artifacts of Chaos (Zeno Edition)",
   "precio": 14.95,
@@ -2656,6 +2615,47 @@
    ]
   ],
   "ahorro": 19.95,
+  "puntos": 173.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "64365",
+  "titulo": "My Universe - Profe De Colegio",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64365)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmy-universe-profe-de-colegio%2F64365)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/Y3C1-85Z3275130-fullhd_w1920_h1080_q75-ps4profedecolegio-1602571295.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "3760156485867",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "eac7c897",
+  "slug": "my-universe-profe-de-colegio-eac7c897",
+  "fotos": [
+   "https://assets.wakkap.com/image/60613875a19e3719726bea0d/my-universe-profe-switch.jpg"
+  ],
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 57,
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T04:48:28.153963+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 19.96,
   "puntos": 173.4
  },
  {
@@ -5895,7 +5895,7 @@
   "ref": "pvp",
   "descuento": 53,
   "minimo_historico": true,
-  "visto": "2026-12-23T16:35:46.415884+00:00",
+  "visto": "2026-12-24T04:48:28.733789+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -7166,54 +7166,6 @@
   "puntos": 144.8
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0FCDNJB22",
-  "titulo": "ANNO 117 Pax Romana PS5",
-  "precio": 16.52,
-  "url_afiliado": "https://www.amazon.es/dp/B0FCDNJB22?tag=botingamer-21",
-  "precio_antes": 33.05,
-  "imagen": "https://m.media-amazon.com/images/I/817ooBnaSpL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3a0b71a0",
-  "slug": "anno-117-pax-romana-ps5-3a0b71a0",
-  "precio_ref": 33.05,
-  "ref": "pvp",
-  "descuento": 50,
-  "minimo_historico": true,
-  "visto": "2026-12-23T16:35:46.415412+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-09",
-    24.3
-   ],
-   [
-    "2026-12-10",
-    24.99
-   ],
-   [
-    "2026-12-14",
-    22.23
-   ],
-   [
-    "2026-12-21",
-    19.99
-   ],
-   [
-    "2026-12-22",
-    16.52
-   ]
-  ],
-  "ahorro": 16.53,
-  "puntos": 143.2
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "64002",
   "titulo": "Auriculares Gaming Victrix Gambit Wireless para Xbox Series/One",
@@ -7243,6 +7195,54 @@
    ]
   ],
   "ahorro": 46.96,
+  "puntos": 143.2
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0FCDNJB22",
+  "titulo": "ANNO 117 Pax Romana PS5",
+  "precio": 16.52,
+  "url_afiliado": "https://www.amazon.es/dp/B0FCDNJB22?tag=botingamer-21",
+  "precio_antes": 33.05,
+  "imagen": "https://m.media-amazon.com/images/I/817ooBnaSpL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3a0b71a0",
+  "slug": "anno-117-pax-romana-ps5-3a0b71a0",
+  "precio_ref": 33.05,
+  "ref": "pvp",
+  "descuento": 50,
+  "minimo_historico": true,
+  "visto": "2026-12-24T04:48:28.732873+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-09",
+    24.3
+   ],
+   [
+    "2026-12-10",
+    24.99
+   ],
+   [
+    "2026-12-14",
+    22.23
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ],
+   [
+    "2026-12-22",
+    16.52
+   ]
+  ],
+  "ahorro": 16.53,
   "puntos": 143.2
  },
  {
@@ -7984,7 +7984,7 @@
   "tienda": "Amazon",
   "id_tienda": "B0GTR8256K",
   "titulo": "MOUSE: P.I. For Hire - PS5",
-  "precio": 14.27,
+  "precio": 14.21,
   "url_afiliado": "https://www.amazon.es/dp/B0GTR8256K?tag=botingamer-21",
   "precio_antes": 28.92,
   "imagen": "https://m.media-amazon.com/images/I/71qI2FgqRwL._AC_UY218_.jpg",
@@ -8001,8 +8001,8 @@
   "ref": "pvp",
   "descuento": 51,
   "minimo_historico": true,
-  "visto": "2026-12-23T16:35:46.415283+00:00",
-  "desde": "2026-12-22",
+  "visto": "2026-12-24T04:48:28.732524+00:00",
+  "desde": "2026-12-24",
   "historial": [
    [
     "2026-12-12",
@@ -8023,10 +8023,14 @@
    [
     "2026-12-22",
     14.27
+   ],
+   [
+    "2026-12-24",
+    14.21
    ]
   ],
-  "ahorro": 14.65,
-  "puntos": 140.3
+  "ahorro": 14.71,
+  "puntos": 140.5
  },
  {
   "tienda": "Xtralife",
@@ -8108,38 +8112,6 @@
   ],
   "ahorro": 89.96,
   "puntos": 139.8
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0B7X66NR5",
-  "titulo": "SteelSeries Arctis Nova 1P - Cascos PS5 Con Cable y Multisistema - Controladores Hi-Fi - Audio espacial 360° - Almohadillas de espuma con memoria - Ultraligeros - PS5, PS4, PC, Xbox - Negro",
-  "precio": 33.05,
-  "url_afiliado": "https://www.amazon.es/dp/B0B7X66NR5?tag=botingamer-21",
-  "precio_antes": 57.84,
-  "imagen": "https://m.media-amazon.com/images/I/71DMJbdi6+L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "96be2506",
-  "slug": "steelseries-arctis-nova-1p-cascos-ps5-con-cable-y-multisiste-96be2506",
-  "precio_ref": 57.84,
-  "ref": "pvp",
-  "descuento": 43,
-  "minimo_historico": false,
-  "visto": "2026-12-23T16:35:46.416193+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    33.05
-   ]
-  ],
-  "ahorro": 24.79,
-  "puntos": 139.7
  },
  {
   "tienda": "Xtralife",
@@ -8229,39 +8201,35 @@
  },
  {
   "tienda": "Amazon",
-  "id_tienda": "B0HC35PVTR",
-  "titulo": "Two Point Hospital: Full Health Collection - PS5",
-  "precio": 17.01,
-  "url_afiliado": "https://www.amazon.es/dp/B0HC35PVTR?tag=botingamer-21",
-  "precio_antes": 33.05,
-  "imagen": "https://m.media-amazon.com/images/I/81dLAEJHggL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
+  "id_tienda": "B0B7X66NR5",
+  "titulo": "SteelSeries Arctis Nova 1P - Cascos PS5 Con Cable y Multisistema - Controladores Hi-Fi - Audio espacial 360° - Almohadillas de espuma con memoria - Ultraligeros - PS5, PS4, PC, Xbox - Negro",
+  "precio": 33.05,
+  "url_afiliado": "https://www.amazon.es/dp/B0B7X66NR5?tag=botingamer-21",
+  "precio_antes": 57.84,
+  "imagen": "https://m.media-amazon.com/images/I/71DMJbdi6+L._AC_UY218_.jpg",
+  "categoria": "Accesorios",
   "plataforma": "PS5",
   "ean": "",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "b550ad77",
-  "slug": "two-point-hospital-full-health-collection-ps5-b550ad77",
-  "precio_ref": 33.05,
+  "clave": "96be2506",
+  "slug": "steelseries-arctis-nova-1p-cascos-ps5-con-cable-y-multisiste-96be2506",
+  "precio_ref": 57.84,
   "ref": "pvp",
-  "descuento": 49,
-  "minimo_historico": true,
-  "visto": "2026-12-23T16:35:46.415982+00:00",
-  "desde": "2026-12-22",
+  "descuento": 43,
+  "minimo_historico": false,
+  "visto": "2026-12-24T04:48:28.734243+00:00",
+  "desde": "2026-12-14",
   "historial": [
    [
-    "2026-12-15",
-    20.58
-   ],
-   [
-    "2026-12-22",
-    17.01
+    "2026-12-14",
+    33.05
    ]
   ],
-  "ahorro": 16.04,
-  "puntos": 138.9
+  "ahorro": 24.79,
+  "puntos": 139.7
  },
  {
   "tienda": "TodoConsolas",
@@ -8963,7 +8931,7 @@
   "ref": "pvp",
   "descuento": 46,
   "minimo_historico": true,
-  "visto": "2026-12-23T16:35:46.415683+00:00",
+  "visto": "2026-12-24T04:48:28.733334+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -9003,7 +8971,7 @@
   "ref": "pvp",
   "descuento": 46,
   "minimo_historico": true,
-  "visto": "2026-12-23T16:35:46.415938+00:00",
+  "visto": "2026-12-24T04:48:28.733875+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -9292,7 +9260,7 @@
   "ref": "pvp",
   "descuento": 47,
   "minimo_historico": true,
-  "visto": "2026-12-23T16:35:46.415734+00:00",
+  "visto": "2026-12-24T04:48:28.733433+00:00",
   "desde": "2026-12-23",
   "historial": [
    [
@@ -10315,38 +10283,6 @@
   "puntos": 133.0
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0DYWJJRDV",
-  "titulo": "Turtle Beach Recon 70 Mando con cable, Nintendo Switch 2",
-  "precio": 14.87,
-  "url_afiliado": "https://www.amazon.es/dp/B0DYWJJRDV?tag=botingamer-21",
-  "precio_antes": 28.92,
-  "imagen": "https://m.media-amazon.com/images/I/61ZlLrCZzzL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1747c3f1",
-  "slug": "turtle-beach-recon-70-mando-con-cable-nintendo-switch-2-1747c3f1",
-  "precio_ref": 28.92,
-  "ref": "pvp",
-  "descuento": 49,
-  "minimo_historico": false,
-  "visto": "2026-12-23T16:35:46.415757+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    14.87
-   ]
-  ],
-  "ahorro": 14.05,
-  "puntos": 132.9
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "63967",
   "titulo": "It Takes Two",
@@ -10673,6 +10609,38 @@
    ]
   ],
   "ahorro": 16.96,
+  "puntos": 132.9
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0DYWJJRDV",
+  "titulo": "Turtle Beach Recon 70 Mando con cable, Nintendo Switch 2",
+  "precio": 14.87,
+  "url_afiliado": "https://www.amazon.es/dp/B0DYWJJRDV?tag=botingamer-21",
+  "precio_antes": 28.92,
+  "imagen": "https://m.media-amazon.com/images/I/61ZlLrCZzzL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1747c3f1",
+  "slug": "turtle-beach-recon-70-mando-con-cable-nintendo-switch-2-1747c3f1",
+  "precio_ref": 28.92,
+  "ref": "pvp",
+  "descuento": 49,
+  "minimo_historico": false,
+  "visto": "2026-12-24T04:48:28.733632+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
+    14.87
+   ]
+  ],
+  "ahorro": 14.05,
   "puntos": 132.9
  },
  {
@@ -11504,50 +11472,6 @@
  },
  {
   "tienda": "Amazon",
-  "id_tienda": "B0GSW8D7HP",
-  "titulo": "Resonance : A Plague Tale Legacy - PS5",
-  "precio": 28.84,
-  "url_afiliado": "https://www.amazon.es/dp/B0GSW8D7HP?tag=botingamer-21",
-  "precio_antes": 49.58,
-  "imagen": "https://m.media-amazon.com/images/I/71pFCw9oK2L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f903f75a",
-  "slug": "resonance-a-plague-tale-legacy-ps5-f903f75a",
-  "precio_ref": 49.58,
-  "ref": "pvp",
-  "descuento": 42,
-  "minimo_historico": true,
-  "visto": "2026-12-23T16:35:46.415631+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-16",
-    48.9
-   ],
-   [
-    "2026-12-18",
-    35.99
-   ],
-   [
-    "2026-12-18",
-    34.9
-   ],
-   [
-    "2026-12-22",
-    28.84
-   ]
-  ],
-  "ahorro": 20.74,
-  "puntos": 129.3
- },
- {
-  "tienda": "Amazon",
   "id_tienda": "B0GZ45D83C",
   "titulo": "Star Wars Galactic Racer PS5",
   "precio": 28.84,
@@ -11600,6 +11524,50 @@
  },
  {
   "tienda": "Amazon",
+  "id_tienda": "B0GSW8D7HP",
+  "titulo": "Resonance : A Plague Tale Legacy - PS5",
+  "precio": 28.84,
+  "url_afiliado": "https://www.amazon.es/dp/B0GSW8D7HP?tag=botingamer-21",
+  "precio_antes": 49.58,
+  "imagen": "https://m.media-amazon.com/images/I/71pFCw9oK2L._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f903f75a",
+  "slug": "resonance-a-plague-tale-legacy-ps5-f903f75a",
+  "precio_ref": 49.58,
+  "ref": "pvp",
+  "descuento": 42,
+  "minimo_historico": true,
+  "visto": "2026-12-24T04:48:28.733229+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-16",
+    48.9
+   ],
+   [
+    "2026-12-18",
+    35.99
+   ],
+   [
+    "2026-12-18",
+    34.9
+   ],
+   [
+    "2026-12-22",
+    28.84
+   ]
+  ],
+  "ahorro": 20.74,
+  "puntos": 129.3
+ },
+ {
+  "tienda": "Amazon",
   "id_tienda": "B0FJS35K4C",
   "titulo": "Reanimal Deluxe Edition PS5",
   "precio": 28.92,
@@ -11619,7 +11587,7 @@
   "ref": "pvp",
   "descuento": 42,
   "minimo_historico": true,
-  "visto": "2026-12-23T16:35:46.415909+00:00",
+  "visto": "2026-12-24T04:48:28.733835+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -17218,7 +17186,7 @@
   "ref": "pvp",
   "descuento": 43,
   "minimo_historico": true,
-  "visto": "2026-12-23T16:35:46.415571+00:00",
+  "visto": "2026-12-24T04:48:28.733040+00:00",
   "desde": "2026-12-23",
   "historial": [
    [
@@ -22081,38 +22049,6 @@
   "puntos": 103.0
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0CJ3G7DBS",
-  "titulo": "Sony INZONE Buds, Auriculares True Wireless Gaming, Transceptor de Baja latencia, Compatible con PC y PS5, 360 Spatial Sound, Ligeros y cómodos, Noise Cancelling, Micrófono IA, 24 Horas batería",
-  "precio": 81.82,
-  "url_afiliado": "https://www.amazon.es/dp/B0CJ3G7DBS?tag=botingamer-21",
-  "precio_antes": 115.62,
-  "imagen": "https://m.media-amazon.com/images/I/61XrIQUmwAL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ed481df0",
-  "slug": "sony-inzone-buds-auriculares-true-wireless-gaming-transcepto-ed481df0",
-  "precio_ref": 115.62,
-  "ref": "pvp",
-  "descuento": 29,
-  "minimo_historico": false,
-  "visto": "2026-12-23T16:35:46.416228+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    81.82
-   ]
-  ],
-  "ahorro": 33.8,
-  "puntos": 102.9
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "73048",
   "titulo": "Blazing Strike",
@@ -22483,6 +22419,38 @@
    ]
   ],
   "ahorro": 13.0,
+  "puntos": 102.9
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0CJ3G7DBS",
+  "titulo": "Sony INZONE Buds, Auriculares True Wireless Gaming, Transceptor de Baja latencia, Compatible con PC y PS5, 360 Spatial Sound, Ligeros y cómodos, Noise Cancelling, Micrófono IA, 24 Horas batería",
+  "precio": 81.82,
+  "url_afiliado": "https://www.amazon.es/dp/B0CJ3G7DBS?tag=botingamer-21",
+  "precio_antes": 115.62,
+  "imagen": "https://m.media-amazon.com/images/I/61XrIQUmwAL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ed481df0",
+  "slug": "sony-inzone-buds-auriculares-true-wireless-gaming-transcepto-ed481df0",
+  "precio_ref": 115.62,
+  "ref": "pvp",
+  "descuento": 29,
+  "minimo_historico": false,
+  "visto": "2026-12-24T04:48:28.734307+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
+    81.82
+   ]
+  ],
+  "ahorro": 33.8,
   "puntos": 102.9
  },
  {
@@ -24147,38 +24115,6 @@
   "puntos": 101.3
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0GX1QKC33",
-  "titulo": "SteelSeries Arctis Nova Pro Wireless - Cascos Gaming Inalámbricos Multisistema (PC, PS, Móvil) - Premium Drivers - Controlador neodimio - Cancelación de Ruido - ClearCast Gen 2 - Negro",
-  "precio": 206.6,
-  "url_afiliado": "https://www.amazon.es/dp/B0GX1QKC33?tag=botingamer-21",
-  "precio_antes": 272.72,
-  "imagen": "https://m.media-amazon.com/images/I/61RJbRIgJtL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "59dc885f",
-  "slug": "steelseries-arctis-nova-pro-wireless-cascos-gaming-inalambri-59dc885f",
-  "precio_ref": 272.72,
-  "ref": "pvp",
-  "descuento": 24,
-  "minimo_historico": false,
-  "visto": "2026-12-23T16:35:46.416167+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    206.6
-   ]
-  ],
-  "ahorro": 66.12,
-  "puntos": 101.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "91630",
   "titulo": "A Boy and His Blob Retro Collection",
@@ -24879,42 +24815,6 @@
   ],
   "ahorro": 14.95,
   "puntos": 99.7
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0H4X5BDLX",
-  "titulo": "Polican: Vuelta a la Carga - PS5",
-  "precio": 20.42,
-  "url_afiliado": "https://www.amazon.es/dp/B0H4X5BDLX?tag=botingamer-21",
-  "precio_antes": 33.05,
-  "imagen": "https://m.media-amazon.com/images/I/819-VGjBK5L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6ed18b0e",
-  "slug": "polican-vuelta-a-la-carga-ps5-6ed18b0e",
-  "precio_ref": 33.05,
-  "ref": "pvp",
-  "descuento": 38,
-  "minimo_historico": true,
-  "visto": "2026-12-23T16:35:46.416005+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-21",
-    24.71
-   ],
-   [
-    "2026-12-22",
-    20.42
-   ]
-  ],
-  "ahorro": 12.63,
-  "puntos": 99.3
  },
  {
   "tienda": "Xtralife",
@@ -27626,7 +27526,7 @@
   "ref": "pvp",
   "descuento": 40,
   "minimo_historico": true,
-  "visto": "2026-12-23T16:35:46.415549+00:00",
+  "visto": "2026-12-24T04:48:28.733098+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -30165,7 +30065,7 @@
   "ref": "pvp",
   "descuento": 30,
   "minimo_historico": true,
-  "visto": "2026-12-23T16:35:46.415468+00:00",
+  "visto": "2026-12-24T04:48:28.732939+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -30736,7 +30636,7 @@
   "ref": "pvp",
   "descuento": 40,
   "minimo_historico": true,
-  "visto": "2026-12-23T16:35:46.415438+00:00",
+  "visto": "2026-12-24T04:48:28.732828+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -31186,6 +31086,42 @@
  },
  {
   "tienda": "Amazon",
+  "id_tienda": "B0H3VMH55H",
+  "titulo": "Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack - Switch",
+  "precio": 24.71,
+  "url_afiliado": "https://www.amazon.es/dp/B0H3VMH55H?tag=botingamer-21",
+  "precio_antes": 37.18,
+  "imagen": "https://m.media-amazon.com/images/I/71csenl0VOL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6087dd38",
+  "slug": "toy-story-retro-roundup-toy-story-3-complete-edition-double-6087dd38",
+  "precio_ref": 37.18,
+  "ref": "pvp",
+  "descuento": 34,
+  "minimo_historico": true,
+  "visto": "2026-12-23T22:48:35.011034+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-16",
+    29.9
+   ],
+   [
+    "2026-12-22",
+    24.71
+   ]
+  ],
+  "ahorro": 12.47,
+  "puntos": 88.4
+ },
+ {
+  "tienda": "Amazon",
   "id_tienda": "B0H3VXBVX2",
   "titulo": "Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack - PS5",
   "precio": 24.71,
@@ -31205,7 +31141,7 @@
   "ref": "pvp",
   "descuento": 34,
   "minimo_historico": true,
-  "visto": "2026-12-23T16:35:46.415607+00:00",
+  "visto": "2026-12-24T04:48:28.733143+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -31232,42 +31168,6 @@
     "2026-12-11",
     34.99
    ],
-   [
-    "2026-12-16",
-    29.9
-   ],
-   [
-    "2026-12-22",
-    24.71
-   ]
-  ],
-  "ahorro": 12.47,
-  "puntos": 88.4
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0H3VMH55H",
-  "titulo": "Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack - Switch",
-  "precio": 24.71,
-  "url_afiliado": "https://www.amazon.es/dp/B0H3VMH55H?tag=botingamer-21",
-  "precio_antes": 37.18,
-  "imagen": "https://m.media-amazon.com/images/I/71csenl0VOL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6087dd38",
-  "slug": "toy-story-retro-roundup-toy-story-3-complete-edition-double-6087dd38",
-  "precio_ref": 37.18,
-  "ref": "pvp",
-  "descuento": 34,
-  "minimo_historico": true,
-  "visto": "2026-12-23T22:48:35.011034+00:00",
-  "desde": "2026-12-22",
-  "historial": [
    [
     "2026-12-16",
     29.9
@@ -51366,58 +51266,6 @@
   "puntos": 66.3
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0D669NGW7",
-  "titulo": "Alan Wake 2 Deluxe Edition - PS5",
-  "precio": 16.45,
-  "url_afiliado": "https://www.amazon.es/dp/B0D669NGW7?tag=botingamer-21",
-  "precio_antes": 23.88,
-  "imagen": "https://m.media-amazon.com/images/I/81g+jALGr-L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "aedbcfa8",
-  "slug": "alan-wake-2-deluxe-edition-ps5-aedbcfa8",
-  "precio_ref": 23.88,
-  "ref": "pvp",
-  "descuento": 31,
-  "minimo_historico": true,
-  "visto": "2026-12-23T16:35:46.415360+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-08",
-    24.99
-   ],
-   [
-    "2026-12-08",
-    22.95
-   ],
-   [
-    "2026-12-11",
-    19.9
-   ],
-   [
-    "2026-12-14",
-    16.45
-   ],
-   [
-    "2026-12-14",
-    19.9
-   ],
-   [
-    "2026-12-22",
-    16.45
-   ]
-  ],
-  "ahorro": 7.43,
-  "puntos": 66.1
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_5ebe556ec88396000dbc4b08_used",
   "titulo": "Paper Mario The Origami King - NSW - Standard - Used (segunda mano)",
@@ -51457,6 +51305,58 @@
    ]
   ],
   "ahorro": 13.05,
+  "puntos": 66.1
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0D669NGW7",
+  "titulo": "Alan Wake 2 Deluxe Edition - PS5",
+  "precio": 16.45,
+  "url_afiliado": "https://www.amazon.es/dp/B0D669NGW7?tag=botingamer-21",
+  "precio_antes": 23.88,
+  "imagen": "https://m.media-amazon.com/images/I/81g+jALGr-L._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "aedbcfa8",
+  "slug": "alan-wake-2-deluxe-edition-ps5-aedbcfa8",
+  "precio_ref": 23.88,
+  "ref": "pvp",
+  "descuento": 31,
+  "minimo_historico": true,
+  "visto": "2026-12-24T04:48:28.732611+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-08",
+    24.99
+   ],
+   [
+    "2026-12-08",
+    22.95
+   ],
+   [
+    "2026-12-11",
+    19.9
+   ],
+   [
+    "2026-12-14",
+    16.45
+   ],
+   [
+    "2026-12-14",
+    19.9
+   ],
+   [
+    "2026-12-22",
+    16.45
+   ]
+  ],
+  "ahorro": 7.43,
   "puntos": 66.1
  },
  {
@@ -73652,46 +73552,6 @@
   "puntos": 46.4
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0FPB8S5VZ",
-  "titulo": "Yooka Re-PlayLee - PS5",
-  "precio": 16.52,
-  "url_afiliado": "https://www.amazon.es/dp/B0FPB8S5VZ?tag=botingamer-21",
-  "precio_antes": 21.9,
-  "imagen": "https://m.media-amazon.com/images/I/81l29DwSvXL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f2f88b5e",
-  "slug": "yooka-re-playlee-ps5-f2f88b5e",
-  "precio_ref": 21.9,
-  "ref": "pvp",
-  "descuento": 25,
-  "minimo_historico": true,
-  "visto": "2026-12-23T16:35:46.415959+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-14",
-    16.52
-   ],
-   [
-    "2026-12-15",
-    19.99
-   ],
-   [
-    "2026-12-22",
-    16.52
-   ]
-  ],
-  "ahorro": 5.38,
-  "puntos": 46.3
- },
- {
   "tienda": "PCbox",
   "id_tienda": "2804",
   "titulo": "ALFOMBRILLA NOX GAMING KROM KNOUT XL",
@@ -73740,6 +73600,46 @@
    ]
   ],
   "ahorro": 4.93,
+  "puntos": 46.3
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0FPB8S5VZ",
+  "titulo": "Yooka Re-PlayLee - PS5",
+  "precio": 16.52,
+  "url_afiliado": "https://www.amazon.es/dp/B0FPB8S5VZ?tag=botingamer-21",
+  "precio_antes": 21.9,
+  "imagen": "https://m.media-amazon.com/images/I/81l29DwSvXL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f2f88b5e",
+  "slug": "yooka-re-playlee-ps5-f2f88b5e",
+  "precio_ref": 21.9,
+  "ref": "pvp",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2026-12-24T04:48:28.733932+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-14",
+    16.52
+   ],
+   [
+    "2026-12-15",
+    19.99
+   ],
+   [
+    "2026-12-22",
+    16.52
+   ]
+  ],
+  "ahorro": 5.38,
   "puntos": 46.3
  },
  {
