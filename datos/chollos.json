@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4020628678814",
+  "titulo": "Disciples Liberation Deluxe Edition PS4 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546729&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/138570-specific_photo1.jpg?20260107083607",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "4020628678814",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1c253ede",
+  "slug": "disciples-liberation-deluxe-edition-ps4-sp-1c253ede",
+  "fotos": [
+   "https://assets.wakkap.com/image/616edb27dab564000e5115e8/ps5sdil-1.jpeg"
+  ],
+  "precio_ref": 53.9,
+  "ref": "tienda",
+  "descuento": 54,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    53.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T07:18:26.905754+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 28.95,
+  "puntos": 183.6,
+  "publicado": "2026-12-24T13:19:02.997176+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "60454",
   "titulo": "Ace Combat 7: Skies Unknown Edición Deluxe",
@@ -17789,32 +17826,5 @@
   "ahorro": 19.5,
   "puntos": 117.8,
   "publicado": "2026-12-09T17:48:14.007681+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "74335",
-  "titulo": "The Quest for Excalibur Puy du Fou",
-  "precio": 17.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-74335)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthe-quest-for-excalibur-puy-du-fou%2F74335)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/XJC6-DX81397420-fullhd_w1920_h1080_q75-3701529500343-1653989867.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "3701529500343",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d854ce75",
-  "slug": "the-quest-for-excalibur-puy-du-fou-d854ce75",
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 49,
-  "minimo_historico": false,
-  "visto": "2026-12-09T09:33:48.801193+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 16.96,
-  "puntos": 141.5,
-  "publicado": "2026-12-09T17:18:41.086009+01:00"
  }
 ]

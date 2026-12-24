@@ -808,48 +808,6 @@
   "puntos": 185.4
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "4020628678814",
-  "titulo": "Disciples Liberation Deluxe Edition PS4 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546729&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/138570-specific_photo1.jpg?20260107083607",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "4020628678814",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1c253ede",
-  "slug": "disciples-liberation-deluxe-edition-ps4-sp-1c253ede",
-  "fotos": [
-   "https://assets.wakkap.com/image/616edb27dab564000e5115e8/ps5sdil-1.jpeg"
-  ],
-  "precio_ref": 53.9,
-  "ref": "tienda",
-  "descuento": 54,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    53.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T07:18:26.905754+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    24.95
-   ]
-  ],
-  "ahorro": 28.95,
-  "puntos": 183.6
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "80535",
   "titulo": "Fate/Samurai Remnant",
@@ -2505,6 +2463,42 @@
   ],
   "ahorro": 25.0,
   "puntos": 172.7
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "95769",
+  "titulo": "Astérix XXL Romastered",
+  "precio": 17.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-95769)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fasterix-xxl-romastered%2F95769)",
+  "precio_antes": 39.95,
+  "imagen": "https://static.xtralife.com/conversions/KXC2-Z82K595865-fullhd_w1920_h1080_q75-asterix-y-obelix-xxl-ps5-portada-1731602544.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "3701529504488",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e35e5235",
+  "slug": "asterix-xxl-romastered-e35e5235",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_186730086/fee_1500_1500_png",
+   "https://images.todoconsolas.com/specific_photos/1600/230232-specific_photo1.jpg?20260924091852"
+  ],
+  "precio_ref": 39.95,
+  "ref": "pvp",
+  "descuento": 55,
+  "minimo_historico": false,
+  "visto": "2026-12-24T12:19:01.387956+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    17.99
+   ]
+  ],
+  "ahorro": 21.96,
+  "puntos": 172.4
  },
  {
   "tienda": "Xtralife",
