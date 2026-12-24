@@ -1793,53 +1793,6 @@
   "puntos": 173.4
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3760156488295",
-  "titulo": "Agatha Christie Hercule Poirot The First Cases PS4 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=43742698059&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/136564-specific_photo1.jpg?20260310145703",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "3760156488295",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1152917f",
-  "slug": "agatha-christie-hercule-poirot-the-first-cases-ps4-sp-1152917f",
-  "fotos": [
-   "https://static.xtralife.com/conversions/JQCP-9812341204-fullhd_w1920_h1080_q75-ps4-agatha-christie-hercule-poirot-the-first-cases-1626780101.png",
-   "https://assets.wakkap.com/image/60f6e7b6c089e4000fc4dc02/hercule-poirot--the-first-cases-ps4-packshot-3d-eur.jpg"
-  ],
-  "precio_ref": 34.9,
-  "ref": "tienda",
-  "descuento": 57,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ],
-   [
-    "Xtralife",
-    34.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T19:19:07.457867+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    14.95
-   ]
-  ],
-  "ahorro": 19.95,
-  "puntos": 173.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "69243",
   "titulo": "PUI PUI Molcar Let’s! Molcar Party!",
@@ -32693,6 +32646,48 @@
   "historial": [
    [
     "2026-12-04",
+    17.95
+   ]
+  ],
+  "ahorro": 9.95,
+  "puntos": 86.2
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "6922621506010",
+  "titulo": "Mando con Cable 8Bitdo Ultimate 2C Verde PC",
+  "precio": 17.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43837107902&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/258080-specific_photo1.jpg?20260129125003",
+  "categoria": "Accesorios",
+  "plataforma": "PC",
+  "ean": "6922621506010",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6d82fdde",
+  "slug": "mando-con-cable-8bitdo-ultimate-2c-verde-pc-6d82fdde",
+  "fotos": [
+   "https://assets.wakkap.com/51VsQ7uf2tL._AC_SL1500_-01M8E6B4MPHXT9N04BDESS9NB7.jpg"
+  ],
+  "precio_ref": 27.9,
+  "ref": "tienda",
+  "descuento": 36,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    27.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T21:19:16.072155+00:00",
+  "desde": "2026-12-11",
+  "historial": [
+   [
+    "2026-12-11",
     17.95
    ]
   ],

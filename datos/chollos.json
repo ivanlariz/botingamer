@@ -1,5 +1,47 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3760156488295",
+  "titulo": "Agatha Christie Hercule Poirot The First Cases PS4 (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43742698059&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/136564-specific_photo1.jpg?20260310145703",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "3760156488295",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1152917f",
+  "slug": "agatha-christie-hercule-poirot-the-first-cases-ps4-sp-1152917f",
+  "fotos": [
+   "https://static.xtralife.com/conversions/JQCP-9812341204-fullhd_w1920_h1080_q75-ps4-agatha-christie-hercule-poirot-the-first-cases-1626780101.png",
+   "https://assets.wakkap.com/image/60f6e7b6c089e4000fc4dc02/hercule-poirot--the-first-cases-ps4-packshot-3d-eur.jpg"
+  ],
+  "precio_ref": 34.9,
+  "ref": "tienda",
+  "descuento": 57,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ],
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T19:19:07.457867+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 19.95,
+  "puntos": 173.4,
+  "publicado": "2026-12-24T22:19:18.636800+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "100825",
   "titulo": "Sonic Wings Reunion",
@@ -17918,32 +17960,5 @@
   "ahorro": 8.0,
   "puntos": 63.7,
   "publicado": "2026-12-10T13:18:35.321771+01:00"
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0FDTLRZSH",
-  "titulo": "Turtle Beach Airlite Fit Cascos con cable para Nintendo Switch 2",
-  "precio": 14.99,
-  "url_afiliado": "https://www.amazon.es/dp/B0FDTLRZSH?tag=botingamer-21",
-  "precio_antes": 24.99,
-  "imagen": "https://m.media-amazon.com/images/I/71AQO1Vfl-L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "43dcfc69",
-  "slug": "turtle-beach-airlite-fit-cascos-con-cable-para-nintendo-swit-43dcfc69",
-  "precio_ref": 24.99,
-  "ref": "pvp",
-  "descuento": 40,
-  "minimo_historico": false,
-  "visto": "2026-12-10T07:03:38.280126+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 10.0,
-  "puntos": 95.9,
-  "publicado": "2026-12-10T13:03:36.675803+01:00"
  }
 ]
