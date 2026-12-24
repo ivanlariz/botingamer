@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "64476",
+  "titulo": "Bugsnax",
+  "precio": 12.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64476)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fbugsnax%2F64476)",
+  "precio_antes": 14.99,
+  "imagen": "https://static.xtralife.com/conversions/1MCQ-50X4296834-fullhd_w1920_h1080_q75-ps4bugsnax-1607947343.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5060760882280",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "303c39d8",
+  "slug": "bugsnax-303c39d8",
+  "fotos": [
+   "https://assets.wakkap.com/image/61645b90a72f1b000fae7b30/ps5sbug-1.jpeg"
+  ],
+  "precio_ref": 44.9,
+  "ref": "tienda",
+  "descuento": 71,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    44.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T18:18:27.375657+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 31.91,
+  "puntos": 248.1,
+  "publicado": "2026-12-24T19:43:35.358390+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "9120080077097",
   "titulo": "Elex II PS4 (SP)",
@@ -11113,40 +11150,6 @@
   "ahorro": 15.66,
   "puntos": 95.6,
   "publicado": "2026-12-17T19:19:04.016411+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "64476",
-  "titulo": "Bugsnax",
-  "precio": 12.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64476)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fbugsnax%2F64476)",
-  "precio_antes": 14.99,
-  "imagen": "https://static.xtralife.com/conversions/1MCQ-50X4296834-fullhd_w1920_h1080_q75-ps4bugsnax-1607947343.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5060760882280",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "303c39d8",
-  "slug": "bugsnax-303c39d8",
-  "precio_ref": 44.9,
-  "ref": "tienda",
-  "descuento": 71,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    44.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-17T17:34:05.956995+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 31.91,
-  "puntos": 248.1,
-  "publicado": "2026-12-17T19:04:21.424291+01:00"
  },
  {
   "tienda": "Amazon",
