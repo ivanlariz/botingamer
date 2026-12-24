@@ -1,5 +1,94 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1546009",
+  "titulo": "PS4 Blood Bowl III",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1546009)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-blood-bowl-iii-1546009.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_100813885/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS4",
+  "ean": "3665962005615",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1226514f",
+  "slug": "ps4-blood-bowl-iii-1226514f",
+  "fotos": [
+   "https://static.xtralife.com/conversions/QJC9-DY55429515-fullhd_w1920_h1080_q75-ps4bloodbowl3-1671720961.png",
+   "https://assets.wakkap.com/image/63a590b71299b600107f1b96/ps4sbb3-1.jpg"
+  ],
+  "precio_ref": 54.9,
+  "ref": "tienda",
+  "descuento": 64,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    54.9
+   ],
+   [
+    "Xtralife",
+    54.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T13:33:32.981239+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-24",
+    19.99
+   ]
+  ],
+  "ahorro": 34.91,
+  "puntos": 229.2
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1540879",
+  "titulo": "PS4 WRC GENERATIONS",
+  "precio": 12.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1540879)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-wrc-generations-1540879.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_98077011/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS4",
+  "ean": "3665962018165",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "78164911",
+  "slug": "ps4-wrc-generations-78164911",
+  "fotos": [
+   "https://assets.wakkap.com/image/632c4b252dde720b34881453/ps4swrg.jpg"
+  ],
+  "precio_ref": 37.9,
+  "ref": "tienda",
+  "descuento": 66,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    37.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T13:33:32.981179+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-24",
+    12.99
+   ]
+  ],
+  "ahorro": 24.91,
+  "puntos": 214.8
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "105530",
   "titulo": "Mortal Kombat: Legacy Kollection - Deluxe Edition",
@@ -1712,6 +1801,50 @@
   "puntos": 175.5
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1483211",
+  "titulo": "Auriculares gaming - Logitech G PRO X, Inalámbrico, Lightspeed, PC-PS5/PS4, Nintendo, Filtros de voz, Transductores 50 mm, 7.1 canales, 20h, Negro",
+  "precio": 99.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1483211)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-logitech-g-pro-x-wireless-lightspeed-7-1-canales-20h-negro-1483211.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_76484066/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5099206089693",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "72c72efa",
+  "slug": "auriculares-gaming-logitech-g-pro-x-inalambrico-lightspeed-p-72c72efa",
+  "precio_ref": 170.0,
+  "ref": "historial",
+  "descuento": 41,
+  "minimo_historico": true,
+  "visto": "2026-12-24T13:33:32.972081+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    170.0
+   ],
+   [
+    "2026-12-13",
+    140.5
+   ],
+   [
+    "2026-12-15",
+    170.0
+   ],
+   [
+    "2026-12-24",
+    99.99
+   ]
+  ],
+  "ahorro": 70.01,
+  "puntos": 174.8
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "82978",
   "titulo": "Outcast A New Beginning Edición Adelpha",
@@ -2884,6 +3017,47 @@
   ],
   "ahorro": 22.95,
   "puntos": 168.3
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "74471",
+  "titulo": "F1 Manager 2022",
+  "precio": 9.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-74471)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ff1-manager-2022%2F74471)",
+  "precio_antes": 24.99,
+  "imagen": "https://static.xtralife.com/conversions/PJCN-6WRX398513-fullhd_w1920_h1080_q75-ps5f1manager22-1654768898.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5056208816764",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "21112918",
+  "slug": "f1-manager-2022-21112918",
+  "fotos": [
+   "https://assets.wakkap.com/image/62a1c036910786001080c95c/f1m-ps4-2d-pegi.png"
+  ],
+  "precio_ref": 24.99,
+  "ref": "pvp",
+  "descuento": 60,
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T13:33:32.766623+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    9.99
+   ]
+  ],
+  "ahorro": 15.0,
+  "puntos": 166.4
  },
  {
   "tienda": "Xtralife",
@@ -4719,7 +4893,6 @@
   "clave": "1603e21f",
   "slug": "marvels-spider-man-2-1603e21f",
   "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_107033224/fee_1500_1500_png",
    "https://images.todoconsolas.com/specific_photos/1600/180153-specific_photo1.jpg?20260330115336"
   ],
   "precio_ref": 69.95,
@@ -4783,48 +4956,6 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-24T06:07:39.033794+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    19.9
-   ]
-  ],
-  "ahorro": 20.05,
-  "puntos": 152.3
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_6267d22ee3d641000e8b8c83",
-  "titulo": "Vampire: The Masquerade Swansong - PS4 - Standard",
-  "precio": 19.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998481608&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/6267d15ae3d641000c8b8d57/xbxsvms-1.jpg",
-  "categoria": "game",
-  "plataforma": "PS4",
-  "ean": "3665962011845",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f7eed762",
-  "slug": "vampire-the-masquerade-swansong-ps4-standard-f7eed762",
-  "fotos": [
-   "https://static.xtralife.com/conversions/7DC4-ZW1Q389881-fullhd_w1920_h1080_q75-portadavampireps4-1648559386.png"
-  ],
-  "precio_ref": 39.95,
-  "ref": "tienda",
-  "descuento": 50,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    39.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T06:07:39.038699+00:00",
   "desde": "2026-12-09",
   "historial": [
    [
@@ -14319,6 +14450,53 @@
   "puntos": 119.5
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1529940",
+  "titulo": "PS4 Vampire: The Masquerade - Swansong",
+  "precio": 9.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1529940)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-vampire-the-masquerade-swansong-1529940.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_92127591/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS4",
+  "ean": "3665962011845",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2c3e2d16",
+  "slug": "ps4-vampire-the-masquerade-swansong-2c3e2d16",
+  "fotos": [
+   "https://static.xtralife.com/conversions/7DC4-ZW1Q389881-fullhd_w1920_h1080_q75-portadavampireps4-1648559386.png",
+   "https://assets.wakkap.com/image/6267d15ae3d641000c8b8d57/xbxsvms-1.jpg"
+  ],
+  "precio_ref": 19.9,
+  "ref": "tienda",
+  "descuento": 50,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    19.9
+   ],
+   [
+    "Xtralife",
+    39.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T13:33:32.988744+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-24",
+    9.99
+   ]
+  ],
+  "ahorro": 9.91,
+  "puntos": 119.5
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_5f47eea26823cf517d4da754",
   "titulo": "Wasteland 3 Day One Edition - PS4 - Day One Edition",
@@ -18179,6 +18357,48 @@
   ],
   "ahorro": 11.96,
   "puntos": 112.7
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1537431",
+  "titulo": "PS5 Session",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1537431)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_playstation-5-session-1537431.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_96038037/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "3665962016826",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ee7238d3",
+  "slug": "ps5-session-ee7238d3",
+  "fotos": [
+   "https://assets.wakkap.com/image/6315c8eccafe8c150a984039/ps4sssk.jpg"
+  ],
+  "precio_ref": 26.9,
+  "ref": "tienda",
+  "descuento": 44,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    26.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T13:33:32.996890+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-24",
+    14.99
+   ]
+  ],
+  "ahorro": 11.91,
+  "puntos": 112.6
  },
  {
   "tienda": "Xtralife",
@@ -24380,6 +24600,58 @@
   "puntos": 99.7
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1561184",
+  "titulo": "Auriculares gaming - Logitech G Pro X 2 Lightspeed, Inalámbrico, Bluetooth, Transductor de grafeno, 7.1 DTS, PC/PlayStation/Nintendo, Magenta",
+  "precio": 159.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1561184)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-logitech-g-pro-x-2-inalambrico-bluetooth-transductor-de-grafeno-magenta-1561184.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_118758820/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "5099206109070",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "93d4f828",
+  "slug": "auriculares-gaming-logitech-g-pro-x-2-lightspeed-inalambrico-93d4f828",
+  "precio_ref": 211.0,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2026-12-24T13:33:32.966265+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    219.0
+   ],
+   [
+    "2026-12-09",
+    211.0
+   ],
+   [
+    "2026-12-13",
+    174.38
+   ],
+   [
+    "2026-12-15",
+    211.0
+   ],
+   [
+    "2026-12-16",
+    219.0
+   ],
+   [
+    "2026-12-24",
+    159.0
+   ]
+  ],
+  "ahorro": 52.0,
+  "puntos": 99.3
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "104750",
   "titulo": "Super Dragon Ball Heroes - CIAB",
@@ -27155,6 +27427,64 @@
   "puntos": 94.8
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1404225",
+  "titulo": "Altavoces gaming - Logitech G560, Bluetooth, RGB Lightsync, Sistema de altavoces 2.1, 240V, Control graves, Personalizable, Negro",
+  "precio": 159.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1404225)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_altavoces-gaming-logitech-g560-iluminaci%25C3%25B3n-rgb-lightsync-negro-1404225.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/pixelboxx-mss-78614354/fee_786_587_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "5099206076747",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "25d103f5",
+  "slug": "altavoces-gaming-logitech-g560-bluetooth-rgb-lightsync-siste-25d103f5",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/318253/980-001301_IMG_DEF.jpg?v=638320004233730000",
+   "https://pcbox.vteximg.com.br/arquivos/ids/318253/980-001301_IMG_DEF.jpg?v=638320004233730000"
+  ],
+  "precio_ref": 210.0,
+  "ref": "historial",
+  "descuento": 24,
+  "otras": [
+   [
+    "Beep",
+    185.59
+   ],
+   [
+    "PCbox",
+    185.59
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T13:33:32.973648+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    210.0
+   ],
+   [
+    "2026-12-13",
+    173.55
+   ],
+   [
+    "2026-12-15",
+    210.0
+   ],
+   [
+    "2026-12-24",
+    159.0
+   ]
+  ],
+  "ahorro": 51.0,
+  "puntos": 94.8
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0FPM14WB2",
   "titulo": "Scuf VALOR PRO WIRELESS Mando Xbox Performance, TMR Anti‑Drift – Negro",
@@ -29606,6 +29936,86 @@
   "puntos": 91.1
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1292746",
+  "titulo": "Volante - Logitech G G920 Driving Force Racing Wheel, Pedales ajustables, Para Xbox One/PC, Feedback, Giros de 900º, Negro",
+  "precio": 219.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1292746)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_volante-logitech-g920-driving-force-racing-wheel-xbox-one-pc-1292746.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_90233147/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Xbox One",
+  "ean": "5099206058996",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d2512aef",
+  "slug": "volante-logitech-g-g920-driving-force-racing-wheel-pedales-a-d2512aef",
+  "precio_ref": 280.5,
+  "ref": "historial",
+  "descuento": 22,
+  "minimo_historico": true,
+  "visto": "2026-12-24T13:33:32.988790+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    224.95
+   ],
+   [
+    "2026-12-07",
+    289.0
+   ],
+   [
+    "2026-12-11",
+    329.0
+   ],
+   [
+    "2026-12-13",
+    271.9
+   ],
+   [
+    "2026-12-15",
+    329.0
+   ],
+   [
+    "2026-12-16",
+    289.0
+   ],
+   [
+    "2026-12-17",
+    272.0
+   ],
+   [
+    "2026-12-18",
+    270.0
+   ],
+   [
+    "2026-12-21",
+    289.0
+   ],
+   [
+    "2026-12-21",
+    272.0
+   ],
+   [
+    "2026-12-22",
+    270.0
+   ],
+   [
+    "2026-12-23",
+    289.0
+   ],
+   [
+    "2026-12-24",
+    219.0
+   ]
+  ],
+  "ahorro": 61.5,
+  "puntos": 91.0
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "68080",
   "titulo": "Los Pitufos Operación Vilhoja Edición Collector",
@@ -31568,6 +31978,7 @@
   "clave": "4b79f327",
   "slug": "sea-of-stars-4b79f327",
   "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_136512019/fee_1500_1500_png",
    "https://images.todoconsolas.com/specific_photos/1600/196374-specific_photo1.jpg?20251229114401"
   ],
   "precio_ref": 34.99,
@@ -45153,6 +45564,53 @@
   "puntos": 72.6
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1599539",
+  "titulo": "PS5 RoboCop: Rogue City Unfinished Business",
+  "precio": 12.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1599539)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-robocop-rogue-city-unfinished-business-1599539.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_153470291/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "3665962030440",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "119cf0e6",
+  "slug": "ps5-robocop-rogue-city-unfinished-business-119cf0e6",
+  "fotos": [
+   "https://assets.wakkap.com/image/68650b7b5d633b1228c2ffc7/ps5srcu.jpg",
+   "https://images.todoconsolas.com/specific_photos/1600/235795-specific_photo1.jpg?20260311142506"
+  ],
+  "precio_ref": 19.95,
+  "ref": "tienda",
+  "descuento": 35,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    19.95
+   ],
+   [
+    "Wakkap",
+    24.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T13:33:32.973522+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-24",
+    12.99
+   ]
+  ],
+  "ahorro": 6.96,
+  "puntos": 72.6
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "81534",
   "titulo": "Madison VR",
@@ -46220,6 +46678,62 @@
    ]
   ],
   "ahorro": 8.0,
+  "puntos": 70.3
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1571952",
+  "titulo": "Pedales - Logitech G Pro Racing, PS/PC/Xbox, Freno de celda carga, Personalizable, Resortes intercambiables, extraíbles, Negro",
+  "precio": 299.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1571952)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_volante-pedales-pro-racing-logitech-g-pspcxbox-freno-de-celda-de-carga-personalizable-resortes-intercambiables-pedales-extraibes-negro-1571952.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_140105225/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Xbox One",
+  "ean": "5099206091290",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b789bfda",
+  "slug": "pedales-logitech-g-pro-racing-ps-pc-xbox-freno-de-celda-carg-b789bfda",
+  "precio_ref": 360.5,
+  "ref": "historial",
+  "descuento": 17,
+  "minimo_historico": true,
+  "visto": "2026-12-24T13:33:32.966482+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    360.0
+   ],
+   [
+    "2026-12-11",
+    389.0
+   ],
+   [
+    "2026-12-13",
+    321.49
+   ],
+   [
+    "2026-12-15",
+    389.0
+   ],
+   [
+    "2026-12-17",
+    361.0
+   ],
+   [
+    "2026-12-18",
+    360.0
+   ],
+   [
+    "2026-12-24",
+    299.0
+   ]
+  ],
+  "ahorro": 61.5,
   "puntos": 70.3
  },
  {
@@ -69049,62 +69563,6 @@
   "puntos": 49.1
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1679614",
-  "titulo": "REACONDICIONADO Seminuevo Muy bueno Joystick - Thrustmaster SimTask FarmStick, XBOX SERIES/PC, Simulación para Farming Simulator y Construcción",
-  "precio": 80.07,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1679614)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_reacondicionado-seminuevo-muy-bueno-joystick-thrustmaster-simtask-farmstick-xbox-seriespc-simulacion-para-farming-simulator-y-construccion-1679614.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_160831602/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Xbox Series",
-  "ean": "2400008536958",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ca30db19",
-  "slug": "reacondicionado-seminuevo-muy-bueno-joystick-thrustmaster-si-ca30db19",
-  "precio_ref": 96.9,
-  "ref": "historial",
-  "descuento": 17,
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:48:48.414129+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-04",
-    101.15
-   ],
-   [
-    "2026-12-07",
-    96.9
-   ],
-   [
-    "2026-12-13",
-    80.08
-   ],
-   [
-    "2026-12-15",
-    96.9
-   ],
-   [
-    "2026-12-16",
-    97.75
-   ],
-   [
-    "2026-12-18",
-    92.65
-   ],
-   [
-    "2026-12-23",
-    80.07
-   ]
-  ],
-  "ahorro": 16.83,
-  "puntos": 49.0
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "5902367649937",
   "titulo": "Cyberpunk 2077 Ultimate Edition Switch 2 (SP)",
@@ -70180,6 +70638,7 @@
   "clave": "6e2534ee",
   "slug": "vampire-the-masquerade-swansong-6e2534ee",
   "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_92127591/fee_1500_1500_png",
    "https://assets.wakkap.com/image/6267d15ae3d641000c8b8d57/xbxsvms-1.jpg"
   ],
   "precio_ref": 49.95,
@@ -75861,6 +76320,53 @@
    ]
   ],
   "ahorro": 6.0,
+  "puntos": 44.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1578421",
+  "titulo": "PS5 Test Drive Unlimited: Solar Crown",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1578421)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-test-drive-unlimited-solar-crown-1578421.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_142498645/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "3665962025989",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d9dd0856",
+  "slug": "ps5-test-drive-unlimited-solar-crown-d9dd0856",
+  "fotos": [
+   "https://static.xtralife.com/conversions/Y3C6-YW3K514948-fullhd_w1920_h1080_q75-testdriveps5-1719301982.png",
+   "https://assets.wakkap.com/image/669f8dac86269a53bf12f836/ps5stus.jpg"
+  ],
+  "precio_ref": 19.99,
+  "ref": "tienda",
+  "descuento": 25,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    19.99
+   ],
+   [
+    "Wakkap",
+    59.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T13:33:32.973492+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-24",
+    14.99
+   ]
+  ],
+  "ahorro": 5.0,
   "puntos": 44.8
  },
  {
@@ -85132,6 +85638,72 @@
   "puntos": 39.5
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1540528",
+  "titulo": "Alfombrilla gaming - Logitech G G840, Base antideslizante, Negro",
+  "precio": 29.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1540528)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_alfombrilla-gaming-logitech-g-g840-base-antideslizante-negro-1540528.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_97534904/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "5099206104310",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ec811749",
+  "slug": "alfombrilla-gaming-logitech-g-g840-base-antideslizante-negro-ec811749",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/520096/943-000778_IMG_DEF.jpg?v=638461806546370000",
+   "https://pcbox.vteximg.com.br/arquivos/ids/520096/943-000778_IMG_DEF.jpg?v=638461806546370000"
+  ],
+  "precio_ref": 36.99,
+  "ref": "historial",
+  "descuento": 19,
+  "otras": [
+   [
+    "Beep",
+    39.58
+   ],
+   [
+    "PCbox",
+    39.58
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T13:33:32.981850+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    36.99
+   ],
+   [
+    "2026-12-13",
+    30.57
+   ],
+   [
+    "2026-12-15",
+    36.99
+   ],
+   [
+    "2026-12-17",
+    33.99
+   ],
+   [
+    "2026-12-21",
+    36.99
+   ],
+   [
+    "2026-12-24",
+    29.99
+   ]
+  ],
+  "ahorro": 7.0,
+  "puntos": 39.5
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "68751",
   "titulo": "Alchemic Cutie",
@@ -87452,8 +88024,7 @@
   "clave": "13ef2abf",
   "slug": "marvel-s-spider-man-2-ps5-sp-13ef2abf",
   "fotos": [
-   "https://static.xtralife.com/conversions/JQC5-Q2XP652631-fullhd_w1920_h1080_q75-s5spm2-p-1751874805.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_107033224/fee_1500_1500_png"
+   "https://static.xtralife.com/conversions/JQC5-Q2XP652631-fullhd_w1920_h1080_q75-s5spm2-p-1751874805.png"
   ],
   "precio_ref": 47.95,
   "ref": "historial",
@@ -91176,48 +91747,6 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-24T07:18:26.923859+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    19.95
-   ]
-  ],
-  "ahorro": 4.95,
-  "puntos": 35.7
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3665962030440",
-  "titulo": "Robocop Rogue City Unfinished Business PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41440190363&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/235795-specific_photo1.jpg?20260311142506",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3665962030440",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b7cb8164",
-  "slug": "robocop-rogue-city-unfinished-business-ps5-sp-b7cb8164",
-  "fotos": [
-   "https://assets.wakkap.com/image/68650b7b5d633b1228c2ffc7/ps5srcu.jpg"
-  ],
-  "precio_ref": 24.9,
-  "ref": "tienda",
-  "descuento": 20,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    24.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T07:18:26.924769+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -100285,48 +100814,6 @@
    ]
   ],
   "ahorro": 10.05,
-  "puntos": 28.8
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3665962018271",
-  "titulo": "WRC Generations PS5 (SP)",
-  "precio": 17.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040556326&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/222931-specific_photo1.jpg?20260521141703",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3665962018271",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "34714284",
-  "slug": "wrc-generations-ps5-sp-34714284",
-  "fotos": [
-   "https://assets.wakkap.com/image/632c4b252dde720b34881453/ps4swrg.jpg"
-  ],
-  "precio_ref": 21.9,
-  "ref": "tienda",
-  "descuento": 18,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    21.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T07:18:26.917681+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    17.95
-   ]
-  ],
-  "ahorro": 3.95,
   "puntos": 28.8
  },
  {
@@ -109547,6 +110034,53 @@
    ]
   ],
   "ahorro": 2.0,
+  "puntos": 22.0
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1540880",
+  "titulo": "PS5 WRC GENERATIONS",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1540880)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-wrc-generations-1540880.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_98077025/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "3665962018271",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d27af8bc",
+  "slug": "ps5-wrc-generations-d27af8bc",
+  "fotos": [
+   "https://assets.wakkap.com/image/632c4b252dde720b34881453/ps4swrg.jpg",
+   "https://images.todoconsolas.com/specific_photos/1600/222931-specific_photo1.jpg?20260521141703"
+  ],
+  "precio_ref": 17.95,
+  "ref": "tienda",
+  "descuento": 16,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    17.95
+   ],
+   [
+    "Wakkap",
+    21.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T13:33:32.981209+00:00",
+  "desde": "2026-12-06",
+  "historial": [
+   [
+    "2026-12-06",
+    14.99
+   ]
+  ],
+  "ahorro": 2.96,
   "puntos": 22.0
  },
  {

@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1537430",
+  "titulo": "PS4 Session",
+  "precio": 9.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1537430)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_playstation-4-session-1537430.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_96038039/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS4",
+  "ean": "3665962016758",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "530f8e9a",
+  "slug": "ps4-session-530f8e9a",
+  "fotos": [
+   "https://assets.wakkap.com/image/6315c8eccafe8c150a984039/ps4sssk.jpg"
+  ],
+  "precio_ref": 39.9,
+  "ref": "tienda",
+  "descuento": 75,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T13:33:32.996852+00:00",
+  "desde": "2026-12-24",
+  "ahorro": 29.91,
+  "puntos": 257.3,
+  "publicado": "2026-12-24T14:33:35.057950+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0FCDNJB22",
   "titulo": "ANNO 117 Pax Romana PS5",
@@ -17799,32 +17836,5 @@
   "ahorro": 20.09,
   "puntos": 100.6,
   "publicado": "2026-12-09T18:03:16.302274+01:00"
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0DSWJBFM2",
-  "titulo": "GXTrust Forta Cascos PS5 Licencia Oficial para PlayStation 5, Azul",
-  "precio": 30.49,
-  "url_afiliado": "https://www.amazon.es/dp/B0DSWJBFM2?tag=botingamer-21",
-  "precio_antes": 49.99,
-  "imagen": "https://m.media-amazon.com/images/I/71olwHwXn3L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a7ad5d3b",
-  "slug": "gxtrust-forta-cascos-ps5-licencia-oficial-para-playstation-5-a7ad5d3b",
-  "precio_ref": 49.99,
-  "ref": "pvp",
-  "descuento": 39,
-  "minimo_historico": false,
-  "visto": "2026-12-09T16:34:17.514728+00:00",
-  "desde": "2026-12-09",
-  "ahorro": 19.5,
-  "puntos": 117.8,
-  "publicado": "2026-12-09T17:48:14.007681+01:00"
  }
 ]
