@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3701529503016",
+  "titulo": "Alfred Hitchcock Vertigo Limited Edition PS4 (SP)",
+  "precio": 17.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41285807598&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/156612-specific_photo1.jpg?20261202091346",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "3701529503016",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c4e5f2f0",
+  "slug": "alfred-hitchcock-vertigo-limited-edition-ps4-sp-c4e5f2f0",
+  "fotos": [
+   "https://static.xtralife.com/conversions/PJCN-MP63415604-fullhd_w1920_h1080_q75-alfredhitchcocklimitadaps4-1664293437.png"
+  ],
+  "precio_ref": 44.95,
+  "ref": "tienda",
+  "descuento": 60,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    44.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T07:18:26.924521+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 27.0,
+  "puntos": 199.9,
+  "publicado": "2026-12-24T09:18:33.382834+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "114360",
   "titulo": "Nioh 3",
@@ -17716,32 +17753,5 @@
   "ahorro": 13.0,
   "puntos": 124.0,
   "publicado": "2026-12-09T12:03:25.276607+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "79277",
-  "titulo": "Los Pitufos 2: El Prisionero de la Piedra Verde",
-  "precio": 23.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79277)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flos-pitufos-2-el-prisionero-de-la-piedra-verde%2F79277)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/89CX-QX6D458756-fullhd_w1920_h1080_q75-switchlospitufos-1690284025.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "3701529508806",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "92c190eb",
-  "slug": "los-pitufos-2-el-prisionero-de-la-piedra-verde-92c190eb",
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 47,
-  "minimo_historico": false,
-  "visto": "2026-12-09T09:33:48.819046+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 21.0,
-  "puntos": 145.3,
-  "publicado": "2026-12-09T11:34:20.976298+01:00"
  }
 ]
