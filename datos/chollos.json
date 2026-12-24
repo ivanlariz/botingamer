@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3391892020458",
+  "titulo": "Sword Art Online Last Recollection PS4 (UK)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43199614277&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/252017-specific_photo1.jpg?20260311105333",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "3391892020458",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b6a23250",
+  "slug": "sword-art-online-last-recollection-ps4-uk-b6a23250",
+  "fotos": [
+   "https://static.xtralife.com/conversions/Y3C6-08W5587264-fullhd_w1920_h1080_q75-sword-art-online-last-recollection-cover-1728570976.png"
+  ],
+  "precio_ref": 42.95,
+  "ref": "tienda",
+  "descuento": 54,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    42.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T19:19:07.456749+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 23.0,
+  "puntos": 171.6,
+  "publicado": "2026-12-24T23:48:57.022562+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "94508",
   "titulo": "Assault Suits Valken DECLASSIFIED Standard Edition",
@@ -17927,38 +17964,5 @@
   "ahorro": 18.0,
   "puntos": 176.7,
   "publicado": "2026-12-10T14:03:33.236939+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555430845",
-  "titulo": "GTA The Trilogy The Definitive Edition PS4 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-ps4%2F73773-gta_the_trilogy_the_definitive_edition_ps4_sp_142059-5026555430845.html",
-  "precio_antes": 27.95,
-  "imagen": "https://www.todoconsolas.com/395532-large_default/gta_the_trilogy_the_definitive_edition_ps4_sp_142059.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "5026555430845",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c46b3d39",
-  "slug": "gta-the-trilogy-the-definitive-edition-ps4-sp-c46b3d39",
-  "precio_ref": 27.95,
-  "ref": "pvp",
-  "descuento": 29,
-  "otras": [
-   [
-    "Wakkap",
-    22.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-10T07:03:38.281315+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 8.0,
-  "puntos": 63.7,
-  "publicado": "2026-12-10T13:18:35.321771+01:00"
  }
 ]
