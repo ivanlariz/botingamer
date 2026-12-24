@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-24T08:18:19.201746+00:00",
+ "cuando": "2026-12-24T08:35:38.222700+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 695,
-   "anuncios": 79
-  },
-  "PS5 Digital": {
-   "mediana": 639,
-   "anuncios": 23
+   "mediana": 699,
+   "anuncios": 83
   },
   "PS5 Pro": {
    "mediana": 1050,
    "anuncios": 5
+  },
+  "PS5 Digital": {
+   "mediana": 634,
+   "anuncios": 22
   }
  },
  "anuncios": {
@@ -7764,6 +7764,37 @@
    "subido": 1798093950419,
    "segunda_mano": true,
    "detectado": "2026-12-24T07:48:31.878269+00:00"
+  },
+  "vjrellldvwzk": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "vjrellldvwzk",
+   "titulo": "Playstation 5 slim Disco",
+   "precio": 680.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-disco-1337708467",
+   "ciudad": "Elx/Elche",
+   "valoraciones": 33,
+   "ventas": 32,
+   "nota": null,
+   "subido": 1798100150523,
+   "segunda_mano": true,
+   "detectado": "2026-12-24T08:35:38.222700+00:00"
+  },
+  "36e5qq3l7n6d": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "36e5qq3l7n6d",
+   "titulo": "CONSOLA PS5 PRO SONY 2TB 2 MANDOS",
+   "precio": 12.0,
+   "url": "https://es.wallapop.com/item/consola-ps5-pro-sony-2tb-2-mandos-1337705115",
+   "ciudad": "Vila-Seca",
+   "valoraciones": 1212,
+   "ventas": 1340,
+   "nota": null,
+   "subido": 1798099475627,
+   "segunda_mano": true,
+   "detectado": "2026-12-24T08:35:38.222700+00:00",
+   "fuera": "2026-12-24T08:35:38.222700+00:00"
   }
  }
 }
