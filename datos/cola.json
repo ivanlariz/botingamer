@@ -2186,38 +2186,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "75756",
-  "titulo": "ASTERIX & OBELIX XXXL : The Ram From Hibernia Collector Ed.",
-  "precio": 44.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-75756)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fasterix-obelix-xxxl-the-ram-from-hibernia-collector-ed%2F75756)",
-  "precio_antes": 84.95,
-  "imagen": "https://static.xtralife.com/conversions/7DC4-XZ4X411438-fullhd_w1920_h1080_q75-asterixobelixcollector-1661770721.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "3701529501944",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "74b5fe5f",
-  "slug": "asterix-obelix-xxxl-the-ram-from-hibernia-collector-ed-74b5fe5f",
-  "precio_ref": 84.95,
-  "ref": "pvp",
-  "descuento": 47,
-  "minimo_historico": false,
-  "visto": "2026-12-23T15:18:26.333592+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    44.95
-   ]
-  ],
-  "ahorro": 40.0,
-  "puntos": 174.5
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "82934",
   "titulo": "Of the Red, the Light, and the Ayakashi Tsuzuri",
   "precio": 44.95,
@@ -2238,6 +2206,38 @@
   "descuento": 47,
   "minimo_historico": false,
   "visto": "2026-12-23T15:48:25.165993+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    44.95
+   ]
+  ],
+  "ahorro": 40.0,
+  "puntos": 174.5
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "75756",
+  "titulo": "ASTERIX & OBELIX XXXL : The Ram From Hibernia Collector Ed.",
+  "precio": 44.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-75756)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fasterix-obelix-xxxl-the-ram-from-hibernia-collector-ed%2F75756)",
+  "precio_antes": 84.95,
+  "imagen": "https://static.xtralife.com/conversions/7DC4-XZ4X411438-fullhd_w1920_h1080_q75-asterixobelixcollector-1661770721.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "3701529501944",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "74b5fe5f",
+  "slug": "asterix-obelix-xxxl-the-ram-from-hibernia-collector-ed-74b5fe5f",
+  "precio_ref": 84.95,
+  "ref": "pvp",
+  "descuento": 47,
+  "minimo_historico": false,
+  "visto": "2026-12-24T03:19:07.766376+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -51747,52 +51747,6 @@
   "puntos": 65.7
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3391892041828",
-  "titulo": "Dragon Ball Sparking! Zero Super Limit Breaking Neo Edition PS5 (SP)",
-  "precio": 54.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=45369872413&a=1306523&m=106903",
-  "precio_antes": 70.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/273738-specific_photo1.jpg?20260724090735",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3391892041828",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "81e3126e",
-  "slug": "dragon-ball-sparking-zero-super-limit-breaking-neo-edition-p-81e3126e",
-  "fotos": [
-   "https://static.xtralife.com/conversions/4MC2-M4Q1710675-fullhd_w1920_h1080_q75-ps5dbzsparkingdeluxe-1784885201.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180751427/fee_1500_1500_png"
-  ],
-  "precio_ref": 70.95,
-  "ref": "pvp",
-  "descuento": 23,
-  "otras": [
-   [
-    "MediaMarkt",
-    59.9
-   ],
-   [
-    "Wakkap",
-    59.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T15:18:26.837322+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    54.95
-   ]
-  ],
-  "ahorro": 16.0,
-  "puntos": 65.2
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "25036",
   "titulo": "Volante Thrustmaster T80 RW Ferrari 488 GTB Oficial PlayStation",
@@ -51918,6 +51872,52 @@
    ]
   ],
   "ahorro": 29.96,
+  "puntos": 65.2
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3391892041828",
+  "titulo": "Dragon Ball Sparking! Zero Super Limit Breaking Neo Edition PS5 (SP)",
+  "precio": 54.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=45369872413&a=1306523&m=106903",
+  "precio_antes": 70.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/273738-specific_photo1.jpg?20260724090735",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "3391892041828",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "81e3126e",
+  "slug": "dragon-ball-sparking-zero-super-limit-breaking-neo-edition-p-81e3126e",
+  "fotos": [
+   "https://static.xtralife.com/conversions/4MC2-M4Q1710675-fullhd_w1920_h1080_q75-ps5dbzsparkingdeluxe-1784885201.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180751427/fee_1500_1500_png"
+  ],
+  "precio_ref": 70.95,
+  "ref": "pvp",
+  "descuento": 23,
+  "otras": [
+   [
+    "MediaMarkt",
+    59.9
+   ],
+   [
+    "Wakkap",
+    59.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T03:19:08.126503+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    54.95
+   ]
+  ],
+  "ahorro": 16.0,
   "puntos": 65.2
  },
  {
@@ -83420,48 +83420,6 @@
   "puntos": 40.9
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3391892041248",
-  "titulo": "The Blood of Dawnwalker PS5 (SP)",
-  "precio": 49.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46189702728&a=1306523&m=106903",
-  "precio_antes": 59.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/277261-specific_photo1.jpg?20260904131846",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3391892041248",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "cd238ce1",
-  "slug": "the-blood-of-dawnwalker-ps5-sp-cd238ce1",
-  "fotos": [
-   "https://static.xtralife.com/conversions/5RC0-8X1M716121-fullhd_w1920_h1080_q75-ps5bloodofdawnwalker-1788769364.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_183594986/fee_1500_1500_png"
-  ],
-  "precio_ref": 59.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "Wakkap",
-    54.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T15:18:26.840074+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    49.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 40.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "25493",
   "titulo": "Figura Geralt The Witcher 3 Nendoroid Edición Limitada",
@@ -84654,6 +84612,48 @@
    ],
    [
     "2026-12-23",
+    49.95
+   ]
+  ],
+  "ahorro": 10.0,
+  "puntos": 40.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3391892041248",
+  "titulo": "The Blood of Dawnwalker PS5 (SP)",
+  "precio": 49.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46189702728&a=1306523&m=106903",
+  "precio_antes": 59.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/277261-specific_photo1.jpg?20260904131846",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "3391892041248",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "cd238ce1",
+  "slug": "the-blood-of-dawnwalker-ps5-sp-cd238ce1",
+  "fotos": [
+   "https://static.xtralife.com/conversions/5RC0-8X1M716121-fullhd_w1920_h1080_q75-ps5bloodofdawnwalker-1788769364.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_183594986/fee_1500_1500_png"
+  ],
+  "precio_ref": 59.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "otras": [
+   [
+    "Wakkap",
+    54.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T03:19:08.128528+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
     49.95
    ]
   ],
@@ -90580,48 +90580,6 @@
   "puntos": 36.0
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3391892015737",
-  "titulo": "Tales of Arise PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46973308425&a=1306523&m=106903",
-  "precio_antes": 24.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/131577-specific_photo1.jpg?20261127141742",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3391892015737",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "42d32d91",
-  "slug": "tales-of-arise-ps5-sp-42d32d91",
-  "fotos": [
-   "https://static.xtralife.com/conversions/7DC4-898K336114-fullhd_w1920_h1080_q75-ps5talesofarise-1624015537.png",
-   "https://assets.wakkap.com/image/6080444d360013000d28b77d/xbxstoa123.jpeg"
-  ],
-  "precio_ref": 24.95,
-  "ref": "pvp",
-  "descuento": 20,
-  "otras": [
-   [
-    "Wakkap",
-    24.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T15:18:26.787149+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    19.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 35.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "67189",
   "titulo": "Mando Faceoff Deluxe Animal Crossing con Cable Licenciado",
@@ -91764,6 +91722,48 @@
    ],
    [
     "2026-12-23",
+    19.95
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 35.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3391892015737",
+  "titulo": "Tales of Arise PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46973308425&a=1306523&m=106903",
+  "precio_antes": 24.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/131577-specific_photo1.jpg?20261127141742",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "3391892015737",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "42d32d91",
+  "slug": "tales-of-arise-ps5-sp-42d32d91",
+  "fotos": [
+   "https://static.xtralife.com/conversions/7DC4-898K336114-fullhd_w1920_h1080_q75-ps5talesofarise-1624015537.png",
+   "https://assets.wakkap.com/image/6080444d360013000d28b77d/xbxstoa123.jpeg"
+  ],
+  "precio_ref": 24.95,
+  "ref": "pvp",
+  "descuento": 20,
+  "otras": [
+   [
+    "Wakkap",
+    24.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T03:19:08.092402+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
     19.95
    ]
   ],
