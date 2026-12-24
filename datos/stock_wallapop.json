@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-24T07:33:10.586387+00:00",
+ "cuando": "2026-12-24T07:48:31.878269+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 700,
+   "mediana": 695,
    "anuncios": 79
   },
   "PS5 Digital": {
-   "mediana": 634,
-   "anuncios": 20
+   "mediana": 639,
+   "anuncios": 23
   },
   "PS5 Pro": {
-   "mediana": 1099,
-   "anuncios": 7
+   "mediana": 1050,
+   "anuncios": 5
   }
  },
  "anuncios": {
@@ -7780,6 +7780,51 @@
    "subido": 1798090934318,
    "segunda_mano": true,
    "detectado": "2026-12-24T06:18:41.263026+00:00"
+  },
+  "nzxe3318rp62": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "nzxe3318rp62",
+   "titulo": "PlayStation 5 Digital Edition + GTA VI",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-digital-edition-1337702006",
+   "ciudad": "Molina de Segura",
+   "valoraciones": 6,
+   "ventas": 13,
+   "nota": null,
+   "subido": 1798097756054,
+   "segunda_mano": true,
+   "detectado": "2026-12-24T07:48:31.878269+00:00"
+  },
+  "nzxe331mn562": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "nzxe331mn562",
+   "titulo": "Consola PlayStation 5 Digital Edition",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-digital-edition-1337699330",
+   "ciudad": "Cerdanyola del Vallès",
+   "valoraciones": 142,
+   "ventas": 177,
+   "nota": null,
+   "subido": 1798096013592,
+   "segunda_mano": true,
+   "detectado": "2026-12-24T07:48:31.878269+00:00"
+  },
+  "8j38337y28z9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8j38337y28z9",
+   "titulo": "Consola PlayStation 5 825GB con Mando y Caja",
+   "precio": 695.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-825gb-con-mando-y-caja-1337694582",
+   "ciudad": "Valencia",
+   "valoraciones": 42,
+   "ventas": 31,
+   "nota": null,
+   "subido": 1798093950419,
+   "segunda_mano": true,
+   "detectado": "2026-12-24T07:48:31.878269+00:00"
   }
  }
 }
