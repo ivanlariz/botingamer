@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5030935124880",
+  "titulo": "Battlefield 2042 Xbox Series (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546796&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/134315-specific_photo1.jpg?20250509141647",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "5030935124880",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a122694d",
+  "slug": "battlefield-2042-xbox-series-sp-a122694d",
+  "fotos": [
+   "https://static.xtralife.com/conversions/Y3C1-024P354582-fullhd_w1920_h1080_q75-xboxbattlefield2042-1636101395.png"
+  ],
+  "precio_ref": 44.95,
+  "ref": "tienda",
+  "descuento": 56,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    44.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T07:18:26.906272+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 25.0,
+  "puntos": 182.5,
+  "publicado": "2026-12-24T16:18:45.845674+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "64185",
   "titulo": "Warborn",
@@ -17834,32 +17871,5 @@
   "ahorro": 12.0,
   "puntos": 82.1,
   "publicado": "2026-12-09T22:17:31.376018+01:00"
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0C591721L",
-  "titulo": "GameSir G7 SE Controlador con Cable para Xbox Series X|S, Controlador Xbox con Joystick con Sensor de Efecto Hall, Funciona con Xbox One y Windows 10/11, con Licencia Oficial para Xbox",
-  "precio": 43.31,
-  "url_afiliado": "https://www.amazon.es/dp/B0C591721L?tag=botingamer-21",
-  "precio_antes": 59.99,
-  "imagen": "https://m.media-amazon.com/images/I/61edl5QGq4L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "be9ec4f4",
-  "slug": "gamesir-g7-se-controlador-con-cable-para-xbox-series-x-s-con-be9ec4f4",
-  "precio_ref": 59.99,
-  "ref": "pvp",
-  "descuento": 28,
-  "minimo_historico": false,
-  "visto": "2026-12-09T19:03:13.401085+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 16.68,
-  "puntos": 80.4,
-  "publicado": "2026-12-09T20:48:08.787376+01:00"
  }
 ]

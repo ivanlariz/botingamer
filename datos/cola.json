@@ -810,48 +810,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5030935124880",
-  "titulo": "Battlefield 2042 Xbox Series (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546796&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/134315-specific_photo1.jpg?20250509141647",
-  "categoria": "Videojuegos",
-  "plataforma": "Xbox Series",
-  "ean": "5030935124880",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a122694d",
-  "slug": "battlefield-2042-xbox-series-sp-a122694d",
-  "fotos": [
-   "https://static.xtralife.com/conversions/Y3C1-024P354582-fullhd_w1920_h1080_q75-xboxbattlefield2042-1636101395.png"
-  ],
-  "precio_ref": 44.95,
-  "ref": "tienda",
-  "descuento": 56,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    44.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T07:18:26.906272+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    19.95
-   ]
-  ],
-  "ahorro": 25.0,
-  "puntos": 182.5
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "3701529501685",
   "titulo": "Asterix & Obelix XXXL: The Ram From Hibernia Limited Edition PS4 (SP)",
   "precio": 19.95,
@@ -91719,41 +91677,6 @@
   "puntos": 35.2
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635620118",
-  "titulo": "MARVEL Cosmic Invasion Switch (SP)",
-  "precio": 27.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=43216393327&a=1306523&m=106903",
-  "precio_antes": 33.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/251639-specific_photo1.jpg?20260108113300",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "5056635620118",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "242879ca",
-  "slug": "marvel-cosmic-invasion-switch-sp-242879ca",
-  "fotos": [
-   "https://static.xtralife.com/conversions/98C1-2PN7673020-fullhd_w1920_h1080_q75-marvel-cosmic-invasion-nsw-portada-1763025757.png"
-  ],
-  "precio_ref": 33.95,
-  "ref": "pvp",
-  "descuento": 18,
-  "minimo_historico": false,
-  "visto": "2026-12-24T03:03:49.952600+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    27.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 35.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "25299",
   "titulo": "Wild Guns Reloaded - Import USA -",
@@ -91944,6 +91867,41 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-24T13:18:26.153960+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    27.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 35.0
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635620118",
+  "titulo": "MARVEL Cosmic Invasion Switch (SP)",
+  "precio": 27.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43216393327&a=1306523&m=106903",
+  "precio_antes": 33.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/251639-specific_photo1.jpg?20260108113300",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "5056635620118",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "242879ca",
+  "slug": "marvel-cosmic-invasion-switch-sp-242879ca",
+  "fotos": [
+   "https://static.xtralife.com/conversions/98C1-2PN7673020-fullhd_w1920_h1080_q75-marvel-cosmic-invasion-nsw-portada-1763025757.png"
+  ],
+  "precio_ref": 33.95,
+  "ref": "pvp",
+  "descuento": 18,
+  "minimo_historico": false,
+  "visto": "2026-12-24T15:18:43.446763+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
