@@ -1,53 +1,6 @@
 [
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1546009",
-  "titulo": "PS4 Blood Bowl III",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1546009)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-blood-bowl-iii-1546009.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_100813885/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS4",
-  "ean": "3665962005615",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1226514f",
-  "slug": "ps4-blood-bowl-iii-1226514f",
-  "fotos": [
-   "https://static.xtralife.com/conversions/QJC9-DY55429515-fullhd_w1920_h1080_q75-ps4bloodbowl3-1671720961.png",
-   "https://assets.wakkap.com/image/63a590b71299b600107f1b96/ps4sbb3-1.jpg"
-  ],
-  "precio_ref": 54.9,
-  "ref": "tienda",
-  "descuento": 64,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    54.9
-   ],
-   [
-    "Xtralife",
-    54.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T13:33:32.981239+00:00",
-  "desde": "2026-12-24",
-  "historial": [
-   [
-    "2026-12-24",
-    19.99
-   ]
-  ],
-  "ahorro": 34.91,
-  "puntos": 229.2
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1540879",
   "titulo": "PS4 WRC GENERATIONS",
   "precio": 12.99,

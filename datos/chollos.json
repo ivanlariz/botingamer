@@ -1,5 +1,47 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1546009",
+  "titulo": "PS4 Blood Bowl III",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1546009)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-blood-bowl-iii-1546009.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_100813885/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS4",
+  "ean": "3665962005615",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1226514f",
+  "slug": "ps4-blood-bowl-iii-1226514f",
+  "fotos": [
+   "https://static.xtralife.com/conversions/QJC9-DY55429515-fullhd_w1920_h1080_q75-ps4bloodbowl3-1671720961.png",
+   "https://assets.wakkap.com/image/63a590b71299b600107f1b96/ps4sbb3-1.jpg"
+  ],
+  "precio_ref": 54.9,
+  "ref": "tienda",
+  "descuento": 64,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    54.9
+   ],
+   [
+    "Xtralife",
+    54.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T13:33:32.981239+00:00",
+  "desde": "2026-12-24",
+  "ahorro": 34.91,
+  "puntos": 229.2,
+  "publicado": "2026-12-24T15:35:15.901592+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0DB96KTGL",
   "titulo": "Turtle Beach Stealth 700 Azul Cobalto Xbox Auriculares de Juego Inalámbricos con 80hr Batería, Altavoces de 60 mm, Transmisores Duales y Bluetooth para Xbox Series X o S, Xbox One, PC y móviles",
@@ -17809,32 +17851,5 @@
   "ahorro": 2.8,
   "puntos": 30.7,
   "publicado": "2026-12-09T20:03:14.116587+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3307216250128",
-  "titulo": "Skull & Bones PS5 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-ps5%2F129170-skull___bones_ps5_sp_194027-3307216250128.html",
-  "precio_antes": 24.95,
-  "imagen": "https://www.todoconsolas.com/375334-large_default/skull___bones_ps5_sp_194027.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3307216250128",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "31ce1100",
-  "slug": "skull-bones-ps5-sp-31ce1100",
-  "precio_ref": 24.95,
-  "ref": "pvp",
-  "descuento": 40,
-  "minimo_historico": false,
-  "visto": "2026-12-09T06:48:20.039107+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 10.0,
-  "puntos": 95.9,
-  "publicado": "2026-12-09T19:33:53.846899+01:00"
  }
 ]
