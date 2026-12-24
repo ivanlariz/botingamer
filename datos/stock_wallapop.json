@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-24T23:18:12.848321+00:00",
+ "cuando": "2026-12-24T23:29:07.441896+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 84
+   "anuncios": 83
+  },
+  "PS5 Digital": {
+   "mediana": 725,
+   "anuncios": 18
   },
   "PS5 Pro": {
    "mediana": 925,
    "anuncios": 10
-  },
-  "PS5 Digital": {
-   "mediana": 750,
-   "anuncios": 17
   }
  },
  "anuncios": {
@@ -7494,6 +7494,36 @@
    "subido": 1798152960981,
    "segunda_mano": true,
    "detectado": "2026-12-24T23:03:31.944305+00:00"
+  },
+  "36e899vvek6d": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "36e899vvek6d",
+   "titulo": "PlayStation 5 Slim 1TB con Lector",
+   "precio": 350.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-con-lector-1337879463",
+   "ciudad": "Coslada",
+   "valoraciones": 6,
+   "ventas": 38,
+   "nota": null,
+   "subido": 1798154356332,
+   "segunda_mano": true,
+   "detectado": "2026-12-24T23:29:07.441896+00:00"
+  },
+  "nzxrdd9q9mz2": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "nzxrdd9q9mz2",
+   "titulo": "PlayStation 5 - Digital Edition",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/playstation-5-digital-edition-1337878354",
+   "ciudad": "Valencia",
+   "valoraciones": 10,
+   "ventas": 3,
+   "nota": null,
+   "subido": 1798153405299,
+   "segunda_mano": true,
+   "detectado": "2026-12-24T23:29:07.441896+00:00"
   }
  }
 }
