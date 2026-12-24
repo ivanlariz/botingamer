@@ -1,5 +1,46 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "114360",
+  "titulo": "Nioh 3",
+  "precio": 19.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-114360)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fnioh-3%2F114360)",
+  "precio_antes": 74.95,
+  "imagen": "https://static.xtralife.com/conversions/ZJC8-2J3R723936-fullhd_w1920_h1080_q75-ps5nioh3-1793636484.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5060327538018",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "48c800ee",
+  "slug": "nioh-3-48c800ee",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_189339437/fee_1500_1500_png",
+   "https://assets.wakkap.com/image/695e44d36c4ed90012e1ba82/61em8allckl--ac-.jpg"
+  ],
+  "precio_ref": 74.95,
+  "ref": "pvp",
+  "descuento": 73,
+  "otras": [
+   [
+    "TodoConsolas",
+    29.95
+   ],
+   [
+    "Wakkap",
+    32.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T01:03:38.768404+00:00",
+  "desde": "2026-12-24",
+  "ahorro": 55.0,
+  "puntos": 293.9,
+  "publicado": "2026-12-24T09:03:31.505609+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B07W5JKFQC",
   "titulo": "Logitech G G203 LIGHTSYNC Ratón Gaming Negro, 6 Botones Programables",
@@ -17702,43 +17743,5 @@
   "ahorro": 21.0,
   "puntos": 145.3,
   "publicado": "2026-12-09T11:34:20.976298+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1600893",
-  "titulo": "Ratón gaming - Trust GXT 928, Inalámbrica, 6400 dpi, Ultraligero, Iluminación RGB, Negro",
-  "precio": 13.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1600893)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-trust-gxt-928-inalambrica-6400-dpi-ultraligero-iluminacion-rgb-negro-1600893.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166115809/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8713439253061",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6bdb8ade",
-  "slug": "raton-gaming-trust-gxt-928-inalambrica-6400-dpi-ultraligero-6bdb8ade",
-  "precio_ref": 19.37,
-  "ref": "tienda",
-  "descuento": 28,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "Beep",
-    19.37
-   ],
-   [
-    "PCbox",
-    19.37
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-09T09:33:48.992072+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 5.38,
-  "puntos": 51.9,
-  "publicado": "2026-12-09T11:03:23.915824+01:00"
  }
 ]
