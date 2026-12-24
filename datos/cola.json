@@ -1825,7 +1825,7 @@
   "ref": "pvp",
   "descuento": 41,
   "minimo_historico": false,
-  "visto": "2026-12-24T02:03:34.501964+00:00",
+  "visto": "2026-12-24T14:18:57.750158+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -3475,6 +3475,52 @@
   ],
   "ahorro": 33.0,
   "puntos": 165.7
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "67667",
+  "titulo": "Tribes of Midgard Edición Deluxe",
+  "precio": 12.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-67667)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ftribes-of-midgard-edicion-deluxe%2F67667)",
+  "precio_antes": 29.95,
+  "imagen": "https://static.xtralife.com/conversions/1MCQ-7PJ0332285-fullhd_w1920_h1080_q75-ps5tribesofmidgrad-1623321724.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5060760883638",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "973d5494",
+  "slug": "tribes-of-midgard-edicion-deluxe-973d5494",
+  "fotos": [
+   "https://assets.wakkap.com/image/60c249d745fe54000f6f3216/tribes-of-midgard-ps5-2d-pegi-spa.jpg",
+   "https://images.todoconsolas.com/specific_photos/1600/134320-specific_photo1.jpg?20260407162315"
+  ],
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 57,
+  "otras": [
+   [
+    "TodoConsolas",
+    19.95
+   ],
+   [
+    "Wakkap",
+    30.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T14:18:57.694283+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    12.99
+   ]
+  ],
+  "ahorro": 16.96,
+  "puntos": 164.6
  },
  {
   "tienda": "Xtralife",
@@ -7013,38 +7059,6 @@
   ],
   "ahorro": 15.55,
   "puntos": 143.1
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0DB96KTGL",
-  "titulo": "Turtle Beach Stealth 700 Azul Cobalto Xbox Auriculares de Juego Inalámbricos con 80hr Batería, Altavoces de 60 mm, Transmisores Duales y Bluetooth para Xbox Series X o S, Xbox One, PC y móviles",
-  "precio": 107.43,
-  "url_afiliado": "https://www.amazon.es/dp/B0DB96KTGL?tag=botingamer-21",
-  "precio_antes": 165.28,
-  "imagen": "https://m.media-amazon.com/images/I/81bvctmKXtL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f8b9777d",
-  "slug": "turtle-beach-stealth-700-azul-cobalto-xbox-auriculares-de-ju-f8b9777d",
-  "precio_ref": 165.28,
-  "ref": "pvp",
-  "descuento": 35,
-  "minimo_historico": false,
-  "visto": "2026-12-24T08:35:48.024395+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    107.43
-   ]
-  ],
-  "ahorro": 57.85,
-  "puntos": 142.6
  },
  {
   "tienda": "TodoConsolas",
