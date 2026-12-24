@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-24T01:33:23.735266+00:00",
+ "cuando": "2026-12-24T01:48:31.512090+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 73
+   "mediana": 700,
+   "anuncios": 77
+  },
+  "PS5 Pro": {
+   "mediana": 1099,
+   "anuncios": 7
   },
   "PS5 Digital": {
    "mediana": 700,
-   "anuncios": 21
-  },
-  "PS5 Pro": {
-   "mediana": 1100,
-   "anuncios": 9
+   "anuncios": 22
   }
  },
  "anuncios": {
@@ -7735,6 +7735,51 @@
    "subido": 1798058835321,
    "segunda_mano": true,
    "detectado": "2026-12-24T00:35:34.306683+00:00"
+  },
+  "0j28mm5l7rjy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j28mm5l7rjy",
+   "titulo": "PS5 Slim 825GB",
+   "precio": 670.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-825gb-1337674011",
+   "ciudad": "Sabadell",
+   "valoraciones": 49,
+   "ventas": 20,
+   "nota": null,
+   "subido": 1798073560732,
+   "segunda_mano": true,
+   "detectado": "2026-12-24T01:48:31.512090+00:00"
+  },
+  "nz0877q1rd6o": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nz0877q1rd6o",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 680.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1337673203",
+   "ciudad": "Motril",
+   "valoraciones": 113,
+   "ventas": 74,
+   "nota": null,
+   "subido": 1798072688462,
+   "segunda_mano": true,
+   "detectado": "2026-12-24T01:48:31.512090+00:00"
+  },
+  "0j28mm5o9ejy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j28mm5o9ejy",
+   "titulo": "PS5 CON LECTOR + MANDO DUALSENSE",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-con-lector---mando-dualsense-1337673035",
+   "ciudad": "Alquerias",
+   "valoraciones": 16,
+   "ventas": 12,
+   "nota": null,
+   "subido": 1798072532626,
+   "segunda_mano": true,
+   "detectado": "2026-12-24T01:48:31.512090+00:00"
   }
  }
 }
