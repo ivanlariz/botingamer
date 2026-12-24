@@ -1,65 +1,5 @@
 [
  {
-  "tienda": "Amazon",
-  "id_tienda": "B08B4HHNNM",
-  "titulo": "Playstation Sackboy: Una Aventura a lo Grande - PlayStation 5",
-  "precio": 23.13,
-  "url_afiliado": "https://www.amazon.es/dp/B08B4HHNNM?tag=botingamer-21",
-  "precio_antes": 57.84,
-  "imagen": "https://m.media-amazon.com/images/I/91YXtjRpLoL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3070ba8a",
-  "slug": "playstation-sackboy-una-aventura-a-lo-grande-playstation-5-3070ba8a",
-  "precio_ref": 57.84,
-  "ref": "pvp",
-  "descuento": 60,
-  "minimo_historico": true,
-  "visto": "2026-12-24T08:35:48.023943+00:00",
-  "desde": "2026-12-24",
-  "historial": [
-   [
-    "2026-12-14",
-    39.99
-   ],
-   [
-    "2026-12-18",
-    40.99
-   ],
-   [
-    "2026-12-18",
-    39.99
-   ],
-   [
-    "2026-12-20",
-    39.5
-   ],
-   [
-    "2026-12-20",
-    39.99
-   ],
-   [
-    "2026-12-22",
-    42.9
-   ],
-   [
-    "2026-12-23",
-    24.79
-   ],
-   [
-    "2026-12-24",
-    23.13
-   ]
-  ],
-  "ahorro": 34.71,
-  "puntos": 214.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "65416",
   "titulo": "Nioh Collection",
@@ -18448,6 +18388,62 @@
   "puntos": 112.7
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1610406",
+  "titulo": "Monitor gaming - ASUS ROG Strix OLED XG32UCWMG, 31.5\" UHD 4K, 240 Hz, 0.03 ms, WOLED, Altura Ajustable, HDR, Negro",
+  "precio": 809.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1610406)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-asus-rog-strix-oled-xg32ucwmg-315-uhd-4k-240-hz-003-ms-woled-altura-ajustable-hdr-negro-1610406.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166174415/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "4711636007191",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "37139b3e",
+  "slug": "monitor-gaming-asus-rog-strix-oled-xg32ucwmg-31-5-uhd-4k-240-37139b3e",
+  "precio_ref": 1021.0,
+  "ref": "historial",
+  "descuento": 21,
+  "minimo_historico": true,
+  "visto": "2026-12-24T09:33:27.265635+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    1020.0
+   ],
+   [
+    "2026-12-11",
+    1099.0
+   ],
+   [
+    "2026-12-13",
+    908.26
+   ],
+   [
+    "2026-12-15",
+    1099.0
+   ],
+   [
+    "2026-12-17",
+    1022.0
+   ],
+   [
+    "2026-12-18",
+    1020.0
+   ],
+   [
+    "2026-12-24",
+    809.0
+   ]
+  ],
+  "ahorro": 212.0,
+  "puntos": 112.6
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "76002",
   "titulo": "Assassin's Creed Shadows",
@@ -25061,94 +25057,6 @@
    ]
   ],
   "ahorro": 13.3,
-  "puntos": 98.4
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1625690",
-  "titulo": "Nintendo Switch 2 Bluey's Happy Snaps Ed. Deluxe (Game Key Card)",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1625690)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-blueys-happy-snaps-ed-deluxe-game-key-card-1625690.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_183947952/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "3391892043747",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5e539e9f",
-  "slug": "nintendo-switch-2-bluey-s-happy-snaps-ed-deluxe-game-key-car-5e539e9f",
-  "fotos": [
-   "https://static.xtralife.com/conversions/PJC3-85PR696968-fullhd_w1920_h1080_q75-switch2blueynamco-1775828171.png",
-   "https://images.todoconsolas.com/specific_photos/1600/263910-specific_photo1.jpg?20260917092804"
-  ],
-  "precio_ref": 32.3,
-  "ref": "historial",
-  "descuento": 38,
-  "minimo_historico": true,
-  "visto": "2026-12-24T06:07:38.984631+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-04",
-    26.99
-   ],
-   [
-    "2026-12-07",
-    38.99
-   ],
-   [
-    "2026-12-07",
-    29.9
-   ],
-   [
-    "2026-12-09",
-    38.99
-   ],
-   [
-    "2026-12-09",
-    34.7
-   ],
-   [
-    "2026-12-11",
-    24.9
-   ],
-   [
-    "2026-12-13",
-    20.58
-   ],
-   [
-    "2026-12-15",
-    41.99
-   ],
-   [
-    "2026-12-17",
-    38.8
-   ],
-   [
-    "2026-12-18",
-    38.99
-   ],
-   [
-    "2026-12-21",
-    26.99
-   ],
-   [
-    "2026-12-21",
-    23.99
-   ],
-   [
-    "2026-12-22",
-    38.99
-   ],
-   [
-    "2026-12-22",
-    19.99
-   ]
-  ],
-  "ahorro": 12.31,
   "puntos": 98.4
  },
  {
@@ -35440,91 +35348,6 @@
    ]
   ],
   "ahorro": 12.0,
-  "puntos": 79.5
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1609292",
-  "titulo": "Volante - Thrustmaster T598, Direct Drive, Compatible con Xbox Series; PC (Windows 10/11), 98W de Potencia Constante, 5 ms, Negro",
-  "precio": 386.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1609292)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_volante-thrustmaster-t598-x-xbox-series-pc-juego-de-pedales-tecnologia-harmony-negro-1609292.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166044893/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Xbox Series",
-  "ean": "3362934403409",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3e8b4c78",
-  "slug": "volante-thrustmaster-t598-direct-drive-compatible-con-xbox-s-3e8b4c78",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4708272/4460242_IMG_DEF.jpg?v=639311581381500000"
-  ],
-  "precio_ref": 468.0,
-  "ref": "historial",
-  "descuento": 18,
-  "otras": [
-   [
-    "Beep",
-    417.21
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T06:07:38.990072+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-04",
-    499.0
-   ],
-   [
-    "2026-12-07",
-    469.0
-   ],
-   [
-    "2026-12-08",
-    468.0
-   ],
-   [
-    "2026-12-08",
-    499.0
-   ],
-   [
-    "2026-12-09",
-    468.0
-   ],
-   [
-    "2026-12-13",
-    386.78
-   ],
-   [
-    "2026-12-15",
-    468.0
-   ],
-   [
-    "2026-12-16",
-    469.0
-   ],
-   [
-    "2026-12-17",
-    449.0
-   ],
-   [
-    "2026-12-18",
-    386.78
-   ],
-   [
-    "2026-12-21",
-    449.0
-   ],
-   [
-    "2026-12-22",
-    386.0
-   ]
-  ],
-  "ahorro": 82.0,
   "puntos": 79.5
  },
  {
@@ -46119,80 +45942,6 @@
   "puntos": 71.7
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1583608",
-  "titulo": "Volante - Thrustmaster T248 Force Feedback Dinámico, Pedales Magnéticos para Xbox One, Series y PC",
-  "precio": 245.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1583608)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_volante-thrustmaster-t248-para-xbox-one-xbox-series-y-pc-volante-pedales-nivel-avanzado-negro-1583608.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_145569333/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Xbox One",
-  "ean": "3362934402754",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "11c90db9",
-  "slug": "volante-thrustmaster-t248-force-feedback-dinamico-pedales-ma-11c90db9",
-  "fotos": [
-   "https://static.xtralife.com/conversions/XJC6-JNXX377681-fullhd_w1920_h1080_q75-volantetmt24801-1642061478.png",
-   "https://pcbox.vteximg.com.br/arquivos/ids/2983576/4460182_IMG_DEF.jpg?v=638806405236930000"
-  ],
-  "precio_ref": 297.0,
-  "ref": "historial",
-  "descuento": 18,
-  "otras": [
-   [
-    "Beep",
-    293.47
-   ],
-   [
-    "PCbox",
-    293.47
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T06:07:38.976497+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-04",
-    315.0
-   ],
-   [
-    "2026-12-09",
-    297.0
-   ],
-   [
-    "2026-12-13",
-    245.45
-   ],
-   [
-    "2026-12-15",
-    297.0
-   ],
-   [
-    "2026-12-16",
-    315.0
-   ],
-   [
-    "2026-12-18",
-    245.45
-   ],
-   [
-    "2026-12-21",
-    315.0
-   ],
-   [
-    "2026-12-22",
-    245.0
-   ]
-  ],
-  "ahorro": 52.0,
-  "puntos": 71.5
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "5060525895364",
   "titulo": "Soporte Mando / Movil Gwen Spiderman Marvel Cable Guy",
@@ -54852,68 +54601,6 @@
   "puntos": 60.5
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1681360",
-  "titulo": "Auriculares gaming - Turtle Beach Stealth 700 Gen 3, Transductores de 60mm, Tecnología inalámbrica 2.4 GHz, Micrófono con reducción ruido, Negro",
-  "precio": 166.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1681360)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-turtle-beach-stealth-700-gen-3-transductores-de-60mm-tecnologia-inalambrica-de-24-ghz-microfono-con-reduccion-de-ruido-negro-1681360.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_191628807/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0731855051021",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "305708a6",
-  "slug": "auriculares-gaming-turtle-beach-stealth-700-gen-3-transducto-305708a6",
-  "fotos": [
-   "https://static.xtralife.com/conversions/Y3C6-KR81644755-fullhd_w1920_h1080_q75-stealth-700-gen-3-black-headset-portada-1747237403.png"
-  ],
-  "precio_ref": 199.99,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    199.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T05:33:54.284896+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-18",
-    179.0
-   ],
-   [
-    "2026-12-21",
-    166.0
-   ],
-   [
-    "2026-12-22",
-    169.0
-   ],
-   [
-    "2026-12-22",
-    166.0
-   ],
-   [
-    "2026-12-23",
-    169.0
-   ],
-   [
-    "2026-12-23",
-    166.0
-   ]
-  ],
-  "ahorro": 33.99,
-  "puntos": 60.4
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_64491d2e5f86120010c254ab",
   "titulo": "R-Type Tactics 1 y 2 Cosmos - PS4 - Deluxe Edition",
@@ -57203,84 +56890,6 @@
   ],
   "ahorro": 11.05,
   "puntos": 59.7
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1625272",
-  "titulo": "Nintendo Switch Keylocker Turn Based Cyberpunk Action",
-  "precio": 25.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1625272)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-keylocker-turn-based-cyberpunk-action-1625272.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_173688793/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "8436016713184",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5d1a7adb",
-  "slug": "nintendo-switch-keylocker-turn-based-cyberpunk-action-5d1a7adb",
-  "fotos": [
-   "https://static.xtralife.com/conversions/D9CQ-P685694475-fullhd_w1920_h1080_q75-switchkeylockerestandar-1774362474.png",
-   "https://images.todoconsolas.com/specific_photos/1600/263241-specific_photo1.jpg?20260324165521"
-  ],
-  "precio_ref": 34.9,
-  "ref": "historial",
-  "descuento": 26,
-  "otras": [
-   [
-    "TodoConsolas",
-    33.95
-   ],
-   [
-    "Xtralife",
-    34.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-23T22:03:40.018663+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    37.99
-   ],
-   [
-    "2026-12-07",
-    39.99
-   ],
-   [
-    "2026-12-07",
-    34.9
-   ],
-   [
-    "2026-12-09",
-    34.99
-   ],
-   [
-    "2026-12-11",
-    34.9
-   ],
-   [
-    "2026-12-13",
-    28.84
-   ],
-   [
-    "2026-12-15",
-    34.9
-   ],
-   [
-    "2026-12-16",
-    34.99
-   ],
-   [
-    "2026-12-21",
-    25.99
-   ]
-  ],
-  "ahorro": 8.91,
-  "puntos": 59.6
  },
  {
   "tienda": "Xtralife",
@@ -60131,80 +59740,6 @@
   ],
   "ahorro": 6.0,
   "puntos": 56.4
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1606783",
-  "titulo": "Figura Amiibo - Waddle Dee pañuelo y estrella alada (Nintendo)",
-  "precio": 25.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1606783)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_figura-amiibo-waddle-dee-panuelo-y-estrella-alada-1606783.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_163430898/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0045496381332",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "648b4564",
-  "slug": "figura-amiibo-waddle-dee-panuelo-y-estrella-alada-nintendo-648b4564",
-  "fotos": [
-   "https://static.xtralife.com/conversions/QJCW-DY1Y663835-fullhd_w1920_h1080_q75-waddle-dee-amiibo-kirby-air-riders-portada-1757690164.png",
-   "https://assets.wakkap.com/image/68c43b2021df96bb46b789ec/amiibo-waddle-dee.png"
-  ],
-  "precio_ref": 33.45,
-  "ref": "historial",
-  "descuento": 25,
-  "otras": [
-   [
-    "Xtralife",
-    36.95
-   ],
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T06:07:38.996677+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-04",
-    33.99
-   ],
-   [
-    "2026-12-11",
-    33.9
-   ],
-   [
-    "2026-12-13",
-    28.02
-   ],
-   [
-    "2026-12-15",
-    33.9
-   ],
-   [
-    "2026-12-16",
-    33.99
-   ],
-   [
-    "2026-12-17",
-    32.7
-   ],
-   [
-    "2026-12-18",
-    32.99
-   ],
-   [
-    "2026-12-22",
-    25.0
-   ]
-  ],
-  "ahorro": 8.45,
-  "puntos": 56.1
  },
  {
   "tienda": "Wakkap",
@@ -67144,76 +66679,6 @@
   "puntos": 51.9
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1619470",
-  "titulo": "Figura Amiibo - Nintendo Super Mario Bros. Wonder: Poplin & Prince Florian",
-  "precio": 12.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1619470)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_figura-amiibo-nintendo-super-mario-bros-wonder-poplin-and-prince-florian-1619470.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_170238899/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0045496381370",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f0574567",
-  "slug": "figura-amiibo-nintendo-super-mario-bros-wonder-poplin-prince-f0574567",
-  "fotos": [
-   "https://static.xtralife.com/conversions/89CR-ZNJK683705-fullhd_w1920_h1080_q75-fiamiibopoplin-1769096324.png",
-   "https://assets.wakkap.com/image/697246ddf12609b877a42a77/g-rdhh6wuaeeqcl.jpg"
-  ],
-  "precio_ref": 16.99,
-  "ref": "historial",
-  "descuento": 29,
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ],
-   [
-    "TodoConsolas",
-    19.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T06:07:38.997205+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-04",
-    17.99
-   ],
-   [
-    "2026-12-07",
-    17.9
-   ],
-   [
-    "2026-12-13",
-    14.79
-   ],
-   [
-    "2026-12-15",
-    17.9
-   ],
-   [
-    "2026-12-17",
-    16.2
-   ],
-   [
-    "2026-12-18",
-    16.99
-   ],
-   [
-    "2026-12-22",
-    12.0
-   ]
-  ],
-  "ahorro": 4.99,
-  "puntos": 51.9
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "66863",
   "titulo": "Nave StarCraft: Protoss Carrier Edición Limitada Réplica 18cm",
@@ -70447,152 +69912,6 @@
   ],
   "ahorro": 16.05,
   "puntos": 48.2
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1673205",
-  "titulo": "XBOX Series X Way of the Hunter 2",
-  "precio": 27.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1673205)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_xbox-series-x-way-of-the-hunter-2-1673205.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_182812449/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Xbox Series",
-  "ean": "9120131605552",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "07359d0c",
-  "slug": "xbox-series-x-way-of-the-hunter-2-07359d0c",
-  "fotos": [
-   "https://static.xtralife.com/conversions/0MCP-5JKQ711824-fullhd_w1920_h1080_q75-xboxwayofthehunter2-1785399291.png"
-  ],
-  "precio_ref": 35.9,
-  "ref": "historial",
-  "descuento": 22,
-  "otras": [
-   [
-    "Xtralife",
-    39.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-23T22:03:40.003261+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    37.99
-   ],
-   [
-    "2026-12-07",
-    35.9
-   ],
-   [
-    "2026-12-09",
-    35.99
-   ],
-   [
-    "2026-12-11",
-    35.9
-   ],
-   [
-    "2026-12-13",
-    29.67
-   ],
-   [
-    "2026-12-15",
-    35.9
-   ],
-   [
-    "2026-12-16",
-    35.99
-   ],
-   [
-    "2026-12-21",
-    27.99
-   ]
-  ],
-  "ahorro": 7.91,
-  "puntos": 48.1
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1604648",
-  "titulo": "Pedales Gaming - Thrustmaster Raceline Pedals III, 3 Modulares y Ajustables, Sensores Magnéticos, PS5, PS4, Xbox Series X S, One PC",
-  "precio": 98.3,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1604648)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_pedal-gaming-thrustmaster-raceline-pedals-iii-para-ps5-ps4-xbox-series-xbox-one-y-pc-negro-1604648.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_160832080/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3362934004606",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "152d1a3d",
-  "slug": "pedales-gaming-thrustmaster-raceline-pedals-iii-3-modulares-152d1a3d",
-  "fotos": [
-   "https://static.xtralife.com/conversions/KXC2-Y3M5640889-fullhd_w1920_h1080_q75-onlinecontent-whitebackground-racelinepedalsiii-1-1000x1000-1744103189.png"
-  ],
-  "precio_ref": 117.5,
-  "ref": "historial",
-  "descuento": 16,
-  "otras": [
-   [
-    "Xtralife",
-    109.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T06:07:38.983535+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-04",
-    119.0
-   ],
-   [
-    "2026-12-13",
-    98.35
-   ],
-   [
-    "2026-12-15",
-    119.0
-   ],
-   [
-    "2026-12-17",
-    116.0
-   ],
-   [
-    "2026-12-18",
-    119.0
-   ],
-   [
-    "2026-12-18",
-    98.35
-   ],
-   [
-    "2026-12-21",
-    119.0
-   ],
-   [
-    "2026-12-21",
-    116.0
-   ],
-   [
-    "2026-12-22",
-    119.0
-   ],
-   [
-    "2026-12-22",
-    98.3
-   ]
-  ],
-  "ahorro": 19.2,
-  "puntos": 48.1
  },
  {
   "tienda": "MediaMarkt",
@@ -97094,92 +96413,6 @@
   "puntos": 31.9
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1593510",
-  "titulo": "Joystick - Thrustmaster SimTask FarmStick, XBOX SERIES/PC, Simulación para Farming Simulator y Construcción, 33 Botones, Sensores Magnéticos H.E.A.R.T",
-  "precio": 94.2,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1593510)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_joystick-thrustmaster-simtask-farmstick-para-farming-simulator-25-compatible-con-xbox-series-y-pc-negro-1593510.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_160831602/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Xbox Series",
-  "ean": "3362934403881",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "813c096b",
-  "slug": "joystick-thrustmaster-simtask-farmstick-xbox-series-pc-simul-813c096b",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4098796/4460279_IMG_DEF.jpg?v=639198813518330000"
-  ],
-  "precio_ref": 107.4,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "Beep",
-  "otras": [
-   [
-    "Beep",
-    107.4
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T06:07:38.976768+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-04",
-    119.0
-   ],
-   [
-    "2026-12-07",
-    114.0
-   ],
-   [
-    "2026-12-13",
-    94.21
-   ],
-   [
-    "2026-12-15",
-    114.0
-   ],
-   [
-    "2026-12-16",
-    115.0
-   ],
-   [
-    "2026-12-17",
-    107.0
-   ],
-   [
-    "2026-12-18",
-    109.0
-   ],
-   [
-    "2026-12-18",
-    94.21
-   ],
-   [
-    "2026-12-21",
-    109.0
-   ],
-   [
-    "2026-12-21",
-    107.0
-   ],
-   [
-    "2026-12-22",
-    109.0
-   ],
-   [
-    "2026-12-22",
-    94.2
-   ]
-  ],
-  "ahorro": 13.2,
-  "puntos": 31.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "20770",
   "titulo": "Figura POP! Nathan Drake Uncharted",
@@ -101010,6 +100243,48 @@
    ]
   ],
   "ahorro": 7.05,
+  "puntos": 29.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "110482",
+  "titulo": "Xeno Crisis",
+  "precio": 42.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-110482)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fxeno-crisis%2F110482)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/4MC2-MR74709340-fullhd_w1920_h1080_q75-switchxenocrisis-1783677802.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5061077022116",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4300e2f8",
+  "slug": "xeno-crisis-4300e2f8",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_174687509/fee_1500_1500_png"
+  ],
+  "precio_ref": 49.99,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    49.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T09:33:27.240678+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    42.95
+   ]
+  ],
+  "ahorro": 7.04,
   "puntos": 29.2
  },
  {
@@ -109826,53 +109101,6 @@
   ],
   "ahorro": 9.04,
   "puntos": 23.1
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635626127",
-  "titulo": "Trails in the Sky 2nd Chapter Switch 2 (SP)",
-  "precio": 54.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=44206673517&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/261933-specific_photo1.jpg?20260918111541",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch 2",
-  "ean": "5056635626127",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ee0da7ec",
-  "slug": "trails-in-the-sky-2nd-chapter-switch-2-sp-ee0da7ec",
-  "fotos": [
-   "https://static.xtralife.com/conversions/89CR-QX5R692716-fullhd_w1920_h1080_q75-s2trailsinthesky2-1773303102.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172987042/fee_1500_1500_png"
-  ],
-  "precio_ref": 61.95,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    61.95
-   ],
-   [
-    "MediaMarkt",
-    64.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T22:18:31.558024+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    54.95
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 22.9
  },
  {
   "tienda": "Wakkap",
@@ -119280,6 +118508,48 @@
   "historial": [
    [
     "2026-12-22",
+    26.95
+   ]
+  ],
+  "ahorro": 3.04,
+  "puntos": 14.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "104513",
+  "titulo": "Consola portátil Pixel Pocket Pro All-Star Sports My Arcade",
+  "precio": 26.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104513)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fconsola-portatil-pixel-pocket-pro-all-star-sports-my-arcade%2F104513)",
+  "precio_antes": 27.95,
+  "imagen": "https://static.xtralife.com/conversions/QJCW-D621670176-fullhd_w1920_h1080_q75-dgun-3944-all-star-sports-pixel-pocket-pro-01-portada-1761035117.png",
+  "categoria": "Consolas",
+  "plataforma": "",
+  "ean": "0845620039449",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "73645b0e",
+  "slug": "consola-portatil-pixel-pocket-pro-all-star-sports-my-arcade-73645b0e",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_167326029/fee_1500_1500_png"
+  ],
+  "precio_ref": 29.99,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    29.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T09:33:27.194224+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
     26.95
    ]
   ],
