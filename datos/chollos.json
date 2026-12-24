@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "17487",
+  "titulo": "Bladestorm: Nightmare",
+  "precio": 12.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-17487)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fbladestorm-nightmare%2F17487)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/V4MC-KR3159629-fullhd_w1920_h1080_q75-V4MCKR3159629-original-portada17487-1537341957.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5060327532443",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "697b4600",
+  "slug": "bladestorm-nightmare-697b4600",
+  "fotos": [
+   "https://assets.wakkap.com/image/60619d45a19e37c33c6b63f3/bladestorm-nightmare-pc.jpg"
+  ],
+  "precio_ref": 34.9,
+  "ref": "tienda",
+  "descuento": 63,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T06:07:38.790237+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 21.91,
+  "puntos": 197.3,
+  "publicado": "2026-12-24T17:03:48.154220+01:00"
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1540879",
   "titulo": "PS4 WRC GENERATIONS",
@@ -17854,32 +17891,5 @@
   "ahorro": 6.8,
   "puntos": 61.4,
   "publicado": "2026-12-10T09:01:43.498481+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3307216311409",
-  "titulo": "Monopoly Star Wars Heroes Vs Villains Switch (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-switch%2F197513-monopoly_star_wars_heroes_vs_villains_switch_sp_262759-3307216311409.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/406541-large_default/monopoly_star_wars_heroes_vs_villains_switch_sp_262759.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "3307216311409",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e664a3af",
-  "slug": "monopoly-star-wars-heroes-vs-villains-switch-sp-e664a3af",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "minimo_historico": false,
-  "visto": "2026-12-09T19:03:13.401800+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 10.0,
-  "puntos": 79.1,
-  "publicado": "2026-12-09T23:48:23.106212+01:00"
  }
 ]
