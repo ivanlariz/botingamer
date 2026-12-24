@@ -1,38 +1,6 @@
 [
  {
   "tienda": "Xtralife",
-  "id_tienda": "94508",
-  "titulo": "Assault Suits Valken DECLASSIFIED Standard Edition",
-  "precio": 29.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-94508)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fassault-suits-valken-declassified-standard-edition%2F94508)",
-  "precio_antes": 64.95,
-  "imagen": "https://static.xtralife.com/conversions/3MC2-6Q13644245-fullhd_w1920_h1080_q75-assaultsuitsvalken-nsw-1747057110.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "4570101051059",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9b44109a",
-  "slug": "assault-suits-valken-declassified-standard-edition-9b44109a",
-  "precio_ref": 64.95,
-  "ref": "pvp",
-  "descuento": 54,
-  "minimo_historico": false,
-  "visto": "2026-12-24T18:18:27.474417+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    29.95
-   ]
-  ],
-  "ahorro": 35.0,
-  "puntos": 193.5
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "70182",
   "titulo": "DC Liga de Supermascotas: Aventuras de Krypto & Ace",
   "precio": 15.95,
@@ -92009,7 +91977,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-24T10:19:12.644592+00:00",
+  "visto": "2026-12-24T22:20:06.368579+00:00",
   "desde": "2026-12-23",
   "historial": [
    [
@@ -121200,48 +121168,6 @@
   "puntos": 13.3
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "77025",
-  "titulo": "Assassin's Creed Ezio Collection - CIAB",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-77025)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fassassins-creed-ezio-collection-ciab%2F77025)",
-  "precio_antes": 16.99,
-  "imagen": "https://static.xtralife.com/conversions/WJC8-PX5Y678678-fullhd_w1920_h1080_q75-ac-ec-sw-ciab-1766143167.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "3307216259374",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1a1c73a2",
-  "slug": "assassin-s-creed-ezio-collection-ciab-1a1c73a2",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_151588677/fee_1500_1500_png"
-  ],
-  "precio_ref": 16.99,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    16.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T10:19:12.334000+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 2.0,
-  "puntos": 13.2
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "5055277046744",
   "titulo": "Soul Hackers 2 PS5 (UK)",
@@ -121740,6 +121666,48 @@
    [
     "2026-12-22",
     14.95
+   ]
+  ],
+  "ahorro": 2.0,
+  "puntos": 13.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "77025",
+  "titulo": "Assassin's Creed Ezio Collection - CIAB",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-77025)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fassassins-creed-ezio-collection-ciab%2F77025)",
+  "precio_antes": 16.99,
+  "imagen": "https://static.xtralife.com/conversions/WJC8-PX5Y678678-fullhd_w1920_h1080_q75-ac-ec-sw-ciab-1766143167.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "3307216259374",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1a1c73a2",
+  "slug": "assassin-s-creed-ezio-collection-ciab-1a1c73a2",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_151588677/fee_1500_1500_png"
+  ],
+  "precio_ref": 16.99,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    16.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T22:20:06.177148+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
    ]
   ],
   "ahorro": 2.0,
