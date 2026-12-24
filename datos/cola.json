@@ -1308,48 +1308,6 @@
   "puntos": 179.0
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "9120080077097",
-  "titulo": "Elex II PS4 (SP)",
-  "precio": 11.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=43674157350&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/134835-specific_photo1.jpg?20260311125034",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "9120080077097",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "63e1005c",
-  "slug": "elex-ii-ps4-sp-63e1005c",
-  "fotos": [
-   "https://assets.wakkap.com/image/6203bced335ca6000f69d604/2107231631-n-ps5sex2.jpg"
-  ],
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 60,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T07:18:26.931628+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    11.95
-   ]
-  ],
-  "ahorro": 17.95,
-  "puntos": 176.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "24602",
   "titulo": "Dungeons 3",
@@ -1792,42 +1750,6 @@
   "puntos": 173.5
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "64479",
-  "titulo": "Suicide Squad: Kill the Justice League",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64479)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsuicide-squad-kill-the-justice-league%2F64479)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/ZJC2-JPPP467497-fullhd_w1920_h1080_q75-suicidesquadps5-1706710179.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5051893242935",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4c077d5d",
-  "slug": "suicide-squad-kill-the-justice-league-4c077d5d",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_134297682/fee_1500_1500_png",
-   "https://assets.wakkap.com/image/655e3cbccbf398001060c297/ps5sskj.jpg"
-  ],
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 57,
-  "minimo_historico": false,
-  "visto": "2026-12-24T06:19:17.197854+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 19.96,
-  "puntos": 173.4
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "4260458362983",
   "titulo": "Matchpoint Tennis Championships Legends Edition PS4 (SP)",
@@ -2153,6 +2075,42 @@
    ]
   ],
   "ahorro": 19.95,
+  "puntos": 173.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "64479",
+  "titulo": "Suicide Squad: Kill the Justice League",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64479)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsuicide-squad-kill-the-justice-league%2F64479)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/ZJC2-JPPP467497-fullhd_w1920_h1080_q75-suicidesquadps5-1706710179.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5051893242935",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4c077d5d",
+  "slug": "suicide-squad-kill-the-justice-league-4c077d5d",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_134297682/fee_1500_1500_png",
+   "https://assets.wakkap.com/image/655e3cbccbf398001060c297/ps5sskj.jpg"
+  ],
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 57,
+  "minimo_historico": false,
+  "visto": "2026-12-24T18:35:31.313867+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 19.96,
   "puntos": 173.4
  },
  {
@@ -4483,6 +4441,70 @@
   ],
   "ahorro": 12.04,
   "puntos": 154.1
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0H7K5SHSB",
+  "titulo": "The Crew Motorfest (Nintendo Switch 2 - Tarjeta de acceso)",
+  "precio": 20.58,
+  "url_afiliado": "https://www.amazon.es/dp/B0H7K5SHSB?tag=botingamer-21",
+  "precio_antes": 41.31,
+  "imagen": "https://m.media-amazon.com/images/I/81Fgb+38UkL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2cc5c0e9",
+  "slug": "the-crew-motorfest-nintendo-switch-2-tarjeta-de-acceso-2cc5c0e9",
+  "precio_ref": 41.31,
+  "ref": "pvp",
+  "descuento": 50,
+  "minimo_historico": true,
+  "visto": "2026-12-24T18:35:31.705113+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-14",
+    30.5
+   ],
+   [
+    "2026-12-14",
+    25.21
+   ],
+   [
+    "2026-12-14",
+    30.5
+   ],
+   [
+    "2026-12-18",
+    31.99
+   ],
+   [
+    "2026-12-21",
+    29.9
+   ],
+   [
+    "2026-12-21",
+    27.99
+   ],
+   [
+    "2026-12-21",
+    24.99
+   ],
+   [
+    "2026-12-22",
+    20.65
+   ],
+   [
+    "2026-12-24",
+    20.58
+   ]
+  ],
+  "ahorro": 20.73,
+  "puntos": 153.9
  },
  {
   "tienda": "Xtralife",
@@ -50467,6 +50489,84 @@
   ],
   "ahorro": 6.0,
   "puntos": 68.1
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1438627",
+  "titulo": "Ratón gaming - Logitech G G502 Hero, Sensor HERO 25K, 25.600 DPI, RGB, Peso personalizable, Memoria integrada, 11 botones programables, Negro",
+  "precio": 29.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1438627)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-logitech-g-g502-hero-sensor-hero-25k-25600-dpi-rgb-peso-personalizable-memoria-integrada-11-botones-programables-negro-1438627.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_92392294/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "5099206080270",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c22c3683",
+  "slug": "raton-gaming-logitech-g-g502-hero-sensor-hero-25k-25-600-dpi-c22c3683",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/1297805/910-005471_IMG_DEF.jpg?v=638659009098400000",
+   "https://pcbox.vteximg.com.br/arquivos/ids/1297805/910-005471_IMG_DEF.jpg?v=638659009098400000"
+  ],
+  "precio_ref": 41.31,
+  "ref": "historial",
+  "descuento": 27,
+  "otras": [
+   [
+    "PCbox",
+    31.1
+   ],
+   [
+    "Beep",
+    31.63
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T18:35:31.544004+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    31.7
+   ],
+   [
+    "2026-12-07",
+    49.99
+   ],
+   [
+    "2026-12-07",
+    31.7
+   ],
+   [
+    "2026-12-09",
+    49.99
+   ],
+   [
+    "2026-12-13",
+    41.31
+   ],
+   [
+    "2026-12-15",
+    49.99
+   ],
+   [
+    "2026-12-17",
+    29.99
+   ],
+   [
+    "2026-12-21",
+    49.99
+   ],
+   [
+    "2026-12-21",
+    29.99
+   ]
+  ],
+  "ahorro": 11.32,
+  "puntos": 67.8
  },
  {
   "tienda": "Xtralife",

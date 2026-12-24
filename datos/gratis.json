@@ -10,7 +10,7 @@
    "valor": null,
    "desde": "2026-12-24T16:00:00.000Z",
    "hasta": "2026-12-25T16:00:00.000Z",
-   "estado": "pronto",
+   "estado": "ahora",
    "desc": ""
   },
   {
@@ -24,19 +24,6 @@
    "desde": "2026-12-25T16:00:00.000Z",
    "hasta": "2026-12-26T16:00:00.000Z",
    "estado": "pronto",
-   "desc": ""
-  },
-  {
-   "id": "epic-86cc1add6fcb4338a3507126ecb8c12b",
-   "titulo": "Fortune Seller",
-   "tienda": "Epic Games Store",
-   "plataforma": "PC",
-   "imagen": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg?w=640&h=360&resize=1",
-   "url": "https://store.epicgames.com/es-ES/p/fortune-seller-218103",
-   "valor": null,
-   "desde": "2026-12-23T16:00:00.000Z",
-   "hasta": "2026-12-24T16:00:00.000Z",
-   "estado": "ahora",
    "desc": ""
   }
  ],
@@ -55,5 +42,5 @@
    "desc": ""
   }
  ],
- "leido": "2026-12-24T15:33:30.054397+00:00"
+ "leido": "2026-12-24T18:35:32.325709+00:00"
 }

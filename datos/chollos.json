@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "9120080077097",
+  "titulo": "Elex II PS4 (SP)",
+  "precio": 11.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43674157350&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/134835-specific_photo1.jpg?20260311125034",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "9120080077097",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "63e1005c",
+  "slug": "elex-ii-ps4-sp-63e1005c",
+  "fotos": [
+   "https://assets.wakkap.com/image/6203bced335ca6000f69d604/2107231631-n-ps5sex2.jpg"
+  ],
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 60,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T07:18:26.931628+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 17.95,
+  "puntos": 176.5,
+  "publicado": "2026-12-24T19:35:33.900303+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "114789",
   "titulo": "Auriculares Phantom Wireless Negro PDP + Cargador Mandos Dual Negro Afterglow Wave",
@@ -17873,39 +17910,5 @@
   "ahorro": 37.0,
   "puntos": 192.8,
   "publicado": "2026-12-10T11:12:03.046831+01:00"
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_6009549c3157d357bae925e0",
-  "titulo": "Nioh Collection - PS5 - Standard",
-  "precio": 34.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998479883&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/606144c0a19e3719726bef1b/nioh-collection-ps5.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "0711719816294",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e2aa7fbb",
-  "slug": "nioh-collection-ps5-standard-e2aa7fbb",
-  "precio_ref": 79.99,
-  "ref": "tienda",
-  "descuento": 56,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    79.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-10T09:34:54.747901+00:00",
-  "desde": "2026-12-09",
-  "ahorro": 45.09,
-  "puntos": 214.5,
-  "publicado": "2026-12-10T10:48:41.298212+01:00"
  }
 ]
