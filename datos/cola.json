@@ -9685,7 +9685,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-23T11:48:55.028895+00:00",
+  "visto": "2026-12-24T00:03:30.224081+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -71650,57 +71650,6 @@
   "puntos": 46.4
  },
  {
-  "tienda": "PCbox",
-  "id_tienda": "2804",
-  "titulo": "ALFOMBRILLA NOX GAMING KROM KNOUT XL",
-  "precio": 14.19,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-2804)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fnxkromkntxl-alfombrilla-nox-gaming-krom-knout-xl)",
-  "precio_antes": 14.19,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/663400/NXKROMKNTXL_IMG_DEF.jpg?v=638516972775670000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8436532164224",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "12d43240",
-  "slug": "alfombrilla-nox-gaming-krom-knout-xl-12d43240",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/663400/NXKROMKNTXL_IMG_DEF.jpg?v=638516972775670000"
-  ],
-  "precio_ref": 19.12,
-  "ref": "historial",
-  "descuento": 26,
-  "minimo_historico": true,
-  "visto": "2026-12-23T11:48:55.251394+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-04",
-    19.82
-   ],
-   [
-    "2026-12-18",
-    14.19
-   ],
-   [
-    "2026-12-18",
-    22.02
-   ],
-   [
-    "2026-12-21",
-    19.12
-   ],
-   [
-    "2026-12-22",
-    14.19
-   ]
-  ],
-  "ahorro": 4.93,
-  "puntos": 46.3
- },
- {
   "tienda": "Amazon",
   "id_tienda": "B0FPB8S5VZ",
   "titulo": "Yooka Re-PlayLee - PS5",
@@ -71738,6 +71687,57 @@
    ]
   ],
   "ahorro": 5.38,
+  "puntos": 46.3
+ },
+ {
+  "tienda": "PCbox",
+  "id_tienda": "2804",
+  "titulo": "ALFOMBRILLA NOX GAMING KROM KNOUT XL",
+  "precio": 14.19,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-2804)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fnxkromkntxl-alfombrilla-nox-gaming-krom-knout-xl)",
+  "precio_antes": 14.19,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/663400/NXKROMKNTXL_IMG_DEF.jpg?v=638516972775670000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8436532164224",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "12d43240",
+  "slug": "alfombrilla-nox-gaming-krom-knout-xl-12d43240",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/663400/NXKROMKNTXL_IMG_DEF.jpg?v=638516972775670000"
+  ],
+  "precio_ref": 19.12,
+  "ref": "historial",
+  "descuento": 26,
+  "minimo_historico": true,
+  "visto": "2026-12-24T00:03:30.525646+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-04",
+    19.82
+   ],
+   [
+    "2026-12-18",
+    14.19
+   ],
+   [
+    "2026-12-18",
+    22.02
+   ],
+   [
+    "2026-12-21",
+    19.12
+   ],
+   [
+    "2026-12-22",
+    14.19
+   ]
+  ],
+  "ahorro": 4.93,
   "puntos": 46.3
  },
  {
