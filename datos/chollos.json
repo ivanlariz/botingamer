@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1540879",
+  "titulo": "PS4 WRC GENERATIONS",
+  "precio": 12.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1540879)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-wrc-generations-1540879.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_98077011/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS4",
+  "ean": "3665962018165",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "78164911",
+  "slug": "ps4-wrc-generations-78164911",
+  "fotos": [
+   "https://assets.wakkap.com/image/632c4b252dde720b34881453/ps4swrg.jpg"
+  ],
+  "precio_ref": 37.9,
+  "ref": "tienda",
+  "descuento": 66,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    37.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T13:33:32.981179+00:00",
+  "desde": "2026-12-24",
+  "ahorro": 24.91,
+  "puntos": 214.8,
+  "publicado": "2026-12-24T16:33:31.699756+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "5030935124880",
   "titulo": "Battlefield 2042 Xbox Series (SP)",
@@ -17844,32 +17881,5 @@
   "ahorro": 10.0,
   "puntos": 79.1,
   "publicado": "2026-12-09T23:48:23.106212+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555073219",
-  "titulo": "WWE 2K26 KC Switch 2 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-switch-2%2F193599-wwe_2k26_kc_switch_2_sp_258540-5026555073219.html",
-  "precio_antes": 36.95,
-  "imagen": "https://www.todoconsolas.com/384568-large_default/wwe_2k26_kc_switch_2_sp_258540.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5026555073219",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b2069ac7",
-  "slug": "wwe-2k26-kc-switch-2-sp-b2069ac7",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 32,
-  "minimo_historico": false,
-  "visto": "2026-12-09T19:03:13.402090+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 12.0,
-  "puntos": 82.1,
-  "publicado": "2026-12-09T22:17:31.376018+01:00"
  }
 ]
