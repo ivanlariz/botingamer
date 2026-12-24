@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893239942",
+  "titulo": "LEGO Star Wars: La Saga Skywalker Xbox One (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547340&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/119494-specific_photo1.jpg?20220412100312",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox One",
+  "ean": "5051893239942",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "bdba7281",
+  "slug": "lego-star-wars-la-saga-skywalker-xbox-one-sp-bdba7281",
+  "fotos": [
+   "https://assets.wakkap.com/image/61eab5bb3b30b5000fcb600f/xboslss-1-2.jpeg"
+  ],
+  "precio_ref": 37.9,
+  "ref": "tienda",
+  "descuento": 61,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    37.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T07:18:26.911498+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 22.95,
+  "puntos": 193.7,
+  "publicado": "2026-12-24T10:48:18.488708+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B08B4HHNNM",
   "titulo": "Playstation Sackboy: Una Aventura a lo Grande - PlayStation 5",
@@ -17744,39 +17781,5 @@
   "ahorro": 44.16,
   "puntos": 121.9,
   "publicado": "2026-12-09T14:34:00.312612+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1543752",
-  "titulo": "Auriculares gaming - SteelSeries Arctis Nova 1, Circumaurales, Controladores HI-FI, Cancelación de ruido, Negro",
-  "precio": 33.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1543752)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-steel-series-arctis-nova-1-circumaurales-controladores-hi-fi-negro-1543752.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_100445897/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5707119043571",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9723f783",
-  "slug": "auriculares-gaming-steelseries-arctis-nova-1-circumaurales-c-9723f783",
-  "precio_ref": 64.95,
-  "ref": "tienda",
-  "descuento": 48,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    64.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-09T09:11:28.886600+00:00",
-  "desde": "2026-12-09",
-  "ahorro": 30.96,
-  "puntos": 166.3,
-  "publicado": "2026-12-09T14:03:32.806986+01:00"
  }
 ]
