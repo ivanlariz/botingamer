@@ -3245,8 +3245,7 @@
   "clave": "3c2a9c98",
   "slug": "dragon-quest-vii-reimagined-3c2a9c98",
   "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_162049168/fee_1500_1500_png",
-   "https://images.todoconsolas.com/specific_photos/1600/245647-specific_photo1.jpg?20260205130224"
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_162049168/fee_1500_1500_png"
   ],
   "precio_ref": 69.99,
   "ref": "pvp",
@@ -20238,8 +20237,7 @@
   "clave": "d8c1173e",
   "slug": "screamer-d8c1173e",
   "fotos": [
-   "https://assets.wakkap.com/image/60619ce5a19e37c33c6b63d1/screamer-pc.jpg",
-   "https://images.todoconsolas.com/specific_photos/1600/240423-specific_photo1.jpg?20260127163708"
+   "https://assets.wakkap.com/image/60619ce5a19e37c33c6b63d1/screamer-pc.jpg"
   ],
   "precio_ref": 38.95,
   "ref": "pvp",
@@ -60279,58 +60277,6 @@
   "puntos": 56.6
  },
  {
-  "tienda": "ToysRus",
-  "id_tienda": "K1094037",
-  "titulo": "LEGO Star Wars - Casco de Jango Fett - 75408",
-  "precio": 63.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(211811)product(21529-K1094037)ttid(3)url(https%3A%2F%2Fwww.toysrus.es%2FLEGO-Star-Wars-Casco-de-Jango-Fett-75408%2Fp%2FK1094037%3Futm_source%3Dtradedoubler%26utm_medium%3Dafiliados_datafeed%26utm_campaign%3Dgeneral_2019)",
-  "precio_antes": null,
-  "imagen": "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDE3MjY1fGltYWdlL2pwZWd8YUdFMkwyZ3hNeTh4TnpNMk1qWTJOelEzTURnM09BfGRkNjE1OTViOGI2MWExZjcwZTg1ZjA5ZTg1OGM1MWRlMDY0NjRlZjExMTI3ZmFkMTdiZDc3YWEyZWYxY2QwYmY",
-  "categoria": "ToysRUs > Fantasía y Aventuras > Acción > Licencias Lego > Lego Star Wars",
-  "plataforma": "",
-  "ean": "5702017817590",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f0cf4542",
-  "slug": "lego-star-wars-casco-de-jango-fett-75408-f0cf4542",
-  "precio_ref": 79.9,
-  "ref": "historial",
-  "descuento": 20,
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:03:38.856320+00:00",
-  "desde": "2026-12-24",
-  "historial": [
-   [
-    "2026-12-04",
-    67.99
-   ],
-   [
-    "2026-12-05",
-    79.99
-   ],
-   [
-    "2026-12-07",
-    63.99
-   ],
-   [
-    "2026-12-09",
-    79.9
-   ],
-   [
-    "2026-12-10",
-    79.99
-   ],
-   [
-    "2026-12-24",
-    63.99
-   ]
-  ],
-  "ahorro": 15.91,
-  "puntos": 56.6
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_65e0a9f0a7f88a001067fbab",
   "titulo": "Reynatis Deluxe Edition - PS5 - Deluxe Edition",
@@ -80251,6 +80197,48 @@
   ],
   "ahorro": 4.0,
   "puntos": 43.5
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_63776680e332bb000f48eceb",
+  "titulo": "PlayStation VR2 - PS5 - Standard",
+  "precio": 399.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998482653&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/63776680e332bb000f48ecea/ps-psvr2.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "0711719454298",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ff7ef7fc",
+  "slug": "playstation-vr2-ps5-standard-ff7ef7fc",
+  "fotos": [
+   "https://static.xtralife.com/conversions/3MC1-DJZM422686-fullhd_w1920_h1080_q75-psvr2portada-1668767403.png"
+  ],
+  "precio_ref": 449.99,
+  "ref": "tienda",
+  "descuento": 11,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    449.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T01:18:24.572184+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    399.9
+   ]
+  ],
+  "ahorro": 50.09,
+  "puntos": 43.3
  },
  {
   "tienda": "Xtralife",
@@ -108005,8 +107993,7 @@
   "clave": "21f517ba",
   "slug": "volante-wheel-pro-mario-kart-licenciado-21f517ba",
   "fotos": [
-   "https://assets.wakkap.com/image/627e38b287916500178ecaf7/61vawgdivil--ac-sl1280-.jpg",
-   "https://images.todoconsolas.com/specific_photos/1600/115481-specific_photo2.jpg?20231120112315"
+   "https://assets.wakkap.com/image/627e38b287916500178ecaf7/61vawgdivil--ac-sl1280-.jpg"
   ],
   "precio_ref": 59.9,
   "ref": "tienda",
