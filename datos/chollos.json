@@ -1,5 +1,46 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "83122",
+  "titulo": "Lost Soul Aside",
+  "precio": 20.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-83122)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flost-soul-aside%2F83122)",
+  "precio_antes": 59.95,
+  "imagen": "https://static.xtralife.com/conversions/3MC2-DYK4652259-fullhd_w1920_h1080_q75-lost-soul-aside-ps5-portada-1751534526.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "0711719599241",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e15d006e",
+  "slug": "lost-soul-aside-e15d006e",
+  "fotos": [
+   "https://assets.wakkap.com/image/67b5f491674d7d46827e0da8/1-1.png",
+   "https://images.todoconsolas.com/specific_photos/1600/228073-specific_photo1.jpg?20260715124133"
+  ],
+  "precio_ref": 59.95,
+  "ref": "pvp",
+  "descuento": 65,
+  "otras": [
+   [
+    "Wakkap",
+    24.9
+   ],
+   [
+    "TodoConsolas",
+    24.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T01:03:38.602419+00:00",
+  "desde": "2026-12-24",
+  "ahorro": 39.0,
+  "puntos": 239.8,
+  "publicado": "2026-12-24T09:48:33.509065+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0H8B32DYQ",
   "titulo": "EA SPORTS FC 27 Ultimate Edition | XBOX Series X|S and XBOX One - Código de descarga",
@@ -17720,38 +17761,5 @@
   "ahorro": 21.0,
   "puntos": 145.3,
   "publicado": "2026-12-09T12:18:25.510485+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3760328374746",
-  "titulo": "Broken Sword La Leyenda de Los Templarios Reforged Xbox One (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-xbox-one%2F149269-broken_sword_la_leyenda_de_los_templarios_reforged_xbox_one_sp_213045-3760328374746.html",
-  "precio_antes": 27.95,
-  "imagen": "https://www.todoconsolas.com/466998-large_default/broken_sword_la_leyenda_de_los_templarios_reforged_xbox_one_sp_213045.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Xbox One",
-  "ean": "3760328374746",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "74de5b12",
-  "slug": "broken-sword-la-leyenda-de-los-templarios-reforged-xbox-one-74de5b12",
-  "precio_ref": 27.95,
-  "ref": "pvp",
-  "descuento": 47,
-  "otras": [
-   [
-    "Xtralife",
-    34.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-09T10:34:19.329156+00:00",
-  "desde": "2026-12-09",
-  "ahorro": 13.0,
-  "puntos": 124.0,
-  "publicado": "2026-12-09T12:03:25.276607+01:00"
  }
 ]

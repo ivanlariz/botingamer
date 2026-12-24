@@ -1,56 +1,6 @@
 [
  {
   "tienda": "Xtralife",
-  "id_tienda": "83122",
-  "titulo": "Lost Soul Aside",
-  "precio": 20.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-83122)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flost-soul-aside%2F83122)",
-  "precio_antes": 59.95,
-  "imagen": "https://static.xtralife.com/conversions/3MC2-DYK4652259-fullhd_w1920_h1080_q75-lost-soul-aside-ps5-portada-1751534526.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "0711719599241",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e15d006e",
-  "slug": "lost-soul-aside-e15d006e",
-  "fotos": [
-   "https://assets.wakkap.com/image/67b5f491674d7d46827e0da8/1-1.png",
-   "https://images.todoconsolas.com/specific_photos/1600/228073-specific_photo1.jpg?20260715124133"
-  ],
-  "precio_ref": 59.95,
-  "ref": "pvp",
-  "descuento": 65,
-  "otras": [
-   [
-    "Wakkap",
-    24.9
-   ],
-   [
-    "TodoConsolas",
-    24.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T01:03:38.602419+00:00",
-  "desde": "2026-12-24",
-  "historial": [
-   [
-    "2026-12-04",
-    54.99
-   ],
-   [
-    "2026-12-24",
-    20.95
-   ]
-  ],
-  "ahorro": 39.0,
-  "puntos": 239.8
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "90209",
   "titulo": "LEGO Horizon Adventures",
   "precio": 11.99,
