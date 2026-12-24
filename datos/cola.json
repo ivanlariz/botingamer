@@ -1,6 +1,38 @@
 [
  {
   "tienda": "Xtralife",
+  "id_tienda": "114789",
+  "titulo": "Auriculares Phantom Wireless Negro PDP + Cargador Mandos Dual Negro Afterglow Wave",
+  "precio": 39.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-114789)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-phantom-wireless-negro-pdp-cargador-mandos-dual-negro-afterglow-wave%2F114789)",
+  "precio_antes": 99.99,
+  "imagen": "https://static.xtralife.com/conversions/Y3C8-67JN731637-fullhd_w1920_h1080_q75-packpdpadv-1798100670.png",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "39d60ad6",
+  "slug": "auriculares-phantom-wireless-negro-pdp-cargador-mandos-dual-39d60ad6",
+  "precio_ref": 99.99,
+  "ref": "pvp",
+  "descuento": 60,
+  "minimo_historico": false,
+  "visto": "2026-12-24T17:33:40.939496+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-24",
+    39.95
+   ]
+  ],
+  "ahorro": 60.04,
+  "puntos": 246.7
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "110882",
   "titulo": "The Blood of Dawnwalker Edicion Coleccionista",
   "precio": 119.95,
@@ -4687,6 +4719,7 @@
   "clave": "1603e21f",
   "slug": "marvels-spider-man-2-1603e21f",
   "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_107033224/fee_1500_1500_png",
    "https://images.todoconsolas.com/specific_photos/1600/180153-specific_photo1.jpg?20260330115336"
   ],
   "precio_ref": 69.95,
@@ -16432,6 +16465,112 @@
   "puntos": 118.7
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1625690",
+  "titulo": "Nintendo Switch 2 Bluey's Happy Snaps Ed. Deluxe (Game Key Card)",
+  "precio": 19.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1625690)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-blueys-happy-snaps-ed-deluxe-game-key-card-1625690.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_183947952/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "3391892043747",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5e539e9f",
+  "slug": "nintendo-switch-2-bluey-s-happy-snaps-ed-deluxe-game-key-car-5e539e9f",
+  "fotos": [
+   "https://static.xtralife.com/conversions/PJC3-85PR696968-fullhd_w1920_h1080_q75-switch2blueynamco-1775828171.png",
+   "https://images.todoconsolas.com/specific_photos/1600/263910-specific_photo1.jpg?20260917092804"
+  ],
+  "precio_ref": 34.7,
+  "ref": "historial",
+  "descuento": 43,
+  "otras": [
+   [
+    "TodoConsolas",
+    19.95
+   ],
+   [
+    "Xtralife",
+    19.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T17:33:40.962554+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    26.99
+   ],
+   [
+    "2026-12-07",
+    38.99
+   ],
+   [
+    "2026-12-07",
+    29.9
+   ],
+   [
+    "2026-12-09",
+    38.99
+   ],
+   [
+    "2026-12-09",
+    34.7
+   ],
+   [
+    "2026-12-11",
+    24.9
+   ],
+   [
+    "2026-12-13",
+    20.58
+   ],
+   [
+    "2026-12-15",
+    41.99
+   ],
+   [
+    "2026-12-17",
+    38.8
+   ],
+   [
+    "2026-12-18",
+    38.99
+   ],
+   [
+    "2026-12-21",
+    26.99
+   ],
+   [
+    "2026-12-21",
+    23.99
+   ],
+   [
+    "2026-12-22",
+    38.99
+   ],
+   [
+    "2026-12-22",
+    19.99
+   ],
+   [
+    "2026-12-24",
+    38.99
+   ],
+   [
+    "2026-12-24",
+    19.9
+   ]
+  ],
+  "ahorro": 14.8,
+  "puntos": 118.7
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "70284",
   "titulo": "No Man's Sky",
@@ -16956,6 +17095,50 @@
    ]
   ],
   "ahorro": 12.0,
+  "puntos": 115.4
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1668762",
+  "titulo": "Monitor gaming - Gigabyte MO27Q28GR, 27 \" WQHD, 280 Hz, 0.03 ms, OLED, Altura ajustable, Altavoces integrados, Negro",
+  "precio": 499.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668762)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-gigabyte-mo27q28gr-27-wqhd-280-hz-003-ms-oled-altura-ajustable-altavoces-incorporados-negro-1668762.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178984644/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "4719331876524",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c2ee12f8",
+  "slug": "monitor-gaming-gigabyte-mo27q28gr-27-wqhd-280-hz-0-03-ms-ole-c2ee12f8",
+  "precio_ref": 649.0,
+  "ref": "historial",
+  "descuento": 23,
+  "minimo_historico": true,
+  "visto": "2026-12-24T17:33:40.948006+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    649.0
+   ],
+   [
+    "2026-12-13",
+    536.36
+   ],
+   [
+    "2026-12-15",
+    649.0
+   ],
+   [
+    "2026-12-24",
+    499.0
+   ]
+  ],
+  "ahorro": 150.0,
   "puntos": 115.4
  },
  {
@@ -31292,6 +31475,50 @@
   "puntos": 88.1
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1678721",
+  "titulo": "Monitor gaming - Lenovo Legion 27-2c, 27\" Full-HD, 280 Hz, 0.5 ms, VA, AMD FreeSync™ Premium, Negro",
+  "precio": 154.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1678721)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-lenovo-legion-27-2c-27-full-hd-280-hz-05-ms-va-amd-freesynctm-premium-negro-1678721.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_188993532/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0199273576081",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f52ea827",
+  "slug": "monitor-gaming-lenovo-legion-27-2c-27-full-hd-280-hz-0-5-ms-f52ea827",
+  "precio_ref": 199.0,
+  "ref": "historial",
+  "descuento": 23,
+  "minimo_historico": true,
+  "visto": "2026-12-24T17:33:40.956084+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    199.0
+   ],
+   [
+    "2026-12-13",
+    164.46
+   ],
+   [
+    "2026-12-15",
+    199.0
+   ],
+   [
+    "2026-12-24",
+    154.0
+   ]
+  ],
+  "ahorro": 45.0,
+  "puntos": 88.1
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "76691",
   "titulo": "Volante T128 Thrustmaster Force Feedback + Pedales PS5/PS4/PC Licenciado",
@@ -33285,6 +33512,112 @@
   ],
   "ahorro": 25.0,
   "puntos": 84.7
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1670319",
+  "titulo": "Nintendo Switch 2 The Crew Motorfest (Game Key Card)",
+  "precio": 24.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1670319)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-the-crew-motorfest-game-key-card-1670319.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180161567/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "3307216315216",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fa9aa7fb",
+  "slug": "nintendo-switch-2-the-crew-motorfest-game-key-card-fa9aa7fb",
+  "fotos": [
+   "https://static.xtralife.com/conversions/JQC0-P6R3720626-fullhd_w1920_h1080_q75-switch2thecrewmotorfest-1789655504.png",
+   "https://images.todoconsolas.com/specific_photos/1600/272584-specific_photo1.jpg?20260831095510"
+  ],
+  "precio_ref": 36.9,
+  "ref": "historial",
+  "descuento": 33,
+  "otras": [
+   [
+    "Xtralife",
+    28.95
+   ],
+   [
+    "TodoConsolas",
+    29.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T17:33:40.972296+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    36.99
+   ],
+   [
+    "2026-12-07",
+    48.99
+   ],
+   [
+    "2026-12-07",
+    36.9
+   ],
+   [
+    "2026-12-09",
+    40.99
+   ],
+   [
+    "2026-12-09",
+    36.99
+   ],
+   [
+    "2026-12-11",
+    36.9
+   ],
+   [
+    "2026-12-13",
+    30.5
+   ],
+   [
+    "2026-12-15",
+    51.99
+   ],
+   [
+    "2026-12-17",
+    40.4
+   ],
+   [
+    "2026-12-18",
+    40.99
+   ],
+   [
+    "2026-12-21",
+    31.99
+   ],
+   [
+    "2026-12-21",
+    27.99
+   ],
+   [
+    "2026-12-22",
+    25.6
+   ],
+   [
+    "2026-12-23",
+    25.99
+   ],
+   [
+    "2026-12-24",
+    27.99
+   ],
+   [
+    "2026-12-24",
+    24.9
+   ]
+  ],
+  "ahorro": 12.0,
+  "puntos": 84.6
  },
  {
   "tienda": "Xtralife",
@@ -49266,7 +49599,6 @@
   "clave": "96193efe",
   "slug": "marvel-cosmic-invasion-96193efe",
   "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_165794739/fee_1500_1500_png",
    "https://images.todoconsolas.com/specific_photos/1600/251640-specific_photo1.jpg?20260108113507"
   ],
   "precio_ref": 44.95,
@@ -52792,55 +53124,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "112385",
-  "titulo": "The Elder Scrolls IV Oblivion: Remastered Edición Deluxe",
-  "precio": 49.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-112385)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthe-elder-scrolls-iv-oblivion-remastered-edicion-deluxe%2F112385)",
-  "precio_antes": 64.95,
-  "imagen": "https://static.xtralife.com/conversions/PJCD-P4K0709694-fullhd_w1920_h1080_q75-switch2tesivo-1784013132.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "0196388816910",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ec63f858",
-  "slug": "the-elder-scrolls-iv-oblivion-remastered-edicion-deluxe-ec63f858",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180483900/fee_1500_1500_png"
-  ],
-  "precio_ref": 64.95,
-  "ref": "pvp",
-  "descuento": 23,
-  "otras": [
-   [
-    "MediaMarkt",
-    59.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-24T13:18:26.039200+00:00",
-  "desde": "2026-12-24",
-  "historial": [
-   [
-    "2026-12-04",
-    64.95
-   ],
-   [
-    "2026-12-21",
-    59.95
-   ],
-   [
-    "2026-12-24",
-    49.95
-   ]
-  ],
-  "ahorro": 15.0,
-  "puntos": 63.8
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "89741",
   "titulo": "Quake II",
   "precio": 49.95,
@@ -54688,6 +54971,76 @@
   ],
   "ahorro": 14.64,
   "puntos": 60.5
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1681360",
+  "titulo": "Auriculares gaming - Turtle Beach Stealth 700 Gen 3, Transductores de 60mm, Tecnología inalámbrica 2.4 GHz, Micrófono con reducción ruido, Negro",
+  "precio": 166.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1681360)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-turtle-beach-stealth-700-gen-3-transductores-de-60mm-tecnologia-inalambrica-de-24-ghz-microfono-con-reduccion-de-ruido-negro-1681360.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_191628807/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0731855051021",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "305708a6",
+  "slug": "auriculares-gaming-turtle-beach-stealth-700-gen-3-transducto-305708a6",
+  "fotos": [
+   "https://static.xtralife.com/conversions/Y3C6-KR81644755-fullhd_w1920_h1080_q75-stealth-700-gen-3-black-headset-portada-1747237403.png"
+  ],
+  "precio_ref": 199.99,
+  "ref": "tienda",
+  "descuento": 17,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    199.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T17:33:40.957688+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-18",
+    179.0
+   ],
+   [
+    "2026-12-21",
+    166.0
+   ],
+   [
+    "2026-12-22",
+    169.0
+   ],
+   [
+    "2026-12-22",
+    166.0
+   ],
+   [
+    "2026-12-23",
+    169.0
+   ],
+   [
+    "2026-12-23",
+    166.0
+   ],
+   [
+    "2026-12-24",
+    169.0
+   ],
+   [
+    "2026-12-24",
+    166.0
+   ]
+  ],
+  "ahorro": 33.99,
+  "puntos": 60.4
  },
  {
   "tienda": "Wakkap",
@@ -69921,6 +70274,83 @@
   "puntos": 48.3
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1673205",
+  "titulo": "XBOX Series X Way of the Hunter 2",
+  "precio": 27.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1673205)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_xbox-series-x-way-of-the-hunter-2-1673205.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_182812449/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Xbox Series",
+  "ean": "9120131605552",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "07359d0c",
+  "slug": "xbox-series-x-way-of-the-hunter-2-07359d0c",
+  "fotos": [
+   "https://static.xtralife.com/conversions/0MCP-5JKQ711824-fullhd_w1920_h1080_q75-xboxwayofthehunter2-1785399291.png"
+  ],
+  "precio_ref": 35.9,
+  "ref": "historial",
+  "descuento": 22,
+  "otras": [
+   [
+    "Xtralife",
+    39.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T17:33:40.963916+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    37.99
+   ],
+   [
+    "2026-12-07",
+    35.9
+   ],
+   [
+    "2026-12-09",
+    35.99
+   ],
+   [
+    "2026-12-11",
+    35.9
+   ],
+   [
+    "2026-12-13",
+    29.67
+   ],
+   [
+    "2026-12-15",
+    35.9
+   ],
+   [
+    "2026-12-16",
+    35.99
+   ],
+   [
+    "2026-12-21",
+    27.99
+   ],
+   [
+    "2026-12-24",
+    31.99
+   ],
+   [
+    "2026-12-24",
+    27.9
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 48.3
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "96076",
   "titulo": "CYGNI All Guns Blazing",
@@ -71733,6 +72163,48 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "66667",
+  "titulo": "Ninja Gaiden Master Collection - Import - Asia",
+  "precio": 39.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-66667)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fninja-gaiden-master-collection-import-asia%2F66667)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/ZJCQ-J901699832-fullhd_w1920_h1080_q75-ninja-gaiden-ps4-portada-1777301122.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "4710782158245",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4edd3c3c",
+  "slug": "ninja-gaiden-master-collection-import-asia-4edd3c3c",
+  "fotos": [
+   "https://assets.wakkap.com/image/624ebab54a679d000e626761/61p3v9bg2el--sl1000-.jpg"
+  ],
+  "precio_ref": 49.9,
+  "ref": "tienda",
+  "descuento": 20,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    49.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T17:33:40.691594+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-24",
+    39.95
+   ]
+  ],
+  "ahorro": 9.95,
+  "puntos": 47.9
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "79288",
   "titulo": "Art of Rally Edición Deluxe",
   "precio": 22.95,
@@ -73131,6 +73603,79 @@
    ]
   ],
   "ahorro": 9.09,
+  "puntos": 46.2
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1675795",
+  "titulo": "PS5 Anomalith",
+  "precio": 44.5,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1675795)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-anomalith-1675795.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_184729925/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0810100868659",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "16f3cac4",
+  "slug": "ps5-anomalith-16f3cac4",
+  "fotos": [
+   "https://images.todoconsolas.com/specific_photos/1600/277539-specific_photo1.jpg?20260908112123"
+  ],
+  "precio_ref": 54.9,
+  "ref": "historial",
+  "descuento": 19,
+  "otras": [
+   [
+    "TodoConsolas",
+    53.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T17:33:40.964052+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    54.99
+   ],
+   [
+    "2026-12-11",
+    54.9
+   ],
+   [
+    "2026-12-13",
+    45.37
+   ],
+   [
+    "2026-12-15",
+    54.9
+   ],
+   [
+    "2026-12-15",
+    61.99
+   ],
+   [
+    "2026-12-16",
+    54.99
+   ],
+   [
+    "2026-12-21",
+    50.0
+   ],
+   [
+    "2026-12-22",
+    49.99
+   ],
+   [
+    "2026-12-24",
+    44.5
+   ]
+  ],
+  "ahorro": 10.4,
   "puntos": 46.2
  },
  {
@@ -83936,53 +84481,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "102410",
-  "titulo": "Hell is Us",
-  "precio": 49.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-102410)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fhell-is-us%2F102410)",
-  "precio_antes": 54.95,
-  "imagen": "https://static.xtralife.com/conversions/2MC4-7J25660646-fullhd_w1920_h1080_q75-hellisus-ps5-1756220678.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "3665962030150",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8e62d751",
-  "slug": "hell-is-us-8e62d751",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_151328840/fee_1500_1500_png",
-   "https://assets.wakkap.com/image/689afdec02205ea480b988e2/ps5shiu.jpg"
-  ],
-  "precio_ref": 59.9,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    59.9
-   ],
-   [
-    "MediaMarkt",
-    59.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T06:07:38.935320+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    49.95
-   ]
-  ],
-  "ahorro": 9.95,
-  "puntos": 40.7
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "109076",
   "titulo": "Asdivine Dios (Limited Run #374) Imp USA",
   "precio": 49.95,
@@ -87548,7 +88046,8 @@
   "clave": "13ef2abf",
   "slug": "marvel-s-spider-man-2-ps5-sp-13ef2abf",
   "fotos": [
-   "https://static.xtralife.com/conversions/JQC5-Q2XP652631-fullhd_w1920_h1080_q75-s5spm2-p-1751874805.png"
+   "https://static.xtralife.com/conversions/JQC5-Q2XP652631-fullhd_w1920_h1080_q75-s5spm2-p-1751874805.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_107033224/fee_1500_1500_png"
   ],
   "precio_ref": 47.95,
   "ref": "historial",
@@ -108554,6 +109053,48 @@
   "puntos": 23.5
  },
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_69a16c8a8ab2670012ae8aa5",
+  "titulo": "Shadow Gambit The Cursed Crew Complete Edition Limited Edition - PS5 - Limited Edition",
+  "precio": 34.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998487938&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/69a16c898ab2670012ae8aa4/sga-mockup-2d-ps5-pegi.png",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "4262460628798",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "28976913",
+  "slug": "shadow-gambit-the-cursed-crew-complete-edition-limited-editi-28976913",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172216754/fee_1500_1500_png"
+  ],
+  "precio_ref": 39.99,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    39.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T17:33:41.056898+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    34.9
+   ]
+  ],
+  "ahorro": 5.09,
+  "puntos": 23.5
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "68182",
   "titulo": "Minecraft Dungeons Edición Ultimate",
@@ -110544,6 +111085,57 @@
   ],
   "ahorro": 4.95,
   "puntos": 21.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "98785",
+  "titulo": "Black Myth: Wukong",
+  "precio": 49.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-98785)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fblack-myth-wukong%2F98785)",
+  "precio_antes": 54.95,
+  "imagen": "https://static.xtralife.com/conversions/JQC5-NQR5594288-fullhd_w1920_h1080_q75-black-myth-wukong-portada-ps5-1731061605.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5056635611802",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fb3f8207",
+  "slug": "black-myth-wukong-fb3f8207",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_146173704/fee_1500_1500_png",
+   "https://assets.wakkap.com/image/671623f88b093c0016290bd5/wukong.png"
+  ],
+  "precio_ref": 55.9,
+  "ref": "tienda",
+  "descuento": 11,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    55.9
+   ],
+   [
+    "TodoConsolas",
+    59.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T17:33:40.856567+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    54.95
+   ],
+   [
+    "2026-12-24",
+    49.95
+   ]
+  ],
+  "ahorro": 5.95,
+  "puntos": 21.3
  },
  {
   "tienda": "Wakkap",
@@ -124020,5 +124612,75 @@
   ],
   "ahorro": 1.91,
   "puntos": 10.7
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1598709",
+  "titulo": "Protector Pantalla Nintendo Switch 2 - Ardistel Blackfire Tempered glass screen protector 9H, Transparente",
+  "precio": 5.39,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1598709)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_protector-pantalla-ardistel-blackfire-tempered-glass-screen-protector-9h-para-nintendo-switch-2-transparente-1598709.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_152496736/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "8431305034117",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1a34f1c0",
+  "slug": "protector-pantalla-nintendo-switch-2-ardistel-blackfire-temp-1a34f1c0",
+  "fotos": [
+   "https://static.xtralife.com/conversions/RJC8-W31K643503-fullhd_w1920_h1080_q75-protectorblackfire2-1746432257.png"
+  ],
+  "precio_ref": 5.99,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    5.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-24T17:33:40.974565+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    5.49
+   ],
+   [
+    "2026-12-05",
+    5.39
+   ],
+   [
+    "2026-12-10",
+    5.49
+   ],
+   [
+    "2026-12-10",
+    5.39
+   ],
+   [
+    "2026-12-11",
+    5.49
+   ],
+   [
+    "2026-12-16",
+    5.59
+   ],
+   [
+    "2026-12-23",
+    5.49
+   ],
+   [
+    "2026-12-24",
+    5.39
+   ]
+  ],
+  "ahorro": 0.6,
+  "puntos": 4.7
  }
 ]
