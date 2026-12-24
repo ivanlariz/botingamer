@@ -975,6 +975,38 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "74666",
+  "titulo": "Potion Permit",
+  "precio": 13.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-74666)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fpotion-permit%2F74666)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/MYC3-KR9Q401851-fullhd_w1920_h1080_q75-potionpermitswitchpng-1655385628.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5060690796107",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "427ce31b",
+  "slug": "potion-permit-427ce31b",
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 60,
+  "minimo_historico": false,
+  "visto": "2026-12-24T08:18:30.510275+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    13.99
+   ]
+  ],
+  "ahorro": 20.96,
+  "puntos": 185.4
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "79273",
   "titulo": "Los Pitufos Kart",
   "precio": 13.99,
@@ -1008,39 +1040,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-23T21:18:35.489276+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    13.99
-   ]
-  ],
-  "ahorro": 20.96,
-  "puntos": 185.4
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "74666",
-  "titulo": "Potion Permit",
-  "precio": 13.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-74666)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fpotion-permit%2F74666)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/MYC3-KR9Q401851-fullhd_w1920_h1080_q75-potionpermitswitchpng-1655385628.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5060690796107",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "427ce31b",
-  "slug": "potion-permit-427ce31b",
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 60,
-  "minimo_historico": false,
-  "visto": "2026-12-24T08:18:30.510275+00:00",
+  "visto": "2026-12-24T09:21:32.720744+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -5830,48 +5830,6 @@
   "puntos": 148.0
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555439732",
-  "titulo": "NBA 2K27 PS5 (SP)",
-  "precio": 39.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=45369872383&a=1306523&m=106903",
-  "precio_antes": 69.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/273695-specific_photo1.jpg?20260723140221",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5026555439732",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d08abaa3",
-  "slug": "nba-2k27-ps5-sp-d08abaa3",
-  "fotos": [
-   "https://static.xtralife.com/conversions/XJC2-9723710599-fullhd_w1920_h1080_q75-ps5nba2k27-1784812830.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180751316/fee_1500_1500_png"
-  ],
-  "precio_ref": 69.95,
-  "ref": "pvp",
-  "descuento": 43,
-  "otras": [
-   [
-    "Wakkap",
-    49.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T21:18:35.733198+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    39.95
-   ]
-  ],
-  "ahorro": 30.0,
-  "puntos": 147.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "26236",
   "titulo": "Figuras God of War Pack Ultimate Kratos & Atreus (13-18 cm)",
@@ -6080,6 +6038,48 @@
    ]
   ],
   "ahorro": 30.05,
+  "puntos": 147.7
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555439732",
+  "titulo": "NBA 2K27 PS5 (SP)",
+  "precio": 39.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=45369872383&a=1306523&m=106903",
+  "precio_antes": 69.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/273695-specific_photo1.jpg?20260723140221",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5026555439732",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d08abaa3",
+  "slug": "nba-2k27-ps5-sp-d08abaa3",
+  "fotos": [
+   "https://static.xtralife.com/conversions/XJC2-9723710599-fullhd_w1920_h1080_q75-ps5nba2k27-1784812830.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180751316/fee_1500_1500_png"
+  ],
+  "precio_ref": 69.95,
+  "ref": "pvp",
+  "descuento": 43,
+  "otras": [
+   [
+    "Wakkap",
+    49.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T09:21:32.946101+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    39.95
+   ]
+  ],
+  "ahorro": 30.0,
   "puntos": 147.7
  },
  {
@@ -24510,38 +24510,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "65576",
-  "titulo": "Auriculares Gaming F.R.E.Q. 4 Negros",
-  "precio": 39.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-65576)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-gaming-freq-4-negros%2F65576)",
-  "precio_antes": 59.99,
-  "imagen": "https://static.xtralife.com/conversions/0MCD-154K309071-fullhd_w1920_h1080_q75-auricularesfreq401-1612874145.png",
-  "categoria": "Accesorios",
-  "plataforma": "PC",
-  "ean": "4897093960207",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "77b0bed4",
-  "slug": "auriculares-gaming-f-r-e-q-4-negros-77b0bed4",
-  "precio_ref": 59.99,
-  "ref": "pvp",
-  "descuento": 33,
-  "minimo_historico": false,
-  "visto": "2026-12-24T09:18:21.099894+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    39.99
-   ]
-  ],
-  "ahorro": 20.0,
-  "puntos": 100.5
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "102456",
   "titulo": "Juego de Mesa Sniper Elite The Board Game Starter (Español)",
   "precio": 39.99,
@@ -26151,6 +26119,48 @@
    [
     "2026-12-21",
     19.99
+   ]
+  ],
+  "ahorro": 12.0,
+  "puntos": 97.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5061125540050",
+  "titulo": "The Walking Dead Streets of Survival Deluxe Edition PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46004296287&a=1306523&m=106903",
+  "precio_antes": 31.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/278084-specific_photo1.jpg?20260915090843",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5061125540050",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a79eacf9",
+  "slug": "the-walking-dead-streets-of-survival-deluxe-edition-ps5-sp-a79eacf9",
+  "fotos": [
+   "https://static.xtralife.com/conversions/4MC2-P9YQ720573-fullhd_w1920_h1080_q75-ps5walkingdead-1789646215.png",
+   "https://assets.wakkap.com/image/6aa961c34e68165815feadf9/twd-sos-deluxe-2d-packshot-nsw-pegi.png"
+  ],
+  "precio_ref": 31.95,
+  "ref": "pvp",
+  "descuento": 38,
+  "otras": [
+   [
+    "Xtralife",
+    19.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T09:21:32.946548+00:00",
+  "desde": "2026-12-16",
+  "historial": [
+   [
+    "2026-12-16",
+    19.95
    ]
   ],
   "ahorro": 12.0,
@@ -81639,48 +81649,6 @@
   "puntos": 42.2
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635617996",
-  "titulo": "Mortal Kombat: Legacy Kollection PS5 (SP)",
-  "precio": 34.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41970463194&a=1306523&m=106903",
-  "precio_antes": 42.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/241285-specific_photo1.jpg?20251226112044",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635617996",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b5c5fa93",
-  "slug": "mortal-kombat-legacy-kollection-ps5-sp-b5c5fa93",
-  "fotos": [
-   "https://static.xtralife.com/conversions/2MC4-XY75656224-fullhd_w1920_h1080_q75-mortal-kombat-legacy-kollection-st-ps5-1753784794.png",
-   "https://assets.wakkap.com/image/6888a543952d19c619966a5e/ydray-ps5-mortal-kombat-day1-pegi.png"
-  ],
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T21:18:35.724290+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    34.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 41.7
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1668046",
   "titulo": "PS4 Toaplan Arcade Garage: Flying Fire Shark",
@@ -82029,6 +81997,48 @@
    ]
   ],
   "ahorro": 7.04,
+  "puntos": 41.7
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635617996",
+  "titulo": "Mortal Kombat: Legacy Kollection PS5 (SP)",
+  "precio": 34.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41970463194&a=1306523&m=106903",
+  "precio_antes": 42.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/241285-specific_photo1.jpg?20251226112044",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635617996",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b5c5fa93",
+  "slug": "mortal-kombat-legacy-kollection-ps5-sp-b5c5fa93",
+  "fotos": [
+   "https://static.xtralife.com/conversions/2MC4-XY75656224-fullhd_w1920_h1080_q75-mortal-kombat-legacy-kollection-st-ps5-1753784794.png",
+   "https://assets.wakkap.com/image/6888a543952d19c619966a5e/ydray-ps5-mortal-kombat-day1-pegi.png"
+  ],
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T09:21:32.938146+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    34.95
+   ]
+  ],
+  "ahorro": 8.0,
   "puntos": 41.7
  },
  {
