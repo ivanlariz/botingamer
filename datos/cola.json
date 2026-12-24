@@ -1,53 +1,5 @@
 [
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1488463",
-  "titulo": "Tarjeta de expansión - Seagate, 1 TB, Para Xbox Series X/S, Lectura 300 M/s, Cubierta protectora, Negro",
-  "precio": 279.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1488463)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_expansi%25C3%25B3n-de-almacenamiento-interno-seagate-stjr1000400-para-xbox-series-x-s-1tb-pcie-gen4x2-nvme-negro-1488463.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_85093441/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Xbox Series",
-  "ean": "8719706023757",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8e14b91f",
-  "slug": "tarjeta-de-expansion-seagate-1-tb-para-xbox-series-x-s-lectu-8e14b91f",
-  "precio_ref": 514.0,
-  "ref": "historial",
-  "descuento": 46,
-  "minimo_historico": true,
-  "visto": "2026-12-24T21:25:01.727500+00:00",
-  "desde": "2026-12-17",
-  "historial": [
-   [
-    "2026-12-04",
-    514.0
-   ],
-   [
-    "2026-12-12",
-    572.0
-   ],
-   [
-    "2026-12-13",
-    472.73
-   ],
-   [
-    "2026-12-15",
-    572.0
-   ],
-   [
-    "2026-12-17",
-    279.0
-   ]
-  ],
-  "ahorro": 235.0,
-  "puntos": 251.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "94508",
   "titulo": "Assault Suits Valken DECLASSIFIED Standard Edition",
@@ -1266,7 +1218,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-24T09:48:16.194975+00:00",
+  "visto": "2026-12-24T21:49:01.248440+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1636,52 +1588,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "79165",
-  "titulo": "Alchemic Cutie",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79165)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Falchemic-cutie%2F79165)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/ZJC2-08N3448970-fullhd_w1920_h1080_q75-s4alchemiccutiecover-1683286390.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5056280435198",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2068b9ec",
-  "slug": "alchemic-cutie-2068b9ec",
-  "fotos": [
-   "https://assets.wakkap.com/image/6454cdcd17577f4980c3bd78/ps4-alchemiccutie.png",
-   "https://images.todoconsolas.com/specific_photos/1600/177355-specific_photo1.jpg?20260224113402"
-  ],
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 57,
-  "otras": [
-   [
-    "TodoConsolas",
-    22.95
-   ],
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T09:48:16.255752+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 19.96,
-  "puntos": 173.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "80777",
   "titulo": "Super Crazy Rhythm Castle",
   "precio": 14.99,
@@ -1894,6 +1800,52 @@
   "descuento": 57,
   "minimo_historico": false,
   "visto": "2026-12-24T20:48:19.791243+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 19.96,
+  "puntos": 173.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "79165",
+  "titulo": "Alchemic Cutie",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79165)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Falchemic-cutie%2F79165)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/ZJC2-08N3448970-fullhd_w1920_h1080_q75-s4alchemiccutiecover-1683286390.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5056280435198",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2068b9ec",
+  "slug": "alchemic-cutie-2068b9ec",
+  "fotos": [
+   "https://assets.wakkap.com/image/6454cdcd17577f4980c3bd78/ps4-alchemiccutie.png",
+   "https://images.todoconsolas.com/specific_photos/1600/177355-specific_photo1.jpg?20260224113402"
+  ],
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 57,
+  "otras": [
+   [
+    "TodoConsolas",
+    22.95
+   ],
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-24T21:49:01.325668+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -27492,6 +27444,58 @@
   ],
   "ahorro": 23.76,
   "puntos": 93.1
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1610393",
+  "titulo": "Monitor gaming - ASUS ROG Strix XG32WCMS, 31.5\" WQHD, 280 Hz, 1 ms, VA, Curvo, Altura Ajustable, Freesync, HDR, Negro",
+  "precio": 316.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1610393)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-asus-rog-strix-xg32wcms-315-wqhd-280-hz-1-ms-va-curvo-altura-ajustable-freesync-hdr-negro-1610393.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_165979122/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "4711387497104",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5ef74b16",
+  "slug": "monitor-gaming-asus-rog-strix-xg32wcms-31-5-wqhd-280-hz-1-ms-5ef74b16",
+  "precio_ref": 399.0,
+  "ref": "historial",
+  "descuento": 21,
+  "minimo_historico": true,
+  "visto": "2026-12-24T21:49:01.567830+00:00",
+  "desde": "2026-12-17",
+  "historial": [
+   [
+    "2026-12-04",
+    399.0
+   ],
+   [
+    "2026-12-11",
+    459.0
+   ],
+   [
+    "2026-12-13",
+    379.34
+   ],
+   [
+    "2026-12-15",
+    459.0
+   ],
+   [
+    "2026-12-16",
+    399.0
+   ],
+   [
+    "2026-12-17",
+    316.0
+   ]
+  ],
+  "ahorro": 83.0,
+  "puntos": 93.0
  },
  {
   "tienda": "Xtralife",
@@ -68740,58 +68744,6 @@
   "puntos": 50.4
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1674606",
-  "titulo": "Auriculares gaming - Turtle Beach Recon 70 Pacific Skyline Wired Headset, Sonido envolvente, Ligeros, Cable de 1.2m, Mini-Jack 3.5mm,",
-  "precio": 26.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1674606)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wired-headset-sonido-envolvente-ligeros-cable-de-12m-mini-jack-35mm-pacific-skyline-1674606.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_188565214/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0840454405651",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5cb26a64",
-  "slug": "auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wir-5cb26a64",
-  "precio_ref": 34.9,
-  "ref": "historial",
-  "descuento": 23,
-  "minimo_historico": true,
-  "visto": "2026-12-24T09:48:16.449655+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-04",
-    34.99
-   ],
-   [
-    "2026-12-11",
-    34.9
-   ],
-   [
-    "2026-12-13",
-    28.84
-   ],
-   [
-    "2026-12-15",
-    34.9
-   ],
-   [
-    "2026-12-16",
-    34.99
-   ],
-   [
-    "2026-12-22",
-    26.99
-   ]
-  ],
-  "ahorro": 7.91,
-  "puntos": 50.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "75685",
   "titulo": "Train Sim World 3",
@@ -68831,6 +68783,58 @@
    ]
   ],
   "ahorro": 9.95,
+  "puntos": 50.3
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1674606",
+  "titulo": "Auriculares gaming - Turtle Beach Recon 70 Pacific Skyline Wired Headset, Sonido envolvente, Ligeros, Cable de 1.2m, Mini-Jack 3.5mm,",
+  "precio": 26.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1674606)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wired-headset-sonido-envolvente-ligeros-cable-de-12m-mini-jack-35mm-pacific-skyline-1674606.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_188565214/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0840454405651",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5cb26a64",
+  "slug": "auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wir-5cb26a64",
+  "precio_ref": 34.9,
+  "ref": "historial",
+  "descuento": 23,
+  "minimo_historico": true,
+  "visto": "2026-12-24T21:49:01.554713+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-04",
+    34.99
+   ],
+   [
+    "2026-12-11",
+    34.9
+   ],
+   [
+    "2026-12-13",
+    28.84
+   ],
+   [
+    "2026-12-15",
+    34.9
+   ],
+   [
+    "2026-12-16",
+    34.99
+   ],
+   [
+    "2026-12-22",
+    26.99
+   ]
+  ],
+  "ahorro": 7.91,
   "puntos": 50.3
  },
  {
@@ -86137,65 +86141,6 @@
   "puntos": 39.4
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1670687",
-  "titulo": "Nintendo Switch Unicorn Academy: Island of Magic",
-  "precio": 29.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1670687)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-unicorn-academy-island-of-magic-1670687.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179682686/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "8721161648796",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "24b2b7ea",
-  "slug": "nintendo-switch-unicorn-academy-island-of-magic-24b2b7ea",
-  "fotos": [
-   "https://static.xtralife.com/conversions/D9C7-3DNJ708413-fullhd_w1920_h1080_q75-switchacademiaunicornio-1782979091.png"
-  ],
-  "precio_ref": 36.9,
-  "ref": "historial",
-  "descuento": 19,
-  "minimo_historico": true,
-  "visto": "2026-12-24T09:48:16.454713+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-04",
-    36.99
-   ],
-   [
-    "2026-12-11",
-    36.9
-   ],
-   [
-    "2026-12-13",
-    30.5
-   ],
-   [
-    "2026-12-15",
-    36.9
-   ],
-   [
-    "2026-12-15",
-    39.99
-   ],
-   [
-    "2026-12-16",
-    30.99
-   ],
-   [
-    "2026-12-22",
-    29.99
-   ]
-  ],
-  "ahorro": 6.91,
-  "puntos": 39.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "78846",
   "titulo": "Shame Legacy - The Cult Edition",
@@ -86234,6 +86179,65 @@
    ]
   ],
   "ahorro": 4.96,
+  "puntos": 39.3
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1670687",
+  "titulo": "Nintendo Switch Unicorn Academy: Island of Magic",
+  "precio": 29.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1670687)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-unicorn-academy-island-of-magic-1670687.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179682686/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "8721161648796",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "24b2b7ea",
+  "slug": "nintendo-switch-unicorn-academy-island-of-magic-24b2b7ea",
+  "fotos": [
+   "https://static.xtralife.com/conversions/D9C7-3DNJ708413-fullhd_w1920_h1080_q75-switchacademiaunicornio-1782979091.png"
+  ],
+  "precio_ref": 36.9,
+  "ref": "historial",
+  "descuento": 19,
+  "minimo_historico": true,
+  "visto": "2026-12-24T21:49:01.570236+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-04",
+    36.99
+   ],
+   [
+    "2026-12-11",
+    36.9
+   ],
+   [
+    "2026-12-13",
+    30.5
+   ],
+   [
+    "2026-12-15",
+    36.9
+   ],
+   [
+    "2026-12-15",
+    39.99
+   ],
+   [
+    "2026-12-16",
+    30.99
+   ],
+   [
+    "2026-12-22",
+    29.99
+   ]
+  ],
+  "ahorro": 6.91,
   "puntos": 39.3
  },
  {
