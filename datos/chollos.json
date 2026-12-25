@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3307215889336",
+  "titulo": "Rainbow Six Siege Xbox One (SP)",
+  "precio": 7.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546759&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/44683-specific_photo1.jpg?20261203155258",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox One",
+  "ean": "3307215889336",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a5659893",
+  "slug": "rainbow-six-siege-xbox-one-sp-a5659893",
+  "fotos": [
+   "https://static.xtralife.com/conversions/V2MC-KJKK64026-fullhd_w1920_h1080_q75-V2MCKJKK64026-original-portada16335-1537513058.png"
+  ],
+  "precio_ref": 19.99,
+  "ref": "tienda",
+  "descuento": 60,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    19.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T07:33:39.462637+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 12.04,
+  "puntos": 154.1,
+  "publicado": "2026-12-25T17:19:03.717454+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "60836",
   "titulo": "RICO",
@@ -18054,32 +18091,5 @@
   "ahorro": 22.0,
   "puntos": 172.5,
   "publicado": "2026-12-10T22:48:40.587395+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "4020628538187",
-  "titulo": "Hot Wheels Infinite Rush PS5 (SP)",
-  "precio": 34.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-ps5%2F205255-hot_wheels_infinite_rush_ps5_sp_269644-4020628538187.html",
-  "precio_antes": 42.95,
-  "imagen": "https://www.todoconsolas.com/417868-large_default/hot_wheels_infinite_rush_ps5_sp_269644.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "4020628538187",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a8543035",
-  "slug": "hot-wheels-infinite-rush-ps5-sp-a8543035",
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-10T19:18:04.344633+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 8.0,
-  "puntos": 33.4,
-  "publicado": "2026-12-10T22:02:56.703798+01:00"
  }
 ]
