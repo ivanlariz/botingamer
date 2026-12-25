@@ -1,38 +1,6 @@
 [
  {
   "tienda": "Xtralife",
-  "id_tienda": "74666",
-  "titulo": "Potion Permit",
-  "precio": 13.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-74666)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fpotion-permit%2F74666)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/MYC3-KR9Q401851-fullhd_w1920_h1080_q75-potionpermitswitchpng-1655385628.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5060690796107",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "427ce31b",
-  "slug": "potion-permit-427ce31b",
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 60,
-  "minimo_historico": false,
-  "visto": "2026-12-25T08:35:25.562346+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    13.99
-   ]
-  ],
-  "ahorro": 20.96,
-  "puntos": 185.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "79273",
   "titulo": "Los Pitufos Kart",
   "precio": 13.99,
@@ -31682,6 +31650,53 @@
    ]
   ],
   "ahorro": 30.05,
+  "puntos": 85.9
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1454648",
+  "titulo": "Ratón gaming - Corsair Harpoon Pro, 12000 DPI, RGB PRO, Negro",
+  "precio": 24.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1454648)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_rat%25C3%25B3n-corsair-ch-9301111-eu-harpoon-12000-dpi-rgb-pro-negro-1454648.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_93035424/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0840006606321",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ff27f6f5",
+  "slug": "raton-gaming-corsair-harpoon-pro-12000-dpi-rgb-pro-negro-ff27f6f5",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/1434438/CH-9301111-EU_IMG_DEF.jpg?v=638456407494300000",
+   "https://pcbox.vteximg.com.br/arquivos/ids/1434438/CH-9301111-EU_IMG_DEF.jpg?v=638456407494300000"
+  ],
+  "precio_ref": 37.49,
+  "ref": "tienda",
+  "descuento": 33,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "Beep",
+    37.49
+   ],
+   [
+    "PCbox",
+    37.49
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T17:48:14.181493+00:00",
+  "desde": "2026-12-17",
+  "historial": [
+   [
+    "2026-12-17",
+    24.99
+   ]
+  ],
+  "ahorro": 12.5,
   "puntos": 85.9
  },
  {
