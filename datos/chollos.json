@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_5efa105739ebfc001a46864b",
+  "titulo": "Persona 5 Royal - PS4 - Standard",
+  "precio": 29.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998479316&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/60612c5da19e3719726be50c/persona-5-royal-ps4.jpg",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "5055277036912",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b5bc4855",
+  "slug": "persona-5-royal-ps4-standard-b5bc4855",
+  "fotos": [
+   "https://static.xtralife.com/conversions/RJC5-K8W6267524-fullhd_w1920_h1080_q75-ps4-persona-5-royal-1596453430.png"
+  ],
+  "precio_ref": 54.95,
+  "ref": "tienda",
+  "descuento": 46,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    54.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T18:35:16.887919+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 25.05,
+  "puntos": 150.0,
+  "publicado": "2026-12-25T20:19:00.256076+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "68778",
   "titulo": "Beyond a Steel Sky Edición Utopía",
@@ -18096,39 +18133,5 @@
   "ahorro": 7.09,
   "puntos": 73.2,
   "publicado": "2026-12-11T09:33:12.984399+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1519855",
-  "titulo": "PS4 Disney Classic Games Collection: The Jungle Book, Aladdín & Lion King",
-  "precio": 14.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1519855)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-disney-classic-games-collection-the-jungle-book-aladdin-and-the-lion-king-1519855.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_87781284/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS4",
-  "ean": "5060760884581",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8dd10a6f",
-  "slug": "ps4-disney-classic-games-collection-the-jungle-book-aladdin-8dd10a6f",
-  "precio_ref": 34.9,
-  "ref": "tienda",
-  "descuento": 57,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-11T06:18:21.136826+00:00",
-  "desde": "2026-12-11",
-  "ahorro": 20.0,
-  "puntos": 173.5,
-  "publicado": "2026-12-11T09:02:51.810521+01:00"
  }
 ]
