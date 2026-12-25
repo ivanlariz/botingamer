@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "63024",
+  "titulo": "Avicii Invector Edición Encore + Contenido Adicional",
+  "precio": 10.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-63024)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Favicii-invector-edicion-encore-contenido-adicional%2F63024)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/4MCP-PW9D252482-fullhd_w1920_h1080_q75-ps4aviciiencore-1581954096.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5060188672555",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "41be475b",
+  "slug": "avicii-invector-edicion-encore-contenido-adicional-41be475b",
+  "fotos": [
+   "https://assets.wakkap.com/image/606139c7a19e37183dda4d51/ps4sain.jpg"
+  ],
+  "precio_ref": 28.9,
+  "ref": "tienda",
+  "descuento": 62,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    28.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T18:35:16.686677+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 17.95,
+  "puntos": 182.4,
+  "publicado": "2026-12-25T23:48:21.978086+01:00"
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_66d03ff43e0b744af6f98f1e",
   "titulo": "Fairy Tail 2 - PS5 - Standard",
@@ -18128,32 +18165,5 @@
   "ahorro": 7.0,
   "puntos": 31.6,
   "publicado": "2026-12-11T12:03:07.608484+01:00"
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B07KXQX3S3",
-  "titulo": "SANDISK Tarjeta microSD 128 GB, lectura hasta 100 MB/s, Super Mario",
-  "precio": 34.99,
-  "url_afiliado": "https://www.amazon.es/dp/B07KXQX3S3?tag=botingamer-21",
-  "precio_antes": 42.99,
-  "imagen": "https://m.media-amazon.com/images/I/810o-i5jpiL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "cfef9a6d",
-  "slug": "sandisk-tarjeta-microsd-128-gb-lectura-hasta-100-mb-s-super-cfef9a6d",
-  "precio_ref": 42.99,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-11T07:33:03.554915+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 8.0,
-  "puntos": 41.7,
-  "publicado": "2026-12-11T11:33:15.398580+01:00"
  }
 ]
