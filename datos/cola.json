@@ -1108,47 +1108,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "64365",
-  "titulo": "My Universe - Profe De Colegio",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64365)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmy-universe-profe-de-colegio%2F64365)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/Y3C1-85Z3275130-fullhd_w1920_h1080_q75-ps4profedecolegio-1602571295.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "3760156485867",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "eac7c897",
-  "slug": "my-universe-profe-de-colegio-eac7c897",
-  "fotos": [
-   "https://assets.wakkap.com/image/60613875a19e3719726bea0d/my-universe-profe-switch.jpg"
-  ],
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 57,
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T05:18:19.901749+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 19.96,
-  "puntos": 173.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "96088",
   "titulo": "Clash: Artifacts of Chaos (Zeno Edition)",
   "precio": 14.95,
@@ -1366,6 +1325,47 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-25T11:03:22.561251+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 19.96,
+  "puntos": 173.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "64365",
+  "titulo": "My Universe - Profe De Colegio",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64365)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmy-universe-profe-de-colegio%2F64365)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/Y3C1-85Z3275130-fullhd_w1920_h1080_q75-ps4profedecolegio-1602571295.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "3760156485867",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "eac7c897",
+  "slug": "my-universe-profe-de-colegio-eac7c897",
+  "fotos": [
+   "https://assets.wakkap.com/image/60613875a19e3719726bea0d/my-universe-profe-switch.jpg"
+  ],
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 57,
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T17:18:20.395006+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -2618,7 +2618,7 @@
   "ref": "pvp",
   "descuento": 44,
   "minimo_historico": false,
-  "visto": "2026-12-25T05:03:29.351868+00:00",
+  "visto": "2026-12-25T17:18:20.448145+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -4136,48 +4136,6 @@
   ],
   "ahorro": 31.0,
   "puntos": 152.5
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_5fd4b8d844353b0b8e3bb366",
-  "titulo": "Persona 5 Strikers - PS4 - Limited Edition",
-  "precio": 19.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998479837&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/60614330a19e3719726bee77/persona-5-scramble-switch.png",
-  "categoria": "game",
-  "plataforma": "PS4",
-  "ean": "5055277040100",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "50ab2a02",
-  "slug": "persona-5-strikers-ps4-limited-edition-50ab2a02",
-  "fotos": [
-   "https://static.xtralife.com/conversions/5RC8-XWRM296163-fullhd_w1920_h1080_q75-ps4persona5strikers-1607682983.png"
-  ],
-  "precio_ref": 39.95,
-  "ref": "tienda",
-  "descuento": 50,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    39.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T06:19:08.261214+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    19.9
-   ]
-  ],
-  "ahorro": 20.05,
-  "puntos": 152.3
  },
  {
   "tienda": "Xtralife",
@@ -34218,52 +34176,6 @@
   "puntos": 79.2
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5021290090866",
-  "titulo": "Final Fantasy VII Remake PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040554949&a=1306523&m=106903",
-  "precio_antes": 29.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/131218-specific_photo1.jpg?20251218082824",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5021290090866",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "29176c37",
-  "slug": "final-fantasy-vii-remake-ps5-sp-29176c37",
-  "fotos": [
-   "https://static.xtralife.com/conversions/98CX-QR2W311642-fullhd_w1920_h1080_q75-ps5finalfantasyviiremakeintergrade-1614338134.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_88796942/fee_1500_1500_png"
-  ],
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ],
-   [
-    "Wakkap",
-    24.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T05:18:20.198560+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    19.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 79.1
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "9024",
   "titulo": "Call of Duty: Modern Warfare 3",
@@ -34834,6 +34746,52 @@
    ],
    [
     "2026-12-23",
+    19.95
+   ]
+  ],
+  "ahorro": 10.0,
+  "puntos": 79.1
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5021290090866",
+  "titulo": "Final Fantasy VII Remake PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040554949&a=1306523&m=106903",
+  "precio_antes": 29.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/131218-specific_photo1.jpg?20251218082824",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5021290090866",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "29176c37",
+  "slug": "final-fantasy-vii-remake-ps5-sp-29176c37",
+  "fotos": [
+   "https://static.xtralife.com/conversions/98CX-QR2W311642-fullhd_w1920_h1080_q75-ps5finalfantasyviiremakeintergrade-1614338134.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_88796942/fee_1500_1500_png"
+  ],
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "otras": [
+   [
+    "Xtralife",
+    19.99
+   ],
+   [
+    "Wakkap",
+    24.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T17:18:20.638903+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
     19.95
    ]
   ],

@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_5fd4b8d844353b0b8e3bb366",
+  "titulo": "Persona 5 Strikers - PS4 - Limited Edition",
+  "precio": 19.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998479837&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/60614330a19e3719726bee77/persona-5-scramble-switch.png",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "5055277040100",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "50ab2a02",
+  "slug": "persona-5-strikers-ps4-limited-edition-50ab2a02",
+  "fotos": [
+   "https://static.xtralife.com/conversions/5RC8-XWRM296163-fullhd_w1920_h1080_q75-ps4persona5strikers-1607682983.png"
+  ],
+  "precio_ref": 39.95,
+  "ref": "tienda",
+  "descuento": 50,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    39.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T06:19:08.261214+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 20.05,
+  "puntos": 152.3,
+  "publicado": "2026-12-25T18:18:21.947123+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0GSW8D7HP",
   "titulo": "Resonance : A Plague Tale Legacy - PS5",
@@ -18067,32 +18104,5 @@
   "ahorro": 8.0,
   "puntos": 33.4,
   "publicado": "2026-12-10T23:20:29.908713+01:00"
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B07PLLZD78",
-  "titulo": "HEYSTOP Carcasa para Nintendo Switch 2 Dockable PC Funda Transparente",
-  "precio": 9.79,
-  "url_afiliado": "https://www.amazon.es/dp/B07PLLZD78?tag=botingamer-21",
-  "precio_antes": 13.71,
-  "imagen": "https://m.media-amazon.com/images/I/71TPNkYhpgL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "409e2158",
-  "slug": "heystop-carcasa-para-nintendo-switch-2-dockable-pc-funda-tra-409e2158",
-  "precio_ref": 13.71,
-  "ref": "pvp",
-  "descuento": 29,
-  "minimo_historico": false,
-  "visto": "2026-12-10T19:18:04.343521+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 3.92,
-  "puntos": 46.2,
-  "publicado": "2026-12-10T23:02:56.082085+01:00"
  }
 ]
