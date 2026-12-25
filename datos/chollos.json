@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "71560",
+  "titulo": "Exoprimal",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-71560)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fexoprimal%2F71560)",
+  "precio_antes": 44.95,
+  "imagen": "https://static.xtralife.com/conversions/JQCP-KR62456726-fullhd_w1920_h1080_q75-ps5exoprimal-1688369927.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5055060953792",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "cf09f269",
+  "slug": "exoprimal-cf09f269",
+  "fotos": [
+   "https://assets.wakkap.com/image/64806dd384edb9001057475f/exoprimal-ps4-packshot-2d-spaita.jpg",
+   "https://images.todoconsolas.com/specific_photos/1600/179416-specific_photo1.jpg?20230608155647"
+  ],
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 56,
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T11:34:17.690526+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 24.96,
+  "puntos": 182.4,
+  "publicado": "2026-12-25T23:03:46.494626+01:00"
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_66b610b54e9cc311f02a1ea5",
   "titulo": "Dead Rising Deluxe Remaster Special Edition - PS5 - Remaster Special Edition",
@@ -14577,39 +14614,6 @@
   "ahorro": 45.0,
   "puntos": 179.9,
   "publicado": "2026-12-16T09:18:35.045588+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "71560",
-  "titulo": "Exoprimal",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-71560)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fexoprimal%2F71560)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/JQCP-KR62456726-fullhd_w1920_h1080_q75-ps5exoprimal-1688369927.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5055060953792",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "cf09f269",
-  "slug": "exoprimal-cf09f269",
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 56,
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-15T17:33:53.755476+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 24.96,
-  "puntos": 182.4,
-  "publicado": "2026-12-15T23:48:59.728842+01:00"
  },
  {
   "tienda": "AliExpress",
