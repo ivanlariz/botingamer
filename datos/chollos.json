@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_66d03ff43e0b744af6f98f1e",
+  "titulo": "Fairy Tail 2 - PS5 - Standard",
+  "precio": 29.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998485464&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/66d03fdf3e1a7a0016b65a84/ps4-ites.png",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "5060327537523",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "05b9e170",
+  "slug": "fairy-tail-2-ps5-standard-05b9e170",
+  "fotos": [
+   "https://static.xtralife.com/conversions/PJC3-JQ87595801-fullhd_w1920_h1080_q75-ps5fairytail2-1731578799.png"
+  ],
+  "precio_ref": 54.95,
+  "ref": "tienda",
+  "descuento": 46,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    54.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T18:35:16.904359+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 25.05,
+  "puntos": 150.0,
+  "publicado": "2026-12-25T23:18:48.673915+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "71560",
   "titulo": "Exoprimal",
@@ -18118,39 +18155,5 @@
   "ahorro": 8.0,
   "puntos": 41.7,
   "publicado": "2026-12-11T11:33:15.398580+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1543781",
-  "titulo": "PS5 My Fantastic Ranch",
-  "precio": 6.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1543781)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_playstation-5-my-fantastic-ranch-1543781.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_98854320/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3665962017984",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b8065167",
-  "slug": "ps5-my-fantastic-ranch-b8065167",
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 77,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-11T09:07:01.476756+00:00",
-  "desde": "2026-12-11",
-  "ahorro": 22.91,
-  "puntos": 244.4,
-  "publicado": "2026-12-11T11:18:00.003541+01:00"
  }
 ]
