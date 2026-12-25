@@ -1,5 +1,41 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "64873",
+  "titulo": "Sackboy: Una Aventura a lo Grande",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64873)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsackboy-una-aventura-a-lo-grande%2F64873)",
+  "precio_antes": 46.95,
+  "imagen": "https://static.xtralife.com/conversions/98CX-0D17273038-fullhd_w1920_h1080_q75-ps4sackboy-1601285645.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "0711719821229",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b330f904",
+  "slug": "sackboy-una-aventura-a-lo-grande-b330f904",
+  "fotos": [
+   "https://assets.wakkap.com/image/606139c9a19e3719726bea99/sackboy-ps5.jpg"
+  ],
+  "precio_ref": 46.95,
+  "ref": "pvp",
+  "descuento": 57,
+  "otras": [
+   [
+    "Wakkap",
+    49.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-25T06:19:07.959728+00:00",
+  "desde": "2026-12-24",
+  "ahorro": 26.96,
+  "puntos": 189.9,
+  "publicado": "2026-12-25T11:18:35.145445+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B07GS6ZS8J",
   "titulo": "Logitech G G502 Hero Ratón Gaming con Cable, 25,600 dpi, Negro",
@@ -17972,32 +18008,5 @@
   "ahorro": 20.0,
   "puntos": 60.9,
   "publicado": "2026-12-10T16:18:09.747236+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3307216258285",
-  "titulo": "Assassins Creed Mirage PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-ps5%2F95659-assassins_creed_mirage_ps5_sp_161860-3307216258285.html",
-  "precio_antes": 27.95,
-  "imagen": "https://www.todoconsolas.com/458153-large_default/assassins_creed_mirage_ps5_sp_161860.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3307216258285",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "461ccfad",
-  "slug": "assassins-creed-mirage-ps5-sp-461ccfad",
-  "precio_ref": 27.95,
-  "ref": "pvp",
-  "descuento": 29,
-  "minimo_historico": false,
-  "visto": "2026-12-10T07:03:38.281556+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 8.0,
-  "puntos": 63.7,
-  "publicado": "2026-12-10T15:48:52.641197+01:00"
  }
 ]
