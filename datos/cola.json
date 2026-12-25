@@ -1,5 +1,89 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_612ce4aac089e4000cd34314_used",
+  "titulo": "NBA 2K22 75th Anniversary - PS5 - Standard - Used (segunda mano)",
+  "precio": 29.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998480632&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/612ce432c089e4000cd3430d/xbosn2a.jpeg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "5026555429887",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "399e3194",
+  "slug": "nba-2k22-75th-anniversary-ps5-standard-used-segunda-mano-399e3194",
+  "fotos": [
+   "https://static.xtralife.com/conversions/4MCP-1ZP7340286-fullhd_w1920_h1080_q75-ps5nba2k2275s-1626334875.png"
+  ],
+  "precio_ref": 79.95,
+  "ref": "tienda",
+  "descuento": 63,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    79.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T11:34:17.918805+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    29.9
+   ]
+  ],
+  "ahorro": 50.05,
+  "puntos": 247.8
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "50598",
+  "titulo": "RATON GAMING RAZER DEATHADDER V3 PRO | INALAMBRICO | 30.000 DPI",
+  "precio": 99.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-50598)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Frz01-04630100-r3g1-raton-razer-deathadder-v3-pro-negro--rz01-04630100-r3g1-)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4302062/RZ01-04630100-R3G1_IMG_DEF.jpg?v=639235185131470000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8886419334057",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f1be682b",
+  "slug": "raton-gaming-razer-deathadder-v3-pro-inalambrico-30-000-dpi-f1be682b",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4302062/RZ01-04630100-R3G1_IMG_DEF.jpg?v=639235185131470000"
+  ],
+  "precio_ref": 199.0,
+  "ref": "tienda",
+  "descuento": 50,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    199.0
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T11:34:17.900848+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    99.99
+   ]
+  ],
+  "ahorro": 99.01,
+  "puntos": 230.3
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "83324",
   "titulo": "Golazo!2 Deluxe - Complete Edition",
@@ -344,48 +428,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "71560",
-  "titulo": "Exoprimal",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-71560)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fexoprimal%2F71560)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/JQCP-KR62456726-fullhd_w1920_h1080_q75-ps5exoprimal-1688369927.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5055060953792",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "cf09f269",
-  "slug": "exoprimal-cf09f269",
-  "fotos": [
-   "https://assets.wakkap.com/image/64806dd384edb9001057475f/exoprimal-ps4-packshot-2d-spaita.jpg",
-   "https://images.todoconsolas.com/specific_photos/1600/179416-specific_photo1.jpg?20230608155647"
-  ],
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 56,
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T23:29:22.850411+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ]
-  ],
-  "ahorro": 24.96,
-  "puntos": 182.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "63024",
   "titulo": "Avicii Invector Edición Encore + Contenido Adicional",
   "precio": 10.95,
@@ -567,6 +609,48 @@
   "descuento": 56,
   "minimo_historico": false,
   "visto": "2026-12-25T06:19:08.089951+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ]
+  ],
+  "ahorro": 24.96,
+  "puntos": 182.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "71560",
+  "titulo": "Exoprimal",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-71560)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fexoprimal%2F71560)",
+  "precio_antes": 44.95,
+  "imagen": "https://static.xtralife.com/conversions/JQCP-KR62456726-fullhd_w1920_h1080_q75-ps5exoprimal-1688369927.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5055060953792",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "cf09f269",
+  "slug": "exoprimal-cf09f269",
+  "fotos": [
+   "https://assets.wakkap.com/image/64806dd384edb9001057475f/exoprimal-ps4-packshot-2d-spaita.jpg",
+   "https://images.todoconsolas.com/specific_photos/1600/179416-specific_photo1.jpg?20230608155647"
+  ],
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 56,
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T11:34:17.690526+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1026,7 +1110,7 @@
   "ref": "pvp",
   "descuento": 62,
   "minimo_historico": false,
-  "visto": "2026-12-24T23:29:22.844818+00:00",
+  "visto": "2026-12-25T11:34:17.684804+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -9916,52 +10000,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "108094",
-  "titulo": "Kingdom Come Deliverance II",
-  "precio": 26.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108094)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fkingdom-come-deliverance-ii%2F108094)",
-  "precio_antes": 46.95,
-  "imagen": "https://static.xtralife.com/conversions/KXC2-QDKN675554-fullhd_w1920_h1080_q75-kingodm-come-2-ps5-standard-portada-1764342603.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "4020628578510",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7bcbcf09",
-  "slug": "kingdom-come-deliverance-ii-7bcbcf09",
-  "fotos": [
-   "https://assets.wakkap.com/image/66c72574a4bcab0016dfb14c/kcdii-d1-ps5-3d-1510x2125-pegi.png",
-   "https://images.todoconsolas.com/specific_photos/1600/204021-specific_photo1.jpg?20251226130110"
-  ],
-  "precio_ref": 46.95,
-  "ref": "pvp",
-  "descuento": 43,
-  "otras": [
-   [
-    "TodoConsolas",
-    43.95
-   ],
-   [
-    "Wakkap",
-    44.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T06:19:08.166312+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    26.95
-   ]
-  ],
-  "ahorro": 20.0,
-  "puntos": 130.9
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "63460",
   "titulo": "Pack Figura Hitman Agent 47 + Figura Adam Jensen Deus Ex: Mankind Divided",
   "precio": 49.95,
@@ -12546,42 +12584,6 @@
   ],
   "ahorro": 23.0,
   "puntos": 120.8
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "113181",
-  "titulo": "Diablo IV: Age of Hatred Collection (CIAB)",
-  "precio": 41.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-113181)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdiablo-iv-age-of-hatred-collection-ciab%2F113181)",
-  "precio_antes": 66.95,
-  "imagen": "https://static.xtralife.com/conversions/1MC6-Q412718588-fullhd_w1920_h1080_q75-switch2diuablovi-1789400195.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "0196388876235",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "839ed3ba",
-  "slug": "diablo-iv-age-of-hatred-collection-ciab-839ed3ba",
-  "precio_ref": 66.95,
-  "ref": "pvp",
-  "descuento": 37,
-  "minimo_historico": true,
-  "visto": "2026-12-25T06:19:08.186558+00:00",
-  "desde": "2026-12-15",
-  "historial": [
-   [
-    "2026-12-04",
-    66.95
-   ],
-   [
-    "2026-12-15",
-    41.95
-   ]
-  ],
-  "ahorro": 25.0,
-  "puntos": 120.5
  },
  {
   "tienda": "Wakkap",
@@ -25546,56 +25548,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "111375",
-  "titulo": "Call of Duty: Modern Warfare 4",
-  "precio": 47.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-111375)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcall-of-duty-modern-warfare-4%2F111375)",
-  "precio_antes": 69.95,
-  "imagen": "https://static.xtralife.com/conversions/NMCZ-8ZZD704291-fullhd_w1920_h1080_q75-ps5codmw4-1779987316.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "0196388879700",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3d1fe3b9",
-  "slug": "call-of-duty-modern-warfare-4-3d1fe3b9",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_187008333/fee_1500_1500_png",
-   "https://assets.wakkap.com/image/6a186d8a58b7c32bd3875d8f/ps5-codmw4-se-fpp-gallery-p-2000-1.jpg"
-  ],
-  "precio_ref": 69.95,
-  "ref": "pvp",
-  "descuento": 31,
-  "otras": [
-   [
-    "TodoConsolas",
-    49.95
-   ],
-   [
-    "Wakkap",
-    59.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-25T06:19:08.181488+00:00",
-  "desde": "2026-12-15",
-  "historial": [
-   [
-    "2026-12-04",
-    69.95
-   ],
-   [
-    "2026-12-15",
-    47.95
-   ]
-  ],
-  "ahorro": 22.0,
-  "puntos": 97.2
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "112504",
   "titulo": "NBA 2K27 Edición Estándar",
   "precio": 36.95,
@@ -27477,42 +27429,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "3307216315216",
-  "titulo": "The Crew Motorfest KC Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=45251772303&a=1306523&m=106903",
-  "precio_antes": 44.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/272584-specific_photo1.jpg?20260831095510",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch 2",
-  "ean": "3307216315216",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e936654e",
-  "slug": "the-crew-motorfest-kc-switch-2-sp-e936654e",
-  "fotos": [
-   "https://static.xtralife.com/conversions/JQC0-P6R3720626-fullhd_w1920_h1080_q75-switch2thecrewmotorfest-1789655504.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180161567/fee_1500_1500_png"
-  ],
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "minimo_historico": false,
-  "visto": "2026-12-24T23:29:23.156212+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    29.95
-   ]
-  ],
-  "ahorro": 15.0,
-  "puntos": 91.5
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "711719408598",
   "titulo": "God of War Ragnarok PS4 (SP)",
   "precio": 29.95,
@@ -28886,6 +28802,42 @@
   "historial": [
    [
     "2026-12-22",
+    29.95
+   ]
+  ],
+  "ahorro": 15.0,
+  "puntos": 91.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3307216315216",
+  "titulo": "The Crew Motorfest KC Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=45251772303&a=1306523&m=106903",
+  "precio_antes": 44.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/272584-specific_photo1.jpg?20260831095510",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch 2",
+  "ean": "3307216315216",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e936654e",
+  "slug": "the-crew-motorfest-kc-switch-2-sp-e936654e",
+  "fotos": [
+   "https://static.xtralife.com/conversions/JQC0-P6R3720626-fullhd_w1920_h1080_q75-switch2thecrewmotorfest-1789655504.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180161567/fee_1500_1500_png"
+  ],
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "minimo_historico": false,
+  "visto": "2026-12-25T11:34:17.983793+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
     29.95
    ]
   ],
@@ -52166,52 +52118,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5026555430845",
-  "titulo": "GTA The Trilogy The Definitive Edition PS4 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040554926&a=1306523&m=106903",
-  "precio_antes": 27.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/142059-specific_photo1.jpg?20260317095824",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "5026555430845",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c46b3d39",
-  "slug": "gta-the-trilogy-the-definitive-edition-ps4-sp-c46b3d39",
-  "fotos": [
-   "https://static.xtralife.com/conversions/4MCP-8PNN352305-fullhd_w1920_h1080_q75-ps4gtatrilogy-1635154270.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_88418665/fee_1500_1500_png"
-  ],
-  "precio_ref": 27.95,
-  "ref": "pvp",
-  "descuento": 29,
-  "otras": [
-   [
-    "Xtralife",
-    20.95
-   ],
-   [
-    "Wakkap",
-    22.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T23:29:23.136068+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    19.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 63.7
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "711719722298",
   "titulo": "Death Stranding Directors Cut PS5 (SP)",
   "precio": 19.95,
@@ -52448,6 +52354,52 @@
    ]
   ],
   "ahorro": 14.95,
+  "puntos": 63.7
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555430845",
+  "titulo": "GTA The Trilogy The Definitive Edition PS4 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040554926&a=1306523&m=106903",
+  "precio_antes": 27.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/142059-specific_photo1.jpg?20260317095824",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "5026555430845",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c46b3d39",
+  "slug": "gta-the-trilogy-the-definitive-edition-ps4-sp-c46b3d39",
+  "fotos": [
+   "https://static.xtralife.com/conversions/4MCP-8PNN352305-fullhd_w1920_h1080_q75-ps4gtatrilogy-1635154270.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_88418665/fee_1500_1500_png"
+  ],
+  "precio_ref": 27.95,
+  "ref": "pvp",
+  "descuento": 29,
+  "otras": [
+   [
+    "Xtralife",
+    20.95
+   ],
+   [
+    "Wakkap",
+    22.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T11:34:17.966666+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    19.95
+   ]
+  ],
+  "ahorro": 8.0,
   "puntos": 63.7
  },
  {
@@ -72252,6 +72204,48 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "107131",
+  "titulo": "One Piece Custom Kit Fire",
+  "precio": 12.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-107131)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fone-piece-custom-kit-fire%2F107131)",
+  "precio_antes": 14.99,
+  "imagen": "https://static.xtralife.com/conversions/MYCX-17DJ668592-fullhd_w1920_h1080_q75-one-piece-custom-kit-fire-portada-1760354827.png",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "8436563094309",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b8669542",
+  "slug": "one-piece-custom-kit-fire-b8669542",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/1184538/OPPS5CKFIR_IMG_DEF.jpg?v=638966317948900000"
+  ],
+  "precio_ref": 17.7,
+  "ref": "tienda",
+  "descuento": 27,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    17.7
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T11:34:17.838098+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    12.99
+   ]
+  ],
+  "ahorro": 4.71,
+  "puntos": 47.0
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "91468",
   "titulo": "Skautfold 3: Into the Fray",
   "precio": 18.99,
@@ -84349,41 +84343,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "3307216307501",
-  "titulo": "Assassins Creed Shadows KC Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=42973570227&a=1306523&m=106903",
-  "precio_antes": 36.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/249690-specific_photo1.jpg?20251202125824",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch 2",
-  "ean": "3307216307501",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "de362799",
-  "slug": "assassins-creed-shadows-kc-switch-2-sp-de362799",
-  "fotos": [
-   "https://static.xtralife.com/conversions/D9CQ-KPJJ670639-fullhd_w1920_h1080_q75-assasins-creed-shadows-nsw2-portada-1761311116.png"
-  ],
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-24T23:29:23.148551+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    29.95
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 39.5
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "711719816294",
   "titulo": "Nioh Collection PS5 (SP)",
   "precio": 29.95,
@@ -85027,6 +84986,41 @@
   "historial": [
    [
     "2026-12-22",
+    29.95
+   ]
+  ],
+  "ahorro": 7.0,
+  "puntos": 39.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3307216307501",
+  "titulo": "Assassins Creed Shadows KC Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=42973570227&a=1306523&m=106903",
+  "precio_antes": 36.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/249690-specific_photo1.jpg?20251202125824",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch 2",
+  "ean": "3307216307501",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "de362799",
+  "slug": "assassins-creed-shadows-kc-switch-2-sp-de362799",
+  "fotos": [
+   "https://static.xtralife.com/conversions/D9CQ-KPJJ670639-fullhd_w1920_h1080_q75-assasins-creed-shadows-nsw2-portada-1761311116.png"
+  ],
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-25T11:34:17.978297+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
     29.95
    ]
   ],
@@ -87621,42 +87615,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635622259",
-  "titulo": "The Rogue Prince of Persia PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=43155567483&a=1306523&m=106903",
-  "precio_antes": 30.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/251744-specific_photo1.jpg?20260410140122",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635622259",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e4ac4180",
-  "slug": "the-rogue-prince-of-persia-ps5-sp-e4ac4180",
-  "fotos": [
-   "https://static.xtralife.com/conversions/1MC2-0P9D673239-fullhd_w1920_h1080_q75-the-rogue-prince-of-persia-ps5-portada-1763113103.png",
-   "https://assets.wakkap.com/image/6916221d12edd9001056724b/ps5-the-rogue-prince-of-persia-3d-pegi.png"
-  ],
-  "precio_ref": 30.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-24T23:29:23.148914+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    24.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 37.0
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635627476",
   "titulo": "Moomintroll: La Calidez del Invierno PS5 (SP)",
   "precio": 24.95,
@@ -87687,6 +87645,42 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-25T01:18:39.151702+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    24.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 37.0
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635622259",
+  "titulo": "The Rogue Prince of Persia PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43155567483&a=1306523&m=106903",
+  "precio_antes": 30.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/251744-specific_photo1.jpg?20260410140122",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635622259",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e4ac4180",
+  "slug": "the-rogue-prince-of-persia-ps5-sp-e4ac4180",
+  "fotos": [
+   "https://static.xtralife.com/conversions/1MC2-0P9D673239-fullhd_w1920_h1080_q75-the-rogue-prince-of-persia-ps5-portada-1763113103.png",
+   "https://assets.wakkap.com/image/6916221d12edd9001056724b/ps5-the-rogue-prince-of-persia-3d-pegi.png"
+  ],
+  "precio_ref": 30.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2026-12-25T11:34:17.978618+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -92561,52 +92555,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635625885",
-  "titulo": "Solarpunk PS5 (SP)",
-  "precio": 27.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=45079042132&a=1306523&m=106903",
-  "precio_antes": 33.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/270547-specific_photo1.jpg?20260617123746",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635625885",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "81aa3844",
-  "slug": "solarpunk-ps5-sp-81aa3844",
-  "fotos": [
-   "https://static.xtralife.com/conversions/5RC0-4YP4706772-fullhd_w1920_h1080_q75-ps5solarpunk-1781693907.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178772732/fee_1500_1500_png"
-  ],
-  "precio_ref": 33.95,
-  "ref": "pvp",
-  "descuento": 18,
-  "otras": [
-   [
-    "MediaMarkt",
-    28.99
-   ],
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T23:29:23.153391+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    27.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 35.0
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635617569",
   "titulo": "Wanderstop PS5 (SP)",
   "precio": 27.95,
@@ -92790,6 +92738,52 @@
    [
     "2026-12-04",
     26.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 35.0
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635625885",
+  "titulo": "Solarpunk PS5 (SP)",
+  "precio": 27.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=45079042132&a=1306523&m=106903",
+  "precio_antes": 33.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/270547-specific_photo1.jpg?20260617123746",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635625885",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "81aa3844",
+  "slug": "solarpunk-ps5-sp-81aa3844",
+  "fotos": [
+   "https://static.xtralife.com/conversions/5RC0-4YP4706772-fullhd_w1920_h1080_q75-ps5solarpunk-1781693907.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178772732/fee_1500_1500_png"
+  ],
+  "precio_ref": 33.95,
+  "ref": "pvp",
+  "descuento": 18,
+  "otras": [
+   [
+    "MediaMarkt",
+    28.99
+   ],
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T11:34:17.981218+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    27.95
    ]
   ],
   "ahorro": 6.0,
@@ -94627,42 +94621,6 @@
   "puntos": 33.2
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635609373",
-  "titulo": "Alan Wake 2 Deluxe Edition KD PS5 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040555467&a=1306523&m=106903",
-  "precio_antes": 35.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/207647-specific_photo1.jpg?20260713163551",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635609373",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9f0a60af",
-  "slug": "alan-wake-2-deluxe-edition-kd-ps5-sp-9f0a60af",
-  "fotos": [
-   "https://static.xtralife.com/conversions/PJC3-JM7P594286-fullhd_w1920_h1080_q75-alan-wake-ii-deluxe-ps5-portada-1731061604.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_141887095/fee_1500_1500_png"
-  ],
-  "precio_ref": 35.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "minimo_historico": false,
-  "visto": "2026-12-24T23:29:23.136662+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    29.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 33.1
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "94210",
   "titulo": "Broken Sword - Shadow of the Templars: Reforged",
@@ -94843,6 +94801,42 @@
   "historial": [
    [
     "2026-12-16",
+    29.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 33.1
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635609373",
+  "titulo": "Alan Wake 2 Deluxe Edition KD PS5 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040555467&a=1306523&m=106903",
+  "precio_antes": 35.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/207647-specific_photo1.jpg?20260713163551",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635609373",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9f0a60af",
+  "slug": "alan-wake-2-deluxe-edition-kd-ps5-sp-9f0a60af",
+  "fotos": [
+   "https://static.xtralife.com/conversions/PJC3-JM7P594286-fullhd_w1920_h1080_q75-alan-wake-ii-deluxe-ps5-portada-1731061604.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_141887095/fee_1500_1500_png"
+  ],
+  "precio_ref": 35.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": false,
+  "visto": "2026-12-25T11:34:17.967239+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
     29.95
    ]
   ],
@@ -97232,52 +97226,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "8424365731003",
-  "titulo": "Polloliebre y El Tesoro de Barbapico PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=43487340788&a=1306523&m=106903",
-  "precio_antes": 29.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/254616-specific_photo1.jpg?20251217135051",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "8424365731003",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0996ff2b",
-  "slug": "polloliebre-y-el-tesoro-de-barbapico-ps5-sp-0996ff2b",
-  "fotos": [
-   "https://static.xtralife.com/conversions/Y3C6-X7ZN678287-fullhd_w1920_h1080_q75-pollolibre-ps5-1765981666.png",
-   "https://assets.wakkap.com/image/6944425268470c9834e9ee4d/ps5-chickenhare-3d-esp.png"
-  ],
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "Wakkap",
-    27.9
-   ],
-   [
-    "Xtralife",
-    39.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T23:29:23.149954+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    24.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 30.5
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5030932124050",
   "titulo": "Need for Speed Hot Pursuit Remastered Switch (SP)",
   "precio": 24.95,
@@ -98372,6 +98320,52 @@
    [
     "2026-12-09",
     24.9
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 30.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8424365731003",
+  "titulo": "Polloliebre y El Tesoro de Barbapico PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43487340788&a=1306523&m=106903",
+  "precio_antes": 29.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/254616-specific_photo1.jpg?20251217135051",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8424365731003",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0996ff2b",
+  "slug": "polloliebre-y-el-tesoro-de-barbapico-ps5-sp-0996ff2b",
+  "fotos": [
+   "https://static.xtralife.com/conversions/Y3C6-X7ZN678287-fullhd_w1920_h1080_q75-pollolibre-ps5-1765981666.png",
+   "https://assets.wakkap.com/image/6944425268470c9834e9ee4d/ps5-chickenhare-3d-esp.png"
+  ],
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "otras": [
+   [
+    "Wakkap",
+    27.9
+   ],
+   [
+    "Xtralife",
+    39.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T11:34:17.979569+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
    ]
   ],
   "ahorro": 5.0,
@@ -99520,6 +99514,52 @@
   "puntos": 29.8
  },
  {
+  "tienda": "PCbox",
+  "id_tienda": "16722",
+  "titulo": "MOUSE MARS GAMING RGB MMEX DISE¾O HIVE PINK 32Kdpi PIXART 3389PRO SWITCH SUPERFICIE PERFORADA ILUMIN",
+  "precio": 13.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-16722)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fmmexp-mas-gaming-raton-mmex-32000dpi-75g-rgb-pink)",
+  "precio_antes": 13.95,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/670111/MMEXP_IMG_DEF.jpg?v=639334908847430000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "4710562759259",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b1947632",
+  "slug": "mouse-mars-gaming-rgb-mmex-dise34o-hive-pink-32kdpi-pixart-3-b1947632",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/670111/MMEXP_IMG_DEF.jpg?v=639334908847430000"
+  ],
+  "precio_ref": 17.34,
+  "ref": "tienda",
+  "descuento": 20,
+  "tienda_ref": "Beep",
+  "otras": [
+   [
+    "Beep",
+    17.34
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-25T11:34:17.889128+00:00",
+  "desde": "2026-12-25",
+  "historial": [
+   [
+    "2026-12-04",
+    17.34
+   ],
+   [
+    "2026-12-25",
+    13.95
+   ]
+  ],
+  "ahorro": 3.39,
+  "puntos": 29.6
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "5061078711361",
   "titulo": "Bendy Double Pack Switch (SP)",
@@ -99731,41 +99771,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "8721082792561",
-  "titulo": "Nine Sols Switch (SP)",
-  "precio": 33.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=43092126274&a=1306523&m=106903",
-  "precio_antes": 39.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/250779-specific_photo1.jpg?20260424140654",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "8721082792561",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3521adf6",
-  "slug": "nine-sols-switch-sp-3521adf6",
-  "fotos": [
-   "https://static.xtralife.com/conversions/PJC3-73NX671819-fullhd_w1920_h1080_q75-switchninesolsbeauty-1762330634.png"
-  ],
-  "precio_ref": 39.95,
-  "ref": "pvp",
-  "descuento": 15,
-  "minimo_historico": false,
-  "visto": "2026-12-24T23:29:23.147997+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    33.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 29.2
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "8721082792615",
   "titulo": "Nine Sols PS5 (SP)",
   "precio": 33.95,
@@ -99955,6 +99960,41 @@
    ]
   ],
   "ahorro": 7.04,
+  "puntos": 29.2
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8721082792561",
+  "titulo": "Nine Sols Switch (SP)",
+  "precio": 33.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43092126274&a=1306523&m=106903",
+  "precio_antes": 39.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/250779-specific_photo1.jpg?20260424140654",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "8721082792561",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3521adf6",
+  "slug": "nine-sols-switch-sp-3521adf6",
+  "fotos": [
+   "https://static.xtralife.com/conversions/PJC3-73NX671819-fullhd_w1920_h1080_q75-switchninesolsbeauty-1762330634.png"
+  ],
+  "precio_ref": 39.95,
+  "ref": "pvp",
+  "descuento": 15,
+  "minimo_historico": false,
+  "visto": "2026-12-25T11:34:17.977769+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    33.95
+   ]
+  ],
+  "ahorro": 6.0,
   "puntos": 29.2
  },
  {
@@ -111326,6 +111366,60 @@
   ],
   "ahorro": 7.0,
   "puntos": 20.8
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "38428",
+  "titulo": "MOUSE CONCEPTRONIC GAMING RGB DJEBBEL04B USB 6400DPI 6 BOTONES PROGRAMABLES",
+  "precio": 21.49,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-38428)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fdjebbel04b-mouse-gaming-conceptronic-djebbel04b-usb--6400dpi-6-botones-programa)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/547574/DJEBBEL04B_IMG_DEF.jpg?v=638763900605230000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "4015867226971",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "04af03b0",
+  "slug": "mouse-conceptronic-gaming-rgb-djebbel04b-usb-6400dpi-6-boton-04af03b0",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/547574/DJEBBEL04B_IMG_DEF.jpg?v=638763900605230000"
+  ],
+  "precio_ref": 24.87,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    24.87
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-25T11:34:17.902465+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    24.87
+   ],
+   [
+    "2026-12-17",
+    21.49
+   ],
+   [
+    "2026-12-18",
+    24.87
+   ],
+   [
+    "2026-12-24",
+    21.49
+   ]
+  ],
+  "ahorro": 3.38,
+  "puntos": 20.7
  },
  {
   "tienda": "Xtralife",
