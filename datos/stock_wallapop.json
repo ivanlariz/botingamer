@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-25T09:48:13.192359+00:00",
+ "cuando": "2026-12-25T10:03:26.974875+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 82
+   "anuncios": 75
+  },
+  "PS5 Pro": {
+   "mediana": 1150,
+   "anuncios": 9
   },
   "PS5 Digital": {
    "mediana": 692,
-   "anuncios": 22
-  },
-  "PS5 Pro": {
-   "mediana": 1000,
-   "anuncios": 7
+   "anuncios": 26
   }
  },
  "anuncios": {
@@ -7494,6 +7494,66 @@
    "segunda_mano": true,
    "detectado": "2026-12-25T08:18:34.827854+00:00",
    "fuera": "2026-12-25T09:33:14.728375+00:00"
+  },
+  "mznw44qk12zn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "mznw44qk12zn",
+   "titulo": "PS5 825 GB con mando y base de carga original",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/ps5-825-gb-con-mando-y-base-de-carga-original-1337938373",
+   "ciudad": "Getafe",
+   "valoraciones": 10,
+   "ventas": 12,
+   "nota": null,
+   "subido": 1798191454867,
+   "segunda_mano": true,
+   "detectado": "2026-12-25T10:03:26.974875+00:00"
+  },
+  "36e899rqqy6d": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "36e899rqqy6d",
+   "titulo": "Sony PlayStation 5 Pro (PS5 Pro)",
+   "precio": 860.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-pro-ps5-pro-1337928187",
+   "ciudad": "Ayamonte",
+   "valoraciones": 45,
+   "ventas": 39,
+   "nota": null,
+   "subido": 1798188332140,
+   "segunda_mano": true,
+   "detectado": "2026-12-25T10:03:26.974875+00:00"
+  },
+  "vjr4yy301x6k": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "vjr4yy301x6k",
+   "titulo": "PS5 Fat con lector de discos - Perfecto estado",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/ps5-fat-con-lector-de-discos-perfecto-estado-1337926691",
+   "ciudad": "Santomera",
+   "valoraciones": 236,
+   "ventas": 2623,
+   "nota": null,
+   "subido": 1798187945198,
+   "segunda_mano": true,
+   "detectado": "2026-12-25T10:03:26.974875+00:00"
+  },
+  "vjr4yy372w6k": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "vjr4yy372w6k",
+   "titulo": "Consola PlayStation 5 (PS5) con lector",
+   "precio": 670.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-lector-1337926291",
+   "ciudad": "Madrid",
+   "valoraciones": 34,
+   "ventas": 20,
+   "nota": null,
+   "subido": 1798187854313,
+   "segunda_mano": true,
+   "detectado": "2026-12-25T10:03:26.974875+00:00"
   }
  }
 }
