@@ -2333,41 +2333,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "78781",
-  "titulo": "Rainbow Six Extraction Edición Guardian",
-  "precio": 9.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78781)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frainbow-six-extraction-edicion-guardian%2F78781)",
-  "precio_antes": 24.95,
-  "imagen": "https://static.xtralife.com/conversions/0MCD-3QKX443691-fullhd_w1920_h1080_q75-rainbowsixextractionguardianps4-1680529777.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "3307216215905",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1d559851",
-  "slug": "rainbow-six-extraction-edicion-guardian-1d559851",
-  "fotos": [
-   "https://images.todoconsolas.com/specific_photos/1600/223730-specific_photo1.jpg?20251224104445"
-  ],
-  "precio_ref": 24.95,
-  "ref": "pvp",
-  "descuento": 60,
-  "minimo_historico": false,
-  "visto": "2026-12-24T19:04:44.732404+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    9.95
-   ]
-  ],
-  "ahorro": 15.0,
-  "puntos": 166.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "74471",
   "titulo": "F1 Manager 2022",
   "precio": 9.99,
@@ -2402,6 +2367,41 @@
    [
     "2026-12-04",
     9.99
+   ]
+  ],
+  "ahorro": 15.0,
+  "puntos": 166.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "78781",
+  "titulo": "Rainbow Six Extraction Edición Guardian",
+  "precio": 9.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78781)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frainbow-six-extraction-edicion-guardian%2F78781)",
+  "precio_antes": 24.95,
+  "imagen": "https://static.xtralife.com/conversions/0MCD-3QKX443691-fullhd_w1920_h1080_q75-rainbowsixextractionguardianps4-1680529777.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "3307216215905",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1d559851",
+  "slug": "rainbow-six-extraction-edicion-guardian-1d559851",
+  "fotos": [
+   "https://images.todoconsolas.com/specific_photos/1600/223730-specific_photo1.jpg?20251224104445"
+  ],
+  "precio_ref": 24.95,
+  "ref": "pvp",
+  "descuento": 60,
+  "minimo_historico": false,
+  "visto": "2026-12-25T07:18:27.361062+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    9.95
    ]
   ],
   "ahorro": 15.0,
