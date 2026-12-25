@@ -1,5 +1,32 @@
 [
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0H4QQHFXR",
+  "titulo": "Hot Wheels Infinite Rush - PS5",
+  "precio": 22.31,
+  "url_afiliado": "https://www.amazon.es/dp/B0H4QQHFXR?tag=botingamer-21",
+  "precio_antes": 41.31,
+  "imagen": "https://m.media-amazon.com/images/I/91KCIn1TV8L._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c7b7dc10",
+  "slug": "hot-wheels-infinite-rush-ps5-c7b7dc10",
+  "precio_ref": 41.31,
+  "ref": "pvp",
+  "descuento": 46,
+  "minimo_historico": true,
+  "visto": "2026-12-25T06:35:38.934106+00:00",
+  "desde": "2026-12-25",
+  "ahorro": 19.0,
+  "puntos": 137.8,
+  "publicado": "2026-12-25T14:03:45.838809+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "83324",
   "titulo": "Golazo!2 Deluxe - Complete Edition",
@@ -18010,39 +18037,5 @@
   "ahorro": 13.0,
   "puntos": 55.4,
   "publicado": "2026-12-10T19:33:28.618332+01:00"
- },
- {
-  "tienda": "PCbox",
-  "id_tienda": "82365",
-  "titulo": "ASUS ROG STRIX OLED XG32UCWMG GAMING MONITOR ? 32-INCH (31.5-INCH VIEWABLE) 4K UHD",
-  "precio": 859.35,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-82365)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2F90lm0bw0-b01371-monitor-asus-xg32ucwmg--rog-strix-31-5--woled-3840-x-2160-hdmi)",
-  "precio_antes": 859.35,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3380746/90LM0BW0-B01371_IMG_DEF.jpg?v=639018824758670000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4711636007191",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f8fbc510",
-  "slug": "asus-rog-strix-oled-xg32ucwmg-gaming-monitor-32-inch-31-5-in-f8fbc510",
-  "precio_ref": 1020.0,
-  "ref": "tienda",
-  "descuento": 16,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    1020.0
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-10T17:33:11.398828+00:00",
-  "desde": "2026-12-10",
-  "ahorro": 160.65,
-  "puntos": 81.4,
-  "publicado": "2026-12-10T18:33:12.595531+01:00"
  }
 ]
