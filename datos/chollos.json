@@ -1,5 +1,32 @@
 [
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0HGN54KVF",
+  "titulo": "Call of Duty®: Modern Warfare® 4 - Nintendo Switch™ 2 (código en la caja)",
+  "precio": 46.27,
+  "url_afiliado": "https://www.amazon.es/dp/B0HGN54KVF?tag=botingamer-21",
+  "precio_antes": 66.11,
+  "imagen": "https://m.media-amazon.com/images/I/61gZUU7xRiL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0a59fba7",
+  "slug": "call-of-duty-modern-warfare-4-nintendo-switchtm-2-codigo-en-0a59fba7",
+  "precio_ref": 66.11,
+  "ref": "pvp",
+  "descuento": 30,
+  "minimo_historico": true,
+  "visto": "2026-12-25T18:48:21.410125+00:00",
+  "desde": "2026-12-25",
+  "ahorro": 19.84,
+  "puntos": 91.1,
+  "publicado": "2026-12-25T20:48:32.114428+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "81466",
   "titulo": "Tekken 8 Edición Coleccionista",
@@ -18100,38 +18127,5 @@
   "ahorro": 7.0,
   "puntos": 31.6,
   "publicado": "2026-12-11T09:48:33.300346+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1609699",
-  "titulo": "PS4 Bluey´s Quest for the Gold Pen",
-  "precio": 12.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1609699)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-blueys-quest-for-the-gold-pen-1609699.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_164418572/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS4",
-  "ean": "5056635621993",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4b2094f4",
-  "slug": "ps4-bluey-s-quest-for-the-gold-pen-4b2094f4",
-  "precio_ref": 19.99,
-  "ref": "historial",
-  "descuento": 35,
-  "otras": [
-   [
-    "Wakkap",
-    24.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-11T06:18:21.133651+00:00",
-  "desde": "2026-12-11",
-  "ahorro": 7.09,
-  "puntos": 73.2,
-  "publicado": "2026-12-11T09:33:12.984399+01:00"
  }
 ]

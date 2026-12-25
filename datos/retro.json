@@ -209,7 +209,7 @@
   "precio": 26.95,
   "pvp": 29.99,
   "imagen": "https://images.todoconsolas.com/specific_photos/1600/200505-specific_photo1.jpg?20251211101836",
-  "estado": "stock",
+  "estado": "agotado",
   "salida": "",
   "avisado": {}
  },
@@ -771,7 +771,7 @@
   "salida": "",
   "avisado": {}
  },
- "_ultima": "2026-12-25T13:33:38.479752+00:00",
+ "_ultima": "2026-12-25T19:48:29.037040+00:00",
  "_base": "2026-12-06T20:12:17.151214+00:00",
  "5060690796343": {
   "nombre": "IREM Arcade 1 A07 Legacy Evercade (SP)",
@@ -837,5 +837,5 @@
   "salida": "",
   "avisado": {}
  },
- "_catalogo": 1798205617.288737
+ "_catalogo": 1798228083.9153152
 }
