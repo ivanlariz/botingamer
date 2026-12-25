@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_6a04a1fb93735cbbf1d55280",
+  "titulo": "Republique Anniversary Edition Limited Run - PS4 - Standard - USA",
+  "precio": 29.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488406&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/6a04a1fa93735cbbf1d5527f/s-l1600-4.webp",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "0819976026125",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "65d728f9",
+  "slug": "republique-anniversary-edition-limited-run-ps4-standard-usa-65d728f9",
+  "fotos": [
+   "https://static.xtralife.com/conversions/5RCJ-Z0N0587447-fullhd_w1920_h1080_q75-republique-anniversary-edition-import-cover-1728570995.png"
+  ],
+  "precio_ref": 56.95,
+  "ref": "tienda",
+  "descuento": 47,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    56.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T06:19:08.300250+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 27.05,
+  "puntos": 156.7,
+  "publicado": "2026-12-25T15:48:26.937667+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "112491",
   "titulo": "EA SPORTS FC 27",
@@ -18034,32 +18071,5 @@
   "ahorro": 4.08,
   "puntos": 38.1,
   "publicado": "2026-12-10T21:18:11.331633+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3307216314677",
-  "titulo": "Just Dance Decades of Hits CODE Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-switch-2%2F210386-just_dance_decades_of_hits_code_switch_2_sp_276461-3307216314677.html",
-  "precio_antes": 37.95,
-  "imagen": "https://www.todoconsolas.com/444578-large_default/just_dance_decades_of_hits_code_switch_2_sp_276461.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "3307216314677",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4bb62d5e",
-  "slug": "just-dance-decades-of-hits-code-switch-2-sp-4bb62d5e",
-  "precio_ref": 37.95,
-  "ref": "pvp",
-  "descuento": 21,
-  "minimo_historico": false,
-  "visto": "2026-12-10T19:18:04.344726+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 8.0,
-  "puntos": 36.9,
-  "publicado": "2026-12-10T20:48:29.401292+01:00"
  }
 ]
