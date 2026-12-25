@@ -1,5 +1,47 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3701529502583",
+  "titulo": "Alfred Hitchcock Vertigo Limited Edition PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547105&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/156613-specific_photo1.jpg?20261214113024",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "3701529502583",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "353c7ecf",
+  "slug": "alfred-hitchcock-vertigo-limited-edition-ps5-sp-353c7ecf",
+  "fotos": [
+   "https://static.xtralife.com/conversions/ZJC2-MX98415605-fullhd_w1920_h1080_q75-alfredhitchcocklimitadaps5-1664293651.png",
+   "https://assets.wakkap.com/image/62c439a7faac9c358afbc9d6/ydray-mid247-vertigo-beautyshots-all-en-pegi.jpg"
+  ],
+  "precio_ref": 39.9,
+  "ref": "tienda",
+  "descuento": 50,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ],
+   [
+    "Xtralife",
+    44.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T07:33:39.466625+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 19.95,
+  "puntos": 152.1,
+  "publicado": "2026-12-25T19:04:06.087639+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "74666",
   "titulo": "Potion Permit",
@@ -18077,32 +18119,5 @@
   "ahorro": 12.0,
   "puntos": 51.3,
   "publicado": "2026-12-10T23:48:21.475212+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "4020628538170",
-  "titulo": "Hot Wheels Infinite Rush Xbox Series (SP)",
-  "precio": 34.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-xbox-series%2F205303-hot_wheels_infinite_rush_xbox_series_sp_269645-4020628538170.html",
-  "precio_antes": 42.95,
-  "imagen": "https://www.todoconsolas.com/417968-large_default/hot_wheels_infinite_rush_xbox_series_sp_269645.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Xbox Series",
-  "ean": "4020628538170",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8ed1d1bd",
-  "slug": "hot-wheels-infinite-rush-xbox-series-sp-8ed1d1bd",
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-10T19:18:04.345171+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 8.0,
-  "puntos": 33.4,
-  "publicado": "2026-12-10T23:20:29.908713+01:00"
  }
 ]
