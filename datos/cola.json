@@ -1,5 +1,37 @@
 [
  {
+  "tienda": "Instant Gaming",
+  "id_tienda": "15004",
+  "titulo": "EA Sports FC 24 - 5900 FC Points - PC (EA App)",
+  "precio": 8.99,
+  "url_afiliado": "https://www.instant-gaming.com/es/15004-comprar-ea-sports-fc-24-5900-fc-points-5900-fc-pc-juego-ea-app/?igr=gamer-88710b",
+  "precio_antes": 49.94,
+  "imagen": "https://gaming-cdn.com/images/products/15004/616x353/ea-sports-fc-24-5900-fc-points-5900-fc-pc-juego-ea-app-cover.jpg?v=1718719089",
+  "categoria": "Juegos digitales",
+  "plataforma": "PC",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "55f5e28f",
+  "slug": "ea-sports-fc-24-5900-fc-points-pc-ea-app-55f5e28f",
+  "precio_ref": 49.94,
+  "ref": "pvp",
+  "descuento": 82,
+  "minimo_historico": false,
+  "visto": "2026-12-25T21:03:28.896428+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    8.99
+   ]
+  ],
+  "ahorro": 40.95,
+  "puntos": 306.4
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "80535",
   "titulo": "Fate/Samurai Remnant",
@@ -577,7 +609,7 @@
   "ref": "pvp",
   "descuento": 47,
   "minimo_historico": false,
-  "visto": "2026-12-25T09:03:23.644581+00:00",
+  "visto": "2026-12-25T21:03:28.694154+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1030,38 +1062,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "72924",
-  "titulo": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-72924)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fteenage-mutant-ninja-turtles-the-cowabunga-collection%2F72924)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/60CY-6X3P392265-fullhd_w1920_h1080_q75-xboxtortugasninja-1650464016.png",
-  "categoria": "Juegos",
-  "plataforma": "Xbox Series",
-  "ean": "4012927113295",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2fe75fca",
-  "slug": "teenage-mutant-ninja-turtles-the-cowabunga-collection-2fe75fca",
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 57,
-  "minimo_historico": false,
-  "visto": "2026-12-25T09:03:23.595119+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 19.96,
-  "puntos": 173.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "79165",
   "titulo": "Alchemic Cutie",
   "precio": 14.99,
@@ -1288,6 +1288,38 @@
   "descuento": 57,
   "minimo_historico": false,
   "visto": "2026-12-25T20:35:31.434295+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 19.96,
+  "puntos": 173.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "72924",
+  "titulo": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-72924)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fteenage-mutant-ninja-turtles-the-cowabunga-collection%2F72924)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/60CY-6X3P392265-fullhd_w1920_h1080_q75-xboxtortugasninja-1650464016.png",
+  "categoria": "Juegos",
+  "plataforma": "Xbox Series",
+  "ean": "4012927113295",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2fe75fca",
+  "slug": "teenage-mutant-ninja-turtles-the-cowabunga-collection-2fe75fca",
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 57,
+  "minimo_historico": false,
+  "visto": "2026-12-25T21:03:28.642678+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -3174,38 +3206,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "78984",
-  "titulo": "Plate Up! Collector´s Edition",
-  "precio": 21.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78984)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fplate-up-collectors-edition%2F78984)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/1MCQ-0988447100-fullhd_w1920_h1080_q75-plateupswitchcoleccionista-1682329971.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5060997480723",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6a7e08bc",
-  "slug": "plate-up-collector-s-edition-6a7e08bc",
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 51,
-  "minimo_historico": false,
-  "visto": "2026-12-25T09:03:23.621698+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    21.95
-   ]
-  ],
-  "ahorro": 23.0,
-  "puntos": 162.1
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "77542",
   "titulo": "Harvest Moon: The Winds of Anthos",
   "precio": 21.95,
@@ -3276,6 +3276,38 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-25T12:35:40.953211+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    21.95
+   ]
+  ],
+  "ahorro": 23.0,
+  "puntos": 162.1
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "78984",
+  "titulo": "Plate Up! Collector´s Edition",
+  "precio": 21.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78984)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fplate-up-collectors-edition%2F78984)",
+  "precio_antes": 44.95,
+  "imagen": "https://static.xtralife.com/conversions/1MCQ-0988447100-fullhd_w1920_h1080_q75-plateupswitchcoleccionista-1682329971.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5060997480723",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6a7e08bc",
+  "slug": "plate-up-collector-s-edition-6a7e08bc",
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 51,
+  "minimo_historico": false,
+  "visto": "2026-12-25T21:03:28.670306+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -27658,60 +27690,6 @@
   "puntos": 91.5
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1539634",
-  "titulo": "Mando Xbox - PDP Bundle Rematch & Airlite Radial White, Mando+ Auriculares, Blanco",
-  "precio": 39.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1539634)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_accesorios-xbox-series-pdp-bundle-rematch-and-airlite-radial-white-mando-auriculares-blanco-1539634.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_98037811/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Xbox One",
-  "ean": "0708056070304",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "45eecc32",
-  "slug": "mando-xbox-pdp-bundle-rematch-airlite-radial-white-mando-aur-45eecc32",
-  "fotos": [
-   "https://static.xtralife.com/conversions/1MCQ-D4Q9420155-fullhd_w1920_h1080_q75-bundlerematchairliteradialwhitep-1667561686.png"
-  ],
-  "precio_ref": 57.95,
-  "ref": "tienda",
-  "descuento": 31,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    57.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-25T09:03:23.755112+00:00",
-  "desde": "2026-12-15",
-  "historial": [
-   [
-    "2026-12-04",
-    39.9
-   ],
-   [
-    "2026-12-13",
-    44.55
-   ],
-   [
-    "2026-12-15",
-    53.9
-   ],
-   [
-    "2026-12-15",
-    39.9
-   ]
-  ],
-  "ahorro": 18.05,
-  "puntos": 91.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "83694",
   "titulo": "Lampara Super Mario Bros Build A Level",
@@ -27815,6 +27793,60 @@
    ]
   ],
   "ahorro": 14.96,
+  "puntos": 91.4
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1539634",
+  "titulo": "Mando Xbox - PDP Bundle Rematch & Airlite Radial White, Mando+ Auriculares, Blanco",
+  "precio": 39.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1539634)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_accesorios-xbox-series-pdp-bundle-rematch-and-airlite-radial-white-mando-auriculares-blanco-1539634.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_98037811/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Xbox One",
+  "ean": "0708056070304",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "45eecc32",
+  "slug": "mando-xbox-pdp-bundle-rematch-airlite-radial-white-mando-aur-45eecc32",
+  "fotos": [
+   "https://static.xtralife.com/conversions/1MCQ-D4Q9420155-fullhd_w1920_h1080_q75-bundlerematchairliteradialwhitep-1667561686.png"
+  ],
+  "precio_ref": 57.95,
+  "ref": "tienda",
+  "descuento": 31,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    57.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-25T21:03:28.813813+00:00",
+  "desde": "2026-12-15",
+  "historial": [
+   [
+    "2026-12-04",
+    39.9
+   ],
+   [
+    "2026-12-13",
+    44.55
+   ],
+   [
+    "2026-12-15",
+    53.9
+   ],
+   [
+    "2026-12-15",
+    39.9
+   ]
+  ],
+  "ahorro": 18.05,
   "puntos": 91.4
  },
  {
@@ -48939,58 +48971,6 @@
   ],
   "ahorro": 6.95,
   "puntos": 66.3
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0D669NGW7",
-  "titulo": "Alan Wake 2 Deluxe Edition - PS5",
-  "precio": 16.45,
-  "url_afiliado": "https://www.amazon.es/dp/B0D669NGW7?tag=botingamer-21",
-  "precio_antes": 23.88,
-  "imagen": "https://m.media-amazon.com/images/I/81g+jALGr-L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "aedbcfa8",
-  "slug": "alan-wake-2-deluxe-edition-ps5-aedbcfa8",
-  "precio_ref": 23.88,
-  "ref": "pvp",
-  "descuento": 31,
-  "minimo_historico": true,
-  "visto": "2026-12-25T16:48:38.335980+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-08",
-    24.99
-   ],
-   [
-    "2026-12-08",
-    22.95
-   ],
-   [
-    "2026-12-11",
-    19.9
-   ],
-   [
-    "2026-12-14",
-    16.45
-   ],
-   [
-    "2026-12-14",
-    19.9
-   ],
-   [
-    "2026-12-22",
-    16.45
-   ]
-  ],
-  "ahorro": 7.43,
-  "puntos": 66.1
  },
  {
   "tienda": "Wakkap",
