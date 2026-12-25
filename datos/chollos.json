@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_61f80dfd0197f5000eea76ec",
+  "titulo": "Two Point Campus Enrolment Edition - PS4 - Standard",
+  "precio": 16.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998481239&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/61f80dfd0197f5000eea76eb/dfbyfnbe.jpeg",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "5055277042784",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b03f33d3",
+  "slug": "two-point-campus-enrolment-edition-ps4-standard-b03f33d3",
+  "fotos": [
+   "https://static.xtralife.com/conversions/4MCP-R97M379720-fullhd_w1920_h1080_q75-ps4twopointcampusesp-1643300270.png"
+  ],
+  "precio_ref": 34.95,
+  "ref": "tienda",
+  "descuento": 52,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T06:19:08.266175+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 18.05,
+  "puntos": 153.2,
+  "publicado": "2026-12-25T17:35:14.007166+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "3307215889336",
   "titulo": "Rainbow Six Siege Xbox One (SP)",
@@ -18057,39 +18094,5 @@
   "ahorro": 3.92,
   "puntos": 46.2,
   "publicado": "2026-12-10T23:02:56.082085+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1542509",
-  "titulo": "PS5 Need For Speed: Unbound",
-  "precio": 17.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1542509)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-need-for-speed-unbound-1542509.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_98404661/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "5030940124936",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "de14d5e8",
-  "slug": "ps5-need-for-speed-unbound-de14d5e8",
-  "precio_ref": 39.9,
-  "ref": "tienda",
-  "descuento": 55,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-10T21:48:38.578925+00:00",
-  "desde": "2026-12-09",
-  "ahorro": 22.0,
-  "puntos": 172.5,
-  "publicado": "2026-12-10T22:48:40.587395+01:00"
  }
 ]
