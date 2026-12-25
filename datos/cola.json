@@ -1941,7 +1941,7 @@
   "ref": "pvp",
   "descuento": 55,
   "minimo_historico": false,
-  "visto": "2026-12-24T12:19:01.387956+00:00",
+  "visto": "2026-12-25T00:35:36.804527+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -7366,6 +7366,54 @@
    ]
   ],
   "ahorro": 23.04,
+  "puntos": 139.9
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0G72Q8QJ5",
+  "titulo": "LEGO Batman: El Legado del Caballero Oscuro - PS5",
+  "precio": 32.98,
+  "url_afiliado": "https://www.amazon.es/dp/B0G72Q8QJ5?tag=botingamer-21",
+  "precio_antes": 57.84,
+  "imagen": "https://m.media-amazon.com/images/I/51rommoKl0L._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4b87da82",
+  "slug": "lego-batman-el-legado-del-caballero-oscuro-ps5-4b87da82",
+  "precio_ref": 57.84,
+  "ref": "pvp",
+  "descuento": 43,
+  "minimo_historico": true,
+  "visto": "2026-12-25T00:35:37.199716+00:00",
+  "desde": "2026-12-25",
+  "historial": [
+   [
+    "2026-12-16",
+    35.9
+   ],
+   [
+    "2026-12-18",
+    44.9
+   ],
+   [
+    "2026-12-22",
+    37.11
+   ],
+   [
+    "2026-12-24",
+    33.05
+   ],
+   [
+    "2026-12-25",
+    32.98
+   ]
+  ],
+  "ahorro": 24.86,
   "puntos": 139.9
  },
  {
@@ -23516,6 +23564,38 @@
    ]
   ],
   "ahorro": 25.04,
+  "puntos": 101.0
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0FG7FC586",
+  "titulo": "KontrolFreek FPS Freek Galaxy Black Grips para Mando Xbox | Palancas de Precisión para Xbox Series X|S & Xbox One | Aumento de Altura y Control | Negro",
+  "precio": 7.18,
+  "url_afiliado": "https://www.amazon.es/dp/B0FG7FC586?tag=botingamer-21",
+  "precio_antes": 14.04,
+  "imagen": "https://m.media-amazon.com/images/I/81aOnNSJUeL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2d3c6c90",
+  "slug": "kontrolfreek-fps-freek-galaxy-black-grips-para-mando-xbox-pa-2d3c6c90",
+  "precio_ref": 14.04,
+  "ref": "pvp",
+  "descuento": 49,
+  "minimo_historico": false,
+  "visto": "2026-12-25T00:35:37.201286+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
+    7.18
+   ]
+  ],
+  "ahorro": 6.86,
   "puntos": 101.0
  },
  {
@@ -42193,11 +42273,11 @@
   "envio_espana": false,
   "clave": "208afaed",
   "slug": "lego-pokemon-pikachu-y-poke-ball-72152-208afaed",
-  "precio_ref": 199.94,
+  "precio_ref": 199.9,
   "ref": "historial",
   "descuento": 20,
   "minimo_historico": true,
-  "visto": "2026-12-24T12:35:15.894415+00:00",
+  "visto": "2026-12-25T00:35:37.041826+00:00",
   "desde": "2026-12-24",
   "historial": [
    [
@@ -42221,7 +42301,7 @@
     159.99
    ]
   ],
-  "ahorro": 39.95,
+  "ahorro": 39.91,
   "puntos": 74.2
  },
  {
@@ -87345,6 +87425,38 @@
   ],
   "ahorro": 8.35,
   "puntos": 38.0
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0H1MHRPV9",
+  "titulo": "KontrolFreek® Joysticks de precisión para fútbol – Edición Danny Aarons para PlayStation 4 (PS4), PlayStation 5 (PS5) Mando | Azul/Rosa",
+  "precio": 10.89,
+  "url_afiliado": "https://www.amazon.es/dp/B0H1MHRPV9?tag=botingamer-21",
+  "precio_antes": 14.45,
+  "imagen": "https://m.media-amazon.com/images/I/71seamFpa1L._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c4455a25",
+  "slug": "kontrolfreek-joysticks-de-precision-para-futbol-edicion-dann-c4455a25",
+  "precio_ref": 14.45,
+  "ref": "pvp",
+  "descuento": 25,
+  "minimo_historico": false,
+  "visto": "2026-12-25T00:35:37.200603+00:00",
+  "desde": "2026-12-25",
+  "historial": [
+   [
+    "2026-12-25",
+    10.89
+   ]
+  ],
+  "ahorro": 3.56,
+  "puntos": 37.9
  },
  {
   "tienda": "Wakkap",
