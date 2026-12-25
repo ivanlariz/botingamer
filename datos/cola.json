@@ -365,6 +365,38 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "74666",
+  "titulo": "Potion Permit",
+  "precio": 13.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-74666)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fpotion-permit%2F74666)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/MYC3-KR9Q401851-fullhd_w1920_h1080_q75-potionpermitswitchpng-1655385628.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5060690796107",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "427ce31b",
+  "slug": "potion-permit-427ce31b",
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 60,
+  "minimo_historico": false,
+  "visto": "2026-12-25T08:35:25.562346+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    13.99
+   ]
+  ],
+  "ahorro": 20.96,
+  "puntos": 185.4
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "79273",
   "titulo": "Los Pitufos Kart",
   "precio": 13.99,
@@ -398,39 +430,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-24T21:25:01.552451+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    13.99
-   ]
-  ],
-  "ahorro": 20.96,
-  "puntos": 185.4
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "74666",
-  "titulo": "Potion Permit",
-  "precio": 13.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-74666)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fpotion-permit%2F74666)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/MYC3-KR9Q401851-fullhd_w1920_h1080_q75-potionpermitswitchpng-1655385628.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5060690796107",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "427ce31b",
-  "slug": "potion-permit-427ce31b",
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 60,
-  "minimo_historico": false,
-  "visto": "2026-12-25T08:35:25.562346+00:00",
+  "visto": "2026-12-25T09:33:29.503003+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -3615,48 +3615,6 @@
   "puntos": 162.1
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "4020628582197",
-  "titulo": "Lets Sing 2025 Xbox One (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=45701249971&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/219554-specific_photo1.jpg?20260915142445",
-  "categoria": "Videojuegos",
-  "plataforma": "Xbox One",
-  "ean": "4020628582197",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "93aa3c9d",
-  "slug": "lets-sing-2025-xbox-one-sp-93aa3c9d",
-  "fotos": [
-   "https://static.xtralife.com/conversions/MYCX-5KK6518708-fullhd_w1920_h1080_q75-xboxletssing25-1721035508.png"
-  ],
-  "precio_ref": 32.95,
-  "ref": "tienda",
-  "descuento": 55,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    32.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T07:33:39.495622+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    14.95
-   ]
-  ],
-  "ahorro": 18.0,
-  "puntos": 161.9
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "102492",
   "titulo": "Secret Files: Tunguska",
@@ -5275,48 +5233,6 @@
   "puntos": 148.1
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555439732",
-  "titulo": "NBA 2K27 PS5 (SP)",
-  "precio": 39.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=45369872383&a=1306523&m=106903",
-  "precio_antes": 69.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/273695-specific_photo1.jpg?20260723140221",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5026555439732",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d08abaa3",
-  "slug": "nba-2k27-ps5-sp-d08abaa3",
-  "fotos": [
-   "https://static.xtralife.com/conversions/XJC2-9723710599-fullhd_w1920_h1080_q75-ps5nba2k27-1784812830.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180751316/fee_1500_1500_png"
-  ],
-  "precio_ref": 69.95,
-  "ref": "pvp",
-  "descuento": 43,
-  "otras": [
-   [
-    "Wakkap",
-    49.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T21:25:01.893337+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    39.95
-   ]
-  ],
-  "ahorro": 30.0,
-  "puntos": 147.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "26236",
   "titulo": "Figuras God of War Pack Ultimate Kratos & Atreus (13-18 cm)",
@@ -5525,6 +5441,48 @@
    ]
   ],
   "ahorro": 30.05,
+  "puntos": 147.7
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555439732",
+  "titulo": "NBA 2K27 PS5 (SP)",
+  "precio": 39.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=45369872383&a=1306523&m=106903",
+  "precio_antes": 69.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/273695-specific_photo1.jpg?20260723140221",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5026555439732",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d08abaa3",
+  "slug": "nba-2k27-ps5-sp-d08abaa3",
+  "fotos": [
+   "https://static.xtralife.com/conversions/XJC2-9723710599-fullhd_w1920_h1080_q75-ps5nba2k27-1784812830.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180751316/fee_1500_1500_png"
+  ],
+  "precio_ref": 69.95,
+  "ref": "pvp",
+  "descuento": 43,
+  "otras": [
+   [
+    "Wakkap",
+    49.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T09:33:29.755376+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    39.95
+   ]
+  ],
+  "ahorro": 30.0,
   "puntos": 147.7
  },
  {
@@ -25385,48 +25343,6 @@
   "puntos": 97.6
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5061125540050",
-  "titulo": "The Walking Dead Streets of Survival Deluxe Edition PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46004296287&a=1306523&m=106903",
-  "precio_antes": 31.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/278084-specific_photo1.jpg?20260915090843",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5061125540050",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a79eacf9",
-  "slug": "the-walking-dead-streets-of-survival-deluxe-edition-ps5-sp-a79eacf9",
-  "fotos": [
-   "https://static.xtralife.com/conversions/4MC2-P9YQ720573-fullhd_w1920_h1080_q75-ps5walkingdead-1789646215.png",
-   "https://assets.wakkap.com/image/6aa961c34e68165815feadf9/twd-sos-deluxe-2d-packshot-nsw-pegi.png"
-  ],
-  "precio_ref": 31.95,
-  "ref": "pvp",
-  "descuento": 38,
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T21:25:01.894011+00:00",
-  "desde": "2026-12-16",
-  "historial": [
-   [
-    "2026-12-16",
-    19.95
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 97.5
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1668256",
   "titulo": "Nintendo Switch Barbie™ Rewind",
@@ -25625,6 +25541,48 @@
    [
     "2026-12-21",
     19.99
+   ]
+  ],
+  "ahorro": 12.0,
+  "puntos": 97.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5061125540050",
+  "titulo": "The Walking Dead Streets of Survival Deluxe Edition PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46004296287&a=1306523&m=106903",
+  "precio_antes": 31.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/278084-specific_photo1.jpg?20260915090843",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5061125540050",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a79eacf9",
+  "slug": "the-walking-dead-streets-of-survival-deluxe-edition-ps5-sp-a79eacf9",
+  "fotos": [
+   "https://static.xtralife.com/conversions/4MC2-P9YQ720573-fullhd_w1920_h1080_q75-ps5walkingdead-1789646215.png",
+   "https://assets.wakkap.com/image/6aa961c34e68165815feadf9/twd-sos-deluxe-2d-packshot-nsw-pegi.png"
+  ],
+  "precio_ref": 31.95,
+  "ref": "pvp",
+  "descuento": 38,
+  "otras": [
+   [
+    "Xtralife",
+    19.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T09:33:29.755881+00:00",
+  "desde": "2026-12-16",
+  "historial": [
+   [
+    "2026-12-16",
+    19.95
    ]
   ],
   "ahorro": 12.0,
@@ -80971,48 +80929,6 @@
   "puntos": 42.2
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635617996",
-  "titulo": "Mortal Kombat: Legacy Kollection PS5 (SP)",
-  "precio": 34.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41970463194&a=1306523&m=106903",
-  "precio_antes": 42.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/241285-specific_photo1.jpg?20251226112044",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635617996",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b5c5fa93",
-  "slug": "mortal-kombat-legacy-kollection-ps5-sp-b5c5fa93",
-  "fotos": [
-   "https://static.xtralife.com/conversions/2MC4-XY75656224-fullhd_w1920_h1080_q75-mortal-kombat-legacy-kollection-st-ps5-1753784794.png",
-   "https://assets.wakkap.com/image/6888a543952d19c619966a5e/ydray-ps5-mortal-kombat-day1-pegi.png"
-  ],
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T21:25:01.881631+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    34.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 41.7
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1668046",
   "titulo": "PS4 Toaplan Arcade Garage: Flying Fire Shark",
@@ -81361,6 +81277,48 @@
    ]
   ],
   "ahorro": 7.04,
+  "puntos": 41.7
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635617996",
+  "titulo": "Mortal Kombat: Legacy Kollection PS5 (SP)",
+  "precio": 34.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41970463194&a=1306523&m=106903",
+  "precio_antes": 42.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/241285-specific_photo1.jpg?20251226112044",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635617996",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b5c5fa93",
+  "slug": "mortal-kombat-legacy-kollection-ps5-sp-b5c5fa93",
+  "fotos": [
+   "https://static.xtralife.com/conversions/2MC4-XY75656224-fullhd_w1920_h1080_q75-mortal-kombat-legacy-kollection-st-ps5-1753784794.png",
+   "https://assets.wakkap.com/image/6888a543952d19c619966a5e/ydray-ps5-mortal-kombat-day1-pegi.png"
+  ],
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T09:33:29.746612+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    34.95
+   ]
+  ],
+  "ahorro": 8.0,
   "puntos": 41.7
  },
  {
@@ -108296,48 +108254,6 @@
  },
  {
   "tienda": "Wakkap",
-  "id_tienda": "pv_69a16c8a8ab2670012ae8aa5",
-  "titulo": "Shadow Gambit The Cursed Crew Complete Edition Limited Edition - PS5 - Limited Edition",
-  "precio": 34.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998487938&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/69a16c898ab2670012ae8aa4/sga-mockup-2d-ps5-pegi.png",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "4262460628798",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "28976913",
-  "slug": "shadow-gambit-the-cursed-crew-complete-edition-limited-editi-28976913",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172216754/fee_1500_1500_png"
-  ],
-  "precio_ref": 39.99,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    39.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T05:33:55.925372+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    34.9
-   ]
-  ],
-  "ahorro": 5.09,
-  "puntos": 23.5
- },
- {
-  "tienda": "Wakkap",
   "id_tienda": "pv_69414cb63d1bc1385505beb6",
   "titulo": "Aureole Wings of Hope Celestial Edition - PS5 - Standard",
   "precio": 34.9,
@@ -112395,6 +112311,53 @@
    ]
   ],
   "ahorro": 6.0,
+  "puntos": 19.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5021290103474",
+  "titulo": "Dragon Quest Monsters El Reino Marchito Switch (SP)",
+  "precio": 53.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44989102121&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269908-specific_photo1.jpg?20260610121425",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "5021290103474",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a34abe65",
+  "slug": "dragon-quest-monsters-el-reino-marchito-switch-sp-a34abe65",
+  "fotos": [
+   "https://static.xtralife.com/conversions/PJCD-PK91706036-fullhd_w1920_h1080_q75-switchdragonquestmonsters2-1781086945.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178130865/fee_1500_1500_png"
+  ],
+  "precio_ref": 59.99,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    59.99
+   ],
+   [
+    "Xtralife",
+    61.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T09:33:29.754358+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
+    53.95
+   ]
+  ],
+  "ahorro": 6.04,
   "puntos": 19.5
  },
  {
@@ -122955,53 +122918,6 @@
   ],
   "ahorro": 2.0,
   "puntos": 11.0
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5021290092723",
-  "titulo": "Forspoken PS5 (SP)",
-  "precio": 17.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040555761&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/144496-specific_photo1.jpg?20260224160728",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5021290092723",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "51c67045",
-  "slug": "forspoken-ps5-sp-51c67045",
-  "fotos": [
-   "https://static.xtralife.com/conversions/NMCX-4DNQ385904-fullhd_w1920_h1080_q75-ps5forspoken-1647433500.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_92541997/fee_1500_1500_png"
-  ],
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ],
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T05:48:16.902085+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    17.95
-   ]
-  ],
-  "ahorro": 1.95,
-  "puntos": 10.8
  },
  {
   "tienda": "Xtralife",
