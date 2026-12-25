@@ -3834,6 +3834,38 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "80083",
+  "titulo": "Persona 3 Reload",
+  "precio": 29.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-80083)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fpersona-3-reload%2F80083)",
+  "precio_antes": 56.95,
+  "imagen": "https://static.xtralife.com/conversions/JQCP-1212461236-fullhd_w1920_h1080_q75-ps5persona5reload-1693234899.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5055277052554",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "09c967e4",
+  "slug": "persona-3-reload-09c967e4",
+  "precio_ref": 56.95,
+  "ref": "pvp",
+  "descuento": 47,
+  "minimo_historico": false,
+  "visto": "2026-12-25T15:33:29.404341+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    29.95
+   ]
+  ],
+  "ahorro": 27.0,
+  "puntos": 156.6
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "107092",
   "titulo": "My Hero Academia: All S Justice",
   "precio": 26.95,
@@ -10055,58 +10087,6 @@
   ],
   "ahorro": 20.95,
   "puntos": 129.7
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0GZ45D83C",
-  "titulo": "Star Wars Galactic Racer PS5",
-  "precio": 28.84,
-  "url_afiliado": "https://www.amazon.es/dp/B0GZ45D83C?tag=botingamer-21",
-  "precio_antes": 49.58,
-  "imagen": "https://m.media-amazon.com/images/I/71PdlA6gx9L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "deac579a",
-  "slug": "star-wars-galactic-racer-ps5-deac579a",
-  "precio_ref": 49.58,
-  "ref": "pvp",
-  "descuento": 42,
-  "minimo_historico": true,
-  "visto": "2026-12-25T06:35:38.933494+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-13",
-    35.45
-   ],
-   [
-    "2026-12-14",
-    34.9
-   ],
-   [
-    "2026-12-14",
-    28.84
-   ],
-   [
-    "2026-12-14",
-    34.9
-   ],
-   [
-    "2026-12-21",
-    39.99
-   ],
-   [
-    "2026-12-22",
-    28.84
-   ]
-  ],
-  "ahorro": 20.74,
-  "puntos": 129.3
  },
  {
   "tienda": "Amazon",
