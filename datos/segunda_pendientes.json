@@ -495,9 +495,142 @@
    "ref": 59.9,
    "rebaja": 80,
    "usado": true
+  },
+  {
+   "id": "PO254623",
+   "nombre": "Sea of Stars Switch",
+   "edicion": "japonesa",
+   "precio": 22.95,
+   "canal": "principal",
+   "plataforma": "Switch",
+   "url": "https://www.awin1.com/pclick.php?p=47018972755&a=1306523&m=106903",
+   "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=218374",
+   "imagen": "https://images.todoconsolas.com/specific_photos/1600/285155-specific_photo3.jpg?20261201132542",
+   "categoria": "Videojuego",
+   "tipo": "nuevo",
+   "ref": 69.99,
+   "rebaja": 67,
+   "usado": true
+  },
+  {
+   "id": "PO158968",
+   "nombre": "Mando Microsoft Wireless Xbox One Elite Series 2 Core White",
+   "edicion": "",
+   "precio": 89.95,
+   "canal": "principal",
+   "plataforma": "Xbox Series",
+   "url": "https://www.awin1.com/pclick.php?p=44430440052&a=1306523&m=106903",
+   "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=116187",
+   "imagen": "https://images.todoconsolas.com/specific_photos/1600/162259-specific_photo1.jpg?20230626160348",
+   "categoria": "Accesorio",
+   "tipo": "nuevo",
+   "ref": 135.95,
+   "rebaja": 34,
+   "usado": true
   }
  ],
  "listas": [
+  {
+   "titulo": "PSX",
+   "juegos": [
+    {
+     "id": "PO191950",
+     "nombre": "Sports Superbike 2 PSX",
+     "edicion": "inglesa",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "PSX",
+     "url": "https://www.awin1.com/pclick.php?p=41040555121&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=152122",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/215914-specific_photo1.jpg?20261217163646",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO219946",
+     "nombre": "Jikkyou Powerful Pro Yakyuu '98 + Demo Metal Gear Solid PSX",
+     "edicion": "japonesa",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "PSX",
+     "url": "https://www.awin1.com/pclick.php?p=42620144755&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=182351",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/246710-specific_photo1.jpg?20250930122605",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO239960",
+     "nombre": "Snowboard Racer PSX",
+     "edicion": "alemana",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "PSX",
+     "url": "https://www.awin1.com/pclick.php?p=44925665675&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=203536",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/268835-specific_photo1.jpg?20260602134627",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO208816",
+     "nombre": "Starsweep Value Series PSX",
+     "edicion": "portuguesa",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "PSX",
+     "url": "https://www.awin1.com/pclick.php?p=41285807350&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=170586",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/234490-specific_photo1.jpg?20250512142855",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO219945",
+     "nombre": "A5 A-Ressha de Ikou 5 Playstation The Best PSX",
+     "edicion": "japonesa",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "PSX",
+     "url": "https://www.awin1.com/pclick.php?p=42620156818&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=182407",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/246709-specific_photo1.jpg?20250930123020",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO4817",
+     "nombre": "V-Rally 97 Championship Edition PSX",
+     "edicion": "inglesa",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "PSX",
+     "url": "https://www.awin1.com/pclick.php?p=41980275071&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=33973",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/13989-specific_photo1.jpg?20210303095812",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO186165",
+     "nombre": "Kenki Ippatsu Pala Master PSX",
+     "edicion": "japonesa",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "PSX",
+     "url": "https://www.awin1.com/pclick.php?p=41040553520&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=146239",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/209697-specific_photo1.jpg?20240716103615",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO165119",
+     "nombre": "Simple 1500 Series Vol. 76: The Dodge Ball PSX",
+     "edicion": "japonesa",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "PSX",
+     "url": "https://www.awin1.com/pclick.php?p=41040551887&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=123064",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/187268-specific_photo1.jpg?20231002132633",
+     "categoria": "Videojuego"
+    }
+   ]
+  },
   {
    "titulo": "RETRO",
    "juegos": [

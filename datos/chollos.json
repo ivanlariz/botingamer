@@ -1,5 +1,46 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "112491",
+  "titulo": "EA SPORTS FC 27",
+  "precio": 36.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-112491)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fea-sports-fc-27%2F112491)",
+  "precio_antes": 74.95,
+  "imagen": "https://static.xtralife.com/conversions/D9C7-34M0710749-fullhd_w1920_h1080_q75-ps4fc27bolsa-1784903580.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5030931125546",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c3bd778a",
+  "slug": "ea-sports-fc-27-c3bd778a",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180724467/fee_1500_1500_png",
+   "https://assets.wakkap.com/image/6a632b90ac5f213e8cfe5aa3/5030944125540.webp"
+  ],
+  "precio_ref": 74.95,
+  "ref": "pvp",
+  "descuento": 51,
+  "otras": [
+   [
+    "TodoConsolas",
+    39.95
+   ],
+   [
+    "Wakkap",
+    47.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-25T06:19:08.184867+00:00",
+  "desde": "2026-12-21",
+  "ahorro": 38.0,
+  "puntos": 186.8,
+  "publicado": "2026-12-25T15:35:38.389907+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0H3VQJY9M",
   "titulo": "Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack - PS4",
@@ -18020,39 +18061,5 @@
   "ahorro": 8.0,
   "puntos": 36.9,
   "publicado": "2026-12-10T20:48:29.401292+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3307216306016",
-  "titulo": "Rainbow Six Siege X Elite Edition PS5 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-ps5%2F176801-rainbow_six_siege_x_elite_edition_ps5_sp_241162-3307216306016.html",
-  "precio_antes": 16.95,
-  "imagen": "https://www.todoconsolas.com/341278-large_default/rainbow_six_siege_x_elite_edition_ps5_sp_241162.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3307216306016",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "44090adb",
-  "slug": "rainbow-six-siege-x-elite-edition-ps5-sp-44090adb",
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 25,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-10T07:48:51.242361+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 4.95,
-  "puntos": 44.6,
-  "publicado": "2026-12-10T20:18:05.451105+01:00"
  }
 ]
