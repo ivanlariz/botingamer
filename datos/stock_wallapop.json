@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-25T14:48:11.635064+00:00",
+ "cuando": "2026-12-25T15:03:31.376360+00:00",
  "mercado": {
+  "PS5 Pro": {
+   "mediana": 600,
+   "anuncios": 9
+  },
   "PS5 con lector": {
-   "mediana": 710,
-   "anuncios": 75
+   "mediana": 739,
+   "anuncios": 73
   },
   "PS5 Digital": {
    "mediana": 700,
-   "anuncios": 29
-  },
-  "PS5 Pro": {
-   "mediana": 900,
-   "anuncios": 6
+   "anuncios": 27
   }
  },
  "anuncios": {
@@ -7524,7 +7524,8 @@
    "nota": null,
    "subido": 1798208454137,
    "segunda_mano": true,
-   "detectado": "2026-12-25T14:35:20.185280+00:00"
+   "detectado": "2026-12-25T14:35:20.185280+00:00",
+   "fuera": "2026-12-25T15:03:31.376360+00:00"
   },
   "pj9ndd1v4oze": {
    "tienda": "Wallapop",
@@ -7540,6 +7541,36 @@
    "subido": 1798208287106,
    "segunda_mano": true,
    "detectado": "2026-12-25T14:35:20.185280+00:00"
+  },
+  "qzm7ggl1dgzv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qzm7ggl1dgzv",
+   "titulo": "ps5 slim 1tb",
+   "precio": 400.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-1tb-1338004632",
+   "ciudad": "Madrid",
+   "valoraciones": 10,
+   "ventas": 5,
+   "nota": null,
+   "subido": 1798209094261,
+   "segunda_mano": true,
+   "detectado": "2026-12-25T15:03:31.376360+00:00"
+  },
+  "mznw44no1yzn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "mznw44no1yzn",
+   "titulo": "Ps5 slim + 2 mandos blanco +gta 6!! Casi nueva !!",
+   "precio": 660.0,
+   "url": "https://es.wallapop.com/item/ps5-slim---2-mandos-blanco--gta-6-casi-nueva-1337988501",
+   "ciudad": "Sant Vicent del Raspeig",
+   "valoraciones": 5,
+   "ventas": 1,
+   "nota": null,
+   "subido": 1798204088549,
+   "segunda_mano": true,
+   "detectado": "2026-12-25T15:03:31.376360+00:00"
   }
  }
 }
