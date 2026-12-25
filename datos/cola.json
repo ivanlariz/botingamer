@@ -1,48 +1,6 @@
 [
  {
   "tienda": "Xtralife",
-  "id_tienda": "77618",
-  "titulo": "DC Justice League: Cosmic Chaos Edición Day One",
-  "precio": 15.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-77618)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdc-justice-league-cosmic-chaos-edicion-day-one%2F77618)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/4MCP-5QDQ429535-fullhd_w1920_h1080_q75-dcjusticeleaguecosmicchaosps4-1671726387.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5060528038522",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b4ecabfa",
-  "slug": "dc-justice-league-cosmic-chaos-edicion-day-one-b4ecabfa",
-  "fotos": [
-   "https://assets.wakkap.com/image/63fe34e57f681900164617d4/ps4sjlc.jpg"
-  ],
-  "precio_ref": 39.9,
-  "ref": "tienda",
-  "descuento": 60,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T06:19:08.014042+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    15.99
-   ]
-  ],
-  "ahorro": 23.91,
-  "puntos": 192.9
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "83153",
   "titulo": "Honkai: Star Rail - Trailblazer Edition",
   "precio": 18.99,
@@ -3590,6 +3548,38 @@
    ]
   ],
   "ahorro": 22.0,
+  "puntos": 163.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "64514",
+  "titulo": "Metro: Exodus Edición Limitada Aurora",
+  "precio": 24.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64514)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmetro-exodus-edicion-limitada-aurora%2F64514)",
+  "precio_antes": 49.99,
+  "imagen": "https://static.xtralife.com/conversions/3MC1-4PK2268446-fullhd_w1920_h1080_q75-ps4metroexodusaurora-1597657557.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "4020628765897",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "159ae8d5",
+  "slug": "metro-exodus-edicion-limitada-aurora-159ae8d5",
+  "precio_ref": 49.99,
+  "ref": "pvp",
+  "descuento": 50,
+  "minimo_historico": false,
+  "visto": "2026-12-25T09:18:12.974880+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    24.95
+   ]
+  ],
+  "ahorro": 25.04,
   "puntos": 163.0
  },
  {
