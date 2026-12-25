@@ -1,5 +1,32 @@
 [
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0B7X66NR5",
+  "titulo": "SteelSeries Arctis Nova 1P - Cascos PS5 Con Cable y Multisistema - Controladores Hi-Fi - Audio espacial 360° - Almohadillas de espuma con memoria - Ultraligeros - PS5, PS4, PC, Xbox - Negro",
+  "precio": 33.05,
+  "url_afiliado": "https://www.amazon.es/dp/B0B7X66NR5?tag=botingamer-21",
+  "precio_antes": 57.84,
+  "imagen": "https://m.media-amazon.com/images/I/71DMJbdi6+L._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "96be2506",
+  "slug": "steelseries-arctis-nova-1p-cascos-ps5-con-cable-y-multisiste-96be2506",
+  "precio_ref": 57.84,
+  "ref": "pvp",
+  "descuento": 43,
+  "minimo_historico": false,
+  "visto": "2026-12-25T06:35:38.934234+00:00",
+  "desde": "2026-12-14",
+  "ahorro": 24.79,
+  "puntos": 139.7,
+  "publicado": "2026-12-25T12:03:24.268976+01:00"
+ },
+ {
   "tienda": "Beep",
   "id_tienda": "71294",
   "titulo": "Asus AMD TUF GAMING B850M-PLUS Socket AM5",
@@ -17985,38 +18012,5 @@
   "ahorro": 10.0,
   "puntos": 62.3,
   "publicado": "2026-12-10T17:18:37.481127+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555438865",
-  "titulo": "Borderlands 4 PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-ps5%2F173788-borderlands_4_ps5_sp_238095-5026555438865.html",
-  "precio_antes": 27.95,
-  "imagen": "https://www.todoconsolas.com/369795-large_default/borderlands_4_ps5_sp_238095.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5026555438865",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "dff37a70",
-  "slug": "borderlands-4-ps5-sp-dff37a70",
-  "precio_ref": 27.95,
-  "ref": "pvp",
-  "descuento": 29,
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-10T07:03:38.282491+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 8.0,
-  "puntos": 63.7,
-  "publicado": "2026-12-10T16:33:05.713577+01:00"
  }
 ]
