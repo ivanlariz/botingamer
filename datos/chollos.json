@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_66b610b54e9cc311f02a1ea5",
+  "titulo": "Dead Rising Deluxe Remaster Special Edition - PS5 - Remaster Special Edition",
+  "precio": 29.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998485346&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/66b610b54e9cc311f02a1ea4/capcom-drdr-ps5-3d-pegi18.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "5055060955178",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0be2e254",
+  "slug": "dead-rising-deluxe-remaster-special-edition-ps5-remaster-spe-0be2e254",
+  "fotos": [
+   "https://static.xtralife.com/conversions/NMCQ-DYQZ527607-fullhd_w1920_h1080_q75-deadrising-remaster-ps5-portada-1723456275.png"
+  ],
+  "precio_ref": 54.95,
+  "ref": "tienda",
+  "descuento": 46,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    54.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T18:35:16.904002+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 25.05,
+  "puntos": 150.0,
+  "publicado": "2026-12-25T22:48:41.812497+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "80535",
   "titulo": "Fate/Samurai Remnant",
@@ -18111,32 +18148,5 @@
   "ahorro": 22.91,
   "puntos": 244.4,
   "publicado": "2026-12-11T11:18:00.003541+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3307216307501",
-  "titulo": "Assassins Creed Shadows KC Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-switch-2%2F185070-assassins_creed_shadows_kc_switch_2_sp_249690-3307216307501.html",
-  "precio_antes": 36.95,
-  "imagen": "https://www.todoconsolas.com/369784-large_default/assassins_creed_shadows_kc_switch_2_sp_249690.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "3307216307501",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "de362799",
-  "slug": "assassins-creed-shadows-kc-switch-2-sp-de362799",
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-11T07:33:03.555673+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 7.0,
-  "puntos": 31.6,
-  "publicado": "2026-12-11T09:48:33.300346+01:00"
  }
 ]

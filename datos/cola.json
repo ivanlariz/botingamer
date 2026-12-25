@@ -4438,48 +4438,6 @@
  },
  {
   "tienda": "Wakkap",
-  "id_tienda": "pv_66b610b54e9cc311f02a1ea5",
-  "titulo": "Dead Rising Deluxe Remaster Special Edition - PS5 - Remaster Special Edition",
-  "precio": 29.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998485346&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/66b610b54e9cc311f02a1ea4/capcom-drdr-ps5-3d-pegi18.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "5055060955178",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0be2e254",
-  "slug": "dead-rising-deluxe-remaster-special-edition-ps5-remaster-spe-0be2e254",
-  "fotos": [
-   "https://static.xtralife.com/conversions/NMCQ-DYQZ527607-fullhd_w1920_h1080_q75-deadrising-remaster-ps5-portada-1723456275.png"
-  ],
-  "precio_ref": 54.95,
-  "ref": "tienda",
-  "descuento": 46,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    54.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T18:35:16.904002+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    29.9
-   ]
-  ],
-  "ahorro": 25.05,
-  "puntos": 150.0
- },
- {
-  "tienda": "Wakkap",
   "id_tienda": "pv_66d03ff43e0b744af6f98f1e",
   "titulo": "Fairy Tail 2 - PS5 - Standard",
   "precio": 29.9,
@@ -97817,48 +97775,6 @@
   "puntos": 29.3
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "110482",
-  "titulo": "Xeno Crisis",
-  "precio": 42.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-110482)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fxeno-crisis%2F110482)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/4MC2-MR74709340-fullhd_w1920_h1080_q75-switchxenocrisis-1783677802.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5061077022116",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4300e2f8",
-  "slug": "xeno-crisis-4300e2f8",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_174687509/fee_1500_1500_png"
-  ],
-  "precio_ref": 49.99,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    49.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T09:48:24.773680+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    42.95
-   ]
-  ],
-  "ahorro": 7.04,
-  "puntos": 29.2
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "8721082792561",
   "titulo": "Nine Sols Switch (SP)",
@@ -98042,6 +97958,48 @@
    ]
   ],
   "ahorro": 7.05,
+  "puntos": 29.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "110482",
+  "titulo": "Xeno Crisis",
+  "precio": 42.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-110482)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fxeno-crisis%2F110482)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/4MC2-MR74709340-fullhd_w1920_h1080_q75-switchxenocrisis-1783677802.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5061077022116",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4300e2f8",
+  "slug": "xeno-crisis-4300e2f8",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_174687509/fee_1500_1500_png"
+  ],
+  "precio_ref": 49.99,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    49.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T21:48:39.752827+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    42.95
+   ]
+  ],
+  "ahorro": 7.04,
   "puntos": 29.2
  },
  {
@@ -115457,48 +115415,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "104513",
-  "titulo": "Consola portátil Pixel Pocket Pro All-Star Sports My Arcade",
-  "precio": 26.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104513)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fconsola-portatil-pixel-pocket-pro-all-star-sports-my-arcade%2F104513)",
-  "precio_antes": 27.95,
-  "imagen": "https://static.xtralife.com/conversions/QJCW-D621670176-fullhd_w1920_h1080_q75-dgun-3944-all-star-sports-pixel-pocket-pro-01-portada-1761035117.png",
-  "categoria": "Consolas",
-  "plataforma": "",
-  "ean": "0845620039449",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "73645b0e",
-  "slug": "consola-portatil-pixel-pocket-pro-all-star-sports-my-arcade-73645b0e",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_167326029/fee_1500_1500_png"
-  ],
-  "precio_ref": 29.99,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    29.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T09:48:24.751116+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    26.95
-   ]
-  ],
-  "ahorro": 3.04,
-  "puntos": 14.0
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "67239",
   "titulo": "Figura Super Mario Mario & Friends pack 6 cm",
   "precio": 26.95,
@@ -116042,6 +115958,48 @@
   "historial": [
    [
     "2026-12-22",
+    26.95
+   ]
+  ],
+  "ahorro": 3.04,
+  "puntos": 14.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "104513",
+  "titulo": "Consola portátil Pixel Pocket Pro All-Star Sports My Arcade",
+  "precio": 26.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104513)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fconsola-portatil-pixel-pocket-pro-all-star-sports-my-arcade%2F104513)",
+  "precio_antes": 27.95,
+  "imagen": "https://static.xtralife.com/conversions/QJCW-D621670176-fullhd_w1920_h1080_q75-dgun-3944-all-star-sports-pixel-pocket-pro-01-portada-1761035117.png",
+  "categoria": "Consolas",
+  "plataforma": "",
+  "ean": "0845620039449",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "73645b0e",
+  "slug": "consola-portatil-pixel-pocket-pro-all-star-sports-my-arcade-73645b0e",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_167326029/fee_1500_1500_png"
+  ],
+  "precio_ref": 29.99,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    29.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T21:48:39.721782+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
     26.95
    ]
   ],
