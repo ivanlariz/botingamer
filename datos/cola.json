@@ -2110,8 +2110,8 @@
   "clave": "dcce04d6",
   "slug": "gran-turismo-7-dcce04d6",
   "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_87723557/fee_1500_1500_png",
-   "https://assets.wakkap.com/image/614a0a2fa72f1b000c5f6a3c/s4gt7.jpeg"
+   "https://assets.wakkap.com/image/614a0a2fa72f1b000c5f6a3c/s4gt7.jpeg",
+   "https://images.todoconsolas.com/specific_photos/1600/140380-specific_photo1.jpg?20260113102706"
   ],
   "precio_ref": 69.95,
   "ref": "pvp",
@@ -86534,7 +86534,7 @@
   "slug": "gran-turismo-7-ps5-sp-5c8a2530",
   "fotos": [
    "https://static.xtralife.com/conversions/KXC7-R45P347686-fullhd_w1920_h1080_q75-ps5gt7-1632227512.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_87723557/fee_1500_1500_png"
+   "https://assets.wakkap.com/image/614a0a2fa72f1b000c5f6a3c/s4gt7.jpeg"
   ],
   "precio_ref": 47.95,
   "ref": "historial",
@@ -109010,57 +109010,6 @@
   "puntos": 21.4
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "98785",
-  "titulo": "Black Myth: Wukong",
-  "precio": 49.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-98785)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fblack-myth-wukong%2F98785)",
-  "precio_antes": 54.95,
-  "imagen": "https://static.xtralife.com/conversions/JQC5-NQR5594288-fullhd_w1920_h1080_q75-black-myth-wukong-portada-ps5-1731061605.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5056635611802",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fb3f8207",
-  "slug": "black-myth-wukong-fb3f8207",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_146173704/fee_1500_1500_png",
-   "https://assets.wakkap.com/image/671623f88b093c0016290bd5/wukong.png"
-  ],
-  "precio_ref": 55.9,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    55.9
-   ],
-   [
-    "TodoConsolas",
-    59.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-25T05:33:55.776561+00:00",
-  "desde": "2026-12-24",
-  "historial": [
-   [
-    "2026-12-04",
-    54.95
-   ],
-   [
-    "2026-12-24",
-    49.95
-   ]
-  ],
-  "ahorro": 5.95,
-  "puntos": 21.3
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_5d160891cdab69000e7398f9_used",
   "titulo": "Horizon Zero Dawn Complete Edition (PS Hits) - PS4 - Complete Edition (PS Hits) - Used (segunda mano)",
@@ -111149,53 +111098,6 @@
    ]
   ],
   "ahorro": 6.0,
-  "puntos": 19.5
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5021290103474",
-  "titulo": "Dragon Quest Monsters El Reino Marchito Switch (SP)",
-  "precio": 53.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=44989102121&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269908-specific_photo1.jpg?20260610121425",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "5021290103474",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a34abe65",
-  "slug": "dragon-quest-monsters-el-reino-marchito-switch-sp-a34abe65",
-  "fotos": [
-   "https://static.xtralife.com/conversions/PJCD-PK91706036-fullhd_w1920_h1080_q75-switchdragonquestmonsters2-1781086945.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178130865/fee_1500_1500_png"
-  ],
-  "precio_ref": 59.99,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    59.99
-   ],
-   [
-    "Xtralife",
-    61.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T09:33:29.754358+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    53.95
-   ]
-  ],
-  "ahorro": 6.04,
   "puntos": 19.5
  },
  {
