@@ -1,6 +1,47 @@
 [
  {
   "tienda": "Xtralife",
+  "id_tienda": "68778",
+  "titulo": "Beyond a Steel Sky Edición Utopía",
+  "precio": 39.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-68778)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fbeyond-a-steel-sky-edicion-utopia%2F68778)",
+  "precio_antes": 144.95,
+  "imagen": "https://static.xtralife.com/conversions/RJC5-RR4W345878-fullhd_w1920_h1080_q75-ps4beyondskyutopia2-1630656547.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "3760156488219",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f3c2e43d",
+  "slug": "beyond-a-steel-sky-edicion-utopia-f3c2e43d",
+  "fotos": [
+   "https://assets.wakkap.com/image/61894d70906123000fa09a2b/ps5sbsu-1-1.jpeg"
+  ],
+  "precio_ref": 144.95,
+  "ref": "pvp",
+  "descuento": 72,
+  "otras": [
+   [
+    "Wakkap",
+    139.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T18:18:58.065273+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    39.95
+   ]
+  ],
+  "ahorro": 105.0,
+  "puntos": 335.8
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "79273",
   "titulo": "Los Pitufos Kart",
   "precio": 13.99,
@@ -31603,53 +31644,6 @@
    ]
   ],
   "ahorro": 30.05,
-  "puntos": 85.9
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1454648",
-  "titulo": "Ratón gaming - Corsair Harpoon Pro, 12000 DPI, RGB PRO, Negro",
-  "precio": 24.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1454648)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_rat%25C3%25B3n-corsair-ch-9301111-eu-harpoon-12000-dpi-rgb-pro-negro-1454648.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_93035424/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0840006606321",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ff27f6f5",
-  "slug": "raton-gaming-corsair-harpoon-pro-12000-dpi-rgb-pro-negro-ff27f6f5",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/1434438/CH-9301111-EU_IMG_DEF.jpg?v=638456407494300000",
-   "https://pcbox.vteximg.com.br/arquivos/ids/1434438/CH-9301111-EU_IMG_DEF.jpg?v=638456407494300000"
-  ],
-  "precio_ref": 37.49,
-  "ref": "tienda",
-  "descuento": 33,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "Beep",
-    37.49
-   ],
-   [
-    "PCbox",
-    37.49
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T17:48:14.181493+00:00",
-  "desde": "2026-12-17",
-  "historial": [
-   [
-    "2026-12-17",
-    24.99
-   ]
-  ],
-  "ahorro": 12.5,
   "puntos": 85.9
  },
  {
