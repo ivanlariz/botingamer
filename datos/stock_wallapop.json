@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-25T03:48:14.223796+00:00",
+ "cuando": "2026-12-25T04:03:38.159986+00:00",
  "mercado": {
+  "PS5 Digital": {
+   "mediana": 680,
+   "anuncios": 21
+  },
   "PS5 con lector": {
    "mediana": 750,
    "anuncios": 83
   },
-  "PS5 Digital": {
-   "mediana": 725,
-   "anuncios": 18
-  },
   "PS5 Pro": {
-   "mediana": 925,
-   "anuncios": 10
+   "mediana": 1050,
+   "anuncios": 8
   }
  },
  "anuncios": {
@@ -7465,6 +7465,66 @@
    "subido": 1798153405299,
    "segunda_mano": true,
    "detectado": "2026-12-24T23:29:07.441896+00:00"
+  },
+  "w67x8890n8jx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67x8890n8jx",
+   "titulo": "PlayStation 5  Mando DualSense PlayStation 5 (PS5)",
+   "precio": 250.0,
+   "url": "https://es.wallapop.com/item/playstation-5-mando-dualsense-playstation-5-ps5-1337897976",
+   "ciudad": "Las Palmas de Gran Canaria",
+   "valoraciones": 8,
+   "ventas": 3,
+   "nota": null,
+   "subido": 1798164495244,
+   "segunda_mano": true,
+   "detectado": "2026-12-25T04:03:38.159986+00:00"
+  },
+  "pzpd8839w5z3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pzpd8839w5z3",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1337888098",
+   "ciudad": "L' Alter",
+   "valoraciones": 22,
+   "ventas": 42,
+   "nota": null,
+   "subido": 1798160973464,
+   "segunda_mano": true,
+   "detectado": "2026-12-25T04:03:38.159986+00:00"
+  },
+  "8j3pvvg0m169": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8j3pvvg0m169",
+   "titulo": "Consola PlayStation 5 (PS5) solo esta semana",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-solo-esta-semana-1337885034",
+   "ciudad": "Guadalajara",
+   "valoraciones": 8,
+   "ventas": 5,
+   "nota": null,
+   "subido": 1798159622708,
+   "segunda_mano": true,
+   "detectado": "2026-12-25T04:03:38.159986+00:00"
+  },
+  "xzoxkk0wp4z9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "xzoxkk0wp4z9",
+   "titulo": "PlayStation 5 (PS5) Digital Edition",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-digital-edition-1337880857",
+   "ciudad": "Donostia-San Sebastián",
+   "valoraciones": 7,
+   "ventas": 5,
+   "nota": null,
+   "subido": 1798155946076,
+   "segunda_mano": true,
+   "detectado": "2026-12-25T04:03:38.159986+00:00"
   }
  }
 }
