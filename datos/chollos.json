@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Beep",
+  "id_tienda": "50598",
+  "titulo": "RATON GAMING RAZER DEATHADDER V3 PRO | INALAMBRICO | 30.000 DPI",
+  "precio": 99.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-50598)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Frz01-04630100-r3g1-raton-razer-deathadder-v3-pro-negro--rz01-04630100-r3g1-)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4302062/RZ01-04630100-R3G1_IMG_DEF.jpg?v=639235185131470000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8886419334057",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f1be682b",
+  "slug": "raton-gaming-razer-deathadder-v3-pro-inalambrico-30-000-dpi-f1be682b",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4302062/RZ01-04630100-R3G1_IMG_DEF.jpg?v=639235185131470000"
+  ],
+  "precio_ref": 199.0,
+  "ref": "tienda",
+  "descuento": 50,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    199.0
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T11:34:17.900848+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 99.01,
+  "puntos": 230.3,
+  "publicado": "2026-12-25T13:18:32.874304+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0GX6QGFD8",
   "titulo": "MotoGP 26 - PS5",
@@ -17997,32 +18034,5 @@
   "ahorro": 25.09,
   "puntos": 163.1,
   "publicado": "2026-12-10T18:03:36.843498+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3307216314370",
-  "titulo": "Just Dance Decades of Hits CODE Switch (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-switch%2F206723-just_dance_decades_of_hits_code_switch_sp_272496-3307216314370.html",
-  "precio_antes": 39.95,
-  "imagen": "https://www.todoconsolas.com/444577-large_default/just_dance_decades_of_hits_code_switch_sp_272496.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "3307216314370",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2c3a0d43",
-  "slug": "just-dance-decades-of-hits-code-switch-sp-2c3a0d43",
-  "precio_ref": 39.95,
-  "ref": "pvp",
-  "descuento": 25,
-  "minimo_historico": false,
-  "visto": "2026-12-10T07:03:38.281962+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 10.0,
-  "puntos": 59.9,
-  "publicado": "2026-12-10T17:47:38.353349+01:00"
  }
 ]
