@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555439732",
+  "titulo": "NBA 2K27 PS5 (SP)",
+  "precio": 39.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=45369872383&a=1306523&m=106903",
+  "precio_antes": 69.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/273695-specific_photo1.jpg?20260723140221",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5026555439732",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d08abaa3",
+  "slug": "nba-2k27-ps5-sp-d08abaa3",
+  "fotos": [
+   "https://static.xtralife.com/conversions/XJC2-9723710599-fullhd_w1920_h1080_q75-ps5nba2k27-1784812830.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180751316/fee_1500_1500_png"
+  ],
+  "precio_ref": 69.95,
+  "ref": "pvp",
+  "descuento": 43,
+  "otras": [
+   [
+    "Wakkap",
+    49.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-25T21:33:40.151917+00:00",
+  "desde": "2026-12-08",
+  "ahorro": 30.0,
+  "puntos": 147.7,
+  "publicado": "2026-12-26T09:18:33.855956+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0FPDBK2M6",
   "titulo": "CORSAIR SABRE v2 PRO Ultralight Wireless Ratón Gaming FPS – Negro",
@@ -14857,39 +14894,6 @@
   "ahorro": 65.0,
   "puntos": 180.2,
   "publicado": "2026-12-15T21:49:06.169185+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555439732",
-  "titulo": "NBA 2K27 PS5 (SP)",
-  "precio": 39.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-ps5%2F207803-nba_2k27_ps5_sp_273695-5026555439732.html",
-  "precio_antes": 69.95,
-  "imagen": "https://www.todoconsolas.com/425171-large_default/nba_2k27_ps5_sp_273695.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5026555439732",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d08abaa3",
-  "slug": "nba-2k27-ps5-sp-d08abaa3",
-  "precio_ref": 69.95,
-  "ref": "pvp",
-  "descuento": 43,
-  "otras": [
-   [
-    "Wakkap",
-    49.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-15T19:18:52.117661+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 30.0,
-  "puntos": 118.2,
-  "publicado": "2026-12-15T21:36:02.963609+01:00"
  },
  {
   "tienda": "TodoConsolas",
