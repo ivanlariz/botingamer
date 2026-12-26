@@ -1,6 +1,47 @@
 [
  {
   "tienda": "Xtralife",
+  "id_tienda": "76418",
+  "titulo": "Let's Sing 2023 (Incluye Canciones Españolas)",
+  "precio": 9.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-76418)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flets-sing-2023-incluye-canciones-espanolas%2F76418)",
+  "precio_antes": 36.95,
+  "imagen": "https://static.xtralife.com/conversions/7DC4-340X415860-fullhd_w1920_h1080_q75-letssing2023ps5-1664459354.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "4020628639563",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9d2f4498",
+  "slug": "let-s-sing-2023-incluye-canciones-espanolas-9d2f4498",
+  "fotos": [
+   "https://assets.wakkap.com/image/633ab76626e77e00123bd8b0/ps4-packshot-2d-esp.png"
+  ],
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 73,
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-26T18:03:30.602860+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    9.99
+   ]
+  ],
+  "ahorro": 26.96,
+  "puntos": 243.1
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "103934",
   "titulo": "Mandragora Whispers of the Witch Tree Ed. Limitada",
   "precio": 52.95,
@@ -5849,53 +5890,6 @@
    ]
   ],
   "ahorro": 16.96,
-  "puntos": 141.5
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5060997482901",
-  "titulo": "Atari Mania PS5 (SP)",
-  "precio": 17.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=42481965556&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/194091-specific_photo1.jpg?20231219124159",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5060997482901",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "da1fe244",
-  "slug": "atari-mania-ps5-sp-da1fe244",
-  "fotos": [
-   "https://static.xtralife.com/conversions/PJC3-PKN7471457-fullhd_w1920_h1080_q75-ps5atarimania-1702979430.png",
-   "https://assets.wakkap.com/image/657c2d3bb35d29001454ef56/ps5.png"
-  ],
-  "precio_ref": 34.9,
-  "ref": "tienda",
-  "descuento": 49,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ],
-   [
-    "Xtralife",
-    34.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-26T08:03:44.014524+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    17.95
-   ]
-  ],
-  "ahorro": 16.95,
   "puntos": 141.5
  },
  {
