@@ -1,5 +1,47 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3701529509834",
+  "titulo": "Noob The Factionless PS5 (SP)",
+  "precio": 17.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44623555244&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/174347-specific_photo1.jpg?20260506124329",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "3701529509834",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "13cc386f",
+  "slug": "noob-the-factionless-ps5-sp-13cc386f",
+  "fotos": [
+   "https://static.xtralife.com/conversions/XJC6-01KD442567-fullhd_w1920_h1080_q75-noobfactionlessps5-1679567846.png",
+   "https://assets.wakkap.com/image/64198462a8e52900107fc21f/noob-ps5-packshot-3d-eng.png"
+  ],
+  "precio_ref": 34.9,
+  "ref": "tienda",
+  "descuento": 49,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ],
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-26T08:03:44.023233+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 16.95,
+  "puntos": 141.5,
+  "publicado": "2026-12-26T19:48:32.311196+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "76418",
   "titulo": "Let's Sing 2023 (Incluye Canciones Españolas)",
@@ -18225,32 +18267,5 @@
   "ahorro": 35.09,
   "puntos": 179.3,
   "publicado": "2026-12-11T21:33:18.478523+01:00"
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0F4JMJB6C",
-  "titulo": "HELLCOOL Mando Nintendo Switch con Hall Joysticks,Mando Inalámbrico para Switch/Switch 2/Lite/OLED,SWITCH Controller con RGB Genial,Función Programable/Turbo/Despertar/Vibración Doble Motor/18 Horas",
-  "precio": 18.99,
-  "url_afiliado": "https://www.amazon.es/dp/B0F4JMJB6C?tag=botingamer-21",
-  "precio_antes": 23.99,
-  "imagen": "https://m.media-amazon.com/images/I/71Q3g7PU9BL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0b25a28f",
-  "slug": "hellcool-mando-nintendo-switch-con-hall-joysticks-mando-inal-0b25a28f",
-  "precio_ref": 23.99,
-  "ref": "pvp",
-  "descuento": 21,
-  "minimo_historico": false,
-  "visto": "2026-12-11T07:33:03.555230+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 5.0,
-  "puntos": 37.6,
-  "publicado": "2026-12-11T20:32:53.015332+01:00"
  }
 ]
