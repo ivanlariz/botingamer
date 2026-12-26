@@ -32052,6 +32052,53 @@
   "puntos": 82.0
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8424365724456",
+  "titulo": "Masterchef El Videojuego Oficial PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44255468389&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/177756-specific_photo1.jpg?20260407143618",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8424365724456",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "af16cf74",
+  "slug": "masterchef-el-videojuego-oficial-ps5-sp-af16cf74",
+  "fotos": [
+   "https://static.xtralife.com/conversions/JQCP-RZRD443293-fullhd_w1920_h1080_q75-masterchefps5-1680161116.png",
+   "https://assets.wakkap.com/image/6422b5658849781d295a32df/ficticio-ps4.png"
+  ],
+  "precio_ref": 36.9,
+  "ref": "tienda",
+  "descuento": 32,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    36.9
+   ],
+   [
+    "Xtralife",
+    44.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-26T16:48:31.654912+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 11.95,
+  "puntos": 82.0
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "82913",
   "titulo": "Dragon Ball Z: Sparking Zero",
