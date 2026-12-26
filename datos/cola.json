@@ -1290,7 +1290,7 @@
   "ref": "pvp",
   "descuento": 55,
   "minimo_historico": false,
-  "visto": "2026-12-25T12:35:41.074147+00:00",
+  "visto": "2026-12-26T00:48:43.944135+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -3049,47 +3049,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "78346",
-  "titulo": "UFO Robot Grendizer",
-  "precio": 21.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78346)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fufo-robot-grendizer%2F78346)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/5RC8-M4K6457965-fullhd_w1920_h1080_q75-ps4uforobotest-1689260685.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "3701529508646",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9e8f89de",
-  "slug": "ufo-robot-grendizer-9e8f89de",
-  "fotos": [
-   "https://assets.wakkap.com/image/63fc88e93f2e8b12ad12a0c9/ps4surg-1.jpg"
-  ],
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 51,
-  "otras": [
-   [
-    "Wakkap",
-    49.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T12:35:40.953211+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    21.95
-   ]
-  ],
-  "ahorro": 23.0,
-  "puntos": 162.1
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "78984",
   "titulo": "Plate Up! Collector´s Edition",
   "precio": 21.95,
@@ -3151,6 +3110,47 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-25T23:18:23.951177+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    21.95
+   ]
+  ],
+  "ahorro": 23.0,
+  "puntos": 162.1
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "78346",
+  "titulo": "UFO Robot Grendizer",
+  "precio": 21.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78346)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fufo-robot-grendizer%2F78346)",
+  "precio_antes": 44.95,
+  "imagen": "https://static.xtralife.com/conversions/5RC8-M4K6457965-fullhd_w1920_h1080_q75-ps4uforobotest-1689260685.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "3701529508646",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9e8f89de",
+  "slug": "ufo-robot-grendizer-9e8f89de",
+  "fotos": [
+   "https://assets.wakkap.com/image/63fc88e93f2e8b12ad12a0c9/ps4surg-1.jpg"
+  ],
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 51,
+  "otras": [
+   [
+    "Wakkap",
+    49.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-26T00:48:43.879924+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -22009,38 +22009,6 @@
   "puntos": 101.7
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0FG7FC586",
-  "titulo": "KontrolFreek FPS Freek Galaxy Black Grips para Mando Xbox | Palancas de Precisión para Xbox Series X|S & Xbox One | Aumento de Altura y Control | Negro",
-  "precio": 7.18,
-  "url_afiliado": "https://www.amazon.es/dp/B0FG7FC586?tag=botingamer-21",
-  "precio_antes": 14.04,
-  "imagen": "https://m.media-amazon.com/images/I/81aOnNSJUeL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2d3c6c90",
-  "slug": "kontrolfreek-fps-freek-galaxy-black-grips-para-mando-xbox-pa-2d3c6c90",
-  "precio_ref": 14.04,
-  "ref": "pvp",
-  "descuento": 49,
-  "minimo_historico": false,
-  "visto": "2026-12-25T12:35:41.447367+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    7.18
-   ]
-  ],
-  "ahorro": 6.86,
-  "puntos": 101.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "91630",
   "titulo": "A Boy and His Blob Retro Collection",
@@ -40129,7 +40097,7 @@
   "ref": "historial",
   "descuento": 20,
   "minimo_historico": true,
-  "visto": "2026-12-25T12:35:41.298267+00:00",
+  "visto": "2026-12-26T00:48:44.064707+00:00",
   "desde": "2026-12-24",
   "historial": [
    [
@@ -84956,38 +84924,6 @@
   ],
   "ahorro": 8.35,
   "puntos": 38.0
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0H1MHRPV9",
-  "titulo": "KontrolFreek® Joysticks de precisión para fútbol – Edición Danny Aarons para PlayStation 4 (PS4), PlayStation 5 (PS5) Mando | Azul/Rosa",
-  "precio": 10.89,
-  "url_afiliado": "https://www.amazon.es/dp/B0H1MHRPV9?tag=botingamer-21",
-  "precio_antes": 14.45,
-  "imagen": "https://m.media-amazon.com/images/I/71seamFpa1L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c4455a25",
-  "slug": "kontrolfreek-joysticks-de-precision-para-futbol-edicion-dann-c4455a25",
-  "precio_ref": 14.45,
-  "ref": "pvp",
-  "descuento": 25,
-  "minimo_historico": false,
-  "visto": "2026-12-25T12:35:41.446765+00:00",
-  "desde": "2026-12-25",
-  "historial": [
-   [
-    "2026-12-25",
-    10.89
-   ]
-  ],
-  "ahorro": 3.56,
-  "puntos": 37.9
  },
  {
   "tienda": "Wakkap",

@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-26T00:34:51.494261+00:00",
+ "cuando": "2026-12-26T00:48:27.499917+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 700,
-   "anuncios": 22
-  },
   "PS5 con lector": {
-   "mediana": 705,
-   "anuncios": 79
+   "mediana": 700,
+   "anuncios": 84
   },
   "PS5 Pro": {
-   "mediana": 1100,
+   "mediana": 1099,
    "anuncios": 3
+  },
+  "PS5 Digital": {
+   "mediana": 750,
+   "anuncios": 19
   }
  },
  "anuncios": {
@@ -7797,6 +7797,36 @@
    "subido": 1798237678850,
    "segunda_mano": true,
    "detectado": "2026-12-25T23:03:36.866780+00:00"
+  },
+  "pj9ndk5emkze": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pj9ndk5emkze",
+   "titulo": "Consola PlayStation 5 (PS5) Negra",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-negra-1338114361",
+   "ciudad": "Bilbao",
+   "valoraciones": 151,
+   "ventas": 138,
+   "nota": null,
+   "subido": 1798243381374,
+   "segunda_mano": true,
+   "detectado": "2026-12-26T00:48:27.499917+00:00"
+  },
+  "w67x83yx35jx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67x83yx35jx",
+   "titulo": "Pack PS5 (PlayStation 5)",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/pack-ps5-playstation-5-1338111976",
+   "ciudad": "Cuntis",
+   "valoraciones": 134,
+   "ventas": 109,
+   "nota": null,
+   "subido": 1798241456778,
+   "segunda_mano": true,
+   "detectado": "2026-12-26T00:48:27.499917+00:00"
   }
  }
 }
