@@ -1,5 +1,32 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1606744",
+  "titulo": "Ratón gaming - Corsair Sabre v2 Pro, Inalámbrica, 33000 dpi, 8000 Hz, Ultraligero, 70h Autonomía, Negro",
+  "precio": 64.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1606744)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-corsair-sabre-v2-pro-inalambrica-33000-dpi-8000-hz-ultraligero-70h-autonomia-negro-1606744.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_168210997/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0840440498193",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0c811656",
+  "slug": "raton-gaming-corsair-sabre-v2-pro-inalambrica-33000-dpi-8000-0c811656",
+  "precio_ref": 109.0,
+  "ref": "historial",
+  "descuento": 40,
+  "minimo_historico": true,
+  "visto": "2026-12-26T09:33:36.557393+00:00",
+  "desde": "2026-12-26",
+  "ahorro": 44.01,
+  "puntos": 152.3,
+  "publicado": "2026-12-26T11:48:27.237408+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0FPGJN2TJ",
   "titulo": "Star Wars Outlaws (Xbox Series X)",
@@ -18159,39 +18186,5 @@
   "ahorro": 41.09,
   "puntos": 235.6,
   "publicado": "2026-12-11T14:48:29.020095+01:00"
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "variant_01M8C530JKV8PSM6W88R0JXNPZ",
-  "titulo": "Nioh 3 - PS5 - Standard",
-  "precio": 32.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998487669&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/695e44d36c4ed90012e1ba82/61em8allckl--ac-.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "5060327538018",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a47bbb2a",
-  "slug": "nioh-3-ps5-standard-a47bbb2a",
-  "precio_ref": 74.95,
-  "ref": "tienda",
-  "descuento": 56,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    74.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-11T11:20:48.633978+00:00",
-  "desde": "2026-12-09",
-  "ahorro": 42.05,
-  "puntos": 210.7,
-  "publicado": "2026-12-11T14:33:02.673739+01:00"
  }
 ]
