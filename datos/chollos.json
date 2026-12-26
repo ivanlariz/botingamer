@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "9120080077134",
+  "titulo": "Elex II PS5 (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040555833&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/134839-specific_photo1.jpg?20251022130413",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "9120080077134",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "aeb09895",
+  "slug": "elex-ii-ps5-sp-aeb09895",
+  "fotos": [
+   "https://assets.wakkap.com/image/6203bced335ca6000f69d604/2107231631-n-ps5sex2.jpg"
+  ],
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 50,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-26T20:18:31.073827+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 14.95,
+  "puntos": 138.5,
+  "publicado": "2026-12-26T23:18:43.480898+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "81608",
   "titulo": "Let´s Sing 2024 + 2 Micros",
@@ -18275,39 +18312,5 @@
   "ahorro": 9.71,
   "puntos": 102.0,
   "publicado": "2026-12-12T13:48:23.933563+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1561970",
-  "titulo": "Mando - PDP Pro FS-12, Panel de mandos tipo máquina recreativa, Aluminio, Para PC, PlayStation 4 y 5, Púrpura",
-  "precio": 199.5,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1561970)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-pdp-pro-fs-12-panel-de-mandos-tipo-maquina-recreativa-aluminio-para-pc-playstation-4-y-playstation-5-purpura-1561970.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_120883524/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS4",
-  "ean": "0708056069988",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f33f5e4c",
-  "slug": "mando-pdp-pro-fs-12-panel-de-mandos-tipo-maquina-recreativa-f33f5e4c",
-  "precio_ref": 397.95,
-  "ref": "tienda",
-  "descuento": 50,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    397.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T05:33:22.764266+00:00",
-  "desde": "2026-12-12",
-  "ahorro": 198.45,
-  "puntos": 264.8,
-  "publicado": "2026-12-12T10:48:25.327030+01:00"
  }
 ]
