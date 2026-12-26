@@ -32,6 +32,48 @@
   "puntos": 252.7
  },
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_62b590b81c6f9e0010a44914",
+  "titulo": "Gollum El Señor de los Anillos - PS5 - Standard",
+  "precio": 19.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998481925&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/62b590961c6f9e0010a4490c/xbxslrg.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "3665962015812",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "178a3b9a",
+  "slug": "gollum-el-senor-de-los-anillos-ps5-standard-178a3b9a",
+  "fotos": [
+   "https://static.xtralife.com/conversions/D9C5-RKXR402901-fullhd_w1920_h1080_q75-ps5tlorgollum-1655909904.png"
+  ],
+  "precio_ref": 54.95,
+  "ref": "tienda",
+  "descuento": 64,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    54.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-26T11:33:26.697840+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    19.9
+   ]
+  ],
+  "ahorro": 35.05,
+  "puntos": 229.4
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "90151",
   "titulo": "Tour de France 2024",
@@ -25207,58 +25249,6 @@
   ],
   "ahorro": 11.96,
   "puntos": 94.8
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0GXKXMN3X",
-  "titulo": "Assassin's Creed Black Flag Re-Synced Standard Edition (Xbox X)",
-  "precio": 32.98,
-  "url_afiliado": "https://www.amazon.es/dp/B0GXKXMN3X?tag=botingamer-21",
-  "precio_antes": 49.58,
-  "imagen": "https://m.media-amazon.com/images/I/81iW6Krnv4L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Xbox One",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0883febe",
-  "slug": "assassin-s-creed-black-flag-re-synced-standard-edition-xbox-0883febe",
-  "precio_ref": 49.58,
-  "ref": "pvp",
-  "descuento": 33,
-  "minimo_historico": true,
-  "visto": "2026-12-26T10:35:18.424886+00:00",
-  "desde": "2026-12-25",
-  "historial": [
-   [
-    "2026-12-22",
-    39.9
-   ],
-   [
-    "2026-12-23",
-    32.98
-   ],
-   [
-    "2026-12-23",
-    39.9
-   ],
-   [
-    "2026-12-24",
-    32.98
-   ],
-   [
-    "2026-12-25",
-    39.9
-   ],
-   [
-    "2026-12-25",
-    32.98
-   ]
-  ],
-  "ahorro": 16.6,
-  "puntos": 94.6
  },
  {
   "tienda": "Xtralife",
