@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "811949034281",
+  "titulo": "The Pathless Switch (SP)",
+  "precio": 17.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547056&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/171849-specific_photo1.jpg?20260212141044",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "0811949034281",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "589f555b",
+  "slug": "the-pathless-switch-sp-589f555b",
+  "fotos": [
+   "https://static.xtralife.com/conversions/3MC1-3223437599-fullhd_w1920_h1080_q75-thepathlessswitchdefinitiva-1676371787.png"
+  ],
+  "precio_ref": 34.95,
+  "ref": "tienda",
+  "descuento": 49,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-26T08:03:43.986028+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 17.0,
+  "puntos": 141.6,
+  "publicado": "2026-12-26T16:33:26.703565+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "65715",
   "titulo": "Back 4 Blood Edición Deluxe",
@@ -18184,32 +18221,5 @@
   "ahorro": 15.2,
   "puntos": 130.4,
   "publicado": "2026-12-11T17:18:05.259748+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1602030",
-  "titulo": "Nintendo Switch 2 Dragon Quest I & II HD-2D Remake (Game Key Card)",
-  "precio": 34.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1602030)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-dragon-quest-i-and-ii-hd-2d-remake-1602030.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_156854239/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "5021290101302",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1e600785",
-  "slug": "nintendo-switch-2-dragon-quest-i-ii-hd-2d-remake-game-key-ca-1e600785",
-  "precio_ref": 52.99,
-  "ref": "historial",
-  "descuento": 34,
-  "minimo_historico": true,
-  "visto": "2026-12-11T09:07:01.484307+00:00",
-  "desde": "2026-12-11",
-  "ahorro": 18.09,
-  "puntos": 100.3,
-  "publicado": "2026-12-11T17:03:04.983630+01:00"
  }
 ]
