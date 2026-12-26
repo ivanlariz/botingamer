@@ -796,8 +796,25 @@ Sorteamos una tarjeta regalo digital de 50 € y tú eliges de dónde: 🛒 Amaz
 🎲 El 1 de enero sacamos el ganador en directo con random.org, en vídeo y sin cortes.
 
 Gratis, para mayores de 18 residentes en España. No patrocinado por Amazon, Sony ni Nintendo. <a href="https://botingamer.es/sorteo/">Bases</a>`;
-async function publicarAnuncioSorteo(env) {
-  const r = await tg(env, "sendPhoto", { chat_id: env.CANAL, photo: "https://botingamer.es/img/sorteo-navidad.jpg", caption: ANUNCIO_SORTEO, parse_mode: "HTML",
+// recordatorio (26-dic): sale poniendo «recordatorio» en la clave «sorteo:anuncio-pendiente»
+const RECORDATORIO_SORTEO = `🎁 <b>¡QUEDAN 5 DÍAS PARA LLEVARTE 50 €!</b>
+
+Sorteamos una <b>tarjeta regalo de 50 €</b> de Amazon, PlayStation o Nintendo: la eliges tú.
+
+👀 <b>De momento somos menos de 20 apuntados</b>, así que ahora mismo tienes muchas opciones de ganar.
+
+⚠️ Estar en el canal no basta: <b>hay que apuntarse</b>. Es gratis: pulsa el botón de abajo y dale a «Iniciar».
+
+🎟️ <b>¿Quieres más papeletas?</b>
+• +1 por cada amigo nuevo que entre con tu enlace (hasta 10)
+• +1 por cada canal en el que estés: @BotinGamerRetro, @BotinGamerSwitch y @BotinGamerPC
+
+⏰ Hasta el 31 de diciembre a las 23:59.
+🎲 El 1 de enero sacamos al ganador con random.org, en vídeo y sin cortes.
+
+Gratis, para mayores de 18 residentes en España. No patrocinado por Amazon, Sony ni Nintendo. <a href="https://botingamer.es/sorteo/">Bases</a>`;
+async function publicarAnuncioSorteo(env, texto = ANUNCIO_SORTEO) {
+  const r = await tg(env, "sendPhoto", { chat_id: env.CANAL, photo: "https://botingamer.es/img/sorteo-navidad.jpg", caption: texto, parse_mode: "HTML",
     reply_markup: { inline_keyboard: [[{ text: "🎁 Participar en el sorteo", url: "https://t.me/BotinGamerBot?start=sorteo" }]] } });
   if (!r.ok) return `No se pudo publicar el anuncio: ${r.description}`;
   const fijar = await tg(env, "pinChatMessage", { chat_id: env.CANAL, message_id: r.result.message_id, disable_notification: false });
@@ -807,9 +824,10 @@ async function publicarAnuncioSorteo(env) {
 
 // publicación pedida desde fuera del chat (clave KV «sorteo:anuncio-pendiente», la pone wrangler): sale en el cron de 2 min
 async function anuncioPendiente(env) {
-  if (!(await env.ALERTAS.get("sorteo:anuncio-pendiente"))) return;
+  const cual = await env.ALERTAS.get("sorteo:anuncio-pendiente");
+  if (!cual) return;
   await env.ALERTAS.delete("sorteo:anuncio-pendiente");
-  const t = await publicarAnuncioSorteo(env);
+  const t = await publicarAnuncioSorteo(env, cual === "recordatorio" ? RECORDATORIO_SORTEO : ANUNCIO_SORTEO);
   await env.ALERTAS.put("sorteo:anuncio-resultado", t);
   if (env.ADMIN_ID) await plano(env, env.ADMIN_ID, t);
 }
