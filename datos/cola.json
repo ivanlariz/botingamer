@@ -2702,38 +2702,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "64514",
-  "titulo": "Metro: Exodus Edición Limitada Aurora",
-  "precio": 24.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64514)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmetro-exodus-edicion-limitada-aurora%2F64514)",
-  "precio_antes": 49.99,
-  "imagen": "https://static.xtralife.com/conversions/3MC1-4PK2268446-fullhd_w1920_h1080_q75-ps4metroexodusaurora-1597657557.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "4020628765897",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "159ae8d5",
-  "slug": "metro-exodus-edicion-limitada-aurora-159ae8d5",
-  "precio_ref": 49.99,
-  "ref": "pvp",
-  "descuento": 50,
-  "minimo_historico": false,
-  "visto": "2026-12-26T09:33:36.309068+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    24.95
-   ]
-  ],
-  "ahorro": 25.04,
-  "puntos": 163.0
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "110444",
   "titulo": "Bluey's Happy Snaps Edición Deluxe",
   "precio": 19.99,
@@ -2868,6 +2836,38 @@
    ]
   ],
   "ahorro": 22.0,
+  "puntos": 163.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "64514",
+  "titulo": "Metro: Exodus Edición Limitada Aurora",
+  "precio": 24.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64514)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmetro-exodus-edicion-limitada-aurora%2F64514)",
+  "precio_antes": 49.99,
+  "imagen": "https://static.xtralife.com/conversions/3MC1-4PK2268446-fullhd_w1920_h1080_q75-ps4metroexodusaurora-1597657557.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "4020628765897",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "159ae8d5",
+  "slug": "metro-exodus-edicion-limitada-aurora-159ae8d5",
+  "precio_ref": 49.99,
+  "ref": "pvp",
+  "descuento": 50,
+  "minimo_historico": false,
+  "visto": "2026-12-26T21:33:38.343147+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    24.95
+   ]
+  ],
+  "ahorro": 25.04,
   "puntos": 163.0
  },
  {
@@ -18600,54 +18600,6 @@
   "puntos": 105.4
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1678221",
-  "titulo": "Monitor gaming - LG Ultragear 39GX90SB-W, 39\" UWQHD, 240 Hz, 0.03 ms, OLED, Smart Monitor, Display Port, Blanco",
-  "precio": 1099.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1678221)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-lg-ultragear-39gx90sb-w-39-uwqhd-240-hz-003-ms-oled-smart-monitor-display-port-blanco-1678221.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_189355024/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8806096900253",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "afa9d47a",
-  "slug": "monitor-gaming-lg-ultragear-39gx90sb-w-39-uwqhd-240-hz-0-03-afa9d47a",
-  "precio_ref": 1349.0,
-  "ref": "historial",
-  "descuento": 19,
-  "minimo_historico": true,
-  "visto": "2026-12-26T09:33:36.552862+00:00",
-  "desde": "2026-12-26",
-  "historial": [
-   [
-    "2026-12-04",
-    1399.0
-   ],
-   [
-    "2026-12-13",
-    1156.2
-   ],
-   [
-    "2026-12-15",
-    1399.0
-   ],
-   [
-    "2026-12-16",
-    1299.0
-   ],
-   [
-    "2026-12-26",
-    1099.0
-   ]
-  ],
-  "ahorro": 250.0,
-  "puntos": 105.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "105797",
   "titulo": "Reanimal Deluxe Edition",
@@ -32489,6 +32441,54 @@
    ]
   ],
   "ahorro": 12.0,
+  "puntos": 79.5
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1678221",
+  "titulo": "Monitor gaming - LG Ultragear 39GX90SB-W, 39\" UWQHD, 240 Hz, 0.03 ms, OLED, Smart Monitor, Display Port, Blanco",
+  "precio": 1099.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1678221)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-lg-ultragear-39gx90sb-w-39-uwqhd-240-hz-003-ms-oled-smart-monitor-display-port-blanco-1678221.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_189355024/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8806096900253",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "afa9d47a",
+  "slug": "monitor-gaming-lg-ultragear-39gx90sb-w-39-uwqhd-240-hz-0-03-afa9d47a",
+  "precio_ref": 1299.0,
+  "ref": "historial",
+  "descuento": 15,
+  "minimo_historico": true,
+  "visto": "2026-12-26T21:33:38.725415+00:00",
+  "desde": "2026-12-26",
+  "historial": [
+   [
+    "2026-12-04",
+    1399.0
+   ],
+   [
+    "2026-12-13",
+    1156.2
+   ],
+   [
+    "2026-12-15",
+    1399.0
+   ],
+   [
+    "2026-12-16",
+    1299.0
+   ],
+   [
+    "2026-12-26",
+    1099.0
+   ]
+  ],
+  "ahorro": 200.0,
   "puntos": 79.5
  },
  {
@@ -55101,7 +55101,7 @@
   "slug": "beast-of-reincarnation-ps5-standard-used-segunda-mano-6fbaa3f2",
   "fotos": [
    "https://static.xtralife.com/conversions/89CR-QJPD698754-fullhd_w1920_h1080_q75-ps5beastofreincarnation-1776770045.png",
-   "https://images.todoconsolas.com/specific_photos/1600/265722-specific_photo1.jpg?20260429125345"
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175024240/fee_1500_1500_png"
   ],
   "precio_ref": 51.95,
   "ref": "tienda",
@@ -82899,7 +82899,7 @@
   "slug": "beast-of-reincarnation-ps5-standard-990ddb7c",
   "fotos": [
    "https://static.xtralife.com/conversions/89CR-QJPD698754-fullhd_w1920_h1080_q75-ps5beastofreincarnation-1776770045.png",
-   "https://images.todoconsolas.com/specific_photos/1600/265722-specific_photo1.jpg?20260429125345"
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175024240/fee_1500_1500_png"
   ],
   "precio_ref": 51.95,
   "ref": "tienda",
@@ -106465,53 +106465,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "104225",
-  "titulo": "Soporte PlayStand USB doble  - Hori Switch 2",
-  "precio": 34.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104225)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsoporte-playstand-usb-doble-hori-switch-2%2F104225)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/MYCX-RMN6645340-fullhd_w1920_h1080_q75-soporte-playstand-usb-doble-para-nintendo-switch-2-portada-1747410962.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "4961818039780",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4dac7ec2",
-  "slug": "soporte-playstand-usb-doble-hori-switch-2-4dac7ec2",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_162544026/fee_1500_1500_png",
-   "https://assets.wakkap.com/image/6824914967e0ad0010bd07b3/sw2apdu.jpg"
-  ],
-  "precio_ref": 39.9,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ],
-   [
-    "MediaMarkt",
-    39.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-26T09:33:36.497396+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    34.95
-   ]
-  ],
-  "ahorro": 4.95,
-  "puntos": 21.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "64743",
   "titulo": "Control Edición Ultimate",
   "precio": 34.95,
@@ -107172,6 +107125,53 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-26T18:35:32.215496+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    34.95
+   ]
+  ],
+  "ahorro": 4.95,
+  "puntos": 21.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "104225",
+  "titulo": "Soporte PlayStand USB doble  - Hori Switch 2",
+  "precio": 34.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104225)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsoporte-playstand-usb-doble-hori-switch-2%2F104225)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/MYCX-RMN6645340-fullhd_w1920_h1080_q75-soporte-playstand-usb-doble-para-nintendo-switch-2-portada-1747410962.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "4961818039780",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4dac7ec2",
+  "slug": "soporte-playstand-usb-doble-hori-switch-2-4dac7ec2",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_162544026/fee_1500_1500_png",
+   "https://assets.wakkap.com/image/6824914967e0ad0010bd07b3/sw2apdu.jpg"
+  ],
+  "precio_ref": 39.9,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ],
+   [
+    "MediaMarkt",
+    39.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-26T21:33:38.620092+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
