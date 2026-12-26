@@ -8949,7 +8949,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-26T00:35:06.979231+00:00",
+  "visto": "2026-12-26T12:35:06.465867+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -9520,50 +9520,6 @@
   ],
   "ahorro": 20.95,
   "puntos": 129.7
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1593892",
-  "titulo": "Teclado gaming - Corsair K70 CORE TKL, Inalámbrico, Bluetooth, Iluminación RGB, Negro",
-  "precio": 99.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1593892)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_teclado-gaming-corsair-k70-core-tkl-inalambrico-bluetooth-iluminacion-rgb-negro-1593892.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_151727493/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0840006678892",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "217bbc6b",
-  "slug": "teclado-gaming-corsair-k70-core-tkl-inalambrico-bluetooth-il-217bbc6b",
-  "precio_ref": 149.0,
-  "ref": "historial",
-  "descuento": 33,
-  "minimo_historico": true,
-  "visto": "2026-12-26T09:33:36.556279+00:00",
-  "desde": "2026-12-26",
-  "historial": [
-   [
-    "2026-12-04",
-    149.0
-   ],
-   [
-    "2026-12-13",
-    123.14
-   ],
-   [
-    "2026-12-15",
-    149.0
-   ],
-   [
-    "2026-12-26",
-    99.99
-   ]
-  ],
-  "ahorro": 49.01,
-  "puntos": 129.1
  },
  {
   "tienda": "Xtralife",
@@ -10742,6 +10698,58 @@
    ]
   ],
   "ahorro": 40.0,
+  "puntos": 122.5
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0GVP719SW",
+  "titulo": "Mortal Shell II - PS5",
+  "precio": 23.83,
+  "url_afiliado": "https://www.amazon.es/dp/B0GVP719SW?tag=botingamer-21",
+  "precio_antes": 41.31,
+  "imagen": "https://m.media-amazon.com/images/I/81AC36qLoiL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "30b1b1a5",
+  "slug": "mortal-shell-ii-ps5-30b1b1a5",
+  "precio_ref": 41.31,
+  "ref": "pvp",
+  "descuento": 42,
+  "minimo_historico": true,
+  "visto": "2026-12-26T12:35:06.821355+00:00",
+  "desde": "2026-12-25",
+  "historial": [
+   [
+    "2026-12-14",
+    28.84
+   ],
+   [
+    "2026-12-14",
+    23.83
+   ],
+   [
+    "2026-12-14",
+    28.84
+   ],
+   [
+    "2026-12-23",
+    23.83
+   ],
+   [
+    "2026-12-25",
+    28.84
+   ],
+   [
+    "2026-12-25",
+    23.83
+   ]
+  ],
+  "ahorro": 17.48,
   "puntos": 122.5
  },
  {
