@@ -4806,48 +4806,6 @@
   "puntos": 147.7
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_6448099b5f86120010c24c3c",
-  "titulo": "Mega Man Battle Network Legacy Collection - PS4 - Standard - USA",
-  "precio": 39.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998483291&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/6448099b5f86120010c24c3b/mega-man-battle-network-legacy-collection-import.webp",
-  "categoria": "game",
-  "plataforma": "PS4",
-  "ean": "0013388560912",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "418656de",
-  "slug": "mega-man-battle-network-legacy-collection-ps4-standard-usa-418656de",
-  "fotos": [
-   "https://static.xtralife.com/conversions/2MCP-WWJR412388-fullhd_w1920_h1080_q75-megamanps4-1662377860.png"
-  ],
-  "precio_ref": 69.95,
-  "ref": "tienda",
-  "descuento": 43,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    69.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-26T06:35:28.682001+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    39.9
-   ]
-  ],
-  "ahorro": 30.05,
-  "puntos": 147.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "64334",
   "titulo": "Forza Motorsport",
@@ -90487,6 +90445,46 @@
   ],
   "ahorro": 7.0,
   "puntos": 35.4
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0DQLD8SQW",
+  "titulo": "The G-Lab Keyz Titanium - Teclado Mecánico Gaming 65% Blanco QWERTY ES",
+  "precio": 23.5,
+  "url_afiliado": "https://www.amazon.es/dp/B0DQLD8SQW?tag=botingamer-21",
+  "precio_antes": 28.92,
+  "imagen": "https://m.media-amazon.com/images/I/717TB8QrLEL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "daadb650",
+  "slug": "the-g-lab-keyz-titanium-teclado-mecanico-gaming-65-blanco-qw-daadb650",
+  "precio_ref": 28.92,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": true,
+  "visto": "2026-12-26T08:31:38.636029+00:00",
+  "desde": "2026-12-25",
+  "historial": [
+   [
+    "2026-12-24",
+    23.5
+   ],
+   [
+    "2026-12-25",
+    28.44
+   ],
+   [
+    "2026-12-25",
+    23.5
+   ]
+  ],
+  "ahorro": 5.42,
+  "puntos": 35.3
  },
  {
   "tienda": "MediaMarkt",
