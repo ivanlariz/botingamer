@@ -431,9 +431,126 @@
    "ref": 64.9,
    "rebaja": 69,
    "usado": true
+  },
+  {
+   "id": "PO233105",
+   "nombre": "Test Drive Unlimited Solar Crown Xbox Series",
+   "edicion": "española",
+   "precio": 11.95,
+   "canal": "principal",
+   "plataforma": "Xbox Series",
+   "url": "https://www.awin1.com/pclick.php?p=44282911126&a=1306523&m=106903",
+   "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=196042",
+   "imagen": "https://images.todoconsolas.com/specific_photos/1600/261080-specific_photo1.jpg?20260302135936",
+   "categoria": "Videojuego",
+   "tipo": "nuevo",
+   "ref": 54.95,
+   "rebaja": 78,
+   "usado": true
   }
  ],
  "listas": [
+  {
+   "titulo": "MASTER SYSTEM",
+   "juegos": [
+    {
+     "id": "PO12766",
+     "nombre": "World Games MS",
+     "edicion": "española",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "Master System",
+     "url": "https://www.awin1.com/pclick.php?p=41040548807&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=21612",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/21143-specific_photo1.jpg?20200220121536",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO13478",
+     "nombre": "Wimbledon II MS",
+     "edicion": "española",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "Master System",
+     "url": "https://www.awin1.com/pclick.php?p=41738929117&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=104812",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/21735-specific_photo1.jpg?20230124170841",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO14991",
+     "nombre": "Marble Madness MS",
+     "edicion": "española",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "Master System",
+     "url": "https://www.awin1.com/pclick.php?p=43794317673&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=122501",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/22994-specific_photo1.jpg?20230925114005",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO25678",
+     "nombre": "Sega Chess MS",
+     "edicion": "española",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "Master System",
+     "url": "https://www.awin1.com/pclick.php?p=45789263789&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=40605",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/18542-specific_photo1.png?00000000000000",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO0816",
+     "nombre": "Sonic the Hedgehog MS",
+     "edicion": "española",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "Master System",
+     "url": "https://www.awin1.com/pclick.php?p=41040548155&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=1669",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/12752-specific_photo1.png?00000000000000",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO14996",
+     "nombre": "Transbot MS",
+     "edicion": "española",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "Master System",
+     "url": "https://www.awin1.com/pclick.php?p=41040548853&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=36358",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/22997-specific_photo1.png?00000000000000",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO15839",
+     "nombre": "Ayrton Senna's Super Monaco GP II MS",
+     "edicion": "española",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "Master System",
+     "url": "https://www.awin1.com/pclick.php?p=41738930266&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=122354",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/23689-specific_photo1.jpg?20230922101240",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO16998",
+     "nombre": "Wimbledon MS",
+     "edicion": "española",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "Master System",
+     "url": "https://www.awin1.com/pclick.php?p=41040548885&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=3572",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/24679-specific_photo1.jpg?00000000000000",
+     "categoria": "Videojuego"
+    }
+   ]
+  },
   {
    "titulo": "RETRO",
    "juegos": [
