@@ -21,7 +21,6 @@ from motor.fuentes import aliexpress, awin, todoconsolas
 LISTA = config.DATOS / "externos.json"
 SALIDA = config.DATOS / "externos_precios.json"
 ALTA = config.DATOS / "externos_alta.json"   # segunda mano retro de TodoConsolas entre la que elegir qué dar de alta
-ALTA_POR_PLATAFORMA = 90
 WEB = "https://retrodelnorte.com"
 MINIMO = {"TodoConsolas": 10000, "Wakkap": 5000, "Xtralife": 1000}   # menos filas = catálogo a medias
 HORAS_FICHA, FICHAS_POR_PASADA = 4, 2
@@ -93,18 +92,17 @@ def _ebay(ids: list[str]) -> dict[str, tuple]:
 
 
 def candidatos() -> None:
-    """Una vez por catálogo: usados y reacondicionados retro en stock, repartidos por plataforma (petición 26-dic-2026).
-    Todas las consolas y, de juegos y accesorios, los de más valor de cada máquina: lo barato no compensa ficha."""
+    """Una sola vez (borrar datos/externos_alta.json para repetir): usados y reacondicionados retro en stock (petición 26-dic-2026)."""
     filas = todoconsolas.filas()
-    if len(filas) < MINIMO["TodoConsolas"] or detector.cargar(ALTA, {}).get("tc") == todoconsolas.cuando():
+    if len(filas) < MINIMO["TodoConsolas"] or detector.cargar(ALTA, {}).get("completo"):
         return
     grupos: dict[tuple, list] = {}
     for f in filas:
         precio = awin._num(f["search_price"])
         if f["condition"] not in ("used", "refurbished") or f["in_stock"] != "1" or f.get("pre_order") == "1" \
                 or f["merchant_category"] not in segunda.CATEGORIAS or not segunda.RETRO.search(f["product_type"] or "") \
-                or segunda.NO_VALE.search(f["product_name"]) or not f["merchant_image_url"] or not f["aw_deep_link"] \
-                or not precio or precio < 8:
+                or not f["merchant_image_url"] or not f["aw_deep_link"] \
+                or not precio or precio < 5:
             continue
         nombre, edicion = segunda._limpio(f["product_name"])
         grupos.setdefault((f["product_type"], f["merchant_category"]), []).append(
@@ -113,9 +111,8 @@ def candidatos() -> None:
              "imagen": f["merchant_image_url"], "ean": todoconsolas.ean(f)})
     elegidos = []
     for (_, cat), g in grupos.items():
-        g.sort(key=lambda x: -x["precio"])
-        elegidos += g if cat == "Consola" else g[: ALTA_POR_PLATAFORMA * (4 if "Retro" in g[0]["tipo"] else 1)]
-    detector.guardar(ALTA, {"tc": todoconsolas.cuando(), "productos": elegidos})
+        elegidos += g
+    detector.guardar(ALTA, {"completo": True, "tc": todoconsolas.cuando(), "productos": elegidos})
     print(f"[externos] {len(elegidos)} candidatos de TodoConsolas para dar de alta")
 
 
