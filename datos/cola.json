@@ -905,38 +905,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "69243",
-  "titulo": "PUI PUI Molcar Let’s! Molcar Party!",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-69243)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fpui-pui-molcar-lets-molcar-party%2F69243)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/Y3C1-Q402464404-fullhd_w1920_h1080_q75-puipuiswitch-1696417149.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5056635604859",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a879745b",
-  "slug": "pui-pui-molcar-lets-molcar-party-a879745b",
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 57,
-  "minimo_historico": false,
-  "visto": "2026-12-25T20:35:31.434295+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 19.96,
-  "puntos": 173.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "72924",
   "titulo": "Teenage Mutant Ninja Turtles: The Cowabunga Collection",
   "precio": 14.99,
@@ -1163,6 +1131,38 @@
   "descuento": 57,
   "minimo_historico": false,
   "visto": "2026-12-26T06:48:32.573613+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 19.96,
+  "puntos": 173.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "69243",
+  "titulo": "PUI PUI Molcar Let’s! Molcar Party!",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-69243)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fpui-pui-molcar-lets-molcar-party%2F69243)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/Y3C1-Q402464404-fullhd_w1920_h1080_q75-puipuiswitch-1696417149.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5056635604859",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a879745b",
+  "slug": "pui-pui-molcar-lets-molcar-party-a879745b",
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 57,
+  "minimo_historico": false,
+  "visto": "2026-12-26T08:42:35.694346+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -2156,7 +2156,7 @@
   "ref": "pvp",
   "descuento": 57,
   "minimo_historico": false,
-  "visto": "2026-12-25T20:35:31.422079+00:00",
+  "visto": "2026-12-26T08:42:35.681825+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -2425,47 +2425,6 @@
   ],
   "ahorro": 40.0,
   "puntos": 163.4
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "74988",
-  "titulo": "Anonymous;Code Edición Steelbook de Lanzamiento",
-  "precio": 27.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-74988)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fanonymouscode-edicion-steelbook-de-lanzamiento%2F74988)",
-  "precio_antes": 54.95,
-  "imagen": "https://static.xtralife.com/conversions/Y3C1-QPD0461967-fullhd_w1920_h1080_q75-ps4anonymouscode-1694013331.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5056280450542",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "eccc932a",
-  "slug": "anonymous-code-edicion-steelbook-de-lanzamiento-eccc932a",
-  "fotos": [
-   "https://assets.wakkap.com/image/62c436cf1c6f9e0010a4d8cb/ac-ste-glamshot-ps4-eu-1-r3.jpg"
-  ],
-  "precio_ref": 54.95,
-  "ref": "pvp",
-  "descuento": 49,
-  "otras": [
-   [
-    "Wakkap",
-    49.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T20:35:31.455624+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    27.95
-   ]
-  ],
-  "ahorro": 27.0,
-  "puntos": 163.3
  },
  {
   "tienda": "Xtralife",
@@ -2839,6 +2798,47 @@
    ],
    [
     "2026-12-21",
+    27.95
+   ]
+  ],
+  "ahorro": 27.0,
+  "puntos": 163.3
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "74988",
+  "titulo": "Anonymous;Code Edición Steelbook de Lanzamiento",
+  "precio": 27.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-74988)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fanonymouscode-edicion-steelbook-de-lanzamiento%2F74988)",
+  "precio_antes": 54.95,
+  "imagen": "https://static.xtralife.com/conversions/Y3C1-QPD0461967-fullhd_w1920_h1080_q75-ps4anonymouscode-1694013331.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5056280450542",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "eccc932a",
+  "slug": "anonymous-code-edicion-steelbook-de-lanzamiento-eccc932a",
+  "fotos": [
+   "https://assets.wakkap.com/image/62c436cf1c6f9e0010a4d8cb/ac-ste-glamshot-ps4-eu-1-r3.jpg"
+  ],
+  "precio_ref": 54.95,
+  "ref": "pvp",
+  "descuento": 49,
+  "otras": [
+   [
+    "Wakkap",
+    49.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-26T08:42:35.716001+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
     27.95
    ]
   ],
@@ -22477,62 +22477,6 @@
   ],
   "ahorro": 40.0,
   "puntos": 100.3
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1575833",
-  "titulo": "Teclado gaming - Corsair K65 PLUS WIRELESS, USB, Teclas iluminadas, 75% Tamaño, Plateado y Gris oscuro",
-  "precio": 108.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1575833)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_teclado-gaming-corsair-k65-plus-wireless-usb-teclas-iluminadas-75percent-tamano-plateado-y-gris-oscuro-1575833.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_141967483/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0840006667278",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "925cc6c0",
-  "slug": "teclado-gaming-corsair-k65-plus-wireless-usb-teclas-iluminad-925cc6c0",
-  "precio_ref": 147.5,
-  "ref": "historial",
-  "descuento": 27,
-  "minimo_historico": true,
-  "visto": "2026-12-26T02:03:41.388778+00:00",
-  "desde": "2026-12-26",
-  "historial": [
-   [
-    "2026-12-07",
-    159.0
-   ],
-   [
-    "2026-12-13",
-    131.4
-   ],
-   [
-    "2026-12-15",
-    159.0
-   ],
-   [
-    "2026-12-23",
-    146.0
-   ],
-   [
-    "2026-12-24",
-    149.0
-   ],
-   [
-    "2026-12-24",
-    146.0
-   ],
-   [
-    "2026-12-26",
-    108.0
-   ]
-  ],
-  "ahorro": 39.5,
-  "puntos": 99.9
  },
  {
   "tienda": "Xtralife",
@@ -55960,66 +55904,6 @@
   "puntos": 59.1
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B09W19PZFF",
-  "titulo": "SteelSeries Aerox 5 - Raton Gaming Con Cable - Diseño ultraligero resistente al agua - RGB - Sensor óptico TrueMove Air 18K DPI",
-  "precio": 33.05,
-  "url_afiliado": "https://www.amazon.es/dp/B09W19PZFF?tag=botingamer-21",
-  "precio_antes": 43.72,
-  "imagen": "https://m.media-amazon.com/images/I/617bA+NKDdL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2f37693d",
-  "slug": "steelseries-aerox-5-raton-gaming-con-cable-diseno-ultraliger-2f37693d",
-  "precio_ref": 43.72,
-  "ref": "pvp",
-  "descuento": 24,
-  "minimo_historico": true,
-  "visto": "2026-12-25T20:35:31.810571+00:00",
-  "desde": "2026-12-25",
-  "historial": [
-   [
-    "2026-12-14",
-    39.99
-   ],
-   [
-    "2026-12-14",
-    33.05
-   ],
-   [
-    "2026-12-14",
-    39.99
-   ],
-   [
-    "2026-12-22",
-    33.05
-   ],
-   [
-    "2026-12-23",
-    39.99
-   ],
-   [
-    "2026-12-24",
-    33.05
-   ],
-   [
-    "2026-12-25",
-    39.99
-   ],
-   [
-    "2026-12-25",
-    33.05
-   ]
-  ],
-  "ahorro": 10.67,
-  "puntos": 59.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "94126",
   "titulo": "Under Defeat",
@@ -79707,46 +79591,6 @@
   ],
   "ahorro": 5.04,
   "puntos": 41.4
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B09W18L7WJ",
-  "titulo": "SteelSeries Aerox 9 Wireless - Ratón gaming RGB - Ultraligero resiste al agua - 18 botones - Bluetooth/2,4 GHz - Sensor TrueMove Air 18K DPI",
-  "precio": 62.32,
-  "url_afiliado": "https://www.amazon.es/dp/B09W18L7WJ?tag=botingamer-21",
-  "precio_antes": 74.37,
-  "imagen": "https://m.media-amazon.com/images/I/61oDoER3a5L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "21e408bd",
-  "slug": "steelseries-aerox-9-wireless-raton-gaming-rgb-ultraligero-re-21e408bd",
-  "precio_ref": 74.37,
-  "ref": "pvp",
-  "descuento": 16,
-  "minimo_historico": true,
-  "visto": "2026-12-25T20:35:31.810672+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-14",
-    62.32
-   ],
-   [
-    "2026-12-15",
-    75.41
-   ],
-   [
-    "2026-12-22",
-    62.32
-   ]
-  ],
-  "ahorro": 12.05,
-  "puntos": 41.1
  },
  {
   "tienda": "Wakkap",
