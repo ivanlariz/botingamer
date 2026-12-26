@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_65e1b233b53f0600165b67ec",
+  "titulo": "Empire of the Ants - PS5 - Limited Edition",
+  "precio": 24.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998473796&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/6061992fa19e37c33c6b6280/empire-of-the-ants-pc.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "3701529506369",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1056a45d",
+  "slug": "empire-of-the-ants-ps5-limited-edition-1056a45d",
+  "fotos": [
+   "https://static.xtralife.com/conversions/3MC2-P6Y4518961-fullhd_w1920_h1080_q75-ps5empoireofants-1721129535.png"
+  ],
+  "precio_ref": 44.95,
+  "ref": "tienda",
+  "descuento": 45,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    44.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-26T06:35:28.656262+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 20.05,
+  "puntos": 137.1,
+  "publicado": "2026-12-26T17:03:40.131183+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "811949034281",
   "titulo": "The Pathless Switch (SP)",
@@ -18194,32 +18231,5 @@
   "ahorro": 30.0,
   "puntos": 57.7,
   "publicado": "2026-12-11T17:48:28.911315+01:00"
- },
- {
-  "tienda": "AliExpress",
-  "id_tienda": "1005010439435204",
-  "titulo": "Base de Carga 2 en 1 para Consola de Juegos Nintendo Switch, Soporte de Carga con Cable HDMI para Accesorios NS Switch",
-  "precio": 27.39,
-  "url_afiliado": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4FFbReZvhbj8bMjKNQ9TTkKb6zTM88q9m0oOvSZMj3jBTofuKlvuph8YhGKSTXWUsFYfFlDmMrgIGNwdZn8o7FoQxpZOoGym32GKVFftvwMuH9tGfUBajMniEueSW05tMkKFSxskAozjAgldpmdIinH8Caxd5yDXBUX61IWSeHZ41IIEzS9Qj2x6On2FeC3RffJH9zF4RN68qji24q9DUHVMayFRmbOB43GpR3NYvdUro8FlGzb9CB7dAOzSn4J3Ipu3pEenVgxeLUa6DinLnRzE2tpBBbhfPRkyVj6DO983AnxSa7bgaKasQ4HpndqeaAZRWHcI5ClAfGYYirRPHKRbnWf2OGQtc7WrEUKumNnxEBNk0WBgnJ8RSL2zomUQluFylzNQsT5jVQlVMaB5nzRU01ioNOpmrlwS9h6BvYfcW1QhsH9RA2kJ2QAYkupF5jF4E5sevNWjGnRBsMJgF6RiD4QDR4Hs4Adsa5UbaQvqXZNAnxt7Zybw4lgN0bj5wlICP366MNBPVWjFHN5Rq91pVxsOUDRsb3qZ0861hKsSAsFzATCkyXvYyQQQMkSLyJYnuukAWs3WarAx3oQZV22MWrV7bioypuWSmiOL3b3fJjzfWxFG8DmzNbQ3SdiAMNrYTibY4YKXgBFynx6FyAp5MCYOASLutAsVK5x4S7j8x41GJ5zgH4DAEsw2x5ZPgcvAFP1eJZ6xMG",
-  "precio_antes": null,
-  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S86995a0e95b940c3bbff718026020009H.jpg",
-  "categoria": "Juegos y accesorios",
-  "plataforma": "Switch",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": true,
-  "envio_espana": false,
-  "clave": "8fca9d2f",
-  "slug": "base-de-carga-2-en-1-para-consola-de-juegos-nintendo-switch-8fca9d2f",
-  "precio_ref": 42.59,
-  "ref": "historial",
-  "descuento": 36,
-  "minimo_historico": true,
-  "visto": "2026-12-11T16:18:04.395267+00:00",
-  "desde": "2026-12-11",
-  "ahorro": 15.2,
-  "puntos": 130.4,
-  "publicado": "2026-12-11T17:18:05.259748+01:00"
  }
 ]
