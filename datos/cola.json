@@ -1,37 +1,5 @@
 [
  {
-  "tienda": "Instant Gaming",
-  "id_tienda": "13400",
-  "titulo": "Dead Island 2 - XBOX One & XBOX Series X|S",
-  "precio": 9.99,
-  "url_afiliado": "https://www.instant-gaming.com/es/13400-comprar-dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store/?igr=gamer-88710b",
-  "precio_antes": 49.95,
-  "imagen": "https://gaming-cdn.com/images/products/13400/616x353/dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739359692",
-  "categoria": "Juegos digitales",
-  "plataforma": "Xbox Series",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "13122886",
-  "slug": "dead-island-2-xbox-one-xbox-series-x-s-13122886",
-  "precio_ref": 49.95,
-  "ref": "pvp",
-  "descuento": 80,
-  "minimo_historico": false,
-  "visto": "2026-12-26T10:03:37.104405+00:00",
-  "desde": "2026-12-05",
-  "historial": [
-   [
-    "2026-12-05",
-    9.99
-   ]
-  ],
-  "ahorro": 39.96,
-  "puntos": 297.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "90151",
   "titulo": "Tour de France 2024",
@@ -484,7 +452,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-25T22:03:44.807897+00:00",
+  "visto": "2026-12-26T10:18:28.587347+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -854,52 +822,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "79165",
-  "titulo": "Alchemic Cutie",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79165)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Falchemic-cutie%2F79165)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/ZJC2-08N3448970-fullhd_w1920_h1080_q75-s4alchemiccutiecover-1683286390.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5056280435198",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2068b9ec",
-  "slug": "alchemic-cutie-2068b9ec",
-  "fotos": [
-   "https://assets.wakkap.com/image/6454cdcd17577f4980c3bd78/ps4-alchemiccutie.png",
-   "https://images.todoconsolas.com/specific_photos/1600/177355-specific_photo1.jpg?20260224113402"
-  ],
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 57,
-  "otras": [
-   [
-    "TodoConsolas",
-    22.95
-   ],
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T22:03:44.861050+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 19.96,
-  "puntos": 173.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "80777",
   "titulo": "Super Crazy Rhythm Castle",
   "precio": 14.99,
@@ -1112,6 +1034,52 @@
   "descuento": 57,
   "minimo_historico": false,
   "visto": "2026-12-26T09:04:01.978537+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 19.96,
+  "puntos": 173.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "79165",
+  "titulo": "Alchemic Cutie",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79165)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Falchemic-cutie%2F79165)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/ZJC2-08N3448970-fullhd_w1920_h1080_q75-s4alchemiccutiecover-1683286390.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5056280435198",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2068b9ec",
+  "slug": "alchemic-cutie-2068b9ec",
+  "fotos": [
+   "https://assets.wakkap.com/image/6454cdcd17577f4980c3bd78/ps4-alchemiccutie.png",
+   "https://images.todoconsolas.com/specific_photos/1600/177355-specific_photo1.jpg?20260224113402"
+  ],
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 57,
+  "otras": [
+   [
+    "TodoConsolas",
+    22.95
+   ],
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-26T10:18:28.647506+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -64800,6 +64768,50 @@
   "puntos": 50.7
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1618839",
+  "titulo": "Teclado gaming - HyperX Origins 2 1800, Interruptores mecánicos, Hotswap, Perfil alto, 8K, Altura ajustable, Color negro",
+  "precio": 89.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1618839)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_teclado-gaming-hyperx-origins-2-1800-1x-usb-teclas-iluminadas-negro-1618839.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_171434299/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0198828944788",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1026bbfa",
+  "slug": "teclado-gaming-hyperx-origins-2-1800-interruptores-mecanicos-1026bbfa",
+  "precio_ref": 108.67,
+  "ref": "historial",
+  "descuento": 17,
+  "minimo_historico": true,
+  "visto": "2026-12-26T10:18:28.841891+00:00",
+  "desde": "2026-12-16",
+  "historial": [
+   [
+    "2026-12-04",
+    119.0
+   ],
+   [
+    "2026-12-13",
+    98.35
+   ],
+   [
+    "2026-12-15",
+    119.0
+   ],
+   [
+    "2026-12-16",
+    89.99
+   ]
+  ],
+  "ahorro": 18.69,
+  "puntos": 50.7
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "91370",
   "titulo": "Guía The Legend of Zelda: Tears of the Kingdom Ed.Coleccionista (Desperfectos estéticos)",
@@ -66072,58 +66084,6 @@
   "puntos": 50.4
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1674606",
-  "titulo": "Auriculares gaming - Turtle Beach Recon 70 Pacific Skyline Wired Headset, Sonido envolvente, Ligeros, Cable de 1.2m, Mini-Jack 3.5mm,",
-  "precio": 26.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1674606)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wired-headset-sonido-envolvente-ligeros-cable-de-12m-mini-jack-35mm-pacific-skyline-1674606.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_188565214/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0840454405651",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5cb26a64",
-  "slug": "auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wir-5cb26a64",
-  "precio_ref": 34.9,
-  "ref": "historial",
-  "descuento": 23,
-  "minimo_historico": true,
-  "visto": "2026-12-25T22:03:45.035999+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-04",
-    34.99
-   ],
-   [
-    "2026-12-11",
-    34.9
-   ],
-   [
-    "2026-12-13",
-    28.84
-   ],
-   [
-    "2026-12-15",
-    34.9
-   ],
-   [
-    "2026-12-16",
-    34.99
-   ],
-   [
-    "2026-12-22",
-    26.99
-   ]
-  ],
-  "ahorro": 7.91,
-  "puntos": 50.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "75685",
   "titulo": "Train Sim World 3",
@@ -66163,6 +66123,58 @@
    ]
   ],
   "ahorro": 9.95,
+  "puntos": 50.3
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1674606",
+  "titulo": "Auriculares gaming - Turtle Beach Recon 70 Pacific Skyline Wired Headset, Sonido envolvente, Ligeros, Cable de 1.2m, Mini-Jack 3.5mm,",
+  "precio": 26.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1674606)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wired-headset-sonido-envolvente-ligeros-cable-de-12m-mini-jack-35mm-pacific-skyline-1674606.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_188565214/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0840454405651",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5cb26a64",
+  "slug": "auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wir-5cb26a64",
+  "precio_ref": 34.9,
+  "ref": "historial",
+  "descuento": 23,
+  "minimo_historico": true,
+  "visto": "2026-12-26T10:18:28.838338+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-04",
+    34.99
+   ],
+   [
+    "2026-12-11",
+    34.9
+   ],
+   [
+    "2026-12-13",
+    28.84
+   ],
+   [
+    "2026-12-15",
+    34.9
+   ],
+   [
+    "2026-12-16",
+    34.99
+   ],
+   [
+    "2026-12-22",
+    26.99
+   ]
+  ],
+  "ahorro": 7.91,
   "puntos": 50.3
  },
  {
@@ -83327,65 +83339,6 @@
   "puntos": 39.4
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1670687",
-  "titulo": "Nintendo Switch Unicorn Academy: Island of Magic",
-  "precio": 29.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1670687)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-unicorn-academy-island-of-magic-1670687.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179682686/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "8721161648796",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "24b2b7ea",
-  "slug": "nintendo-switch-unicorn-academy-island-of-magic-24b2b7ea",
-  "fotos": [
-   "https://static.xtralife.com/conversions/D9C7-3DNJ708413-fullhd_w1920_h1080_q75-switchacademiaunicornio-1782979091.png"
-  ],
-  "precio_ref": 36.9,
-  "ref": "historial",
-  "descuento": 19,
-  "minimo_historico": true,
-  "visto": "2026-12-25T22:03:45.019952+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-04",
-    36.99
-   ],
-   [
-    "2026-12-11",
-    36.9
-   ],
-   [
-    "2026-12-13",
-    30.5
-   ],
-   [
-    "2026-12-15",
-    36.9
-   ],
-   [
-    "2026-12-15",
-    39.99
-   ],
-   [
-    "2026-12-16",
-    30.99
-   ],
-   [
-    "2026-12-22",
-    29.99
-   ]
-  ],
-  "ahorro": 6.91,
-  "puntos": 39.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "78846",
   "titulo": "Shame Legacy - The Cult Edition",
@@ -83424,6 +83377,65 @@
    ]
   ],
   "ahorro": 4.96,
+  "puntos": 39.3
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1670687",
+  "titulo": "Nintendo Switch Unicorn Academy: Island of Magic",
+  "precio": 29.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1670687)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-unicorn-academy-island-of-magic-1670687.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179682686/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "8721161648796",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "24b2b7ea",
+  "slug": "nintendo-switch-unicorn-academy-island-of-magic-24b2b7ea",
+  "fotos": [
+   "https://static.xtralife.com/conversions/D9C7-3DNJ708413-fullhd_w1920_h1080_q75-switchacademiaunicornio-1782979091.png"
+  ],
+  "precio_ref": 36.9,
+  "ref": "historial",
+  "descuento": 19,
+  "minimo_historico": true,
+  "visto": "2026-12-26T10:18:28.843480+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-04",
+    36.99
+   ],
+   [
+    "2026-12-11",
+    36.9
+   ],
+   [
+    "2026-12-13",
+    30.5
+   ],
+   [
+    "2026-12-15",
+    36.9
+   ],
+   [
+    "2026-12-15",
+    39.99
+   ],
+   [
+    "2026-12-16",
+    30.99
+   ],
+   [
+    "2026-12-22",
+    29.99
+   ]
+  ],
+  "ahorro": 6.91,
   "puntos": 39.3
  },
  {
