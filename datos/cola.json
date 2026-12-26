@@ -88624,7 +88624,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-26T10:48:24.801752+00:00",
+  "visto": "2026-12-26T23:03:29.339626+00:00",
   "desde": "2026-12-23",
   "historial": [
    [
@@ -117269,48 +117269,6 @@
   "puntos": 13.3
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "77025",
-  "titulo": "Assassin's Creed Ezio Collection - CIAB",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-77025)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fassassins-creed-ezio-collection-ciab%2F77025)",
-  "precio_antes": 16.99,
-  "imagen": "https://static.xtralife.com/conversions/WJC8-PX5Y678678-fullhd_w1920_h1080_q75-ac-ec-sw-ciab-1766143167.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "3307216259374",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1a1c73a2",
-  "slug": "assassin-s-creed-ezio-collection-ciab-1a1c73a2",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_151588677/fee_1500_1500_png"
-  ],
-  "precio_ref": 16.99,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    16.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-26T10:48:24.592929+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 2.0,
-  "puntos": 13.2
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "5055277046744",
   "titulo": "Soul Hackers 2 PS5 (UK)",
@@ -117809,6 +117767,48 @@
    [
     "2026-12-22",
     14.95
+   ]
+  ],
+  "ahorro": 2.0,
+  "puntos": 13.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "77025",
+  "titulo": "Assassin's Creed Ezio Collection - CIAB",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-77025)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fassassins-creed-ezio-collection-ciab%2F77025)",
+  "precio_antes": 16.99,
+  "imagen": "https://static.xtralife.com/conversions/WJC8-PX5Y678678-fullhd_w1920_h1080_q75-ac-ec-sw-ciab-1766143167.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "3307216259374",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1a1c73a2",
+  "slug": "assassin-s-creed-ezio-collection-ciab-1a1c73a2",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_151588677/fee_1500_1500_png"
+  ],
+  "precio_ref": 16.99,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    16.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-26T23:03:29.174840+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
    ]
   ],
   "ahorro": 2.0,
