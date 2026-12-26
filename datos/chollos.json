@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_62bee64cfaac9c0016fbadf9_used",
+  "titulo": "No Man's Sky - PS5 - Standard - Used (segunda mano)",
+  "precio": 24.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998474211&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/60613cc0a19e371718b0b209/no-mans-sky-ps4.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "3391892023626",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d99299f0",
+  "slug": "no-man-s-sky-ps5-standard-used-segunda-mano-d99299f0",
+  "fotos": [
+   "https://static.xtralife.com/conversions/JQCP-D7KN403139-fullhd_w1920_h1080_q75-nomansskyps5-1655997268.png"
+  ],
+  "precio_ref": 44.95,
+  "ref": "tienda",
+  "descuento": 45,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    44.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-26T18:35:32.324184+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 20.05,
+  "puntos": 137.1,
+  "publicado": "2026-12-26T20:48:26.916114+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "3701529509742",
   "titulo": "Noob The Factionless PS4 (SP)",
@@ -18256,39 +18293,5 @@
   "ahorro": 34.0,
   "puntos": 202.7,
   "publicado": "2026-12-11T23:48:29.909148+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1605071",
-  "titulo": "Xbox Series X S Rooftops & Alleys: Dual Pack Edition",
-  "precio": 14.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1605071)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_xbox-series-xors-rooftops-and-alleys-dual-pack-edition-1605071.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_160227251/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Xbox Series",
-  "ean": "3701529518096",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e57f9e11",
-  "slug": "xbox-series-x-s-rooftops-alleys-dual-pack-edition-e57f9e11",
-  "precio_ref": 34.95,
-  "ref": "tienda",
-  "descuento": 57,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    34.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-11T17:18:36.309762+00:00",
-  "desde": "2026-12-11",
-  "ahorro": 20.05,
-  "puntos": 173.7,
-  "publicado": "2026-12-11T22:02:55.380830+01:00"
  }
 ]
