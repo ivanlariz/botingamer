@@ -2837,38 +2837,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "64514",
-  "titulo": "Metro: Exodus Edición Limitada Aurora",
-  "precio": 24.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64514)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmetro-exodus-edicion-limitada-aurora%2F64514)",
-  "precio_antes": 49.99,
-  "imagen": "https://static.xtralife.com/conversions/3MC1-4PK2268446-fullhd_w1920_h1080_q75-ps4metroexodusaurora-1597657557.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "4020628765897",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "159ae8d5",
-  "slug": "metro-exodus-edicion-limitada-aurora-159ae8d5",
-  "precio_ref": 49.99,
-  "ref": "pvp",
-  "descuento": 50,
-  "minimo_historico": false,
-  "visto": "2026-12-25T21:18:33.949361+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    24.95
-   ]
-  ],
-  "ahorro": 25.04,
-  "puntos": 163.0
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "110444",
   "titulo": "Bluey's Happy Snaps Edición Deluxe",
   "precio": 19.99,
@@ -3003,6 +2971,38 @@
    ]
   ],
   "ahorro": 22.0,
+  "puntos": 163.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "64514",
+  "titulo": "Metro: Exodus Edición Limitada Aurora",
+  "precio": 24.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64514)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmetro-exodus-edicion-limitada-aurora%2F64514)",
+  "precio_antes": 49.99,
+  "imagen": "https://static.xtralife.com/conversions/3MC1-4PK2268446-fullhd_w1920_h1080_q75-ps4metroexodusaurora-1597657557.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "4020628765897",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "159ae8d5",
+  "slug": "metro-exodus-edicion-limitada-aurora-159ae8d5",
+  "precio_ref": 49.99,
+  "ref": "pvp",
+  "descuento": 50,
+  "minimo_historico": false,
+  "visto": "2026-12-26T09:33:36.309068+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    24.95
+   ]
+  ],
+  "ahorro": 25.04,
   "puntos": 163.0
  },
  {
@@ -4023,6 +4023,50 @@
   ],
   "ahorro": 31.0,
   "puntos": 152.5
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1606744",
+  "titulo": "Ratón gaming - Corsair Sabre v2 Pro, Inalámbrica, 33000 dpi, 8000 Hz, Ultraligero, 70h Autonomía, Negro",
+  "precio": 64.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1606744)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-corsair-sabre-v2-pro-inalambrica-33000-dpi-8000-hz-ultraligero-70h-autonomia-negro-1606744.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_168210997/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0840440498193",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0c811656",
+  "slug": "raton-gaming-corsair-sabre-v2-pro-inalambrica-33000-dpi-8000-0c811656",
+  "precio_ref": 109.0,
+  "ref": "historial",
+  "descuento": 40,
+  "minimo_historico": true,
+  "visto": "2026-12-26T09:33:36.557393+00:00",
+  "desde": "2026-12-26",
+  "historial": [
+   [
+    "2026-12-04",
+    109.0
+   ],
+   [
+    "2026-12-13",
+    90.08
+   ],
+   [
+    "2026-12-15",
+    109.0
+   ],
+   [
+    "2026-12-26",
+    64.99
+   ]
+  ],
+  "ahorro": 44.01,
+  "puntos": 152.3
  },
  {
   "tienda": "Xtralife",
@@ -9593,6 +9637,50 @@
   ],
   "ahorro": 20.95,
   "puntos": 129.7
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1593892",
+  "titulo": "Teclado gaming - Corsair K70 CORE TKL, Inalámbrico, Bluetooth, Iluminación RGB, Negro",
+  "precio": 99.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1593892)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_teclado-gaming-corsair-k70-core-tkl-inalambrico-bluetooth-iluminacion-rgb-negro-1593892.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_151727493/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0840006678892",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "217bbc6b",
+  "slug": "teclado-gaming-corsair-k70-core-tkl-inalambrico-bluetooth-il-217bbc6b",
+  "precio_ref": 149.0,
+  "ref": "historial",
+  "descuento": 33,
+  "minimo_historico": true,
+  "visto": "2026-12-26T09:33:36.556279+00:00",
+  "desde": "2026-12-26",
+  "historial": [
+   [
+    "2026-12-04",
+    149.0
+   ],
+   [
+    "2026-12-13",
+    123.14
+   ],
+   [
+    "2026-12-15",
+    149.0
+   ],
+   [
+    "2026-12-26",
+    99.99
+   ]
+  ],
+  "ahorro": 49.01,
+  "puntos": 129.1
  },
  {
   "tienda": "Xtralife",
@@ -19149,6 +19237,54 @@
   "puntos": 105.4
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1678221",
+  "titulo": "Monitor gaming - LG Ultragear 39GX90SB-W, 39\" UWQHD, 240 Hz, 0.03 ms, OLED, Smart Monitor, Display Port, Blanco",
+  "precio": 1099.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1678221)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-lg-ultragear-39gx90sb-w-39-uwqhd-240-hz-003-ms-oled-smart-monitor-display-port-blanco-1678221.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_189355024/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8806096900253",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "afa9d47a",
+  "slug": "monitor-gaming-lg-ultragear-39gx90sb-w-39-uwqhd-240-hz-0-03-afa9d47a",
+  "precio_ref": 1349.0,
+  "ref": "historial",
+  "descuento": 19,
+  "minimo_historico": true,
+  "visto": "2026-12-26T09:33:36.552862+00:00",
+  "desde": "2026-12-26",
+  "historial": [
+   [
+    "2026-12-04",
+    1399.0
+   ],
+   [
+    "2026-12-13",
+    1156.2
+   ],
+   [
+    "2026-12-15",
+    1399.0
+   ],
+   [
+    "2026-12-16",
+    1299.0
+   ],
+   [
+    "2026-12-26",
+    1099.0
+   ]
+  ],
+  "ahorro": 250.0,
+  "puntos": 105.0
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "105797",
   "titulo": "Reanimal Deluxe Edition",
@@ -25086,100 +25222,6 @@
   "puntos": 95.6
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1649658",
-  "titulo": "PS5 Star Wars Galactic Racer™",
-  "precio": 34.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1649658)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-star-wars-galactic-racertm-1649658.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175543386/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "4020628541538",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e702c627",
-  "slug": "ps5-star-wars-galactic-racertm-e702c627",
-  "fotos": [
-   "https://static.xtralife.com/conversions/MYCX-Q7WZ700565-fullhd_w1920_h1080_q75-ps5swgalacticracer-1777556572.png",
-   "https://assets.wakkap.com/image/69f35c4de35837f5bd74a528/sm-griffin-packshot-ps5-1920x1080-pegi.jpg"
-  ],
-  "precio_ref": 51.99,
-  "ref": "historial",
-  "descuento": 33,
-  "otras": [
-   [
-    "Xtralife",
-    34.95
-   ],
-   [
-    "TodoConsolas",
-    51.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-26T02:18:27.487519+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-04",
-    56.99
-   ],
-   [
-    "2026-12-05",
-    51.99
-   ],
-   [
-    "2026-12-05",
-    54.99
-   ],
-   [
-    "2026-12-07",
-    52.9
-   ],
-   [
-    "2026-12-08",
-    51.99
-   ],
-   [
-    "2026-12-08",
-    52.9
-   ],
-   [
-    "2026-12-09",
-    53.99
-   ],
-   [
-    "2026-12-09",
-    54.99
-   ],
-   [
-    "2026-12-11",
-    42.9
-   ],
-   [
-    "2026-12-13",
-    35.45
-   ],
-   [
-    "2026-12-15",
-    42.9
-   ],
-   [
-    "2026-12-16",
-    42.99
-   ],
-   [
-    "2026-12-23",
-    34.9
-   ]
-  ],
-  "ahorro": 17.09,
-  "puntos": 95.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "94481",
   "titulo": "Dreadout 2",
@@ -31024,112 +31066,6 @@
   ],
   "ahorro": 25.0,
   "puntos": 84.7
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1670319",
-  "titulo": "Nintendo Switch 2 The Crew Motorfest (Game Key Card)",
-  "precio": 24.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1670319)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-the-crew-motorfest-game-key-card-1670319.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180161567/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "3307216315216",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fa9aa7fb",
-  "slug": "nintendo-switch-2-the-crew-motorfest-game-key-card-fa9aa7fb",
-  "fotos": [
-   "https://static.xtralife.com/conversions/JQC0-P6R3720626-fullhd_w1920_h1080_q75-switch2thecrewmotorfest-1789655504.png",
-   "https://images.todoconsolas.com/specific_photos/1600/272584-specific_photo1.jpg?20260831095510"
-  ],
-  "precio_ref": 36.9,
-  "ref": "historial",
-  "descuento": 33,
-  "otras": [
-   [
-    "Xtralife",
-    28.95
-   ],
-   [
-    "TodoConsolas",
-    29.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-26T05:46:25.623208+00:00",
-  "desde": "2026-12-24",
-  "historial": [
-   [
-    "2026-12-04",
-    36.99
-   ],
-   [
-    "2026-12-07",
-    48.99
-   ],
-   [
-    "2026-12-07",
-    36.9
-   ],
-   [
-    "2026-12-09",
-    40.99
-   ],
-   [
-    "2026-12-09",
-    36.99
-   ],
-   [
-    "2026-12-11",
-    36.9
-   ],
-   [
-    "2026-12-13",
-    30.5
-   ],
-   [
-    "2026-12-15",
-    51.99
-   ],
-   [
-    "2026-12-17",
-    40.4
-   ],
-   [
-    "2026-12-18",
-    40.99
-   ],
-   [
-    "2026-12-21",
-    31.99
-   ],
-   [
-    "2026-12-21",
-    27.99
-   ],
-   [
-    "2026-12-22",
-    25.6
-   ],
-   [
-    "2026-12-23",
-    25.99
-   ],
-   [
-    "2026-12-24",
-    27.99
-   ],
-   [
-    "2026-12-24",
-    24.9
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 84.6
  },
  {
   "tienda": "Xtralife",
@@ -50727,6 +50663,54 @@
  },
  {
   "tienda": "MediaMarkt",
+  "id_tienda": "1559879",
+  "titulo": "Auriculares gaming - HyperX Cloud III, Con cable, Audio espacial DTS®, Compatible PS5, XBOX Series X S, Switch, Mac y móviles, Rojo",
+  "precio": 59.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1559879)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-hyperx-cloud-iii-con-cable-audio-espacial-dts%25C2%25AE-compatible-ps5-xbox-series-xs-switch-mac-y-moviles-rojo-1559879.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_133935286/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0197029008237",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e60268ed",
+  "slug": "auriculares-gaming-hyperx-cloud-iii-con-cable-audio-espacial-e60268ed",
+  "precio_ref": 76.49,
+  "ref": "historial",
+  "descuento": 22,
+  "minimo_historico": true,
+  "visto": "2026-12-26T09:33:36.569358+00:00",
+  "desde": "2026-12-26",
+  "historial": [
+   [
+    "2026-12-04",
+    82.99
+   ],
+   [
+    "2026-12-13",
+    68.59
+   ],
+   [
+    "2026-12-15",
+    82.99
+   ],
+   [
+    "2026-12-16",
+    69.99
+   ],
+   [
+    "2026-12-26",
+    59.99
+   ]
+  ],
+  "ahorro": 16.5,
+  "puntos": 63.0
+ },
+ {
+  "tienda": "MediaMarkt",
   "id_tienda": "1606099",
   "titulo": "Guitarra inalámbrica - Turtle Beach Rifftmaster, Xbox Series, Inalámbrica, Alcance de 9.14 m, 36h Autonomía, Negro",
   "precio": 110.0,
@@ -64547,77 +64531,6 @@
   ],
   "ahorro": 19.95,
   "puntos": 51.7
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1607404",
-  "titulo": "Monitor gaming - LG 27G411A-B, 27\" Full-HD, 144 Hz, 1 ms, IPS, HDR10, Morado Grisáceo",
-  "precio": 95.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1607404)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-lg-27g411a-b-27-full-hd-144-hz-5-ms-ips-hdr10-morado-grisaceo-1607404.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_164945859/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8806096567449",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e9e3f6ce",
-  "slug": "monitor-gaming-lg-27g411a-b-27-full-hd-144-hz-1-ms-ips-hdr10-e9e3f6ce",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/3295081/27G411A-B_IMG_DEF.jpg?v=638979843949270000",
-   "https://pcbox.vteximg.com.br/arquivos/ids/3295081/27G411A-B_IMG_DEF.jpg?v=638979843949270000"
-  ],
-  "precio_ref": 114.76,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "Beep",
-    114.76
-   ],
-   [
-    "PCbox",
-    114.76
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-26T06:35:28.599884+00:00",
-  "desde": "2026-12-17",
-  "historial": [
-   [
-    "2026-12-04",
-    95.0
-   ],
-   [
-    "2026-12-07",
-    99.0
-   ],
-   [
-    "2026-12-13",
-    115.0
-   ],
-   [
-    "2026-12-13",
-    95.04
-   ],
-   [
-    "2026-12-15",
-    115.0
-   ],
-   [
-    "2026-12-16",
-    99.0
-   ],
-   [
-    "2026-12-17",
-    95.0
-   ]
-  ],
-  "ahorro": 19.76,
-  "puntos": 51.6
  },
  {
   "tienda": "Xtralife",
@@ -107822,56 +107735,51 @@
   "puntos": 21.4
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1611772",
-  "titulo": "Teclado gaming - Trust GXT 833W, 1x USB, Cable, TKL compacto, Iluminación LED Multicolor, Anti-Ghosting, Blanco",
-  "precio": 17.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1611772)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_teclado-gaming-trust-gxt-833w-1x-usb-cable-tkl-compacto-iluminacion-led-multicolor-anti-ghosting-blanco-1611772.html)",
+  "tienda": "Xtralife",
+  "id_tienda": "104225",
+  "titulo": "Soporte PlayStand USB doble  - Hori Switch 2",
+  "precio": 34.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104225)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsoporte-playstand-usb-doble-hori-switch-2%2F104225)",
   "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_167488114/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8713439258967",
+  "imagen": "https://static.xtralife.com/conversions/MYCX-RMN6645340-fullhd_w1920_h1080_q75-soporte-playstand-usb-doble-para-nintendo-switch-2-portada-1747410962.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "4961818039780",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "63e6ea54",
-  "slug": "teclado-gaming-trust-gxt-833w-1x-usb-cable-tkl-compacto-ilum-63e6ea54",
-  "precio_ref": 20.99,
-  "ref": "historial",
-  "descuento": 15,
-  "minimo_historico": true,
-  "visto": "2026-12-25T22:18:47.198488+00:00",
-  "desde": "2026-12-16",
+  "clave": "4dac7ec2",
+  "slug": "soporte-playstand-usb-doble-hori-switch-2-4dac7ec2",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_162544026/fee_1500_1500_png",
+   "https://assets.wakkap.com/image/6824914967e0ad0010bd07b3/sw2apdu.jpg"
+  ],
+  "precio_ref": 39.9,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ],
+   [
+    "MediaMarkt",
+    39.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-26T09:33:36.497396+00:00",
+  "desde": "2026-12-04",
   "historial": [
    [
     "2026-12-04",
-    20.99
-   ],
-   [
-    "2026-12-09",
-    24.99
-   ],
-   [
-    "2026-12-13",
-    20.65
-   ],
-   [
-    "2026-12-15",
-    24.99
-   ],
-   [
-    "2026-12-16",
-    20.99
-   ],
-   [
-    "2026-12-16",
-    17.9
+    34.95
    ]
   ],
-  "ahorro": 3.09,
-  "puntos": 21.1
+  "ahorro": 4.95,
+  "puntos": 21.4
  },
  {
   "tienda": "Wakkap",
