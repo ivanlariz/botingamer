@@ -33,6 +33,38 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "81608",
+  "titulo": "Let´s Sing 2024 + 2 Micros",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-81608)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flets-sing-2024-2-micros%2F81608)",
+  "precio_antes": 56.95,
+  "imagen": "https://static.xtralife.com/conversions/Y3C1-QPM7462125-fullhd_w1920_h1080_q75-switchletssing24micro-1694161594.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "4020628611590",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "81a4a419",
+  "slug": "let-s-sing-2024-2-micros-81a4a419",
+  "precio_ref": 56.95,
+  "ref": "pvp",
+  "descuento": 65,
+  "minimo_historico": false,
+  "visto": "2026-12-26T21:03:28.602535+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ]
+  ],
+  "ahorro": 36.96,
+  "puntos": 236.4
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "103934",
   "titulo": "Mandragora Whispers of the Witch Tree Ed. Limitada",
   "precio": 52.95,
@@ -6858,48 +6890,6 @@
    ]
   ],
   "ahorro": 12.96,
-  "puntos": 137.1
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_5de6406f4fa2fa000e0d5c07",
-  "titulo": "Neverwinter Nights: Enhanced Edition - PS4 - Standard",
-  "precio": 24.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998478848&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/60613995a19e37183dda4d39/ps4snne-1.jpg",
-  "categoria": "game",
-  "plataforma": "PS4",
-  "ean": "0811949031372",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f76ba086",
-  "slug": "neverwinter-nights-enhanced-edition-ps4-standard-f76ba086",
-  "fotos": [
-   "https://static.xtralife.com/conversions/VZJC-J090233638-fullhd_w1920_h1080_q75-neverwinters4-1559312253.png"
-  ],
-  "precio_ref": 44.95,
-  "ref": "tienda",
-  "descuento": 45,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    44.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-26T18:35:32.335206+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    24.9
-   ]
-  ],
-  "ahorro": 20.05,
   "puntos": 137.1
  },
  {
