@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-26T21:44:44.425385+00:00",
+ "cuando": "2026-12-26T21:48:30.882744+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 710,
-   "anuncios": 77
+   "mediana": 750,
+   "anuncios": 80
+  },
+  "PS5 Digital": {
+   "mediana": 690,
+   "anuncios": 22
   },
   "PS5 Pro": {
    "mediana": 1000,
-   "anuncios": 6
-  },
-  "PS5 Digital": {
-   "mediana": 700,
-   "anuncios": 31
+   "anuncios": 8
   }
  },
  "anuncios": {
@@ -7734,6 +7734,126 @@
    "subido": 1798304857234,
    "segunda_mano": true,
    "detectado": "2026-12-26T19:33:34.633489+00:00"
+  },
+  "mznw4g98pyzn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "mznw4g98pyzn",
+   "titulo": "PlayStation 5 Slim 1TB",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-1338373149",
+   "ciudad": "Partida Asprillas",
+   "valoraciones": 30,
+   "ventas": 15,
+   "nota": null,
+   "subido": 1798319392796,
+   "segunda_mano": true,
+   "detectado": "2026-12-26T21:48:30.882744+00:00"
+  },
+  "xzoxklyo8wz9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "xzoxklyo8wz9",
+   "titulo": "Sony PlayStation 5 Slim 1TB",
+   "precio": 620.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-slim-1tb-1338363709",
+   "ciudad": "Guadalajara",
+   "valoraciones": 6,
+   "ventas": 4,
+   "nota": null,
+   "subido": 1798316623744,
+   "segunda_mano": true,
+   "detectado": "2026-12-26T21:48:30.882744+00:00"
+  },
+  "4z40oywk5r6y": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "4z40oywk5r6y",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1338363538",
+   "ciudad": "Sant Vicent del Raspeig",
+   "valoraciones": 12,
+   "ventas": 7,
+   "nota": null,
+   "subido": 1798316578142,
+   "segunda_mano": true,
+   "detectado": "2026-12-26T21:48:30.882744+00:00"
+  },
+  "mznw4grg12zn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "mznw4grg12zn",
+   "titulo": "PlayStation 5 (PS5) Digital Edition",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-digital-edition-1338357701",
+   "ciudad": "Santander",
+   "valoraciones": 12,
+   "ventas": 13,
+   "nota": null,
+   "subido": 1798315057844,
+   "segunda_mano": true,
+   "detectado": "2026-12-26T21:48:30.882744+00:00"
+  },
+  "nzxrdl1d9ez2": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nzxrdl1d9ez2",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 549.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1338357006",
+   "ciudad": "Córdoba",
+   "valoraciones": 38,
+   "ventas": 50,
+   "nota": null,
+   "subido": 1798314880467,
+   "segunda_mano": true,
+   "detectado": "2026-12-26T21:48:30.882744+00:00"
+  },
+  "ejkp2xvle1zx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "ejkp2xvle1zx",
+   "titulo": "Consola PlayStation 5(PS5) con mando",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-4-ps4-con-mando-1338354647",
+   "ciudad": "Parla",
+   "valoraciones": 7,
+   "ventas": 9,
+   "nota": null,
+   "subido": 1798314438736,
+   "segunda_mano": true,
+   "detectado": "2026-12-26T21:48:30.882744+00:00"
+  },
+  "w67x83108wjx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67x83108wjx",
+   "titulo": "Consola PlayStation 5 (PS5) slim 1T disco",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-slim-1t-1338353876",
+   "ciudad": "Albelda de Iregua",
+   "valoraciones": 50,
+   "ventas": 32,
+   "nota": null,
+   "subido": 1798314310773,
+   "segunda_mano": true,
+   "detectado": "2026-12-26T21:48:30.882744+00:00"
+  },
+  "mznw4gyev2zn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "mznw4gyev2zn",
+   "titulo": "PS5 Slim 1TB con Lector, 2 Mandos y 3 Juegos",
+   "precio": 680.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-1tb-con-lector-2-mandos-y-3-juegos-1338348749",
+   "ciudad": "Mataró",
+   "valoraciones": 20,
+   "ventas": 8,
+   "nota": null,
+   "subido": 1798313456408,
+   "segunda_mano": true,
+   "detectado": "2026-12-26T21:48:30.882744+00:00"
   }
  }
 }
