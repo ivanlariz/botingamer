@@ -1,6 +1,38 @@
 [
  {
   "tienda": "Xtralife",
+  "id_tienda": "61238",
+  "titulo": "Neverwinter Nights: Edición Enhanced",
+  "precio": 13.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-61238)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fneverwinter-nights-edicion-enhanced%2F61238)",
+  "precio_antes": 44.95,
+  "imagen": "https://static.xtralife.com/conversions/EMYC-QPRX233642-fullhd_w1920_h1080_q75-neverwinterxo-1559312253.png",
+  "categoria": "Juegos",
+  "plataforma": "Xbox One",
+  "ean": "0811949031860",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b6550ddc",
+  "slug": "neverwinter-nights-edicion-enhanced-b6550ddc",
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 69,
+  "minimo_historico": false,
+  "visto": "2026-12-26T19:33:43.962159+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    13.99
+   ]
+  ],
+  "ahorro": 30.96,
+  "puntos": 239.0
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "103934",
   "titulo": "Mandragora Whispers of the Witch Tree Ed. Limitada",
   "precio": 52.95,
@@ -1421,41 +1453,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "78781",
-  "titulo": "Rainbow Six Extraction Edición Guardian",
-  "precio": 9.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78781)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frainbow-six-extraction-edicion-guardian%2F78781)",
-  "precio_antes": 24.95,
-  "imagen": "https://static.xtralife.com/conversions/0MCD-3QKX443691-fullhd_w1920_h1080_q75-rainbowsixextractionguardianps4-1680529777.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "3307216215905",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1d559851",
-  "slug": "rainbow-six-extraction-edicion-guardian-1d559851",
-  "fotos": [
-   "https://images.todoconsolas.com/specific_photos/1600/223730-specific_photo1.jpg?20251224104445"
-  ],
-  "precio_ref": 24.95,
-  "ref": "pvp",
-  "descuento": 60,
-  "minimo_historico": false,
-  "visto": "2026-12-26T07:19:29.000835+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    9.95
-   ]
-  ],
-  "ahorro": 15.0,
-  "puntos": 166.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "74471",
   "titulo": "F1 Manager 2022",
   "precio": 9.99,
@@ -1490,6 +1487,41 @@
    [
     "2026-12-04",
     9.99
+   ]
+  ],
+  "ahorro": 15.0,
+  "puntos": 166.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "78781",
+  "titulo": "Rainbow Six Extraction Edición Guardian",
+  "precio": 9.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78781)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frainbow-six-extraction-edicion-guardian%2F78781)",
+  "precio_antes": 24.95,
+  "imagen": "https://static.xtralife.com/conversions/0MCD-3QKX443691-fullhd_w1920_h1080_q75-rainbowsixextractionguardianps4-1680529777.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "3307216215905",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1d559851",
+  "slug": "rainbow-six-extraction-edicion-guardian-1d559851",
+  "fotos": [
+   "https://images.todoconsolas.com/specific_photos/1600/223730-specific_photo1.jpg?20251224104445"
+  ],
+  "precio_ref": 24.95,
+  "ref": "pvp",
+  "descuento": 60,
+  "minimo_historico": false,
+  "visto": "2026-12-26T19:33:44.006731+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    9.95
    ]
   ],
   "ahorro": 15.0,
@@ -6214,53 +6246,6 @@
   ],
   "ahorro": 34.95,
   "puntos": 139.7
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3701529509742",
-  "titulo": "Noob The Factionless PS4 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546449&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/174346-specific_photo1.jpg?20251203133144",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "3701529509742",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5537664e",
-  "slug": "noob-the-factionless-ps4-sp-5537664e",
-  "fotos": [
-   "https://static.xtralife.com/conversions/7DC4-Q9MX442568-fullhd_w1920_h1080_q75-noobfactionlessps4-1679567846.png",
-   "https://assets.wakkap.com/image/64198462a8e52900107fc21f/noob-ps5-packshot-3d-eng.png"
-  ],
-  "precio_ref": 29.95,
-  "ref": "tienda",
-  "descuento": 50,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    29.95
-   ],
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-26T08:03:43.978730+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    14.95
-   ]
-  ],
-  "ahorro": 15.0,
-  "puntos": 138.6
  },
  {
   "tienda": "TodoConsolas",
@@ -27428,48 +27413,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635623621",
-  "titulo": "Barbie Rewind Switch (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=44979399417&a=1306523&m=106903",
-  "precio_antes": 30.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269681-specific_photo1.jpg?20260902091528",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "5056635623621",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7d5aca1c",
-  "slug": "barbie-rewind-switch-sp-7d5aca1c",
-  "fotos": [
-   "https://static.xtralife.com/conversions/NMCZ-8D23705626-fullhd_w1920_h1080_q75-switchbarbierewind-1780917353.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178048983/fee_1500_1500_png"
-  ],
-  "precio_ref": 30.95,
-  "ref": "pvp",
-  "descuento": 36,
-  "otras": [
-   [
-    "Xtralife",
-    24.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-26T07:19:29.308277+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    19.95
-   ]
-  ],
-  "ahorro": 11.0,
-  "puntos": 89.5
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635623713",
   "titulo": "Barbie Rewind PS5 (SP)",
   "precio": 19.95,
@@ -27504,6 +27447,48 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-26T16:18:27.716578+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    19.95
+   ]
+  ],
+  "ahorro": 11.0,
+  "puntos": 89.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635623621",
+  "titulo": "Barbie Rewind Switch (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44979399417&a=1306523&m=106903",
+  "precio_antes": 30.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269681-specific_photo1.jpg?20260902091528",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "5056635623621",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7d5aca1c",
+  "slug": "barbie-rewind-switch-sp-7d5aca1c",
+  "fotos": [
+   "https://static.xtralife.com/conversions/NMCZ-8D23705626-fullhd_w1920_h1080_q75-switchbarbierewind-1780917353.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178048983/fee_1500_1500_png"
+  ],
+  "precio_ref": 30.95,
+  "ref": "pvp",
+  "descuento": 36,
+  "otras": [
+   [
+    "Xtralife",
+    24.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-26T19:33:44.300004+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
