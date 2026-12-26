@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5060997482390",
+  "titulo": "Train Valley Collection Switch (SP)",
+  "precio": 17.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44623555231&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/183652-specific_photo1.jpg?20260505162707",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "5060997482390",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b45ef53d",
+  "slug": "train-valley-collection-switch-sp-b45ef53d",
+  "fotos": [
+   "https://static.xtralife.com/conversions/PJCN-823J459855-fullhd_w1920_h1080_q75-trainvalleysw-1691494647.png"
+  ],
+  "precio_ref": 34.95,
+  "ref": "tienda",
+  "descuento": 49,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-26T08:03:44.020623+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 17.0,
+  "puntos": 141.6,
+  "publicado": "2026-12-26T17:18:29.457710+01:00"
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_65e1b233b53f0600165b67ec",
   "titulo": "Empire of the Ants - PS5 - Limited Edition",
@@ -18198,38 +18235,5 @@
   "ahorro": 55.01,
   "puntos": 193.2,
   "publicado": "2026-12-11T18:33:16.113341+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "4020628553784",
-  "titulo": "Atari 2600+ Pac-Man Edition",
-  "precio": 109.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fconsolas-atari%2F176396-atari_2600__pac_man_edition_240754-4020628553784.html",
-  "precio_antes": 139.95,
-  "imagen": "https://www.todoconsolas.com/468828-large_default/atari_2600__pac_man_edition_240754.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "4020628553784",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4058dc89",
-  "slug": "atari-2600-pac-man-edition-4058dc89",
-  "precio_ref": 139.95,
-  "ref": "pvp",
-  "descuento": 21,
-  "otras": [
-   [
-    "Wakkap",
-    149.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-11T12:33:28.839310+00:00",
-  "desde": "2026-12-11",
-  "ahorro": 30.0,
-  "puntos": 57.7,
-  "publicado": "2026-12-11T17:48:28.911315+01:00"
  }
 ]
