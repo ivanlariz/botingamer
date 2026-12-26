@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8057168504019",
+  "titulo": "Monster Energy Supercross 25 Day One Edition Xbox Series (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44508122989&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/216191-specific_photo1.jpg?20250217102319",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "8057168504019",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f59943df",
+  "slug": "monster-energy-supercross-25-day-one-edition-xbox-series-sp-f59943df",
+  "fotos": [
+   "https://static.xtralife.com/conversions/ZJCQ-57MY584086-fullhd_w1920_h1080_q75-monster-energy-supercross-25-xbs-portada-1727250207.png"
+  ],
+  "precio_ref": 29.95,
+  "ref": "tienda",
+  "descuento": 50,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    29.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-26T20:18:31.096575+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 15.0,
+  "puntos": 138.6,
+  "publicado": "2026-12-26T22:45:07.507386+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "76422",
   "titulo": "Let's Sing 2023 (Incluye Canciones Españolas) + 2 Micros",
@@ -18272,39 +18309,5 @@
   "ahorro": 198.45,
   "puntos": 264.8,
   "publicado": "2026-12-12T10:48:25.327030+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1677789",
-  "titulo": "PS5 Asterix & Obelix XXL 3: The Crystal Menhir",
-  "precio": 9.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1677789)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-asterix-and-obelix-xxl-3-the-crystal-menhir-1677789.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_186729770/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3701529504327",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "751c61a1",
-  "slug": "ps5-asterix-obelix-xxl-3-the-crystal-menhir-751c61a1",
-  "precio_ref": 44.95,
-  "ref": "tienda",
-  "descuento": 78,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    44.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-12T05:33:22.771392+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 34.96,
-  "puntos": 279.4,
-  "publicado": "2026-12-12T09:48:51.049057+01:00"
  }
 ]
