@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "78347",
+  "titulo": "UFO Robot Grendizer",
+  "precio": 19.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78347)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fufo-robot-grendizer%2F78347)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/1MCQ-93PN457964-fullhd_w1920_h1080_q75-ps5uforobotest-1689260685.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "3701529509056",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0940b21d",
+  "slug": "ufo-robot-grendizer-0940b21d",
+  "fotos": [
+   "https://assets.wakkap.com/image/63fc88e93f2e8b12ad12a0c9/ps4surg-1.jpg"
+  ],
+  "precio_ref": 44.9,
+  "ref": "tienda",
+  "descuento": 56,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    44.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-26T06:35:28.402692+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 24.95,
+  "puntos": 182.3,
+  "publicado": "2026-12-26T18:48:30.788688+01:00"
+ },
+ {
   "tienda": "Instant Gaming",
   "id_tienda": "14683",
   "titulo": "The Expanse: A Telltale Series - Deluxe Edition - XBOX One",
@@ -18204,39 +18241,5 @@
   "ahorro": 35.05,
   "puntos": 229.4,
   "publicado": "2026-12-11T19:48:36.113928+01:00"
- },
- {
-  "tienda": "PCbox",
-  "id_tienda": "8705",
-  "titulo": "RATON CORSAIR GAMING SCIMITAR RGB ELITE - NEGRO",
-  "precio": 59.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-8705)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fch-9304211-eu-raton-corsair-gaming-scimitar-rgb-elite---negro)",
-  "precio_antes": 59.99,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/686748/CH-9304211-EU_IMG_DEF.jpg?v=638524526374770000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0840006616214",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4c2c570a",
-  "slug": "raton-corsair-gaming-scimitar-rgb-elite-negro-4c2c570a",
-  "precio_ref": 115.0,
-  "ref": "tienda",
-  "descuento": 48,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    115.0
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-11T06:18:21.156324+00:00",
-  "desde": "2026-12-10",
-  "ahorro": 55.01,
-  "puntos": 193.2,
-  "publicado": "2026-12-11T18:33:16.113341+01:00"
  }
 ]
