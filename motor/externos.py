@@ -7,7 +7,7 @@ Qué productos: datos/externos.json = [{"sku", "tienda", "id"}].
   - TodoConsolas: de su catálogo (motor/fuentes/todoconsolas.py, cada 6 h) y, entre medias, abriendo fichas de
     una en una, porque casi todo son unidades sueltas y su web corta (429) si se pide mucho seguido.
   - AliExpress: detalle de esos productos por la API, cada 3 h.
-  - eBay: cada anuncio por la API oficial, cada 3 h. Son piezas únicas: vendido o retirado = fuera.
+  - eBay: cada anuncio por la API oficial, cada 6 h. Son piezas únicas: vendido o retirado = fuera.
 Un catálogo que llega vacío o a medias no toca nada: se quedan los últimos datos buenos.
 """
 from concurrent.futures import ThreadPoolExecutor
@@ -27,7 +27,7 @@ HORAS_FICHA, FICHAS_POR_PASADA = 4, 2
 HORAS_ALI, FALTAS_ALI = 3, 3   # AliExpress a veces no devuelve un producto que sigue: hacen falta 3 seguidas
 
 
-HORAS_EBAY = 3
+HORAS_EBAY = 6   # ~400 anuncios: 1.600 llamadas al día de las 5.000 que da eBay
 EBAY = "https://api.ebay.com"
 
 
