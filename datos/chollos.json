@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "9120080077264",
+  "titulo": "SpellForce 3 Reforced Xbox One (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=45225020040&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/138843-specific_photo1.jpg?20260710125306",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox One",
+  "ean": "9120080077264",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "811c7495",
+  "slug": "spellforce-3-reforced-xbox-one-sp-811c7495",
+  "fotos": [
+   "https://static.xtralife.com/conversions/ZJC2-5YP9345041-fullhd_w1920_h1080_q75-xboxspellforceiii-1630058567.png"
+  ],
+  "precio_ref": 29.95,
+  "ref": "tienda",
+  "descuento": 50,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    29.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-26T20:18:31.061481+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 15.0,
+  "puntos": 138.6,
+  "publicado": "2026-12-26T21:18:33.288330+01:00"
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_62bee64cfaac9c0016fbadf9_used",
   "titulo": "No Man's Sky - PS5 - Standard - Used (segunda mano)",
@@ -18259,39 +18296,5 @@
   "ahorro": 7.5,
   "puntos": 53.5,
   "publicado": "2026-12-12T09:17:50.149947+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1601778",
-  "titulo": "PS5 The Outer Worlds 2",
-  "precio": 25.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1601778)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-the-outer-worlds-2-1601778.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_156531732/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "0196388598748",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "168c6324",
-  "slug": "ps5-the-outer-worlds-2-168c6324",
-  "precio_ref": 59.9,
-  "ref": "tienda",
-  "descuento": 57,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    59.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-11T21:18:07.146885+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 34.0,
-  "puntos": 202.7,
-  "publicado": "2026-12-11T23:48:29.909148+01:00"
  }
 ]
