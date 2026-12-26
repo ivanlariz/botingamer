@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555433273",
+  "titulo": "New Tales from the Borderlands Deluxe Edition PS4 (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547297&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/161045-specific_photo1.jpg?20220905113404",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "5026555433273",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "32be9716",
+  "slug": "new-tales-from-the-borderlands-deluxe-edition-ps4-sp-32be9716",
+  "fotos": [
+   "https://assets.wakkap.com/image/633d5020e60fdf579707fed9/ps4stbd.jpg"
+  ],
+  "precio_ref": 30.5,
+  "ref": "tienda",
+  "descuento": 51,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    30.5
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-26T08:03:43.989425+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 15.55,
+  "puntos": 143.1,
+  "publicado": "2026-12-26T15:35:56.971594+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "96483",
   "titulo": "NBA 2K25",
@@ -18170,32 +18207,5 @@
   "ahorro": 18.09,
   "puntos": 100.3,
   "publicado": "2026-12-11T17:03:04.983630+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "4020628553883",
-  "titulo": "Pac-Man Double Feature Atari 7800 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-atari%2F182832-pac_man_double_feature_atari_7800_sp_247468-4020628553883.html",
-  "precio_antes": 29.95,
-  "imagen": "https://www.todoconsolas.com/355535-large_default/pac_man_double_feature_atari_7800_sp_247468.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "4020628553883",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "24b82199",
-  "slug": "pac-man-double-feature-atari-7800-sp-24b82199",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 50,
-  "minimo_historico": false,
-  "visto": "2026-12-11T12:33:28.839281+00:00",
-  "desde": "2026-12-11",
-  "ahorro": 15.0,
-  "puntos": 110.9,
-  "publicado": "2026-12-11T16:17:51.872782+01:00"
  }
 ]
