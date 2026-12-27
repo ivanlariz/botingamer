@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3512899968943",
+  "titulo": "Roadcraft Xbox Series (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44499515031&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/223128-specific_photo1.jpg?20260519164007",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "3512899968943",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5597b638",
+  "slug": "roadcraft-xbox-series-sp-5597b638",
+  "fotos": [
+   "https://static.xtralife.com/conversions/98C1-DW62623609-fullhd_w1920_h1080_q75-roadcraft-xbsx-portada-1734514327.png"
+  ],
+  "precio_ref": 28.95,
+  "ref": "tienda",
+  "descuento": 48,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    28.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T08:19:23.492580+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 14.0,
+  "puntos": 130.0,
+  "publicado": "2026-12-27T16:33:32.078756+01:00"
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_6448f09ae146340011f4addf",
   "titulo": "Remnant 2 - PS5 - Standard",
@@ -18362,39 +18399,5 @@
   "ahorro": 14.0,
   "puntos": 189.6,
   "publicado": "2026-12-13T19:34:01.326585+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1608005",
-  "titulo": "Botella - Sherwood Super Mario Power Up!, 500 ml, Metálica",
-  "precio": 7.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1608005)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_botella-sherwood-super-mario-power-up-500-ml-metalica-1608005.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_165976180/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5055964730369",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1eaf1db3",
-  "slug": "botella-sherwood-super-mario-power-up-500-ml-metalica-1eaf1db3",
-  "precio_ref": 19.99,
-  "ref": "tienda",
-  "descuento": 60,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-13T17:18:05.966372+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 12.0,
-  "puntos": 153.9,
-  "publicado": "2026-12-13T19:03:10.215686+01:00"
  }
 ]
