@@ -752,47 +752,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "80777",
-  "titulo": "Super Crazy Rhythm Castle",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-80777)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsuper-crazy-rhythm-castle%2F80777)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/1MCQ-M9RY457784-fullhd_w1920_h1080_q75-supercrazyrhythmcastles5-1689145856.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "4012927150436",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d8ff4293",
-  "slug": "super-crazy-rhythm-castle-d8ff4293",
-  "fotos": [
-   "https://assets.wakkap.com/image/64ad4a918816630017645235/2d-scrc-packshot-ps4-pegi.png"
-  ],
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 57,
-  "otras": [
-   [
-    "Wakkap",
-    24.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-27T11:33:37.375075+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 19.96,
-  "puntos": 173.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "64365",
   "titulo": "My Universe - Profe De Colegio",
   "precio": 14.99,
@@ -1010,6 +969,47 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-27T22:48:23.389403+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 19.96,
+  "puntos": 173.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "80777",
+  "titulo": "Super Crazy Rhythm Castle",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-80777)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsuper-crazy-rhythm-castle%2F80777)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/1MCQ-M9RY457784-fullhd_w1920_h1080_q75-supercrazyrhythmcastles5-1689145856.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "4012927150436",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d8ff4293",
+  "slug": "super-crazy-rhythm-castle-d8ff4293",
+  "fotos": [
+   "https://assets.wakkap.com/image/64ad4a918816630017645235/2d-scrc-packshot-ps4-pegi.png"
+  ],
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 57,
+  "otras": [
+   [
+    "Wakkap",
+    24.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T23:34:54.985796+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -3324,7 +3324,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-27T11:33:37.377033+00:00",
+  "visto": "2026-12-27T23:34:54.987596+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -34208,11 +34208,104 @@
   "puntos": 78.9
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1627943",
+  "titulo": "Cartucho juego retro Evercade: Activision Collection 2",
+  "precio": 17.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1627943)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_cartucho-juego-retro-evercade-activision-collection-2-1627943.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_174904746/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "5060990241932",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f7a23c24",
+  "slug": "cartucho-juego-retro-evercade-activision-collection-2-f7a23c24",
+  "fotos": [
+   "https://static.xtralife.com/conversions/0MCW-83K8691018-fullhd_w1920_h1080_q75-evercvadeactivisioncollection2-1772445154.png",
+   "https://assets.wakkap.com/image/69a1a014687848001070fb27/eve-act2-rtail4.png"
+  ],
+  "precio_ref": 26.95,
+  "ref": "tienda",
+  "descuento": 34,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    26.95
+   ],
+   [
+    "Xtralife",
+    28.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-27T23:03:26.507187+00:00",
+  "desde": "2026-12-11",
+  "historial": [
+   [
+    "2026-12-04",
+    25.99
+   ],
+   [
+    "2026-12-11",
+    17.9
+   ]
+  ],
+  "ahorro": 9.05,
+  "puntos": 78.5
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "73041",
+  "titulo": "Miss Kobayashi's Dragon Maid: Burst Forth!!",
+  "precio": 33.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-73041)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmiss-kobayashis-dragon-maid-burst-forth%2F73041)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/98CX-D2DD392846-fullhd_w1920_h1080_q75-ps4misskobayashi-1650957481.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "0810075730234",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7656f1e5",
+  "slug": "miss-kobayashi-s-dragon-maid-burst-forth-7656f1e5",
+  "fotos": [
+   "https://assets.wakkap.com/image/64d236a69ae0e00010999238/miss-kobayashis-dragon-maid-sakuretsu-chorogon-breath.webp"
+  ],
+  "precio_ref": 47.9,
+  "ref": "tienda",
+  "descuento": 29,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    47.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T21:33:28.169167+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    33.95
+   ]
+  ],
+  "ahorro": 13.95,
+  "puntos": 78.4
+ },
+ {
   "tienda": "AliExpress",
   "id_tienda": "1005009806526446",
   "titulo": "Control Inalámbrico Bluetooth para Nintendo Switch, OLED y Lite, Accesorios para Control de Juegos, Mando de Juego con Sensor Hall",
   "precio": 30.59,
-  "url_afiliado": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EhDVTudotHfNLVfCb2TfDiD82pXQNm1ccT8uMSVEdg68VrGTfH1HlkiZdT30euAg08xTa4Z8DbEFd5EUFSNHNryjAfsutwdsnqO2M7LPXSWCHV2e3YhsqEB9vzzDDPrsrSJjPwdszGMNISjtPc1Fk05qugL5odZGGvta1hOshBQigyu0JsFAFt7TEIjMPRGqEJxyKwwExiKyhpVzXQZFsw1SchPDsmXNYGnICpdvIhMpb1EQ7p6Cfg0uNDuqviDqa0Z9rUkJ6xLGZshmN9kh9O7deBGe7ScFb7KBYglGkzavSuFi8l70lSoA1WaIJnAIYx0UbZAkhjezSrUto9E9n7PXhiayXEI4yBFiTR5OSrycuvyv2ek9EsRdKRPIp3XmND0n3W7x9JTgcuXrvn5DzydCVKJM5ruT1rRhTHD6GxWFmcmAh54UC948MOeBdg7K92swZXZiBTP2oEK3MP4a7Ka97lrlgDeUF0JrTjUZkigQWdNgMqPbCdhk2RsvHnrJtjZfR56Zhum40Raly2W8uRtSJ4UEH1DosySm5DTZAvFcDNWk08wUMKDIjSRtIrrb7jtGGr8NcVSuxHMSjXN273srTsKlQAgmlpw4wlsqqBEnrXy2Dj2FKZPYilrYD6BC06LmlqiHAVb1vMpMyFM4mSL01kiv6shPGkvGNtu7JXudBiauxefUQLPQyj3EKKnvTi2YpeDqTnTAN",
+  "url_afiliado": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EhDVTudotHfNLVfCb2TfDiD82pXQNm1ccT8uMSVEdg68VrGTfH1HlkiZdT30euAg08xTa4Z8DbEFd5EUFSNHNryjAfsutwdsnqO2M7LPXSWCHV2e3YhsqEB9vzzDDPrsrSJjPwdszGMNISjtPc1Fk05qugL5odZGGvta1hOshBQigyu0JsFAFt7TEIjMPRGqEJxyKwwExiKyhpVzXQZFsw1SchPDsmXNYGnICpE6Vj6aMMnYNwthWR0glkw6rGkbRHAUahgus3IHzSNBXqYlvgc9tESmY9m876dbzQpZmqik0rmkoCaencuebE3DF2MrHFTaHrRJ5yVdTslVPvieYHWVGkbOgIJRSPKxSqC3jQze1Oec3cJhRbxQZ5bK40A2P6HRFqRGga4VsAQEFvS8gkrcPSxq6OBz8NnU8GFN0Rqabj00t4yOC1pHfQy7NXQJfDsZ8BtXLfx14ZACjNrhUsbwvtDS5sVsPFJ28whsATYeSP1hCdjKkwvUDpyLK3PbRlNfM6of3ETyz99gWsBRKnyGF5EAYyXjsnHtaKmr4ytzPEko9wTs1FpnpeEn0zng2pLeNwUmZit2aupfslu4vVYlTJqmpe5ufDxw1LZOKlOM8lyLHXEpNrDGSNn5wHpoWaCjtwcJ0Cf3m6XDgl1WxkqEA7VqEonkPiLuBPdKdf9x6GggtsvX0vdYbtT9RjCASpYOSxP9gupv3",
   "precio_antes": null,
   "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S8baf5991bbd34a88a6cd81080c01d2b1P.jpg",
   "categoria": "Juegos y accesorios",
@@ -34224,11 +34317,11 @@
   "envio_espana": false,
   "clave": "37b06a4a",
   "slug": "control-inalambrico-bluetooth-para-nintendo-switch-oled-y-li-37b06a4a",
-  "precio_ref": 40.79,
+  "precio_ref": 40.59,
   "ref": "historial",
   "descuento": 25,
   "minimo_historico": true,
-  "visto": "2026-12-27T11:33:37.682351+00:00",
+  "visto": "2026-12-27T23:34:55.263252+00:00",
   "desde": "2026-12-27",
   "historial": [
    [
@@ -34420,101 +34513,8 @@
     30.59
    ]
   ],
-  "ahorro": 10.2,
-  "puntos": 78.5
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1627943",
-  "titulo": "Cartucho juego retro Evercade: Activision Collection 2",
-  "precio": 17.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1627943)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_cartucho-juego-retro-evercade-activision-collection-2-1627943.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_174904746/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5060990241932",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f7a23c24",
-  "slug": "cartucho-juego-retro-evercade-activision-collection-2-f7a23c24",
-  "fotos": [
-   "https://static.xtralife.com/conversions/0MCW-83K8691018-fullhd_w1920_h1080_q75-evercvadeactivisioncollection2-1772445154.png",
-   "https://assets.wakkap.com/image/69a1a014687848001070fb27/eve-act2-rtail4.png"
-  ],
-  "precio_ref": 26.95,
-  "ref": "tienda",
-  "descuento": 34,
-  "tienda_ref": "TodoConsolas",
-  "otras": [
-   [
-    "TodoConsolas",
-    26.95
-   ],
-   [
-    "Xtralife",
-    28.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-27T23:03:26.507187+00:00",
-  "desde": "2026-12-11",
-  "historial": [
-   [
-    "2026-12-04",
-    25.99
-   ],
-   [
-    "2026-12-11",
-    17.9
-   ]
-  ],
-  "ahorro": 9.05,
-  "puntos": 78.5
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "73041",
-  "titulo": "Miss Kobayashi's Dragon Maid: Burst Forth!!",
-  "precio": 33.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-73041)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmiss-kobayashis-dragon-maid-burst-forth%2F73041)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/98CX-D2DD392846-fullhd_w1920_h1080_q75-ps4misskobayashi-1650957481.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "0810075730234",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7656f1e5",
-  "slug": "miss-kobayashi-s-dragon-maid-burst-forth-7656f1e5",
-  "fotos": [
-   "https://assets.wakkap.com/image/64d236a69ae0e00010999238/miss-kobayashis-dragon-maid-sakuretsu-chorogon-breath.webp"
-  ],
-  "precio_ref": 47.9,
-  "ref": "tienda",
-  "descuento": 29,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    47.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-27T21:33:28.169167+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    33.95
-   ]
-  ],
-  "ahorro": 13.95,
-  "puntos": 78.4
+  "ahorro": 10.0,
+  "puntos": 77.9
  },
  {
   "tienda": "MediaMarkt",
@@ -62011,100 +62011,6 @@
   "puntos": 52.7
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "196388515080",
-  "titulo": "Mando Inalambrico Heart Breaker Especial Xbox Series/One/PC",
-  "precio": 64.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46097220531&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/256192-specific_photo1.jpg?20260108130615",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0196388515080",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "29098792",
-  "slug": "mando-inalambrico-heart-breaker-especial-xbox-series-one-pc-29098792",
-  "fotos": [
-   "https://static.xtralife.com/conversions/XJC8-QYNZ663309-fullhd_w1920_h1080_q75-mando-inalambrico-pink-heart-breaker-edicion-especial-portada-1757499705.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_162182260/fee_1500_1500_png"
-  ],
-  "precio_ref": 79.9,
-  "ref": "tienda",
-  "descuento": 19,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    79.9
-   ],
-   [
-    "MediaMarkt",
-    79.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-27T11:33:37.724129+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    64.95
-   ]
-  ],
-  "ahorro": 14.95,
-  "puntos": 52.6
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "196388515110",
-  "titulo": "Mando Inalambrico Ice Breaker Special Edition Xbox Series/One/PC",
-  "precio": 64.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46097220669&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/278661-specific_photo1.jpg?20260921091548",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0196388515110",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8370f621",
-  "slug": "mando-inalambrico-ice-breaker-special-edition-xbox-series-on-8370f621",
-  "fotos": [
-   "https://static.xtralife.com/conversions/2MC4-7K3W663316-fullhd_w1920_h1080_q75-mando-inalambrico-ice-breaker-edicion-especial-portada-1757500469.png",
-   "https://assets.wakkap.com/image/68e8d5572b422e52dc751b9a/71js3hjffrl--ac-sl1500-.jpg"
-  ],
-  "precio_ref": 79.9,
-  "ref": "tienda",
-  "descuento": 19,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    79.9
-   ],
-   [
-    "Xtralife",
-    79.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-27T11:33:37.730493+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    64.95
-   ]
-  ],
-  "ahorro": 14.95,
-  "puntos": 52.6
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "104660",
   "titulo": "Libro Super Nintendo Legends Gamepress (Tapa Dura)",
@@ -62510,6 +62416,100 @@
    ]
   ],
   "ahorro": 7.95,
+  "puntos": 52.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "196388515080",
+  "titulo": "Mando Inalambrico Heart Breaker Especial Xbox Series/One/PC",
+  "precio": 64.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46097220531&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/256192-specific_photo1.jpg?20260108130615",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0196388515080",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "29098792",
+  "slug": "mando-inalambrico-heart-breaker-especial-xbox-series-one-pc-29098792",
+  "fotos": [
+   "https://static.xtralife.com/conversions/XJC8-QYNZ663309-fullhd_w1920_h1080_q75-mando-inalambrico-pink-heart-breaker-edicion-especial-portada-1757499705.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_162182260/fee_1500_1500_png"
+  ],
+  "precio_ref": 79.9,
+  "ref": "tienda",
+  "descuento": 19,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    79.9
+   ],
+   [
+    "MediaMarkt",
+    79.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T23:34:55.299510+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    64.95
+   ]
+  ],
+  "ahorro": 14.95,
+  "puntos": 52.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "196388515110",
+  "titulo": "Mando Inalambrico Ice Breaker Special Edition Xbox Series/One/PC",
+  "precio": 64.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46097220669&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/278661-specific_photo1.jpg?20260921091548",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0196388515110",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8370f621",
+  "slug": "mando-inalambrico-ice-breaker-special-edition-xbox-series-on-8370f621",
+  "fotos": [
+   "https://static.xtralife.com/conversions/2MC4-7K3W663316-fullhd_w1920_h1080_q75-mando-inalambrico-ice-breaker-edicion-especial-portada-1757500469.png",
+   "https://assets.wakkap.com/image/68e8d5572b422e52dc751b9a/71js3hjffrl--ac-sl1500-.jpg"
+  ],
+  "precio_ref": 79.9,
+  "ref": "tienda",
+  "descuento": 19,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    79.9
+   ],
+   [
+    "Xtralife",
+    79.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T23:34:55.304605+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    64.95
+   ]
+  ],
+  "ahorro": 14.95,
   "puntos": 52.6
  },
  {
@@ -84115,48 +84115,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "889842654714",
-  "titulo": "Mando Microsoft Wireless Robot White Xbox Series",
-  "precio": 54.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547289&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/126111-specific_photo1.jpg?20210121121315",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0889842654714",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "43319458",
-  "slug": "mando-microsoft-wireless-robot-white-xbox-series-43319458",
-  "fotos": [
-   "https://static.xtralife.com/conversions/1MCQ-64D6271417-fullhd_w1920_h1080_q75-mandoxboxseriesblanco01-1600702208.png"
-  ],
-  "precio_ref": 64.99,
-  "ref": "tienda",
-  "descuento": 15,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    64.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-27T11:33:37.698589+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    54.95
-   ]
-  ],
-  "ahorro": 10.04,
-  "puntos": 36.0
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "711719027409",
   "titulo": "Saros PS5 (SP)",
   "precio": 54.95,
@@ -84906,6 +84864,48 @@
    ]
   ],
   "ahorro": 5.04,
+  "puntos": 36.0
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "889842654714",
+  "titulo": "Mando Microsoft Wireless Robot White Xbox Series",
+  "precio": 54.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547289&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/126111-specific_photo1.jpg?20210121121315",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0889842654714",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "43319458",
+  "slug": "mando-microsoft-wireless-robot-white-xbox-series-43319458",
+  "fotos": [
+   "https://static.xtralife.com/conversions/1MCQ-64D6271417-fullhd_w1920_h1080_q75-mandoxboxseriesblanco01-1600702208.png"
+  ],
+  "precio_ref": 64.99,
+  "ref": "tienda",
+  "descuento": 15,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    64.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T23:34:55.278469+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    54.95
+   ]
+  ],
+  "ahorro": 10.04,
   "puntos": 36.0
  },
  {
@@ -89534,48 +89534,6 @@
   "puntos": 33.8
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "889842654752",
-  "titulo": "Mando Microsoft Wireless Shock Blue Xbox Series",
-  "precio": 59.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46085100945&a=1306523&m=106903",
-  "precio_antes": 66.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/135371-specific_photo1.jpg?20210629115337",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0889842654752",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "445fd4f7",
-  "slug": "mando-microsoft-wireless-shock-blue-xbox-series-445fd4f7",
-  "fotos": [
-   "https://static.xtralife.com/conversions/MYC3-P87Y449053-fullhd_w1920_h1080_q75-accmandowirelessshockblue-1683297204.png"
-  ],
-  "precio_ref": 69.99,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    69.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-27T11:33:37.696634+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    59.95
-   ]
-  ],
-  "ahorro": 10.04,
-  "puntos": 33.6
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "74135",
   "titulo": "Figura POP! Bertholdt Hoover Ataque a los Titanes 9 cm",
@@ -89847,6 +89805,48 @@
    ]
   ],
   "ahorro": 10.0,
+  "puntos": 33.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "889842654752",
+  "titulo": "Mando Microsoft Wireless Shock Blue Xbox Series",
+  "precio": 59.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46085100945&a=1306523&m=106903",
+  "precio_antes": 66.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/135371-specific_photo1.jpg?20210629115337",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0889842654752",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "445fd4f7",
+  "slug": "mando-microsoft-wireless-shock-blue-xbox-series-445fd4f7",
+  "fotos": [
+   "https://static.xtralife.com/conversions/MYC3-P87Y449053-fullhd_w1920_h1080_q75-accmandowirelessshockblue-1683297204.png"
+  ],
+  "precio_ref": 69.99,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    69.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T23:34:55.276745+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    59.95
+   ]
+  ],
+  "ahorro": 10.04,
   "puntos": 33.6
  },
  {
@@ -90335,52 +90335,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056208827142",
-  "titulo": "Valor Mortis PS5 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=44989102075&a=1306523&m=106903",
-  "precio_antes": 35.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269904-specific_photo1.jpg?20260610115438",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056208827142",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "13de0007",
-  "slug": "valor-mortis-ps5-sp-13de0007",
-  "fotos": [
-   "https://static.xtralife.com/conversions/JQC0-82Q6706060-fullhd_w1920_h1080_q75-ps5valormortis-1781092597.png",
-   "https://assets.wakkap.com/image/6a292902538f4f00107bbf55/valor-mortis-ps5-3d-pegi.png"
-  ],
-  "precio_ref": 35.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "MediaMarkt",
-    29.99
-   ],
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-27T11:33:37.724548+00:00",
-  "desde": "2026-12-16",
-  "historial": [
-   [
-    "2026-12-16",
-    29.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 33.1
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635609373",
   "titulo": "Alan Wake 2 Deluxe Edition KD PS5 (SP)",
   "precio": 29.95,
@@ -90550,6 +90504,48 @@
   "historial": [
    [
     "2026-12-21",
+    29.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 33.1
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056208827142",
+  "titulo": "Valor Mortis PS5 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44989102075&a=1306523&m=106903",
+  "precio_antes": 35.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269904-specific_photo1.jpg?20260610115438",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056208827142",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "13de0007",
+  "slug": "valor-mortis-ps5-sp-13de0007",
+  "fotos": [
+   "https://static.xtralife.com/conversions/JQC0-82Q6706060-fullhd_w1920_h1080_q75-ps5valormortis-1781092597.png",
+   "https://assets.wakkap.com/image/6a292902538f4f00107bbf55/valor-mortis-ps5-3d-pegi.png"
+  ],
+  "precio_ref": 35.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T23:34:55.299877+00:00",
+  "desde": "2026-12-16",
+  "historial": [
+   [
+    "2026-12-16",
     29.95
    ]
   ],
@@ -92955,53 +92951,6 @@
   "puntos": 30.6
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_62d13fd11c6f9e0010a56400_used",
-  "titulo": "God of War Ragnarok - PS4 - Standard - Used (segunda mano)",
-  "precio": 24.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998482075&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/62d13f531c6f9e0010a563f9/ps5-gowr-ste-pksht-lt-uk-rgb-220610.jpg",
-  "categoria": "game",
-  "plataforma": "PS4",
-  "ean": "0711719408598",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1ee3a661",
-  "slug": "god-of-war-ragnarok-ps4-standard-used-segunda-mano-1ee3a661",
-  "fotos": [
-   "https://static.xtralife.com/conversions/WJC8-MRW1652642-fullhd_w1920_h1080_q75-s4gowr-p-1751876590.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_95614840/fee_1500_1500_png"
-  ],
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    29.9
-   ],
-   [
-    "TodoConsolas",
-    29.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-27T11:33:37.640376+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    24.9
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 30.5
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "8424365731003",
   "titulo": "Polloliebre y El Tesoro de Barbapico PS5 (SP)",
@@ -94060,6 +94009,53 @@
    [
     "2026-12-16",
     24.95
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 30.5
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_62d13fd11c6f9e0010a56400_used",
+  "titulo": "God of War Ragnarok - PS4 - Standard - Used (segunda mano)",
+  "precio": 24.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998482075&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/62d13f531c6f9e0010a563f9/ps5-gowr-ste-pksht-lt-uk-rgb-220610.jpg",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "0711719408598",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1ee3a661",
+  "slug": "god-of-war-ragnarok-ps4-standard-used-segunda-mano-1ee3a661",
+  "fotos": [
+   "https://static.xtralife.com/conversions/WJC8-MRW1652642-fullhd_w1920_h1080_q75-s4gowr-p-1751876590.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_95614840/fee_1500_1500_png"
+  ],
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 17,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    29.9
+   ],
+   [
+    "TodoConsolas",
+    29.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T23:34:55.225959+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    24.9
    ]
   ],
   "ahorro": 5.0,
