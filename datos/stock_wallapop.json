@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-27T02:03:32.760406+00:00",
+ "cuando": "2026-12-27T02:18:32.437612+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 88
-  },
-  "PS5 Pro": {
-   "mediana": 1050,
-   "anuncios": 4
-  },
   "PS5 Digital": {
    "mediana": 662,
    "anuncios": 20
+  },
+  "PS5 con lector": {
+   "mediana": 720,
+   "anuncios": 89
+  },
+  "PS5 Pro": {
+   "mediana": 984,
+   "anuncios": 4
   }
  },
  "anuncios": {
@@ -7867,6 +7867,21 @@
    "subido": 1798321993815,
    "segunda_mano": true,
    "detectado": "2026-12-27T01:18:21.861906+00:00"
+  },
+  "ejkp24xr7yzx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "ejkp24xr7yzx",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1338404947",
+   "ciudad": "Santovenia de Pisuerga",
+   "valoraciones": 95,
+   "ventas": 81,
+   "nota": null,
+   "subido": 1798335274744,
+   "segunda_mano": true,
+   "detectado": "2026-12-27T02:18:32.437612+00:00"
   }
  }
 }
