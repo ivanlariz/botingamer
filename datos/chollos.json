@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_5f47eea26823cf517d4da754",
+  "titulo": "Wasteland 3 Day One Edition - PS4 - Day One Edition",
+  "precio": 19.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998479444&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/606133e3a19e3719726be837/wasteland-3-xbox-one.jpg",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "4020628733797",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "220d6aba",
+  "slug": "wasteland-3-day-one-edition-ps4-day-one-edition-220d6aba",
+  "fotos": [
+   "https://static.xtralife.com/conversions/4MCP-PNWX254436-fullhd_w1920_h1080_q75-ps4wastelands3-1584954384.png"
+  ],
+  "precio_ref": 34.95,
+  "ref": "tienda",
+  "descuento": 43,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T18:48:52.838012+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 15.05,
+  "puntos": 119.4,
+  "publicado": "2026-12-27T22:04:43.081676+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "8424365724463",
   "titulo": "Masterchef El Videojuego Oficial Switch (SP)",
@@ -18470,38 +18507,5 @@
   "ahorro": 45.8,
   "puntos": 242.3,
   "publicado": "2026-12-14T10:18:14.161358+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1536839",
-  "titulo": "PS5 God of War Ragnarök",
-  "precio": 27.19,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1536839)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-god-of-war-ragnarok-1536839.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_95614862/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "0711719410393",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b74508e6",
-  "slug": "ps5-god-of-war-ragnarok-b74508e6",
-  "precio_ref": 73.99,
-  "ref": "historial",
-  "descuento": 63,
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-13T21:03:02.761083+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 46.8,
-  "puntos": 243.6,
-  "publicado": "2026-12-14T09:48:29.763535+01:00"
  }
 ]
