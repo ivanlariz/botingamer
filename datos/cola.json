@@ -345,6 +345,38 @@
   "puntos": 179.0
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0DG365663",
+  "titulo": "SteelSeries Apex Pro TKL Gen 3 - Teclado Mecanico Gaming - HyperMagnetic Interruptores OmniPoint 3.0 - Accionamiento Ajustable - Rapid Trigger - Preajustes - Rapid Tap - RGB - OLED - UK QWERTY",
+  "precio": 123.96,
+  "url_afiliado": "https://www.amazon.es/dp/B0DG365663?tag=botingamer-21",
+  "precio_antes": 206.6,
+  "imagen": "https://m.media-amazon.com/images/I/71KA2xa1ICL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a8295c66",
+  "slug": "steelseries-apex-pro-tkl-gen-3-teclado-mecanico-gaming-hyper-a8295c66",
+  "precio_ref": 206.6,
+  "ref": "pvp",
+  "descuento": 40,
+  "minimo_historico": false,
+  "visto": "2026-12-27T00:35:04.872355+00:00",
+  "desde": "2026-12-27",
+  "historial": [
+   [
+    "2026-12-27",
+    123.96
+   ]
+  ],
+  "ahorro": 82.64,
+  "puntos": 177.1
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "24602",
   "titulo": "Dungeons 3",
@@ -31069,7 +31101,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-26T12:18:39.119044+00:00",
+  "visto": "2026-12-27T00:35:04.478264+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -89354,6 +89386,46 @@
   ],
   "ahorro": 7.0,
   "puntos": 35.4
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0DQLD8SQW",
+  "titulo": "The G-Lab Keyz Titanium - Teclado Mecánico Gaming 65% Blanco QWERTY ES",
+  "precio": 23.5,
+  "url_afiliado": "https://www.amazon.es/dp/B0DQLD8SQW?tag=botingamer-21",
+  "precio_antes": 28.92,
+  "imagen": "https://m.media-amazon.com/images/I/717TB8QrLEL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "daadb650",
+  "slug": "the-g-lab-keyz-titanium-teclado-mecanico-gaming-65-blanco-qw-daadb650",
+  "precio_ref": 28.92,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": true,
+  "visto": "2026-12-27T00:35:04.872269+00:00",
+  "desde": "2026-12-25",
+  "historial": [
+   [
+    "2026-12-24",
+    23.5
+   ],
+   [
+    "2026-12-25",
+    28.44
+   ],
+   [
+    "2026-12-25",
+    23.5
+   ]
+  ],
+  "ahorro": 5.42,
+  "puntos": 35.3
  },
  {
   "tienda": "Wakkap",
