@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_5fca503744353b058a3b69da",
+  "titulo": "Puyo Puyo Tetris 2 The Ultimate Puzzle Match - PS4 - Standard",
+  "precio": 19.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998479818&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/60614260a19e3719726bee23/puyo-xbox.jpg",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "5055277040551",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a721ecca",
+  "slug": "puyo-puyo-tetris-2-the-ultimate-puzzle-match-ps4-standard-a721ecca",
+  "fotos": [
+   "https://static.xtralife.com/conversions/0MCD-P25K269119-fullhd_w1920_h1080_q75-ps4puyopuyo2-1598535287.png"
+  ],
+  "precio_ref": 34.95,
+  "ref": "tienda",
+  "descuento": 43,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T18:48:52.838825+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 15.05,
+  "puntos": 119.4,
+  "publicado": "2026-12-27T23:19:01.213794+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "90424",
   "titulo": "Looney Tunes: Wacky World of Sports",
@@ -18500,32 +18537,5 @@
   "ahorro": 40.32,
   "puntos": 167.5,
   "publicado": "2026-12-14T11:50:20.760528+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1555834",
-  "titulo": "PS5 Marvel's Spiderman 2",
-  "precio": 27.19,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1555834)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-marvels-spiderman-2-1555834.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_107033224/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "0711719571827",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "280dc4f3",
-  "slug": "ps5-marvel-s-spiderman-2-280dc4f3",
-  "precio_ref": 72.99,
-  "ref": "historial",
-  "descuento": 63,
-  "minimo_historico": true,
-  "visto": "2026-12-14T09:18:11.370903+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 45.8,
-  "puntos": 242.3,
-  "publicado": "2026-12-14T11:18:02.754135+01:00"
  }
 ]

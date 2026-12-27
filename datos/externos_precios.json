@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T22:03:44.327534+00:00",
+ "generado": "2026-12-27T22:18:56.568852+00:00",
  "productos": {
   "TC-PO11133": {
    "catalogo": true,
@@ -84,41 +84,41 @@
   },
   "WK-46998486810": {
    "catalogo": true,
-   "visto": "2026-12-27T22:03:44.327534+00:00",
+   "visto": "2026-12-27T22:18:56.568852+00:00",
    "precio": 124.9,
    "url": "https://www.awin1.com/pclick.php?p=46998486810&a=1306523&m=17091",
    "stock": true
   },
   "WK-46998486033": {
    "catalogo": true,
-   "visto": "2026-12-27T22:03:44.327534+00:00",
+   "visto": "2026-12-27T22:18:56.568852+00:00",
    "precio": 139.9,
    "url": "https://www.awin1.com/pclick.php?p=46998486033&a=1306523&m=17091",
    "stock": true
   },
   "WK-46998489216": {
    "catalogo": true,
-   "visto": "2026-12-27T22:03:44.327534+00:00",
+   "visto": "2026-12-27T22:18:56.568852+00:00",
    "precio": 69.9,
    "url": "https://www.awin1.com/pclick.php?p=46998489216&a=1306523&m=17091",
    "stock": true
   },
   "WK-46998489235": {
    "catalogo": true,
-   "visto": "2026-12-27T22:03:44.327534+00:00",
+   "visto": "2026-12-27T22:18:56.568852+00:00",
    "precio": 59.9,
    "url": "https://www.awin1.com/pclick.php?p=46998489235&a=1306523&m=17091",
    "stock": true
   },
   "XT-94508": {
    "catalogo": true,
-   "visto": "2026-12-27T22:03:44.327534+00:00",
+   "visto": "2026-12-27T22:18:56.568852+00:00",
    "precio": 29.95,
    "stock": true
   },
   "XT-95762": {
    "catalogo": true,
-   "visto": "2026-12-27T22:03:44.327534+00:00",
+   "visto": "2026-12-27T22:18:56.568852+00:00",
    "precio": 17.99,
    "stock": true
   },
@@ -126,35 +126,35 @@
    "faltas": 0,
    "precio": 19.59,
    "catalogo": true,
-   "visto": "2026-12-27T19:18:27.319879+00:00",
+   "visto": "2026-12-27T22:18:56.568852+00:00",
    "stock": true
   },
   "AE-1005006135449931": {
    "faltas": 0,
    "precio": 20.08,
    "catalogo": true,
-   "visto": "2026-12-27T19:18:27.319879+00:00",
+   "visto": "2026-12-27T22:18:56.568852+00:00",
    "stock": true
   },
   "AE-1005007506754284": {
    "faltas": 0,
    "precio": 35.59,
    "catalogo": true,
-   "visto": "2026-12-27T19:18:27.319879+00:00",
+   "visto": "2026-12-27T22:18:56.568852+00:00",
    "stock": true
   },
   "AE-1005007038269740": {
    "faltas": 0,
    "precio": 28.99,
    "catalogo": true,
-   "visto": "2026-12-27T19:18:27.319879+00:00",
+   "visto": "2026-12-27T22:18:56.568852+00:00",
    "stock": true
   },
   "AE-1005012253060980": {
    "faltas": 0,
    "precio": 257.11,
    "catalogo": true,
-   "visto": "2026-12-27T19:18:27.319879+00:00",
+   "visto": "2026-12-27T22:18:56.568852+00:00",
    "stock": true
   },
   "EB-406221700041": {
@@ -2781,7 +2781,8 @@
    "precio": 14.95,
    "url": "https://www.awin1.com/pclick.php?p=41738928080&a=1306523&m=106903",
    "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=92637",
-   "stock": true
+   "stock": true,
+   "mirada": "2026-12-27T22:18:56.568852+00:00"
   },
   "TC-PO16499": {
    "catalogo": true,
@@ -2789,7 +2790,8 @@
    "precio": 19.95,
    "url": "https://www.awin1.com/pclick.php?p=46680819229&a=1306523&m=106903",
    "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=80668",
-   "stock": true
+   "stock": true,
+   "mirada": "2026-12-27T22:18:56.568852+00:00"
   },
   "TC-PO9521": {
    "catalogo": true,
@@ -16186,7 +16188,7 @@
    "stock": true
   }
  },
- "ali": "2026-12-27T19:18:27.319879+00:00",
+ "ali": "2026-12-27T22:18:56.568852+00:00",
  "ebay": "2026-12-27T21:03:44.656110+00:00",
  "tc": 1798403714.1190925
 }
