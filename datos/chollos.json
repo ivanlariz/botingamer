@@ -1,5 +1,47 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5060264376339",
+  "titulo": "Aragami 2 PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44780957318&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/133479-specific_photo1.jpg?20260520133904",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5060264376339",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1bb9f8de",
+  "slug": "aragami-2-ps5-sp-1bb9f8de",
+  "fotos": [
+   "https://static.xtralife.com/conversions/PJCN-WP81330562-fullhd_w1920_h1080_q75-ps5aragami2-1622200601.png",
+   "https://assets.wakkap.com/image/60b0d0e045fe54000f7d06d4/aragami-2-ps4-3d.jpg"
+  ],
+  "precio_ref": 36.9,
+  "ref": "tienda",
+  "descuento": 46,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    36.9
+   ],
+   [
+    "Xtralife",
+    39.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T08:19:23.482683+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 16.95,
+  "puntos": 132.8,
+  "publicado": "2026-12-27T13:03:38.659516+01:00"
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_6411a32a76187c0b32f3a0c0",
   "titulo": "Aliens Dark Descent - PS5 - Standard",
@@ -18326,32 +18368,5 @@
   "ahorro": 34.0,
   "puntos": 213.3,
   "publicado": "2026-12-13T14:48:28.261482+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "4012927086681",
-  "titulo": "Suikoden I & II HD Remaster Gate Rune & Dunan Unification Wars Day One Edition Switch (SP)",
-  "precio": 25.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-switch%2F149937-suikoden_i___ii_hd_remaster_gate_rune___dunan_unification_wars_day_one_edition_switch_sp_213651-4012927086681.html",
-  "precio_antes": 42.95,
-  "imagen": "https://www.todoconsolas.com/392430-large_default/suikoden_i___ii_hd_remaster_gate_rune___dunan_unification_wars_day_one_edition_switch_sp_213651.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "4012927086681",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "88eb381e",
-  "slug": "suikoden-i-ii-hd-remaster-gate-rune-dunan-unification-wars-d-88eb381e",
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 40,
-  "minimo_historico": false,
-  "visto": "2026-12-12T10:33:22.193012+00:00",
-  "desde": "2026-12-12",
-  "ahorro": 17.0,
-  "puntos": 92.5,
-  "publicado": "2026-12-12T23:18:15.972654+01:00"
  }
 ]
