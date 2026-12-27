@@ -1,6 +1,47 @@
 [
  {
   "tienda": "Xtralife",
+  "id_tienda": "97353",
+  "titulo": "Ender Magnolia: Bloom in the Mist",
+  "precio": 24.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-97353)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fender-magnolia-bloom-in-the-mist%2F97353)",
+  "precio_antes": 64.95,
+  "imagen": "https://static.xtralife.com/conversions/JQC5-NQ2Y594007-fullhd_w1920_h1080_q75-ps5endermagnolias-1730886456.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "4570005942460",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "805eee31",
+  "slug": "ender-magnolia-bloom-in-the-mist-805eee31",
+  "fotos": [
+   "https://assets.wakkap.com/image/68528b54efc2892212b15f01/endermagnolia-switch-pegi-side.png"
+  ],
+  "precio_ref": 64.95,
+  "ref": "pvp",
+  "descuento": 62,
+  "otras": [
+   [
+    "Wakkap",
+    54.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T11:33:37.459314+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    24.95
+   ]
+  ],
+  "ahorro": 40.0,
+  "puntos": 230.2
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "103934",
   "titulo": "Mandragora Whispers of the Witch Tree Ed. Limitada",
   "precio": 52.95,
@@ -712,47 +753,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "80777",
-  "titulo": "Super Crazy Rhythm Castle",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-80777)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsuper-crazy-rhythm-castle%2F80777)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/1MCQ-M9RY457784-fullhd_w1920_h1080_q75-supercrazyrhythmcastles5-1689145856.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "4012927150436",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d8ff4293",
-  "slug": "super-crazy-rhythm-castle-d8ff4293",
-  "fotos": [
-   "https://assets.wakkap.com/image/64ad4a918816630017645235/2d-scrc-packshot-ps4-pegi.png"
-  ],
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 57,
-  "otras": [
-   [
-    "Wakkap",
-    24.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-26T23:33:27.551110+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 19.96,
-  "puntos": 173.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "64365",
   "titulo": "My Universe - Profe De Colegio",
   "precio": 14.99,
@@ -970,6 +970,47 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-27T10:35:08.785064+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 19.96,
+  "puntos": 173.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "80777",
+  "titulo": "Super Crazy Rhythm Castle",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-80777)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsuper-crazy-rhythm-castle%2F80777)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/1MCQ-M9RY457784-fullhd_w1920_h1080_q75-supercrazyrhythmcastles5-1689145856.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "4012927150436",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d8ff4293",
+  "slug": "super-crazy-rhythm-castle-d8ff4293",
+  "fotos": [
+   "https://assets.wakkap.com/image/64ad4a918816630017645235/2d-scrc-packshot-ps4-pegi.png"
+  ],
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 57,
+  "otras": [
+   [
+    "Wakkap",
+    24.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T11:33:37.375075+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -3285,7 +3326,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-26T23:33:27.553190+00:00",
+  "visto": "2026-12-27T11:33:37.377033+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -34981,54 +35022,220 @@
   "puntos": 78.5
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "110841",
-  "titulo": "Mando Inalámbrico Xbox Forza Horizon 6 Edición Limitada",
-  "precio": 64.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-110841)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-inalambrico-xbox-forza-horizon-6-edicion-limitada%2F110841)",
-  "precio_antes": 86.95,
-  "imagen": "https://static.xtralife.com/conversions/MYCX-Q6YM699151-fullhd_w1920_h1080_q75-mandoforzahorizon6xbox1-1776945468.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0196388601080",
+  "tienda": "AliExpress",
+  "id_tienda": "1005009806526446",
+  "titulo": "Control Inalámbrico Bluetooth para Nintendo Switch, OLED y Lite, Accesorios para Control de Juegos, Mando de Juego con Sensor Hall",
+  "precio": 30.59,
+  "url_afiliado": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EhDVTudotHfNLVfCb2TfDiD82pXQNm1ccT8uMSVEdg68VrGTfH1HlkiZdT30euAg08xTa4Z8DbEFd5EUFSNHNryjAfsutwdsnqO2M7LPXSWCHV2e3YhsqEB9vzzDDPrsrSJjPwdszGMNISjtPc1Fk05qugL5odZGGvta1hOshBQigyu0JsFAFt7TEIjMPRGqEJxyKwwExiKyhpVzXQZFsw1SchPDsmXNYGnICpdvIhMpb1EQ7p6Cfg0uNDuqviDqa0Z9rUkJ6xLGZshmN9kh9O7deBGe7ScFb7KBYglGkzavSuFi8l70lSoA1WaIJnAIYx0UbZAkhjezSrUto9E9n7PXhiayXEI4yBFiTR5OSrycuvyv2ek9EsRdKRPIp3XmND0n3W7x9JTgcuXrvn5DzydCVKJM5ruT1rRhTHD6GxWFmcmAh54UC948MOeBdg7K92swZXZiBTP2oEK3MP4a7Ka97lrlgDeUF0JrTjUZkigQWdNgMqPbCdhk2RsvHnrJtjZfR56Zhum40Raly2W8uRtSJ4UEH1DosySm5DTZAvFcDNWk08wUMKDIjSRtIrrb7jtGGr8NcVSuxHMSjXN273srTsKlQAgmlpw4wlsqqBEnrXy2Dj2FKZPYilrYD6BC06LmlqiHAVb1vMpMyFM4mSL01kiv6shPGkvGNtu7JXudBiauxefUQLPQyj3EKKnvTi2YpeDqTnTAN",
+  "precio_antes": null,
+  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S8baf5991bbd34a88a6cd81080c01d2b1P.jpg",
+  "categoria": "Juegos y accesorios",
+  "plataforma": "Switch",
+  "ean": "",
   "cupon": "",
   "manual": false,
-  "envio_rapido": false,
+  "envio_rapido": true,
   "envio_espana": false,
-  "clave": "9a89b37d",
-  "slug": "mando-inalambrico-xbox-forza-horizon-6-edicion-limitada-9a89b37d",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175220238/fee_1500_1500_png",
-   "https://assets.wakkap.com/image/69f8536193735cedced552e9/xbxawf6.jpg"
-  ],
-  "precio_ref": 86.95,
-  "ref": "pvp",
+  "clave": "37b06a4a",
+  "slug": "control-inalambrico-bluetooth-para-nintendo-switch-oled-y-li-37b06a4a",
+  "precio_ref": 40.79,
+  "ref": "historial",
   "descuento": 25,
-  "otras": [
-   [
-    "TodoConsolas",
-    79.95
-   ],
-   [
-    "MediaMarkt",
-    82.99
-   ]
-  ],
   "minimo_historico": true,
-  "visto": "2026-12-27T06:48:16.582704+00:00",
-  "desde": "2026-12-14",
+  "visto": "2026-12-27T11:33:37.682351+00:00",
+  "desde": "2026-12-27",
   "historial": [
    [
-    "2026-12-04",
-    86.95
+    "2026-12-06",
+    42.19
+   ],
+   [
+    "2026-12-06",
+    39.79
+   ],
+   [
+    "2026-12-07",
+    38.79
+   ],
+   [
+    "2026-12-07",
+    38.99
+   ],
+   [
+    "2026-12-07",
+    37.99
+   ],
+   [
+    "2026-12-07",
+    42.59
+   ],
+   [
+    "2026-12-07",
+    37.99
+   ],
+   [
+    "2026-12-07",
+    42.59
+   ],
+   [
+    "2026-12-08",
+    37.99
+   ],
+   [
+    "2026-12-08",
+    42.59
+   ],
+   [
+    "2026-12-08",
+    37.99
+   ],
+   [
+    "2026-12-08",
+    42.59
+   ],
+   [
+    "2026-12-08",
+    37.99
+   ],
+   [
+    "2026-12-08",
+    42.59
+   ],
+   [
+    "2026-12-08",
+    37.99
+   ],
+   [
+    "2026-12-08",
+    42.59
+   ],
+   [
+    "2026-12-08",
+    37.99
+   ],
+   [
+    "2026-12-08",
+    37.79
+   ],
+   [
+    "2026-12-08",
+    38.39
+   ],
+   [
+    "2026-12-08",
+    38.79
+   ],
+   [
+    "2026-12-08",
+    39.99
+   ],
+   [
+    "2026-12-10",
+    40.99
+   ],
+   [
+    "2026-12-11",
+    41.39
+   ],
+   [
+    "2026-12-11",
+    43.99
+   ],
+   [
+    "2026-12-11",
+    41.59
+   ],
+   [
+    "2026-12-13",
+    43.99
+   ],
+   [
+    "2026-12-13",
+    42.19
    ],
    [
     "2026-12-14",
-    64.95
+    43.99
+   ],
+   [
+    "2026-12-15",
+    39.79
+   ],
+   [
+    "2026-12-15",
+    43.99
+   ],
+   [
+    "2026-12-16",
+    39.79
+   ],
+   [
+    "2026-12-16",
+    39.59
+   ],
+   [
+    "2026-12-16",
+    40.39
+   ],
+   [
+    "2026-12-17",
+    40.59
+   ],
+   [
+    "2026-12-17",
+    41.59
+   ],
+   [
+    "2026-12-18",
+    41.39
+   ],
+   [
+    "2026-12-18",
+    43.99
+   ],
+   [
+    "2026-12-18",
+    41.39
+   ],
+   [
+    "2026-12-18",
+    43.99
+   ],
+   [
+    "2026-12-18",
+    42.19
+   ],
+   [
+    "2026-12-21",
+    42.39
+   ],
+   [
+    "2026-12-25",
+    42.59
+   ],
+   [
+    "2026-12-27",
+    30.59
+   ],
+   [
+    "2026-12-27",
+    31.59
+   ],
+   [
+    "2026-12-27",
+    30.59
+   ],
+   [
+    "2026-12-27",
+    31.59
+   ],
+   [
+    "2026-12-27",
+    30.59
    ]
   ],
-  "ahorro": 22.0,
-  "puntos": 78.4
+  "ahorro": 10.2,
+  "puntos": 78.5
  },
  {
   "tienda": "Xtralife",
@@ -36043,42 +36250,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "102163",
-  "titulo": "Mando Wireless Pulse Cipher Edición Especial",
-  "precio": 59.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-102163)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-wireless-pulse-cipher-edicion-especial%2F102163)",
-  "precio_antes": 79.99,
-  "imagen": "https://static.xtralife.com/conversions/PJC3-628D630633-fullhd_w1920_h1080_q75-mandocipher04-1737563186.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0196388334186",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8b72e8bc",
-  "slug": "mando-wireless-pulse-cipher-edicion-especial-8b72e8bc",
-  "precio_ref": 79.99,
-  "ref": "pvp",
-  "descuento": 25,
-  "minimo_historico": true,
-  "visto": "2026-12-27T06:48:16.538134+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-04",
-    79.99
-   ],
-   [
-    "2026-12-14",
-    59.95
-   ]
-  ],
-  "ahorro": 20.04,
-  "puntos": 76.2
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "105341",
   "titulo": "NBA 2K26 - Imp UK",
   "precio": 59.95,
@@ -36135,106 +36306,6 @@
   "historial": [
    [
     "2026-12-04",
-    59.95
-   ]
-  ],
-  "ahorro": 20.04,
-  "puntos": 76.2
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "105557",
-  "titulo": "Mando Inalámbrico Pink Heart Breaker Edición Especial",
-  "precio": 59.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105557)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-inalambrico-pink-heart-breaker-edicion-especial%2F105557)",
-  "precio_antes": 79.99,
-  "imagen": "https://static.xtralife.com/conversions/XJC8-QYNZ663309-fullhd_w1920_h1080_q75-mando-inalambrico-pink-heart-breaker-edicion-especial-portada-1757499705.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0196388515080",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4218225f",
-  "slug": "mando-inalambrico-pink-heart-breaker-edicion-especial-4218225f",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_162182260/fee_1500_1500_png",
-   "https://assets.wakkap.com/image/68e8d5202c2464270df07187/71m7cxifx6l--ac-sl1500-.jpg"
-  ],
-  "precio_ref": 79.99,
-  "ref": "pvp",
-  "descuento": 25,
-  "otras": [
-   [
-    "TodoConsolas",
-    64.95
-   ],
-   [
-    "MediaMarkt",
-    69.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-27T06:48:16.558055+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-04",
-    79.99
-   ],
-   [
-    "2026-12-14",
-    59.95
-   ]
-  ],
-  "ahorro": 20.04,
-  "puntos": 76.2
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "105556",
-  "titulo": "Mando Inalámbrico Ice Breaker Edición Especial",
-  "precio": 59.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105556)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-inalambrico-ice-breaker-edicion-especial%2F105556)",
-  "precio_antes": 79.99,
-  "imagen": "https://static.xtralife.com/conversions/2MC4-7K3W663316-fullhd_w1920_h1080_q75-mando-inalambrico-ice-breaker-edicion-especial-portada-1757500469.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0196388515110",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3d02be49",
-  "slug": "mando-inalambrico-ice-breaker-edicion-especial-3d02be49",
-  "fotos": [
-   "https://assets.wakkap.com/image/68e8d5572b422e52dc751b9a/71js3hjffrl--ac-sl1500-.jpg",
-   "https://images.todoconsolas.com/specific_photos/1600/278661-specific_photo1.jpg?20260921091548"
-  ],
-  "precio_ref": 79.99,
-  "ref": "pvp",
-  "descuento": 25,
-  "otras": [
-   [
-    "TodoConsolas",
-    64.95
-   ],
-   [
-    "Wakkap",
-    79.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-27T06:48:16.558083+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-04",
-    79.99
-   ],
-   [
-    "2026-12-14",
     59.95
    ]
   ],
@@ -63129,6 +63200,100 @@
   "puntos": 52.6
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "196388515080",
+  "titulo": "Mando Inalambrico Heart Breaker Especial Xbox Series/One/PC",
+  "precio": 64.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46097220531&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/256192-specific_photo1.jpg?20260108130615",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0196388515080",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "29098792",
+  "slug": "mando-inalambrico-heart-breaker-especial-xbox-series-one-pc-29098792",
+  "fotos": [
+   "https://static.xtralife.com/conversions/XJC8-QYNZ663309-fullhd_w1920_h1080_q75-mando-inalambrico-pink-heart-breaker-edicion-especial-portada-1757499705.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_162182260/fee_1500_1500_png"
+  ],
+  "precio_ref": 79.9,
+  "ref": "tienda",
+  "descuento": 19,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    79.9
+   ],
+   [
+    "MediaMarkt",
+    79.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T11:33:37.724129+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    64.95
+   ]
+  ],
+  "ahorro": 14.95,
+  "puntos": 52.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "196388515110",
+  "titulo": "Mando Inalambrico Ice Breaker Special Edition Xbox Series/One/PC",
+  "precio": 64.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46097220669&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/278661-specific_photo1.jpg?20260921091548",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0196388515110",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8370f621",
+  "slug": "mando-inalambrico-ice-breaker-special-edition-xbox-series-on-8370f621",
+  "fotos": [
+   "https://static.xtralife.com/conversions/2MC4-7K3W663316-fullhd_w1920_h1080_q75-mando-inalambrico-ice-breaker-edicion-especial-portada-1757500469.png",
+   "https://assets.wakkap.com/image/68e8d5572b422e52dc751b9a/71js3hjffrl--ac-sl1500-.jpg"
+  ],
+  "precio_ref": 79.9,
+  "ref": "tienda",
+  "descuento": 19,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    79.9
+   ],
+   [
+    "Xtralife",
+    79.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T11:33:37.730493+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    64.95
+   ]
+  ],
+  "ahorro": 14.95,
+  "puntos": 52.6
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "81278",
   "titulo": "Fort Solis Limited Edition",
@@ -75255,411 +75420,6 @@
   "puntos": 43.8
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "65724",
-  "titulo": "Mando Wireless Pulse Red Valentine",
-  "precio": 57.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-65724)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-wireless-pulse-red-valentine%2F65724)",
-  "precio_antes": 69.99,
-  "imagen": "https://static.xtralife.com/conversions/XJC6-Y1N2304175-fullhd_w1920_h1080_q75-mandoxboxpulsered01-1610439431.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0889842707113",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "cff9cf30",
-  "slug": "mando-wireless-pulse-red-valentine-cff9cf30",
-  "fotos": [
-   "https://assets.wakkap.com/image/6061463fa19e3719726befbb/xbxawpr-1.jpg",
-   "https://images.todoconsolas.com/specific_photos/1600/130302-specific_photo1.jpg?20210408120039"
-  ],
-  "precio_ref": 69.99,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "TodoConsolas",
-    59.95
-   ],
-   [
-    "Wakkap",
-    64.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-27T06:48:16.367657+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-04",
-    69.99
-   ],
-   [
-    "2026-12-14",
-    57.95
-   ]
-  ],
-  "ahorro": 12.04,
-  "puntos": 43.7
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "65725",
-  "titulo": "Mando Inalámbrico Xbox Electric Volt",
-  "precio": 57.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-65725)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-inalambrico-xbox-electric-volt%2F65725)",
-  "precio_antes": 69.99,
-  "imagen": "https://static.xtralife.com/conversions/89CX-83J5324571-fullhd_w1920_h1080_q75-mandolimewire05-1620050586.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0889842716528",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2e25b567",
-  "slug": "mando-inalambrico-xbox-electric-volt-2e25b567",
-  "precio_ref": 69.99,
-  "ref": "pvp",
-  "descuento": 17,
-  "minimo_historico": true,
-  "visto": "2026-12-27T06:48:16.368246+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-04",
-    69.99
-   ],
-   [
-    "2026-12-14",
-    57.95
-   ]
-  ],
-  "ahorro": 12.04,
-  "puntos": 43.7
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "78757",
-  "titulo": "Mando Inalámbrico Shock Blue",
-  "precio": 57.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78757)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-inalambrico-shock-blue%2F78757)",
-  "precio_antes": 69.99,
-  "imagen": "https://static.xtralife.com/conversions/MYC3-P87Y449053-fullhd_w1920_h1080_q75-accmandowirelessshockblue-1683297204.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0889842654752",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5667d87f",
-  "slug": "mando-inalambrico-shock-blue-5667d87f",
-  "fotos": [
-   "https://images.todoconsolas.com/specific_photos/1600/135371-specific_photo1.jpg?20210629115337"
-  ],
-  "precio_ref": 69.99,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "TodoConsolas",
-    59.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-27T06:48:16.414301+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-04",
-    69.99
-   ],
-   [
-    "2026-12-14",
-    57.95
-   ]
-  ],
-  "ahorro": 12.04,
-  "puntos": 43.7
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "78062",
-  "titulo": "Mando Inalámbrico Deep Pink",
-  "precio": 57.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78062)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-inalambrico-deep-pink%2F78062)",
-  "precio_antes": 69.99,
-  "imagen": "https://static.xtralife.com/conversions/NMCX-J3J5436000-fullhd_w1920_h1080_q75-xboxmandodeeppink02-1675676792.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0889842875577",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f3fec813",
-  "slug": "mando-inalambrico-deep-pink-f3fec813",
-  "fotos": [
-   "https://assets.wakkap.com/image/63fe2f7f3f2e8b692d125a6a/xbxawdp-1.jpg",
-   "https://images.todoconsolas.com/specific_photos/1600/186499-specific_photo1.jpg?20230921132947"
-  ],
-  "precio_ref": 69.99,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "TodoConsolas",
-    59.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-27T06:48:16.418433+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-04",
-    69.99
-   ],
-   [
-    "2026-12-14",
-    57.95
-   ]
-  ],
-  "ahorro": 12.04,
-  "puntos": 43.7
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "81281",
-  "titulo": "Mando Inalámbrico Xbox Astral Purple",
-  "precio": 57.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-81281)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-inalambrico-xbox-astral-purple%2F81281)",
-  "precio_antes": 69.99,
-  "imagen": "https://static.xtralife.com/conversions/5RC8-MDQ4462374-fullhd_w1920_h1080_q75-xboxmandoastralpurple-1694598781.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0889842823936",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f16f0087",
-  "slug": "mando-inalambrico-xbox-astral-purple-f16f0087",
-  "precio_ref": 69.99,
-  "ref": "pvp",
-  "descuento": 17,
-  "minimo_historico": true,
-  "visto": "2026-12-27T06:48:16.435641+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-04",
-    69.99
-   ],
-   [
-    "2026-12-14",
-    57.95
-   ]
-  ],
-  "ahorro": 12.04,
-  "puntos": 43.7
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "104232",
-  "titulo": "Mando Wireless Pulse Red Valentine",
-  "precio": 57.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104232)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-wireless-pulse-red-valentine%2F104232)",
-  "precio_antes": 69.99,
-  "imagen": "https://static.xtralife.com/conversions/XJC6-Y1N2304175-fullhd_w1920_h1080_q75-mandoxboxpulsered01-1610439431.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0196388518203",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0665708c",
-  "slug": "mando-wireless-pulse-red-valentine-0665708c",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175640135/fee_1500_1500_png",
-   "https://pcbox.vteximg.com.br/arquivos/ids/4258255/EP2-29936_IMG_DEF.jpg?v=639227764053270000"
-  ],
-  "precio_ref": 69.99,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "TodoConsolas",
-    59.95
-   ],
-   [
-    "Beep",
-    69.51
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-27T06:48:16.549889+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-04",
-    69.99
-   ],
-   [
-    "2026-12-14",
-    57.95
-   ]
-  ],
-  "ahorro": 12.04,
-  "puntos": 43.7
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "104233",
-  "titulo": "Mando Wireless Deep Pink",
-  "precio": 57.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104233)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-wireless-deep-pink%2F104233)",
-  "precio_antes": 69.99,
-  "imagen": "https://static.xtralife.com/conversions/NMCX-J3J5436000-fullhd_w1920_h1080_q75-xboxmandodeeppink02-1675676792.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0196388518067",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e035afa2",
-  "slug": "mando-wireless-deep-pink-e035afa2",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175627669/fee_1500_1500_png",
-   "https://images.todoconsolas.com/specific_photos/1600/283593-specific_photo1.jpg?20261113094809"
-  ],
-  "precio_ref": 69.99,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "TodoConsolas",
-    59.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-27T06:48:16.549915+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-04",
-    69.99
-   ],
-   [
-    "2026-12-14",
-    57.95
-   ]
-  ],
-  "ahorro": 12.04,
-  "puntos": 43.7
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "104231",
-  "titulo": "Mando Wireless Shock Blue",
-  "precio": 57.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104231)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-wireless-shock-blue%2F104231)",
-  "precio_antes": 69.99,
-  "imagen": "https://static.xtralife.com/conversions/MYC3-P87Y449053-fullhd_w1920_h1080_q75-accmandowirelessshockblue-1683297204.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0196388518234",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4ffcc9d6",
-  "slug": "mando-wireless-shock-blue-4ffcc9d6",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175629075/fee_1500_1500_png",
-   "https://images.todoconsolas.com/specific_photos/1600/283596-specific_photo1.jpg?20261113094945"
-  ],
-  "precio_ref": 69.99,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "MediaMarkt",
-    57.99
-   ],
-   [
-    "TodoConsolas",
-    59.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-27T06:48:16.549970+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-04",
-    69.99
-   ],
-   [
-    "2026-12-14",
-    57.95
-   ]
-  ],
-  "ahorro": 12.04,
-  "puntos": 43.7
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "104234",
-  "titulo": "Mando Wireless Velocity Green",
-  "precio": 57.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104234)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-wireless-velocity-green%2F104234)",
-  "precio_antes": 69.99,
-  "imagen": "https://static.xtralife.com/conversions/RJC5-ZD2N440594-fullhd_w1920_h1080_q75-xboxmandovelocitygreen04-1678188316.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0196388518098",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6ed2056a",
-  "slug": "mando-wireless-velocity-green-6ed2056a",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175641460/fee_1500_1500_png",
-   "https://images.todoconsolas.com/specific_photos/1600/283597-specific_photo1.jpg?20261113095017"
-  ],
-  "precio_ref": 69.99,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "TodoConsolas",
-    59.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-27T06:48:16.550052+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-04",
-    69.99
-   ],
-   [
-    "2026-12-14",
-    57.95
-   ]
-  ],
-  "ahorro": 12.04,
-  "puntos": 43.7
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "3760328373534",
   "titulo": "The Wreck Switch (SP)",
@@ -85449,190 +85209,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "78355",
-  "titulo": "Mando Inalámbrico Xbox Robot White",
-  "precio": 54.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78355)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-inalambrico-xbox-robot-white%2F78355)",
-  "precio_antes": 64.99,
-  "imagen": "https://static.xtralife.com/conversions/1MCQ-64D6271417-fullhd_w1920_h1080_q75-mandoxboxseriesblanco01-1600702208.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0889842654714",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "96b5279c",
-  "slug": "mando-inalambrico-xbox-robot-white-96b5279c",
-  "fotos": [
-   "https://images.todoconsolas.com/specific_photos/1600/126111-specific_photo1.jpg?20210121121315"
-  ],
-  "precio_ref": 64.99,
-  "ref": "pvp",
-  "descuento": 15,
-  "minimo_historico": true,
-  "visto": "2026-12-27T06:48:16.417546+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-04",
-    64.99
-   ],
-   [
-    "2026-12-14",
-    54.95
-   ]
-  ],
-  "ahorro": 10.04,
-  "puntos": 36.0
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "80044",
-  "titulo": "Mando Wireless Carbon Black",
-  "precio": 54.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-80044)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-wireless-carbon-black%2F80044)",
-  "precio_antes": 64.99,
-  "imagen": "https://static.xtralife.com/conversions/3MC1-4069271410-fullhd_w1920_h1080_q75-mandoxboxseriesnegro01-1600702035.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0889842654790",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8856031c",
-  "slug": "mando-wireless-carbon-black-8856031c",
-  "fotos": [
-   "https://assets.wakkap.com/image/648070f7e3641f00168d60db/xbxawcb-1.jpg"
-  ],
-  "precio_ref": 64.99,
-  "ref": "pvp",
-  "descuento": 15,
-  "otras": [
-   [
-    "Wakkap",
-    64.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-27T06:48:16.423780+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-04",
-    64.99
-   ],
-   [
-    "2026-12-14",
-    54.95
-   ]
-  ],
-  "ahorro": 10.04,
-  "puntos": 36.0
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "104237",
-  "titulo": "Mando Wireless Robot White",
-  "precio": 54.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104237)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-wireless-robot-white%2F104237)",
-  "precio_antes": 64.99,
-  "imagen": "https://static.xtralife.com/conversions/1MCQ-64D6271417-fullhd_w1920_h1080_q75-mandoxboxseriesblanco01-1600702208.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0196388518128",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "373416de",
-  "slug": "mando-wireless-robot-white-373416de",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_137525558/fee_1500_1500_png",
-   "https://pcbox.vteximg.com.br/arquivos/ids/3778947/EP2-29920_IMG_DEF.jpg?v=639162754799230000"
-  ],
-  "precio_ref": 64.99,
-  "ref": "pvp",
-  "descuento": 15,
-  "otras": [
-   [
-    "Beep",
-    64.84
-   ],
-   [
-    "PCbox",
-    64.84
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-27T06:48:16.549942+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-04",
-    64.99
-   ],
-   [
-    "2026-12-14",
-    54.95
-   ]
-  ],
-  "ahorro": 10.04,
-  "puntos": 36.0
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "104235",
-  "titulo": "Mando Wireless Carbon Black",
-  "precio": 54.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104235)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-wireless-carbon-black%2F104235)",
-  "precio_antes": 64.99,
-  "imagen": "https://static.xtralife.com/conversions/3MC1-4069271410-fullhd_w1920_h1080_q75-mandoxboxseriesnegro01-1600702035.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "0196388518166",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b353010a",
-  "slug": "mando-wireless-carbon-black-b353010a",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_137525010/fee_1500_1500_png",
-   "https://pcbox.vteximg.com.br/arquivos/ids/3647990/EP2-29930_IMG_DEF.jpg?v=639162754734370000"
-  ],
-  "precio_ref": 64.99,
-  "ref": "pvp",
-  "descuento": 15,
-  "otras": [
-   [
-    "Beep",
-    64.84
-   ],
-   [
-    "PCbox",
-    64.84
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-27T06:48:16.550000+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-04",
-    64.99
-   ],
-   [
-    "2026-12-14",
-    54.95
-   ]
-  ],
-  "ahorro": 10.04,
-  "puntos": 36.0
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "105676",
   "titulo": "Mando Inalámbrico Afterglow Wave - Blanco",
   "precio": 54.95,
@@ -86141,6 +85717,48 @@
    ]
   ],
   "ahorro": 5.04,
+  "puntos": 36.0
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "889842654714",
+  "titulo": "Mando Microsoft Wireless Robot White Xbox Series",
+  "precio": 54.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547289&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/126111-specific_photo1.jpg?20210121121315",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0889842654714",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "43319458",
+  "slug": "mando-microsoft-wireless-robot-white-xbox-series-43319458",
+  "fotos": [
+   "https://static.xtralife.com/conversions/1MCQ-64D6271417-fullhd_w1920_h1080_q75-mandoxboxseriesblanco01-1600702208.png"
+  ],
+  "precio_ref": 64.99,
+  "ref": "tienda",
+  "descuento": 15,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    64.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T11:33:37.698589+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    54.95
+   ]
+  ],
+  "ahorro": 10.04,
   "puntos": 36.0
  },
  {
@@ -91083,6 +90701,48 @@
   "puntos": 33.6
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "889842654752",
+  "titulo": "Mando Microsoft Wireless Shock Blue Xbox Series",
+  "precio": 59.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46085100945&a=1306523&m=106903",
+  "precio_antes": 66.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/135371-specific_photo1.jpg?20210629115337",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "0889842654752",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "445fd4f7",
+  "slug": "mando-microsoft-wireless-shock-blue-xbox-series-445fd4f7",
+  "fotos": [
+   "https://static.xtralife.com/conversions/MYC3-P87Y449053-fullhd_w1920_h1080_q75-accmandowirelessshockblue-1683297204.png"
+  ],
+  "precio_ref": 69.99,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    69.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T11:33:37.696634+00:00",
+  "desde": "2026-12-12",
+  "historial": [
+   [
+    "2026-12-12",
+    59.95
+   ]
+  ],
+  "ahorro": 10.04,
+  "puntos": 33.6
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "63492",
   "titulo": "Volante Add-On Open Wheel Thrustmaster",
@@ -91568,52 +91228,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056208827142",
-  "titulo": "Valor Mortis PS5 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=44989102075&a=1306523&m=106903",
-  "precio_antes": 35.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269904-specific_photo1.jpg?20260610115438",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056208827142",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "13de0007",
-  "slug": "valor-mortis-ps5-sp-13de0007",
-  "fotos": [
-   "https://static.xtralife.com/conversions/JQC0-82Q6706060-fullhd_w1920_h1080_q75-ps5valormortis-1781092597.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178150772/fee_1500_1500_png"
-  ],
-  "precio_ref": 35.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "MediaMarkt",
-    29.99
-   ],
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-26T23:33:27.895740+00:00",
-  "desde": "2026-12-16",
-  "historial": [
-   [
-    "2026-12-16",
-    29.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 33.1
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635609373",
   "titulo": "Alan Wake 2 Deluxe Edition KD PS5 (SP)",
   "precio": 29.95,
@@ -91783,6 +91397,52 @@
   "historial": [
    [
     "2026-12-21",
+    29.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 33.1
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056208827142",
+  "titulo": "Valor Mortis PS5 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44989102075&a=1306523&m=106903",
+  "precio_antes": 35.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269904-specific_photo1.jpg?20260610115438",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056208827142",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "13de0007",
+  "slug": "valor-mortis-ps5-sp-13de0007",
+  "fotos": [
+   "https://static.xtralife.com/conversions/JQC0-82Q6706060-fullhd_w1920_h1080_q75-ps5valormortis-1781092597.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178150772/fee_1500_1500_png"
+  ],
+  "precio_ref": 35.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "otras": [
+   [
+    "MediaMarkt",
+    29.99
+   ],
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T11:33:37.724548+00:00",
+  "desde": "2026-12-16",
+  "historial": [
+   [
+    "2026-12-16",
     29.95
    ]
   ],
@@ -94188,53 +93848,6 @@
   "puntos": 30.6
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_62d13fd11c6f9e0010a56400_used",
-  "titulo": "God of War Ragnarok - PS4 - Standard - Used (segunda mano)",
-  "precio": 24.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998482075&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/62d13f531c6f9e0010a563f9/ps5-gowr-ste-pksht-lt-uk-rgb-220610.jpg",
-  "categoria": "game",
-  "plataforma": "PS4",
-  "ean": "0711719408598",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1ee3a661",
-  "slug": "god-of-war-ragnarok-ps4-standard-used-segunda-mano-1ee3a661",
-  "fotos": [
-   "https://static.xtralife.com/conversions/WJC8-MRW1652642-fullhd_w1920_h1080_q75-s4gowr-p-1751876590.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_95614840/fee_1500_1500_png"
-  ],
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    29.9
-   ],
-   [
-    "TodoConsolas",
-    29.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-26T23:33:27.813607+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    24.9
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 30.5
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "8424365731003",
   "titulo": "Polloliebre y El Tesoro de Barbapico PS5 (SP)",
@@ -95293,6 +94906,53 @@
    [
     "2026-12-16",
     24.95
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 30.5
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_62d13fd11c6f9e0010a56400_used",
+  "titulo": "God of War Ragnarok - PS4 - Standard - Used (segunda mano)",
+  "precio": 24.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998482075&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/62d13f531c6f9e0010a563f9/ps5-gowr-ste-pksht-lt-uk-rgb-220610.jpg",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "0711719408598",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1ee3a661",
+  "slug": "god-of-war-ragnarok-ps4-standard-used-segunda-mano-1ee3a661",
+  "fotos": [
+   "https://static.xtralife.com/conversions/WJC8-MRW1652642-fullhd_w1920_h1080_q75-s4gowr-p-1751876590.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_95614840/fee_1500_1500_png"
+  ],
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 17,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    29.9
+   ],
+   [
+    "TodoConsolas",
+    29.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T11:33:37.640376+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    24.9
    ]
   ],
   "ahorro": 5.0,
