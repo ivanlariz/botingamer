@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-27T08:48:51.808480+00:00",
+ "cuando": "2026-12-27T09:03:45.742128+00:00",
  "mercado": {
+  "PS5 Pro": {
+   "mediana": 1125,
+   "anuncios": 8
+  },
   "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 82
+   "mediana": 697,
+   "anuncios": 78
   },
   "PS5 Digital": {
    "mediana": 699,
-   "anuncios": 23
-  },
-  "PS5 Pro": {
-   "mediana": 1000,
-   "anuncios": 7
+   "anuncios": 24
   }
  },
  "anuncios": {
@@ -6681,7 +6681,8 @@
    "nota": null,
    "subido": 1798227418755,
    "segunda_mano": true,
-   "detectado": "2026-12-25T20:48:37.474571+00:00"
+   "detectado": "2026-12-25T20:48:37.474571+00:00",
+   "fuera": "2026-12-27T09:03:45.742128+00:00"
   },
   "8z85vqq5v8z3": {
    "tienda": "Wallapop",
@@ -7957,6 +7958,21 @@
    "subido": 1798356937246,
    "segunda_mano": true,
    "detectado": "2026-12-27T08:35:19.955403+00:00"
+  },
+  "vjr4ydr9w96k": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "vjr4ydr9w96k",
+   "titulo": "PS5 (PlayStation 5) con 2 mandos y juegos",
+   "precio": 695.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-con-2-mandos-y-juegos-1338441867",
+   "ciudad": "Navarrete",
+   "valoraciones": 90,
+   "ventas": 70,
+   "nota": null,
+   "subido": 1798361492831,
+   "segunda_mano": true,
+   "detectado": "2026-12-27T09:03:45.742128+00:00"
   }
  }
 }
