@@ -1,5 +1,46 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "78738",
+  "titulo": "Goodbye World",
+  "precio": 11.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78738)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fgoodbye-world%2F78738)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/KXC7-QQ2J445814-fullhd_w1920_h1080_q75-goodbyeworld-1681891329.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5060997480273",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5c8284cc",
+  "slug": "goodbye-world-5c8284cc",
+  "fotos": [
+   "https://assets.wakkap.com/image/64391dc88911c6160f82fa69/packshot-ps4us-2d-goodbyew-pegi-copy.png",
+   "https://images.todoconsolas.com/specific_photos/1600/175964-specific_photo1.jpg?20230418090837"
+  ],
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 66,
+  "otras": [
+   [
+    "TodoConsolas",
+    17.95
+   ],
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T20:40:00.742673+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 22.96,
+  "puntos": 209.6,
+  "publicado": "2026-12-27T22:22:24.698659+01:00"
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_5f47eea26823cf517d4da754",
   "titulo": "Wasteland 3 Day One Edition - PS4 - Day One Edition",
@@ -11831,39 +11872,6 @@
   "ahorro": 31.09,
   "puntos": 152.6,
   "publicado": "2026-12-20T22:18:53.207531+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "78738",
-  "titulo": "Goodbye World",
-  "precio": 11.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78738)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fgoodbye-world%2F78738)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/KXC7-QQ2J445814-fullhd_w1920_h1080_q75-goodbyeworld-1681891329.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5060997480273",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5c8284cc",
-  "slug": "goodbye-world-5c8284cc",
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 66,
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-20T17:35:05.102776+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 22.96,
-  "puntos": 209.6,
-  "publicado": "2026-12-20T21:37:05.803395+01:00"
  },
  {
   "tienda": "Amazon",
