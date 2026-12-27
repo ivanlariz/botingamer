@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_6411a32a76187c0b32f3a0c0",
+  "titulo": "Aliens Dark Descent - PS5 - Standard",
+  "precio": 19.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998483133&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/6411a32976187c0b32f3a0bf/aliens-dark-descent-ps5.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "3512899965799",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "62faf48e",
+  "slug": "aliens-dark-descent-ps5-standard-62faf48e",
+  "fotos": [
+   "https://static.xtralife.com/conversions/RJC5-ZRK2441481-fullhd_w1920_h1080_q75-aliensdarkdescentps5-1678878346.png"
+  ],
+  "precio_ref": 36.95,
+  "ref": "tienda",
+  "descuento": 46,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    36.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T06:48:16.676617+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 17.05,
+  "puntos": 133.1,
+  "publicado": "2026-12-27T12:48:33.573606+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "97354",
   "titulo": "Ender Magnolia: Bloom in the Mist",
@@ -18316,39 +18353,5 @@
   "ahorro": 17.0,
   "puntos": 92.5,
   "publicado": "2026-12-12T23:18:15.972654+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1671138",
-  "titulo": "Xbox Series X & One EA SPORTS FC™ 27",
-  "precio": 38.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1671138)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_xbox-series-x-ea-sports-fctm-27-1671138.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180724469/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Xbox Series",
-  "ean": "5030944125540",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "766b9571",
-  "slug": "xbox-series-x-one-ea-sports-fctm-27-766b9571",
-  "precio_ref": 74.95,
-  "ref": "tienda",
-  "descuento": 48,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    74.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-12T17:48:39.391964+00:00",
-  "desde": "2026-12-11",
-  "ahorro": 36.05,
-  "puntos": 173.4,
-  "publicado": "2026-12-12T23:02:54.156784+01:00"
  }
 ]

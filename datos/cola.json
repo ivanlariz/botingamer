@@ -42,6 +42,38 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "65574",
+  "titulo": "Auriculares Gaming ES PRO + Blancos",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-65574)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-gaming-es-pro-blancos%2F65574)",
+  "precio_antes": 44.99,
+  "imagen": "https://static.xtralife.com/conversions/XJC6-K5XM321547-fullhd_w1920_h1080_q75-auriculares-gaming-es-pro-blancos-1618997285.png",
+  "categoria": "Accesorios",
+  "plataforma": "PC",
+  "ean": "4897093960177",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "16ec4d6a",
+  "slug": "auriculares-gaming-es-pro-blancos-16ec4d6a",
+  "precio_ref": 44.99,
+  "ref": "pvp",
+  "descuento": 56,
+  "minimo_historico": false,
+  "visto": "2026-12-27T11:48:30.332989+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ]
+  ],
+  "ahorro": 25.0,
+  "puntos": 182.5
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "103934",
   "titulo": "Mandragora Whispers of the Witch Tree Ed. Limitada",
   "precio": 52.95,
@@ -7411,48 +7443,6 @@
   ],
   "ahorro": 205.0,
   "puntos": 133.2
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_6411a32a76187c0b32f3a0c0",
-  "titulo": "Aliens Dark Descent - PS5 - Standard",
-  "precio": 19.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998483133&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/6411a32976187c0b32f3a0bf/aliens-dark-descent-ps5.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "3512899965799",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "62faf48e",
-  "slug": "aliens-dark-descent-ps5-standard-62faf48e",
-  "fotos": [
-   "https://static.xtralife.com/conversions/RJC5-ZRK2441481-fullhd_w1920_h1080_q75-aliensdarkdescentps5-1678878346.png"
-  ],
-  "precio_ref": 36.95,
-  "ref": "tienda",
-  "descuento": 46,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    36.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-27T06:48:16.676617+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    19.9
-   ]
-  ],
-  "ahorro": 17.05,
-  "puntos": 133.1
  },
  {
   "tienda": "Wakkap",
