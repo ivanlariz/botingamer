@@ -1,5 +1,47 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1529940",
+  "titulo": "PS4 Vampire: The Masquerade - Swansong",
+  "precio": 9.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1529940)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-vampire-the-masquerade-swansong-1529940.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_92127591/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS4",
+  "ean": "3665962011845",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2c3e2d16",
+  "slug": "ps4-vampire-the-masquerade-swansong-2c3e2d16",
+  "fotos": [
+   "https://static.xtralife.com/conversions/7DC4-ZW1Q389881-fullhd_w1920_h1080_q75-portadavampireps4-1648559386.png",
+   "https://assets.wakkap.com/image/6267d15ae3d641000c8b8d57/xbxsvms-1.jpg"
+  ],
+  "precio_ref": 19.9,
+  "ref": "tienda",
+  "descuento": 50,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    19.9
+   ],
+   [
+    "Xtralife",
+    39.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T13:48:27.490736+00:00",
+  "desde": "2026-12-24",
+  "ahorro": 9.91,
+  "puntos": 119.5,
+  "publicado": "2026-12-27T20:18:30.882655+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "5026555367714",
   "titulo": "New Tales from the Borderlands Deluxe Edition Xbox One (SP)",
@@ -18432,32 +18474,5 @@
   "ahorro": 15.09,
   "puntos": 122.9,
   "publicado": "2026-12-14T09:03:06.081740+01:00"
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0B9HNR2LS",
-  "titulo": "Gothic PS5",
-  "precio": 20.58,
-  "url_afiliado": "https://www.amazon.es/dp/B0B9HNR2LS?tag=botingamer-21",
-  "precio_antes": 59.99,
-  "imagen": "https://m.media-amazon.com/images/I/81VrbAXeYiL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "17c4bbe8",
-  "slug": "gothic-ps5-17c4bbe8",
-  "precio_ref": 59.99,
-  "ref": "pvp",
-  "descuento": 66,
-  "minimo_historico": true,
-  "visto": "2026-12-13T22:33:19.295318+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 39.41,
-  "puntos": 244.1,
-  "publicado": "2026-12-13T23:33:20.657959+01:00"
  }
 ]
