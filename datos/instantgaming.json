@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-27T09:03:27.866621+00:00",
+ "cuando": "2026-12-27T12:18:31.011790+00:00",
  "ofertas": [
   {
    "id": "15004",
@@ -18,14 +18,6 @@
    "imagen": "https://gaming-cdn.com/images/products/1245/616x353/syberia-2-pc-mac-juego-steam-cover.jpg?v=1649154325"
   },
   {
-   "id": "23712",
-   "url": "https://www.instant-gaming.com/es/23712-comprar-welcome-to-elderfield-pc-steam/",
-   "titulo": "Welcome to Elderfield - PC (Steam)",
-   "precio": 10.99,
-   "descuento": 39,
-   "imagen": "https://gaming-cdn.com/images/products/23712/616x353/welcome-to-elderfield-pc-steam-cover.jpg?v=1789052380"
-  },
-  {
    "id": "20799",
    "url": "https://www.instant-gaming.com/es/20799-comprar-alien-spidy-easy-breezy-pc-mac-steam/",
    "titulo": "Alien Spidy: Easy Breezy - PC & Mac (Steam)",
@@ -34,28 +26,20 @@
    "imagen": "https://gaming-cdn.com/images/products/20799/616x353/alien-spidy-easy-breezy-pc-mac-steam-cover.jpg?v=1761041641"
   },
   {
+   "id": "23712",
+   "url": "https://www.instant-gaming.com/es/23712-comprar-welcome-to-elderfield-pc-steam/",
+   "titulo": "Welcome to Elderfield - PC (Steam)",
+   "precio": 10.99,
+   "descuento": 39,
+   "imagen": "https://gaming-cdn.com/images/products/23712/616x353/welcome-to-elderfield-pc-steam-cover.jpg?v=1789052380"
+  },
+  {
    "id": "13905",
    "url": "https://www.instant-gaming.com/es/13905-comprar-exoprimal-xbox-series-x-s-xbox-one-juego-microsoft-store/",
    "titulo": "Exoprimal - XBOX One & XBOX Series X|S",
    "precio": 14.99,
    "descuento": 75,
    "imagen": "https://gaming-cdn.com/images/products/13905/616x353/exoprimal-xbox-series-x-s-xbox-one-juego-microsoft-store-cover.jpg?v=1739358080"
-  },
-  {
-   "id": "15607",
-   "url": "https://www.instant-gaming.com/es/15607-comprar-train-simulator-new-haven-fl9-loco-pc-juego-steam/",
-   "titulo": "Train Simulator: New Haven FL9 Loco - PC (Steam)",
-   "precio": 3.99,
-   "descuento": 71,
-   "imagen": "https://gaming-cdn.com/images/products/15607/616x353/train-simulator-new-haven-fl9-loco-pc-juego-steam-cover.jpg?v=1703072459"
-  },
-  {
-   "id": "12962",
-   "url": "https://www.instant-gaming.com/es/12962-comprar-gotham-knights-xbox-series-x-s-juego-microsoft-store/",
-   "titulo": "Gotham Knights - XBOX Series X|S",
-   "precio": 9.99,
-   "descuento": 87,
-   "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180"
   },
   {
    "id": "17789",
@@ -194,6 +178,14 @@
    "imagen": "https://gaming-cdn.com/images/products/14381/616x353/lego-2k-drive-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1738595057"
   },
   {
+   "id": "15607",
+   "url": "https://www.instant-gaming.com/es/15607-comprar-train-simulator-new-haven-fl9-loco-pc-juego-steam/",
+   "titulo": "Train Simulator: New Haven FL9 Loco - PC (Steam)",
+   "precio": 3.99,
+   "descuento": 71,
+   "imagen": "https://gaming-cdn.com/images/products/15607/616x353/train-simulator-new-haven-fl9-loco-pc-juego-steam-cover.jpg?v=1703072459"
+  },
+  {
    "id": "12308",
    "url": "https://www.instant-gaming.com/es/12308-comprar-dc-liga-de-supermascotas-aventuras-de-krypto-ace-xbox-one-xbox-series-x-s-juego-microsoft-store/",
    "titulo": "DC Liga de Supermascotas: Aventuras de Krypto & Ace - XBOX One & XBOX Series X|S",
@@ -216,6 +208,14 @@
    "precio": 14.99,
    "descuento": 63,
    "imagen": "https://gaming-cdn.com/images/products/14238/616x353/hot-wheels-unleashed-2-turbocharged-pc-juego-steam-cover.jpg?v=1697807166"
+  },
+  {
+   "id": "12962",
+   "url": "https://www.instant-gaming.com/es/12962-comprar-gotham-knights-xbox-series-x-s-juego-microsoft-store/",
+   "titulo": "Gotham Knights - XBOX Series X|S",
+   "precio": 9.99,
+   "descuento": 87,
+   "imagen": "https://gaming-cdn.com/images/products/12962/616x353/gotham-knights-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739369180"
   }
  ]
 }
