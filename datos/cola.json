@@ -520,7 +520,7 @@
   "ref": "pvp",
   "descuento": 41,
   "minimo_historico": false,
-  "visto": "2026-12-27T03:18:17.940586+00:00",
+  "visto": "2026-12-27T15:18:24.494587+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -2070,6 +2070,38 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "82537",
+  "titulo": "Contra: Operation Galuga (Código de descarga)",
+  "precio": 12.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-82537)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcontra-operation-galuga-codigo-de-descarga%2F82537)",
+  "precio_antes": 29.95,
+  "imagen": "https://static.xtralife.com/conversions/XJC8-9952468603-fullhd_w1920_h1080_q75-contraoperationsswitch-1700837329.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "4012927086551",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ffc239dc",
+  "slug": "contra-operation-galuga-codigo-de-descarga-ffc239dc",
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 57,
+  "minimo_historico": false,
+  "visto": "2026-12-27T03:33:28.131980+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    12.99
+   ]
+  ],
+  "ahorro": 16.96,
+  "puntos": 164.6
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "67667",
   "titulo": "Tribes of Midgard Edición Deluxe",
   "precio": 12.99,
@@ -2103,39 +2135,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-27T03:18:17.869139+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    12.99
-   ]
-  ],
-  "ahorro": 16.96,
-  "puntos": 164.6
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "82537",
-  "titulo": "Contra: Operation Galuga (Código de descarga)",
-  "precio": 12.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-82537)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcontra-operation-galuga-codigo-de-descarga%2F82537)",
-  "precio_antes": 29.95,
-  "imagen": "https://static.xtralife.com/conversions/XJC8-9952468603-fullhd_w1920_h1080_q75-contraoperationsswitch-1700837329.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "4012927086551",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ffc239dc",
-  "slug": "contra-operation-galuga-codigo-de-descarga-ffc239dc",
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 57,
-  "minimo_historico": false,
-  "visto": "2026-12-27T03:33:28.131980+00:00",
+  "visto": "2026-12-27T15:18:24.404224+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -8138,48 +8138,6 @@
   ],
   "ahorro": 28.04,
   "puntos": 131.4
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_6448f09ae146340011f4addf",
-  "titulo": "Remnant 2 - PS5 - Standard",
-  "precio": 26.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998483295&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/6448f01ce146340011f4add5/pc-uskpegi.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "9120080079848",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "00a1a97a",
-  "slug": "remnant-2-ps5-standard-00a1a97a",
-  "fotos": [
-   "https://static.xtralife.com/conversions/Y3C1-39PZ447401-fullhd_w1920_h1080_q75-remnantps5-1682429928.png"
-  ],
-  "precio_ref": 46.95,
-  "ref": "tienda",
-  "descuento": 43,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    46.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-27T06:48:16.677362+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    26.9
-   ]
-  ],
-  "ahorro": 20.05,
-  "puntos": 131.0
  },
  {
   "tienda": "Xtralife",
