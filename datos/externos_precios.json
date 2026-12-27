@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T09:03:55.291190+00:00",
+ "generado": "2026-12-27T09:18:37.825147+00:00",
  "productos": {
   "TC-PO11133": {
    "catalogo": true,
@@ -112,13 +112,13 @@
   },
   "XT-94508": {
    "catalogo": true,
-   "visto": "2026-12-27T09:03:55.291190+00:00",
+   "visto": "2026-12-27T09:18:37.825147+00:00",
    "precio": 29.95,
    "stock": true
   },
   "XT-95762": {
    "catalogo": true,
-   "visto": "2026-12-27T09:03:55.291190+00:00",
+   "visto": "2026-12-27T09:18:37.825147+00:00",
    "precio": 17.99,
    "stock": true
   },
@@ -1765,7 +1765,8 @@
    "precio": 19.95,
    "url": "https://www.awin1.com/pclick.php?p=44363225864&a=1306523&m=106903",
    "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=198381",
-   "stock": true
+   "stock": true,
+   "mirada": "2026-12-27T09:18:37.825147+00:00"
   },
   "TC-PO29461": {
    "catalogo": true,
@@ -1773,7 +1774,8 @@
    "precio": 34.95,
    "url": "https://www.awin1.com/pclick.php?p=41738928440&a=1306523&m=106903",
    "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=4955",
-   "stock": true
+   "stock": true,
+   "mirada": "2026-12-27T09:18:37.825147+00:00"
   },
   "TC-PO22582": {
    "catalogo": true,
