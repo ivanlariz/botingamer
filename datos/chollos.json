@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_691ef52350aef6d80df5bdca",
+  "titulo": "41 Hours - PS4 - Standard - UK",
+  "precio": 19.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998484179&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/65290de3a8993d00141bdf11/41-hours.webp",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "5055377605780",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d82d9a57",
+  "slug": "41-hours-ps4-standard-uk-d82d9a57",
+  "fotos": [
+   "https://static.xtralife.com/conversions/PJC3-JDZX587383-fullhd_w1920_h1080_q75-41-hours-cover-1728570988.png"
+  ],
+  "precio_ref": 36.95,
+  "ref": "tienda",
+  "descuento": 46,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    36.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T06:48:16.681308+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 17.05,
+  "puntos": 133.1,
+  "publicado": "2026-12-27T14:48:29.390559+01:00"
+ },
+ {
   "tienda": "Instant Gaming",
   "id_tienda": "11341",
   "titulo": "Dolmen - XBOX One & XBOX Series X|S",
@@ -18347,32 +18384,5 @@
   "ahorro": 8.96,
   "puntos": 137.9,
   "publicado": "2026-12-13T16:33:31.791553+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "108938",
-  "titulo": "Final Fantasy VII Rebirth - GKC",
-  "precio": 22.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108938)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffinal-fantasy-vii-rebirth-gkc%2F108938)",
-  "precio_antes": 56.95,
-  "imagen": "https://static.xtralife.com/conversions/JQC5-KX77686242-fullhd_w1920_h1080_q75-s2ffviirebirth-1770368544.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch 2",
-  "ean": "5021290102842",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "74595b0d",
-  "slug": "final-fantasy-vii-rebirth-gkc-74595b0d",
-  "precio_ref": 56.95,
-  "ref": "pvp",
-  "descuento": 60,
-  "minimo_historico": true,
-  "visto": "2026-12-13T05:32:54.690206+00:00",
-  "desde": "2026-12-12",
-  "ahorro": 34.0,
-  "puntos": 213.3,
-  "publicado": "2026-12-13T14:48:28.261482+01:00"
  }
 ]
