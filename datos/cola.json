@@ -6763,48 +6763,6 @@
   "puntos": 137.1
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_60c23ef945fe54000f28b6bc_used",
-  "titulo": "Battlefield 2042 - PS5 - Standard - Used (segunda mano)",
-  "precio": 24.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998480394&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/60c23dde45fe54000d28b5bc/ps4sb42.jpeg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "5030933124882",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f7a0b581",
-  "slug": "battlefield-2042-ps5-standard-used-segunda-mano-f7a0b581",
-  "fotos": [
-   "https://static.xtralife.com/conversions/JQCP-N2Z2354580-fullhd_w1920_h1080_q75-ps5battlefield2042-1636101395.png"
-  ],
-  "precio_ref": 44.95,
-  "ref": "tienda",
-  "descuento": 45,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    44.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-27T06:48:16.665678+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    24.9
-   ]
-  ],
-  "ahorro": 20.05,
-  "puntos": 137.1
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "68965",
   "titulo": "ARK Edición Ultimate Survivor",
@@ -55100,6 +55058,66 @@
   "puntos": 59.0
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B09W19PZFF",
+  "titulo": "SteelSeries Aerox 5 - Raton Gaming Con Cable - Diseño ultraligero resistente al agua - RGB - Sensor óptico TrueMove Air 18K DPI",
+  "precio": 33.05,
+  "url_afiliado": "https://www.amazon.es/dp/B09W19PZFF?tag=botingamer-21",
+  "precio_antes": 43.72,
+  "imagen": "https://m.media-amazon.com/images/I/617bA+NKDdL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2f37693d",
+  "slug": "steelseries-aerox-5-raton-gaming-con-cable-diseno-ultraliger-2f37693d",
+  "precio_ref": 43.72,
+  "ref": "pvp",
+  "descuento": 24,
+  "minimo_historico": true,
+  "visto": "2026-12-27T08:35:37.835785+00:00",
+  "desde": "2026-12-25",
+  "historial": [
+   [
+    "2026-12-14",
+    39.99
+   ],
+   [
+    "2026-12-14",
+    33.05
+   ],
+   [
+    "2026-12-14",
+    39.99
+   ],
+   [
+    "2026-12-22",
+    33.05
+   ],
+   [
+    "2026-12-23",
+    39.99
+   ],
+   [
+    "2026-12-24",
+    33.05
+   ],
+   [
+    "2026-12-25",
+    39.99
+   ],
+   [
+    "2026-12-25",
+    33.05
+   ]
+  ],
+  "ahorro": 10.67,
+  "puntos": 59.0
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "83003",
   "titulo": "PJ Masks Power Heroes – La alianza poderosa",
@@ -78646,6 +78664,46 @@
    [
     "2026-12-09",
     64.9
+   ]
+  ],
+  "ahorro": 12.05,
+  "puntos": 41.1
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B09W18L7WJ",
+  "titulo": "SteelSeries Aerox 9 Wireless - Ratón gaming RGB - Ultraligero resiste al agua - 18 botones - Bluetooth/2,4 GHz - Sensor TrueMove Air 18K DPI",
+  "precio": 62.32,
+  "url_afiliado": "https://www.amazon.es/dp/B09W18L7WJ?tag=botingamer-21",
+  "precio_antes": 74.37,
+  "imagen": "https://m.media-amazon.com/images/I/61oDoER3a5L._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "21e408bd",
+  "slug": "steelseries-aerox-9-wireless-raton-gaming-rgb-ultraligero-re-21e408bd",
+  "precio_ref": 74.37,
+  "ref": "pvp",
+  "descuento": 16,
+  "minimo_historico": true,
+  "visto": "2026-12-27T08:35:37.835847+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-14",
+    62.32
+   ],
+   [
+    "2026-12-15",
+    75.41
+   ],
+   [
+    "2026-12-22",
+    62.32
    ]
   ],
   "ahorro": 12.05,

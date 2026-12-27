@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-27T08:19:03.675515+00:00",
+ "cuando": "2026-12-27T08:35:19.955403+00:00",
  "mercado": {
+  "PS5 Digital": {
+   "mediana": 694,
+   "anuncios": 24
+  },
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 84
-  },
-  "PS5 Digital": {
-   "mediana": 650,
-   "anuncios": 23
+   "anuncios": 82
   },
   "PS5 Pro": {
-   "mediana": 999,
-   "anuncios": 5
+   "mediana": 1000,
+   "anuncios": 7
   }
  },
  "anuncios": {
@@ -7897,6 +7897,96 @@
    "subido": 1798340387240,
    "segunda_mano": true,
    "detectado": "2026-12-27T05:33:42.626734+00:00"
+  },
+  "pzpd8915pkz3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "pzpd8915pkz3",
+   "titulo": "Pack PS5 Digital 825GB + Mando + Base de carga",
+   "precio": 610.0,
+   "url": "https://es.wallapop.com/item/pack-ps5-digital-825gb---mando---base-de-carga-1338432102",
+   "ciudad": "Barcelona",
+   "valoraciones": 5,
+   "ventas": 0,
+   "nota": null,
+   "subido": 1798359426795,
+   "segunda_mano": true,
+   "detectado": "2026-12-27T08:35:19.955403+00:00"
+  },
+  "vjr4yd9d3l6k": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "vjr4yd9d3l6k",
+   "titulo": "PS5 Disco",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/ps5-disco-1338427367",
+   "ciudad": "Alicante/Alacant",
+   "valoraciones": 24,
+   "ventas": 28,
+   "nota": null,
+   "subido": 1798358013617,
+   "segunda_mano": true,
+   "detectado": "2026-12-27T08:35:19.955403+00:00"
+  },
+  "pj9ndygk8kze": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pj9ndygk8kze",
+   "titulo": "PS5 Fat con lector de discos - Perfecto estado",
+   "precio": 670.0,
+   "url": "https://es.wallapop.com/item/ps5-fat-con-lector-de-discos-perfecto-estado-1338426985",
+   "ciudad": "Santomera",
+   "valoraciones": 236,
+   "ventas": 2689,
+   "nota": null,
+   "subido": 1798357734873,
+   "segunda_mano": true,
+   "detectado": "2026-12-27T08:35:19.955403+00:00"
+  },
+  "qjw2lyde74jo": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjw2lyde74jo",
+   "titulo": "Consola PlayStation 5 500 GB.",
+   "precio": 595.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-500-gb-1338426629",
+   "ciudad": "Elx/Elche",
+   "valoraciones": 82,
+   "ventas": 93,
+   "nota": null,
+   "subido": 1798357481371,
+   "segunda_mano": true,
+   "detectado": "2026-12-27T08:35:19.955403+00:00"
+  },
+  "wzyyen7e4pz5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzyyen7e4pz5",
+   "titulo": "PlayStation 5 con lector CD - Perfecto estado",
+   "precio": 670.0,
+   "url": "https://es.wallapop.com/item/playstation-5-con-lector-cd-perfecto-estado-1338425992",
+   "ciudad": "Santomera",
+   "valoraciones": 236,
+   "ventas": 2689,
+   "nota": null,
+   "subido": 1798357036680,
+   "segunda_mano": true,
+   "detectado": "2026-12-27T08:35:19.955403+00:00"
+  },
+  "w67x8ddqqwjx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67x8ddqqwjx",
+   "titulo": "Consola Sony PlayStation 5 (PS5) con lector",
+   "precio": 680.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-con-lector-1338425852",
+   "ciudad": "Santomera",
+   "valoraciones": 236,
+   "ventas": 2689,
+   "nota": null,
+   "subido": 1798356937246,
+   "segunda_mano": true,
+   "detectado": "2026-12-27T08:35:19.955403+00:00"
   }
  }
 }
