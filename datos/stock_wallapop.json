@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-27T05:18:10.962492+00:00",
+ "cuando": "2026-12-27T05:33:42.626734+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 662,
-   "anuncios": 20
-  },
   "PS5 con lector": {
-   "mediana": 720,
-   "anuncios": 89
+   "mediana": 700,
+   "anuncios": 87
   },
   "PS5 Pro": {
    "mediana": 984,
-   "anuncios": 4
+   "anuncios": 6
+  },
+  "PS5 Digital": {
+   "mediana": 650,
+   "anuncios": 21
   }
  },
  "anuncios": {
@@ -7851,6 +7851,51 @@
    "subido": 1798335274744,
    "segunda_mano": true,
    "detectado": "2026-12-27T02:18:32.437612+00:00"
+  },
+  "qjw2lyy2ewjo": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "qjw2lyy2ewjo",
+   "titulo": "Consola Sony PlayStation 5 Pro (PS5 Pro)",
+   "precio": 860.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-pro-ps5-pro-1338416105",
+   "ciudad": "Sabadell",
+   "valoraciones": 84,
+   "ventas": 138,
+   "nota": null,
+   "subido": 1798346991585,
+   "segunda_mano": true,
+   "detectado": "2026-12-27T05:33:42.626734+00:00"
+  },
+  "3zl0egggdqzx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "3zl0egggdqzx",
+   "titulo": "PS5 Slim Digital PERFECTO ESTADO + MANDO ORIGINAL",
+   "precio": 580.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-digital-perfecto-estado---mando-original-1338413445",
+   "ciudad": "Almería",
+   "valoraciones": 5,
+   "ventas": 4,
+   "nota": null,
+   "subido": 1798342238288,
+   "segunda_mano": true,
+   "detectado": "2026-12-27T05:33:42.626734+00:00"
+  },
+  "9jd8d77d5n6k": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "9jd8d77d5n6k",
+   "titulo": "Sony PlayStation 5 (PS5) 1TB",
+   "precio": 585.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-1tb-1338412112",
+   "ciudad": "Chiclana de la Frontera",
+   "valoraciones": 22,
+   "ventas": 19,
+   "nota": null,
+   "subido": 1798340387240,
+   "segunda_mano": true,
+   "detectado": "2026-12-27T05:33:42.626734+00:00"
   }
  }
 }
