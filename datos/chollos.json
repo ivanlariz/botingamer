@@ -1,5 +1,41 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "71644",
+  "titulo": "Relayer",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-71644)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frelayer%2F71644)",
+  "precio_antes": 54.95,
+  "imagen": "https://static.xtralife.com/conversions/5RC8-7Z0X388723-fullhd_w1920_h1080_q75-ps5relayer-1648034109.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "3760328371172",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9a16a8d8",
+  "slug": "relayer-9a16a8d8",
+  "fotos": [
+   "https://assets.wakkap.com/image/623c55304a679d000e49f2fb/ps5-frontal-plano.png"
+  ],
+  "precio_ref": 54.95,
+  "ref": "pvp",
+  "descuento": 64,
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T18:18:26.344132+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 34.96,
+  "puntos": 229.3,
+  "publicado": "2026-12-27T19:18:28.221513+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "5060327536267",
   "titulo": "Dynasty Warriors 9 Empires Switch (SP)",
@@ -11738,39 +11774,6 @@
   "ahorro": 4.41,
   "puntos": 18.6,
   "publicado": "2026-12-20T19:19:05.876461+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "71644",
-  "titulo": "Relayer",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-71644)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frelayer%2F71644)",
-  "precio_antes": 54.95,
-  "imagen": "https://static.xtralife.com/conversions/5RC8-7Z0X388723-fullhd_w1920_h1080_q75-ps5relayer-1648034109.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "3760328371172",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9a16a8d8",
-  "slug": "relayer-9a16a8d8",
-  "precio_ref": 54.95,
-  "ref": "pvp",
-  "descuento": 64,
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-20T17:35:05.075961+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 34.96,
-  "puntos": 229.3,
-  "publicado": "2026-12-20T19:11:04.649323+01:00"
  },
  {
   "tienda": "Amazon",
