@@ -1,6 +1,52 @@
 [
  {
   "tienda": "Xtralife",
+  "id_tienda": "90424",
+  "titulo": "Looney Tunes: Wacky World of Sports",
+  "precio": 16.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-90424)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flooney-tunes-wacky-world-of-sports%2F90424)",
+  "precio_antes": 44.95,
+  "imagen": "https://static.xtralife.com/conversions/1MC2-PWQ4514524-fullhd_w1920_h1080_q75-looneytunesps4-1718790658.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5060968301941",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5dfde8b8",
+  "slug": "looney-tunes-wacky-world-of-sports-5dfde8b8",
+  "fotos": [
+   "https://assets.wakkap.com/image/6672a02a6737c632b1fbcc6c/lts-ps5-eur-2d-fob-render.png",
+   "https://images.todoconsolas.com/specific_photos/1600/208430-specific_photo1.jpg?20260715124245"
+  ],
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 62,
+  "otras": [
+   [
+    "TodoConsolas",
+    29.95
+   ],
+   [
+    "Wakkap",
+    49.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T21:48:27.079896+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    16.99
+   ]
+  ],
+  "ahorro": 27.96,
+  "puntos": 208.7
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "69663",
   "titulo": "Uncharted Legacy of Thieves Collection",
   "precio": 20.95,
@@ -10931,48 +10977,6 @@
    ]
   ],
   "ahorro": 9.96,
-  "puntos": 119.7
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3701529501975",
-  "titulo": "New Joe and Mac Caveman Ninja PS5 (EU)",
-  "precio": 9.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46680820130&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/279013-specific_photo1.jpg?20261026162026",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3701529501975",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "35e832c5",
-  "slug": "new-joe-and-mac-caveman-ninja-ps5-eu-35e832c5",
-  "fotos": [
-   "https://assets.wakkap.com/image/6ad9d9991a6868a24958a6c4/diseno-sin-titulo-11.jpg"
-  ],
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 50,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-27T21:33:28.433314+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    9.95
-   ]
-  ],
-  "ahorro": 9.95,
   "puntos": 119.7
  },
  {
