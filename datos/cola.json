@@ -414,7 +414,7 @@
   "ref": "pvp",
   "descuento": 39,
   "minimo_historico": false,
-  "visto": "2026-12-27T11:18:26.872271+00:00",
+  "visto": "2026-12-27T23:18:29.430252+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1337,38 +1337,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "79356",
-  "titulo": "Goblin Slayer Another Adventurer: Nightmare Feast",
-  "precio": 39.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79356)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fgoblin-slayer-another-adventurer-nightmare-feast%2F79356)",
-  "precio_antes": 74.95,
-  "imagen": "https://static.xtralife.com/conversions/ZJCQ-X528473377-fullhd_w1920_h1080_q75-goblinswitch-1704192998.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "4582692232571",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "267d1721",
-  "slug": "goblin-slayer-another-adventurer-nightmare-feast-267d1721",
-  "precio_ref": 74.95,
-  "ref": "pvp",
-  "descuento": 47,
-  "minimo_historico": false,
-  "visto": "2026-12-27T11:18:26.919250+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    39.95
-   ]
-  ],
-  "ahorro": 35.0,
-  "puntos": 168.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "112496",
   "titulo": "EA SPORTS FC 27",
   "precio": 39.95,
@@ -1411,6 +1379,38 @@
    ],
    [
     "2026-12-21",
+    39.95
+   ]
+  ],
+  "ahorro": 35.0,
+  "puntos": 168.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "79356",
+  "titulo": "Goblin Slayer Another Adventurer: Nightmare Feast",
+  "precio": 39.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79356)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fgoblin-slayer-another-adventurer-nightmare-feast%2F79356)",
+  "precio_antes": 74.95,
+  "imagen": "https://static.xtralife.com/conversions/ZJCQ-X528473377-fullhd_w1920_h1080_q75-goblinswitch-1704192998.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "4582692232571",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "267d1721",
+  "slug": "goblin-slayer-another-adventurer-nightmare-feast-267d1721",
+  "precio_ref": 74.95,
+  "ref": "pvp",
+  "descuento": 47,
+  "minimo_historico": false,
+  "visto": "2026-12-27T23:18:29.497296+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
     39.95
    ]
   ],
@@ -2907,47 +2907,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "77542",
-  "titulo": "Harvest Moon: The Winds of Anthos",
-  "precio": 21.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-77542)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fharvest-moon-the-winds-of-anthos%2F77542)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/98CX-MW43453244-fullhd_w1920_h1080_q75-harvestmoonps5-1686043971.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5060997482338",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7d6dbb03",
-  "slug": "harvest-moon-the-winds-of-anthos-7d6dbb03",
-  "fotos": [
-   "https://assets.wakkap.com/image/647daad8d6ab86001583632b/hm-ps4-copy.png"
-  ],
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 51,
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-27T11:18:26.910061+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    21.95
-   ]
-  ],
-  "ahorro": 23.0,
-  "puntos": 162.1
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "78346",
   "titulo": "UFO Robot Grendizer",
   "precio": 21.95,
@@ -3009,6 +2968,47 @@
   "descuento": 51,
   "minimo_historico": false,
   "visto": "2026-12-27T21:22:23.259664+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    21.95
+   ]
+  ],
+  "ahorro": 23.0,
+  "puntos": 162.1
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "77542",
+  "titulo": "Harvest Moon: The Winds of Anthos",
+  "precio": 21.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-77542)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fharvest-moon-the-winds-of-anthos%2F77542)",
+  "precio_antes": 44.95,
+  "imagen": "https://static.xtralife.com/conversions/98CX-MW43453244-fullhd_w1920_h1080_q75-harvestmoonps5-1686043971.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5060997482338",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7d6dbb03",
+  "slug": "harvest-moon-the-winds-of-anthos-7d6dbb03",
+  "fotos": [
+   "https://assets.wakkap.com/image/647daad8d6ab86001583632b/hm-ps4-copy.png"
+  ],
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 51,
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T23:18:29.484172+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -3614,38 +3614,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "18435",
-  "titulo": "KidzPLAY Mando Infantil Racing Motion Oficial L.Sony - Rosa",
-  "precio": 7.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-18435)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fkidzplay-mando-infantil-racing-motion-oficial-lsony-rosa%2F18435)",
-  "precio_antes": 19.99,
-  "imagen": "https://static.xtralife.com/conversions/EJQC-JDRR50289-fullhd_w1920_h1080_q75-EJQCJDRR50289-original-portada18435-1537210325.png",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "5055269703709",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "45639e37",
-  "slug": "kidzplay-mando-infantil-racing-motion-oficial-l-sony-rosa-45639e37",
-  "precio_ref": 19.99,
-  "ref": "pvp",
-  "descuento": 60,
-  "minimo_historico": false,
-  "visto": "2026-12-27T11:18:26.871670+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    7.99
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 153.9
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "18432",
   "titulo": "KidzPLAY Mando Infantil Wireless Oficial L. Sony - Azul",
   "precio": 7.99,
@@ -3698,6 +3666,38 @@
   "descuento": 60,
   "minimo_historico": false,
   "visto": "2026-12-27T22:03:45.105237+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    7.99
+   ]
+  ],
+  "ahorro": 12.0,
+  "puntos": 153.9
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "18435",
+  "titulo": "KidzPLAY Mando Infantil Racing Motion Oficial L.Sony - Rosa",
+  "precio": 7.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-18435)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fkidzplay-mando-infantil-racing-motion-oficial-lsony-rosa%2F18435)",
+  "precio_antes": 19.99,
+  "imagen": "https://static.xtralife.com/conversions/EJQC-JDRR50289-fullhd_w1920_h1080_q75-EJQCJDRR50289-original-portada18435-1537210325.png",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "5055269703709",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "45639e37",
+  "slug": "kidzplay-mando-infantil-racing-motion-oficial-l-sony-rosa-45639e37",
+  "precio_ref": 19.99,
+  "ref": "pvp",
+  "descuento": 60,
+  "minimo_historico": false,
+  "visto": "2026-12-27T23:18:29.429380+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -87263,7 +87263,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-27T11:03:31.311648+00:00",
+  "visto": "2026-12-27T23:18:29.687797+00:00",
   "desde": "2026-12-23",
   "historial": [
    [
@@ -115979,48 +115979,6 @@
   "puntos": 13.3
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "77025",
-  "titulo": "Assassin's Creed Ezio Collection - CIAB",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-77025)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fassassins-creed-ezio-collection-ciab%2F77025)",
-  "precio_antes": 16.99,
-  "imagen": "https://static.xtralife.com/conversions/WJC8-PX5Y678678-fullhd_w1920_h1080_q75-ac-ec-sw-ciab-1766143167.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "3307216259374",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1a1c73a2",
-  "slug": "assassin-s-creed-ezio-collection-ciab-1a1c73a2",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_151588677/fee_1500_1500_png"
-  ],
-  "precio_ref": 16.99,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    16.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-27T11:03:31.021026+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 2.0,
-  "puntos": 13.2
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "5055277046744",
   "titulo": "Soul Hackers 2 PS5 (UK)",
@@ -116519,6 +116477,48 @@
    [
     "2026-12-22",
     14.95
+   ]
+  ],
+  "ahorro": 2.0,
+  "puntos": 13.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "77025",
+  "titulo": "Assassin's Creed Ezio Collection - CIAB",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-77025)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fassassins-creed-ezio-collection-ciab%2F77025)",
+  "precio_antes": 16.99,
+  "imagen": "https://static.xtralife.com/conversions/WJC8-PX5Y678678-fullhd_w1920_h1080_q75-ac-ec-sw-ciab-1766143167.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "3307216259374",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1a1c73a2",
+  "slug": "assassin-s-creed-ezio-collection-ciab-1a1c73a2",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_151588677/fee_1500_1500_png"
+  ],
+  "precio_ref": 16.99,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    16.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T23:18:29.480778+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
    ]
   ],
   "ahorro": 2.0,
