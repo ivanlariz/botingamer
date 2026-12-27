@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-27T19:33:07.538239+00:00",
+ "cuando": "2026-12-27T19:48:33.715493+00:00",
  "mercado": {
-  "PS5 Pro": {
-   "mediana": 1100,
-   "anuncios": 8
-  },
   "PS5 con lector": {
-   "mediana": 650,
-   "anuncios": 76
+   "mediana": 700,
+   "anuncios": 75
   },
   "PS5 Digital": {
    "mediana": 650,
-   "anuncios": 27
+   "anuncios": 26
+  },
+  "PS5 Pro": {
+   "mediana": 1099,
+   "anuncios": 7
   }
  },
  "anuncios": {
@@ -7237,7 +7237,8 @@
    "nota": null,
    "subido": 1798370433297,
    "segunda_mano": true,
-   "detectado": "2026-12-27T12:19:02.095389+00:00"
+   "detectado": "2026-12-27T12:19:02.095389+00:00",
+   "fuera": "2026-12-27T19:48:33.715493+00:00"
   },
   "mznw4lwg3gzn": {
    "tienda": "Wallapop",
@@ -7342,7 +7343,8 @@
    "nota": null,
    "subido": 1798365528203,
    "segunda_mano": true,
-   "detectado": "2026-12-27T12:19:02.095389+00:00"
+   "detectado": "2026-12-27T12:19:02.095389+00:00",
+   "fuera": "2026-12-27T19:48:33.715493+00:00"
   },
   "qjw2ly42ykjo": {
    "tienda": "Wallapop",
@@ -7860,6 +7862,51 @@
    "subido": 1798390726840,
    "segunda_mano": true,
    "detectado": "2026-12-27T18:48:36.322320+00:00"
+  },
+  "xzoxk8n9q4z9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "xzoxk8n9q4z9",
+   "titulo": "PS5 (PlayStation 5) FAT con Lector y Accesorios",
+   "precio": 599.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-fat-con-lector-y-accesorios-1338671609",
+   "ciudad": "Calvarrasa de Abajo",
+   "valoraciones": 7,
+   "ventas": 15,
+   "nota": null,
+   "subido": 1798400615825,
+   "segunda_mano": true,
+   "detectado": "2026-12-27T19:48:33.715493+00:00"
+  },
+  "wzv29ymdg1jl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzv29ymdg1jl",
+   "titulo": "Consola PS5 (PlayStation 5) 825GB con Lector",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-ps5-playstation-5-825gb-con-lector-1338668517",
+   "ciudad": "Estepona",
+   "valoraciones": 17,
+   "ventas": 55,
+   "nota": null,
+   "subido": 1798400169536,
+   "segunda_mano": true,
+   "detectado": "2026-12-27T19:48:33.715493+00:00"
+  },
+  "8j3pvyqn7769": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8j3pvyqn7769",
+   "titulo": "Consola PlayStation 5 (PS5) 1TB disco",
+   "precio": 620.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1tb-disco-1338659110",
+   "ciudad": "Alcalá de Henares",
+   "valoraciones": 287,
+   "ventas": 330,
+   "nota": null,
+   "subido": 1798398875734,
+   "segunda_mano": true,
+   "detectado": "2026-12-27T19:48:33.715493+00:00"
   }
  }
 }
