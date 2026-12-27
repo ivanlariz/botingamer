@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_65ae61d0d79eea0016e34f0e",
+  "titulo": "THE400 Mini - Retro - Standard",
+  "precio": 79.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998484407&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/65ae61d0d79eea0016e34f0d/the400-mini-box-render-eur-3d-front-2023-11-27.png",
+  "categoria": "hardware",
+  "plataforma": "",
+  "ean": "4020628603403",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "45e753f7",
+  "slug": "the400-mini-retro-standard-45e753f7",
+  "fotos": [
+   "https://static.xtralife.com/conversions/QJCW-X1JR474583-fullhd_w1920_h1080_q75-themini400-1705316096.png"
+  ],
+  "precio_ref": 119.95,
+  "ref": "tienda",
+  "descuento": 33,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    119.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T06:48:16.682266+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 40.05,
+  "puntos": 122.6,
+  "publicado": "2026-12-27T18:18:46.161830+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "9120131600885",
   "titulo": "Spellforce Conquest of Eo PS5 (SP)",
@@ -18395,39 +18432,5 @@
   "ahorro": 190.74,
   "puntos": 252.3,
   "publicado": "2026-12-13T22:33:00.148687+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1598269",
-  "titulo": "Cámara Nintendo Switch 2 - 2, USB-C, Lente gran angular, Sensor imagen alta sensibilidad, Negro",
-  "precio": 16.45,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1598269)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_camara-nintendo-switch-2-nintendo-switch-2-usb-c-lente-gran-angular-sensor-imagen-alta-sensibilidad-negro-1598269.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_152254245/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "0045496321468",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c2664037",
-  "slug": "camara-nintendo-switch-2-2-usb-c-lente-gran-angular-sensor-i-c2664037",
-  "precio_ref": 59.9,
-  "ref": "tienda",
-  "descuento": 73,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    59.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-13T21:03:02.763334+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 43.45,
-  "puntos": 277.0,
-  "publicado": "2026-12-13T22:03:06.217469+01:00"
  }
 ]
