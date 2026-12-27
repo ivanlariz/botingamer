@@ -2550,7 +2550,6 @@
   "clave": "d07590db",
   "slug": "gran-turismo-7-d07590db",
   "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_87723552/fee_1500_1500_png",
    "https://assets.wakkap.com/image/614a0a2fa72f1b000c5f6a3c/s4gt7.jpeg"
   ],
   "precio_ref": 59.95,
@@ -12688,7 +12687,6 @@
   "clave": "59829d3e",
   "slug": "animal-hospital-59829d3e",
   "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_108691367/fee_1500_1500_png",
    "https://assets.wakkap.com/image/651d81e262d3db7658477774/ps4saho.jpg"
   ],
   "precio_ref": 34.95,
@@ -13560,8 +13558,8 @@
   "clave": "7ee6d08c",
   "slug": "valor-mortis-7ee6d08c",
   "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178150772/fee_1500_1500_png",
-   "https://assets.wakkap.com/image/6a292902538f4f00107bbf55/valor-mortis-ps5-3d-pegi.png"
+   "https://assets.wakkap.com/image/6a292902538f4f00107bbf55/valor-mortis-ps5-3d-pegi.png",
+   "https://images.todoconsolas.com/specific_photos/1600/269904-specific_photo1.jpg?20260610115438"
   ],
   "precio_ref": 44.95,
   "ref": "pvp",
@@ -18431,8 +18429,8 @@
   "clave": "81e69ad3",
   "slug": "uncharted-collection-ps-hits-81e69ad3",
   "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/pixelboxx-mss-79352881/fee_786_587_png",
-   "https://assets.wakkap.com/image/6061bd72a19e37c82a64b846/uncharted-collection-ps4.jpg"
+   "https://assets.wakkap.com/image/6061bd72a19e37c82a64b846/uncharted-collection-ps4.jpg",
+   "https://images.todoconsolas.com/specific_photos/1600/93544-specific_photo1.jpg?20260922101153"
   ],
   "precio_ref": 19.99,
   "ref": "pvp",
@@ -54405,7 +54403,7 @@
   "slug": "uncharted-the-nathan-drake-collection-pshits-ps4-sp-b2a30014",
   "fotos": [
    "https://static.xtralife.com/conversions/V4MC-X34566194-fullhd_w1920_h1080_q75-portada26653-1544034215.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/pixelboxx-mss-79352881/fee_786_587_png"
+   "https://assets.wakkap.com/image/6061bd72a19e37c82a64b846/uncharted-collection-ps4.jpg"
   ],
   "precio_ref": 14.95,
   "ref": "historial",
@@ -57318,6 +57316,48 @@
    ]
   ],
   "ahorro": 8.0,
+  "puntos": 54.9
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1670699",
+  "titulo": "Auriculares gaming - Razer BlackShark V3 X HyperSpeed, 70 h de autonomía con conexion 2.4GHz en PC, Para PlayStation, Negro y azul",
+  "precio": 89.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1670699)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-razer-blackshark-v3-x-hyperspeed-70-h-de-autonomia-con-conexion-24ghz-en-pc-para-playstation-negro-y-azul-1670699.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180380389/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8887910061404",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "331dc616",
+  "slug": "auriculares-gaming-razer-blackshark-v3-x-hyperspeed-70-h-de-331dc616",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4843740/RZ04-05420400-R3G1_IMG_DEF.jpg?v=639339701434300000"
+  ],
+  "precio_ref": 110.05,
+  "ref": "tienda",
+  "descuento": 18,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    110.05
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T17:33:39.811494+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-07",
+    89.99
+   ]
+  ],
+  "ahorro": 20.06,
   "puntos": 54.9
  },
  {
@@ -90778,7 +90818,7 @@
   "slug": "valor-mortis-ps5-sp-13de0007",
   "fotos": [
    "https://static.xtralife.com/conversions/JQC0-82Q6706060-fullhd_w1920_h1080_q75-ps5valormortis-1781092597.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178150772/fee_1500_1500_png"
+   "https://assets.wakkap.com/image/6a292902538f4f00107bbf55/valor-mortis-ps5-3d-pegi.png"
   ],
   "precio_ref": 35.95,
   "ref": "pvp",
