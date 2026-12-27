@@ -10293,48 +10293,6 @@
   "puntos": 120.8
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_5d947b264fa2fa0010fc85c3_used",
-  "titulo": "Gran Turismo Sport (PSHits) - PS4 - Standard - Used (segunda mano)",
-  "precio": 9.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998478632&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/60613554a19e37183dda4b79/gt-sport-hits-ps4.jpg",
-  "categoria": "game",
-  "plataforma": "PS4",
-  "ean": "0711719966906",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "69836a87",
-  "slug": "gran-turismo-sport-pshits-ps4-standard-used-segunda-mano-69836a87",
-  "fotos": [
-   "https://static.xtralife.com/conversions/JQCP-8D67241842-fullhd_w1920_h1080_q75-ps4granturismosporthits-1569852507.png"
-  ],
-  "precio_ref": 19.99,
-  "ref": "tienda",
-  "descuento": 50,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-27T06:48:16.659598+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    9.9
-   ]
-  ],
-  "ahorro": 10.09,
-  "puntos": 120.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "25359",
   "titulo": "The Division 2",
@@ -55073,6 +55031,38 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "78980",
+  "titulo": "PlateUp!",
+  "precio": 17.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78980)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fplateup%2F78980)",
+  "precio_antes": 24.95,
+  "imagen": "https://static.xtralife.com/conversions/ZJC2-PJ3D447095-fullhd_w1920_h1080_q75-plateupswitch-1682329239.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5060997480679",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5941b9a8",
+  "slug": "plateup-5941b9a8",
+  "precio_ref": 24.95,
+  "ref": "pvp",
+  "descuento": 28,
+  "minimo_historico": false,
+  "visto": "2026-12-27T06:48:16.425228+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    17.99
+   ]
+  ],
+  "ahorro": 6.96,
+  "puntos": 58.1
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "106997",
   "titulo": "Crimson Desert Day 1 Edition",
   "precio": 46.95,
@@ -55107,7 +55097,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-27T06:35:02.293178+00:00",
+  "visto": "2026-12-27T18:35:02.775327+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -55120,38 +55110,6 @@
    ]
   ],
   "ahorro": 13.0,
-  "puntos": 58.1
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "78980",
-  "titulo": "PlateUp!",
-  "precio": 17.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78980)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fplateup%2F78980)",
-  "precio_antes": 24.95,
-  "imagen": "https://static.xtralife.com/conversions/ZJC2-PJ3D447095-fullhd_w1920_h1080_q75-plateupswitch-1682329239.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5060997480679",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5941b9a8",
-  "slug": "plateup-5941b9a8",
-  "precio_ref": 24.95,
-  "ref": "pvp",
-  "descuento": 28,
-  "minimo_historico": false,
-  "visto": "2026-12-27T06:48:16.425228+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    17.99
-   ]
-  ],
-  "ahorro": 6.96,
   "puntos": 58.1
  },
  {
@@ -88875,52 +88833,6 @@
   "puntos": 34.9
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1680471",
-  "titulo": "Ratón gaming - Turtle Beach Burst II Air, Conexión Inalámbrica, 26000 DPI, Bluetooth, Blanco",
-  "precio": 91.5,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1680471)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-turtle-beach-burst-ii-air-conexion-inalambrica-26000-dpi-bluetooth-blanco-1680471.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_191481637/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0731855721016",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "87057796",
-  "slug": "raton-gaming-turtle-beach-burst-ii-air-conexion-inalambrica-87057796",
-  "fotos": [
-   "https://static.xtralife.com/conversions/D9CQ-4D6P644313-fullhd_w1920_h1080_q75-burst-ii-air-1747063083.png"
-  ],
-  "precio_ref": 104.95,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    104.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-27T06:35:02.328041+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-17",
-    96.99
-   ],
-   [
-    "2026-12-23",
-    91.5
-   ]
-  ],
-  "ahorro": 13.45,
-  "puntos": 34.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "24697",
   "titulo": "Caos en Deponia",
@@ -88991,6 +88903,52 @@
    ]
   ],
   "ahorro": 3.0,
+  "puntos": 34.7
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1680471",
+  "titulo": "Ratón gaming - Turtle Beach Burst II Air, Conexión Inalámbrica, 26000 DPI, Bluetooth, Blanco",
+  "precio": 91.5,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1680471)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-turtle-beach-burst-ii-air-conexion-inalambrica-26000-dpi-bluetooth-blanco-1680471.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_191481637/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0731855721016",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "87057796",
+  "slug": "raton-gaming-turtle-beach-burst-ii-air-conexion-inalambrica-87057796",
+  "fotos": [
+   "https://static.xtralife.com/conversions/D9CQ-4D6P644313-fullhd_w1920_h1080_q75-burst-ii-air-1747063083.png"
+  ],
+  "precio_ref": 104.95,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    104.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-27T18:35:02.828310+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-17",
+    96.99
+   ],
+   [
+    "2026-12-23",
+    91.5
+   ]
+  ],
+  "ahorro": 13.45,
   "puntos": 34.7
  },
  {

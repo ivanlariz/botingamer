@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_5d947b264fa2fa0010fc85c3_used",
+  "titulo": "Gran Turismo Sport (PSHits) - PS4 - Standard - Used (segunda mano)",
+  "precio": 9.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998478632&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/60613554a19e37183dda4b79/gt-sport-hits-ps4.jpg",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "0711719966906",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "69836a87",
+  "slug": "gran-turismo-sport-pshits-ps4-standard-used-segunda-mano-69836a87",
+  "fotos": [
+   "https://static.xtralife.com/conversions/JQCP-8D67241842-fullhd_w1920_h1080_q75-ps4granturismosporthits-1569852507.png"
+  ],
+  "precio_ref": 19.99,
+  "ref": "tienda",
+  "descuento": 50,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    19.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T06:48:16.659598+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 10.09,
+  "puntos": 120.3,
+  "publicado": "2026-12-27T19:35:04.422086+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "71644",
   "titulo": "Relayer",
@@ -18412,38 +18449,5 @@
   "ahorro": 412.06,
   "puntos": 192.8,
   "publicado": "2026-12-13T23:17:59.711283+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1497681",
-  "titulo": "PS5 Nioh Collection 1 + 2",
-  "precio": 24.71,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1497681)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-nioh-collection-1-2-1497681.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_99704816/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "0711719816294",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8f23d272",
-  "slug": "ps5-nioh-collection-1-2-8f23d272",
-  "precio_ref": 73.94,
-  "ref": "historial",
-  "descuento": 67,
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-13T21:03:02.835720+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 49.23,
-  "puntos": 262.4,
-  "publicado": "2026-12-13T23:03:12.253884+01:00"
  }
 ]
