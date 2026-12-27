@@ -161,6 +161,22 @@
    "usado": true
   },
   {
+   "id": "PO158968",
+   "nombre": "Mando Microsoft Wireless Xbox One Elite Series 2 Core White",
+   "edicion": "",
+   "precio": 89.95,
+   "canal": "principal",
+   "plataforma": "Xbox Series",
+   "url": "https://www.awin1.com/pclick.php?p=44430440052&a=1306523&m=106903",
+   "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=116187",
+   "imagen": "https://images.todoconsolas.com/specific_photos/1600/162259-specific_photo1.jpg?20230626160348",
+   "categoria": "Accesorio",
+   "tipo": "nuevo",
+   "ref": 149.0,
+   "rebaja": 40,
+   "usado": true
+  },
+  {
    "id": "PO176042",
    "nombre": "Skull & Bones Premium Edition Xbox One",
    "edicion": "española",
@@ -305,22 +321,6 @@
    "usado": true
   },
   {
-   "id": "PO158968",
-   "nombre": "Mando Microsoft Wireless Xbox One Elite Series 2 Core White",
-   "edicion": "",
-   "precio": 89.95,
-   "canal": "principal",
-   "plataforma": "Xbox Series",
-   "url": "https://www.awin1.com/pclick.php?p=44430440052&a=1306523&m=106903",
-   "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=116187",
-   "imagen": "https://images.todoconsolas.com/specific_photos/1600/162259-specific_photo1.jpg?20230626160348",
-   "categoria": "Accesorio",
-   "tipo": "nuevo",
-   "ref": 135.95,
-   "rebaja": 34,
-   "usado": true
-  },
-  {
    "id": "PO198793",
    "nombre": "Mando Microsoft Wireless Xbox One Elite Series 2 Core Red",
    "edicion": "",
@@ -371,8 +371,133 @@
  ],
  "listas": [
   {
-   "titulo": "PS2",
+   "titulo": "SNES",
    "juegos": [
+    {
+     "id": "PO46578",
+     "nombre": "Super Power League 2 SNES",
+     "edicion": "japonesa",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "SNES",
+     "url": "https://www.awin1.com/pclick.php?p=42069843013&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=178173",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/59321-specific_photo1.jpg?20250812133500",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO193880",
+     "nombre": "Val D'Isere Championship SNES",
+     "edicion": "francesa",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "SNES",
+     "url": "https://www.awin1.com/pclick.php?p=41738928110&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=154457",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/218014-specific_photo3.jpg?20261223144511",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO254747",
+     "nombre": "Cool Spot SNES",
+     "edicion": "alemana",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "SNES",
+     "url": "https://www.awin1.com/pclick.php?p=47045602602&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=218583",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/285317-specific_photo3.jpg?20261203163205",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO16765",
+     "nombre": "World League Basketball SNES",
+     "edicion": "española",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "SNES",
+     "url": "https://www.awin1.com/pclick.php?p=41738928100&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=1295",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/11628-specific_photo1.jpg?20241219113956",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO198830",
+     "nombre": "Sankyo Fever SNES",
+     "edicion": "japonesa",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "SNES",
+     "url": "https://www.awin1.com/pclick.php?p=41738930240&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=159633",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/223386-specific_photo1.jpg?20241220132803",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO240331",
+     "nombre": "Kick Off SNES",
+     "edicion": "francesa",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "SNES",
+     "url": "https://www.awin1.com/pclick.php?p=45782237362&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=203745",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/269238-specific_photo1.jpg?20260603135509",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO200155",
+     "nombre": "Shodan Morita Shogi SNES",
+     "edicion": "japonesa",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "SNES",
+     "url": "https://www.awin1.com/pclick.php?p=41738927816&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=161035",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/224787-specific_photo1.jpg?20250113125355",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO245793",
+     "nombre": "Downtown Nekketsu Baseball SNES",
+     "edicion": "japonesa",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "SNES",
+     "url": "https://www.awin1.com/pclick.php?p=45778525628&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=209770",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/275409-specific_photo1.jpg?20260825163941",
+     "categoria": "Videojuego"
+    }
+   ]
+  },
+  {
+   "titulo": "RETRO",
+   "juegos": [
+    {
+     "id": "PO215806",
+     "nombre": "Sim City SNES",
+     "edicion": "japonesa",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "SNES",
+     "url": "https://www.awin1.com/pclick.php?p=42069842988&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=178172",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/242279-specific_photo1.jpg?20260107100100",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO215782",
+     "nombre": "Game no Tatsujin Sega Saturn",
+     "edicion": "japonesa",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "Sega Saturn",
+     "url": "https://www.awin1.com/pclick.php?p=42059560610&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=178089",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/242255-specific_photo1.jpg?20250811134910",
+     "categoria": "Videojuego"
+    },
     {
      "id": "PO12170",
      "nombre": "Wild wild Racing PS2",
@@ -385,6 +510,71 @@
      "imagen": "https://images.todoconsolas.com/specific_photos/1600/15752-specific_photo1.png?00000000000000",
      "categoria": "Videojuego"
     },
+    {
+     "id": "PO241715",
+     "nombre": "Triple Comando MSX",
+     "edicion": "",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "MSX",
+     "url": "https://www.awin1.com/pclick.php?p=45129502986&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=205388",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/270821-specific_photo1.jpg?20260622174730",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO175839",
+     "nombre": "Space Griffon VF-9 PSX",
+     "edicion": "japonesa",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "PSX",
+     "url": "https://www.awin1.com/pclick.php?p=41040552197&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=134460",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/198584-specific_photo1.jpg?20240216112008",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO234445",
+     "nombre": "Midnight Magic Atari 2600",
+     "edicion": "española",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "Atari",
+     "url": "https://www.awin1.com/pclick.php?p=45600602814&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=197484",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/262586-specific_photo1.jpg?20260318093507",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO24955",
+     "nombre": "Grand Slam The Tennis Tournament Mega Drive",
+     "edicion": "española",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "Mega Drive",
+     "url": "https://www.awin1.com/pclick.php?p=44329871461&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=2945",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/17929-specific_photo1.jpg?20250409125756",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO103872",
+     "nombre": "LeaderBoard GG",
+     "edicion": "española",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "GameGear",
+     "url": "https://www.awin1.com/pclick.php?p=41738926432&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=81804",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/121046-specific_photo1.jpg?20220302164021",
+     "categoria": "Videojuego"
+    }
+   ]
+  },
+  {
+   "titulo": "PS2",
+   "juegos": [
     {
      "id": "PO24989",
      "nombre": "XG 3: Extreme-G Racing PS2",
@@ -467,6 +657,18 @@
      "url": "https://www.awin1.com/pclick.php?p=41297136913&a=1306523&m=106903",
      "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=40947",
      "imagen": "https://images.todoconsolas.com/specific_photos/1600/15619-specific_photo1.png?00000000000000",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO241822",
+     "nombre": "World Destruction League: WarJetz PS2",
+     "edicion": "española",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "PS2",
+     "url": "https://www.awin1.com/pclick.php?p=45115008101&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=205297",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/270928-specific_photo1.jpg?20260622110336",
      "categoria": "Videojuego"
     }
    ]

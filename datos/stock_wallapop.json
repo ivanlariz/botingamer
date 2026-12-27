@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-27T21:48:10.935157+00:00",
+ "cuando": "2026-12-27T22:03:29.543615+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 750,
-   "anuncios": 79
+   "anuncios": 82
   },
   "PS5 Digital": {
    "mediana": 700,
-   "anuncios": 25
+   "anuncios": 20
   },
   "PS5 Pro": {
    "mediana": 1099,
-   "anuncios": 5
+   "anuncios": 7
   }
  },
  "anuncios": {
@@ -8013,6 +8013,21 @@
    "subido": 1798401429048,
    "segunda_mano": true,
    "detectado": "2026-12-27T21:03:29.972403+00:00"
+  },
+  "xzoxk8yy32z9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "xzoxk8yy32z9",
+   "titulo": "PlayStation 5 Slim Digital 1TB",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-digital-1tb-1338701381",
+   "ciudad": "Saladar",
+   "valoraciones": 14,
+   "ventas": 18,
+   "nota": null,
+   "subido": 1798406821545,
+   "segunda_mano": true,
+   "detectado": "2026-12-27T22:03:29.543615+00:00"
   }
  }
 }
