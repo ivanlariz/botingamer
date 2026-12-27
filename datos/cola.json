@@ -1,6 +1,38 @@
 [
  {
   "tienda": "Xtralife",
+  "id_tienda": "83344",
+  "titulo": "South Park Snow Day! Edición Coleccionista",
+  "precio": 99.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-83344)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsouth-park-snow-day-edicion-coleccionista%2F83344)",
+  "precio_antes": 199.95,
+  "imagen": "https://static.xtralife.com/conversions/0MCW-5K4R476046-fullhd_w1920_h1080_q75-southparksnowdaycollector-1706630432.png",
+  "categoria": "Juegos",
+  "plataforma": "Xbox Series",
+  "ean": "9120131601189",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "60884198",
+  "slug": "south-park-snow-day-edicion-coleccionista-60884198",
+  "precio_ref": 199.95,
+  "ref": "pvp",
+  "descuento": 50,
+  "minimo_historico": false,
+  "visto": "2026-12-27T10:35:08.827751+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    99.99
+   ]
+  ],
+  "ahorro": 99.96,
+  "puntos": 230.7
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "103934",
   "titulo": "Mandragora Whispers of the Witch Tree Ed. Limitada",
   "precio": 52.95,
@@ -313,38 +345,6 @@
   "puntos": 179.0
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0DG365663",
-  "titulo": "SteelSeries Apex Pro TKL Gen 3 - Teclado Mecanico Gaming - HyperMagnetic Interruptores OmniPoint 3.0 - Accionamiento Ajustable - Rapid Trigger - Preajustes - Rapid Tap - RGB - OLED - UK QWERTY",
-  "precio": 123.96,
-  "url_afiliado": "https://www.amazon.es/dp/B0DG365663?tag=botingamer-21",
-  "precio_antes": 206.6,
-  "imagen": "https://m.media-amazon.com/images/I/71KA2xa1ICL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a8295c66",
-  "slug": "steelseries-apex-pro-tkl-gen-3-teclado-mecanico-gaming-hyper-a8295c66",
-  "precio_ref": 206.6,
-  "ref": "pvp",
-  "descuento": 40,
-  "minimo_historico": false,
-  "visto": "2026-12-27T00:35:04.872355+00:00",
-  "desde": "2026-12-27",
-  "historial": [
-   [
-    "2026-12-27",
-    123.96
-   ]
-  ],
-  "ahorro": 82.64,
-  "puntos": 177.1
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "24602",
   "titulo": "Dungeons 3",
@@ -374,7 +374,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-26T22:18:41.101421+00:00",
+  "visto": "2026-12-27T10:35:08.688011+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -744,52 +744,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "79165",
-  "titulo": "Alchemic Cutie",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79165)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Falchemic-cutie%2F79165)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/ZJC2-08N3448970-fullhd_w1920_h1080_q75-s4alchemiccutiecover-1683286390.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5056280435198",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2068b9ec",
-  "slug": "alchemic-cutie-2068b9ec",
-  "fotos": [
-   "https://assets.wakkap.com/image/6454cdcd17577f4980c3bd78/ps4-alchemiccutie.png",
-   "https://images.todoconsolas.com/specific_photos/1600/177355-specific_photo1.jpg?20260224113402"
-  ],
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 57,
-  "otras": [
-   [
-    "TodoConsolas",
-    22.95
-   ],
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-26T22:18:41.182332+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 19.96,
-  "puntos": 173.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "80777",
   "titulo": "Super Crazy Rhythm Castle",
   "precio": 14.99,
@@ -1010,6 +964,52 @@
    ]
   ],
   "ahorro": 19.95,
+  "puntos": 173.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "79165",
+  "titulo": "Alchemic Cutie",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79165)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Falchemic-cutie%2F79165)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/ZJC2-08N3448970-fullhd_w1920_h1080_q75-s4alchemiccutiecover-1683286390.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5056280435198",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2068b9ec",
+  "slug": "alchemic-cutie-2068b9ec",
+  "fotos": [
+   "https://assets.wakkap.com/image/6454cdcd17577f4980c3bd78/ps4-alchemiccutie.png",
+   "https://images.todoconsolas.com/specific_photos/1600/177355-specific_photo1.jpg?20260224113402"
+  ],
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 57,
+  "otras": [
+   [
+    "TodoConsolas",
+    22.95
+   ],
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T10:35:08.785064+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 19.96,
   "puntos": 173.4
  },
  {
@@ -65227,58 +65227,6 @@
   "puntos": 50.4
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1674606",
-  "titulo": "Auriculares gaming - Turtle Beach Recon 70 Pacific Skyline Wired Headset, Sonido envolvente, Ligeros, Cable de 1.2m, Mini-Jack 3.5mm,",
-  "precio": 26.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1674606)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wired-headset-sonido-envolvente-ligeros-cable-de-12m-mini-jack-35mm-pacific-skyline-1674606.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_188565214/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0840454405651",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5cb26a64",
-  "slug": "auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wir-5cb26a64",
-  "precio_ref": 34.9,
-  "ref": "historial",
-  "descuento": 23,
-  "minimo_historico": true,
-  "visto": "2026-12-26T22:18:41.433247+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-04",
-    34.99
-   ],
-   [
-    "2026-12-11",
-    34.9
-   ],
-   [
-    "2026-12-13",
-    28.84
-   ],
-   [
-    "2026-12-15",
-    34.9
-   ],
-   [
-    "2026-12-16",
-    34.99
-   ],
-   [
-    "2026-12-22",
-    26.99
-   ]
-  ],
-  "ahorro": 7.91,
-  "puntos": 50.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "75685",
   "titulo": "Train Sim World 3",
@@ -65318,6 +65266,58 @@
    ]
   ],
   "ahorro": 9.95,
+  "puntos": 50.3
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1674606",
+  "titulo": "Auriculares gaming - Turtle Beach Recon 70 Pacific Skyline Wired Headset, Sonido envolvente, Ligeros, Cable de 1.2m, Mini-Jack 3.5mm,",
+  "precio": 26.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1674606)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wired-headset-sonido-envolvente-ligeros-cable-de-12m-mini-jack-35mm-pacific-skyline-1674606.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_188565214/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0840454405651",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5cb26a64",
+  "slug": "auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wir-5cb26a64",
+  "precio_ref": 34.9,
+  "ref": "historial",
+  "descuento": 23,
+  "minimo_historico": true,
+  "visto": "2026-12-27T10:35:09.052598+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-04",
+    34.99
+   ],
+   [
+    "2026-12-11",
+    34.9
+   ],
+   [
+    "2026-12-13",
+    28.84
+   ],
+   [
+    "2026-12-15",
+    34.9
+   ],
+   [
+    "2026-12-16",
+    34.99
+   ],
+   [
+    "2026-12-22",
+    26.99
+   ]
+  ],
+  "ahorro": 7.91,
   "puntos": 50.3
  },
  {
@@ -82533,65 +82533,6 @@
   "puntos": 39.4
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1670687",
-  "titulo": "Nintendo Switch Unicorn Academy: Island of Magic",
-  "precio": 29.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1670687)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-unicorn-academy-island-of-magic-1670687.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179682686/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "8721161648796",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "24b2b7ea",
-  "slug": "nintendo-switch-unicorn-academy-island-of-magic-24b2b7ea",
-  "fotos": [
-   "https://static.xtralife.com/conversions/D9C7-3DNJ708413-fullhd_w1920_h1080_q75-switchacademiaunicornio-1782979091.png"
-  ],
-  "precio_ref": 36.9,
-  "ref": "historial",
-  "descuento": 19,
-  "minimo_historico": true,
-  "visto": "2026-12-26T22:18:41.409992+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-04",
-    36.99
-   ],
-   [
-    "2026-12-11",
-    36.9
-   ],
-   [
-    "2026-12-13",
-    30.5
-   ],
-   [
-    "2026-12-15",
-    36.9
-   ],
-   [
-    "2026-12-15",
-    39.99
-   ],
-   [
-    "2026-12-16",
-    30.99
-   ],
-   [
-    "2026-12-22",
-    29.99
-   ]
-  ],
-  "ahorro": 6.91,
-  "puntos": 39.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "78846",
   "titulo": "Shame Legacy - The Cult Edition",
@@ -82630,6 +82571,65 @@
    ]
   ],
   "ahorro": 4.96,
+  "puntos": 39.3
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1670687",
+  "titulo": "Nintendo Switch Unicorn Academy: Island of Magic",
+  "precio": 29.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1670687)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-unicorn-academy-island-of-magic-1670687.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179682686/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "8721161648796",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "24b2b7ea",
+  "slug": "nintendo-switch-unicorn-academy-island-of-magic-24b2b7ea",
+  "fotos": [
+   "https://static.xtralife.com/conversions/D9C7-3DNJ708413-fullhd_w1920_h1080_q75-switchacademiaunicornio-1782979091.png"
+  ],
+  "precio_ref": 36.9,
+  "ref": "historial",
+  "descuento": 19,
+  "minimo_historico": true,
+  "visto": "2026-12-27T10:35:09.070488+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-04",
+    36.99
+   ],
+   [
+    "2026-12-11",
+    36.9
+   ],
+   [
+    "2026-12-13",
+    30.5
+   ],
+   [
+    "2026-12-15",
+    36.9
+   ],
+   [
+    "2026-12-15",
+    39.99
+   ],
+   [
+    "2026-12-16",
+    30.99
+   ],
+   [
+    "2026-12-22",
+    29.99
+   ]
+  ],
+  "ahorro": 6.91,
   "puntos": 39.3
  },
  {
@@ -96725,48 +96725,6 @@
   "puntos": 29.3
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "110482",
-  "titulo": "Xeno Crisis",
-  "precio": 42.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-110482)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fxeno-crisis%2F110482)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/4MC2-MR74709340-fullhd_w1920_h1080_q75-switchxenocrisis-1783677802.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5061077022116",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4300e2f8",
-  "slug": "xeno-crisis-4300e2f8",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_174687509/fee_1500_1500_png"
-  ],
-  "precio_ref": 49.99,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    49.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-26T22:18:41.389854+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    42.95
-   ]
-  ],
-  "ahorro": 7.04,
-  "puntos": 29.2
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "8721082792561",
   "titulo": "Nine Sols Switch (SP)",
@@ -96950,6 +96908,48 @@
    ]
   ],
   "ahorro": 7.05,
+  "puntos": 29.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "110482",
+  "titulo": "Xeno Crisis",
+  "precio": 42.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-110482)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fxeno-crisis%2F110482)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/4MC2-MR74709340-fullhd_w1920_h1080_q75-switchxenocrisis-1783677802.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5061077022116",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4300e2f8",
+  "slug": "xeno-crisis-4300e2f8",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_174687509/fee_1500_1500_png"
+  ],
+  "precio_ref": 49.99,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    49.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T10:35:09.026696+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    42.95
+   ]
+  ],
+  "ahorro": 7.04,
   "puntos": 29.2
  },
  {
@@ -114300,48 +114300,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "104513",
-  "titulo": "Consola portátil Pixel Pocket Pro All-Star Sports My Arcade",
-  "precio": 26.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104513)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fconsola-portatil-pixel-pocket-pro-all-star-sports-my-arcade%2F104513)",
-  "precio_antes": 27.95,
-  "imagen": "https://static.xtralife.com/conversions/QJCW-D621670176-fullhd_w1920_h1080_q75-dgun-3944-all-star-sports-pixel-pocket-pro-01-portada-1761035117.png",
-  "categoria": "Consolas",
-  "plataforma": "",
-  "ean": "0845620039449",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "73645b0e",
-  "slug": "consola-portatil-pixel-pocket-pro-all-star-sports-my-arcade-73645b0e",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_167326029/fee_1500_1500_png"
-  ],
-  "precio_ref": 29.99,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    29.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-26T22:18:41.351172+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    26.95
-   ]
-  ],
-  "ahorro": 3.04,
-  "puntos": 14.0
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "67239",
   "titulo": "Figura Super Mario Mario & Friends pack 6 cm",
   "precio": 26.95,
@@ -114885,6 +114843,48 @@
   "historial": [
    [
     "2026-12-22",
+    26.95
+   ]
+  ],
+  "ahorro": 3.04,
+  "puntos": 14.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "104513",
+  "titulo": "Consola portátil Pixel Pocket Pro All-Star Sports My Arcade",
+  "precio": 26.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104513)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fconsola-portatil-pixel-pocket-pro-all-star-sports-my-arcade%2F104513)",
+  "precio_antes": 27.95,
+  "imagen": "https://static.xtralife.com/conversions/QJCW-D621670176-fullhd_w1920_h1080_q75-dgun-3944-all-star-sports-pixel-pocket-pro-01-portada-1761035117.png",
+  "categoria": "Consolas",
+  "plataforma": "",
+  "ean": "0845620039449",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "73645b0e",
+  "slug": "consola-portatil-pixel-pocket-pro-all-star-sports-my-arcade-73645b0e",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_167326029/fee_1500_1500_png"
+  ],
+  "precio_ref": 29.99,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    29.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T10:35:08.981397+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
     26.95
    ]
   ],
