@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5060327536267",
+  "titulo": "Dynasty Warriors 9 Empires Switch (SP)",
+  "precio": 36.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546750&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/131602-specific_photo1.jpg?20220104104802",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "5060327536267",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9fdd68e4",
+  "slug": "dynasty-warriors-9-empires-switch-sp-9fdd68e4",
+  "fotos": [
+   "https://static.xtralife.com/conversions/QJC9-NN78379318-fullhd_w1920_h1080_q75-dw9e-switch-packshot-1643208545.png"
+  ],
+  "precio_ref": 59.95,
+  "ref": "tienda",
+  "descuento": 38,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    59.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-27T08:19:23.482429+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 23.0,
+  "puntos": 120.8,
+  "publicado": "2026-12-27T19:03:34.277482+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "65573",
   "titulo": "Auriculares Gaming ES PRO + Negros",
@@ -18405,32 +18442,5 @@
   "ahorro": 49.23,
   "puntos": 262.4,
   "publicado": "2026-12-13T23:03:12.253884+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1680670",
-  "titulo": "REACONDICIONADO Seminuevo Bueno Silla gaming - Newskill Banshee Professional, 4D, Carga máx. 150 kg, 4 Direcciones Ajuste Lumbar, Azul/Negro",
-  "precio": 208.26,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1680670)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_reacondicionado-seminuevo-bueno-silla-gaming-newskill-banshee-professional-4d-carga-max-150-kg-4-direcciones-ajuste-lumbar-azulnegro-1680670.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180398761/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "2400008575452",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0b7787f4",
-  "slug": "reacondicionado-seminuevo-bueno-silla-gaming-newskill-banshe-0b7787f4",
-  "precio_ref": 399.0,
-  "ref": "historial",
-  "descuento": 48,
-  "minimo_historico": true,
-  "visto": "2026-12-13T21:18:02.197073+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 190.74,
-  "puntos": 252.3,
-  "publicado": "2026-12-13T22:33:00.148687+01:00"
  }
 ]
