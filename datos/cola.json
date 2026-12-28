@@ -1603,8 +1603,8 @@
   "clave": "dcce04d6",
   "slug": "gran-turismo-7-dcce04d6",
   "fotos": [
-   "https://assets.wakkap.com/image/614a0a2fa72f1b000c5f6a3c/s4gt7.jpeg",
-   "https://images.todoconsolas.com/specific_photos/1600/140380-specific_photo1.jpg?20260113102706"
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_87723557/fee_1500_1500_png",
+   "https://assets.wakkap.com/image/614a0a2fa72f1b000c5f6a3c/s4gt7.jpeg"
   ],
   "precio_ref": 69.95,
   "ref": "pvp",
@@ -2427,6 +2427,7 @@
   "clave": "d07590db",
   "slug": "gran-turismo-7-d07590db",
   "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_87723552/fee_1500_1500_png",
    "https://assets.wakkap.com/image/614a0a2fa72f1b000c5f6a3c/s4gt7.jpeg"
   ],
   "precio_ref": 59.95,
@@ -3365,6 +3366,41 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "78674",
+  "titulo": "LEGO 2K Drive",
+  "precio": 11.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78674)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flego-2k-drive%2F78674)",
+  "precio_antes": 26.95,
+  "imagen": "https://static.xtralife.com/conversions/Y3C1-XRKN442733-fullhd_w1920_h1080_q75-ps4legodrive-1679651321.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5026555435147",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "bd16f9c7",
+  "slug": "lego-2k-drive-bd16f9c7",
+  "fotos": [
+   "https://images.todoconsolas.com/specific_photos/1600/219649-specific_photo1.jpg?20260519084630"
+  ],
+  "precio_ref": 26.95,
+  "ref": "pvp",
+  "descuento": 56,
+  "minimo_historico": false,
+  "visto": "2026-12-28T17:03:31.030000+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    11.99
+   ]
+  ],
+  "ahorro": 14.96,
+  "puntos": 155.1
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "81328",
   "titulo": "Paperman: Adventure Delivered",
   "precio": 11.99,
@@ -3393,42 +3429,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-28T05:33:24.050333+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    11.99
-   ]
-  ],
-  "ahorro": 14.96,
-  "puntos": 155.1
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "78674",
-  "titulo": "LEGO 2K Drive",
-  "precio": 11.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78674)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flego-2k-drive%2F78674)",
-  "precio_antes": 26.95,
-  "imagen": "https://static.xtralife.com/conversions/Y3C1-XRKN442733-fullhd_w1920_h1080_q75-ps4legodrive-1679651321.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5026555435147",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "bd16f9c7",
-  "slug": "lego-2k-drive-bd16f9c7",
-  "fotos": [
-   "https://images.todoconsolas.com/specific_photos/1600/219649-specific_photo1.jpg?20260519084630"
-  ],
-  "precio_ref": 26.95,
-  "ref": "pvp",
-  "descuento": 56,
-  "minimo_historico": false,
-  "visto": "2026-12-28T17:03:31.030000+00:00",
+  "visto": "2026-12-28T17:33:36.916969+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -3768,38 +3769,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "74025",
-  "titulo": "Heroland Edición Knowble",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-74025)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fheroland-edicion-knowble%2F74025)",
-  "precio_antes": 39.99,
-  "imagen": "https://static.xtralife.com/conversions/KXC7-63M9395986-fullhd_w1920_h1080_q75-portadaheroland-1652961099.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "0859716006345",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c7ec9340",
-  "slug": "heroland-edicion-knowble-c7ec9340",
-  "precio_ref": 39.99,
-  "ref": "pvp",
-  "descuento": 50,
-  "minimo_historico": false,
-  "visto": "2026-12-28T05:33:24.004326+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ]
-  ],
-  "ahorro": 20.0,
-  "puntos": 152.2
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "79022",
   "titulo": "Cross Tails",
   "precio": 19.95,
@@ -3825,6 +3794,38 @@
    [
     "2026-12-04",
     19.95
+   ]
+  ],
+  "ahorro": 20.0,
+  "puntos": 152.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "74025",
+  "titulo": "Heroland Edición Knowble",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-74025)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fheroland-edicion-knowble%2F74025)",
+  "precio_antes": 39.99,
+  "imagen": "https://static.xtralife.com/conversions/KXC7-63M9395986-fullhd_w1920_h1080_q75-portadaheroland-1652961099.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "0859716006345",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c7ec9340",
+  "slug": "heroland-edicion-knowble-c7ec9340",
+  "precio_ref": 39.99,
+  "ref": "pvp",
+  "descuento": 50,
+  "minimo_historico": false,
+  "visto": "2026-12-28T17:33:36.883329+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
    ]
   ],
   "ahorro": 20.0,
@@ -5613,6 +5614,48 @@
   ],
   "ahorro": 28.0,
   "puntos": 144.8
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "11831",
+  "titulo": "RATON TALIUS GAMING USB SUKHOI - NEGRO",
+  "precio": 16.64,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-11831)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Ftal-sukhoi-raton-talius-gaming-usb-sukhoi---negro)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2343089/TAL-SUKHOI_IMG_DEF.jpg?v=639131772436330000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8436550231953",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e1369afc",
+  "slug": "raton-talius-gaming-usb-sukhoi-negro-e1369afc",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/2343089/TAL-SUKHOI_IMG_DEF.jpg?v=639131772436330000"
+  ],
+  "precio_ref": 33.3,
+  "ref": "tienda",
+  "descuento": 50,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    33.3
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-28T17:33:37.071354+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    16.64
+   ]
+  ],
+  "ahorro": 16.66,
+  "puntos": 143.6
  },
  {
   "tienda": "Xtralife",
@@ -18198,8 +18241,8 @@
   "clave": "81e69ad3",
   "slug": "uncharted-collection-ps-hits-81e69ad3",
   "fotos": [
-   "https://assets.wakkap.com/image/6061bd72a19e37c82a64b846/uncharted-collection-ps4.jpg",
-   "https://images.todoconsolas.com/specific_photos/1600/93544-specific_photo1.jpg?20260922101153"
+   "https://assets.mmsrg.com/isr/166325/c1/-/pixelboxx-mss-79352881/fee_786_587_png",
+   "https://assets.wakkap.com/image/6061bd72a19e37c82a64b846/uncharted-collection-ps4.jpg"
   ],
   "precio_ref": 19.99,
   "ref": "pvp",
@@ -20132,6 +20175,56 @@
    ]
   ],
   "ahorro": 16.0,
+  "puntos": 102.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "106553",
+  "titulo": "007 First Light",
+  "precio": 41.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-106553)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2F007-first-light%2F106553)",
+  "precio_antes": 62.95,
+  "imagen": "https://static.xtralife.com/conversions/98C1-7P4P662336-fullhd_w1920_h1080_q75-007firstlight-ps5-1756977285.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "0884095225322",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "02406d78",
+  "slug": "007-first-light-02406d78",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_161315900/fee_1500_1500_png",
+   "https://assets.wakkap.com/image/68b95e951833cdfaa9719804/007fl-ps5-packshot-lft-pegi-prv.png"
+  ],
+  "precio_ref": 62.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "otras": [
+   [
+    "MediaMarkt",
+    44.9
+   ],
+   [
+    "TodoConsolas",
+    44.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-28T17:33:37.012489+00:00",
+  "desde": "2026-12-28",
+  "historial": [
+   [
+    "2026-12-04",
+    62.95
+   ],
+   [
+    "2026-12-28",
+    41.95
+   ]
+  ],
+  "ahorro": 21.0,
   "puntos": 102.0
  },
  {
@@ -23834,6 +23927,48 @@
  },
  {
   "tienda": "MediaMarkt",
+  "id_tienda": "1668873",
+  "titulo": "PS5 Hellraiser: Revival Day One Edition",
+  "precio": 25.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668873)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-hellraiser-revival-1668873.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178772756/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "4020628536329",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "68695c56",
+  "slug": "ps5-hellraiser-revival-day-one-edition-68695c56",
+  "fotos": [
+   "https://static.xtralife.com/conversions/1MC6-3YJN706894-fullhd_w1920_h1080_q75-ps5hellraiser-1781776236.png"
+  ],
+  "precio_ref": 39.99,
+  "ref": "tienda",
+  "descuento": 35,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    39.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-28T17:33:37.042254+00:00",
+  "desde": "2026-12-28",
+  "historial": [
+   [
+    "2026-12-28",
+    25.99
+   ]
+  ],
+  "ahorro": 14.0,
+  "puntos": 94.8
+ },
+ {
+  "tienda": "MediaMarkt",
   "id_tienda": "1671527",
   "titulo": "Nintendo Switch 2 Two Point Hospital: Full Health Collection (Game Key Card)",
   "precio": 20.5,
@@ -26608,7 +26743,6 @@
   "clave": "a1da61ce",
   "slug": "wwe-2k26-a1da61ce",
   "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_170329646/fee_1500_1500_png",
    "https://assets.wakkap.com/image/6980cffb4d4d2d0015ab7762/wwe26-std-fobs-2d-static-eneu-pegi-ps5-final.png"
   ],
   "precio_ref": 41.95,
@@ -29366,6 +29500,48 @@
   ],
   "ahorro": 17.0,
   "puntos": 86.7
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_663e1eddb2ce506ef5f6f19a",
+  "titulo": "Elden Ring Shadow of the Erdtree - PS5 - Collectors Edition",
+  "precio": 179.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998484561&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/65d632ab51d5290010c5d03d/12497-1-elden-ring-shadow-of-the-erdtree-playstation-5-xxxl.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "3391892031232",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "09462d3c",
+  "slug": "elden-ring-shadow-of-the-erdtree-ps5-collectors-edition-09462d3c",
+  "fotos": [
+   "https://static.xtralife.com/conversions/Y3C6-9557477635-fullhd_w1920_h1080_q75-collectoreldenringshadowoftheerdtree-1708533319.png"
+  ],
+  "precio_ref": 229.99,
+  "ref": "tienda",
+  "descuento": 22,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    229.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-28T17:33:37.107201+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    179.9
+   ]
+  ],
+  "ahorro": 50.09,
+  "puntos": 86.5
  },
  {
   "tienda": "Xtralife",
@@ -45020,8 +45196,8 @@
   "clave": "082f5e5f",
   "slug": "ghost-of-yotei-edicion-completa-082f5e5f",
   "fotos": [
-   "https://assets.wakkap.com/image/6808dbd5e55c7407ffdf4121/goy-pksht-ft-250218-eu.jpg",
-   "https://images.todoconsolas.com/specific_photos/1600/277841-specific_photo1.jpg?20260910142454"
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_183566069/fee_1500_1500_png",
+   "https://assets.wakkap.com/image/6808dbd5e55c7407ffdf4121/goy-pksht-ft-250218-eu.jpg"
   ],
   "precio_ref": 69.95,
   "ref": "pvp",
@@ -46374,6 +46550,54 @@
   ],
   "ahorro": 12.95,
   "puntos": 68.5
+ },
+ {
+  "tienda": "PCbox",
+  "id_tienda": "59545",
+  "titulo": "TECLADO GAMING K55 CORE RGB",
+  "precio": 41.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-59545)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fch-9226c65-es-teclado-corsair-k55-core-negro-ch-9226c65-es)",
+  "precio_antes": 41.99,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4846860/CH-9226C65-ES_IMG_DEF.jpg?v=639340302644800000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0840006666493",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e033beae",
+  "slug": "teclado-gaming-k55-core-rgb-e033beae",
+  "precio_ref": 56.33,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2026-12-28T17:33:37.069494+00:00",
+  "desde": "2026-12-28",
+  "historial": [
+   [
+    "2026-12-04",
+    58.46
+   ],
+   [
+    "2026-12-07",
+    56.33
+   ],
+   [
+    "2026-12-08",
+    56.24
+   ],
+   [
+    "2026-12-09",
+    56.33
+   ],
+   [
+    "2026-12-28",
+    41.99
+   ]
+  ],
+  "ahorro": 14.34,
+  "puntos": 68.3
  },
  {
   "tienda": "Xtralife",
@@ -50591,68 +50815,82 @@
   "puntos": 60.8
  },
  {
-  "tienda": "PCbox",
-  "id_tienda": "10402",
-  "titulo": "RATON GAMING LOGITECH G502 HERO | HIGH PERFORMANCE | 16000DPI",
-  "precio": 31.1,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-10402)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2F910-005471-raton-gaming-logitech-g502-hero-16000dpi)",
-  "precio_antes": 31.1,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/1297805/910-005471_IMG_DEF.jpg?v=638659009098400000",
+  "tienda": "MediaMarkt",
+  "id_tienda": "1681360",
+  "titulo": "Auriculares gaming - Turtle Beach Stealth 700 Gen 3, Transductores de 60mm, Tecnología inalámbrica 2.4 GHz, Micrófono con reducción ruido, Negro",
+  "precio": 166.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1681360)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-turtle-beach-stealth-700-gen-3-transductores-de-60mm-tecnologia-inalambrica-de-24-ghz-microfono-con-reduccion-de-ruido-negro-1681360.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_191628807/fee_1500_1500_png",
   "categoria": "",
   "plataforma": "",
-  "ean": "5099206080270",
+  "ean": "0731855051021",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "770ee37a",
-  "slug": "raton-gaming-logitech-g502-hero-high-performance-16000dpi-770ee37a",
+  "clave": "305708a6",
+  "slug": "auriculares-gaming-turtle-beach-stealth-700-gen-3-transducto-305708a6",
   "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_92392294/fee_1500_1500_png",
-   "https://pcbox.vteximg.com.br/arquivos/ids/1297805/910-005471_IMG_DEF.jpg?v=638659009098400000"
+   "https://static.xtralife.com/conversions/Y3C6-KR81644755-fullhd_w1920_h1080_q75-stealth-700-gen-3-black-headset-portada-1747237403.png"
   ],
-  "precio_ref": 41.27,
-  "ref": "historial",
-  "descuento": 25,
+  "precio_ref": 199.99,
+  "ref": "tienda",
+  "descuento": 17,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    199.99
+   ]
+  ],
   "minimo_historico": true,
-  "visto": "2026-12-28T07:03:26.070865+00:00",
-  "desde": "2026-12-24",
+  "visto": "2026-12-28T17:33:37.041792+00:00",
+  "desde": "2026-12-28",
   "historial": [
    [
-    "2026-12-04",
-    47.42
+    "2026-12-18",
+    179.0
    ],
    [
-    "2026-12-07",
-    44.41
+    "2026-12-21",
+    166.0
    ],
    [
-    "2026-12-11",
-    42.98
+    "2026-12-22",
+    169.0
    ],
    [
-    "2026-12-14",
-    39.71
-   ],
-   [
-    "2026-12-15",
-    42.82
-   ],
-   [
-    "2026-12-17",
-    36.47
+    "2026-12-22",
+    166.0
    ],
    [
     "2026-12-23",
-    31.63
+    169.0
+   ],
+   [
+    "2026-12-23",
+    166.0
    ],
    [
     "2026-12-24",
-    31.1
+    169.0
+   ],
+   [
+    "2026-12-24",
+    166.0
+   ],
+   [
+    "2026-12-28",
+    169.0
+   ],
+   [
+    "2026-12-28",
+    166.0
    ]
   ],
-  "ahorro": 10.16,
-  "puntos": 60.3
+  "ahorro": 33.99,
+  "puntos": 60.4
  },
  {
   "tienda": "Beep",
@@ -54110,7 +54348,7 @@
   "slug": "uncharted-the-nathan-drake-collection-pshits-ps4-sp-b2a30014",
   "fotos": [
    "https://static.xtralife.com/conversions/V4MC-X34566194-fullhd_w1920_h1080_q75-portada26653-1544034215.png",
-   "https://assets.wakkap.com/image/6061bd72a19e37c82a64b846/uncharted-collection-ps4.jpg"
+   "https://assets.mmsrg.com/isr/166325/c1/-/pixelboxx-mss-79352881/fee_786_587_png"
   ],
   "precio_ref": 14.95,
   "ref": "historial",
@@ -83330,7 +83568,7 @@
   "slug": "gran-turismo-7-ps5-sp-5c8a2530",
   "fotos": [
    "https://static.xtralife.com/conversions/KXC7-R45P347686-fullhd_w1920_h1080_q75-ps5gt7-1632227512.png",
-   "https://assets.wakkap.com/image/614a0a2fa72f1b000c5f6a3c/s4gt7.jpeg"
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_87723557/fee_1500_1500_png"
   ],
   "precio_ref": 47.95,
   "ref": "historial",
@@ -88754,6 +88992,48 @@
    ]
   ],
   "ahorro": 9.05,
+  "puntos": 34.6
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "16719",
+  "titulo": "Mars Gaming MMAX Ratón Ultraligero 12400DPI Rosa",
+  "precio": 11.53,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-16719)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fmmaxp-mars-gaming-mmax-raton-ultraligero-12400dpi-rosa)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/670174/MMAXP_IMG_DEF.jpg?v=638516968301500000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "4710562754216",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6c78649a",
+  "slug": "mars-gaming-mmax-raton-ultraligero-12400dpi-rosa-6c78649a",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/670174/MMAXP_IMG_DEF.jpg?v=638516968301500000"
+  ],
+  "precio_ref": 15.03,
+  "ref": "tienda",
+  "descuento": 23,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    15.03
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-28T17:33:37.075220+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    11.53
+   ]
+  ],
+  "ahorro": 3.5,
   "puntos": 34.6
  },
  {
@@ -101789,6 +102069,48 @@
   "puntos": 25.0
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "9120131604623",
+  "titulo": "Lets Sing 2027 + 2 Micros KC Switch 2 (SP)",
+  "precio": 52.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=45638585476&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/275578-specific_photo1.jpg?20260817110602",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch 2",
+  "ean": "9120131604623",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "388bcfb2",
+  "slug": "lets-sing-2027-2-micros-kc-switch-2-sp-388bcfb2",
+  "fotos": [
+   "https://static.xtralife.com/conversions/ZJC8-2JWX723690-fullhd_w1920_h1080_q75-switch2letssing27-1793285590.png"
+  ],
+  "precio_ref": 59.99,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    59.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-28T17:33:37.157390+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
+    52.95
+   ]
+  ],
+  "ahorro": 7.04,
+  "puntos": 25.0
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "62543",
   "titulo": "Volante Wheel Pro Mario Kart Licenciado",
@@ -103278,6 +103600,56 @@
   "puntos": 23.7
  },
  {
+  "tienda": "Beep",
+  "id_tienda": "53051",
+  "titulo": "RATON GAMING FR-TEC BATMAN DC",
+  "precio": 17.7,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-53051)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fbatpcmou-raton-gaming-fr-tec-batman-dc)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2556833/BATPCMOU_IMG_DEF.jpg?v=638799191599770000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8436563094354",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "209c284b",
+  "slug": "raton-gaming-fr-tec-batman-dc-209c284b",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/2556833/BATPCMOU_IMG_DEF.jpg?v=638799191599770000"
+  ],
+  "precio_ref": 21.11,
+  "ref": "tienda",
+  "descuento": 16,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    21.11
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-28T17:33:37.078056+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    21.3
+   ],
+   [
+    "2026-12-08",
+    17.81
+   ],
+   [
+    "2026-12-24",
+    17.7
+   ]
+  ],
+  "ahorro": 3.41,
+  "puntos": 23.7
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "62510",
   "titulo": "Black Future 88",
@@ -104254,6 +104626,56 @@
   "puntos": 22.7
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1680463",
+  "titulo": "Ratón gaming - Turtle Beach Pure SEL, Con cable, 8000 dpi, Iluminación RGB, Blanco",
+  "precio": 33.2,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1680463)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-turtle-beach-pure-sel-con-cable-8000-dpi-iluminacion-rgb-blanco-1680463.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_191481379/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0731855710010",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "49a75c58",
+  "slug": "raton-gaming-turtle-beach-pure-sel-con-cable-8000-dpi-ilumin-49a75c58",
+  "fotos": [
+   "https://static.xtralife.com/conversions/89CR-7K23644214-fullhd_w1920_h1080_q75-tb-puresel-wh-1747039426.png"
+  ],
+  "precio_ref": 37.95,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    37.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-28T17:33:37.047663+00:00",
+  "desde": "2026-12-28",
+  "historial": [
+   [
+    "2026-12-17",
+    36.99
+   ],
+   [
+    "2026-12-24",
+    39.99
+   ],
+   [
+    "2026-12-28",
+    33.2
+   ]
+  ],
+  "ahorro": 4.75,
+  "puntos": 22.7
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "94246",
   "titulo": "Macross: Shooting Insight",
@@ -104477,53 +104899,6 @@
   ],
   "ahorro": 4.0,
   "puntos": 22.5
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1620252",
-  "titulo": "PS5 WWE 2K26",
-  "precio": 23.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1620252)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-wwe-2k26-1620252.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_170329646/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "5026555439596",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "78887ae7",
-  "slug": "ps5-wwe-2k26-78887ae7",
-  "fotos": [
-   "https://static.xtralife.com/conversions/RJC8-PD0Y685497-fullhd_w1920_h1080_q75-wwe26-std-fobs-2d-static-eneu-pegi-ps5-final-1770105933.png",
-   "https://assets.wakkap.com/image/6980cffb4d4d2d0015ab7762/wwe26-std-fobs-2d-static-eneu-pegi-ps5-final.png"
-  ],
-  "precio_ref": 27.95,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    27.95
-   ],
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-28T07:33:31.151014+00:00",
-  "desde": "2026-12-17",
-  "historial": [
-   [
-    "2026-12-17",
-    23.99
-   ]
-  ],
-  "ahorro": 3.96,
-  "puntos": 22.4
  },
  {
   "tienda": "Xtralife",
@@ -106813,6 +107188,52 @@
  },
  {
   "tienda": "MediaMarkt",
+  "id_tienda": "1680465",
+  "titulo": "Ratón gaming - Turtle beach Kone II, Transmisión por Cable, 26000 DPI, Iluminación RGB, 7 Botones, Blanco",
+  "precio": 58.2,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1680465)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-turtle-beach-kone-ii-transmision-por-cable-26000-dpi-iluminacion-rgb-7-botones-blanco-1680465.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_191481413/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0731855710034",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "72c1ca3f",
+  "slug": "raton-gaming-turtle-beach-kone-ii-transmision-por-cable-2600-72c1ca3f",
+  "fotos": [
+   "https://static.xtralife.com/conversions/RJC8-WJ6Z644311-fullhd_w1920_h1080_q75-koneii-wht-1747062678.png"
+  ],
+  "precio_ref": 64.95,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    64.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-28T17:33:37.041684+00:00",
+  "desde": "2026-12-28",
+  "historial": [
+   [
+    "2026-12-17",
+    59.99
+   ],
+   [
+    "2026-12-28",
+    58.2
+   ]
+  ],
+  "ahorro": 6.75,
+  "puntos": 20.5
+ },
+ {
+  "tienda": "MediaMarkt",
   "id_tienda": "1608098",
   "titulo": "Mando Nintendo Switch - FR-TEC Rick y Morty Wireless Gamepad, Inalámbrico, Para 1 2, PC Mac, iOS Android, Verde",
   "precio": 31.99,
@@ -108837,53 +109258,6 @@
    ]
   ],
   "ahorro": 3.04,
-  "puntos": 18.2
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_62ac77e4d61a8b001172ba8c",
-  "titulo": "Hogwarts Legacy - PS5 - Standard",
-  "precio": 19.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998481870&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/62ac77c0d61a8b001172ba88/ps4shol-1.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "5051893242614",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5655fe5d",
-  "slug": "hogwarts-legacy-ps5-standard-5655fe5d",
-  "fotos": [
-   "https://static.xtralife.com/conversions/RJC5-XQ9J386155-fullhd_w1920_h1080_q75-hogwartslegacyps5-1748875439.png",
-   "https://images.todoconsolas.com/specific_photos/1600/154396-specific_photo1.jpg?20260717115648"
-  ],
-  "precio_ref": 22.95,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "TodoConsolas",
-  "otras": [
-   [
-    "TodoConsolas",
-    22.95
-   ],
-   [
-    "Xtralife",
-    23.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-28T09:33:37.998590+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    19.9
-   ]
-  ],
-  "ahorro": 3.05,
   "puntos": 18.2
  },
  {
