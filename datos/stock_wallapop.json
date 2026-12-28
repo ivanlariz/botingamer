@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-28T07:33:19.705330+00:00",
+ "cuando": "2026-12-28T07:48:45.148887+00:00",
  "mercado": {
+  "PS5 Pro": {
+   "mediana": 1079,
+   "anuncios": 5
+  },
   "PS5 con lector": {
-   "mediana": 680,
-   "anuncios": 79
+   "mediana": 650,
+   "anuncios": 82
   },
   "PS5 Digital": {
-   "mediana": 675,
-   "anuncios": 21
-  },
-  "PS5 Pro": {
-   "mediana": 1200,
-   "anuncios": 5
+   "mediana": 690,
+   "anuncios": 17
   }
  },
  "anuncios": {
@@ -7807,6 +7807,36 @@
    "subido": 1798425251708,
    "segunda_mano": true,
    "detectado": "2026-12-28T04:35:18.729213+00:00"
+  },
+  "nzxrdyylnpz2": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nzxrdyylnpz2",
+   "titulo": "Consola Sony PlayStation 5 (PS5) 1TB nueva 2 mese",
+   "precio": 585.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1tb-nueva-2-mese-1338758606",
+   "ciudad": "Chiclana de la Frontera",
+   "valoraciones": 22,
+   "ventas": 19,
+   "nota": null,
+   "subido": 1798443236294,
+   "segunda_mano": true,
+   "detectado": "2026-12-28T07:48:45.148887+00:00"
+  },
+  "p61597902gz5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "p61597902gz5",
+   "titulo": "Consola PlayStation 5 (PS5) con Lector",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-lector-1338726331",
+   "ciudad": "Barcelona",
+   "valoraciones": 25,
+   "ventas": 43,
+   "nota": null,
+   "subido": 1798415824507,
+   "segunda_mano": true,
+   "detectado": "2026-12-28T07:48:45.148887+00:00"
   }
  }
 }
