@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_60ca0b66af9535000e6219c3",
+  "titulo": "Back 4 Blood - PS4 - Deluxe Edition",
+  "precio": 16.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998480381&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/60be145545fe54000f01f675/xbxsbb4-1.jpeg",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "5051893241631",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "69e792ef",
+  "slug": "back-4-blood-ps4-deluxe-edition-69e792ef",
+  "fotos": [
+   "https://static.xtralife.com/conversions/89CX-9RQ9299580-fullhd_w1920_h1080_q75-ps4back4blooddeluxe-1608292399.png"
+  ],
+  "precio_ref": 29.99,
+  "ref": "tienda",
+  "descuento": 44,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    29.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-28T19:03:25.953407+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 13.09,
+  "puntos": 116.4,
+  "publicado": "2026-12-28T22:18:35.108216+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "3701529519055",
   "titulo": "Naheulbeuk Dungeon Master Limited Edition Switch (SP)",
@@ -18684,32 +18721,5 @@
   "ahorro": 15.73,
   "puntos": 129.6,
   "publicado": "2026-12-14T19:05:22.094371+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1680626",
-  "titulo": "REACONDICIONADO Seminuevo Muy bueno Silla gaming - Newskill Nue, Reposabrazos 3D (ajustable en altura, anchura y profundidad), Carga máx. 150 kg",
-  "precio": 112.36,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1680626)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_reacondicionado-seminuevo-muy-bueno-silla-gaming-newskill-nue-reposabrazos-3d-ajustable-en-altura-anchura-y-profundidad-carga-max-150-kg-1680626.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180398979/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "2400008570686",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f8621b78",
-  "slug": "reacondicionado-seminuevo-muy-bueno-silla-gaming-newskill-nu-f8621b78",
-  "precio_ref": 189.0,
-  "ref": "historial",
-  "descuento": 41,
-  "minimo_historico": true,
-  "visto": "2026-12-14T09:18:11.410533+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 76.64,
-  "puntos": 178.4,
-  "publicado": "2026-12-14T18:54:59.368253+01:00"
  }
 ]
