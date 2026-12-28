@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-28T23:33:16.364575+00:00",
+ "cuando": "2026-12-28T23:48:37.286267+00:00",
  "mercado": {
   "PS5 Digital": {
-   "mediana": 675,
-   "anuncios": 20
+   "mediana": 650,
+   "anuncios": 17
   },
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 79
+   "anuncios": 83
   },
   "PS5 Pro": {
-   "mediana": 1150,
-   "anuncios": 6
+   "mediana": 1200,
+   "anuncios": 5
   }
  },
  "anuncios": {
@@ -7855,6 +7855,21 @@
    "subido": 1798485296457,
    "segunda_mano": true,
    "detectado": "2026-12-28T22:49:17.739296+00:00"
+  },
+  "w67x8y37p8jx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67x8y37p8jx",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1339066728",
+   "ciudad": "Alcázar de San Juan",
+   "valoraciones": 19,
+   "ventas": 26,
+   "nota": null,
+   "subido": 1798498529720,
+   "segunda_mano": true,
+   "detectado": "2026-12-28T23:48:37.286267+00:00"
   }
  }
 }
