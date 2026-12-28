@@ -1,5 +1,41 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1607554",
+  "titulo": "Nintendo Switch 2 Yakuza Kiwami 3 & Dark Ties (Game Key Card)",
+  "precio": 29.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1607554)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-yakuza-kiwami-3-and-dark-ties-1607554.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_163430913/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "5055277057313",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b54aa86b",
+  "slug": "nintendo-switch-2-yakuza-kiwami-3-dark-ties-game-key-card-b54aa86b",
+  "fotos": [
+   "https://static.xtralife.com/conversions/1MC2-RJ05665923-fullhd_w1920_h1080_q75-yakuza-3-kiwami-nsw2-portada-1758899666.png"
+  ],
+  "precio_ref": 58.99,
+  "ref": "historial",
+  "descuento": 49,
+  "otras": [
+   [
+    "Xtralife",
+    29.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-28T13:33:40.436188+00:00",
+  "desde": "2026-12-28",
+  "ahorro": 29.09,
+  "puntos": 166.8,
+  "publicado": "2026-12-28T15:48:59.076746+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "75699",
   "titulo": "Atlas Fallen",
@@ -18582,32 +18618,5 @@
   "ahorro": 13.54,
   "puntos": 120.5,
   "publicado": "2026-12-14T16:32:59.725227+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1584976",
-  "titulo": "Teclado gaming - Logitech G Pro X 60, Inalámbrico, Lightspeed-Bluetooth, RGB Lightsync, Interruptores ópticos, Teclas PBT-Personalizables, PC, Negro",
-  "precio": 95.04,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1584976)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_teclado-gaming-logitech-g-pro-x-60-inalambrico-lightspeed-bluetooth-rgb-lightsync-interruptores-opticos-teclas-pbt-personalizables-pc-negro-1584976.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_146255660/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5099206112582",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4bf868f0",
-  "slug": "teclado-gaming-logitech-g-pro-x-60-inalambrico-lightspeed-bl-4bf868f0",
-  "precio_ref": 115.0,
-  "ref": "historial",
-  "descuento": 17,
-  "minimo_historico": true,
-  "visto": "2026-12-14T09:18:11.402440+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 19.96,
-  "puntos": 51.7,
-  "publicado": "2026-12-14T16:03:01.375446+01:00"
  }
 ]
