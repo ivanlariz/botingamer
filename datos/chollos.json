@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056280450153",
+  "titulo": "Blade Assault Switch (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547065&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/172875-specific_photo1.jpg?20251202110729",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "5056280450153",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "bd0b0e50",
+  "slug": "blade-assault-switch-sp-bd0b0e50",
+  "fotos": [
+   "https://static.xtralife.com/conversions/5RC8-RP6X439763-fullhd_w1920_h1080_q75-bladeassaultswitch-1677672429.png"
+  ],
+  "precio_ref": 34.95,
+  "ref": "tienda",
+  "descuento": 43,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-28T08:48:25.881965+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 15.0,
+  "puntos": 119.2,
+  "publicado": "2026-12-28T13:18:30.260007+01:00"
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_63a1c904317beb60f3180bb1",
   "titulo": "Hogwarts Legacy - PS5 - Standard - UK",
@@ -18536,39 +18573,5 @@
   "ahorro": 11.03,
   "puntos": 79.6,
   "publicado": "2026-12-14T13:38:12.297529+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1610405",
-  "titulo": "Monitor gaming - ASUS ROG Strix OLED XG27AQDPG, 26.5\" QHD, 500 Hz, 0.03 ms, QD-OLED, HDR10, Negro",
-  "precio": 660.33,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1610405)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-asus-rog-strix-oled-xg27aqdpg-265-qhd-500-hz-003-ms-qd-oled-hdr10-negro-1610405.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166041243/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4711636032605",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "29bdbd11",
-  "slug": "monitor-gaming-asus-rog-strix-oled-xg27aqdpg-26-5-qhd-500-hz-29bdbd11",
-  "precio_ref": 793.2,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "Beep",
-  "otras": [
-   [
-    "Beep",
-    793.2
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-14T01:48:28.358646+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 132.87,
-  "puntos": 83.2,
-  "publicado": "2026-12-14T13:35:45.271803+01:00"
  }
 ]
