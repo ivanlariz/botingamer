@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-28T16:18:17.601838+00:00",
+ "cuando": "2026-12-28T16:35:25.278785+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 684,
-   "anuncios": 80
+   "mediana": 650,
+   "anuncios": 77
   },
   "PS5 Digital": {
-   "mediana": 640,
-   "anuncios": 19
+   "mediana": 650,
+   "anuncios": 23
   },
   "PS5 Pro": {
-   "mediana": 1000,
-   "anuncios": 7
+   "mediana": 1144,
+   "anuncios": 10
   }
  },
  "anuncios": {
@@ -6245,7 +6245,8 @@
    "nota": null,
    "subido": 1798369129543,
    "segunda_mano": true,
-   "detectado": "2026-12-27T12:19:02.095389+00:00"
+   "detectado": "2026-12-27T12:19:02.095389+00:00",
+   "fuera": "2026-12-28T16:35:25.278785+00:00"
   },
   "36e89w500v6d": {
    "tienda": "Wallapop",
@@ -7858,6 +7859,111 @@
    "subido": 1798472562869,
    "segunda_mano": true,
    "detectado": "2026-12-28T15:48:33.036686+00:00"
+  },
+  "3zl0e9wr4pzx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zl0e9wr4pzx",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1338946021",
+   "ciudad": "Málaga",
+   "valoraciones": 15,
+   "ventas": 24,
+   "nota": null,
+   "subido": 1798475411436,
+   "segunda_mano": true,
+   "detectado": "2026-12-28T16:35:25.278785+00:00"
+  },
+  "qzm7g3xnggzv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qzm7g3xnggzv",
+   "titulo": "PS5 Slim (PlayStation 5) con 2 Mandos",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-playstation-5-con-2-mandos-1338943680",
+   "ciudad": "Córdoba",
+   "valoraciones": 6,
+   "ventas": 6,
+   "nota": null,
+   "subido": 1798475057941,
+   "segunda_mano": true,
+   "detectado": "2026-12-28T16:35:25.278785+00:00"
+  },
+  "36e89n45vq6d": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "36e89n45vq6d",
+   "titulo": "PS5 lector de discos + 2 mandos + videojuegos",
+   "precio": 699.0,
+   "url": "https://es.wallapop.com/item/ps5-lector-de-discos---2-mandos---videojuegos-1338941087",
+   "ciudad": "Lucena",
+   "valoraciones": 9,
+   "ventas": 6,
+   "nota": null,
+   "subido": 1798474654881,
+   "segunda_mano": true,
+   "detectado": "2026-12-28T16:35:25.278785+00:00"
+  },
+  "xzoxkvmlv4z9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "xzoxkvmlv4z9",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1338938009",
+   "ciudad": "Xirivella",
+   "valoraciones": 8,
+   "ventas": 4,
+   "nota": null,
+   "subido": 1798474172360,
+   "segunda_mano": true,
+   "detectado": "2026-12-28T16:35:25.278785+00:00"
+  },
+  "qzm7g38k8ozv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qzm7g38k8ozv",
+   "titulo": "Consola PlayStation 5 (PS5) y mando",
+   "precio": 450.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-y-mando-1338934256",
+   "ciudad": "Tigaiga",
+   "valoraciones": 8,
+   "ventas": 12,
+   "nota": null,
+   "subido": 1798473620846,
+   "segunda_mano": true,
+   "detectado": "2026-12-28T16:35:25.278785+00:00"
+  },
+  "ejkp29q5m1zx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "ejkp29q5m1zx",
+   "titulo": "PS5 Slim Digital 1TB",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-digital-1tb-1338928871",
+   "ciudad": "Úbeda",
+   "valoraciones": 353,
+   "ventas": 360,
+   "nota": null,
+   "subido": 1798472821538,
+   "segunda_mano": true,
+   "detectado": "2026-12-28T16:35:25.278785+00:00"
+  },
+  "nz0r9v17k7zo": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nz0r9v17k7zo",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 699.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1338909575",
+   "ciudad": "Valdemoro",
+   "valoraciones": 18,
+   "ventas": 27,
+   "nota": null,
+   "subido": 1798469835179,
+   "segunda_mano": true,
+   "detectado": "2026-12-28T16:35:25.278785+00:00"
   }
  }
 }

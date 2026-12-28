@@ -1,6 +1,38 @@
 {
  "ofertas": [
   {
+   "id": "PO246687",
+   "nombre": "Samurai Shodown GG",
+   "edicion": "japonesa",
+   "precio": 24.95,
+   "canal": "retro",
+   "plataforma": "GameGear",
+   "url": "https://www.awin1.com/pclick.php?p=45812914151&a=1306523&m=106903",
+   "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=210229",
+   "imagen": "https://images.todoconsolas.com/specific_photos/1600/276389-specific_photo1.jpg?20260828142436",
+   "categoria": "Videojuego",
+   "tipo": "bajada",
+   "ref": 29.95,
+   "rebaja": 17,
+   "usado": true
+  },
+  {
+   "id": "PO202419",
+   "nombre": "Sid Meiers Civilization VII Xbox One",
+   "edicion": "española",
+   "precio": 24.95,
+   "canal": "principal",
+   "plataforma": "Xbox One",
+   "url": "https://www.awin1.com/pclick.php?p=47300946159&a=1306523&m=106903",
+   "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=163542",
+   "imagen": "https://images.todoconsolas.com/specific_photos/1600/215255-specific_photo1.jpg?20250211083444",
+   "categoria": "Videojuego",
+   "tipo": "bajada",
+   "ref": 29.95,
+   "rebaja": 17,
+   "usado": true
+  },
+  {
    "id": "PO152833",
    "nombre": "Nintendo Switch Lite Coral",
    "edicion": "",
@@ -257,22 +289,6 @@
    "usado": true
   },
   {
-   "id": "PO123795",
-   "nombre": "Call of Duty: Vanguard KD PS4",
-   "edicion": "española",
-   "precio": 19.95,
-   "canal": "principal",
-   "plataforma": "PS4",
-   "url": "https://www.awin1.com/pclick.php?p=45256321406&a=1306523&m=106903",
-   "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=74787",
-   "imagen": "https://images.todoconsolas.com/specific_photos/1600/138576-specific_photo1.jpg?20261202113559",
-   "categoria": "Videojuego",
-   "tipo": "nuevo",
-   "ref": 64.9,
-   "rebaja": 69,
-   "usado": true
-  },
-  {
    "id": "PO233105",
    "nombre": "Test Drive Unlimited Solar Crown Xbox Series",
    "edicion": "española",
@@ -303,110 +319,25 @@
    "ref": 61.95,
    "rebaja": 68,
    "usado": true
+  },
+  {
+   "id": "PO157263",
+   "nombre": "The Lord of The Rings: Gollum Xbox One",
+   "edicion": "española",
+   "precio": 14.95,
+   "canal": "principal",
+   "plataforma": "Xbox One",
+   "url": "https://www.awin1.com/pclick.php?p=45099542087&a=1306523&m=106903",
+   "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=113945",
+   "imagen": "https://images.todoconsolas.com/specific_photos/1600/177550-specific_photo1.jpg?20230525093535",
+   "categoria": "Videojuego",
+   "tipo": "nuevo",
+   "ref": 54.95,
+   "rebaja": 73,
+   "usado": true
   }
  ],
  "listas": [
-  {
-   "titulo": "XBOX",
-   "juegos": [
-    {
-     "id": "PO10124",
-     "nombre": "Tao Feng Fist Of The Lotus Xbox",
-     "edicion": "española",
-     "precio": 9.95,
-     "canal": "retro",
-     "plataforma": "Xbox",
-     "url": "https://www.awin1.com/pclick.php?p=46680819215&a=1306523&m=106903",
-     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=41416",
-     "imagen": "https://images.todoconsolas.com/specific_photos/1600/10720-specific_photo1.png?00000000000000",
-     "categoria": "Videojuego"
-    },
-    {
-     "id": "PO1372",
-     "nombre": "Splinter Cell Pandora Tomorrow Xbox",
-     "edicion": "española",
-     "precio": 9.95,
-     "canal": "retro",
-     "plataforma": "Xbox",
-     "url": "https://www.awin1.com/pclick.php?p=44108182742&a=1306523&m=106903",
-     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=1027",
-     "imagen": "https://images.todoconsolas.com/specific_photos/1600/10761-specific_photo1.jpg?20251231114318",
-     "categoria": "Videojuego"
-    },
-    {
-     "id": "PO216680",
-     "nombre": "Counter Strike Classics Xbox",
-     "edicion": "francesa",
-     "precio": 7.95,
-     "canal": "retro",
-     "plataforma": "Xbox",
-     "url": "https://www.awin1.com/pclick.php?p=45421538501&a=1306523&m=106903",
-     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=178864",
-     "imagen": "https://images.todoconsolas.com/specific_photos/1600/126018-specific_photo1.jpg?20250819121911",
-     "categoria": "Videojuego"
-    },
-    {
-     "id": "PO9574",
-     "nombre": "Tom Clancy's Splinter Cell Xbox",
-     "edicion": "española",
-     "precio": 9.95,
-     "canal": "retro",
-     "plataforma": "Xbox",
-     "url": "https://www.awin1.com/pclick.php?p=43786604253&a=1306523&m=106903",
-     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=22994",
-     "imagen": "https://images.todoconsolas.com/specific_photos/1600/10937-specific_photo1.jpg?20260223131827",
-     "categoria": "Videojuego"
-    },
-    {
-     "id": "PO21808",
-     "nombre": "Mojo!! Xbox",
-     "edicion": "española",
-     "precio": 5.95,
-     "canal": "retro",
-     "plataforma": "Xbox",
-     "url": "https://www.awin1.com/pclick.php?p=43646097166&a=1306523&m=106903",
-     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=103511",
-     "imagen": "https://images.todoconsolas.com/specific_photos/1600/28376-specific_photo1.jpg?20230104114855",
-     "categoria": "Videojuego"
-    },
-    {
-     "id": "PO28397",
-     "nombre": "Halo 2 Xbox",
-     "edicion": "inglesa",
-     "precio": 9.95,
-     "canal": "retro",
-     "plataforma": "Xbox",
-     "url": "https://www.awin1.com/pclick.php?p=47061351856&a=1306523&m=106903",
-     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=36255",
-     "imagen": "https://images.todoconsolas.com/specific_photos/1600/38857-specific_photo1.jpg?20250821123932",
-     "categoria": "Videojuego"
-    },
-    {
-     "id": "PO59905",
-     "nombre": "Cabela Dangerous Hunts Xbox",
-     "edicion": "inglesa",
-     "precio": 5.95,
-     "canal": "retro",
-     "plataforma": "Xbox",
-     "url": "https://www.awin1.com/pclick.php?p=46981481559&a=1306523&m=106903",
-     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=8289",
-     "imagen": "https://images.todoconsolas.com/specific_photos/1600/74186-specific_photo1.jpg?00000000000000",
-     "categoria": "Videojuego"
-    },
-    {
-     "id": "PO6012",
-     "nombre": "Moto GP Ultimate Racing Technology 2 Xbox",
-     "edicion": "española",
-     "precio": 5.95,
-     "canal": "retro",
-     "plataforma": "Xbox",
-     "url": "https://www.awin1.com/pclick.php?p=44614672104&a=1306523&m=106903",
-     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=1197",
-     "imagen": "https://images.todoconsolas.com/specific_photos/1600/11290-specific_photo1.png?00000000000000",
-     "categoria": "Videojuego"
-    }
-   ]
-  },
   {
    "titulo": "RETRO",
    "juegos": [
@@ -512,18 +443,6 @@
    "titulo": "SNES",
    "juegos": [
     {
-     "id": "PO240331",
-     "nombre": "Kick Off SNES",
-     "edicion": "francesa",
-     "precio": 7.95,
-     "canal": "retro",
-     "plataforma": "SNES",
-     "url": "https://www.awin1.com/pclick.php?p=45782237362&a=1306523&m=106903",
-     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=203745",
-     "imagen": "https://images.todoconsolas.com/specific_photos/1600/269238-specific_photo1.jpg?20260603135509",
-     "categoria": "Videojuego"
-    },
-    {
      "id": "PO218560",
      "nombre": "Super Shogi Chess SNES",
      "edicion": "japonesa",
@@ -605,6 +524,18 @@
      "url": "https://www.awin1.com/pclick.php?p=41738927816&a=1306523&m=106903",
      "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=161035",
      "imagen": "https://images.todoconsolas.com/specific_photos/1600/224787-specific_photo1.jpg?20250113125355",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO37186",
+     "nombre": "Super Mario World SNES",
+     "edicion": "japonesa",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "SNES",
+     "url": "https://www.awin1.com/pclick.php?p=46356172778&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=22148",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/49118-specific_photo3.jpg?20260806122445",
      "categoria": "Videojuego"
     }
    ]
