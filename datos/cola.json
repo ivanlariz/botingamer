@@ -36755,6 +36755,58 @@
   "puntos": 76.0
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0D87NXNSS",
+  "titulo": "Monopoly (Nintendo Switch)",
+  "precio": 16.45,
+  "url_afiliado": "https://www.amazon.es/dp/B0D87NXNSS?tag=botingamer-21",
+  "precio_antes": 24.79,
+  "imagen": "https://m.media-amazon.com/images/I/81MV140xmoL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0cf2d692",
+  "slug": "monopoly-nintendo-switch-0cf2d692",
+  "precio_ref": 24.79,
+  "ref": "pvp",
+  "descuento": 34,
+  "minimo_historico": true,
+  "visto": "2026-12-28T18:35:20.739921+00:00",
+  "desde": "2026-12-25",
+  "historial": [
+   [
+    "2026-12-14",
+    19.9
+   ],
+   [
+    "2026-12-14",
+    16.45
+   ],
+   [
+    "2026-12-15",
+    19.9
+   ],
+   [
+    "2026-12-22",
+    16.45
+   ],
+   [
+    "2026-12-25",
+    19.9
+   ],
+   [
+    "2026-12-25",
+    16.45
+   ]
+  ],
+  "ahorro": 8.34,
+  "puntos": 76.0
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "64497",
   "titulo": "Instant Chef Party",
@@ -102119,6 +102171,62 @@
   ],
   "ahorro": 6.95,
   "puntos": 24.9
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0CHVTW5YH",
+  "titulo": "Bluey: El Videojuego - Switch",
+  "precio": 13.55,
+  "url_afiliado": "https://www.amazon.es/dp/B0CHVTW5YH?tag=botingamer-21",
+  "precio_antes": 16.52,
+  "imagen": "https://m.media-amazon.com/images/I/81nfmCBASFL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c41adca4",
+  "slug": "bluey-el-videojuego-switch-c41adca4",
+  "precio_ref": 16.52,
+  "ref": "pvp",
+  "descuento": 18,
+  "minimo_historico": true,
+  "visto": "2026-12-28T18:35:20.739813+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-08",
+    19.99
+   ],
+   [
+    "2026-12-12",
+    19.9
+   ],
+   [
+    "2026-12-14",
+    16.45
+   ],
+   [
+    "2026-12-14",
+    13.6
+   ],
+   [
+    "2026-12-14",
+    16.45
+   ],
+   [
+    "2026-12-22",
+    13.6
+   ],
+   [
+    "2026-12-24",
+    13.55
+   ]
+  ],
+  "ahorro": 2.97,
+  "puntos": 24.8
  },
  {
   "tienda": "MediaMarkt",
