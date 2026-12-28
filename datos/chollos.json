@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_62ab1aebd61a8b001772ae73",
+  "titulo": "Potion Permit - PS5 - Standard",
+  "precio": 19.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998481848&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/62ab1aad092ed64e4a42cedf/poti-ps4-pegi-angled.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "5060690796145",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "eb95f015",
+  "slug": "potion-permit-ps5-standard-eb95f015",
+  "fotos": [
+   "https://static.xtralife.com/conversions/NMCQ-8JW6477410-fullhd_w1920_h1080_q75-potionpermit-1708345729.png"
+  ],
+  "precio_ref": 34.95,
+  "ref": "tienda",
+  "descuento": 43,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-28T07:03:26.106803+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 15.05,
+  "puntos": 119.4,
+  "publicado": "2026-12-28T13:48:34.343405+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "65583",
   "titulo": "Alfombrilla Gaming G.L.I.D.E. 38",
@@ -18546,32 +18583,5 @@
   "ahorro": 132.68,
   "puntos": 186.0,
   "publicado": "2026-12-14T14:18:00.033330+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1599887",
-  "titulo": "Ratón gaming - SteelSeries Rival 3 Wireless Gen 2, 2,4GHz / Bluetooth, 18000 ppp, Blanco",
-  "precio": 23.96,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1599887)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-steelseries-rival-3-wireless-gen-2-24ghz-bluetooth-18000-ppp-blanco-1599887.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_156567973/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5707119062251",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "20d520cf",
-  "slug": "raton-gaming-steelseries-rival-3-wireless-gen-2-2-4ghz-bluet-20d520cf",
-  "precio_ref": 34.99,
-  "ref": "historial",
-  "descuento": 32,
-  "minimo_historico": true,
-  "visto": "2026-12-14T09:18:11.361660+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 11.03,
-  "puntos": 79.6,
-  "publicado": "2026-12-14T13:38:12.297529+01:00"
  }
 ]
