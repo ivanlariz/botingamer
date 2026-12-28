@@ -1,57 +1,9 @@
 {
- "cuando": "2026-12-28T20:32:52.553612+00:00",
+ "cuando": "2026-12-28T22:32:57.545210+00:00",
  "leido": {
-  "Amazon": "2026-12-28T20:32:52.553612+00:00"
+  "Amazon": "2026-12-28T22:32:57.545210+00:00"
  },
  "productos": [
-  {
-   "tienda": "Amazon",
-   "id_tienda": "B0H3VMH55H",
-   "titulo": "Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack - Switch",
-   "precio": 24.71,
-   "url_afiliado": "https://www.amazon.es/dp/B0H3VMH55H?tag=botingamer-21",
-   "precio_antes": 37.18,
-   "imagen": "https://m.media-amazon.com/images/I/71csenl0VOL._AC_UY218_.jpg",
-   "categoria": "Videojuegos",
-   "plataforma": "",
-   "ean": "",
-   "cupon": "",
-   "manual": false,
-   "envio_rapido": false,
-   "envio_espana": false
-  },
-  {
-   "tienda": "Amazon",
-   "id_tienda": "B0CHVTW5YH",
-   "titulo": "Bluey: El Videojuego - Switch",
-   "precio": 13.55,
-   "url_afiliado": "https://www.amazon.es/dp/B0CHVTW5YH?tag=botingamer-21",
-   "precio_antes": 16.52,
-   "imagen": "https://m.media-amazon.com/images/I/81nfmCBASFL._AC_UY218_.jpg",
-   "categoria": "Videojuegos",
-   "plataforma": "",
-   "ean": "",
-   "cupon": "",
-   "manual": false,
-   "envio_rapido": false,
-   "envio_espana": false
-  },
-  {
-   "tienda": "Amazon",
-   "id_tienda": "B0D87NXNSS",
-   "titulo": "Monopoly (Nintendo Switch)",
-   "precio": 16.45,
-   "url_afiliado": "https://www.amazon.es/dp/B0D87NXNSS?tag=botingamer-21",
-   "precio_antes": 24.79,
-   "imagen": "https://m.media-amazon.com/images/I/81MV140xmoL._AC_UY218_.jpg",
-   "categoria": "Videojuegos",
-   "plataforma": "Switch",
-   "ean": "",
-   "cupon": "",
-   "manual": false,
-   "envio_rapido": false,
-   "envio_espana": false
-  },
   {
    "tienda": "Amazon",
    "id_tienda": "B0DQL7KMRQ",
@@ -60,6 +12,22 @@
    "url_afiliado": "https://www.amazon.es/dp/B0DQL7KMRQ?tag=botingamer-21",
    "precio_antes": 28.92,
    "imagen": "https://m.media-amazon.com/images/I/71U1bUVRN-L._AC_UY218_.jpg",
+   "categoria": "Accesorios",
+   "plataforma": "",
+   "ean": "",
+   "cupon": "",
+   "manual": false,
+   "envio_rapido": false,
+   "envio_espana": false
+  },
+  {
+   "tienda": "Amazon",
+   "id_tienda": "B09W1B5S5W",
+   "titulo": "SteelSeries Aerox 5 Wireless - Ratón gaming perforado RGB - Diseño ultraligero resistente al agua - 9 botones - Bluetooth/2,4 GHz - Sensor óptico TrueMove Air 18K DPI",
+   "precio": 66.11,
+   "url_afiliado": "https://www.amazon.es/dp/B09W1B5S5W?tag=botingamer-21",
+   "precio_antes": 123.96,
+   "imagen": "https://m.media-amazon.com/images/I/61po1Z8pmvL._AC_UY218_.jpg",
    "categoria": "Accesorios",
    "plataforma": "",
    "ean": "",
