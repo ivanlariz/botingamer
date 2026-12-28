@@ -1,19 +1,6 @@
 {
  "epic": [
   {
-   "id": "epic-c44e9c5a41fd409baca8acb28887ecd8",
-   "titulo": "Monument Valley 3",
-   "tienda": "Epic Games Store",
-   "plataforma": "PC",
-   "imagen": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png?w=640&h=360&resize=1",
-   "url": "https://store.epicgames.com/es-ES/p/monument-valley-3-e8f642",
-   "valor": null,
-   "desde": "2026-12-27T16:00:00.000Z",
-   "hasta": "2026-12-28T16:00:00.000Z",
-   "estado": "ahora",
-   "desc": ""
-  },
-  {
    "id": "epic-a531d855e14041518358f2d1f743adde",
    "titulo": "Alien: Isolation",
    "tienda": "Epic Games Store",
@@ -23,7 +10,7 @@
    "valor": null,
    "desde": "2026-12-28T16:00:00.000Z",
    "hasta": "2026-12-29T16:00:00.000Z",
-   "estado": "pronto",
+   "estado": "ahora",
    "desc": ""
   },
   {
@@ -42,19 +29,6 @@
  ],
  "gamerpower": [
   {
-   "id": "gp-3910",
-   "titulo": "Memoria",
-   "tienda": "GOG",
-   "plataforma": "PC",
-   "imagen": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
-   "url": "https://www.gamerpower.com/open/memoria-gog-giveaway",
-   "valor": 19.99,
-   "desde": "2026-12-25T09:38:18Z",
-   "hasta": "2026-12-28T23:59:00Z",
-   "estado": "ahora",
-   "desc": ""
-  },
-  {
    "id": "gp-3716",
    "titulo": "Dwarven Realms",
    "tienda": "Steam",
@@ -68,5 +42,5 @@
    "desc": ""
   }
  ],
- "leido": "2026-12-28T15:48:44.590991+00:00"
+ "leido": "2026-12-28T18:48:51.955747+00:00"
 }

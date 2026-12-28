@@ -1,6 +1,48 @@
 [
  {
   "tienda": "Xtralife",
+  "id_tienda": "70245",
+  "titulo": "Evil Dead: The Game",
+  "precio": 9.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-70245)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fevil-dead-the-game%2F70245)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/D9C5-JK7K381476-fullhd_w1920_h1080_q75-ps5evildead-1644312760.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5060760886158",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "56445779",
+  "slug": "evil-dead-the-game-56445779",
+  "fotos": [
+   "https://assets.wakkap.com/image/6203a45b335ca6000f69d537/evil-dead-se-ps4-3d-pegi-18.jpg"
+  ],
+  "precio_ref": 34.9,
+  "ref": "tienda",
+  "descuento": 71,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-28T18:48:36.225446+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    9.99
+   ]
+  ],
+  "ahorro": 24.91,
+  "puntos": 231.1
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "82609",
   "titulo": "ConnecTank Limited Edition",
   "precio": 16.99,
@@ -9597,87 +9639,6 @@
    ]
   ],
   "ahorro": 20.04,
-  "puntos": 121.9
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1630666",
-  "titulo": "XBOX Series X EA SPORTS™ UFC™ 6",
-  "precio": 29.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1630666)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_xbox-series-x-ea-sportstm-ufctm-6-1630666.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175302457/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Xbox Series",
-  "ean": "5030939125463",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "53c46eb1",
-  "slug": "xbox-series-x-ea-sportstm-ufctm-6-53c46eb1",
-  "fotos": [
-   "https://static.xtralife.com/conversions/1MC2-985Y699982-fullhd_w1920_h1080_q75-xboxufc6-1777377387.png"
-  ],
-  "precio_ref": 49.95,
-  "ref": "historial",
-  "descuento": 40,
-  "otras": [
-   [
-    "Xtralife",
-    46.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-28T13:33:40.441078+00:00",
-  "desde": "2026-12-28",
-  "historial": [
-   [
-    "2026-12-04",
-    50.99
-   ],
-   [
-    "2026-12-07",
-    64.99
-   ],
-   [
-    "2026-12-07",
-    48.9
-   ],
-   [
-    "2026-12-09",
-    79.99
-   ],
-   [
-    "2026-12-11",
-    41.9
-   ],
-   [
-    "2026-12-13",
-    34.63
-   ],
-   [
-    "2026-12-15",
-    41.9
-   ],
-   [
-    "2026-12-16",
-    66.99
-   ],
-   [
-    "2026-12-21",
-    58.99
-   ],
-   [
-    "2026-12-21",
-    47.99
-   ],
-   [
-    "2026-12-28",
-    29.9
-   ]
-  ],
-  "ahorro": 20.05,
   "puntos": 121.9
  },
  {
@@ -54996,6 +54957,38 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "78980",
+  "titulo": "PlateUp!",
+  "precio": 17.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78980)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fplateup%2F78980)",
+  "precio_antes": 24.95,
+  "imagen": "https://static.xtralife.com/conversions/ZJC2-PJ3D447095-fullhd_w1920_h1080_q75-plateupswitch-1682329239.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5060997480679",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5941b9a8",
+  "slug": "plateup-5941b9a8",
+  "precio_ref": 24.95,
+  "ref": "pvp",
+  "descuento": 28,
+  "minimo_historico": false,
+  "visto": "2026-12-28T07:03:25.863083+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    17.99
+   ]
+  ],
+  "ahorro": 6.96,
+  "puntos": 58.1
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "106997",
   "titulo": "Crimson Desert Day 1 Edition",
   "precio": 46.95,
@@ -55030,7 +55023,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-28T06:35:24.352675+00:00",
+  "visto": "2026-12-28T18:48:36.428988+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -55043,38 +55036,6 @@
    ]
   ],
   "ahorro": 13.0,
-  "puntos": 58.1
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "78980",
-  "titulo": "PlateUp!",
-  "precio": 17.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78980)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fplateup%2F78980)",
-  "precio_antes": 24.95,
-  "imagen": "https://static.xtralife.com/conversions/ZJC2-PJ3D447095-fullhd_w1920_h1080_q75-plateupswitch-1682329239.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5060997480679",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5941b9a8",
-  "slug": "plateup-5941b9a8",
-  "precio_ref": 24.95,
-  "ref": "pvp",
-  "descuento": 28,
-  "minimo_historico": false,
-  "visto": "2026-12-28T07:03:25.863083+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    17.99
-   ]
-  ],
-  "ahorro": 6.96,
   "puntos": 58.1
  },
  {
