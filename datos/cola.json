@@ -11140,48 +11140,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5060968302252",
-  "titulo": "The Karate Kid Street Rumble Switch (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41703822950&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/210405-specific_photo1.jpg?20260107135248",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "5060968302252",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b610b8a5",
-  "slug": "the-karate-kid-street-rumble-switch-sp-b610b8a5",
-  "fotos": [
-   "https://static.xtralife.com/conversions/ZJCQ-R367519064-fullhd_w1920_h1080_q75-switchkaratekit-1721207094.png"
-  ],
-  "precio_ref": 34.95,
-  "ref": "tienda",
-  "descuento": 43,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    34.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-28T08:48:25.887976+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    19.95
-   ]
-  ],
-  "ahorro": 15.0,
-  "puntos": 119.2
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "3701529519055",
   "titulo": "Naheulbeuk Dungeon Master Limited Edition Switch (SP)",
   "precio": 19.95,
@@ -107854,53 +107812,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635625540",
-  "titulo": "Model Debut 4 Switch (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=45561628976&a=1306523&m=106903",
-  "precio_antes": 34.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/275231-specific_photo1.jpg?20260811100221",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "5056635625540",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8e38456c",
-  "slug": "model-debut-4-switch-sp-8e38456c",
-  "fotos": [
-   "https://static.xtralife.com/conversions/XJC2-93QP713348-fullhd_w1920_h1080_q75-model-debut-portada-1786372703.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_181660103/fee_1500_1500_png"
-  ],
-  "precio_ref": 33.99,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    33.99
-   ],
-   [
-    "Xtralife",
-    34.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-28T07:03:26.183761+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    29.95
-   ]
-  ],
-  "ahorro": 4.04,
-  "puntos": 19.4
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "3391891989237",
   "titulo": "JoJo's Bizarre Adventure: Eyes Of Heaven PS4 (UK)",
   "precio": 17.95,
@@ -108173,6 +108084,53 @@
    ]
   ],
   "ahorro": 4.05,
+  "puntos": 19.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635625540",
+  "titulo": "Model Debut 4 Switch (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=45561628976&a=1306523&m=106903",
+  "precio_antes": 34.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/275231-specific_photo1.jpg?20260811100221",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "5056635625540",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8e38456c",
+  "slug": "model-debut-4-switch-sp-8e38456c",
+  "fotos": [
+   "https://static.xtralife.com/conversions/XJC2-93QP713348-fullhd_w1920_h1080_q75-model-debut-portada-1786372703.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_181660103/fee_1500_1500_png"
+  ],
+  "precio_ref": 33.99,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    33.99
+   ],
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-28T19:07:35.952552+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    29.95
+   ]
+  ],
+  "ahorro": 4.04,
   "puntos": 19.4
  },
  {
