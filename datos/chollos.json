@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "71643",
+  "titulo": "Relayer",
+  "precio": 17.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-71643)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frelayer%2F71643)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/1MCQ-ZJ6P388722-fullhd_w1920_h1080_q75-ps4relayer-1648034109.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "3760328371165",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ac7323ae",
+  "slug": "relayer-ac7323ae",
+  "fotos": [
+   "https://assets.wakkap.com/image/623c55304a679d000e49f2fb/ps5-frontal-plano.png"
+  ],
+  "precio_ref": 52.9,
+  "ref": "tienda",
+  "descuento": 66,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    52.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-28T12:18:28.716188+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 34.95,
+  "puntos": 236.4,
+  "publicado": "2026-12-28T14:33:42.328406+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "7350002934340",
   "titulo": "Frogun Deluxe Edition Switch (SP)",
@@ -12011,40 +12048,6 @@
   "ahorro": 29.95,
   "puntos": 164.7,
   "publicado": "2026-12-21T13:19:34.785693+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "71643",
-  "titulo": "Relayer",
-  "precio": 17.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-71643)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frelayer%2F71643)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/1MCQ-ZJ6P388722-fullhd_w1920_h1080_q75-ps4relayer-1648034109.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "3760328371165",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ac7323ae",
-  "slug": "relayer-ac7323ae",
-  "precio_ref": 52.9,
-  "ref": "tienda",
-  "descuento": 66,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    52.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-21T11:19:12.376456+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 34.95,
-  "puntos": 236.4,
-  "publicado": "2026-12-21T13:03:50.031756+01:00"
  },
  {
   "tienda": "Amazon",
