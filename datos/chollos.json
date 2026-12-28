@@ -1,5 +1,47 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1646854",
+  "titulo": "Volante - Thrustmaster T128 SimTask Farming Pack, + pedales palanca de cambios, Para PC, PS5 y PS4, Ángulo giro 270° a 900°, Negro",
+  "precio": 156.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1646854)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_volante-thrustmaster-t128-simtask-farming-pack-volante-pedales-palanca-de-cambios-para-pc-ps5-y-ps4-angulo-de-giro-de-270-a-900-negro-1646854.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175632761/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "3362934113360",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "78ed553b",
+  "slug": "volante-thrustmaster-t128-simtask-farming-pack-pedales-palan-78ed553b",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4101012/4160937_IMG_DEF.jpg?v=639199189450430000",
+   "https://pcbox.vteximg.com.br/arquivos/ids/4101012/4160937_IMG_DEF.jpg?v=639199189450430000"
+  ],
+  "precio_ref": 370.38,
+  "ref": "tienda",
+  "descuento": 58,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "Beep",
+    370.38
+   ],
+   [
+    "PCbox",
+    370.38
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-28T21:34:08.159403+00:00",
+  "desde": "2026-12-28",
+  "ahorro": 214.38,
+  "puntos": 311.6,
+  "publicado": "2026-12-28T22:48:32.681139+01:00"
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_60ca0b66af9535000e6219c3",
   "titulo": "Back 4 Blood - PS4 - Deluxe Edition",
@@ -18687,39 +18729,5 @@
   "ahorro": 15.73,
   "puntos": 129.6,
   "publicado": "2026-12-14T19:17:57.558423+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1595256",
-  "titulo": "Ratón gaming - Krom Klever, Inalámbrico, 10.000 ppp, 6 botones, Sensor óptico Pixart PMW3325 de gran precisión, Negro",
-  "precio": 18.1,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1595256)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-krom-klever-inalambrico-10000-ppp-6-botones-sensor-optico-pixart-pmw3325-de-gran-precision-negro-1595256.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_151905575/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8436587974915",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c95adc7c",
-  "slug": "raton-gaming-krom-klever-inalambrico-10-000-ppp-6-botones-se-c95adc7c",
-  "precio_ref": 33.83,
-  "ref": "tienda",
-  "descuento": 46,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    33.83
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-14T17:33:10.436894+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 15.73,
-  "puntos": 129.6,
-  "publicado": "2026-12-14T19:05:22.094371+01:00"
  }
 ]

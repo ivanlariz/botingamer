@@ -1,60 +1,5 @@
 [
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1646854",
-  "titulo": "Volante - Thrustmaster T128 SimTask Farming Pack, + pedales palanca de cambios, Para PC, PS5 y PS4, Ángulo giro 270° a 900°, Negro",
-  "precio": 156.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1646854)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_volante-thrustmaster-t128-simtask-farming-pack-volante-pedales-palanca-de-cambios-para-pc-ps5-y-ps4-angulo-de-giro-de-270-a-900-negro-1646854.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175632761/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3362934113360",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "78ed553b",
-  "slug": "volante-thrustmaster-t128-simtask-farming-pack-pedales-palan-78ed553b",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4101012/4160937_IMG_DEF.jpg?v=639199189450430000",
-   "https://pcbox.vteximg.com.br/arquivos/ids/4101012/4160937_IMG_DEF.jpg?v=639199189450430000"
-  ],
-  "precio_ref": 370.38,
-  "ref": "tienda",
-  "descuento": 58,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "Beep",
-    370.38
-   ],
-   [
-    "PCbox",
-    370.38
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-28T21:34:08.159403+00:00",
-  "desde": "2026-12-28",
-  "historial": [
-   [
-    "2026-12-04",
-    349.0
-   ],
-   [
-    "2026-12-07",
-    163.0
-   ],
-   [
-    "2026-12-28",
-    156.0
-   ]
-  ],
-  "ahorro": 214.38,
-  "puntos": 311.6
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "90403",
   "titulo": "Looney Tunes: Wacky World of Sports",
@@ -97863,6 +97808,50 @@
    ]
   ],
   "ahorro": 4.95,
+  "puntos": 26.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1622699",
+  "titulo": "Alfombrilla gaming - Corsair MM-XL, Tela antidesgaste, Base de caucho natural, Negro",
+  "precio": 18.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1622699)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_alfombrilla-gaming-corsair-mm-xl-tela-antidesgaste-base-de-caucho-natural-negro-1622699.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175806241/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0840440421306",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a7f1cef1",
+  "slug": "alfombrilla-gaming-corsair-mm-xl-tela-antidesgaste-base-de-c-a7f1cef1",
+  "precio_ref": 22.82,
+  "ref": "historial",
+  "descuento": 17,
+  "minimo_historico": true,
+  "visto": "2026-12-28T21:48:30.124059+00:00",
+  "desde": "2026-12-16",
+  "historial": [
+   [
+    "2026-12-04",
+    24.99
+   ],
+   [
+    "2026-12-13",
+    20.65
+   ],
+   [
+    "2026-12-15",
+    24.99
+   ],
+   [
+    "2026-12-16",
+    18.99
+   ]
+  ],
+  "ahorro": 3.83,
   "puntos": 26.8
  },
  {
