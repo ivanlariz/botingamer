@@ -1,5 +1,46 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1607587",
+  "titulo": "PS5 Mamorukun ReCurse!",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1607587)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-mamorukun-recurse-1607587.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_163430934/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "7350002938447",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "94c2cf20",
+  "slug": "ps5-mamorukun-recurse-94c2cf20",
+  "fotos": [
+   "https://static.xtralife.com/conversions/60CN-X1K0663652-fullhd_w1920_h1080_q75-mamorukunps5-1757666573.png",
+   "https://assets.wakkap.com/image/68ca85c03c5dabddee1cb535/ps5smkr.jpg"
+  ],
+  "precio_ref": 35.92,
+  "ref": "historial",
+  "descuento": 44,
+  "otras": [
+   [
+    "TodoConsolas",
+    24.95
+   ],
+   [
+    "Xtralife",
+    32.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-28T09:33:37.913572+00:00",
+  "desde": "2026-12-28",
+  "ahorro": 15.93,
+  "puntos": 124.5,
+  "publicado": "2026-12-28T11:18:16.731102+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "95756",
   "titulo": "Agatha Christie - The ABC Murders",
@@ -18506,38 +18547,5 @@
   "ahorro": 13.36,
   "puntos": 98.6,
   "publicado": "2026-12-14T13:20:39.273476+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1512137",
-  "titulo": "PS5 Ghost of Tsushima (Director's Cut)",
-  "precio": 27.19,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1512137)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_sony-computer-ent-sa-soft-ps5-ghost-of-tsushima-director-s-cut-1512137.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_85899115/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "0711719713890",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8d77e41f",
-  "slug": "ps5-ghost-of-tsushima-director-s-cut-8d77e41f",
-  "precio_ref": 69.94,
-  "ref": "historial",
-  "descuento": 61,
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-14T09:18:11.359707+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 42.75,
-  "puntos": 230.5,
-  "publicado": "2026-12-14T13:18:08.009375+01:00"
  }
 ]
