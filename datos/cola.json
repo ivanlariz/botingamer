@@ -1298,6 +1298,42 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "110883",
+  "titulo": "The Blood of Dawnwalker Edicion Coleccionista",
+  "precio": 129.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-110883)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthe-blood-of-dawnwalker-edicion-coleccionista%2F110883)",
+  "precio_antes": 209.99,
+  "imagen": "https://static.xtralife.com/conversions/ZJCQ-J330700236-fullhd_w1920_h1080_q75-thebloodofthedawnwalker-collector-pc-1777449575.png",
+  "categoria": "Juegos",
+  "plataforma": "PC",
+  "ean": "3391892044331",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2112efbc",
+  "slug": "the-blood-of-dawnwalker-edicion-coleccionista-2112efbc",
+  "precio_ref": 209.99,
+  "ref": "pvp",
+  "descuento": 38,
+  "minimo_historico": true,
+  "visto": "2026-12-28T17:48:37.825671+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    199.99
+   ],
+   [
+    "2026-12-21",
+    129.95
+   ]
+  ],
+  "ahorro": 80.04,
+  "puntos": 167.0
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "78781",
   "titulo": "Rainbow Six Extraction Edición Guardian",
   "precio": 9.95,
@@ -5614,48 +5650,6 @@
   ],
   "ahorro": 28.0,
   "puntos": 144.8
- },
- {
-  "tienda": "Beep",
-  "id_tienda": "11831",
-  "titulo": "RATON TALIUS GAMING USB SUKHOI - NEGRO",
-  "precio": 16.64,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-11831)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Ftal-sukhoi-raton-talius-gaming-usb-sukhoi---negro)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2343089/TAL-SUKHOI_IMG_DEF.jpg?v=639131772436330000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8436550231953",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e1369afc",
-  "slug": "raton-talius-gaming-usb-sukhoi-negro-e1369afc",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/2343089/TAL-SUKHOI_IMG_DEF.jpg?v=639131772436330000"
-  ],
-  "precio_ref": 33.3,
-  "ref": "tienda",
-  "descuento": 50,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    33.3
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-28T17:33:37.071354+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    16.64
-   ]
-  ],
-  "ahorro": 16.66,
-  "puntos": 143.6
  },
  {
   "tienda": "Xtralife",
@@ -56944,53 +56938,6 @@
   "puntos": 55.0
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1670699",
-  "titulo": "Auriculares gaming - Razer BlackShark V3 X HyperSpeed, 70 h de autonomía con conexion 2.4GHz en PC, Para PlayStation, Negro y azul",
-  "precio": 89.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1670699)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-razer-blackshark-v3-x-hyperspeed-70-h-de-autonomia-con-conexion-24ghz-en-pc-para-playstation-negro-y-azul-1670699.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180380389/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8887910061404",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "331dc616",
-  "slug": "auriculares-gaming-razer-blackshark-v3-x-hyperspeed-70-h-de-331dc616",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4843740/RZ04-05420400-R3G1_IMG_DEF.jpg?v=639339701434300000",
-   "https://pcbox.vteximg.com.br/arquivos/ids/4843740/RZ04-05420400-R3G1_IMG_DEF.jpg?v=639339701434300000"
-  ],
-  "precio_ref": 110.05,
-  "ref": "tienda",
-  "descuento": 18,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "Beep",
-    110.05
-   ],
-   [
-    "PCbox",
-    110.05
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-28T05:48:22.413005+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-07",
-    89.99
-   ]
-  ],
-  "ahorro": 20.06,
-  "puntos": 54.9
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "110119",
   "titulo": "MOUSE: P.I. For Hire",
@@ -57266,6 +57213,53 @@
    ]
   ],
   "ahorro": 8.0,
+  "puntos": 54.9
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1670699",
+  "titulo": "Auriculares gaming - Razer BlackShark V3 X HyperSpeed, 70 h de autonomía con conexion 2.4GHz en PC, Para PlayStation, Negro y azul",
+  "precio": 89.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1670699)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-razer-blackshark-v3-x-hyperspeed-70-h-de-autonomia-con-conexion-24ghz-en-pc-para-playstation-negro-y-azul-1670699.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180380389/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8887910061404",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "331dc616",
+  "slug": "auriculares-gaming-razer-blackshark-v3-x-hyperspeed-70-h-de-331dc616",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4843740/RZ04-05420400-R3G1_IMG_DEF.jpg?v=639339701434300000",
+   "https://pcbox.vteximg.com.br/arquivos/ids/4843740/RZ04-05420400-R3G1_IMG_DEF.jpg?v=639339701434300000"
+  ],
+  "precio_ref": 110.05,
+  "ref": "tienda",
+  "descuento": 18,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "Beep",
+    110.05
+   ],
+   [
+    "PCbox",
+    110.05
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-28T17:48:37.850344+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-07",
+    89.99
+   ]
+  ],
+  "ahorro": 20.06,
   "puntos": 54.9
  },
  {
