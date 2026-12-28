@@ -1,5 +1,32 @@
 [
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0DG8XHXPD",
+  "titulo": "Corsair Virtuoso MAX Wireless Auriculares para Juegos con Bluetooth – Dolby Atmos, SoundID, Cancelación Activa del Ruido, Micrófono de Calidad Broadcast, para PC, Mac, PS5, PS4 – Carbono",
+  "precio": 140.49,
+  "url_afiliado": "https://www.amazon.es/dp/B0DG8XHXPD?tag=botingamer-21",
+  "precio_antes": 272.72,
+  "imagen": "https://m.media-amazon.com/images/I/81lPrTPokuL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5f8c43cf",
+  "slug": "corsair-virtuoso-max-wireless-auriculares-para-juegos-con-bl-5f8c43cf",
+  "precio_ref": 272.72,
+  "ref": "pvp",
+  "descuento": 48,
+  "minimo_historico": false,
+  "visto": "2026-12-28T02:35:18.256036+00:00",
+  "desde": "2026-12-28",
+  "ahorro": 132.23,
+  "puntos": 234.8,
+  "publicado": "2026-12-28T09:02:18.160406+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "811949036155",
   "titulo": "Neon White Switch (SP)",
@@ -18506,39 +18533,5 @@
   "ahorro": 38.92,
   "puntos": 143.8,
   "publicado": "2026-12-14T13:03:52.877777+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1670899",
-  "titulo": "Monitor gaming - Samsung Odyssey G3 LS27HG302EUXEN, 27 \" Full-HD, 200 Hz, 1 ms, IPS (Conmutación en el plano), Negro",
-  "precio": 98.35,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1670899)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-samsung-odyssey-g3-ls27hg302euxen-27-full-hd-200-hz-1-ms-ips-conmutacion-en-el-plano-negro-1670899.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_183434563/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8806099177485",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b92fd9d8",
-  "slug": "monitor-gaming-samsung-odyssey-g3-ls27hg302euxen-27-full-hd-b92fd9d8",
-  "precio_ref": 156.3,
-  "ref": "tienda",
-  "descuento": 37,
-  "tienda_ref": "Beep",
-  "otras": [
-   [
-    "Beep",
-    156.3
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-14T01:48:28.374675+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 57.95,
-  "puntos": 150.8,
-  "publicado": "2026-12-14T12:33:03.511828+01:00"
  }
 ]
