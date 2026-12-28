@@ -1,16 +1,16 @@
 {
- "cuando": "2026-12-28T04:18:16.663710+00:00",
+ "cuando": "2026-12-28T04:35:18.729213+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 685,
-   "anuncios": 80
+   "mediana": 680,
+   "anuncios": 79
   },
   "PS5 Digital": {
-   "mediana": 678,
-   "anuncios": 20
+   "mediana": 675,
+   "anuncios": 21
   },
   "PS5 Pro": {
-   "mediana": 1250,
+   "mediana": 1200,
    "anuncios": 5
   }
  },
@@ -7791,6 +7791,21 @@
    "subido": 1798410492646,
    "segunda_mano": true,
    "detectado": "2026-12-28T01:18:36.407317+00:00"
+  },
+  "pzpd81y4llz3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pzpd81y4llz3",
+   "titulo": "Consola PlayStation 5 (PS5) Blanca",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-blanca-1338740902",
+   "ciudad": "Algeciras",
+   "valoraciones": 7,
+   "ventas": 21,
+   "nota": null,
+   "subido": 1798425251708,
+   "segunda_mano": true,
+   "detectado": "2026-12-28T04:35:18.729213+00:00"
   }
  }
 }
