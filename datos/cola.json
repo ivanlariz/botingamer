@@ -1137,7 +1137,7 @@
   "ref": "pvp",
   "descuento": 55,
   "minimo_historico": false,
-  "visto": "2026-12-27T13:18:26.908644+00:00",
+  "visto": "2026-12-28T01:18:52.216477+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -2907,47 +2907,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "78346",
-  "titulo": "UFO Robot Grendizer",
-  "precio": 21.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78346)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fufo-robot-grendizer%2F78346)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/5RC8-M4K6457965-fullhd_w1920_h1080_q75-ps4uforobotest-1689260685.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "3701529508646",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9e8f89de",
-  "slug": "ufo-robot-grendizer-9e8f89de",
-  "fotos": [
-   "https://assets.wakkap.com/image/63fc88e93f2e8b12ad12a0c9/ps4surg-1.jpg"
-  ],
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 51,
-  "otras": [
-   [
-    "Wakkap",
-    49.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-27T13:18:26.825451+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    21.95
-   ]
-  ],
-  "ahorro": 23.0,
-  "puntos": 162.1
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "78984",
   "titulo": "Plate Up! Collector´s Edition",
   "precio": 21.95,
@@ -3009,6 +2968,47 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-27T23:18:29.484172+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    21.95
+   ]
+  ],
+  "ahorro": 23.0,
+  "puntos": 162.1
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "78346",
+  "titulo": "UFO Robot Grendizer",
+  "precio": 21.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78346)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fufo-robot-grendizer%2F78346)",
+  "precio_antes": 44.95,
+  "imagen": "https://static.xtralife.com/conversions/5RC8-M4K6457965-fullhd_w1920_h1080_q75-ps4uforobotest-1689260685.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "3701529508646",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9e8f89de",
+  "slug": "ufo-robot-grendizer-9e8f89de",
+  "fotos": [
+   "https://assets.wakkap.com/image/63fc88e93f2e8b12ad12a0c9/ps4surg-1.jpg"
+  ],
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 51,
+  "otras": [
+   [
+    "Wakkap",
+    49.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-28T01:18:52.148484+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -28820,7 +28820,7 @@
   "ref": "historial",
   "descuento": 24,
   "minimo_historico": true,
-  "visto": "2026-12-27T13:18:27.008125+00:00",
+  "visto": "2026-12-28T01:18:52.310483+00:00",
   "desde": "2026-12-26",
   "historial": [
    [
@@ -38199,7 +38199,7 @@
   "ref": "historial",
   "descuento": 20,
   "minimo_historico": true,
-  "visto": "2026-12-27T13:18:27.066349+00:00",
+  "visto": "2026-12-28T01:18:52.346693+00:00",
   "desde": "2026-12-24",
   "historial": [
    [
@@ -46183,7 +46183,7 @@
   "ref": "historial",
   "descuento": 19,
   "minimo_historico": true,
-  "visto": "2026-12-27T13:18:27.029344+00:00",
+  "visto": "2026-12-28T01:18:52.309125+00:00",
   "desde": "2026-12-26",
   "historial": [
    [
