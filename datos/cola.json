@@ -43,6 +43,41 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "75699",
+  "titulo": "Atlas Fallen",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-75699)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fatlas-fallen%2F75699)",
+  "precio_antes": 52.95,
+  "imagen": "https://static.xtralife.com/conversions/7DC4-XWZ9411236-fullhd_w1920_h1080_q75-atlasfallenps5-1666624479.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "3512899959200",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ebae752b",
+  "slug": "atlas-fallen-ebae752b",
+  "fotos": [
+   "https://assets.wakkap.com/image/630dd55bcafe8c0010983c54/atlasfallen-gen9-pack2d-ps5-pegi.png"
+  ],
+  "precio_ref": 52.95,
+  "ref": "pvp",
+  "descuento": 62,
+  "minimo_historico": false,
+  "visto": "2026-12-28T13:03:41.109555+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ]
+  ],
+  "ahorro": 32.96,
+  "puntos": 218.6
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "76623",
   "titulo": "Clive 'n' Wrench",
   "precio": 11.99,
@@ -8090,7 +8125,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-28T01:03:32.848469+00:00",
+  "visto": "2026-12-28T13:03:41.042778+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -11373,48 +11408,6 @@
    [
     "2026-12-21",
     19.99
-   ]
-  ],
-  "ahorro": 15.0,
-  "puntos": 119.2
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "7350002934340",
-  "titulo": "Frogun Deluxe Edition Switch (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547126&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/195676-specific_photo1.jpg?20251125162232",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "7350002934340",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d1d733d2",
-  "slug": "frogun-deluxe-edition-switch-sp-d1d733d2",
-  "fotos": [
-   "https://static.xtralife.com/conversions/JQC5-8WN2474568-fullhd_w1920_h1080_q75-switchfrogun-1705313536.png"
-  ],
-  "precio_ref": 34.95,
-  "ref": "tienda",
-  "descuento": 43,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    34.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-28T08:48:25.882379+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    19.95
    ]
   ],
   "ahorro": 15.0,
@@ -66646,7 +66639,7 @@
   "ref": "historial",
   "descuento": 26,
   "minimo_historico": true,
-  "visto": "2026-12-28T01:03:33.257906+00:00",
+  "visto": "2026-12-28T13:03:41.449033+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
