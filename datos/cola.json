@@ -3992,6 +3992,38 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "26533",
+  "titulo": "Hello Neighbor: Hide and Seek",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-26533)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fhello-neighbor-hide-and-seek%2F26533)",
+  "precio_antes": 39.95,
+  "imagen": "https://static.xtralife.com/conversions/ED9C-WJNX70497-fullhd_w1920_h1080_q75-swhene-26533-5060146466813-hello-neighbor-hide-and-seek-1548161769.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5060146466813",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0518d983",
+  "slug": "hello-neighbor-hide-and-seek-0518d983",
+  "precio_ref": 39.95,
+  "ref": "pvp",
+  "descuento": 50,
+  "minimo_historico": false,
+  "visto": "2026-12-28T15:04:19.836699+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ]
+  ],
+  "ahorro": 19.96,
+  "puntos": 152.1
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "83234",
   "titulo": "Sea of Stars",
   "precio": 19.99,
@@ -17836,70 +17868,6 @@
   ],
   "ahorro": 19.0,
   "puntos": 104.9
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1575833",
-  "titulo": "Teclado gaming - Corsair K65 PLUS WIRELESS, USB, Teclas iluminadas, 75% Tamaño, Plateado y Gris oscuro",
-  "precio": 105.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1575833)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_teclado-gaming-corsair-k65-plus-wireless-usb-teclas-iluminadas-75percent-tamano-plateado-y-gris-oscuro-1575833.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_141967483/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0840006667278",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "925cc6c0",
-  "slug": "teclado-gaming-corsair-k65-plus-wireless-usb-teclas-iluminad-925cc6c0",
-  "precio_ref": 146.0,
-  "ref": "historial",
-  "descuento": 28,
-  "minimo_historico": true,
-  "visto": "2026-12-28T13:33:40.435295+00:00",
-  "desde": "2026-12-28",
-  "historial": [
-   [
-    "2026-12-07",
-    159.0
-   ],
-   [
-    "2026-12-13",
-    131.4
-   ],
-   [
-    "2026-12-15",
-    159.0
-   ],
-   [
-    "2026-12-23",
-    146.0
-   ],
-   [
-    "2026-12-24",
-    149.0
-   ],
-   [
-    "2026-12-24",
-    146.0
-   ],
-   [
-    "2026-12-26",
-    108.0
-   ],
-   [
-    "2026-12-26",
-    109.99
-   ],
-   [
-    "2026-12-28",
-    105.0
-   ]
-  ],
-  "ahorro": 41.0,
-  "puntos": 104.7
  },
  {
   "tienda": "TodoConsolas",
