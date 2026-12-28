@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "69663",
+  "titulo": "Uncharted Legacy of Thieves Collection",
+  "precio": 20.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-69663)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Funcharted-legacy-of-thieves-collection%2F69663)",
+  "precio_antes": 46.95,
+  "imagen": "https://static.xtralife.com/conversions/WJCQ-150P364691-fullhd_w1920_h1080_q75-ps5-uncharted-legacy-col-1639060910.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "0711719791690",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6a372a3c",
+  "slug": "uncharted-legacy-of-thieves-collection-6a372a3c",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_89628025/fee_1500_1500_png",
+   "https://assets.wakkap.com/image/61c09bc0cd13ca000ca3dc2c/ps5sucl-1.jpeg"
+  ],
+  "precio_ref": 46.95,
+  "ref": "pvp",
+  "descuento": 55,
+  "otras": [
+   [
+    "Wakkap",
+    22.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-28T02:03:30.968874+00:00",
+  "desde": "2026-12-24",
+  "ahorro": 26.0,
+  "puntos": 181.3,
+  "publicado": "2026-12-28T12:01:12.657488+01:00"
+ },
+ {
   "tienda": "Instant Gaming",
   "id_tienda": "14275",
   "titulo": "Arkanoid Eternal Battle - XBOX One & XBOX Series X|S",
@@ -18520,32 +18557,5 @@
   "ahorro": 13.36,
   "puntos": 98.6,
   "publicado": "2026-12-14T13:33:23.209969+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1503676",
-  "titulo": "Ratón gaming - SteelSeries Aerox 3 White, Por cable, 8500 CPI, Óptico, USB-C, AquaBarrier, IP54, Blanco",
-  "precio": 23.13,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1503676)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-steelseries-aerox-3-white-por-cable-8500-cpi-optico-usb-c-aquabarrier-ip54-blanco-1503676.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_90407925/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5707119043212",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6d5b2436",
-  "slug": "raton-gaming-steelseries-aerox-3-white-por-cable-8500-cpi-op-6d5b2436",
-  "precio_ref": 36.49,
-  "ref": "historial",
-  "descuento": 37,
-  "minimo_historico": true,
-  "visto": "2026-12-14T09:18:11.349740+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 13.36,
-  "puntos": 98.6,
-  "publicado": "2026-12-14T13:20:39.273476+01:00"
  }
 ]
