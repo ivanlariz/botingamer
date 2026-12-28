@@ -323,8 +323,121 @@
  ],
  "listas": [
   {
-   "titulo": "SNES",
+   "titulo": "XBOX",
    "juegos": [
+    {
+     "id": "PO12163",
+     "nombre": "Tomb Raider legend Xbox",
+     "edicion": "española",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "Xbox",
+     "url": "https://www.awin1.com/pclick.php?p=44363225591&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=41415",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/10751-specific_photo1.png?00000000000000",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO11447",
+     "nombre": "Artic Thunder Xbox",
+     "edicion": "española",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "Xbox",
+     "url": "https://www.awin1.com/pclick.php?p=47169729913&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=40450",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/20205-specific_photo1.jpeg?00000000000000",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO32638",
+     "nombre": "MTX MotoTrax Xbox",
+     "edicion": "española",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "Xbox",
+     "url": "https://www.awin1.com/pclick.php?p=47300525433&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=143899",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/44046-specific_photo1.jpg?20240611141735",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO9761",
+     "nombre": "Men Of Valor Xbox",
+     "edicion": "española",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "Xbox",
+     "url": "https://www.awin1.com/pclick.php?p=44077204678&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=58783",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/38105-specific_photo1.jpg?20210827134920",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO6594",
+     "nombre": "Piratas del Caribe Xbox",
+     "edicion": "española",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "Xbox",
+     "url": "https://www.awin1.com/pclick.php?p=46973310910&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=39521",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/36045-specific_photo1.jpg?00000000000000",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO9570",
+     "nombre": "Burnout Xbox",
+     "edicion": "española",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "Xbox",
+     "url": "https://www.awin1.com/pclick.php?p=44614672529&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=41367",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/11143-specific_photo1.png?00000000000000",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO15171",
+     "nombre": "Wreckless The Yakuza Missions Xbox",
+     "edicion": "española",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "Xbox",
+     "url": "https://www.awin1.com/pclick.php?p=47300525426&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=40696",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/17661-specific_photo1.jpg?20260119145040",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO36067",
+     "nombre": "Driv3r Xbox",
+     "edicion": "inglesa",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "Xbox",
+     "url": "https://www.awin1.com/pclick.php?p=44215031845&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=120863",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/11894-specific_photo1.png?20230901092638",
+     "categoria": "Videojuego"
+    }
+   ]
+  },
+  {
+   "titulo": "RETRO",
+   "juegos": [
+    {
+     "id": "PO36055",
+     "nombre": "Unreal Championship Xbox",
+     "edicion": "inglesa",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "Xbox",
+     "url": "https://www.awin1.com/pclick.php?p=44416179939&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=182944",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/47912-specific_photo1.jpg?20251006115716",
+     "categoria": "Videojuego"
+    },
     {
      "id": "PO218560",
      "nombre": "Super Shogi Chess SNES",
@@ -337,6 +450,83 @@
      "imagen": "https://images.todoconsolas.com/specific_photos/1600/245241-specific_photo1.jpg?20250912140145",
      "categoria": "Videojuego"
     },
+    {
+     "id": "PO241892",
+     "nombre": "Mega Games 1 Super Hang On / Columns / World Cup Italia 90 Mega Drive",
+     "edicion": "española",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "Mega Drive",
+     "url": "https://www.awin1.com/pclick.php?p=45231899053&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=206540",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/271000-specific_photo1.jpg?20260625175745",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO222188",
+     "nombre": "Virtua Fighter CG Portrait Series Sega Saturn",
+     "edicion": "japonesa",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "Sega Saturn",
+     "url": "https://www.awin1.com/pclick.php?p=42920139581&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=184629",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/249112-specific_photo1.jpg?20251021100836",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO231117",
+     "nombre": "Jonah Lomu Rugby PSX",
+     "edicion": "francesa",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "PSX",
+     "url": "https://www.awin1.com/pclick.php?p=43943637466&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=194007",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/258906-specific_photo1.jpg?20260209133747",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO255752",
+     "nombre": "Pit-Fighter GB",
+     "edicion": "americana",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "Game Boy",
+     "url": "https://www.awin1.com/pclick.php?p=47189198093&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=219558",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/286475-specific_photo1.jpg?20261218124546",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO41123",
+     "nombre": "Super Kick OFF GG",
+     "edicion": "española",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "GameGear",
+     "url": "https://www.awin1.com/pclick.php?p=41738931296&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=32790",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/53452-specific_photo1.jpg?00000000000000",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO8228",
+     "nombre": "Harry Potter Quidditch Copa del Mundo GC",
+     "edicion": "española",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "GameCube",
+     "url": "https://www.awin1.com/pclick.php?p=45765550252&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=37102",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/10928-specific_photo1.jpg?20260423125516",
+     "categoria": "Videojuego"
+    }
+   ]
+  },
+  {
+   "titulo": "SNES",
+   "juegos": [
     {
      "id": "PO245793",
      "nombre": "Downtown Nekketsu Baseball SNES",
@@ -419,6 +609,18 @@
      "url": "https://www.awin1.com/pclick.php?p=46356172778&a=1306523&m=106903",
      "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=22148",
      "imagen": "https://images.todoconsolas.com/specific_photos/1600/49118-specific_photo3.jpg?20260806122445",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO46578",
+     "nombre": "Super Power League 2 SNES",
+     "edicion": "japonesa",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "SNES",
+     "url": "https://www.awin1.com/pclick.php?p=42069843013&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=178173",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/59321-specific_photo1.jpg?20250812133500",
      "categoria": "Videojuego"
     }
    ]
