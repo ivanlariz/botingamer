@@ -335,9 +335,126 @@
    "ref": 54.95,
    "rebaja": 78,
    "usado": true
+  },
+  {
+   "id": "PO250063",
+   "nombre": "Sword Art Online Fractured Daydream PS5",
+   "edicion": "inglesa",
+   "precio": 19.95,
+   "canal": "principal",
+   "plataforma": "PS5",
+   "url": "https://www.awin1.com/pclick.php?p=46276899532&a=1306523&m=106903",
+   "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=213810",
+   "imagen": "https://images.todoconsolas.com/specific_photos/1600/209417-specific_photo1.jpg?20261009142348",
+   "categoria": "Videojuego",
+   "tipo": "nuevo",
+   "ref": 61.95,
+   "rebaja": 68,
+   "usado": true
   }
  ],
  "listas": [
+  {
+   "titulo": "XBOX",
+   "juegos": [
+    {
+     "id": "PO10124",
+     "nombre": "Tao Feng Fist Of The Lotus Xbox",
+     "edicion": "española",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "Xbox",
+     "url": "https://www.awin1.com/pclick.php?p=46680819215&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=41416",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/10720-specific_photo1.png?00000000000000",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO1372",
+     "nombre": "Splinter Cell Pandora Tomorrow Xbox",
+     "edicion": "española",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "Xbox",
+     "url": "https://www.awin1.com/pclick.php?p=44108182742&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=1027",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/10761-specific_photo1.jpg?20251231114318",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO216680",
+     "nombre": "Counter Strike Classics Xbox",
+     "edicion": "francesa",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "Xbox",
+     "url": "https://www.awin1.com/pclick.php?p=45421538501&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=178864",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/126018-specific_photo1.jpg?20250819121911",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO9574",
+     "nombre": "Tom Clancy's Splinter Cell Xbox",
+     "edicion": "española",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "Xbox",
+     "url": "https://www.awin1.com/pclick.php?p=43786604253&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=22994",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/10937-specific_photo1.jpg?20260223131827",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO21808",
+     "nombre": "Mojo!! Xbox",
+     "edicion": "española",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "Xbox",
+     "url": "https://www.awin1.com/pclick.php?p=43646097166&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=103511",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/28376-specific_photo1.jpg?20230104114855",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO28397",
+     "nombre": "Halo 2 Xbox",
+     "edicion": "inglesa",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "Xbox",
+     "url": "https://www.awin1.com/pclick.php?p=47061351856&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=36255",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/38857-specific_photo1.jpg?20250821123932",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO59905",
+     "nombre": "Cabela Dangerous Hunts Xbox",
+     "edicion": "inglesa",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "Xbox",
+     "url": "https://www.awin1.com/pclick.php?p=46981481559&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=8289",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/74186-specific_photo1.jpg?00000000000000",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO6012",
+     "nombre": "Moto GP Ultimate Racing Technology 2 Xbox",
+     "edicion": "española",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "Xbox",
+     "url": "https://www.awin1.com/pclick.php?p=44614672104&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=1197",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/11290-specific_photo1.png?00000000000000",
+     "categoria": "Videojuego"
+    }
+   ]
+  },
   {
    "titulo": "RETRO",
    "juegos": [
