@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3701529506208",
+  "titulo": "Arsene Lupin Once a Thief Switch (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46680819008&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/206511-specific_photo1.jpg?20261124162828",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "3701529506208",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "406bf859",
+  "slug": "arsene-lupin-once-a-thief-switch-sp-406bf859",
+  "fotos": [
+   "https://static.xtralife.com/conversions/7DC7-044K511630-fullhd_w1920_h1080_q75-arsenelupinswitch-1716798114.png"
+  ],
+  "precio_ref": 34.95,
+  "ref": "tienda",
+  "descuento": 43,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-28T20:48:38.024037+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 15.0,
+  "puntos": 119.2,
+  "publicado": "2026-12-28T23:18:28.211038+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "90403",
   "titulo": "Looney Tunes: Wacky World of Sports",
@@ -18695,39 +18732,5 @@
   "ahorro": 14.0,
   "puntos": 69.4,
   "publicado": "2026-12-14T19:26:05.690119+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1595257",
-  "titulo": "Ratón gaming - Krom Klever, Inalámbrico, 10.000 ppp, 6 botones, Sensor óptico Pixart PMW3325 de gran precisión, Blanco",
-  "precio": 18.1,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1595257)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-krom-klever-inalambrico-10000-ppp-6-botones-sensor-optico-pixart-pmw3325-de-gran-precision-blanco-1595257.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_151905581/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8436587974946",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "55c8db25",
-  "slug": "raton-gaming-krom-klever-inalambrico-10-000-ppp-6-botones-se-55c8db25",
-  "precio_ref": 33.83,
-  "ref": "tienda",
-  "descuento": 46,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    33.83
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-14T17:33:10.440888+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 15.73,
-  "puntos": 129.6,
-  "publicado": "2026-12-14T19:17:57.558423+01:00"
  }
 ]
