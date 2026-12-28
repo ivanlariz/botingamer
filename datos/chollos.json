@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_60c23ddf45fe54000d28b5bd",
+  "titulo": "Battlefield 2042 - PS4 - Standard",
+  "precio": 19.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998480397&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/60c23dde45fe54000d28b5bc/ps4sb42.jpeg",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "5030932124883",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "79179843",
+  "slug": "battlefield-2042-ps4-standard-79179843",
+  "fotos": [
+   "https://static.xtralife.com/conversions/1MCQ-JXK4354584-fullhd_w1920_h1080_q75-ps4battlefield2042-1636101396.png"
+  ],
+  "precio_ref": 34.95,
+  "ref": "tienda",
+  "descuento": 43,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-28T07:03:26.100407+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 15.05,
+  "puntos": 119.4,
+  "publicado": "2026-12-28T12:18:30.617861+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "69663",
   "titulo": "Uncharted Legacy of Thieves Collection",
@@ -18530,32 +18567,5 @@
   "ahorro": 132.87,
   "puntos": 83.2,
   "publicado": "2026-12-14T13:35:45.271803+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1543758",
-  "titulo": "Ratón gaming - SteelSeries Aerox 3, Por cable, 8500 dpi, Ergonómico, Multicolor",
-  "precio": 23.13,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1543758)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-steel-series-aerox-3-por-cable-8500-dpi-ergonomico-multicolor-1543758.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_100445832/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5707119047548",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "dd9f824a",
-  "slug": "raton-gaming-steelseries-aerox-3-por-cable-8500-dpi-ergonomi-dd9f824a",
-  "precio_ref": 36.49,
-  "ref": "historial",
-  "descuento": 37,
-  "minimo_historico": true,
-  "visto": "2026-12-14T09:18:11.370661+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 13.36,
-  "puntos": 98.6,
-  "publicado": "2026-12-14T13:33:23.209969+01:00"
  }
 ]

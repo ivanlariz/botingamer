@@ -11199,48 +11199,6 @@
  },
  {
   "tienda": "Wakkap",
-  "id_tienda": "pv_60c23ddf45fe54000d28b5bd",
-  "titulo": "Battlefield 2042 - PS4 - Standard",
-  "precio": 19.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998480397&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/60c23dde45fe54000d28b5bc/ps4sb42.jpeg",
-  "categoria": "game",
-  "plataforma": "PS4",
-  "ean": "5030932124883",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "79179843",
-  "slug": "battlefield-2042-ps4-standard-79179843",
-  "fotos": [
-   "https://static.xtralife.com/conversions/1MCQ-JXK4354584-fullhd_w1920_h1080_q75-ps4battlefield2042-1636101396.png"
-  ],
-  "precio_ref": 34.95,
-  "ref": "tienda",
-  "descuento": 43,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    34.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-28T07:03:26.100407+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    19.9
-   ]
-  ],
-  "ahorro": 15.05,
-  "puntos": 119.4
- },
- {
-  "tienda": "Wakkap",
   "id_tienda": "pv_62ab1aebd61a8b001772ae73",
   "titulo": "Potion Permit - PS5 - Standard",
   "precio": 19.9,
