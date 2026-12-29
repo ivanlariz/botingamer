@@ -1,6 +1,49 @@
 [
  {
   "tienda": "Xtralife",
+  "id_tienda": "105614",
+  "titulo": "Battlefield 6",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105614)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fbattlefield-6%2F105614)",
+  "precio_antes": 54.95,
+  "imagen": "https://static.xtralife.com/conversions/5RCJ-W7RZ656733-fullhd_w1920_h1080_q75-battlefied6-xx-1754033739.png",
+  "categoria": "Juegos",
+  "plataforma": "Xbox Series",
+  "ean": "5030941125406",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8b00f9d0",
+  "slug": "battlefield-6-8b00f9d0",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_159404978/fee_1500_1500_png"
+  ],
+  "precio_ref": 54.95,
+  "ref": "pvp",
+  "descuento": 64,
+  "minimo_historico": true,
+  "visto": "2026-12-29T18:50:11.280795+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    26.95
+   ],
+   [
+    "2026-12-07",
+    54.95
+   ],
+   [
+    "2026-12-21",
+    19.99
+   ]
+  ],
+  "ahorro": 34.96,
+  "puntos": 229.3
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "81490",
   "titulo": "Overpass 2",
   "precio": 19.99,
@@ -25877,38 +25920,6 @@
    ],
    [
     "2026-12-25",
-    12.39
-   ]
-  ],
-  "ahorro": 8.26,
-  "puntos": 89.0
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0FDVFQCFR",
-  "titulo": "Turtle Beach Airlite Fit Cascos con cable para Nintendo Switch 2",
-  "precio": 12.39,
-  "url_afiliado": "https://www.amazon.es/dp/B0FDVFQCFR?tag=botingamer-21",
-  "precio_antes": 20.65,
-  "imagen": "https://m.media-amazon.com/images/I/71Uhz4zbmZL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "351d741c",
-  "slug": "turtle-beach-airlite-fit-cascos-con-cable-para-nintendo-swit-351d741c",
-  "precio_ref": 20.65,
-  "ref": "pvp",
-  "descuento": 40,
-  "minimo_historico": false,
-  "visto": "2026-12-29T14:50:25.830637+00:00",
-  "desde": "2026-12-28",
-  "historial": [
-   [
-    "2026-12-28",
     12.39
    ]
   ],
@@ -58091,6 +58102,38 @@
   "puntos": 54.1
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B00SAYCXWG",
+  "titulo": "HyperX KHX-HSCP-RD Cloud II - Cascos de Gaming para PC/PS4/Mac, Negro/Rojo",
+  "precio": 56.07,
+  "url_afiliado": "https://www.amazon.es/dp/B00SAYCXWG?tag=botingamer-21",
+  "precio_antes": 70.0,
+  "imagen": "https://m.media-amazon.com/images/I/71ltsViEA8L._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "PS4",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4954c2dc",
+  "slug": "hyperx-khx-hscp-rd-cloud-ii-cascos-de-gaming-para-pc-ps4-mac-4954c2dc",
+  "precio_ref": 70.0,
+  "ref": "pvp",
+  "descuento": 20,
+  "minimo_historico": false,
+  "visto": "2026-12-29T18:50:11.569419+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-29",
+    56.07
+   ]
+  ],
+  "ahorro": 13.93,
+  "puntos": 54.1
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "22329",
   "titulo": "Red Dead Redemption 2",
@@ -73168,6 +73211,38 @@
   "historial": [
    [
     "2026-12-26",
+    33.05
+   ]
+  ],
+  "ahorro": 8.26,
+  "puntos": 44.5
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0DSWGPHB4",
+  "titulo": "GXTrust Forta Cascos PS5 Licencia Oficial para PlayStation 5, Rosado",
+  "precio": 33.05,
+  "url_afiliado": "https://www.amazon.es/dp/B0DSWGPHB4?tag=botingamer-21",
+  "precio_antes": 41.31,
+  "imagen": "https://m.media-amazon.com/images/I/71x3qKtxlHL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ac474c18",
+  "slug": "gxtrust-forta-cascos-ps5-licencia-oficial-para-playstation-5-ac474c18",
+  "precio_ref": 41.31,
+  "ref": "pvp",
+  "descuento": 20,
+  "minimo_historico": false,
+  "visto": "2026-12-29T18:50:11.569574+00:00",
+  "desde": "2026-12-25",
+  "historial": [
+   [
+    "2026-12-25",
     33.05
    ]
   ],

@@ -1,5 +1,32 @@
 [
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0FDVFQCFR",
+  "titulo": "Turtle Beach Airlite Fit Cascos con cable para Nintendo Switch 2",
+  "precio": 12.39,
+  "url_afiliado": "https://www.amazon.es/dp/B0FDVFQCFR?tag=botingamer-21",
+  "precio_antes": 20.65,
+  "imagen": "https://m.media-amazon.com/images/I/71Uhz4zbmZL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "351d741c",
+  "slug": "turtle-beach-airlite-fit-cascos-con-cable-para-nintendo-swit-351d741c",
+  "precio_ref": 20.65,
+  "ref": "pvp",
+  "descuento": 40,
+  "minimo_historico": false,
+  "visto": "2026-12-29T14:50:25.830637+00:00",
+  "desde": "2026-12-28",
+  "ahorro": 8.26,
+  "puntos": 89.0,
+  "publicado": "2026-12-29T19:50:13.881044+01:00"
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_675850e1b848880015595d4e",
   "titulo": "Banishers Ghosts of New Eden - PS5 - Standard - UK",
@@ -18858,43 +18885,5 @@
   "ahorro": 16.93,
   "puntos": 121.2,
   "publicado": "2026-12-15T12:15:58.309395+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1554193",
-  "titulo": "PS5 Los Pitufos 2 : The Prisoner of the Green Stone",
-  "precio": 8.26,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1554193)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-los-pitufos-2-the-prisoner-of-the-green-stone-1554193.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_106187557/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3701529505720",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "260e1541",
-  "slug": "ps5-los-pitufos-2-the-prisoner-of-the-green-stone-260e1541",
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 58,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ],
-   [
-    "Xtralife",
-    22.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-15T01:49:13.367284+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 11.64,
-  "puntos": 147.1,
-  "publicado": "2026-12-15T12:03:37.933404+01:00"
  }
 ]
