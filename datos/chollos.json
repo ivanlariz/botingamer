@@ -1,5 +1,47 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5055060988893",
+  "titulo": "Street Fighter 6 Collectors Edition PS4 (SP)",
+  "precio": 119.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546580&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/176312-specific_photo1.jpg?20251230145933",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "5055060988893",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f9373755",
+  "slug": "street-fighter-6-collectors-edition-ps4-sp-f9373755",
+  "fotos": [
+   "https://static.xtralife.com/conversions/WJCQ-P4Z4446334-fullhd_w1920_h1080_q75-streetfighter6collectorportada-1681989282.png",
+   "https://assets.wakkap.com/image/63db8e56329c672a75e9351a/sf6-ps4-packshot-3d-spaita.jpg"
+  ],
+  "precio_ref": 169.9,
+  "ref": "tienda",
+  "descuento": 29,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    169.9
+   ],
+   [
+    "Xtralife",
+    199.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T08:50:07.675039+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 49.95,
+  "puntos": 114.0,
+  "publicado": "2026-12-29T17:03:34.988102+01:00"
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1625690",
   "titulo": "Nintendo Switch 2 Bluey's Happy Snaps Ed. Deluxe (Game Key Card)",
@@ -18820,42 +18862,5 @@
   "ahorro": 68.78,
   "puntos": 161.3,
   "publicado": "2026-12-15T11:19:00.163623+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1519596",
-  "titulo": "PS4 Gran Turismo 7",
-  "precio": 23.88,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1519596)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-gran-turismo-7-1519596.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_87723552/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS4",
-  "ean": "0711719764298",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7f728c8a",
-  "slug": "ps4-gran-turismo-7-7f728c8a",
-  "precio_ref": 59.9,
-  "ref": "historial",
-  "descuento": 60,
-  "otras": [
-   [
-    "Wakkap",
-    37.9
-   ],
-   [
-    "Xtralife",
-    59.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-15T01:49:13.352089+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 36.02,
-  "puntos": 216.7,
-  "publicado": "2026-12-15T11:03:42.102509+01:00"
  }
 ]
