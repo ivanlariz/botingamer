@@ -63902,8 +63902,7 @@
   "clave": "7816ba11",
   "slug": "wanderstop-7816ba11",
   "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175964696/fee_1500_1500_png",
-   "https://images.todoconsolas.com/specific_photos/1600/267376-specific_photo1.jpg?20260512095032"
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175964696/fee_1500_1500_png"
   ],
   "precio_ref": 46.95,
   "ref": "pvp",
@@ -68951,6 +68950,56 @@
    ],
    [
     "2026-12-16",
+    29.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 46.1
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635624581",
+  "titulo": "Mortal Shell II PS5 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44372449931&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/263731-specific_photo1.jpg?20260709084726",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635624581",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d171c372",
+  "slug": "mortal-shell-ii-ps5-sp-d171c372",
+  "fotos": [
+   "https://static.xtralife.com/conversions/3MC2-N7N1695487-fullhd_w1920_h1080_q75-ps5mortalshell2-1774877017.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_173971470/fee_1500_1500_png"
+  ],
+  "precio_ref": 37.95,
+  "ref": "historial",
+  "descuento": 21,
+  "otras": [
+   [
+    "Xtralife",
+    32.95
+   ],
+   [
+    "MediaMarkt",
+    36.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-29T14:53:40.211125+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-14",
+    37.95
+   ],
+   [
+    "2026-12-29",
     29.95
    ]
   ],
@@ -76961,52 +77010,6 @@
   "puntos": 41.7
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635628695",
-  "titulo": "Wanderstop Switch 2 (SP)",
-  "precio": 34.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=44726260469&a=1306523&m=106903",
-  "precio_antes": 42.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/267376-specific_photo1.jpg?20260512095032",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch 2",
-  "ean": "5056635628695",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "fb88b1c0",
-  "slug": "wanderstop-switch-2-sp-fb88b1c0",
-  "fotos": [
-   "https://static.xtralife.com/conversions/ZJCQ-J0M8702177-fullhd_w1920_h1080_q75-switchwanderstop-1778594813.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175964696/fee_1500_1500_png"
-  ],
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "otras": [
-   [
-    "Xtralife",
-    36.95
-   ],
-   [
-    "MediaMarkt",
-    39.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-29T14:33:13.493691+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    34.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 41.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "67395",
   "titulo": "Figura Egg Attack Star Wars The Mandalorian",
@@ -81477,6 +81480,56 @@
    ]
   ],
   "ahorro": 7.95,
+  "puntos": 39.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "9120131604227",
+  "titulo": "Tides of Tomorrow PS5 (SP)",
+  "precio": 17.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43234162589&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/252387-specific_photo1.jpg?20251120115954",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "9120131604227",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e7c71bf5",
+  "slug": "tides-of-tomorrow-ps5-sp-e7c71bf5",
+  "fotos": [
+   "https://static.xtralife.com/conversions/QJCW-3YZM674339-fullhd_w1920_h1080_q75-tides-of-tomorrow-ps5-portada-1763720652.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_169026108/fee_1500_1500_png"
+  ],
+  "precio_ref": 22.95,
+  "ref": "historial",
+  "descuento": 22,
+  "otras": [
+   [
+    "MediaMarkt",
+    20.9
+   ],
+   [
+    "Wakkap",
+    26.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-29T14:53:40.186265+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-22",
+    22.95
+   ],
+   [
+    "2026-12-29",
+    17.95
+   ]
+  ],
+  "ahorro": 5.0,
   "puntos": 39.4
  },
  {
@@ -86076,6 +86129,52 @@
   "historial": [
    [
     "2026-12-22",
+    19.95
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 35.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8721161648802",
+  "titulo": "Unicorn Academy Island of Magic PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=45196736681&a=1306523&m=106903",
+  "precio_antes": 24.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/272042-specific_photo1.jpg?20260824123343",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8721161648802",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "88ca558b",
+  "slug": "unicorn-academy-island-of-magic-ps5-sp-88ca558b",
+  "fotos": [
+   "https://static.xtralife.com/conversions/KXCM-NZ44708414-fullhd_w1920_h1080_q75-ps5academiaunicornio-1782979091.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179682677/fee_1500_1500_png"
+  ],
+  "precio_ref": 24.95,
+  "ref": "pvp",
+  "descuento": 20,
+  "otras": [
+   [
+    "Xtralife",
+    27.95
+   ],
+   [
+    "MediaMarkt",
+    28.5
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T14:53:40.214003+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
     19.95
    ]
   ],
@@ -95048,48 +95147,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5060540771087",
-  "titulo": "Story of Seasons: Friends of Mineral Town PS4 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546553&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/134470-specific_photo1.jpg?20251230145343",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "5060540771087",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ac7d5e4d",
-  "slug": "story-of-seasons-friends-of-mineral-town-ps4-sp-ac7d5e4d",
-  "fotos": [
-   "https://assets.wakkap.com/image/60612737a19e3719726be2fc/story-of-seasons-switch.jpg"
-  ],
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-29T09:49:05.515101+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    24.95
-   ]
-  ],
-  "ahorro": 4.95,
-  "puntos": 30.3
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5060990240003",
   "titulo": "Indie Heroes Collection 2 28 Legacy Evercade (SP)",
   "precio": 24.95,
@@ -102806,7 +102863,8 @@
   "clave": "45e56ecd",
   "slug": "hotel-barcelona-45e56ecd",
   "fotos": [
-   "https://assets.wakkap.com/image/6880d0d0694f528d74759a4f/hotel-barcelona-ps5.jpg"
+   "https://assets.wakkap.com/image/6880d0d0694f528d74759a4f/hotel-barcelona-ps5.jpg",
+   "https://images.todoconsolas.com/specific_photos/1600/240890-specific_photo1.jpg?20260715140320"
   ],
   "precio_ref": 26.95,
   "ref": "pvp",
