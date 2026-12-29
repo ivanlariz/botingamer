@@ -14001,6 +14001,41 @@
   "puntos": 113.2
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5055277057504",
+  "titulo": "Sonic Racing CrossWorlds Switch 2 (SP)",
+  "precio": 39.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46321233587&a=1306523&m=106903",
+  "precio_antes": 61.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/256678-specific_photo1.jpg?20260114081712",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch 2",
+  "ean": "5055277057504",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ff57ae92",
+  "slug": "sonic-racing-crossworlds-switch-2-sp-ff57ae92",
+  "fotos": [
+   "https://static.xtralife.com/conversions/RJC8-P8KQ682511-fullhd_w1920_h1080_q75-switch2sonicracingcrossworlds-1768320408.png"
+  ],
+  "precio_ref": 61.95,
+  "ref": "pvp",
+  "descuento": 36,
+  "minimo_historico": false,
+  "visto": "2026-12-29T15:20:17.918807+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
+    39.95
+   ]
+  ],
+  "ahorro": 22.0,
+  "puntos": 112.9
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "71581",
   "titulo": "Beasties",
