@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-29T12:18:11.152749+00:00",
+ "cuando": "2026-12-29T12:33:33.811798+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 694,
+   "mediana": 700,
    "anuncios": 82
   },
   "PS5 Digital": {
-   "mediana": 650,
-   "anuncios": 24
+   "mediana": 700,
+   "anuncios": 20
   },
   "PS5 Pro": {
    "mediana": 1235,
-   "anuncios": 4
+   "anuncios": 8
   }
  },
  "anuncios": {
@@ -7861,6 +7861,66 @@
    "subido": 1798542135237,
    "segunda_mano": true,
    "detectado": "2026-12-29T11:33:49.235940+00:00"
+  },
+  "36e89xvy0v6d": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "36e89xvy0v6d",
+   "titulo": "Sony PlayStation 5 (PS5) con caja",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-con-caja-1339211387",
+   "ciudad": "La Fortuna",
+   "valoraciones": 6,
+   "ventas": 7,
+   "nota": null,
+   "subido": 1798547076241,
+   "segunda_mano": true,
+   "detectado": "2026-12-29T12:33:33.811798+00:00"
+  },
+  "w67x8ye0rwjx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67x8ye0rwjx",
+   "titulo": "Consola PlayStation 5 ps5",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1339211204",
+   "ciudad": "Sabadell",
+   "valoraciones": 110,
+   "ventas": 79,
+   "nota": null,
+   "subido": 1798547053249,
+   "segunda_mano": true,
+   "detectado": "2026-12-29T12:33:33.811798+00:00"
+  },
+  "nzxrd09xlpz2": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nzxrd09xlpz2",
+   "titulo": "PS5 Slim (PlayStation 5) con 2 Mandos",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-playstation-5-con-2-mandos-1339209830",
+   "ciudad": "Malpartida de Plasencia",
+   "valoraciones": 52,
+   "ventas": 63,
+   "nota": null,
+   "subido": 1798546851193,
+   "segunda_mano": true,
+   "detectado": "2026-12-29T12:33:33.811798+00:00"
+  },
+  "x6qvldngvqjy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "x6qvldngvqjy",
+   "titulo": "PS5 Slim Disco 1TB con dos Mandos",
+   "precio": 675.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-disco-1tb-con-dos-mandos-1339196142",
+   "ciudad": "Palma de Mallorca",
+   "valoraciones": 30,
+   "ventas": 15,
+   "nota": null,
+   "subido": 1798544702311,
+   "segunda_mano": true,
+   "detectado": "2026-12-29T12:33:33.811798+00:00"
   }
  }
 }
