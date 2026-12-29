@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-29T03:06:25.481572+00:00",
+ "cuando": "2026-12-29T03:18:52.518559+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 690,
-   "anuncios": 86
-  },
-  "PS5 Digital": {
-   "mediana": 650,
-   "anuncios": 18
+   "mediana": 680,
+   "anuncios": 85
   },
   "PS5 Pro": {
-   "mediana": 1150,
-   "anuncios": 6
+   "mediana": 1199,
+   "anuncios": 8
+  },
+  "PS5 Digital": {
+   "mediana": 648,
+   "anuncios": 18
   }
  },
  "anuncios": {
@@ -7792,6 +7792,21 @@
    "segunda_mano": true,
    "detectado": "2026-12-29T01:03:47.216626+00:00",
    "fuera": "2026-12-29T01:48:09.295946+00:00"
+  },
+  "36e89xwven6d": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "36e89xwven6d",
+   "titulo": "Consola PlayStation 5 (PS5) Blanca",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-blanca-1339082139",
+   "ciudad": "O Barco",
+   "valoraciones": 64,
+   "ventas": 8,
+   "nota": null,
+   "subido": 1798506380198,
+   "segunda_mano": true,
+   "detectado": "2026-12-29T03:18:52.518559+00:00"
   }
  }
 }
