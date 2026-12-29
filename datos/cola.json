@@ -42,6 +42,38 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "68620",
+  "titulo": "Call of Duty: Vanguard",
+  "precio": 29.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-68620)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcall-of-duty-vanguard%2F68620)",
+  "precio_antes": 64.95,
+  "imagen": "https://static.xtralife.com/conversions/MYC3-4NXJ344180-fullhd_w1920_h1080_q75-xsx-call-of-duty-vanguard-1629450030.png",
+  "categoria": "Juegos",
+  "plataforma": "Xbox Series",
+  "ean": "5030917295676",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8315c443",
+  "slug": "call-of-duty-vanguard-8315c443",
+  "precio_ref": 64.95,
+  "ref": "pvp",
+  "descuento": 54,
+  "minimo_historico": false,
+  "visto": "2026-12-29T09:33:28.341782+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    29.95
+   ]
+  ],
+  "ahorro": 35.0,
+  "puntos": 193.5
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "82609",
   "titulo": "ConnecTank Limited Edition",
   "precio": 16.99,
@@ -13110,63 +13142,6 @@
   ],
   "ahorro": 35.0,
   "puntos": 114.7
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1596167",
-  "titulo": "Nintendo Switch LEGO Los Increíbles (Código en la caja)",
-  "precio": 7.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1596167)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-lego-los-increibles-codigo-en-la-caja-1596167.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_151378412/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "5051893241143",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f09fd817",
-  "slug": "nintendo-switch-lego-los-increibles-codigo-en-la-caja-f09fd817",
-  "fotos": [
-   "https://static.xtralife.com/conversions/ED9C-W5PZ64854-fullhd_w1920_h1080_q75-ED9CW5PZ64854-original-portada25442-1537545533.png"
-  ],
-  "precio_ref": 16.45,
-  "ref": "historial",
-  "descuento": 51,
-  "otras": [
-   [
-    "Xtralife",
-    12.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-28T23:18:45.473022+00:00",
-  "desde": "2026-12-15",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ],
-   [
-    "2026-12-11",
-    7.99
-   ],
-   [
-    "2026-12-13",
-    16.45
-   ],
-   [
-    "2026-12-15",
-    19.9
-   ],
-   [
-    "2026-12-15",
-    7.99
-   ]
-  ],
-  "ahorro": 8.46,
-  "puntos": 114.6
  },
  {
   "tienda": "Xtralife",

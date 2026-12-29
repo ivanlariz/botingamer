@@ -1,5 +1,41 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1596167",
+  "titulo": "Nintendo Switch LEGO Los Increíbles (Código en la caja)",
+  "precio": 7.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1596167)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-lego-los-increibles-codigo-en-la-caja-1596167.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_151378412/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "5051893241143",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f09fd817",
+  "slug": "nintendo-switch-lego-los-increibles-codigo-en-la-caja-f09fd817",
+  "fotos": [
+   "https://static.xtralife.com/conversions/ED9C-W5PZ64854-fullhd_w1920_h1080_q75-ED9CW5PZ64854-original-portada25442-1537545533.png"
+  ],
+  "precio_ref": 16.45,
+  "ref": "historial",
+  "descuento": 51,
+  "otras": [
+   [
+    "Xtralife",
+    12.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-28T23:18:45.473022+00:00",
+  "desde": "2026-12-15",
+  "ahorro": 8.46,
+  "puntos": 114.6,
+  "publicado": "2026-12-29T10:33:30.320051+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "3701529517457",
   "titulo": "Bus Bound Deluxe Edition Xbox Series (SP)",
@@ -18720,39 +18756,5 @@
   "ahorro": 23.47,
   "puntos": 188.6,
   "publicado": "2026-12-14T20:48:52.495965+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1581356",
-  "titulo": "Auriculares gaming - Logitech G Pro X 2 Lightspeed + HS STAND, Inalámbrico, Bluetooth, Micrófono, 7.1 DTS, PC/PlayStation/Nintendo, Negro",
-  "precio": 148.75,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1581356)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-logitech-g-pro-x-2-lightspeed-hs-stand-inalambrico-bluetooth-microfono-71-dts-pcplaystationnintendo-negro-1581356.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_145332383/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5099206129429",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "532431a6",
-  "slug": "auriculares-gaming-logitech-g-pro-x-2-lightspeed-hs-stand-in-532431a6",
-  "precio_ref": 250.75,
-  "ref": "tienda",
-  "descuento": 41,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    250.75
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-14T17:33:10.419349+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 102.0,
-  "puntos": 190.0,
-  "publicado": "2026-12-14T20:33:43.136972+01:00"
  }
 ]
