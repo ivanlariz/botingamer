@@ -1,47 +1,5 @@
 [
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_675850e1b848880015595d4e",
-  "titulo": "Banishers Ghosts of New Eden - PS5 - Standard - UK",
-  "precio": 29.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998483722&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/64a69c4c00d239001044b9bb/banisher-pack2d-ps5-pegi.png",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "3512899966888",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3a2ce63d",
-  "slug": "banishers-ghosts-of-new-eden-ps5-standard-uk-3a2ce63d",
-  "fotos": [
-   "https://static.xtralife.com/conversions/MYCX-YWYM590251-fullhd_w1920_h1080_q75-banishers-ghosts-of-new-eden-cover-1729195386.png"
-  ],
-  "precio_ref": 68.95,
-  "ref": "tienda",
-  "descuento": 57,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    68.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-29T18:18:34.708703+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    29.9
-   ]
-  ],
-  "ahorro": 39.05,
-  "puntos": 210.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "81490",
   "titulo": "Overpass 2",
@@ -4690,6 +4648,38 @@
    ]
   ],
   "ahorro": 30.0,
+  "puntos": 147.7
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "73101",
+  "titulo": "Teenage Mutant Ninja Turtles: Shredder's Revenge Signature Edition  - CIAB",
+  "precio": 39.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-73101)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fteenage-mutant-ninja-turtles-shredders-revenge-signature-edition-ciab%2F73101)",
+  "precio_antes": 69.99,
+  "imagen": "https://static.xtralife.com/conversions/2MCP-8D7Q398740-fullhd_w1920_h1080_q75-pctmntsignature-1654867617.png",
+  "categoria": "Juegos",
+  "plataforma": "PC",
+  "ean": "5060264377824",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3b458dfa",
+  "slug": "teenage-mutant-ninja-turtles-shredder-s-revenge-signature-ed-3b458dfa",
+  "precio_ref": 69.99,
+  "ref": "pvp",
+  "descuento": 43,
+  "minimo_historico": false,
+  "visto": "2026-12-29T18:33:54.176478+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    39.95
+   ]
+  ],
+  "ahorro": 30.04,
   "puntos": 147.7
  },
  {
