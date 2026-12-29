@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-29T11:18:43.665736+00:00",
+ "cuando": "2026-12-29T11:33:49.235940+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 650,
-   "anuncios": 80
-  },
-  "PS5 Pro": {
-   "mediana": 1160,
-   "anuncios": 4
+   "mediana": 694,
+   "anuncios": 82
   },
   "PS5 Digital": {
-   "mediana": 675,
-   "anuncios": 28
+   "mediana": 650,
+   "anuncios": 24
+  },
+  "PS5 Pro": {
+   "mediana": 1235,
+   "anuncios": 4
   }
  },
  "anuncios": {
@@ -6564,7 +6564,8 @@
    "nota": null,
    "subido": 1798458178791,
    "segunda_mano": true,
-   "detectado": "2026-12-28T11:48:45.714240+00:00"
+   "detectado": "2026-12-28T11:48:45.714240+00:00",
+   "fuera": "2026-12-29T11:33:49.235940+00:00"
   },
   "4z40ognn8r6y": {
    "tienda": "Wallapop",
@@ -7995,6 +7996,36 @@
    "subido": 1798541156445,
    "segunda_mano": true,
    "detectado": "2026-12-29T11:03:27.278948+00:00"
+  },
+  "wzyye5qwgvz5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzyye5qwgvz5",
+   "titulo": "Pack PS5 1TB y Auriculares Astro A50",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/pack-ps5-1tb-y-auriculares-astro-a50-1339183044",
+   "ciudad": "Sant Jordi de Ses Salines",
+   "valoraciones": 5,
+   "ventas": 4,
+   "nota": null,
+   "subido": 1798542695641,
+   "segunda_mano": true,
+   "detectado": "2026-12-29T11:33:49.235940+00:00"
+  },
+  "qjw2lpqvywjo": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjw2lpqvywjo",
+   "titulo": "PS5 (PlayStation 5) 825GB con 2 Mandos y Juegos",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-825gb-con-2-mandos-y-juegos-1339179329",
+   "ciudad": "Parets del Vallès",
+   "valoraciones": 13,
+   "ventas": 3,
+   "nota": null,
+   "subido": 1798542135237,
+   "segunda_mano": true,
+   "detectado": "2026-12-29T11:33:49.235940+00:00"
   }
  }
 }

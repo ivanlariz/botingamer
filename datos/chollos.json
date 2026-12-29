@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1621878",
+  "titulo": "Monitor gaming - Gigabyte MO27U2, 27\" UHD 4K, 240 Hz, 0.03 ms, OLED, Altavoces integrados, Altura ajustable, VESA DisplayHDR True Black 400, Negro",
+  "precio": 599.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1621878)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-gigabyte-mo27u2-27-uhd-4k-240-hz-003-ms-oled-altura-ajustable-vesa-displayhdr-true-black-400-negro-1621878.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_171977118/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "4719331864095",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "866a63b6",
+  "slug": "monitor-gaming-gigabyte-mo27u2-27-uhd-4k-240-hz-0-03-ms-oled-866a63b6",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4834134/20VM0-MO27U2BT-1EKR_IMG_DEF.jpg?v=639337863257900000"
+  ],
+  "precio_ref": 789.27,
+  "ref": "tienda",
+  "descuento": 24,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    789.27
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-29T11:18:58.927624+00:00",
+  "desde": "2026-12-28",
+  "ahorro": 190.27,
+  "puntos": 126.1,
+  "publicado": "2026-12-29T12:34:10.226757+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "68620",
   "titulo": "Call of Duty: Vanguard",
@@ -18760,38 +18797,5 @@
   "ahorro": 30.54,
   "puntos": 224.3,
   "publicado": "2026-12-14T22:49:25.243736+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1536838",
-  "titulo": "PS4 God of War Ragnarök",
-  "precio": 23.88,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1536838)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-god-of-war-ragnarok-1536838.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_95614840/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS4",
-  "ean": "0711719408598",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "335da1a0",
-  "slug": "ps4-god-of-war-ragnarok-335da1a0",
-  "precio_ref": 63.99,
-  "ref": "historial",
-  "descuento": 63,
-  "otras": [
-   [
-    "Wakkap",
-    24.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-14T13:48:31.628750+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 40.11,
-  "puntos": 234.1,
-  "publicado": "2026-12-14T22:18:41.868320+01:00"
  }
 ]
