@@ -79,6 +79,48 @@
   "puntos": 182.4
  },
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_64b535acfad7b300156e9e43",
+  "titulo": "EA Sports FC 24 - PS5 - Standard",
+  "precio": 9.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998483777&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/64b53584fad7b300156e9e3f/ps4se24.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "5035225125110",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e846e885",
+  "slug": "ea-sports-fc-24-ps5-standard-e846e885",
+  "fotos": [
+   "https://static.xtralife.com/conversions/7DC4-6NY2457977-fullhd_w1920_h1080_q75-ps5fc24-1689274011.png"
+  ],
+  "precio_ref": 26.95,
+  "ref": "tienda",
+  "descuento": 63,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    26.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T22:34:04.237047+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    9.9
+   ]
+  ],
+  "ahorro": 17.05,
+  "puntos": 182.3
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "82609",
   "titulo": "ConnecTank Limited Edition",
