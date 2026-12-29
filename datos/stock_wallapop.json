@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-29T10:52:13.165384+00:00",
+ "cuando": "2026-12-29T11:03:27.278948+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 650,
-   "anuncios": 86
-  },
-  "PS5 Digital": {
-   "mediana": 655,
-   "anuncios": 20
+   "anuncios": 80
   },
   "PS5 Pro": {
-   "mediana": 1050,
-   "anuncios": 6
+   "mediana": 1160,
+   "anuncios": 4
+  },
+  "PS5 Digital": {
+   "mediana": 675,
+   "anuncios": 28
   }
  },
  "anuncios": {
@@ -7964,6 +7964,36 @@
    "subido": 1798538497609,
    "segunda_mano": true,
    "detectado": "2026-12-29T10:25:25.513870+00:00"
+  },
+  "pj9nd5vn9oze": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pj9nd5vn9oze",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1339176837",
+   "ciudad": "San Medel",
+   "valoraciones": 9,
+   "ventas": 6,
+   "nota": null,
+   "subido": 1798541739915,
+   "segunda_mano": true,
+   "detectado": "2026-12-29T11:03:27.278948+00:00"
+  },
+  "wzyye5ql05z5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "wzyye5ql05z5",
+   "titulo": "PS5 Slim Digital 1TB (PlayStation 5)",
+   "precio": 629.9,
+   "url": "https://es.wallapop.com/item/ps5-slim-digital-1tb-playstation-5-1339173268",
+   "ciudad": "Gandía",
+   "valoraciones": 548,
+   "ventas": 1354,
+   "nota": null,
+   "subido": 1798541156445,
+   "segunda_mano": true,
+   "detectado": "2026-12-29T11:03:27.278948+00:00"
   }
  }
 }
