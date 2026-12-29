@@ -1,6 +1,52 @@
 [
  {
   "tienda": "Xtralife",
+  "id_tienda": "84082",
+  "titulo": "Rugrats: Adventures in Gameland",
+  "precio": 12.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-84082)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frugrats-adventures-in-gameland%2F84082)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/MYCX-33JR479924-fullhd_w1920_h1080_q75-ps5rugrats-1709913711.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5056635608161",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "02fa7f5b",
+  "slug": "rugrats-adventures-in-gameland-02fa7f5b",
+  "fotos": [
+   "https://assets.wakkap.com/image/65eae8ff65716c0010fea7ec/rr-packshot-ps5-lft-pegi-prov.png",
+   "https://images.todoconsolas.com/specific_photos/1600/201122-specific_photo1.jpg?20251201090734"
+  ],
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 63,
+  "otras": [
+   [
+    "TodoConsolas",
+    17.95
+   ],
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T13:18:35.052758+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    12.99
+   ]
+  ],
+  "ahorro": 21.96,
+  "puntos": 197.4
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "81490",
   "titulo": "Overpass 2",
   "precio": 19.99,
@@ -3692,6 +3738,92 @@
   "puntos": 153.6
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1680017",
+  "titulo": "PS5 Nioh 3",
+  "precio": 24.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1680017)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-nioh-3-1680017.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_189339437/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "5060327538018",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a673f920",
+  "slug": "ps5-nioh-3-a673f920",
+  "fotos": [
+   "https://static.xtralife.com/conversions/ZJC8-2J3R723936-fullhd_w1920_h1080_q75-ps5nioh3-1793636484.png",
+   "https://assets.wakkap.com/image/695e44d36c4ed90012e1ba82/61em8allckl--ac-.jpg"
+  ],
+  "precio_ref": 47.95,
+  "ref": "historial",
+  "descuento": 48,
+  "otras": [
+   [
+    "TodoConsolas",
+    29.95
+   ],
+   [
+    "Wakkap",
+    32.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-29T13:18:35.236162+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-04",
+    51.99
+   ],
+   [
+    "2026-12-07",
+    44.99
+   ],
+   [
+    "2026-12-11",
+    50.9
+   ],
+   [
+    "2026-12-13",
+    42.07
+   ],
+   [
+    "2026-12-15",
+    50.9
+   ],
+   [
+    "2026-12-15",
+    51.99
+   ],
+   [
+    "2026-12-16",
+    44.99
+   ],
+   [
+    "2026-12-21",
+    41.9
+   ],
+   [
+    "2026-12-23",
+    51.99
+   ],
+   [
+    "2026-12-28",
+    27.9
+   ],
+   [
+    "2026-12-29",
+    24.9
+   ]
+  ],
+  "ahorro": 23.05,
+  "puntos": 152.6
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "68889",
   "titulo": "Marvel’s Spider-Man 2",
@@ -6635,6 +6767,104 @@
   "puntos": 138.0
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1625691",
+  "titulo": "Nintendo Switch Bluey's Happy Snaps Ed. Deluxe",
+  "precio": 17.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1625691)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-blueys-happy-snaps-ed-deluxe-1625691.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_183948792/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "3391892043815",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2957757f",
+  "slug": "nintendo-switch-bluey-s-happy-snaps-ed-deluxe-2957757f",
+  "fotos": [
+   "https://static.xtralife.com/conversions/ZJCQ-J5X6696969-fullhd_w1920_h1080_q75-switchblueynamco-1775828171.png",
+   "https://images.todoconsolas.com/specific_photos/1600/263911-specific_photo1.jpg?20260917092840"
+  ],
+  "precio_ref": 34.5,
+  "ref": "historial",
+  "descuento": 48,
+  "otras": [
+   [
+    "TodoConsolas",
+    19.95
+   ],
+   [
+    "Xtralife",
+    19.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-29T13:18:35.208418+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-04",
+    26.99
+   ],
+   [
+    "2026-12-07",
+    34.99
+   ],
+   [
+    "2026-12-07",
+    24.9
+   ],
+   [
+    "2026-12-09",
+    38.99
+   ],
+   [
+    "2026-12-11",
+    21.9
+   ],
+   [
+    "2026-12-13",
+    18.1
+   ],
+   [
+    "2026-12-15",
+    41.99
+   ],
+   [
+    "2026-12-17",
+    34.5
+   ],
+   [
+    "2026-12-18",
+    34.99
+   ],
+   [
+    "2026-12-21",
+    26.99
+   ],
+   [
+    "2026-12-22",
+    34.99
+   ],
+   [
+    "2026-12-22",
+    19.99
+   ],
+   [
+    "2026-12-29",
+    34.99
+   ],
+   [
+    "2026-12-29",
+    17.9
+   ]
+  ],
+  "ahorro": 16.6,
+  "puntos": 137.7
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "83282",
   "titulo": "Mando inalámbrico Victrix Pro BFG Blanco con Licencia Oficial",
@@ -7969,7 +8199,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-29T01:04:07.954058+00:00",
+  "visto": "2026-12-29T13:18:34.958327+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -9407,6 +9637,124 @@
    ]
   ],
   "ahorro": 11.96,
+  "puntos": 123.0
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1625690",
+  "titulo": "Nintendo Switch 2 Bluey's Happy Snaps Ed. Deluxe (Game Key Card)",
+  "precio": 17.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1625690)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-blueys-happy-snaps-ed-deluxe-game-key-card-1625690.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_183947952/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "3391892043747",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5e539e9f",
+  "slug": "nintendo-switch-2-bluey-s-happy-snaps-ed-deluxe-game-key-car-5e539e9f",
+  "fotos": [
+   "https://static.xtralife.com/conversions/PJC3-85PR696968-fullhd_w1920_h1080_q75-switch2blueynamco-1775828171.png",
+   "https://images.todoconsolas.com/specific_photos/1600/263910-specific_photo1.jpg?20260917092804"
+  ],
+  "precio_ref": 32.3,
+  "ref": "historial",
+  "descuento": 45,
+  "otras": [
+   [
+    "TodoConsolas",
+    19.95
+   ],
+   [
+    "Xtralife",
+    19.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-29T13:18:35.208384+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-04",
+    26.99
+   ],
+   [
+    "2026-12-07",
+    38.99
+   ],
+   [
+    "2026-12-07",
+    29.9
+   ],
+   [
+    "2026-12-09",
+    38.99
+   ],
+   [
+    "2026-12-09",
+    34.7
+   ],
+   [
+    "2026-12-11",
+    24.9
+   ],
+   [
+    "2026-12-13",
+    20.58
+   ],
+   [
+    "2026-12-15",
+    41.99
+   ],
+   [
+    "2026-12-17",
+    38.8
+   ],
+   [
+    "2026-12-18",
+    38.99
+   ],
+   [
+    "2026-12-21",
+    26.99
+   ],
+   [
+    "2026-12-21",
+    23.99
+   ],
+   [
+    "2026-12-22",
+    38.99
+   ],
+   [
+    "2026-12-22",
+    19.99
+   ],
+   [
+    "2026-12-24",
+    38.99
+   ],
+   [
+    "2026-12-24",
+    19.9
+   ],
+   [
+    "2026-12-28",
+    38.99
+   ],
+   [
+    "2026-12-28",
+    19.9
+   ],
+   [
+    "2026-12-29",
+    17.9
+   ]
+  ],
+  "ahorro": 14.4,
   "puntos": 123.0
  },
  {
@@ -11122,6 +11470,116 @@
    ]
   ],
   "ahorro": 69.95,
+  "puntos": 119.3
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1625689",
+  "titulo": "PS5 Bluey's Happy Snaps Ed. Deluxe (Game Key Card)",
+  "precio": 17.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1625689)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-blueys-happy-snaps-ed-deluxe-game-key-card-1625689.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_183947531/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "3391892043877",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c3286760",
+  "slug": "ps5-bluey-s-happy-snaps-ed-deluxe-game-key-card-c3286760",
+  "fotos": [
+   "https://static.xtralife.com/conversions/JQC5-1989696970-fullhd_w1920_h1080_q75-ps5blueynamco-1775828171.png",
+   "https://assets.wakkap.com/image/6a2a8122538f4f40a17bc355/ps5sblh.jpg"
+  ],
+  "precio_ref": 31.95,
+  "ref": "historial",
+  "descuento": 44,
+  "otras": [
+   [
+    "TodoConsolas",
+    19.95
+   ],
+   [
+    "Xtralife",
+    19.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-29T13:18:35.216351+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-04",
+    26.99
+   ],
+   [
+    "2026-12-07",
+    33.99
+   ],
+   [
+    "2026-12-07",
+    29.9
+   ],
+   [
+    "2026-12-09",
+    33.99
+   ],
+   [
+    "2026-12-09",
+    38.99
+   ],
+   [
+    "2026-12-11",
+    21.9
+   ],
+   [
+    "2026-12-13",
+    18.1
+   ],
+   [
+    "2026-12-15",
+    41.99
+   ],
+   [
+    "2026-12-16",
+    35.99
+   ],
+   [
+    "2026-12-17",
+    38.99
+   ],
+   [
+    "2026-12-21",
+    27.99
+   ],
+   [
+    "2026-12-21",
+    23.99
+   ],
+   [
+    "2026-12-22",
+    33.99
+   ],
+   [
+    "2026-12-22",
+    19.99
+   ],
+   [
+    "2026-12-28",
+    33.99
+   ],
+   [
+    "2026-12-28",
+    19.9
+   ],
+   [
+    "2026-12-29",
+    17.9
+   ]
+  ],
+  "ahorro": 14.05,
   "puntos": 119.3
  },
  {
@@ -19294,6 +19752,7 @@
   "clave": "642b305d",
   "slug": "the-blood-of-dawnwalker-edicion-day-one-642b305d",
   "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175325540/fee_1500_1500_png",
    "https://assets.wakkap.com/image/69f1ca7b56d2328a2d54962c/ps5sbd1.jpg"
   ],
   "precio_ref": 71.99,
@@ -28839,6 +29298,66 @@
   "puntos": 84.0
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1596491",
+  "titulo": "TV QD-OLED 55\" - Sony Bravia 8 II, Procesador XR con IA, Smart (Google TV), IMAX, Dolby Atmos/Vision, Chromecast, Airplay, PS5, 120Hz, Eco, 55XR8M2",
+  "precio": 1529.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1596491)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_tv-qd-oled-55-sony-k55xr8m25bpcei-uhd-4k-smart-tv-google-tv-imax-dolby-atmosvision-chromecast-airplay-120hz-negro-1596491.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179789850/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "4548736170346",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "95225f22",
+  "slug": "tv-qd-oled-55-sony-bravia-8-ii-procesador-xr-con-ia-smart-go-95225f22",
+  "precio_ref": 1799.0,
+  "ref": "historial",
+  "descuento": 15,
+  "minimo_historico": true,
+  "visto": "2026-12-29T13:18:35.206206+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-04",
+    1799.0
+   ],
+   [
+    "2026-12-11",
+    1915.0
+   ],
+   [
+    "2026-12-13",
+    1582.64
+   ],
+   [
+    "2026-12-15",
+    1915.0
+   ],
+   [
+    "2026-12-16",
+    1799.0
+   ],
+   [
+    "2026-12-26",
+    1849.0
+   ],
+   [
+    "2026-12-28",
+    1799.0
+   ],
+   [
+    "2026-12-29",
+    1529.0
+   ]
+  ],
+  "ahorro": 270.0,
+  "puntos": 84.0
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "810100861933",
   "titulo": "The Legend of Heroes: Trails into Reverie Deluxe Edition PS5 (UK)",
@@ -30580,6 +31099,58 @@
   ],
   "ahorro": 25.0,
   "puntos": 81.5
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1516813",
+  "titulo": "Nintendo Switch Mario + Rabbids Kingdom Battle (Code in a Box)",
+  "precio": 12.4,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1516813)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_switch-mario-rabbids-kingdom-battle-code-in-box-1516813.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_88863704/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "3307216176459",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7cd0afea",
+  "slug": "nintendo-switch-mario-rabbids-kingdom-battle-code-in-a-box-7cd0afea",
+  "precio_ref": 19.9,
+  "ref": "historial",
+  "descuento": 38,
+  "minimo_historico": true,
+  "visto": "2026-12-29T13:18:35.236205+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ],
+   [
+    "2026-12-11",
+    19.9
+   ],
+   [
+    "2026-12-13",
+    16.45
+   ],
+   [
+    "2026-12-15",
+    19.9
+   ],
+   [
+    "2026-12-16",
+    19.99
+   ],
+   [
+    "2026-12-29",
+    12.4
+   ]
+  ],
+  "ahorro": 7.5,
+  "puntos": 81.3
  },
  {
   "tienda": "Xtralife",
@@ -37399,7 +37970,10 @@
    ]
   ],
   "ahorro": 11.0,
-  "puntos": 74.5
+  "puntos": 74.5,
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_156001597/fee_1500_1500_png"
+  ]
  },
  {
   "tienda": "Xtralife",
@@ -45575,57 +46149,6 @@
   "puntos": 68.5
  },
  {
-  "tienda": "Beep",
-  "id_tienda": "59545",
-  "titulo": "TECLADO GAMING K55 CORE RGB",
-  "precio": 41.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-59545)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fch-9226c65-es-teclado-corsair-k55-core-negro-ch-9226c65-es)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4846860/CH-9226C65-ES_IMG_DEF.jpg?v=639340302644800000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0840006666493",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6dc0f38a",
-  "slug": "teclado-gaming-k55-core-rgb-6dc0f38a",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4846860/CH-9226C65-ES_IMG_DEF.jpg?v=639340302644800000"
-  ],
-  "precio_ref": 56.33,
-  "ref": "historial",
-  "descuento": 25,
-  "minimo_historico": true,
-  "visto": "2026-12-29T01:04:08.201772+00:00",
-  "desde": "2026-12-29",
-  "historial": [
-   [
-    "2026-12-04",
-    58.46
-   ],
-   [
-    "2026-12-08",
-    56.33
-   ],
-   [
-    "2026-12-09",
-    56.24
-   ],
-   [
-    "2026-12-10",
-    56.33
-   ],
-   [
-    "2026-12-29",
-    41.99
-   ]
-  ],
-  "ahorro": 14.34,
-  "puntos": 68.3
- },
- {
   "tienda": "PCbox",
   "id_tienda": "59545",
   "titulo": "TECLADO GAMING K55 CORE RGB",
@@ -45670,6 +46193,57 @@
    ],
    [
     "2026-12-28",
+    41.99
+   ]
+  ],
+  "ahorro": 14.34,
+  "puntos": 68.3
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "59545",
+  "titulo": "TECLADO GAMING K55 CORE RGB",
+  "precio": 41.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-59545)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fch-9226c65-es-teclado-corsair-k55-core-negro-ch-9226c65-es)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4846860/CH-9226C65-ES_IMG_DEF.jpg?v=639340302644800000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0840006666493",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6dc0f38a",
+  "slug": "teclado-gaming-k55-core-rgb-6dc0f38a",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4846860/CH-9226C65-ES_IMG_DEF.jpg?v=639340302644800000"
+  ],
+  "precio_ref": 56.33,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2026-12-29T13:18:35.262739+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-04",
+    58.46
+   ],
+   [
+    "2026-12-08",
+    56.33
+   ],
+   [
+    "2026-12-09",
+    56.24
+   ],
+   [
+    "2026-12-10",
+    56.33
+   ],
+   [
+    "2026-12-29",
     41.99
    ]
   ],
@@ -65025,7 +65599,10 @@
    ]
   ],
   "ahorro": 8.0,
-  "puntos": 48.3
+  "puntos": 48.3,
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_164418311/fee_1500_1500_png"
+  ]
  },
  {
   "tienda": "Xtralife",
@@ -67659,6 +68236,92 @@
  },
  {
   "tienda": "MediaMarkt",
+  "id_tienda": "1567924",
+  "titulo": "Nintendo Switch Sea of Stars",
+  "precio": 22.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1567924)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-sea-of-stars-1567924.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_136512019/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "5056635607003",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ae176e4d",
+  "slug": "nintendo-switch-sea-of-stars-ae176e4d",
+  "fotos": [
+   "https://static.xtralife.com/conversions/ZJCQ-XNZN474971-fullhd_w1920_h1080_q75-seaofstartsswitch-1705662141.png",
+   "https://images.todoconsolas.com/specific_photos/1600/196374-specific_photo1.jpg?20251229114401"
+  ],
+  "precio_ref": 29.7,
+  "ref": "historial",
+  "descuento": 23,
+  "otras": [
+   [
+    "Xtralife",
+    22.95
+   ],
+   [
+    "TodoConsolas",
+    24.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-29T13:18:35.228770+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-04",
+    23.99
+   ],
+   [
+    "2026-12-09",
+    34.99
+   ],
+   [
+    "2026-12-09",
+    23.99
+   ],
+   [
+    "2026-12-11",
+    22.9
+   ],
+   [
+    "2026-12-15",
+    39.99
+   ],
+   [
+    "2026-12-16",
+    30.99
+   ],
+   [
+    "2026-12-17",
+    29.4
+   ],
+   [
+    "2026-12-18",
+    29.99
+   ],
+   [
+    "2026-12-21",
+    24.99
+   ],
+   [
+    "2026-12-29",
+    30.99
+   ],
+   [
+    "2026-12-29",
+    22.9
+   ]
+  ],
+  "ahorro": 6.8,
+  "puntos": 47.2
+ },
+ {
+  "tienda": "MediaMarkt",
   "id_tienda": "1565271",
   "titulo": "PS5 Suicide Squad: Kill the Justice League",
   "precio": 9.9,
@@ -67857,7 +68520,7 @@
   "ref": "historial",
   "descuento": 26,
   "minimo_historico": true,
-  "visto": "2026-12-29T01:04:08.191874+00:00",
+  "visto": "2026-12-29T13:18:35.250740+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -69823,6 +70486,72 @@
  },
  {
   "tienda": "MediaMarkt",
+  "id_tienda": "1630661",
+  "titulo": "PS5 The Blood of Dawnwalker. Day One Edition",
+  "precio": 49.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1630661)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-the-blood-of-dawnwalker-day-one-edition-1630661.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175325540/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "3391892044003",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "51a732a4",
+  "slug": "ps5-the-blood-of-dawnwalker-day-one-edition-51a732a4",
+  "fotos": [
+   "https://static.xtralife.com/conversions/JQC5-1331700237-fullhd_w1920_h1080_q75-ps5bloodofdawnwalkerportada-1777449575.png",
+   "https://assets.wakkap.com/image/69f1ca7b56d2328a2d54962c/ps5sbd1.jpg"
+  ],
+  "precio_ref": 60.99,
+  "ref": "historial",
+  "descuento": 18,
+  "otras": [
+   [
+    "Wakkap",
+    54.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-29T13:18:35.212279+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-06",
+    49.99
+   ],
+   [
+    "2026-12-07",
+    69.99
+   ],
+   [
+    "2026-12-17",
+    65.99
+   ],
+   [
+    "2026-12-18",
+    60.99
+   ],
+   [
+    "2026-12-19",
+    58.99
+   ],
+   [
+    "2026-12-20",
+    60.99
+   ],
+   [
+    "2026-12-29",
+    49.9
+   ]
+  ],
+  "ahorro": 11.09,
+  "puntos": 44.9
+ },
+ {
+  "tienda": "MediaMarkt",
   "id_tienda": "1578421",
   "titulo": "PS5 Test Drive Unlimited: Solar Crown",
   "precio": 14.99,
@@ -71044,6 +71773,58 @@
    ]
   ],
   "ahorro": 6.0,
+  "puntos": 44.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1680497",
+  "titulo": "REACONDICIONADO Seminuevo Muy bueno Auriculares gaming - Logitech G G325, Lightspeed, Bluetooth, Micrófono, 24 bits, PC-Mac, PS-Switch, Personalizable",
+  "precio": 50.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1680497)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_reacondicionado-seminuevo-muy-bueno-auriculares-gaming-logitech-g-g325-lightspeed-bluetooth-microfono-24-bits-pc-mac-ps-switch-personalizable-1680497.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_170602058/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "2400008565101",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "921a13d6",
+  "slug": "reacondicionado-seminuevo-muy-bueno-auriculares-gaming-logit-921a13d6",
+  "precio_ref": 62.04,
+  "ref": "historial",
+  "descuento": 18,
+  "minimo_historico": true,
+  "visto": "2026-12-29T13:18:35.236816+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-11",
+    79.99
+   ],
+   [
+    "2026-12-13",
+    51.27
+   ],
+   [
+    "2026-12-15",
+    79.99
+   ],
+   [
+    "2026-12-16",
+    50.99
+   ],
+   [
+    "2026-12-28",
+    62.04
+   ],
+   [
+    "2026-12-29",
+    50.99
+   ]
+  ],
+  "ahorro": 11.05,
   "puntos": 44.8
  },
  {
@@ -78857,6 +79638,92 @@
   "puntos": 40.7
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1671402",
+  "titulo": "PS5 Sorry we’re closed Premium Edition",
+  "precio": 31.5,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1671402)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-sorry-were-closed-premium-edition-1671402.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180919336/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "8436622261246",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "16039d22",
+  "slug": "ps5-sorry-were-closed-premium-edition-16039d22",
+  "fotos": [
+   "https://static.xtralife.com/conversions/3MC4-MDP1711085-fullhd_w1920_h1080_q75-ps5sorrywereclosed-1785143967.png",
+   "https://assets.wakkap.com/image/6a63732dac5f2150a4fe5726/swac-all-pegi-beauty-v5-es.png"
+  ],
+  "precio_ref": 38.9,
+  "ref": "historial",
+  "descuento": 19,
+  "otras": [
+   [
+    "TodoConsolas",
+    33.95
+   ],
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-29T13:18:35.234758+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-04",
+    38.99
+   ],
+   [
+    "2026-12-07",
+    36.9
+   ],
+   [
+    "2026-12-09",
+    38.99
+   ],
+   [
+    "2026-12-11",
+    38.9
+   ],
+   [
+    "2026-12-13",
+    32.15
+   ],
+   [
+    "2026-12-15",
+    38.9
+   ],
+   [
+    "2026-12-15",
+    39.99
+   ],
+   [
+    "2026-12-16",
+    38.99
+   ],
+   [
+    "2026-12-26",
+    37.99
+   ],
+   [
+    "2026-12-28",
+    35.0
+   ],
+   [
+    "2026-12-29",
+    31.5
+   ]
+  ],
+  "ahorro": 7.4,
+  "puntos": 40.4
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_6501888061c0ac0458fb5e09",
   "titulo": "Monochrome Mobius Rights and Wrongs Forgotten Deluxe Edition - PS5 - Standard - UK",
@@ -79722,7 +80589,10 @@
    ]
   ],
   "ahorro": 7.0,
-  "puntos": 39.5
+  "puntos": 39.5,
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_160651342/fee_1500_1500_png"
+  ]
  },
  {
   "tienda": "Xtralife",
@@ -94632,6 +95502,73 @@
   "puntos": 29.3
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1675410",
+  "titulo": "Nintendo Switch 2 Disney Dreamlight Valley Cozy Edition (Código de descarga)",
+  "precio": 35.4,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1675410)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-disney-dreamlight-valley-cozy-edition-codigo-de-descarga-1675410.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_184464707/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "5056635628886",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f477183b",
+  "slug": "nintendo-switch-2-disney-dreamlight-valley-cozy-edition-codi-f477183b",
+  "fotos": [
+   "https://static.xtralife.com/conversions/QJCK-97JP720922-fullhd_w1920_h1080_q75-switchdisneydreamlightvalley-1789981356.png"
+  ],
+  "precio_ref": 41.45,
+  "ref": "historial",
+  "descuento": 15,
+  "minimo_historico": true,
+  "visto": "2026-12-29T13:18:35.217849+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-04",
+    49.99
+   ],
+   [
+    "2026-12-11",
+    42.9
+   ],
+   [
+    "2026-12-13",
+    35.45
+   ],
+   [
+    "2026-12-15",
+    42.9
+   ],
+   [
+    "2026-12-15",
+    49.99
+   ],
+   [
+    "2026-12-16",
+    39.99
+   ],
+   [
+    "2026-12-23",
+    35.4
+   ],
+   [
+    "2026-12-28",
+    39.99
+   ],
+   [
+    "2026-12-29",
+    35.4
+   ]
+  ],
+  "ahorro": 6.05,
+  "puntos": 29.3
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "8721082792615",
   "titulo": "Nine Sols PS5 (SP)",
@@ -94733,53 +95670,6 @@
    ]
   ],
   "ahorro": 6.0,
-  "puntos": 29.2
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_65d632ac51d5290010c5d03e",
-  "titulo": "Elden Ring Shadow of the Erdtree - PS5 - Standard",
-  "precio": 42.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998484559&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/65d632ab51d5290010c5d03d/12497-1-elden-ring-shadow-of-the-erdtree-playstation-5-xxxl.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "3391892030983",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2c2863df",
-  "slug": "elden-ring-shadow-of-the-erdtree-ps5-standard-2c2863df",
-  "fotos": [
-   "https://static.xtralife.com/conversions/PJC3-P00J477631-fullhd_w1920_h1080_q75-eldenringps5-1708533287.png",
-   "https://images.todoconsolas.com/specific_photos/1600/199471-specific_photo1.jpg?20251203091029"
-  ],
-  "precio_ref": 49.95,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "TodoConsolas",
-    49.95
-   ],
-   [
-    "Xtralife",
-    49.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-29T07:18:23.736249+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    42.9
-   ]
-  ],
-  "ahorro": 7.05,
   "puntos": 29.2
  },
  {
@@ -95161,53 +96051,6 @@
   ],
   "ahorro": 5.0,
   "puntos": 28.7
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5055060909171",
-  "titulo": "Pragmata KC Switch 2 (SP)",
-  "precio": 51.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=43474019349&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/254524-specific_photo1.jpg?20251216144420",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch 2",
-  "ean": "5055060909171",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ddb8f23f",
-  "slug": "pragmata-kc-switch-2-sp-ddb8f23f",
-  "fotos": [
-   "https://static.xtralife.com/conversions/89CR-WP00678475-fullhd_w1920_h1080_q75-pragmata-nsw2-portada-1766052885.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_167818904/fee_1500_1500_png"
-  ],
-  "precio_ref": 59.99,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "MediaMarkt",
-    59.99
-   ],
-   [
-    "Xtralife",
-    59.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-29T02:04:07.405090+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    51.95
-   ]
-  ],
-  "ahorro": 8.04,
-  "puntos": 28.6
  },
  {
   "tienda": "Wakkap",
@@ -104977,6 +105820,54 @@
   "puntos": 21.4
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1674691",
+  "titulo": "REACONDICIONADO Seminuevo Excelente Auriculares gaming - Turtle Beach Airlite™ Fit , Circumaurales, Compatible con Nintendo Switch™ 2, Blanco/Negro",
+  "precio": 17.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1674691)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_reacondicionado-seminuevo-excelente-auriculares-gaming-turtle-beach-airlitetm-fit-circumaurales-compatible-con-nintendo-switchtm-2-blanconegro-1674691.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_165104235/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "2400008379609",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f8e2eb4f",
+  "slug": "reacondicionado-seminuevo-excelente-auriculares-gaming-turtl-f8e2eb4f",
+  "precio_ref": 21.14,
+  "ref": "historial",
+  "descuento": 15,
+  "minimo_historico": true,
+  "visto": "2026-12-29T13:18:35.226277+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-04",
+    22.49
+   ],
+   [
+    "2026-12-13",
+    18.59
+   ],
+   [
+    "2026-12-15",
+    22.49
+   ],
+   [
+    "2026-12-18",
+    19.79
+   ],
+   [
+    "2026-12-29",
+    17.99
+   ]
+  ],
+  "ahorro": 3.15,
+  "puntos": 21.3
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_5d160891cdab69000e7398f9_used",
   "titulo": "Horizon Zero Dawn Complete Edition (PS Hits) - PS4 - Complete Edition (PS Hits) - Used (segunda mano)",
@@ -108284,6 +109175,53 @@
    ]
   ],
   "ahorro": 3.04,
+  "puntos": 18.2
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_62ac77e4d61a8b001172ba8c",
+  "titulo": "Hogwarts Legacy - PS5 - Standard",
+  "precio": 19.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998481870&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/62ac77c0d61a8b001172ba88/ps4shol-1.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "5051893242614",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5655fe5d",
+  "slug": "hogwarts-legacy-ps5-standard-5655fe5d",
+  "fotos": [
+   "https://static.xtralife.com/conversions/RJC5-XQ9J386155-fullhd_w1920_h1080_q75-hogwartslegacyps5-1748875439.png",
+   "https://images.todoconsolas.com/specific_photos/1600/154396-specific_photo1.jpg?20260717115648"
+  ],
+  "precio_ref": 22.95,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    22.95
+   ],
+   [
+    "Xtralife",
+    23.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T13:18:35.288128+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    19.9
+   ]
+  ],
+  "ahorro": 3.05,
   "puntos": 18.2
  },
  {
@@ -112682,6 +113620,48 @@
    [
     "2026-12-04",
     26.95
+   ]
+  ],
+  "ahorro": 3.04,
+  "puntos": 14.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "105601",
+  "titulo": "Just Dance 2026 CIAB",
+  "precio": 27.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105601)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fjust-dance-2026-ciab%2F105601)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/XJC8-MDNM657025-fullhd_w1920_h1080_q75-just-dance-2026-sw-portada-ciab-1754292072.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "3307216306269",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5e1b8d9a",
+  "slug": "just-dance-2026-ciab-5e1b8d9a",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_159645406/fee_1500_1500_png"
+  ],
+  "precio_ref": 30.99,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    30.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T13:18:35.169674+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    27.95
    ]
   ],
   "ahorro": 3.04,
