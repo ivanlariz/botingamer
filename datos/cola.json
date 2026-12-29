@@ -315,7 +315,7 @@
   "ref": "pvp",
   "descuento": 62,
   "minimo_historico": false,
-  "visto": "2026-12-29T00:18:30.831290+00:00",
+  "visto": "2026-12-29T12:18:30.760330+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -14097,112 +14097,6 @@
   ],
   "ahorro": 11.96,
   "puntos": 112.7
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1609703",
-  "titulo": "Nintendo Switch 2 Bluey´s Quest for the Gold Pen",
-  "precio": 20.5,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1609703)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-blueys-quest-for-the-gold-pen-1609703.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_164418282/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "5056635621832",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5d5ceb09",
-  "slug": "nintendo-switch-2-bluey-s-quest-for-the-gold-pen-5d5ceb09",
-  "fotos": [
-   "https://static.xtralife.com/conversions/1MC2-R9Z3670648-fullhd_w1920_h1080_q75-blueys-quest-for-the-gold-pen-nsw2-portada-1761312643.png",
-   "https://images.todoconsolas.com/specific_photos/1600/249680-specific_photo1.jpg?20260305122709"
-  ],
-  "precio_ref": 34.99,
-  "ref": "historial",
-  "descuento": 41,
-  "otras": [
-   [
-    "Xtralife",
-    27.95
-   ],
-   [
-    "TodoConsolas",
-    29.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-29T01:48:29.273474+00:00",
-  "desde": "2026-12-28",
-  "historial": [
-   [
-    "2026-12-04",
-    40.99
-   ],
-   [
-    "2026-12-07",
-    49.99
-   ],
-   [
-    "2026-12-07",
-    39.9
-   ],
-   [
-    "2026-12-09",
-    49.99
-   ],
-   [
-    "2026-12-09",
-    39.99
-   ],
-   [
-    "2026-12-11",
-    24.9
-   ],
-   [
-    "2026-12-13",
-    20.58
-   ],
-   [
-    "2026-12-15",
-    49.99
-   ],
-   [
-    "2026-12-16",
-    34.99
-   ],
-   [
-    "2026-12-21",
-    28.99
-   ],
-   [
-    "2026-12-22",
-    34.99
-   ],
-   [
-    "2026-12-22",
-    27.99
-   ],
-   [
-    "2026-12-23",
-    28.99
-   ],
-   [
-    "2026-12-24",
-    27.99
-   ],
-   [
-    "2026-12-28",
-    34.99
-   ],
-   [
-    "2026-12-28",
-    20.5
-   ]
-  ],
-  "ahorro": 14.49,
-  "puntos": 112.3
  },
  {
   "tienda": "Xtralife",
@@ -72853,53 +72747,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "107131",
-  "titulo": "One Piece Custom Kit Fire",
-  "precio": 12.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-107131)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fone-piece-custom-kit-fire%2F107131)",
-  "precio_antes": 14.99,
-  "imagen": "https://static.xtralife.com/conversions/MYCX-17DJ668592-fullhd_w1920_h1080_q75-one-piece-custom-kit-fire-portada-1760354827.png",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "8436563094309",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b8669542",
-  "slug": "one-piece-custom-kit-fire-b8669542",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4849807/OPPS5CKFIR_IMG_DEF.jpg?v=639340815164500000",
-   "https://pcbox.vteximg.com.br/arquivos/ids/4849807/OPPS5CKFIR_IMG_DEF.jpg?v=639340815164500000"
-  ],
-  "precio_ref": 17.5,
-  "ref": "tienda",
-  "descuento": 26,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    17.5
-   ],
-   [
-    "Beep",
-    17.7
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-29T00:18:31.120808+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    12.99
-   ]
-  ],
-  "ahorro": 4.51,
-  "puntos": 44.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "68095",
   "titulo": "NBA 2K22 Edición 75th Anniversary",
   "precio": 79.95,
@@ -73593,6 +73440,53 @@
    ]
   ],
   "ahorro": 4.91,
+  "puntos": 44.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "107131",
+  "titulo": "One Piece Custom Kit Fire",
+  "precio": 12.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-107131)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fone-piece-custom-kit-fire%2F107131)",
+  "precio_antes": 14.99,
+  "imagen": "https://static.xtralife.com/conversions/MYCX-17DJ668592-fullhd_w1920_h1080_q75-one-piece-custom-kit-fire-portada-1760354827.png",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "8436563094309",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b8669542",
+  "slug": "one-piece-custom-kit-fire-b8669542",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4849807/OPPS5CKFIR_IMG_DEF.jpg?v=639340815164500000",
+   "https://pcbox.vteximg.com.br/arquivos/ids/4849807/OPPS5CKFIR_IMG_DEF.jpg?v=639340815164500000"
+  ],
+  "precio_ref": 17.5,
+  "ref": "tienda",
+  "descuento": 26,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "Beep",
+    17.5
+   ],
+   [
+    "PCbox",
+    17.5
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T12:18:30.944654+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    12.99
+   ]
+  ],
+  "ahorro": 4.51,
   "puntos": 44.4
  },
  {
