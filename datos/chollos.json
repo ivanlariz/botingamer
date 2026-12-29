@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3701529517457",
+  "titulo": "Bus Bound Deluxe Edition Xbox Series (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=47112916679&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/261883-specific_photo1.jpg?20260310155947",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "3701529517457",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3d1fc1cf",
+  "slug": "bus-bound-deluxe-edition-xbox-series-sp-3d1fc1cf",
+  "fotos": [
+   "https://static.xtralife.com/conversions/NMCQ-R8JQ692518-fullhd_w1920_h1080_q75-xboxbusbound-1773223926.png"
+  ],
+  "precio_ref": 34.95,
+  "ref": "tienda",
+  "descuento": 43,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T08:50:07.694188+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 15.0,
+  "puntos": 119.2,
+  "publicado": "2026-12-29T10:18:34.852728+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "61740",
   "titulo": "Heroland Edición Knowble",
@@ -18717,32 +18754,5 @@
   "ahorro": 102.0,
   "puntos": 190.0,
   "publicado": "2026-12-14T20:33:43.136972+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5051893244946",
-  "titulo": "Lego Harry Potter Collection KC Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-switch-2%2F210853-lego_harry_potter_collection_kc_switch_2_sp_277259-5051893244946.html",
-  "precio_antes": 43.95,
-  "imagen": "https://www.todoconsolas.com/435899-large_default/lego_harry_potter_collection_kc_switch_2_sp_277259.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "5051893244946",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0ce21f16",
-  "slug": "lego-harry-potter-collection-kc-switch-2-sp-0ce21f16",
-  "precio_ref": 43.95,
-  "ref": "pvp",
-  "descuento": 32,
-  "minimo_historico": false,
-  "visto": "2026-12-14T10:50:19.749111+00:00",
-  "desde": "2026-12-12",
-  "ahorro": 14.0,
-  "puntos": 69.4,
-  "publicado": "2026-12-14T19:26:05.690119+01:00"
  }
 ]
