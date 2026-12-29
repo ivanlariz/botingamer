@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-29T17:48:12.436984+00:00",
+ "cuando": "2026-12-29T21:03:04.665808+00:00",
  "ofertas": [
   {
    "id": "19289",
@@ -34,6 +34,14 @@
    "imagen": "https://gaming-cdn.com/images/products/1245/616x353/syberia-2-pc-mac-juego-steam-cover.jpg?v=1649154325"
   },
   {
+   "id": "6358",
+   "url": "https://www.instant-gaming.com/es/6358-comprar-vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam/",
+   "titulo": "Vampire: The Masquerade - Bloodlines 2 Deluxe Edition - PC (Steam)",
+   "precio": 29.99,
+   "descuento": 57,
+   "imagen": "https://gaming-cdn.com/images/products/6358/616x353/vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-cover.jpg?v=1780989267"
+  },
+  {
    "id": "14586",
    "url": "https://www.instant-gaming.com/es/14586-comprar-ea-sports-fc-24-2800-fc-points-2800-fc-pc-juego-ea-app/",
    "titulo": "EA Sports FC 24 - 2800 FC Points - PC (EA App)",
@@ -42,12 +50,12 @@
    "imagen": "https://gaming-cdn.com/images/products/14586/616x353/ea-sports-fc-24-2800-fc-points-2800-fc-pc-juego-ea-app-cover.jpg?v=1718879654"
   },
   {
-   "id": "6358",
-   "url": "https://www.instant-gaming.com/es/6358-comprar-vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam/",
-   "titulo": "Vampire: The Masquerade - Bloodlines 2 Deluxe Edition - PC (Steam)",
-   "precio": 29.99,
-   "descuento": 57,
-   "imagen": "https://gaming-cdn.com/images/products/6358/616x353/vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-cover.jpg?v=1780989267"
+   "id": "23712",
+   "url": "https://www.instant-gaming.com/es/23712-comprar-welcome-to-elderfield-pc-steam/",
+   "titulo": "Welcome to Elderfield - PC (Steam)",
+   "precio": 10.99,
+   "descuento": 39,
+   "imagen": "https://gaming-cdn.com/images/products/23712/616x353/welcome-to-elderfield-pc-steam-cover.jpg?v=1789052380"
   },
   {
    "id": "18024",
@@ -208,22 +216,6 @@
    "precio": 9.7,
    "descuento": 1,
    "imagen": "https://gaming-cdn.com/images/products/8879/616x353/of-bird-and-cage-pc-steam-cover.jpg?v=1765959766"
-  },
-  {
-   "id": "23712",
-   "url": "https://www.instant-gaming.com/es/23712-comprar-welcome-to-elderfield-pc-steam/",
-   "titulo": "Welcome to Elderfield - PC (Steam)",
-   "precio": 10.99,
-   "descuento": 39,
-   "imagen": "https://gaming-cdn.com/images/products/23712/616x353/welcome-to-elderfield-pc-steam-cover.jpg?v=1789052380"
-  },
-  {
-   "id": "14683",
-   "url": "https://www.instant-gaming.com/es/14683-comprar-the-expanse-a-telltale-series-deluxe-edition-deluxe-edition-xbox-one-juego-microsoft-store-estados-unidos/",
-   "titulo": "The Expanse: A Telltale Series - Deluxe Edition - XBOX One",
-   "precio": 9.99,
-   "descuento": 64,
-   "imagen": "https://gaming-cdn.com/images/products/14683/616x353/the-expanse-a-telltale-series-deluxe-edition-deluxe-edition-xbox-one-juego-microsoft-store-estados-unidos-cover.jpg?v=1749408972"
   },
   {
    "id": "14682",
