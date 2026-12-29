@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_64e35108ed65fc0010f9920b",
+  "titulo": "The Walking Dead Destinies - PS5 - Standard",
+  "precio": 19.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998483887&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/64e35087b5203b001064e096/wdd-nsw-3d-eu-packshot-9-20.png",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "5060968301002",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "eb17605d",
+  "slug": "the-walking-dead-destinies-ps5-standard-eb17605d",
+  "fotos": [
+   "https://static.xtralife.com/conversions/XJC6-34N0460523-fullhd_w1920_h1080_q75-ps5thewalkingdeaddestinies-1692605634.png"
+  ],
+  "precio_ref": 44.95,
+  "ref": "tienda",
+  "descuento": 56,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    44.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T22:03:51.962919+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 25.05,
+  "puntos": 182.6,
+  "publicado": "2026-12-29T23:03:53.349452+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "64512",
   "titulo": "Liftoff: Drone Racing Deluxe Edition",
@@ -12072,43 +12109,6 @@
    "https://assets.wakkap.com/image/6891cdf5c3301ab50135d1d5/esp-first-party-rgb-ns-mb-3d.png"
   ],
   "publicado": "2026-12-22T22:57:05.444073+01:00"
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_64e35108ed65fc0010f9920b",
-  "titulo": "The Walking Dead Destinies - PS5 - Standard",
-  "precio": 19.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998483887&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/64e35087b5203b001064e096/wdd-nsw-3d-eu-packshot-9-20.png",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "5060968301002",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "eb17605d",
-  "slug": "the-walking-dead-destinies-ps5-standard-eb17605d",
-  "precio_ref": 44.95,
-  "ref": "tienda",
-  "descuento": 56,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    44.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-22T17:34:01.648377+00:00",
-  "desde": "2026-12-09",
-  "ahorro": 25.05,
-  "puntos": 182.6,
-  "fotos": [
-   "https://static.xtralife.com/conversions/XJC6-34N0460523-fullhd_w1920_h1080_q75-ps5thewalkingdeaddestinies-1692605634.png"
-  ],
-  "publicado": "2026-12-22T22:48:27.791265+01:00"
  },
  {
   "tienda": "TodoConsolas",
