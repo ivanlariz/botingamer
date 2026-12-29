@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1537431",
+  "titulo": "PS5 Session",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1537431)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_playstation-5-session-1537431.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_96038037/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "3665962016826",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ee7238d3",
+  "slug": "ps5-session-ee7238d3",
+  "fotos": [
+   "https://assets.wakkap.com/image/6315c8eccafe8c150a984039/ps4sssk.jpg"
+  ],
+  "precio_ref": 26.9,
+  "ref": "tienda",
+  "descuento": 44,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    26.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T09:49:05.424030+00:00",
+  "desde": "2026-12-24",
+  "ahorro": 11.91,
+  "puntos": 112.6,
+  "publicado": "2026-12-29T11:52:28.525234+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "3701529503771",
   "titulo": "Marsupilami Hoobadventure PS5 (SP)",
@@ -18756,32 +18793,5 @@
   "ahorro": 40.11,
   "puntos": 234.1,
   "publicado": "2026-12-14T22:18:41.868320+01:00"
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0DF2QL2GK",
-  "titulo": "SteelSeries Apex Pro TKL Gen 3 - Teclado Mecanico Gaming - HyperMagnetic Interruptores OmniPoint 3.0 - Accionamiento Ajustable - Rapid Trigger - Preajustes - Rapid Tap - RGB - OLED - US QWERTY",
-  "precio": 115.66,
-  "url_afiliado": "https://www.amazon.es/dp/B0DF2QL2GK?tag=botingamer-21",
-  "precio_antes": 206.6,
-  "imagen": "https://m.media-amazon.com/images/I/713vLZcw3FL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3517feed",
-  "slug": "steelseries-apex-pro-tkl-gen-3-teclado-mecanico-gaming-hyper-3517feed",
-  "precio_ref": 206.6,
-  "ref": "pvp",
-  "descuento": 44,
-  "minimo_historico": true,
-  "visto": "2026-12-14T20:36:28.705382+00:00",
-  "desde": "2026-12-14",
-  "ahorro": 90.94,
-  "puntos": 198.9,
-  "publicado": "2026-12-14T21:49:16.845661+01:00"
  }
 ]
