@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3760156489438",
+  "titulo": "Arkanoid Eternal Battle Limited Edition Switch (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46680821074&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/155235-specific_photo1.jpg?20261124162648",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "3760156489438",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4095af2d",
+  "slug": "arkanoid-eternal-battle-limited-edition-switch-sp-4095af2d",
+  "fotos": [
+   "https://static.xtralife.com/conversions/ZJC2-MWK3417840-fullhd_w1920_h1080_q75-switcharkanoid-1666005120.png"
+  ],
+  "precio_ref": 34.95,
+  "ref": "tienda",
+  "descuento": 43,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T08:50:07.708269+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 15.0,
+  "puntos": 119.2,
+  "publicado": "2026-12-29T10:49:06.842205+01:00"
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1596167",
   "titulo": "Nintendo Switch LEGO Los Increíbles (Código en la caja)",
@@ -18729,32 +18766,5 @@
   "ahorro": 10.72,
   "puntos": 73.8,
   "publicado": "2026-12-14T21:03:44.627384+01:00"
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0F5QBSRDR",
-  "titulo": "SteelSeries Rival 3 Gen 2 - Raton Gaming - Sensor óptico TrueMove Core de 8500 dpi - Durabilidad de 60 M de clics - Baja latencia - 77g de Peso - Deslizadores 100% PTFE - RGB - Negro",
-  "precio": 16.52,
-  "url_afiliado": "https://www.amazon.es/dp/B0F5QBSRDR?tag=botingamer-21",
-  "precio_antes": 39.99,
-  "imagen": "https://m.media-amazon.com/images/I/51rrdDDRJ8L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c65226ae",
-  "slug": "steelseries-rival-3-gen-2-raton-gaming-sensor-optico-truemov-c65226ae",
-  "precio_ref": 39.99,
-  "ref": "pvp",
-  "descuento": 59,
-  "minimo_historico": false,
-  "visto": "2026-12-14T18:36:19.078003+00:00",
-  "desde": "2026-12-14",
-  "ahorro": 23.47,
-  "puntos": 188.6,
-  "publicado": "2026-12-14T20:48:52.495965+01:00"
  }
 ]
