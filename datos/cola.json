@@ -35853,58 +35853,6 @@
   "puntos": 76.1
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0D87NXNSS",
-  "titulo": "Monopoly (Nintendo Switch)",
-  "precio": 16.45,
-  "url_afiliado": "https://www.amazon.es/dp/B0D87NXNSS?tag=botingamer-21",
-  "precio_antes": 24.79,
-  "imagen": "https://m.media-amazon.com/images/I/81MV140xmoL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0cf2d692",
-  "slug": "monopoly-nintendo-switch-0cf2d692",
-  "precio_ref": 24.79,
-  "ref": "pvp",
-  "descuento": 34,
-  "minimo_historico": true,
-  "visto": "2026-12-28T18:35:20.739921+00:00",
-  "desde": "2026-12-25",
-  "historial": [
-   [
-    "2026-12-14",
-    19.9
-   ],
-   [
-    "2026-12-14",
-    16.45
-   ],
-   [
-    "2026-12-15",
-    19.9
-   ],
-   [
-    "2026-12-22",
-    16.45
-   ],
-   [
-    "2026-12-25",
-    19.9
-   ],
-   [
-    "2026-12-25",
-    16.45
-   ]
-  ],
-  "ahorro": 8.34,
-  "puntos": 76.0
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "5016488138161",
   "titulo": "Among Us Crewmate Edition Xbox One (SP)",
@@ -54795,6 +54743,38 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "78980",
+  "titulo": "PlateUp!",
+  "precio": 17.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78980)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fplateup%2F78980)",
+  "precio_antes": 24.95,
+  "imagen": "https://static.xtralife.com/conversions/ZJC2-PJ3D447095-fullhd_w1920_h1080_q75-plateupswitch-1682329239.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5060997480679",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5941b9a8",
+  "slug": "plateup-5941b9a8",
+  "precio_ref": 24.95,
+  "ref": "pvp",
+  "descuento": 28,
+  "minimo_historico": false,
+  "visto": "2026-12-28T19:03:25.772742+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    17.99
+   ]
+  ],
+  "ahorro": 6.96,
+  "puntos": 58.1
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "106997",
   "titulo": "Crimson Desert Day 1 Edition",
   "precio": 46.95,
@@ -54829,7 +54809,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-28T18:48:36.428988+00:00",
+  "visto": "2026-12-29T06:50:16.985185+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -54842,38 +54822,6 @@
    ]
   ],
   "ahorro": 13.0,
-  "puntos": 58.1
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "78980",
-  "titulo": "PlateUp!",
-  "precio": 17.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78980)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fplateup%2F78980)",
-  "precio_antes": 24.95,
-  "imagen": "https://static.xtralife.com/conversions/ZJC2-PJ3D447095-fullhd_w1920_h1080_q75-plateupswitch-1682329239.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5060997480679",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5941b9a8",
-  "slug": "plateup-5941b9a8",
-  "precio_ref": 24.95,
-  "ref": "pvp",
-  "descuento": 28,
-  "minimo_historico": false,
-  "visto": "2026-12-28T19:03:25.772742+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    17.99
-   ]
-  ],
-  "ahorro": 6.96,
   "puntos": 58.1
  },
  {
@@ -95738,178 +95686,6 @@
   "puntos": 29.1
  },
  {
-  "tienda": "AliExpress",
-  "id_tienda": "1005011824526718",
-  "titulo": "Funda protectora para consola de juegos Retro Retroid Pocket Flip 2, cubierta transparente de TPU, a prueba de golpes, a prueba de caídas, carcasa de protección completa",
-  "precio": 7.19,
-  "url_afiliado": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVZDEJn0eZhBVfquHlBNdqQz9YDnENHTnRTzRGH9OT81Nlpr4f5DF2xdjytop0AYq1QpPBT6eCs8izwroS1ZFYMtCndj8MXdYtiyNw1JfSdzlyVfTlrKYGf3fHLwkJloHYdx301Hbu4Lb7QfgYt9JN5UXUtraIZvg33JMjKqdNOTKtnlRYr7ZhYfXW5K2efQidxjzVDGkiKEuo4SW8MrejhnmK5g8KGHBSgPVv0qABUXHDk2SvNMWLKVI0q7bwFTMZcQFl1dY2TlMKZe5mGBrAx98A2R54Tyr9xGAkBmgKiyUJ7BELOG6w2W2sgkHCho5eY34BOq32wBqP0ja9GRE1OpktYsWk5PdzZ9OfFkzKpNgSAUKXFSZHT1Ik2wwhCY0cb2EvOXcG1XanAq1ZfynQcWMUP0AIRGSrYmjIiWzKMDx6joJtrAmlMdqI7hKdeA7pQBOwJwueWE3ERxEwHgsJbjGXoGhO4VicawOKNm1ZwQQhL7IIDHrlohvcFl3Pe0PLBB7nWXdEFW4xs8fLtMaiaXFQxYT3IPwSP19aBnM9qcyxEzaLtcosZabGTIpnr7nhB70JKi5NK5U1MZboEHInPc8YUXMqAqcaewopgUwJRQAQv9IQvGZgELiyfhl7c5iXYLbwZoBysmPBJOyEzYEoBfZuWYr4lyEXNUTAglKIO1C5DzxZq5N",
-  "precio_antes": null,
-  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S61fa8b3305d64a998fee960624de69ebV.png",
-  "categoria": "Juegos y accesorios",
-  "plataforma": "Retro",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": true,
-  "envio_espana": false,
-  "clave": "85622743",
-  "slug": "funda-protectora-para-consola-de-juegos-retro-retroid-pocket-85622743",
-  "precio_ref": 9.1,
-  "ref": "historial",
-  "descuento": 21,
-  "minimo_historico": true,
-  "visto": "2026-12-28T21:18:33.303432+00:00",
-  "desde": "2026-12-28",
-  "historial": [
-   [
-    "2026-12-06",
-    9.59
-   ],
-   [
-    "2026-12-06",
-    8.69
-   ],
-   [
-    "2026-12-07",
-    8.49
-   ],
-   [
-    "2026-12-07",
-    9.59
-   ],
-   [
-    "2026-12-07",
-    8.49
-   ],
-   [
-    "2026-12-08",
-    9.59
-   ],
-   [
-    "2026-12-08",
-    8.49
-   ],
-   [
-    "2026-12-08",
-    9.59
-   ],
-   [
-    "2026-12-08",
-    8.49
-   ],
-   [
-    "2026-12-08",
-    9.59
-   ],
-   [
-    "2026-12-08",
-    8.49
-   ],
-   [
-    "2026-12-08",
-    9.59
-   ],
-   [
-    "2026-12-08",
-    9.49
-   ],
-   [
-    "2026-12-08",
-    8.59
-   ],
-   [
-    "2026-12-08",
-    8.69
-   ],
-   [
-    "2026-12-10",
-    8.89
-   ],
-   [
-    "2026-12-11",
-    8.99
-   ],
-   [
-    "2026-12-11",
-    9.59
-   ],
-   [
-    "2026-12-11",
-    9.03
-   ],
-   [
-    "2026-12-13",
-    9.59
-   ],
-   [
-    "2026-12-14",
-    9.69
-   ],
-   [
-    "2026-12-15",
-    8.79
-   ],
-   [
-    "2026-12-15",
-    9.69
-   ],
-   [
-    "2026-12-16",
-    8.79
-   ],
-   [
-    "2026-12-16",
-    8.89
-   ],
-   [
-    "2026-12-17",
-    8.99
-   ],
-   [
-    "2026-12-17",
-    9.19
-   ],
-   [
-    "2026-12-18",
-    9.1
-   ],
-   [
-    "2026-12-18",
-    9.69
-   ],
-   [
-    "2026-12-18",
-    9.1
-   ],
-   [
-    "2026-12-18",
-    9.69
-   ],
-   [
-    "2026-12-19",
-    9.59
-   ],
-   [
-    "2026-12-24",
-    9.69
-   ],
-   [
-    "2026-12-27",
-    7.19
-   ],
-   [
-    "2026-12-27",
-    7.29
-   ],
-   [
-    "2026-12-28",
-    7.19
-   ]
-  ],
-  "ahorro": 1.91,
-  "puntos": 29.1
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "64259",
   "titulo": "Void Bastards",
@@ -102103,7 +101879,7 @@
   "ref": "pvp",
   "descuento": 18,
   "minimo_historico": true,
-  "visto": "2026-12-28T18:35:20.739813+00:00",
+  "visto": "2026-12-29T06:50:17.125772+00:00",
   "desde": "2026-12-24",
   "historial": [
    [
@@ -119122,7 +118898,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-28T18:18:41.242050+00:00",
+  "visto": "2026-12-29T06:50:17.010522+00:00",
   "desde": "2026-12-24",
   "historial": [
    [
