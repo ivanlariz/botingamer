@@ -47,6 +47,47 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "78868",
+  "titulo": "The Many Pieces of Mr. Coo Edición Coleccionista",
+  "precio": 49.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78868)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthe-many-pieces-of-mr-coo-edicion-coleccionista%2F78868)",
+  "precio_antes": 99.99,
+  "imagen": "https://static.xtralife.com/conversions/3MC1-3D9D445209-fullhd_w1920_h1080_q75-mrcoocoleccionistaps5-1681807466.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "8437024411192",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "15f80309",
+  "slug": "the-many-pieces-of-mr-coo-edicion-coleccionista-15f80309",
+  "fotos": [
+   "https://assets.wakkap.com/image/643683d17476425dbc9f42ed/tmpomc-pegi-ps5-esp.png"
+  ],
+  "precio_ref": 99.99,
+  "ref": "pvp",
+  "descuento": 50,
+  "otras": [
+   [
+    "Wakkap",
+    89.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T14:50:25.322648+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    49.95
+   ]
+  ],
+  "ahorro": 50.04,
+  "puntos": 196.6
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "81490",
   "titulo": "Overpass 2",
   "precio": 19.99,
@@ -3789,38 +3830,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "79022",
-  "titulo": "Cross Tails",
-  "precio": 19.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79022)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcross-tails%2F79022)",
-  "precio_antes": 39.95,
-  "imagen": "https://static.xtralife.com/conversions/RJC5-ZYM9447124-fullhd_w1920_h1080_q75-crosstailsswitch-1682333932.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "4589871980469",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1a5bd736",
-  "slug": "cross-tails-1a5bd736",
-  "precio_ref": 39.95,
-  "ref": "pvp",
-  "descuento": 50,
-  "minimo_historico": false,
-  "visto": "2026-12-29T02:35:27.630016+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    19.95
-   ]
-  ],
-  "ahorro": 20.0,
-  "puntos": 152.2
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "74025",
   "titulo": "Heroland Edición Knowble",
   "precio": 19.99,
@@ -3846,6 +3855,38 @@
    [
     "2026-12-04",
     19.99
+   ]
+  ],
+  "ahorro": 20.0,
+  "puntos": 152.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "79022",
+  "titulo": "Cross Tails",
+  "precio": 19.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79022)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcross-tails%2F79022)",
+  "precio_antes": 39.95,
+  "imagen": "https://static.xtralife.com/conversions/RJC5-ZYM9447124-fullhd_w1920_h1080_q75-crosstailsswitch-1682333932.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "4589871980469",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1a5bd736",
+  "slug": "cross-tails-1a5bd736",
+  "precio_ref": 39.95,
+  "ref": "pvp",
+  "descuento": 50,
+  "minimo_historico": false,
+  "visto": "2026-12-29T14:50:25.325472+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.95
    ]
   ],
   "ahorro": 20.0,
@@ -19673,6 +19714,38 @@
   "puntos": 101.7
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0FRV3NJNY",
+  "titulo": "Turtle Beach Afterglow Wave Cascos RGB con cable, Nintendo Switch 2",
+  "precio": 17.35,
+  "url_afiliado": "https://www.amazon.es/dp/B0FRV3NJNY?tag=botingamer-21",
+  "precio_antes": 28.92,
+  "imagen": "https://m.media-amazon.com/images/I/71ktTMAVMaL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "40d532bf",
+  "slug": "turtle-beach-afterglow-wave-cascos-rgb-con-cable-nintendo-sw-40d532bf",
+  "precio_ref": 28.92,
+  "ref": "pvp",
+  "descuento": 40,
+  "minimo_historico": false,
+  "visto": "2026-12-29T14:50:25.830291+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
+    17.35
+   ]
+  ],
+  "ahorro": 11.57,
+  "puntos": 101.3
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "91630",
   "titulo": "A Boy and His Blob Retro Collection",
@@ -25976,6 +26049,98 @@
   ],
   "ahorro": 10.91,
   "puntos": 89.2
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0FDTLRZSH",
+  "titulo": "Turtle Beach Airlite Fit Cascos con cable para Nintendo Switch 2",
+  "precio": 12.39,
+  "url_afiliado": "https://www.amazon.es/dp/B0FDTLRZSH?tag=botingamer-21",
+  "precio_antes": 20.65,
+  "imagen": "https://m.media-amazon.com/images/I/71AQO1Vfl-L._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "43dcfc69",
+  "slug": "turtle-beach-airlite-fit-cascos-con-cable-para-nintendo-swit-43dcfc69",
+  "precio_ref": 20.65,
+  "ref": "pvp",
+  "descuento": 40,
+  "minimo_historico": true,
+  "visto": "2026-12-29T14:50:25.830443+00:00",
+  "desde": "2026-12-25",
+  "historial": [
+   [
+    "2026-12-08",
+    14.99
+   ],
+   [
+    "2026-12-13",
+    16.45
+   ],
+   [
+    "2026-12-14",
+    13.6
+   ],
+   [
+    "2026-12-14",
+    16.45
+   ],
+   [
+    "2026-12-18",
+    14.99
+   ],
+   [
+    "2026-12-22",
+    12.39
+   ],
+   [
+    "2026-12-25",
+    14.99
+   ],
+   [
+    "2026-12-25",
+    12.39
+   ]
+  ],
+  "ahorro": 8.26,
+  "puntos": 89.0
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0FDVFQCFR",
+  "titulo": "Turtle Beach Airlite Fit Cascos con cable para Nintendo Switch 2",
+  "precio": 12.39,
+  "url_afiliado": "https://www.amazon.es/dp/B0FDVFQCFR?tag=botingamer-21",
+  "precio_antes": 20.65,
+  "imagen": "https://m.media-amazon.com/images/I/71Uhz4zbmZL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "351d741c",
+  "slug": "turtle-beach-airlite-fit-cascos-con-cable-para-nintendo-swit-351d741c",
+  "precio_ref": 20.65,
+  "ref": "pvp",
+  "descuento": 40,
+  "minimo_historico": false,
+  "visto": "2026-12-29T14:50:25.830637+00:00",
+  "desde": "2026-12-28",
+  "historial": [
+   [
+    "2026-12-28",
+    12.39
+   ]
+  ],
+  "ahorro": 8.26,
+  "puntos": 89.0
  },
  {
   "tienda": "Wakkap",
@@ -36082,6 +36247,58 @@
    ]
   ],
   "ahorro": 9.0,
+  "puntos": 76.0
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0D87NXNSS",
+  "titulo": "Monopoly (Nintendo Switch)",
+  "precio": 16.45,
+  "url_afiliado": "https://www.amazon.es/dp/B0D87NXNSS?tag=botingamer-21",
+  "precio_antes": 24.79,
+  "imagen": "https://m.media-amazon.com/images/I/81MV140xmoL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0cf2d692",
+  "slug": "monopoly-nintendo-switch-0cf2d692",
+  "precio_ref": 24.79,
+  "ref": "pvp",
+  "descuento": 34,
+  "minimo_historico": true,
+  "visto": "2026-12-29T14:50:25.830781+00:00",
+  "desde": "2026-12-25",
+  "historial": [
+   [
+    "2026-12-14",
+    19.9
+   ],
+   [
+    "2026-12-14",
+    16.45
+   ],
+   [
+    "2026-12-15",
+    19.9
+   ],
+   [
+    "2026-12-22",
+    16.45
+   ],
+   [
+    "2026-12-25",
+    19.9
+   ],
+   [
+    "2026-12-25",
+    16.45
+   ]
+  ],
+  "ahorro": 8.34,
   "puntos": 76.0
  },
  {
@@ -73223,6 +73440,38 @@
   "puntos": 44.5
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B0CPQ11XVV",
+  "titulo": "GXTrust Fayzo Cascos Gaming USB 7.1 Sonido Envolvente, Blanco",
+  "precio": 33.05,
+  "url_afiliado": "https://www.amazon.es/dp/B0CPQ11XVV?tag=botingamer-21",
+  "precio_antes": 41.31,
+  "imagen": "https://m.media-amazon.com/images/I/719AommjMKL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b06797ce",
+  "slug": "gxtrust-fayzo-cascos-gaming-usb-7-1-sonido-envolvente-blanco-b06797ce",
+  "precio_ref": 41.31,
+  "ref": "pvp",
+  "descuento": 20,
+  "minimo_historico": false,
+  "visto": "2026-12-29T14:50:25.830695+00:00",
+  "desde": "2026-12-26",
+  "historial": [
+   [
+    "2026-12-26",
+    33.05
+   ]
+  ],
+  "ahorro": 8.26,
+  "puntos": 44.5
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "68095",
   "titulo": "NBA 2K22 Edición 75th Anniversary",
@@ -101681,6 +101930,62 @@
   ],
   "ahorro": 6.95,
   "puntos": 24.9
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B0CHVTW5YH",
+  "titulo": "Bluey: El Videojuego - Switch",
+  "precio": 13.55,
+  "url_afiliado": "https://www.amazon.es/dp/B0CHVTW5YH?tag=botingamer-21",
+  "precio_antes": 16.52,
+  "imagen": "https://m.media-amazon.com/images/I/81nfmCBASFL._AC_UY218_.jpg",
+  "categoria": "Videojuegos",
+  "plataforma": "",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c41adca4",
+  "slug": "bluey-el-videojuego-switch-c41adca4",
+  "precio_ref": 16.52,
+  "ref": "pvp",
+  "descuento": 18,
+  "minimo_historico": true,
+  "visto": "2026-12-29T14:50:25.830248+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-08",
+    19.99
+   ],
+   [
+    "2026-12-12",
+    19.9
+   ],
+   [
+    "2026-12-14",
+    16.45
+   ],
+   [
+    "2026-12-14",
+    13.6
+   ],
+   [
+    "2026-12-14",
+    16.45
+   ],
+   [
+    "2026-12-22",
+    13.6
+   ],
+   [
+    "2026-12-24",
+    13.55
+   ]
+  ],
+  "ahorro": 2.97,
+  "puntos": 24.8
  },
  {
   "tienda": "MediaMarkt",
