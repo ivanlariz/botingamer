@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4961818034686",
+  "titulo": "Volante Force Feedback DLX Hori Xbox One/Series",
+  "precio": 199.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=42481964883&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/136111-specific_photo1.jpg?20260522111831",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox One",
+  "ean": "4961818034686",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a57b5b24",
+  "slug": "volante-force-feedback-dlx-hori-xbox-one-series-a57b5b24",
+  "fotos": [
+   "https://static.xtralife.com/conversions/2MCP-MMWR279156-fullhd_w1920_h1080_q75-ab05-001e-02-1604046944.png"
+  ],
+  "precio_ref": 269.99,
+  "ref": "tienda",
+  "descuento": 26,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    269.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T08:50:07.687565+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 70.04,
+  "puntos": 110.8,
+  "publicado": "2026-12-29T20:33:30.256727+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "105614",
   "titulo": "Battlefield 6",
@@ -18858,32 +18895,5 @@
   "ahorro": 7.54,
   "puntos": 36.5,
   "publicado": "2026-12-15T12:34:02.156888+01:00"
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0D6NLHV8N",
-  "titulo": "JBL Quantum 100M2 cascos circumaurales para gaming, JBL QuantumSOUND Signature, cable de audio de 3.5 mm, compatibles con múltiples plataformas, micrófono desmontable, función de silencio, negro",
-  "precio": 23.06,
-  "url_afiliado": "https://www.amazon.es/dp/B0D6NLHV8N?tag=botingamer-21",
-  "precio_antes": 39.99,
-  "imagen": "https://m.media-amazon.com/images/I/61uBAfuJUfL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1f097143",
-  "slug": "jbl-quantum-100m2-cascos-circumaurales-para-gaming-jbl-quant-1f097143",
-  "precio_ref": 39.99,
-  "ref": "pvp",
-  "descuento": 42,
-  "minimo_historico": true,
-  "visto": "2026-12-15T10:49:11.467838+00:00",
-  "desde": "2026-12-15",
-  "ahorro": 16.93,
-  "puntos": 121.2,
-  "publicado": "2026-12-15T12:15:58.309395+01:00"
  }
 ]
