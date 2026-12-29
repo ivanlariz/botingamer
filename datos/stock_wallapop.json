@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-29T10:18:12.923499+00:00",
+ "cuando": "2026-12-29T10:25:25.513870+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 650,
-   "anuncios": 84
+   "anuncios": 86
+  },
+  "PS5 Digital": {
+   "mediana": 655,
+   "anuncios": 20
   },
   "PS5 Pro": {
    "mediana": 1050,
    "anuncios": 6
-  },
-  "PS5 Digital": {
-   "mediana": 649,
-   "anuncios": 21
   }
  },
  "anuncios": {
@@ -7069,7 +7069,8 @@
    "nota": null,
    "subido": 1798463164964,
    "segunda_mano": true,
-   "detectado": "2026-12-28T14:48:38.169267+00:00"
+   "detectado": "2026-12-28T14:48:38.169267+00:00",
+   "fuera": "2026-12-29T10:25:25.513870+00:00"
   },
   "mznw4ve51yzn": {
    "tienda": "Wallapop",
@@ -7918,6 +7919,51 @@
    "subido": 1798537980950,
    "segunda_mano": true,
    "detectado": "2026-12-29T10:03:27.656182+00:00"
+  },
+  "wzyye5xy35z5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "wzyye5xy35z5",
+   "titulo": "PS5 Slim Digital Edition + Dual Sense controller",
+   "precio": 510.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-digital-edition---dual-sense-controller-1339163068",
+   "ciudad": "Majadahonda",
+   "valoraciones": 6,
+   "ventas": 6,
+   "nota": null,
+   "subido": 1798539453540,
+   "segunda_mano": true,
+   "detectado": "2026-12-29T10:25:25.513870+00:00"
+  },
+  "wzv29n0g4djl": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzv29n0g4djl",
+   "titulo": "Ps5 fat lector de discos, 825gb",
+   "precio": 610.0,
+   "url": "https://es.wallapop.com/item/ps5-fat-lector-de-discos-825gb-1339162117",
+   "ciudad": "Sevilla",
+   "valoraciones": 23,
+   "ventas": 24,
+   "nota": null,
+   "subido": 1798539316937,
+   "segunda_mano": true,
+   "detectado": "2026-12-29T10:25:25.513870+00:00"
+  },
+  "xzoxkrxnvwz9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "xzoxkrxnvwz9",
+   "titulo": "PlayStation 5 Slim 1TB",
+   "precio": 438.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-1339156309",
+   "ciudad": "Barbate",
+   "valoraciones": 9,
+   "ventas": 2,
+   "nota": null,
+   "subido": 1798538497609,
+   "segunda_mano": true,
+   "detectado": "2026-12-29T10:25:25.513870+00:00"
   }
  }
 }
