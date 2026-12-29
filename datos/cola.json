@@ -1,45 +1,50 @@
 [
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "3307216284710",
-  "titulo": "Star Wars Outlaws KD Xbox Series (UK)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46842994335&a=1306523&m=106903",
+  "id_tienda": "5055060953648",
+  "titulo": "Exoprimal PS4 (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546979&a=1306523&m=106903",
   "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/283387-specific_photo1.jpg?20261116101752",
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/179415-specific_photo1.jpg?20260216114513",
   "categoria": "Videojuegos",
-  "plataforma": "Xbox Series",
-  "ean": "3307216284710",
+  "plataforma": "PS4",
+  "ean": "5055060953648",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "87cfeb0f",
-  "slug": "star-wars-outlaws-kd-xbox-series-uk-87cfeb0f",
+  "clave": "7fe85828",
+  "slug": "exoprimal-ps4-sp-7fe85828",
   "fotos": [
-   "https://static.xtralife.com/conversions/3MC2-Q042590548-fullhd_w1920_h1080_q75-star-wars-outlaws-cover-1729195407.png"
+   "https://static.xtralife.com/conversions/Y3C1-3XJP456728-fullhd_w1920_h1080_q75-ps4exoprimal-1688369927.png",
+   "https://assets.wakkap.com/image/64806dd384edb9001057475f/exoprimal-ps4-packshot-2d-spaita.jpg"
   ],
-  "precio_ref": 80.95,
+  "precio_ref": 54.9,
   "ref": "tienda",
-  "descuento": 75,
-  "tienda_ref": "Xtralife",
+  "descuento": 73,
+  "tienda_ref": "Wakkap",
   "otras": [
    [
+    "Wakkap",
+    54.9
+   ],
+   [
     "Xtralife",
-    80.95
+    56.95
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-29T20:19:23.643297+00:00",
+  "visto": "2026-12-29T21:18:39.225390+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
     "2026-12-22",
-    19.95
+    14.95
    ]
   ],
-  "ahorro": 61.0,
-  "puntos": 309.5
+  "ahorro": 39.95,
+  "puntos": 271.0
  },
  {
   "tienda": "Xtralife",
@@ -10851,7 +10856,10 @@
    ]
   ],
   "ahorro": 19.0,
-  "puntos": 119.8
+  "puntos": 119.8,
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172729135/fee_1500_1500_png"
+  ]
  },
  {
   "tienda": "Xtralife",
@@ -14586,6 +14594,7 @@
   "clave": "d960fa12",
   "slug": "sonic-x-shadows-generations-switch-2-edition-d960fa12",
   "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_169190480/fee_1500_1500_png",
    "https://images.todoconsolas.com/specific_photos/1600/233391-specific_photo1.jpg?20260115134941"
   ],
   "precio_ref": 44.95,
@@ -15439,6 +15448,7 @@
   "clave": "d8c1173e",
   "slug": "screamer-d8c1173e",
   "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_167955396/fee_1500_1500_png",
    "https://assets.wakkap.com/image/60619ce5a19e37c33c6b63d1/screamer-pc.jpg"
   ],
   "precio_ref": 38.95,
@@ -17248,7 +17258,6 @@
   "clave": "b9c87fac",
   "slug": "god-of-war-b9c87fac",
   "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_69840772/fee_1500_1500_png",
    "https://assets.wakkap.com/image/60613522a19e37183dda4b66/god-of-war-hits-ps4.jpg"
   ],
   "precio_ref": 19.99,
@@ -40811,50 +40820,6 @@
   "puntos": 73.0
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1668762",
-  "titulo": "Monitor gaming - Gigabyte MO27Q28GR, 27 \" WQHD, 280 Hz, 0.03 ms, OLED, Altura ajustable, Altavoces integrados, Negro",
-  "precio": 499.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668762)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-gigabyte-mo27q28gr-27-wqhd-280-hz-003-ms-oled-altura-ajustable-altavoces-incorporados-negro-1668762.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178984644/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4719331876524",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c2ee12f8",
-  "slug": "monitor-gaming-gigabyte-mo27q28gr-27-wqhd-280-hz-0-03-ms-ole-c2ee12f8",
-  "precio_ref": 592.68,
-  "ref": "historial",
-  "descuento": 16,
-  "minimo_historico": true,
-  "visto": "2026-12-29T09:18:33.189077+00:00",
-  "desde": "2026-12-24",
-  "historial": [
-   [
-    "2026-12-04",
-    649.0
-   ],
-   [
-    "2026-12-13",
-    536.36
-   ],
-   [
-    "2026-12-15",
-    649.0
-   ],
-   [
-    "2026-12-24",
-    499.0
-   ]
-  ],
-  "ahorro": 93.68,
-  "puntos": 72.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "61621",
   "titulo": "Forager",
@@ -41106,6 +41071,50 @@
    ]
   ],
   "ahorro": 7.0,
+  "puntos": 72.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1668762",
+  "titulo": "Monitor gaming - Gigabyte MO27Q28GR, 27 \" WQHD, 280 Hz, 0.03 ms, OLED, Altura ajustable, Altavoces integrados, Negro",
+  "precio": 499.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668762)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-gigabyte-mo27q28gr-27-wqhd-280-hz-003-ms-oled-altura-ajustable-altavoces-incorporados-negro-1668762.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178984644/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "4719331876524",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c2ee12f8",
+  "slug": "monitor-gaming-gigabyte-mo27q28gr-27-wqhd-280-hz-0-03-ms-ole-c2ee12f8",
+  "precio_ref": 592.68,
+  "ref": "historial",
+  "descuento": 16,
+  "minimo_historico": true,
+  "visto": "2026-12-29T21:18:39.141501+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    649.0
+   ],
+   [
+    "2026-12-13",
+    536.36
+   ],
+   [
+    "2026-12-15",
+    649.0
+   ],
+   [
+    "2026-12-24",
+    499.0
+   ]
+  ],
+  "ahorro": 93.68,
   "puntos": 72.8
  },
  {
@@ -60327,76 +60336,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1673583",
-  "titulo": "Nintendo Switch 2 Metaphor ReFantazio (Game Key Card)",
-  "precio": 34.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1673583)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-metaphor-refantazio-game-key-card-1673583.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_183097132/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "5055277059010",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "cc7b9fd4",
-  "slug": "nintendo-switch-2-metaphor-refantazio-game-key-card-cc7b9fd4",
-  "fotos": [
-   "https://static.xtralife.com/conversions/D9C7-5621715540-fullhd_w1920_h1080_q75-switch2metaphor-1788335157.png",
-   "https://images.todoconsolas.com/specific_photos/1600/276952-specific_photo1.jpg?20260902093116"
-  ],
-  "precio_ref": 44.9,
-  "ref": "historial",
-  "descuento": 22,
-  "otras": [
-   [
-    "TodoConsolas",
-    39.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-29T09:18:33.189033+00:00",
-  "desde": "2026-12-29",
-  "historial": [
-   [
-    "2026-12-10",
-    44.99
-   ],
-   [
-    "2026-12-11",
-    44.9
-   ],
-   [
-    "2026-12-13",
-    37.11
-   ],
-   [
-    "2026-12-15",
-    44.9
-   ],
-   [
-    "2026-12-16",
-    44.99
-   ],
-   [
-    "2026-12-17",
-    43.9
-   ],
-   [
-    "2026-12-21",
-    44.99
-   ],
-   [
-    "2026-12-29",
-    34.9
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 52.8
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1668226",
   "titulo": "PS5 Minecraft Dungeons II Deluxe Edition",
   "precio": 34.9,
@@ -61337,6 +61276,76 @@
    ]
   ],
   "ahorro": 8.95,
+  "puntos": 52.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1673583",
+  "titulo": "Nintendo Switch 2 Metaphor ReFantazio (Game Key Card)",
+  "precio": 34.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1673583)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-metaphor-refantazio-game-key-card-1673583.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_183097132/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "5055277059010",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "cc7b9fd4",
+  "slug": "nintendo-switch-2-metaphor-refantazio-game-key-card-cc7b9fd4",
+  "fotos": [
+   "https://static.xtralife.com/conversions/D9C7-5621715540-fullhd_w1920_h1080_q75-switch2metaphor-1788335157.png",
+   "https://images.todoconsolas.com/specific_photos/1600/276952-specific_photo1.jpg?20260902093116"
+  ],
+  "precio_ref": 44.9,
+  "ref": "historial",
+  "descuento": 22,
+  "otras": [
+   [
+    "TodoConsolas",
+    39.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-29T21:18:39.141467+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-10",
+    44.99
+   ],
+   [
+    "2026-12-11",
+    44.9
+   ],
+   [
+    "2026-12-13",
+    37.11
+   ],
+   [
+    "2026-12-15",
+    44.9
+   ],
+   [
+    "2026-12-16",
+    44.99
+   ],
+   [
+    "2026-12-17",
+    43.9
+   ],
+   [
+    "2026-12-21",
+    44.99
+   ],
+   [
+    "2026-12-29",
+    34.9
+   ]
+  ],
+  "ahorro": 10.0,
   "puntos": 52.8
  },
  {
@@ -76241,62 +76250,6 @@
   "puntos": 42.7
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1606008",
-  "titulo": "Mando Nintendo Switch 2 - Turtle beach Afterglow™ Wired Controller, Compatible con Switch, Con cable, Translúcido",
-  "precio": 24.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1606008)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-nintendo-switch-2-turtle-beach-afterglowtm-wired-controller-compatible-con-nintendo-switch-con-cable-translucido-1606008.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_177512325/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "0840454402254",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ba7daaa8",
-  "slug": "mando-nintendo-switch-2-turtle-beach-afterglowtm-wired-contr-ba7daaa8",
-  "precio_ref": 31.49,
-  "ref": "historial",
-  "descuento": 21,
-  "minimo_historico": true,
-  "visto": "2026-12-29T09:18:33.176013+00:00",
-  "desde": "2026-12-29",
-  "historial": [
-   [
-    "2026-12-04",
-    31.99
-   ],
-   [
-    "2026-12-11",
-    34.9
-   ],
-   [
-    "2026-12-13",
-    28.84
-   ],
-   [
-    "2026-12-15",
-    34.9
-   ],
-   [
-    "2026-12-16",
-    30.99
-   ],
-   [
-    "2026-12-21",
-    27.99
-   ],
-   [
-    "2026-12-29",
-    24.99
-   ]
-  ],
-  "ahorro": 6.5,
-  "puntos": 42.3
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_681c80d567e0adcaafbca843",
   "titulo": "Sword of Elpisia - PS5 - Standard - USA",
@@ -77134,88 +77087,6 @@
    ]
   ],
   "ahorro": 14.95,
-  "puntos": 41.5
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1666940",
-  "titulo": "PS5 The Mound Omen of Cthulhu",
-  "precio": 27.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1666940)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps5-the-mound-omen-of-cthulhu-1666940.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_176306389/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "3665962030358",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7048cf6a",
-  "slug": "ps5-the-mound-omen-of-cthulhu-7048cf6a",
-  "fotos": [
-   "https://static.xtralife.com/conversions/7DC2-NXPW710679-fullhd_w1920_h1080_q75-ps5themountofcuthulu-1784886295.png",
-   "https://assets.wakkap.com/image/6a3cf394538f4f0f377bc29d/ps5smct.jpg"
-  ],
-  "precio_ref": 34.95,
-  "ref": "historial",
-  "descuento": 20,
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ],
-   [
-    "TodoConsolas",
-    35.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-29T11:18:58.898261+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    35.99
-   ],
-   [
-    "2026-12-07",
-    39.99
-   ],
-   [
-    "2026-12-07",
-    34.9
-   ],
-   [
-    "2026-12-09",
-    35.99
-   ],
-   [
-    "2026-12-09",
-    34.99
-   ],
-   [
-    "2026-12-11",
-    34.9
-   ],
-   [
-    "2026-12-13",
-    28.84
-   ],
-   [
-    "2026-12-15",
-    34.9
-   ],
-   [
-    "2026-12-16",
-    35.99
-   ],
-   [
-    "2026-12-21",
-    27.99
-   ]
-  ],
-  "ahorro": 6.96,
   "puntos": 41.5
  },
  {
@@ -83350,6 +83221,62 @@
    [
     "2026-12-14",
     24.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 37.0
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1606008",
+  "titulo": "Mando Nintendo Switch 2 - Turtle beach Afterglow™ Wired Controller, Compatible con Switch, Con cable, Translúcido",
+  "precio": 24.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1606008)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-nintendo-switch-2-turtle-beach-afterglowtm-wired-controller-compatible-con-nintendo-switch-con-cable-translucido-1606008.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_177512325/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "0840454402254",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ba7daaa8",
+  "slug": "mando-nintendo-switch-2-turtle-beach-afterglowtm-wired-contr-ba7daaa8",
+  "precio_ref": 30.99,
+  "ref": "historial",
+  "descuento": 19,
+  "minimo_historico": true,
+  "visto": "2026-12-29T21:18:39.149176+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-04",
+    31.99
+   ],
+   [
+    "2026-12-11",
+    34.9
+   ],
+   [
+    "2026-12-13",
+    28.84
+   ],
+   [
+    "2026-12-15",
+    34.9
+   ],
+   [
+    "2026-12-16",
+    30.99
+   ],
+   [
+    "2026-12-21",
+    27.99
+   ],
+   [
+    "2026-12-29",
+    24.99
    ]
   ],
   "ahorro": 6.0,
@@ -95684,6 +95611,53 @@
   "puntos": 29.0
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1593509",
+  "titulo": "Joystick - Thrustmaster SimTask FarmStick, PS5/PC, Simulación para Farming Simulator y Construcción, 33 Botones, Sensores Magnéticos H.E.A.R.T",
+  "precio": 109.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1593509)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_joystick-thrustmaster-simtask-farmstick-para-farming-simulator-25-compatible-con-ps5-y-pc-negro-1593509.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_160831561/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "3362934112684",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "47444b7e",
+  "slug": "joystick-thrustmaster-simtask-farmstick-ps5-pc-simulacion-pa-47444b7e",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4693010/4160881_IMG_DEF.jpg?v=639309077018930000",
+   "https://pcbox.vteximg.com.br/arquivos/ids/4693010/4160881_IMG_DEF.jpg?v=639309077018930000"
+  ],
+  "precio_ref": 121.8,
+  "ref": "tienda",
+  "descuento": 11,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "Beep",
+    121.8
+   ],
+   [
+    "PCbox",
+    121.8
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T21:18:39.135352+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    109.0
+   ]
+  ],
+  "ahorro": 12.8,
+  "puntos": 28.9
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_68529fee5d633b0012c28468",
   "titulo": "Trails in the Sky 1st Chapter - PS5 - Steelbook Edition",
@@ -103174,48 +103148,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "4020628592622",
-  "titulo": "Tomb Raider Definitive Edition Reedicion PS4 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=44858963446&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/191632-specific_photo1.jpg?20260930104352",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "4020628592622",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5450226b",
-  "slug": "tomb-raider-definitive-edition-reedicion-ps4-sp-5450226b",
-  "fotos": [
-   "https://static.xtralife.com/conversions/89CX-QW9J467205-fullhd_w1920_h1080_q75-tombriderps4-1699957184.png"
-  ],
-  "precio_ref": 17.99,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    17.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-29T21:03:33.989265+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    14.95
-   ]
-  ],
-  "ahorro": 3.04,
-  "puntos": 23.7
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5051893242621",
   "titulo": "Hogwarts Legacy KD PS4 (SP)",
   "precio": 14.95,
@@ -106133,48 +106065,6 @@
   "puntos": 20.9
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "45496314859",
-  "titulo": "Xenoblade Chronicles 2 Switch 2 (SP)",
-  "precio": 62.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=44989102127&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269888-specific_photo1.jpg?20260610095319",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch 2",
-  "ean": "0045496314859",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "03a3f767",
-  "slug": "xenoblade-chronicles-2-switch-2-sp-03a3f767",
-  "fotos": [
-   "https://static.xtralife.com/conversions/JQC0-829P705893-fullhd_w1920_h1080_q75-switch2xenobladechronicles2-1781075243.png"
-  ],
-  "precio_ref": 69.95,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    69.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-29T09:18:33.311987+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    62.95
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 20.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "105872",
   "titulo": "Cooking Companions - Premium Edition",
@@ -106851,6 +106741,48 @@
    ]
   ],
   "ahorro": 3.95,
+  "puntos": 20.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "45496314859",
+  "titulo": "Xenoblade Chronicles 2 Switch 2 (SP)",
+  "precio": 62.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44989102127&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269888-specific_photo1.jpg?20260610095319",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch 2",
+  "ean": "0045496314859",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "03a3f767",
+  "slug": "xenoblade-chronicles-2-switch-2-sp-03a3f767",
+  "fotos": [
+   "https://static.xtralife.com/conversions/JQC0-829P705893-fullhd_w1920_h1080_q75-switch2xenobladechronicles2-1781075243.png"
+  ],
+  "precio_ref": 69.95,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    69.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T21:18:39.244578+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
+    62.95
+   ]
+  ],
+  "ahorro": 7.0,
   "puntos": 20.8
  },
  {
@@ -116615,53 +116547,6 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-29T21:03:33.983642+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    14.95
-   ]
-  ],
-  "ahorro": 1.95,
-  "puntos": 13.0
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "4020628599317",
-  "titulo": "Rise of the Tomb Raider 20 Year Celebration PS4 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=45354350842&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/191633-specific_photo1.jpg?20260724122028",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "4020628599317",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e6ddea5b",
-  "slug": "rise-of-the-tomb-raider-20-year-celebration-ps4-sp-e6ddea5b",
-  "fotos": [
-   "https://static.xtralife.com/conversions/NMCX-R291467209-fullhd_w1920_h1080_q75-ps4riseofthetombraider-1699957372.png",
-   "https://assets.wakkap.com/image/6553b1bdcbf3980010606a21/ps4-rotr-boxshot-2d-ies.jpg"
-  ],
-  "precio_ref": 16.9,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    16.9
-   ],
-   [
-    "Xtralife",
-    17.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-29T21:03:33.988189+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
