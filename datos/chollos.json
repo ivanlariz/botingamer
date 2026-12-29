@@ -1,5 +1,47 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3701529501296",
+  "titulo": "Arkanoid Eternal Battle Limited Edition PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46680818441&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/155234-specific_photo1.jpg?20261124162346",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "3701529501296",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b7336e15",
+  "slug": "arkanoid-eternal-battle-limited-edition-ps5-sp-b7336e15",
+  "fotos": [
+   "https://static.xtralife.com/conversions/3MC1-DY7K417838-fullhd_w1920_h1080_q75-ps5arkanoid-1666005120.png",
+   "https://assets.wakkap.com/image/62a737219f40e50016173073/limited-edition-eng-pegi-vdef.jpg"
+  ],
+  "precio_ref": 34.9,
+  "ref": "tienda",
+  "descuento": 43,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ],
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T08:50:07.673780+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 14.95,
+  "puntos": 119.1,
+  "publicado": "2026-12-29T12:48:31.686010+01:00"
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1621878",
   "titulo": "Monitor gaming - Gigabyte MO27U2, 27\" UHD 4K, 240 Hz, 0.03 ms, OLED, Altavoces integrados, Altura ajustable, VESA DisplayHDR True Black 400, Negro",
@@ -18764,38 +18806,5 @@
   "ahorro": 14.0,
   "puntos": 49.3,
   "publicado": "2026-12-15T09:03:41.994476+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1513487",
-  "titulo": "PS5 Death Stranding (Ed. Director's Cut)",
-  "precio": 16.45,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1513487)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_sony-computer-ent-sa-soft-ps5-death-stranding-directors-cut-1513487.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_85764332/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "0711719722298",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ead0823f",
-  "slug": "ps5-death-stranding-ed-director-s-cut-ead0823f",
-  "precio_ref": 46.99,
-  "ref": "historial",
-  "descuento": 65,
-  "otras": [
-   [
-    "Wakkap",
-    24.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-14T13:48:31.661912+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 30.54,
-  "puntos": 224.3,
-  "publicado": "2026-12-14T22:49:25.243736+01:00"
  }
 ]

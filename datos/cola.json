@@ -1,6 +1,60 @@
 [
  {
   "tienda": "Xtralife",
+  "id_tienda": "105348",
+  "titulo": "Life Is Strange Collection Edition",
+  "precio": 24.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-105348)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flife-is-strange-collection-edition%2F105348)",
+  "precio_antes": 64.95,
+  "imagen": "https://static.xtralife.com/conversions/2MC4-XDYQ654182-fullhd_w1920_h1080_q75-life-is-strange-collection-edition-ps5-portada-1752654060.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5021290101098",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "13515dba",
+  "slug": "life-is-strange-collection-edition-13515dba",
+  "fotos": [
+   "https://assets.wakkap.com/image/68c996ba21df960012b7ce2f/ps5slsc.jpg",
+   "https://images.todoconsolas.com/specific_photos/1600/240256-specific_photo1.jpg?20251203091706"
+  ],
+  "precio_ref": 64.95,
+  "ref": "pvp",
+  "descuento": 62,
+  "otras": [
+   [
+    "TodoConsolas",
+    34.95
+   ],
+   [
+    "Wakkap",
+    59.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-29T11:48:29.553717+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    24.95
+   ],
+   [
+    "2026-12-07",
+    64.95
+   ],
+   [
+    "2026-12-21",
+    24.95
+   ]
+  ],
+  "ahorro": 40.0,
+  "puntos": 230.2
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "77148",
   "titulo": "Mugen Souls",
   "precio": 29.95,
@@ -12322,53 +12376,6 @@
    ]
   ],
   "ahorro": 29.04,
-  "puntos": 119.1
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3701529501296",
-  "titulo": "Arkanoid Eternal Battle Limited Edition PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46680818441&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/155234-specific_photo1.jpg?20261124162346",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3701529501296",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b7336e15",
-  "slug": "arkanoid-eternal-battle-limited-edition-ps5-sp-b7336e15",
-  "fotos": [
-   "https://static.xtralife.com/conversions/3MC1-DY7K417838-fullhd_w1920_h1080_q75-ps5arkanoid-1666005120.png",
-   "https://assets.wakkap.com/image/62a737219f40e50016173073/limited-edition-eng-pegi-vdef.jpg"
-  ],
-  "precio_ref": 34.9,
-  "ref": "tienda",
-  "descuento": 43,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ],
-   [
-    "Xtralife",
-    34.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-29T08:50:07.673780+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    19.95
-   ]
-  ],
-  "ahorro": 14.95,
   "puntos": 119.1
  },
  {
