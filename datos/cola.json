@@ -1,49 +1,44 @@
 [
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5055060953648",
-  "titulo": "Exoprimal PS4 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546979&a=1306523&m=106903",
+  "id_tienda": "3512899966970",
+  "titulo": "Banishers Ghosts of New Eden Xbox Series (EU)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46313419587&a=1306523&m=106903",
   "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/179415-specific_photo1.jpg?20260216114513",
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/280538-specific_photo1.jpg?20261013093251",
   "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "5055060953648",
+  "plataforma": "Xbox Series",
+  "ean": "3512899966970",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "7fe85828",
-  "slug": "exoprimal-ps4-sp-7fe85828",
+  "clave": "c4ddb46c",
+  "slug": "banishers-ghosts-of-new-eden-xbox-series-eu-c4ddb46c",
   "fotos": [
-   "https://static.xtralife.com/conversions/Y3C1-3XJP456728-fullhd_w1920_h1080_q75-ps4exoprimal-1688369927.png",
-   "https://assets.wakkap.com/image/64806dd384edb9001057475f/exoprimal-ps4-packshot-2d-spaita.jpg"
+   "https://static.xtralife.com/conversions/NMCQ-K6W6590666-fullhd_w1920_h1080_q75-banishers-ghosts-of-new-eden-cover-1729195416.png"
   ],
-  "precio_ref": 54.9,
+  "precio_ref": 66.95,
   "ref": "tienda",
-  "descuento": 73,
-  "tienda_ref": "Wakkap",
+  "descuento": 70,
+  "tienda_ref": "Xtralife",
   "otras": [
    [
-    "Wakkap",
-    54.9
-   ],
-   [
     "Xtralife",
-    56.95
+    66.95
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-29T21:18:39.225390+00:00",
+  "visto": "2026-12-29T22:50:19.835196+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
     "2026-12-22",
-    14.95
+    19.95
    ]
   ],
-  "ahorro": 39.95,
+  "ahorro": 47.0,
   "puntos": 271.0
  },
  {

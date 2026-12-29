@@ -1,5 +1,47 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5055060953648",
+  "titulo": "Exoprimal PS4 (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546979&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/179415-specific_photo1.jpg?20260216114513",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "5055060953648",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7fe85828",
+  "slug": "exoprimal-ps4-sp-7fe85828",
+  "fotos": [
+   "https://static.xtralife.com/conversions/Y3C1-3XJP456728-fullhd_w1920_h1080_q75-ps4exoprimal-1688369927.png",
+   "https://assets.wakkap.com/image/64806dd384edb9001057475f/exoprimal-ps4-packshot-2d-spaita.jpg"
+  ],
+  "precio_ref": 54.9,
+  "ref": "tienda",
+  "descuento": 73,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    54.9
+   ],
+   [
+    "Xtralife",
+    56.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T21:18:39.225390+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 39.95,
+  "puntos": 271.0,
+  "publicado": "2026-12-29T23:50:22.032265+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "105653",
   "titulo": "Barbie Rutas a caballo",
@@ -12109,48 +12151,6 @@
    "https://static.xtralife.com/conversions/7DC4-6NY2457977-fullhd_w1920_h1080_q75-ps5fc24-1689274011.png"
   ],
   "publicado": "2026-12-22T23:18:27.837770+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5055060953648",
-  "titulo": "Exoprimal PS4 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546979&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/179415-specific_photo1.jpg?20260216114513",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "5055060953648",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7fe85828",
-  "slug": "exoprimal-ps4-sp-7fe85828",
-  "fotos": [
-   "https://static.xtralife.com/conversions/Y3C1-3XJP456728-fullhd_w1920_h1080_q75-ps4exoprimal-1688369927.png",
-   "https://assets.wakkap.com/image/64806dd384edb9001057475f/exoprimal-ps4-packshot-2d-spaita.jpg"
-  ],
-  "precio_ref": 54.9,
-  "ref": "tienda",
-  "descuento": 73,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    54.9
-   ],
-   [
-    "Xtralife",
-    56.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-22T18:53:35.828672+00:00",
-  "desde": "2026-12-22",
-  "ahorro": 39.95,
-  "puntos": 271.0,
-  "publicado": "2026-12-22T22:04:13.960833+01:00"
  },
  {
   "tienda": "MediaMarkt",
