@@ -48,6 +48,48 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "64512",
+  "titulo": "Liftoff: Drone Racing Deluxe Edition",
+  "precio": 12.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64512)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fliftoff-drone-racing-deluxe-edition%2F64512)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/WJCQ-Z2WZ268337-fullhd_w1920_h1080_q75-liftoff-droneracing-ps4-eng-2d-rgb-1597412595.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "4041417840328",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7e3d95f3",
+  "slug": "liftoff-drone-racing-deluxe-edition-7e3d95f3",
+  "fotos": [
+   "https://assets.wakkap.com/image/6596c3619d9b5a001633d7da/ps4slrd-1.jpg"
+  ],
+  "precio_ref": 39.9,
+  "ref": "tienda",
+  "descuento": 68,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T21:33:39.285638+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    12.95
+   ]
+  ],
+  "ahorro": 26.95,
+  "puntos": 226.5
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "81490",
   "titulo": "Overpass 2",
   "precio": 19.99,
