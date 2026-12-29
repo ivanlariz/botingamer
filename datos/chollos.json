@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3512899958340",
+  "titulo": "Evil West PS4 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=45986427885&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/249449-specific_photo1.jpg?20260915102712",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "3512899958340",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ddbd43b5",
+  "slug": "evil-west-ps4-sp-ddbd43b5",
+  "fotos": [
+   "https://assets.wakkap.com/image/62a08ed7910786001080b9b8/chdxwdxg.png"
+  ],
+  "precio_ref": 34.9,
+  "ref": "tienda",
+  "descuento": 43,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T09:49:05.542459+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 14.95,
+  "puntos": 119.1,
+  "publicado": "2026-12-29T13:50:52.784333+01:00"
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1609703",
   "titulo": "Nintendo Switch 2 Bluey´s Quest for the Gold Pen",
@@ -18797,32 +18834,5 @@
   "ahorro": 92.56,
   "puntos": 172.5,
   "publicado": "2026-12-15T10:03:24.919772+01:00"
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B082YRCL4T",
-  "titulo": "SteelSeries Apex 3 - Teclado Gaming - Iluminación RGB de 10 zonas - Resistencia al agua IP32 - Reposamuñecas magnético superior - Teclado QWERTY Español",
-  "precio": 41.31,
-  "url_afiliado": "https://www.amazon.es/dp/B082YRCL4T?tag=botingamer-21",
-  "precio_antes": 79.99,
-  "imagen": "https://m.media-amazon.com/images/I/61nBW1Uwq6L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f16e7dc7",
-  "slug": "steelseries-apex-3-teclado-gaming-iluminacion-rgb-de-10-zona-f16e7dc7",
-  "precio_ref": 79.99,
-  "ref": "pvp",
-  "descuento": 48,
-  "minimo_historico": true,
-  "visto": "2026-12-15T06:35:53.791081+00:00",
-  "desde": "2026-12-15",
-  "ahorro": 38.68,
-  "puntos": 176.7,
-  "publicado": "2026-12-15T09:35:45.193066+01:00"
  }
 ]
