@@ -2204,7 +2204,6 @@
   "clave": "d07590db",
   "slug": "gran-turismo-7-d07590db",
   "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_87723552/fee_1500_1500_png",
    "https://assets.wakkap.com/image/614a0a2fa72f1b000c5f6a3c/s4gt7.jpeg"
   ],
   "precio_ref": 59.95,
@@ -25159,7 +25158,6 @@
   "clave": "07b3272c",
   "slug": "lego-harry-potter-collection-07b3272c",
   "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_184568765/fee_1500_1500_png",
    "https://images.todoconsolas.com/specific_photos/1600/277259-specific_photo1.jpg?20260904130039"
   ],
   "precio_ref": 44.95,
@@ -62735,57 +62733,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1544633",
-  "titulo": "Pack VR - Sony Gafas PlayStation VR2, OLED 4K, Sensor de movimiento, Blanco + Mandos VR2 Sense Auriculares estéreo",
-  "precio": 349.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1544633)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_pack-vr-gafas-playstation-vr2-oled-4k-sensor-de-movimiento-blanco-mandos-vr2-sense-auriculares-estereo-1544633.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_99623826/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0711719454298",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4b7cdda6",
-  "slug": "pack-vr-sony-gafas-playstation-vr2-oled-4k-sensor-de-movimie-4b7cdda6",
-  "fotos": [
-   "https://static.xtralife.com/conversions/3MC1-DJZM422686-fullhd_w1920_h1080_q75-psvr2portada-1668767403.png",
-   "https://assets.wakkap.com/image/63776680e332bb000f48ecea/ps-psvr2.jpg"
-  ],
-  "precio_ref": 399.9,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    399.9
-   ],
-   [
-    "Xtralife",
-    449.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-28T21:34:08.159432+00:00",
-  "desde": "2026-12-28",
-  "historial": [
-   [
-    "2026-12-04",
-    449.0
-   ],
-   [
-    "2026-12-28",
-    349.0
-   ]
-  ],
-  "ahorro": 50.9,
-  "puntos": 51.3
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1623629",
   "titulo": "PS5 Formation Z. Deluxe Edition",
   "precio": 60.99,
@@ -74379,6 +74326,48 @@
   "puntos": 43.5
  },
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_63776680e332bb000f48eceb",
+  "titulo": "PlayStation VR2 - PS5 - Standard",
+  "precio": 399.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998482653&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/63776680e332bb000f48ecea/ps-psvr2.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "0711719454298",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ff7ef7fc",
+  "slug": "playstation-vr2-ps5-standard-ff7ef7fc",
+  "fotos": [
+   "https://static.xtralife.com/conversions/3MC1-DJZM422686-fullhd_w1920_h1080_q75-psvr2portada-1668767403.png"
+  ],
+  "precio_ref": 449.99,
+  "ref": "tienda",
+  "descuento": 11,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    449.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T02:04:07.351132+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    399.9
+   ]
+  ],
+  "ahorro": 50.09,
+  "puntos": 43.3
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "24993",
   "titulo": "Bayonetta 3",
@@ -83249,6 +83238,73 @@
   "puntos": 37.0
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1606014",
+  "titulo": "Mando Nintendo Switch 2 - Turtle Beach Afterglow™ Wave Wired Controller, Para Switch, OLED, 2, Cable, Negro",
+  "precio": 24.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1606014)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-nintendo-switch-2-turtle-beach-afterglowtm-wave-wired-controller-para-nintendo-switch-nintendo-switch-oled-nintendo-switch-2-cable-negro-1606014.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172835669/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "0840454402278",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "cd47eaad",
+  "slug": "mando-nintendo-switch-2-turtle-beach-afterglowtm-wave-wired-cd47eaad",
+  "fotos": [
+   "https://static.xtralife.com/conversions/RJC8-P715688997-fullhd_w1920_h1080_q75-mandopdpnegro-1771414028.png"
+  ],
+  "precio_ref": 30.99,
+  "ref": "historial",
+  "descuento": 19,
+  "minimo_historico": true,
+  "visto": "2026-12-29T02:04:07.292140+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-04",
+    30.99
+   ],
+   [
+    "2026-12-11",
+    34.9
+   ],
+   [
+    "2026-12-13",
+    28.84
+   ],
+   [
+    "2026-12-15",
+    34.9
+   ],
+   [
+    "2026-12-16",
+    34.99
+   ],
+   [
+    "2026-12-17",
+    30.6
+   ],
+   [
+    "2026-12-18",
+    30.99
+   ],
+   [
+    "2026-12-21",
+    27.99
+   ],
+   [
+    "2026-12-29",
+    24.99
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 37.0
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "74122",
   "titulo": "Figura POP! Robin Gotham Knights DC 9 cm",
@@ -90743,8 +90799,8 @@
   "clave": "3fa75077",
   "slug": "hogwarts-legacy-3fa75077",
   "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_99222789/fee_1500_1500_png",
-   "https://assets.wakkap.com/image/62ac77c0d61a8b001172ba88/ps4shol-1.jpg"
+   "https://assets.wakkap.com/image/62ac77c0d61a8b001172ba88/ps4shol-1.jpg",
+   "https://images.todoconsolas.com/specific_photos/1600/154395-specific_photo1.jpg?20260317100039"
   ],
   "precio_ref": 19.99,
   "ref": "pvp",
@@ -96021,6 +96077,53 @@
    ]
   ],
   "ahorro": 8.05,
+  "puntos": 28.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5055060909171",
+  "titulo": "Pragmata KC Switch 2 (SP)",
+  "precio": 51.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43474019349&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/254524-specific_photo1.jpg?20251216144420",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch 2",
+  "ean": "5055060909171",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ddb8f23f",
+  "slug": "pragmata-kc-switch-2-sp-ddb8f23f",
+  "fotos": [
+   "https://static.xtralife.com/conversions/89CR-WP00678475-fullhd_w1920_h1080_q75-pragmata-nsw2-portada-1766052885.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_167818904/fee_1500_1500_png"
+  ],
+  "precio_ref": 59.99,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "MediaMarkt",
+    59.99
+   ],
+   [
+    "Xtralife",
+    59.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T02:04:07.405090+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
+    51.95
+   ]
+  ],
+  "ahorro": 8.04,
   "puntos": 28.6
  },
  {
@@ -103378,7 +103481,7 @@
   "slug": "hogwarts-legacy-kd-ps4-sp-0a8112e8",
   "fotos": [
    "https://static.xtralife.com/conversions/98CX-DR7D386158-fullhd_w1920_h1080_q75-hogwartslegacyps4-1667478427.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_99222789/fee_1500_1500_png"
+   "https://assets.wakkap.com/image/62ac77c0d61a8b001172ba88/ps4shol-1.jpg"
   ],
   "precio_ref": 17.95,
   "ref": "pvp",
