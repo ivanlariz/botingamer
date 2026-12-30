@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-30T18:49:50.674165+00:00",
+ "cuando": "2026-12-30T19:03:46.422766+00:00",
  "mercado": {
+  "PS5 Digital": {
+   "mediana": 690,
+   "anuncios": 23
+  },
   "PS5 con lector": {
-   "mediana": 650,
-   "anuncios": 75
+   "mediana": 675,
+   "anuncios": 69
   },
   "PS5 Pro": {
-   "mediana": 999,
-   "anuncios": 7
-  },
-  "PS5 Digital": {
-   "mediana": 650,
-   "anuncios": 21
+   "mediana": 1050,
+   "anuncios": 11
   }
  },
  "anuncios": {
@@ -6854,7 +6854,8 @@
    "nota": null,
    "subido": 1798559853086,
    "segunda_mano": true,
-   "detectado": "2026-12-29T17:33:50.630454+00:00"
+   "detectado": "2026-12-29T17:33:50.630454+00:00",
+   "fuera": "2026-12-30T19:03:46.422766+00:00"
   },
   "w67x8y52e8jx": {
    "tienda": "Wallapop",
@@ -8058,6 +8059,81 @@
    "subido": 1798647393001,
    "segunda_mano": true,
    "detectado": "2026-12-30T18:18:43.609813+00:00"
+  },
+  "36e8912evq6d": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "36e8912evq6d",
+   "titulo": "Consola PlayStation 5 (PS5) Blanca",
+   "precio": 580.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-blanca-1339675487",
+   "ciudad": "Madrid",
+   "valoraciones": 55,
+   "ventas": 38,
+   "nota": null,
+   "subido": 1798656407526,
+   "segunda_mano": true,
+   "detectado": "2026-12-30T19:03:46.422766+00:00"
+  },
+  "ejkp28v9v1zx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "ejkp28v9v1zx",
+   "titulo": "Consola PlayStation 5 (PS5) con mando",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-mando-1339672271",
+   "ciudad": "Nucleo La Xara",
+   "valoraciones": 7,
+   "ventas": 6,
+   "nota": null,
+   "subido": 1798655705874,
+   "segunda_mano": true,
+   "detectado": "2026-12-30T19:03:46.422766+00:00"
+  },
+  "8z85vkxmx1z3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8z85vkxmx1z3",
+   "titulo": "PlayStation 5 con lector (Ps5) + Indiana Jones",
+   "precio": 675.0,
+   "url": "https://es.wallapop.com/item/playstation-5-con-lector-ps5---indiana-jones-1339668770",
+   "ciudad": "Valladolid",
+   "valoraciones": 269,
+   "ventas": 159,
+   "nota": null,
+   "subido": 1798655025833,
+   "segunda_mano": true,
+   "detectado": "2026-12-30T19:03:46.422766+00:00"
+  },
+  "3zl0e8lq8pzx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zl0e8lq8pzx",
+   "titulo": "PS5 con lector de disco",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-con-lector-de-disco-1339668421",
+   "ciudad": "Sevilla",
+   "valoraciones": 79,
+   "ventas": 68,
+   "nota": null,
+   "subido": 1798654962577,
+   "segunda_mano": true,
+   "detectado": "2026-12-30T19:03:46.422766+00:00"
+  },
+  "36e891l59k6d": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "36e891l59k6d",
+   "titulo": "Consola Sony PlayStation 5 Pro 2TB",
+   "precio": 950.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-pro-2tb-1339659663",
+   "ciudad": "Huelva",
+   "valoraciones": 7,
+   "ventas": 6,
+   "nota": null,
+   "subido": 1798653318181,
+   "segunda_mano": true,
+   "detectado": "2026-12-30T19:03:46.422766+00:00"
   }
  }
 }
