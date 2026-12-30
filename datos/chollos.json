@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "82609",
+  "titulo": "ConnecTank Limited Edition",
+  "precio": 16.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-82609)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fconnectank-limited-edition%2F82609)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/Y3C6-73ZJ638124-fullhd_w1920_h1080_q75-connectank-ps4-preorder-3-1742819002.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "4260650742521",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0f211682",
+  "slug": "connectank-limited-edition-0f211682",
+  "fotos": [
+   "https://assets.wakkap.com/image/68ed025fd9d31b0016353507/s4ope069.jpg"
+  ],
+  "precio_ref": 39.9,
+  "ref": "tienda",
+  "descuento": 57,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T10:18:28.535110+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 22.91,
+  "puntos": 180.9,
+  "publicado": "2026-12-30T17:18:51.397280+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "3665962021837",
   "titulo": "Gangs of Sherwood PS5 (SP)",
@@ -18904,32 +18941,5 @@
   "ahorro": 27.8,
   "puntos": 94.1,
   "publicado": "2026-12-15T14:55:20.243574+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3701529516863",
-  "titulo": "Double Dragon Revive Deluxe Edition Switch (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-switch%2F184777-double_dragon_revive_deluxe_edition_switch_sp_249453-3701529516863.html",
-  "precio_antes": 49.95,
-  "imagen": "https://www.todoconsolas.com/459562-large_default/double_dragon_revive_deluxe_edition_switch_sp_249453.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "3701529516863",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a0871aba",
-  "slug": "double-dragon-revive-deluxe-edition-switch-sp-a0871aba",
-  "precio_ref": 49.95,
-  "ref": "pvp",
-  "descuento": 60,
-  "minimo_historico": false,
-  "visto": "2026-12-15T12:35:51.649387+00:00",
-  "desde": "2026-12-15",
-  "ahorro": 30.0,
-  "puntos": 164.8,
-  "publicado": "2026-12-15T14:49:08.651004+01:00"
  }
 ]
