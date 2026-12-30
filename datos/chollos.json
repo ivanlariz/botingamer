@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555367400",
+  "titulo": "NBA 2K23 Xbox Series (SP)",
+  "precio": 9.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547088&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/157001-specific_photo1.jpg?20220712230629",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "5026555367400",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c799b6a8",
+  "slug": "nba-2k23-xbox-series-sp-c799b6a8",
+  "fotos": [
+   "https://static.xtralife.com/conversions/3MC1-61ZD405279-fullhd_w1920_h1080_q75-nba2k23xboxseries-1657266763.png"
+  ],
+  "precio_ref": 29.95,
+  "ref": "tienda",
+  "descuento": 67,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    29.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T21:04:15.555222+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 20.0,
+  "puntos": 204.0,
+  "publicado": "2026-12-30T23:18:31.924081+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "65575",
   "titulo": "Auriculares Gaming F.R.E.Q. 2 Negros",
@@ -12064,43 +12101,6 @@
   "ahorro": 49.59,
   "puntos": 157.0,
   "publicado": "2026-12-23T22:18:37.168338+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555367400",
-  "titulo": "NBA 2K23 Xbox Series (SP)",
-  "precio": 9.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547088&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/157001-specific_photo1.jpg?20220712230629",
-  "categoria": "Videojuegos",
-  "plataforma": "Xbox Series",
-  "ean": "5026555367400",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c799b6a8",
-  "slug": "nba-2k23-xbox-series-sp-c799b6a8",
-  "fotos": [
-   "https://static.xtralife.com/conversions/3MC1-61ZD405279-fullhd_w1920_h1080_q75-nba2k23xboxseries-1657266763.png"
-  ],
-  "precio_ref": 29.95,
-  "ref": "tienda",
-  "descuento": 67,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    29.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T19:03:38.481618+00:00",
-  "desde": "2026-12-22",
-  "ahorro": 20.0,
-  "puntos": 204.0,
-  "publicado": "2026-12-23T22:03:34.069908+01:00"
  },
  {
   "tienda": "Amazon",
