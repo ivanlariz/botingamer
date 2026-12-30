@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3499550363326",
+  "titulo": "Warhammer 40.000 Inquisitor Martyr PS4 (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546415&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/200635-specific_photo1.jpg?20260304135720",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "3499550363326",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9de6cadd",
+  "slug": "warhammer-40-000-inquisitor-martyr-ps4-sp-9de6cadd",
+  "fotos": [
+   "https://assets.wakkap.com/image/60614b55a19e371718b0b759/warhammer-40000-inquisitor-martyr-ps4.jpg"
+  ],
+  "precio_ref": 52.9,
+  "ref": "tienda",
+  "descuento": 72,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    52.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T08:50:10.802298+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 37.95,
+  "puntos": 263.7,
+  "publicado": "2026-12-30T10:48:26.475990+01:00"
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1583769",
   "titulo": "Auriculares gaming - Corsair Virtuoso Max Wireless, Supraaurales, Cancelación de ruido, Bluetooth, Con micrófono, Carbón",
@@ -12097,43 +12134,6 @@
   "ahorro": 82.64,
   "puntos": 177.1,
   "publicado": "2026-12-23T10:03:59.769501+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3499550363326",
-  "titulo": "Warhammer 40.000 Inquisitor Martyr PS4 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546415&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/200635-specific_photo1.jpg?20260304135720",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "3499550363326",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9de6cadd",
-  "slug": "warhammer-40-000-inquisitor-martyr-ps4-sp-9de6cadd",
-  "fotos": [
-   "https://assets.wakkap.com/image/60614b55a19e371718b0b759/warhammer-40000-inquisitor-martyr-ps4.jpg"
-  ],
-  "precio_ref": 52.9,
-  "ref": "tienda",
-  "descuento": 72,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    52.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T07:03:28.846086+00:00",
-  "desde": "2026-12-22",
-  "ahorro": 37.95,
-  "puntos": 263.7,
-  "publicado": "2026-12-23T09:48:28.443596+01:00"
  },
  {
   "tienda": "Amazon",
