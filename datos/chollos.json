@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3512899966970",
+  "titulo": "Banishers Ghosts of New Eden Xbox Series (EU)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46313419587&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/280538-specific_photo1.jpg?20261013093251",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox Series",
+  "ean": "3512899966970",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c4ddb46c",
+  "slug": "banishers-ghosts-of-new-eden-xbox-series-eu-c4ddb46c",
+  "fotos": [
+   "https://static.xtralife.com/conversions/NMCQ-K6W6590666-fullhd_w1920_h1080_q75-banishers-ghosts-of-new-eden-cover-1729195416.png"
+  ],
+  "precio_ref": 66.95,
+  "ref": "tienda",
+  "descuento": 70,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    66.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-29T22:50:19.835196+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 47.0,
+  "puntos": 271.0,
+  "publicado": "2026-12-30T09:18:42.859792+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "91273",
   "titulo": "Let's Sing 2025 + 2 Micrófonos",
@@ -12087,43 +12124,6 @@
   "ahorro": 37.19,
   "puntos": 273.2,
   "publicado": "2026-12-23T09:04:01.724635+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3512899966970",
-  "titulo": "Banishers Ghosts of New Eden Xbox Series (EU)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46313419587&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/280538-specific_photo1.jpg?20261013093251",
-  "categoria": "Videojuegos",
-  "plataforma": "Xbox Series",
-  "ean": "3512899966970",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c4ddb46c",
-  "slug": "banishers-ghosts-of-new-eden-xbox-series-eu-c4ddb46c",
-  "fotos": [
-   "https://static.xtralife.com/conversions/NMCQ-K6W6590666-fullhd_w1920_h1080_q75-banishers-ghosts-of-new-eden-cover-1729195416.png"
-  ],
-  "precio_ref": 66.95,
-  "ref": "tienda",
-  "descuento": 70,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    66.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-22T18:53:35.860849+00:00",
-  "desde": "2026-12-22",
-  "ahorro": 47.0,
-  "puntos": 271.0,
-  "publicado": "2026-12-22T23:48:33.501035+01:00"
  },
  {
   "tienda": "Amazon",
