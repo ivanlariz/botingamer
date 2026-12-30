@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_60c23ddf45fe54000d28b5bd_used",
+  "titulo": "Battlefield 2042 - PS4 - Standard - Used (segunda mano)",
+  "precio": 14.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998480393&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/60c23dde45fe54000d28b5bc/ps4sb42.jpeg",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "5030932124883",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4b573122",
+  "slug": "battlefield-2042-ps4-standard-used-segunda-mano-4b573122",
+  "fotos": [
+   "https://static.xtralife.com/conversions/1MCQ-JXK4354584-fullhd_w1920_h1080_q75-ps4battlefield2042-1636101396.png"
+  ],
+  "precio_ref": 34.95,
+  "ref": "tienda",
+  "descuento": 57,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T14:50:07.658835+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 20.05,
+  "puntos": 173.7,
+  "publicado": "2026-12-30T17:50:51.183783+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "82609",
   "titulo": "ConnecTank Limited Edition",
@@ -12056,43 +12093,6 @@
   "ahorro": 20.24,
   "puntos": 137.5,
   "publicado": "2026-12-23T16:18:29.307642+01:00"
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_60c23ddf45fe54000d28b5bd_used",
-  "titulo": "Battlefield 2042 - PS4 - Standard - Used (segunda mano)",
-  "precio": 14.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998480393&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/60c23dde45fe54000d28b5bc/ps4sb42.jpeg",
-  "categoria": "game",
-  "plataforma": "PS4",
-  "ean": "5030932124883",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4b573122",
-  "slug": "battlefield-2042-ps4-standard-used-segunda-mano-4b573122",
-  "fotos": [
-   "https://static.xtralife.com/conversions/1MCQ-JXK4354584-fullhd_w1920_h1080_q75-ps4battlefield2042-1636101396.png"
-  ],
-  "precio_ref": 34.95,
-  "ref": "tienda",
-  "descuento": 57,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    34.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T05:48:31.623949+00:00",
-  "desde": "2026-12-09",
-  "ahorro": 20.05,
-  "puntos": 173.7,
-  "publicado": "2026-12-23T15:48:27.114872+01:00"
  },
  {
   "tienda": "Amazon",
