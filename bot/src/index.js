@@ -796,12 +796,12 @@ Sorteamos una tarjeta regalo digital de 50 € y tú eliges de dónde: 🛒 Amaz
 🎲 El 1 de enero sacamos el ganador en directo con random.org, en vídeo y sin cortes.
 
 Gratis, para mayores de 18 residentes en España. No patrocinado por Amazon, Sony ni Nintendo. <a href="https://botingamer.es/sorteo/">Bases</a>`;
-// recordatorio (26-dic): sale poniendo «recordatorio» en la clave «sorteo:anuncio-pendiente»
-const RECORDATORIO_SORTEO = `🎁 <b>¡QUEDAN 5 DÍAS PARA LLEVARTE 50 €!</b>
+// recordatorio (último aviso, 30-dic): sale poniendo «recordatorio» en la clave «sorteo:anuncio-pendiente»
+const RECORDATORIO_SORTEO = `🚨 <b>¡ÚLTIMO AVISO! SORTEAMOS 50 € Y CERRAMOS CON LAS CAMPANADAS</b>
 
-Sorteamos una <b>tarjeta regalo de 50 €</b> de Amazon, PlayStation o Nintendo: la eliges tú.
+Es una <b>tarjeta regalo de 50 €</b> de Amazon, PlayStation o Nintendo: la eliges tú.
 
-👀 <b>De momento somos menos de 20 apuntados</b>, así que ahora mismo tienes muchas opciones de ganar.
+👀 <b>Solo hay unos 20 apuntados</b>, así que tienes muchas opciones de ganar.
 
 ⚠️ Estar en el canal no basta: <b>hay que apuntarse</b>. Es gratis: pulsa el botón de abajo y dale a «Iniciar».
 
