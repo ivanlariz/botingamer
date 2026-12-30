@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "7350002931745",
+  "titulo": "Redemption Reapers PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547233&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/181959-specific_photo1.jpg?20260717115509",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "7350002931745",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6e7b1962",
+  "slug": "redemption-reapers-ps5-sp-6e7b1962",
+  "fotos": [
+   "https://static.xtralife.com/conversions/WJCQ-DQ85458397-fullhd_w1920_h1080_q75-redemptionreaperss5-1689838246.png"
+  ],
+  "precio_ref": 64.95,
+  "ref": "tienda",
+  "descuento": 69,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    64.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T08:33:25.521941+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 45.0,
+  "puntos": 264.2,
+  "publicado": "2026-12-30T10:18:32.220140+01:00"
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_64b535acfad7b300156e9e43",
   "titulo": "EA Sports FC 24 - PS5 - Standard",
@@ -12124,43 +12161,6 @@
   "ahorro": 78.0,
   "puntos": 284.0,
   "publicado": "2026-12-23T09:36:23.657544+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "7350002931745",
-  "titulo": "Redemption Reapers PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547233&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/181959-specific_photo1.jpg?20260717115509",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "7350002931745",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6e7b1962",
-  "slug": "redemption-reapers-ps5-sp-6e7b1962",
-  "fotos": [
-   "https://static.xtralife.com/conversions/WJCQ-DQ85458397-fullhd_w1920_h1080_q75-redemptionreaperss5-1689838246.png"
-  ],
-  "precio_ref": 64.95,
-  "ref": "tienda",
-  "descuento": 69,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    64.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T07:03:28.856997+00:00",
-  "desde": "2026-12-22",
-  "ahorro": 45.0,
-  "puntos": 264.2,
-  "publicado": "2026-12-23T09:19:06.961025+01:00"
  },
  {
   "tienda": "Amazon",
