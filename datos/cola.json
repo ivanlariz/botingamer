@@ -8077,7 +8077,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-30T01:18:38.772156+00:00",
+  "visto": "2026-12-30T13:33:37.409677+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -10331,7 +10331,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-30T01:18:39.006579+00:00",
+  "visto": "2026-12-30T13:33:37.592216+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -15653,48 +15653,6 @@
   ],
   "ahorro": 40.0,
   "puntos": 107.7
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_6256a310fc1588000d91887f",
-  "titulo": "Pokemon Sol - 3DS - Standard - UK",
-  "precio": 49.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998474361&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/60613f3da19e371718b0b2ee/pokemon-sol-3ds.jpg",
-  "categoria": "game",
-  "plataforma": "",
-  "ean": "0045496473402",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "66794109",
-  "slug": "pokemon-sol-3ds-standard-uk-66794109",
-  "fotos": [
-   "https://static.xtralife.com/conversions/D9CQ-ZKQK690246-fullhd_w1920_h1080_q75-pokemon-sun-3ds-portada-1772019378.png"
-  ],
-  "precio_ref": 74.95,
-  "ref": "tienda",
-  "descuento": 33,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    74.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T07:33:19.655609+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    49.9
-   ]
-  ],
-  "ahorro": 25.05,
-  "puntos": 107.6
  },
  {
   "tienda": "Wakkap",
@@ -28663,66 +28621,6 @@
   "puntos": 84.3
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1596491",
-  "titulo": "TV QD-OLED 55\" - Sony Bravia 8 II, Procesador XR con IA, Smart (Google TV), IMAX, Dolby Atmos/Vision, Chromecast, Airplay, PS5, 120Hz, Eco, 55XR8M2",
-  "precio": 1529.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1596491)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_tv-qd-oled-55-sony-k55xr8m25bpcei-uhd-4k-smart-tv-google-tv-imax-dolby-atmosvision-chromecast-airplay-120hz-negro-1596491.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179789850/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "4548736170346",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "95225f22",
-  "slug": "tv-qd-oled-55-sony-bravia-8-ii-procesador-xr-con-ia-smart-go-95225f22",
-  "precio_ref": 1799.0,
-  "ref": "historial",
-  "descuento": 15,
-  "minimo_historico": true,
-  "visto": "2026-12-30T01:18:39.085980+00:00",
-  "desde": "2026-12-29",
-  "historial": [
-   [
-    "2026-12-04",
-    1799.0
-   ],
-   [
-    "2026-12-11",
-    1915.0
-   ],
-   [
-    "2026-12-13",
-    1582.64
-   ],
-   [
-    "2026-12-15",
-    1915.0
-   ],
-   [
-    "2026-12-16",
-    1799.0
-   ],
-   [
-    "2026-12-26",
-    1849.0
-   ],
-   [
-    "2026-12-28",
-    1799.0
-   ],
-   [
-    "2026-12-29",
-    1529.0
-   ]
-  ],
-  "ahorro": 270.0,
-  "puntos": 84.0
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_63f61e993f2e8b12ad127074",
   "titulo": "Monster Sanctuary Limited Run - PS4 - Standard - USA",
@@ -28762,6 +28660,66 @@
    ]
   ],
   "ahorro": 19.05,
+  "puntos": 84.0
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1596491",
+  "titulo": "TV QD-OLED 55\" - Sony Bravia 8 II, Procesador XR con IA, Smart (Google TV), IMAX, Dolby Atmos/Vision, Chromecast, Airplay, PS5, 120Hz, Eco, 55XR8M2",
+  "precio": 1529.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1596491)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_tv-qd-oled-55-sony-k55xr8m25bpcei-uhd-4k-smart-tv-google-tv-imax-dolby-atmosvision-chromecast-airplay-120hz-negro-1596491.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179789850/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "4548736170346",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "95225f22",
+  "slug": "tv-qd-oled-55-sony-bravia-8-ii-procesador-xr-con-ia-smart-go-95225f22",
+  "precio_ref": 1799.0,
+  "ref": "historial",
+  "descuento": 15,
+  "minimo_historico": true,
+  "visto": "2026-12-30T13:33:37.685565+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-04",
+    1799.0
+   ],
+   [
+    "2026-12-11",
+    1915.0
+   ],
+   [
+    "2026-12-13",
+    1582.64
+   ],
+   [
+    "2026-12-15",
+    1915.0
+   ],
+   [
+    "2026-12-16",
+    1799.0
+   ],
+   [
+    "2026-12-26",
+    1849.0
+   ],
+   [
+    "2026-12-28",
+    1799.0
+   ],
+   [
+    "2026-12-29",
+    1529.0
+   ]
+  ],
+  "ahorro": 270.0,
   "puntos": 84.0
  },
  {
@@ -30499,7 +30457,7 @@
   "ref": "historial",
   "descuento": 38,
   "minimo_historico": true,
-  "visto": "2026-12-30T01:18:39.115519+00:00",
+  "visto": "2026-12-30T13:33:37.681522+00:00",
   "desde": "2026-12-29",
   "historial": [
    [
@@ -41837,48 +41795,6 @@
  },
  {
   "tienda": "Wakkap",
-  "id_tienda": "variant_01MAM2KCVVAC179Q6VGH6FDY2T",
-  "titulo": "Crisis Core Final Fantasy VII Reunion - PS5 - Standard - UK",
-  "precio": 24.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=47329330521&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/62bef0cafaac9c0016fbae6f/8156ztzms9l--ac-sl1500--1.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "5021290095144",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a90d0d62",
-  "slug": "crisis-core-final-fantasy-vii-reunion-ps5-standard-uk-a90d0d62",
-  "fotos": [
-   "https://static.xtralife.com/conversions/4MC6-81PX590024-fullhd_w1920_h1080_q75-crisis-core-final-fantasy-vii-reunion-cover-1729195370.png"
-  ],
-  "precio_ref": 34.95,
-  "ref": "tienda",
-  "descuento": 29,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    34.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T01:18:39.168263+00:00",
-  "desde": "2026-12-30",
-  "historial": [
-   [
-    "2026-12-30",
-    24.9
-   ]
-  ],
-  "ahorro": 10.05,
-  "puntos": 69.7
- },
- {
-  "tienda": "Wakkap",
   "id_tienda": "pv_61e01fce869da5000d575d36",
   "titulo": "Rainbow Six Extraction - PS5 - Deluxe Edition",
   "precio": 24.9,
@@ -42338,6 +42254,48 @@
   "historial": [
    [
     "2026-12-09",
+    24.9
+   ]
+  ],
+  "ahorro": 10.05,
+  "puntos": 69.7
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "variant_01MAM2KCVVAC179Q6VGH6FDY2T",
+  "titulo": "Crisis Core Final Fantasy VII Reunion - PS5 - Standard - UK",
+  "precio": 24.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=47329330521&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/62bef0cafaac9c0016fbae6f/8156ztzms9l--ac-sl1500--1.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "5021290095144",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a90d0d62",
+  "slug": "crisis-core-final-fantasy-vii-reunion-ps5-standard-uk-a90d0d62",
+  "fotos": [
+   "https://static.xtralife.com/conversions/4MC6-81PX590024-fullhd_w1920_h1080_q75-crisis-core-final-fantasy-vii-reunion-cover-1729195370.png"
+  ],
+  "precio_ref": 34.95,
+  "ref": "tienda",
+  "descuento": 29,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T13:33:37.763954+00:00",
+  "desde": "2026-12-30",
+  "historial": [
+   [
+    "2026-12-30",
     24.9
    ]
   ],
@@ -44698,48 +44656,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "104452",
-  "titulo": "Castlevania Anniversary Collection",
-  "precio": 44.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104452)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcastlevania-anniversary-collection%2F104452)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/PJC3-948D646121-fullhd_w1920_h1080_q75-castlevaniaanniversarycollection-ps4-1747903568.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "4570101051578",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a83663c2",
-  "slug": "castlevania-anniversary-collection-a83663c2",
-  "fotos": [
-   "https://assets.wakkap.com/image/622100ef8a71800012548045/cv-1200x.png"
-  ],
-  "precio_ref": 59.9,
-  "ref": "tienda",
-  "descuento": 25,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    59.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T01:18:39.041226+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    44.95
-   ]
-  ],
-  "ahorro": 14.95,
-  "puntos": 69.2
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "72800",
   "titulo": "Hello Neighbor 2 Edición Deluxe",
   "precio": 44.95,
@@ -44980,6 +44896,48 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-30T10:18:28.620302+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    44.95
+   ]
+  ],
+  "ahorro": 14.95,
+  "puntos": 69.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "104452",
+  "titulo": "Castlevania Anniversary Collection",
+  "precio": 44.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104452)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcastlevania-anniversary-collection%2F104452)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/PJC3-948D646121-fullhd_w1920_h1080_q75-castlevaniaanniversarycollection-ps4-1747903568.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "4570101051578",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a83663c2",
+  "slug": "castlevania-anniversary-collection-a83663c2",
+  "fotos": [
+   "https://assets.wakkap.com/image/622100ef8a71800012548045/cv-1200x.png"
+  ],
+  "precio_ref": 59.9,
+  "ref": "tienda",
+  "descuento": 25,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    59.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T13:33:37.627173+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -45262,57 +45220,6 @@
   "puntos": 68.5
  },
  {
-  "tienda": "Beep",
-  "id_tienda": "59545",
-  "titulo": "TECLADO GAMING K55 CORE RGB",
-  "precio": 41.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-59545)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fch-9226c65-es-teclado-corsair-k55-core-negro-ch-9226c65-es)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4846860/CH-9226C65-ES_IMG_DEF.jpg?v=639340302644800000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0840006666493",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6dc0f38a",
-  "slug": "teclado-gaming-k55-core-rgb-6dc0f38a",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4846860/CH-9226C65-ES_IMG_DEF.jpg?v=639340302644800000"
-  ],
-  "precio_ref": 56.33,
-  "ref": "historial",
-  "descuento": 25,
-  "minimo_historico": true,
-  "visto": "2026-12-30T01:18:39.142248+00:00",
-  "desde": "2026-12-29",
-  "historial": [
-   [
-    "2026-12-04",
-    58.46
-   ],
-   [
-    "2026-12-08",
-    56.33
-   ],
-   [
-    "2026-12-09",
-    56.24
-   ],
-   [
-    "2026-12-10",
-    56.33
-   ],
-   [
-    "2026-12-29",
-    41.99
-   ]
-  ],
-  "ahorro": 14.34,
-  "puntos": 68.3
- },
- {
   "tienda": "PCbox",
   "id_tienda": "59545",
   "titulo": "TECLADO GAMING K55 CORE RGB",
@@ -45357,6 +45264,57 @@
    ],
    [
     "2026-12-28",
+    41.99
+   ]
+  ],
+  "ahorro": 14.34,
+  "puntos": 68.3
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "59545",
+  "titulo": "TECLADO GAMING K55 CORE RGB",
+  "precio": 41.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-59545)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fch-9226c65-es-teclado-corsair-k55-core-negro-ch-9226c65-es)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4846860/CH-9226C65-ES_IMG_DEF.jpg?v=639340302644800000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0840006666493",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6dc0f38a",
+  "slug": "teclado-gaming-k55-core-rgb-6dc0f38a",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4846860/CH-9226C65-ES_IMG_DEF.jpg?v=639340302644800000"
+  ],
+  "precio_ref": 56.33,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2026-12-30T13:33:37.737106+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-04",
+    58.46
+   ],
+   [
+    "2026-12-08",
+    56.33
+   ],
+   [
+    "2026-12-09",
+    56.24
+   ],
+   [
+    "2026-12-10",
+    56.33
+   ],
+   [
+    "2026-12-29",
     41.99
    ]
   ],
@@ -45789,7 +45747,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-30T01:18:39.079416+00:00",
+  "visto": "2026-12-30T13:33:37.667692+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -67539,7 +67497,7 @@
   "ref": "historial",
   "descuento": 26,
   "minimo_historico": true,
-  "visto": "2026-12-30T01:18:39.130534+00:00",
+  "visto": "2026-12-30T13:33:37.721448+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -72577,48 +72535,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "79783",
-  "titulo": "The Plucky Squire",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79783)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthe-plucky-squire%2F79783)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/QJCW-JX28585964-fullhd_w1920_h1080_q75-ps5thepluckysquire-1728308397.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5056635611284",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7e5d99df",
-  "slug": "the-plucky-squire-7e5d99df",
-  "fotos": [
-   "https://assets.wakkap.com/image/66ceda6d3e0b740011f9b2c3/nsw-the-plucky-squire-2d-pegi.png"
-  ],
-  "precio_ref": 19.9,
-  "ref": "tienda",
-  "descuento": 25,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T01:18:38.906312+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 4.91,
-  "puntos": 44.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "68095",
   "titulo": "NBA 2K22 Edición 75th Anniversary",
   "precio": 79.95,
@@ -73362,6 +73278,80 @@
   "puntos": 44.4
  },
  {
+  "tienda": "Xtralife",
+  "id_tienda": "79783",
+  "titulo": "The Plucky Squire",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79783)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthe-plucky-squire%2F79783)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/QJCW-JX28585964-fullhd_w1920_h1080_q75-ps5thepluckysquire-1728308397.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5056635611284",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7e5d99df",
+  "slug": "the-plucky-squire-7e5d99df",
+  "fotos": [
+   "https://assets.wakkap.com/image/66ceda6d3e0b740011f9b2c3/nsw-the-plucky-squire-2d-pegi.png"
+  ],
+  "precio_ref": 19.9,
+  "ref": "tienda",
+  "descuento": 25,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    19.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T13:33:37.487655+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 4.91,
+  "puntos": 44.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "24933",
+  "titulo": "SNES Consola SupaRetroN HD Gaming - Grey",
+  "precio": 79.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-24933)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsnes-consola-suparetron-hd-gaming-grey%2F24933)",
+  "precio_antes": 94.95,
+  "imagen": "https://static.xtralife.com/conversions/E89C-3W8V5266-fullhd_w1920_h1080_q75-5266-original-portada24933-1541697251.png",
+  "categoria": "Consolas",
+  "plataforma": "",
+  "ean": "0813048019442",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f122fc36",
+  "slug": "snes-consola-suparetron-hd-gaming-grey-f122fc36",
+  "precio_ref": 94.95,
+  "ref": "pvp",
+  "descuento": 16,
+  "minimo_historico": false,
+  "visto": "2026-12-30T07:33:19.350815+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    79.99
+   ]
+  ],
+  "ahorro": 14.96,
+  "puntos": 44.3
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1567924",
   "titulo": "Nintendo Switch Sea of Stars",
@@ -73396,7 +73386,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-30T01:18:39.100210+00:00",
+  "visto": "2026-12-30T13:33:37.700369+00:00",
   "desde": "2026-12-29",
   "historial": [
    [
@@ -73445,38 +73435,6 @@
    ]
   ],
   "ahorro": 6.5,
-  "puntos": 44.3
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "24933",
-  "titulo": "SNES Consola SupaRetroN HD Gaming - Grey",
-  "precio": 79.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-24933)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsnes-consola-suparetron-hd-gaming-grey%2F24933)",
-  "precio_antes": 94.95,
-  "imagen": "https://static.xtralife.com/conversions/E89C-3W8V5266-fullhd_w1920_h1080_q75-5266-original-portada24933-1541697251.png",
-  "categoria": "Consolas",
-  "plataforma": "",
-  "ean": "0813048019442",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f122fc36",
-  "slug": "snes-consola-suparetron-hd-gaming-grey-f122fc36",
-  "precio_ref": 94.95,
-  "ref": "pvp",
-  "descuento": 16,
-  "minimo_historico": false,
-  "visto": "2026-12-30T07:33:19.350815+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    79.99
-   ]
-  ],
-  "ahorro": 14.96,
   "puntos": 44.3
  },
  {
@@ -78665,7 +78623,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-30T01:18:39.114116+00:00",
+  "visto": "2026-12-30T13:33:37.679996+00:00",
   "desde": "2026-12-29",
   "historial": [
    [
@@ -79970,48 +79928,6 @@
   "puntos": 39.5
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "112263",
-  "titulo": "Bolsa De Transporte Compacta Ditto",
-  "precio": 36.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-112263)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fbolsa-de-transporte-compacta-ditto%2F112263)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/0MCP-503P708513-fullhd_w1920_h1080_q75-bolsa-ditto-1783001220.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "4961818043565",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c3de539f",
-  "slug": "bolsa-de-transporte-compacta-ditto-c3de539f",
-  "fotos": [
-   "https://assets.wakkap.com/image/6a42573e03098c2b503a87dd/10940-1-switch-2-hori-compact-carry-all-ditto-1.webp"
-  ],
-  "precio_ref": 44.9,
-  "ref": "tienda",
-  "descuento": 18,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    44.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T01:18:39.079467+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    36.95
-   ]
-  ],
-  "ahorro": 7.95,
-  "puntos": 39.4
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "9120131604227",
   "titulo": "Tides of Tomorrow PS5 (SP)",
@@ -80686,6 +80602,48 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "112263",
+  "titulo": "Bolsa De Transporte Compacta Ditto",
+  "precio": 36.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-112263)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fbolsa-de-transporte-compacta-ditto%2F112263)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/0MCP-503P708513-fullhd_w1920_h1080_q75-bolsa-ditto-1783001220.png",
+  "categoria": "Accesorios",
+  "plataforma": "Switch 2",
+  "ean": "4961818043565",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c3de539f",
+  "slug": "bolsa-de-transporte-compacta-ditto-c3de539f",
+  "fotos": [
+   "https://assets.wakkap.com/image/6a42573e03098c2b503a87dd/10940-1-switch-2-hori-compact-carry-all-ditto-1.webp"
+  ],
+  "precio_ref": 44.9,
+  "ref": "tienda",
+  "descuento": 18,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    44.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T13:33:37.667748+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    36.95
+   ]
+  ],
+  "ahorro": 7.95,
+  "puntos": 39.4
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "78846",
   "titulo": "Shame Legacy - The Cult Edition",
   "precio": 17.99,
@@ -81046,53 +81004,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "82920",
-  "titulo": "Lost Records: Bloom & Rage",
-  "precio": 23.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-82920)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flost-records-bloom-rage%2F82920)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/5RCJ-9K69577224-fullhd_w1920_h1080_q75-lostrecordbloonrage-portada-ps5-1749025190.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5016488142083",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "acefed73",
-  "slug": "lost-records-bloom-rage-acefed73",
-  "fotos": [
-   "https://assets.wakkap.com/image/66ceef6b3e0b740011f9b3ac/image003-6.png",
-   "https://images.todoconsolas.com/specific_photos/1600/213547-specific_photo1.jpg?20260504154021"
-  ],
-  "precio_ref": 29.95,
-  "ref": "tienda",
-  "descuento": 20,
-  "tienda_ref": "TodoConsolas",
-  "otras": [
-   [
-    "TodoConsolas",
-    29.95
-   ],
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T01:18:38.969405+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    23.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 38.9
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "69690",
   "titulo": "Warhammer 40K: Space Marine 2",
   "precio": 23.95,
@@ -81252,6 +81163,53 @@
     "2026-12-04",
     27.95
    ],
+   [
+    "2026-12-04",
+    23.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 38.9
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "82920",
+  "titulo": "Lost Records: Bloom & Rage",
+  "precio": 23.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-82920)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flost-records-bloom-rage%2F82920)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/5RCJ-9K69577224-fullhd_w1920_h1080_q75-lostrecordbloonrage-portada-ps5-1749025190.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5016488142083",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "acefed73",
+  "slug": "lost-records-bloom-rage-acefed73",
+  "fotos": [
+   "https://assets.wakkap.com/image/66ceef6b3e0b740011f9b3ac/image003-6.png",
+   "https://images.todoconsolas.com/specific_photos/1600/213547-specific_photo1.jpg?20260504154021"
+  ],
+  "precio_ref": 29.95,
+  "ref": "tienda",
+  "descuento": 20,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    29.95
+   ],
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T13:33:37.554506+00:00",
+  "desde": "2026-12-04",
+  "historial": [
    [
     "2026-12-04",
     23.95
@@ -85582,48 +85540,6 @@
   "puntos": 35.8
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3391892006476",
-  "titulo": "Tales of Arise PS4 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=47169733249&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/139087-specific_photo3.jpg?20261127103323",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "3391892006476",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5970dd55",
-  "slug": "tales-of-arise-ps4-sp-5970dd55",
-  "fotos": [
-   "https://assets.wakkap.com/image/6080444d360013000d28b77d/xbxstoa123.jpeg"
-  ],
-  "precio_ref": 24.9,
-  "ref": "tienda",
-  "descuento": 20,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    24.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T01:18:39.254971+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    19.95
-   ]
-  ],
-  "ahorro": 4.95,
-  "puntos": 35.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "76522",
   "titulo": "Melon Journey: Bittersweet Memories",
@@ -86753,66 +86669,24 @@
   "puntos": 35.7
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "71730",
-  "titulo": "One Piece Odyssey",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-71730)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fone-piece-odyssey%2F71730)",
+  "tienda": "TodoConsolas",
+  "id_tienda": "3391892006476",
+  "titulo": "Tales of Arise PS4 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=47169733249&a=1306523&m=106903",
   "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/PJCN-4Z5W389849-fullhd_w1920_h1080_q75-onepieceodysseyps5-1663325479.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "3391892020953",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c7723cf3",
-  "slug": "one-piece-odyssey-c7723cf3",
-  "fotos": [
-   "https://assets.wakkap.com/image/624da65068ff12000ec0a32c/ps4sopo.jpg"
-  ],
-  "precio_ref": 24.9,
-  "ref": "tienda",
-  "descuento": 20,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    24.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T01:18:38.864077+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    19.99
-   ]
-  ],
-  "ahorro": 4.91,
-  "puntos": 35.5
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "71729",
-  "titulo": "One Piece Odyssey",
-  "precio": 19.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-71729)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fone-piece-odyssey%2F71729)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/ZJC2-3P05414270-fullhd_w1920_h1080_q75-onepieceodysseyps4-1663326143.png",
-  "categoria": "Juegos",
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/139087-specific_photo3.jpg?20261127103323",
+  "categoria": "Videojuegos",
   "plataforma": "PS4",
-  "ean": "3391892021004",
+  "ean": "3391892006476",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "dd4d7af1",
-  "slug": "one-piece-odyssey-dd4d7af1",
+  "clave": "5970dd55",
+  "slug": "tales-of-arise-ps4-sp-5970dd55",
   "fotos": [
-   "https://assets.wakkap.com/image/624da65068ff12000ec0a32c/ps4sopo.jpg"
+   "https://assets.wakkap.com/image/6080444d360013000d28b77d/xbxstoa123.jpeg"
   ],
   "precio_ref": 24.9,
   "ref": "tienda",
@@ -86825,16 +86699,16 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-30T01:18:38.866142+00:00",
-  "desde": "2026-12-04",
+  "visto": "2026-12-30T13:33:37.854977+00:00",
+  "desde": "2026-12-22",
   "historial": [
    [
-    "2026-12-04",
-    19.99
+    "2026-12-22",
+    19.95
    ]
   ],
-  "ahorro": 4.91,
-  "puntos": 35.5
+  "ahorro": 4.95,
+  "puntos": 35.7
  },
  {
   "tienda": "Xtralife",
@@ -87402,6 +87276,90 @@
    ]
   ],
   "ahorro": 14.35,
+  "puntos": 35.5
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "71730",
+  "titulo": "One Piece Odyssey",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-71730)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fone-piece-odyssey%2F71730)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/PJCN-4Z5W389849-fullhd_w1920_h1080_q75-onepieceodysseyps5-1663325479.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "3391892020953",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c7723cf3",
+  "slug": "one-piece-odyssey-c7723cf3",
+  "fotos": [
+   "https://assets.wakkap.com/image/624da65068ff12000ec0a32c/ps4sopo.jpg"
+  ],
+  "precio_ref": 24.9,
+  "ref": "tienda",
+  "descuento": 20,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    24.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T13:33:37.441634+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ]
+  ],
+  "ahorro": 4.91,
+  "puntos": 35.5
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "71729",
+  "titulo": "One Piece Odyssey",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-71729)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fone-piece-odyssey%2F71729)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/ZJC2-3P05414270-fullhd_w1920_h1080_q75-onepieceodysseyps4-1663326143.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "3391892021004",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "dd4d7af1",
+  "slug": "one-piece-odyssey-dd4d7af1",
+  "fotos": [
+   "https://assets.wakkap.com/image/624da65068ff12000ec0a32c/ps4sopo.jpg"
+  ],
+  "precio_ref": 24.9,
+  "ref": "tienda",
+  "descuento": 20,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    24.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T13:33:37.443939+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ]
+  ],
+  "ahorro": 4.91,
   "puntos": 35.5
  },
  {
@@ -90002,52 +89960,6 @@
   "puntos": 33.3
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_699f0060ab700061bf5b6d27",
-  "titulo": "Kingdom Come Deliverance Royal Edition - PS5 - Standard",
-  "precio": 29.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998478262&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/60612e15a19e37183dda4883/kingdom-come-deliverance-royal-edition-ps4.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "4020628546908",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6d8cd0f1",
-  "slug": "kingdom-come-deliverance-royal-edition-ps5-standard-6d8cd0f1",
-  "fotos": [
-   "https://images.todoconsolas.com/specific_photos/1600/260823-specific_photo1.jpg?20260226094618"
-  ],
-  "precio_ref": 35.95,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "TodoConsolas",
-  "otras": [
-   [
-    "TodoConsolas",
-    35.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-30T01:18:39.156038+00:00",
-  "desde": "2026-12-30",
-  "historial": [
-   [
-    "2026-12-09",
-    34.9
-   ],
-   [
-    "2026-12-30",
-    29.9
-   ]
-  ],
-  "ahorro": 6.05,
-  "puntos": 33.2
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "105924",
   "titulo": "Atelier Ryza Secret Trilogy DX - Imp - Asia",
@@ -90129,6 +90041,52 @@
    ]
   ],
   "ahorro": 14.91,
+  "puntos": 33.2
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_699f0060ab700061bf5b6d27",
+  "titulo": "Kingdom Come Deliverance Royal Edition - PS5 - Standard",
+  "precio": 29.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998478262&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/60612e15a19e37183dda4883/kingdom-come-deliverance-royal-edition-ps4.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "4020628546908",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6d8cd0f1",
+  "slug": "kingdom-come-deliverance-royal-edition-ps5-standard-6d8cd0f1",
+  "fotos": [
+   "https://images.todoconsolas.com/specific_photos/1600/260823-specific_photo1.jpg?20260226094618"
+  ],
+  "precio_ref": 35.95,
+  "ref": "tienda",
+  "descuento": 17,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    35.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-30T13:33:37.750766+00:00",
+  "desde": "2026-12-30",
+  "historial": [
+   [
+    "2026-12-09",
+    34.9
+   ],
+   [
+    "2026-12-30",
+    29.9
+   ]
+  ],
+  "ahorro": 6.05,
   "puntos": 33.2
  },
  {
@@ -96182,48 +96140,6 @@
   "puntos": 28.8
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "109418",
-  "titulo": "Cabernet Edición Coleccionista",
-  "precio": 69.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-109418)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcabernet-collectors-edition%2F109418)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/KXC2-PYZW689470-fullhd_w1920_h1080_q75-ps5cabernetcollector-1771596555.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "8436016713139",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4e3f2434",
-  "slug": "cabernet-edicion-coleccionista-4e3f2434",
-  "fotos": [
-   "https://assets.wakkap.com/image/699874744faf9aca688e3673/cabernet-1440p-glamshot-esp.png"
-  ],
-  "precio_ref": 79.9,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    79.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T01:18:39.068535+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    69.95
-   ]
-  ],
-  "ahorro": 9.95,
-  "puntos": 28.7
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "5060525894862",
   "titulo": "Soporte Mando / Movil Darth Vader New Hope Star Wars Cable Guy",
@@ -96305,6 +96221,48 @@
    ]
   ],
   "ahorro": 9.92,
+  "puntos": 28.7
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "109418",
+  "titulo": "Cabernet Edición Coleccionista",
+  "precio": 69.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-109418)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcabernet-collectors-edition%2F109418)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/KXC2-PYZW689470-fullhd_w1920_h1080_q75-ps5cabernetcollector-1771596555.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "8436016713139",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4e3f2434",
+  "slug": "cabernet-edicion-coleccionista-4e3f2434",
+  "fotos": [
+   "https://assets.wakkap.com/image/699874744faf9aca688e3673/cabernet-1440p-glamshot-esp.png"
+  ],
+  "precio_ref": 79.9,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    79.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T13:33:37.656091+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    69.95
+   ]
+  ],
+  "ahorro": 9.95,
   "puntos": 28.7
  },
  {
@@ -96390,48 +96348,6 @@
   ],
   "ahorro": 8.05,
   "puntos": 28.6
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "96336",
-  "titulo": "Mario & Sonic at the Olympic Games Tokyo 2020",
-  "precio": 51.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-96336)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmario-sonic-at-the-olympic-games-tokyo-2020%2F96336)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/QJCW-J5RY590465-fullhd_w1920_h1080_q75-mario-sonic-at-the-olympic-games-tokyo-2020-cover-1729195401.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "0045496424916",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9da7ccd5",
-  "slug": "mario-sonic-at-the-olympic-games-tokyo-2020-9da7ccd5",
-  "fotos": [
-   "https://assets.wakkap.com/image/606137faa19e37183dda4c8b/swismjt.jpg"
-  ],
-  "precio_ref": 59.9,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    59.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T01:18:38.986415+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    51.95
-   ]
-  ],
-  "ahorro": 7.95,
-  "puntos": 28.5
  },
  {
   "tienda": "Xtralife",
@@ -96557,6 +96473,48 @@
    ]
   ],
   "ahorro": 9.78,
+  "puntos": 28.5
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "96336",
+  "titulo": "Mario & Sonic at the Olympic Games Tokyo 2020",
+  "precio": 51.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-96336)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmario-sonic-at-the-olympic-games-tokyo-2020%2F96336)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/QJCW-J5RY590465-fullhd_w1920_h1080_q75-mario-sonic-at-the-olympic-games-tokyo-2020-cover-1729195401.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "0045496424916",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9da7ccd5",
+  "slug": "mario-sonic-at-the-olympic-games-tokyo-2020-9da7ccd5",
+  "fotos": [
+   "https://assets.wakkap.com/image/606137faa19e37183dda4c8b/swismjt.jpg"
+  ],
+  "precio_ref": 59.9,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    59.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T13:33:37.571995+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    51.95
+   ]
+  ],
+  "ahorro": 7.95,
   "puntos": 28.5
  },
  {
@@ -100945,48 +100903,6 @@
   "puntos": 25.1
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "77095",
-  "titulo": "Enter/Exit the Gungeon",
-  "precio": 29.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-77095)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fenterexit-the-gungeon%2F77095)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/RJC5-MMKK423569-fullhd_w1920_h1080_q75-enterthegungeonps4-1669198420.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5056635601438",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "6f34b23d",
-  "slug": "enter-exit-the-gungeon-6f34b23d",
-  "fotos": [
-   "https://assets.wakkap.com/image/637df47d317beb38fc17c8a6/ps4-enter-exit-gungeon-2d-pegi.png"
-  ],
-  "precio_ref": 34.9,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T01:18:38.888366+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    29.95
-   ]
-  ],
-  "ahorro": 4.95,
-  "puntos": 25.0
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "5060264379798",
   "titulo": "The Thaumaturge PS5 (SP)",
@@ -102682,6 +102598,48 @@
   "historial": [
    [
     "2026-12-22",
+    29.95
+   ]
+  ],
+  "ahorro": 4.95,
+  "puntos": 25.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "77095",
+  "titulo": "Enter/Exit the Gungeon",
+  "precio": 29.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-77095)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fenterexit-the-gungeon%2F77095)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/RJC5-MMKK423569-fullhd_w1920_h1080_q75-enterthegungeonps4-1669198420.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5056635601438",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6f34b23d",
+  "slug": "enter-exit-the-gungeon-6f34b23d",
+  "fotos": [
+   "https://assets.wakkap.com/image/637df47d317beb38fc17c8a6/ps4-enter-exit-gungeon-2d-pegi.png"
+  ],
+  "precio_ref": 34.9,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T13:33:37.468141+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
     29.95
    ]
   ],
@@ -108629,48 +108587,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "109208",
-  "titulo": "The Bus",
-  "precio": 39.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-109208)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthe-bus%2F109208)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/7DC7-KZZ0688560-fullhd_w1920_h1080_q75-ps5thebus-1771260104.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "4015918168434",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0de792b9",
-  "slug": "the-bus-0de792b9",
-  "fotos": [
-   "https://assets.wakkap.com/image/69934021ab7000bbbc5ba491/packshot-tb-ps5-multi-1.png"
-  ],
-  "precio_ref": 44.9,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    44.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T01:18:39.067512+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    39.95
-   ]
-  ],
-  "ahorro": 4.95,
-  "puntos": 19.6
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "24505",
   "titulo": "Figura Amiibo Pack de 3: Mario, Peach, Bowser(Serie Super M)",
   "precio": 39.95,
@@ -108989,46 +108905,46 @@
   "puntos": 19.6
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "variant_01MAC8BB0AW4Y06PVBHP60TK2H",
-  "titulo": "La Mulana 1 y 2 - PlayStation 4 - Standard - UK",
-  "precio": 54.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=47329330534&a=1306523&m=17091",
+  "tienda": "Xtralife",
+  "id_tienda": "109208",
+  "titulo": "The Bus",
+  "precio": 39.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-109208)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthe-bus%2F109208)",
   "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/662b7394e6c68b0011efdf28/la-mulana-1-2.jpg",
-  "categoria": "game",
-  "plataforma": "PS4",
-  "ean": "0810100863630",
+  "imagen": "https://static.xtralife.com/conversions/7DC7-KZZ0688560-fullhd_w1920_h1080_q75-ps5thebus-1771260104.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "4015918168434",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "73d0ba0c",
-  "slug": "la-mulana-1-y-2-playstation-4-standard-uk-73d0ba0c",
+  "clave": "0de792b9",
+  "slug": "the-bus-0de792b9",
   "fotos": [
-   "https://static.xtralife.com/conversions/Y3C6-08X9587510-fullhd_w1920_h1080_q75-la-mulana-1-and-2-cover-1728571001.png"
+   "https://assets.wakkap.com/image/69934021ab7000bbbc5ba491/packshot-tb-ps5-multi-1.png"
   ],
-  "precio_ref": 60.95,
+  "precio_ref": 44.9,
   "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Xtralife",
+  "descuento": 11,
+  "tienda_ref": "Wakkap",
   "otras": [
    [
-    "Xtralife",
-    60.95
+    "Wakkap",
+    44.9
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-30T01:18:39.181323+00:00",
-  "desde": "2026-12-30",
+  "visto": "2026-12-30T13:33:37.655048+00:00",
+  "desde": "2026-12-04",
   "historial": [
    [
-    "2026-12-30",
-    54.9
+    "2026-12-04",
+    39.95
    ]
   ],
-  "ahorro": 6.05,
-  "puntos": 19.5
+  "ahorro": 4.95,
+  "puntos": 19.6
  },
  {
   "tienda": "Xtralife",
@@ -109159,6 +109075,48 @@
    ]
   ],
   "ahorro": 6.0,
+  "puntos": 19.5
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "variant_01MAC8BB0AW4Y06PVBHP60TK2H",
+  "titulo": "La Mulana 1 y 2 - PlayStation 4 - Standard - UK",
+  "precio": 54.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=47329330534&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/662b7394e6c68b0011efdf28/la-mulana-1-2.jpg",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "0810100863630",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "73d0ba0c",
+  "slug": "la-mulana-1-y-2-playstation-4-standard-uk-73d0ba0c",
+  "fotos": [
+   "https://static.xtralife.com/conversions/Y3C6-08X9587510-fullhd_w1920_h1080_q75-la-mulana-1-and-2-cover-1728571001.png"
+  ],
+  "precio_ref": 60.95,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    60.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T13:33:37.777998+00:00",
+  "desde": "2026-12-30",
+  "historial": [
+   [
+    "2026-12-30",
+    54.9
+   ]
+  ],
+  "ahorro": 6.05,
   "puntos": 19.5
  },
  {
@@ -109345,52 +109303,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "108526",
-  "titulo": "Clock Tower Rewind",
-  "precio": 29.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108526)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fclock-tower-rewind%2F108526)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/ZJCQ-0QYD682627-fullhd_w1920_h1080_q75-switchclocktowerrewind-1768402032.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "7350002938911",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1dd19a17",
-  "slug": "clock-tower-rewind-1dd19a17",
-  "fotos": [
-   "https://images.todoconsolas.com/specific_photos/1600/256681-specific_photo1.jpg?20260114102313"
-  ],
-  "precio_ref": 33.95,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "TodoConsolas",
-  "otras": [
-   [
-    "TodoConsolas",
-    33.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-30T01:18:39.063087+00:00",
-  "desde": "2026-12-30",
-  "historial": [
-   [
-    "2026-12-04",
-    34.95
-   ],
-   [
-    "2026-12-30",
-    29.95
-   ]
-  ],
-  "ahorro": 4.0,
-  "puntos": 19.3
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "105184",
   "titulo": "Crow Country",
   "precio": 29.95,
@@ -109472,6 +109384,52 @@
   "historial": [
    [
     "2026-12-22",
+    29.95
+   ]
+  ],
+  "ahorro": 4.0,
+  "puntos": 19.3
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "108526",
+  "titulo": "Clock Tower Rewind",
+  "precio": 29.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108526)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fclock-tower-rewind%2F108526)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/ZJCQ-0QYD682627-fullhd_w1920_h1080_q75-switchclocktowerrewind-1768402032.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "7350002938911",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1dd19a17",
+  "slug": "clock-tower-rewind-1dd19a17",
+  "fotos": [
+   "https://images.todoconsolas.com/specific_photos/1600/256681-specific_photo1.jpg?20260114102313"
+  ],
+  "precio_ref": 33.95,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    33.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-30T13:33:37.650350+00:00",
+  "desde": "2026-12-30",
+  "historial": [
+   [
+    "2026-12-04",
+    34.95
+   ],
+   [
+    "2026-12-30",
     29.95
    ]
   ],
@@ -115736,48 +115694,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "73087",
-  "titulo": "Bloodborne Edición Game of the Year",
-  "precio": 26.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-73087)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fbloodborne-edicion-game-of-the-year%2F73087)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/7DC4-KPYW450727-fullhd_w1920_h1080_q75-bloodborneps4-1684315238.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "0711719843146",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "23ae71d0",
-  "slug": "bloodborne-edicion-game-of-the-year-23ae71d0",
-  "fotos": [
-   "https://assets.wakkap.com/image/60612948a19e371718b0aba9/bloodborne-ps4.jpg"
-  ],
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T01:18:38.867461+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    26.95
-   ]
-  ],
-  "ahorro": 2.95,
-  "puntos": 13.7
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "21470",
   "titulo": "Pack 2 Figuras Amiibo Mar y Tina (Serie Splatoon)",
   "precio": 26.95,
@@ -117681,6 +117597,48 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-30T10:18:28.623434+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    26.95
+   ]
+  ],
+  "ahorro": 2.95,
+  "puntos": 13.7
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "73087",
+  "titulo": "Bloodborne Edición Game of the Year",
+  "precio": 26.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-73087)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fbloodborne-edicion-game-of-the-year%2F73087)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/7DC4-KPYW450727-fullhd_w1920_h1080_q75-bloodborneps4-1684315238.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "0711719843146",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "23ae71d0",
+  "slug": "bloodborne-edicion-game-of-the-year-23ae71d0",
+  "fotos": [
+   "https://assets.wakkap.com/image/60612948a19e371718b0aba9/bloodborne-ps4.jpg"
+  ],
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T13:33:37.445386+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
