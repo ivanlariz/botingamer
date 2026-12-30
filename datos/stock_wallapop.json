@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-30T20:49:53.513385+00:00",
+ "cuando": "2026-12-30T21:03:35.105400+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 690,
-   "anuncios": 23
-  },
   "PS5 con lector": {
-   "mediana": 675,
-   "anuncios": 69
+   "mediana": 690,
+   "anuncios": 67
+  },
+  "PS5 Digital": {
+   "mediana": 630,
+   "anuncios": 22
   },
   "PS5 Pro": {
-   "mediana": 1050,
-   "anuncios": 11
+   "mediana": 1120,
+   "anuncios": 12
   }
  },
  "anuncios": {
@@ -8075,6 +8075,126 @@
    "subido": 1798653318181,
    "segunda_mano": true,
    "detectado": "2026-12-30T19:03:46.422766+00:00"
+  },
+  "mznw4344xgzn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "mznw4344xgzn",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 620.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1339711825",
+   "ciudad": "Alcalá la Real",
+   "valoraciones": 186,
+   "ventas": 157,
+   "nota": null,
+   "subido": 1798663684869,
+   "segunda_mano": true,
+   "detectado": "2026-12-30T21:03:35.105400+00:00"
+  },
+  "0j2n94mm1njy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j2n94mm1njy",
+   "titulo": "PS5 Slim 1TB (PlayStation 5) + Mando",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-1tb-playstation-5---mando-1339711111",
+   "ciudad": "Alicante/Alacant",
+   "valoraciones": 171,
+   "ventas": 134,
+   "nota": null,
+   "subido": 1798663482505,
+   "segunda_mano": true,
+   "detectado": "2026-12-30T21:03:35.105400+00:00"
+  },
+  "qzm7ge2vlyzv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "qzm7ge2vlyzv",
+   "titulo": "PS5 Slim Digital 825GB y Mando Azul",
+   "precio": 499.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-digital-825gb-y-mando-azul-1339703908",
+   "ciudad": "Barcelona",
+   "valoraciones": 34,
+   "ventas": 33,
+   "nota": null,
+   "subido": 1798661512922,
+   "segunda_mano": true,
+   "detectado": "2026-12-30T21:03:35.105400+00:00"
+  },
+  "x6qvlmr4wqjy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "x6qvlmr4wqjy",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1339702542",
+   "ciudad": "Segovia",
+   "valoraciones": 77,
+   "ventas": 55,
+   "nota": null,
+   "subido": 1798661176268,
+   "segunda_mano": true,
+   "detectado": "2026-12-30T21:03:35.105400+00:00"
+  },
+  "8z85vkodd8z3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "8z85vkodd8z3",
+   "titulo": "Consola PlayStation 5 Digital Edition",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-digital-edition-1339694646",
+   "ciudad": "Valencia",
+   "valoraciones": 25,
+   "ventas": 23,
+   "nota": null,
+   "subido": 1798659777835,
+   "segunda_mano": true,
+   "detectado": "2026-12-30T21:03:35.105400+00:00"
+  },
+  "pj9ndmo85kze": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "pj9ndmo85kze",
+   "titulo": "Consola PlayStation 5 Slim Digital Blanca",
+   "precio": 499.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-slim-digital-blanca-1339683361",
+   "ciudad": "Samano",
+   "valoraciones": 6,
+   "ventas": 14,
+   "nota": null,
+   "subido": 1798657923894,
+   "segunda_mano": true,
+   "detectado": "2026-12-30T21:03:35.105400+00:00"
+  },
+  "pj9ndmo91oze": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pj9ndmo91oze",
+   "titulo": "PS5 con Lector de Disco",
+   "precio": 699.0,
+   "url": "https://es.wallapop.com/item/ps5-con-lector-de-disco-1339680885",
+   "ciudad": "Los Dolores",
+   "valoraciones": 11,
+   "ventas": 13,
+   "nota": null,
+   "subido": 1798657531518,
+   "segunda_mano": true,
+   "detectado": "2026-12-30T21:03:35.105400+00:00"
+  },
+  "mznw42ykm2zn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "mznw42ykm2zn",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1339680101",
+   "ciudad": "Corro d'Avall",
+   "valoraciones": 29,
+   "ventas": 4,
+   "nota": null,
+   "subido": 1798657407685,
+   "segunda_mano": true,
+   "detectado": "2026-12-30T21:03:35.105400+00:00"
   }
  }
 }
