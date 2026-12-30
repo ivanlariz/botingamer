@@ -1,48 +1,6 @@
 [
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "4260458360286",
-  "titulo": "Valhalla Hills Definitive Edition PS4 (SP)",
-  "precio": 11.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547315&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/200612-specific_photo1.jpg?20260204135456",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "4260458360286",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c85530eb",
-  "slug": "valhalla-hills-definitive-edition-ps4-sp-c85530eb",
-  "fotos": [
-   "https://assets.wakkap.com/image/606141a9a19e371718b0b3cf/valhalla-hills-definitive-edition-ps4.jpg"
-  ],
-  "precio_ref": 39.9,
-  "ref": "tienda",
-  "descuento": 70,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T12:18:57.209050+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    11.95
-   ]
-  ],
-  "ahorro": 27.95,
-  "puntos": 235.6
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5051893242942",
   "titulo": "Suicide Squad Kill the Justice League Xbox Series (SP)",
   "precio": 9.95,
@@ -13753,6 +13711,38 @@
    ]
   ],
   "ahorro": 16.0,
+  "puntos": 113.3
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "66032",
+  "titulo": "Raton Gaming Ambidiestro B.A.T. 6+ Negro",
+  "precio": 59.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-66032)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fraton-gaming-ambidiestro-bat-6-negro%2F66032)",
+  "precio_antes": 89.99,
+  "imagen": "https://static.xtralife.com/conversions/3MC1-Z11R309307-fullhd_w1920_h1080_q75-ratonbat601-1612970920.png",
+  "categoria": "Accesorios",
+  "plataforma": "PC",
+  "ean": "4897093961228",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "77f8d048",
+  "slug": "raton-gaming-ambidiestro-b-a-t-6-negro-77f8d048",
+  "precio_ref": 89.99,
+  "ref": "pvp",
+  "descuento": 33,
+  "minimo_historico": false,
+  "visto": "2026-12-30T14:08:19.223011+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    59.99
+   ]
+  ],
+  "ahorro": 30.0,
   "puntos": 113.3
  },
  {

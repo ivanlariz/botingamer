@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4260458360286",
+  "titulo": "Valhalla Hills Definitive Edition PS4 (SP)",
+  "precio": 11.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547315&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/200612-specific_photo1.jpg?20260204135456",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "4260458360286",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c85530eb",
+  "slug": "valhalla-hills-definitive-edition-ps4-sp-c85530eb",
+  "fotos": [
+   "https://assets.wakkap.com/image/606141a9a19e371718b0b3cf/valhalla-hills-definitive-edition-ps4.jpg"
+  ],
+  "precio_ref": 39.9,
+  "ref": "tienda",
+  "descuento": 70,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T12:18:57.209050+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 27.95,
+  "puntos": 235.6,
+  "publicado": "2026-12-30T15:08:20.839176+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "105542",
   "titulo": "Mortal Kombat: Legacy Kollection - Deluxe Edition",
@@ -12036,43 +12073,6 @@
   "ahorro": 235.78,
   "puntos": 224.2,
   "publicado": "2026-12-23T13:18:32.514202+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "4260458360286",
-  "titulo": "Valhalla Hills Definitive Edition PS4 (SP)",
-  "precio": 11.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547315&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/200612-specific_photo1.jpg?20260204135456",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "4260458360286",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c85530eb",
-  "slug": "valhalla-hills-definitive-edition-ps4-sp-c85530eb",
-  "fotos": [
-   "https://assets.wakkap.com/image/606141a9a19e371718b0b3cf/valhalla-hills-definitive-edition-ps4.jpg"
-  ],
-  "precio_ref": 39.9,
-  "ref": "tienda",
-  "descuento": 70,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T07:03:28.858117+00:00",
-  "desde": "2026-12-22",
-  "ahorro": 27.95,
-  "puntos": 235.6,
-  "publicado": "2026-12-23T13:03:29.931566+01:00"
  },
  {
   "tienda": "Amazon",
