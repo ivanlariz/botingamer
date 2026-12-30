@@ -1,16 +1,16 @@
 {
- "cuando": "2026-12-30T04:03:07.292853+00:00",
+ "cuando": "2026-12-30T04:18:33.103127+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 86
+   "anuncios": 79
   },
   "PS5 Digital": {
-   "mediana": 675,
-   "anuncios": 17
+   "mediana": 662,
+   "anuncios": 24
   },
   "PS5 Pro": {
-   "mediana": 1050,
+   "mediana": 1015,
    "anuncios": 3
   }
  },
@@ -7934,6 +7934,36 @@
    "subido": 1798583804833,
    "segunda_mano": true,
    "detectado": "2026-12-30T00:50:23.898383+00:00"
+  },
+  "nz0r94vnodzo": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nz0r94vnodzo",
+   "titulo": "Consola PlayStation 5 Slim 1TB Blanca",
+   "precio": 480.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-blanca-1339434251",
+   "ciudad": "Almería",
+   "valoraciones": 58,
+   "ventas": 46,
+   "nota": null,
+   "subido": 1798595183193,
+   "segunda_mano": true,
+   "detectado": "2026-12-30T04:18:33.103127+00:00"
+  },
+  "wzyye479y5z5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "wzyye479y5z5",
+   "titulo": "PS5 (PlayStation 5) con lector de disco",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-con-lector-de-disco-1339427692",
+   "ciudad": "Sismundi",
+   "valoraciones": 12,
+   "ventas": 19,
+   "nota": null,
+   "subido": 1798591942396,
+   "segunda_mano": true,
+   "detectado": "2026-12-30T04:18:33.103127+00:00"
   }
  }
 }
