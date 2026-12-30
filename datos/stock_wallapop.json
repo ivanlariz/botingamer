@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-30T00:36:56.148364+00:00",
+ "cuando": "2026-12-30T00:50:23.898383+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 700,
-   "anuncios": 24
-  },
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 77
+   "anuncios": 86
+  },
+  "PS5 Digital": {
+   "mediana": 675,
+   "anuncios": 17
   },
   "PS5 Pro": {
-   "mediana": 1080,
-   "anuncios": 5
+   "mediana": 1050,
+   "anuncios": 3
   }
  },
  "anuncios": {
@@ -7936,6 +7936,51 @@
    "subido": 1798575416546,
    "segunda_mano": true,
    "detectado": "2026-12-29T22:03:39.737505+00:00"
+  },
+  "e657m83gxpjo": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "e657m83gxpjo",
+   "titulo": "Consola PlayStation 5 (PS5) Digital",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-digital-1339424024",
+   "ciudad": "Huelva",
+   "valoraciones": 9,
+   "ventas": 23,
+   "nota": null,
+   "subido": 1798589181146,
+   "segunda_mano": true,
+   "detectado": "2026-12-30T00:50:23.898383+00:00"
+  },
+  "mznw42v8qgzn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "mznw42v8qgzn",
+   "titulo": "Consola PlayStation 5 (PS5) Fat",
+   "precio": 620.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-fat-1339423849",
+   "ciudad": "Navalmoral de la Mata",
+   "valoraciones": 11,
+   "ventas": 7,
+   "nota": null,
+   "subido": 1798589091825,
+   "segunda_mano": true,
+   "detectado": "2026-12-30T00:50:23.898383+00:00"
+  },
+  "0j2n94yn5ejy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "0j2n94yn5ejy",
+   "titulo": "Consola PS5 (PlayStation 5) con Mando Extra",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-ps5-playstation-5-con-mando-extra-1339411883",
+   "ciudad": "Madrid",
+   "valoraciones": 18,
+   "ventas": 13,
+   "nota": null,
+   "subido": 1798583804833,
+   "segunda_mano": true,
+   "detectado": "2026-12-30T00:50:23.898383+00:00"
   }
  }
 }
