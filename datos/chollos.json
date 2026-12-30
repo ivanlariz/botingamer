@@ -1,5 +1,47 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4020628712464",
+  "titulo": "Spacebase Startopia PS4 (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040558155&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/229092-specific_photo1.jpg?20251229140421",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "4020628712464",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ecccac27",
+  "slug": "spacebase-startopia-ps4-sp-ecccac27",
+  "fotos": [
+   "https://static.xtralife.com/conversions/4MCP-22NP268071-fullhd_w1920_h1080_q75-ps4-spacebase-startopia-1597130390.png",
+   "https://assets.wakkap.com/image/60619d1aa19e37fe1497e8da/ps4ssse-1.jpeg"
+  ],
+  "precio_ref": 39.95,
+  "ref": "tienda",
+  "descuento": 63,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    39.95
+   ],
+   [
+    "Wakkap",
+    52.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T18:50:09.619704+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 25.0,
+  "puntos": 205.3,
+  "publicado": "2026-12-30T21:18:35.423356+01:00"
+ },
+ {
   "tienda": "Instant Gaming",
   "id_tienda": "14381",
   "titulo": "LEGO 2K Drive - XBOX One",
@@ -12012,48 +12054,6 @@
   "ahorro": 25.0,
   "puntos": 205.3,
   "publicado": "2026-12-23T20:33:58.992693+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "4020628712464",
-  "titulo": "Spacebase Startopia PS4 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040558155&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/229092-specific_photo1.jpg?20251229140421",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "4020628712464",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ecccac27",
-  "slug": "spacebase-startopia-ps4-sp-ecccac27",
-  "fotos": [
-   "https://static.xtralife.com/conversions/4MCP-22NP268071-fullhd_w1920_h1080_q75-ps4-spacebase-startopia-1597130390.png",
-   "https://assets.wakkap.com/image/60619d1aa19e37fe1497e8da/ps4ssse-1.jpeg"
-  ],
-  "precio_ref": 39.95,
-  "ref": "tienda",
-  "descuento": 63,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    39.95
-   ],
-   [
-    "Wakkap",
-    52.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T07:03:28.870754+00:00",
-  "desde": "2026-12-22",
-  "ahorro": 25.0,
-  "puntos": 205.3,
-  "publicado": "2026-12-23T19:35:37.583821+01:00"
  },
  {
   "tienda": "Amazon",
