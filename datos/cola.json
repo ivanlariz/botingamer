@@ -1,53 +1,6 @@
 [
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "3665962021837",
-  "titulo": "Gangs of Sherwood PS5 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040556979&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/224475-specific_photo1.jpg?20250902095533",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3665962021837",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ffe5b0cb",
-  "slug": "gangs-of-sherwood-ps5-sp-ffe5b0cb",
-  "fotos": [
-   "https://static.xtralife.com/conversions/5RC8-MN8Z465641-fullhd_w1920_h1080_q75-gangsofsherwoodps5-1698313340.png",
-   "https://assets.wakkap.com/image/65240ffd9ec9f50016b1bb95/ps5sgas.jpg"
-  ],
-  "precio_ref": 44.95,
-  "ref": "tienda",
-  "descuento": 67,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    44.95
-   ],
-   [
-    "Wakkap",
-    46.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T14:50:07.721852+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    14.95
-   ]
-  ],
-  "ahorro": 30.0,
-  "puntos": 230.1
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "4020628692506",
   "titulo": "Kings Bounty 2 Day One Edition Xbox Series (SP)",
   "precio": 19.95,
