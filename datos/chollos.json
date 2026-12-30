@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1605993",
+  "titulo": "Mando PS5 - Turtle Beach Victrix Pro BFG Reloaded, Para PS4 y PS5, Inalámbrica, Blanco",
+  "precio": 139.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1605993)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-ps5-turtle-beach-victrix-pro-bfg-reloadedpara-playstation-inalambrica-blanco-1605993.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_162463696/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0840454400847",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7592b0df",
+  "slug": "mando-ps5-turtle-beach-victrix-pro-bfg-reloaded-para-ps4-y-p-7592b0df",
+  "fotos": [
+   "https://static.xtralife.com/conversions/0MCW-XMY8659910-fullhd_w1920_h1080_q75-turtle-beach-tbc-3101-15-0840454400847-1755868188.png"
+  ],
+  "precio_ref": 189.95,
+  "ref": "tienda",
+  "descuento": 27,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    189.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T17:33:31.773234+00:00",
+  "desde": "2026-12-29",
+  "ahorro": 50.95,
+  "puntos": 106.7,
+  "publicado": "2026-12-30T23:02:47.961332+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "4260458360026",
   "titulo": "BlackGuards 2 Limited Day One Edition PS4 (SP)",
@@ -18921,43 +18958,5 @@
   "ahorro": 30.0,
   "puntos": 92.7,
   "publicado": "2026-12-15T15:49:08.028679+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1569227",
-  "titulo": "Nintendo Switch Atari Mania",
-  "precio": 21.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1569227)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-atari-mania-1569227.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_137481861/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "5060997482512",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "70b604b4",
-  "slug": "nintendo-switch-atari-mania-70b604b4",
-  "precio_ref": 34.9,
-  "ref": "tienda",
-  "descuento": 37,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ],
-   [
-    "Xtralife",
-    34.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-15T06:03:27.016443+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 12.91,
-  "puntos": 97.4,
-  "publicado": "2026-12-15T15:35:50.048960+01:00"
  }
 ]

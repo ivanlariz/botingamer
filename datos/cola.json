@@ -42,6 +42,48 @@
   "puntos": 204.0
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "9120131600915",
+  "titulo": "Jagged Alliance 3 Console Ed PS5 (SP)",
+  "precio": 22.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=47216695209&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/187668-specific_photo1.jpg?20261223114634",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "9120131600915",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0c1b8929",
+  "slug": "jagged-alliance-3-console-ed-ps5-sp-0c1b8929",
+  "fotos": [
+   "https://assets.wakkap.com/image/651d60ee62d3db765847763b/jaggedalliance3-ps5-pegi.jpg"
+  ],
+  "precio_ref": 54.9,
+  "ref": "tienda",
+  "descuento": 58,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    54.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T22:02:46.517962+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
+    22.95
+   ]
+  ],
+  "ahorro": 31.95,
+  "puntos": 202.7
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "90207",
   "titulo": "DREDGE Complete Collectors Edition",
@@ -15738,48 +15780,6 @@
   ],
   "ahorro": 25.0,
   "puntos": 107.5
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1605993",
-  "titulo": "Mando PS5 - Turtle Beach Victrix Pro BFG Reloaded, Para PS4 y PS5, Inalámbrica, Blanco",
-  "precio": 139.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1605993)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-ps5-turtle-beach-victrix-pro-bfg-reloadedpara-playstation-inalambrica-blanco-1605993.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_162463696/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "0840454400847",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7592b0df",
-  "slug": "mando-ps5-turtle-beach-victrix-pro-bfg-reloaded-para-ps4-y-p-7592b0df",
-  "fotos": [
-   "https://static.xtralife.com/conversions/0MCW-XMY8659910-fullhd_w1920_h1080_q75-turtle-beach-tbc-3101-15-0840454400847-1755868188.png"
-  ],
-  "precio_ref": 189.95,
-  "ref": "tienda",
-  "descuento": 27,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    189.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T17:33:31.773234+00:00",
-  "desde": "2026-12-29",
-  "historial": [
-   [
-    "2026-12-29",
-    139.0
-   ]
-  ],
-  "ahorro": 50.95,
-  "puntos": 106.7
  },
  {
   "tienda": "Xtralife",
