@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "91273",
+  "titulo": "Let's Sing 2025 + 2 Micrófonos",
+  "precio": 26.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-91273)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flets-sing-2025-2-microfonos%2F91273)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/5RCJ-K55N518710-fullhd_w1920_h1080_q75-ls25-2mic-ps5-3d-1510x2125-pegi-es-1721035520.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "4020628582203",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c6f5aa08",
+  "slug": "let-s-sing-2025-2-microfonos-c6f5aa08",
+  "fotos": [
+   "https://assets.wakkap.com/image/668fdc9da2a9880016194953/ls25-2mic-ps5-3d-1510x2125-pegi-es.png"
+  ],
+  "precio_ref": 59.9,
+  "ref": "tienda",
+  "descuento": 55,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    59.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T01:18:38.943589+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 32.95,
+  "puntos": 193.9,
+  "publicado": "2026-12-30T09:03:20.639503+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "5055060953648",
   "titulo": "Exoprimal PS4 (SP)",
@@ -18864,32 +18901,5 @@
   "ahorro": 1.1,
   "puntos": 15.5,
   "publicado": "2026-12-15T12:49:26.608134+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1605695",
-  "titulo": "Ratón gaming - Razer Cobra Pokémon Edition, Por cable, 8500 ppp, USB, Amarillo",
-  "precio": 36.36,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1605695)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-razer-cobra-pokemon-edition-por-cable-8500-ppp-usb-amarillo-1605695.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_163975701/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8886419334897",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8e33970c",
-  "slug": "raton-gaming-razer-cobra-pokemon-edition-por-cable-8500-ppp-8e33970c",
-  "precio_ref": 43.9,
-  "ref": "historial",
-  "descuento": 17,
-  "minimo_historico": true,
-  "visto": "2026-12-15T09:33:43.619562+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 7.54,
-  "puntos": 36.5,
-  "publicado": "2026-12-15T12:34:02.156888+01:00"
  }
 ]
