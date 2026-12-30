@@ -42,46 +42,46 @@
   "puntos": 264.2
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_64b535acfad7b300156e9e43",
-  "titulo": "EA Sports FC 24 - PS5 - Standard",
-  "precio": 9.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998483777&a=1306523&m=17091",
+  "tienda": "TodoConsolas",
+  "id_tienda": "3499550363326",
+  "titulo": "Warhammer 40.000 Inquisitor Martyr PS4 (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546415&a=1306523&m=106903",
   "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/64b53584fad7b300156e9e3f/ps4se24.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "5035225125110",
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/200635-specific_photo1.jpg?20260304135720",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "3499550363326",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "e846e885",
-  "slug": "ea-sports-fc-24-ps5-standard-e846e885",
+  "clave": "9de6cadd",
+  "slug": "warhammer-40-000-inquisitor-martyr-ps4-sp-9de6cadd",
   "fotos": [
-   "https://static.xtralife.com/conversions/7DC4-6NY2457977-fullhd_w1920_h1080_q75-ps5fc24-1689274011.png"
+   "https://assets.wakkap.com/image/60614b55a19e371718b0b759/warhammer-40000-inquisitor-martyr-ps4.jpg"
   ],
-  "precio_ref": 26.95,
+  "precio_ref": 52.9,
   "ref": "tienda",
-  "descuento": 63,
-  "tienda_ref": "Xtralife",
+  "descuento": 72,
+  "tienda_ref": "Wakkap",
   "otras": [
    [
-    "Xtralife",
-    26.95
+    "Wakkap",
+    52.9
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-29T22:34:04.237047+00:00",
-  "desde": "2026-12-09",
+  "visto": "2026-12-30T08:50:10.802298+00:00",
+  "desde": "2026-12-22",
   "historial": [
    [
-    "2026-12-09",
-    9.9
+    "2026-12-22",
+    14.95
    ]
   ],
-  "ahorro": 17.05,
-  "puntos": 182.3
+  "ahorro": 37.95,
+  "puntos": 263.7
  },
  {
   "tienda": "Xtralife",
@@ -30589,6 +30589,58 @@
   ],
   "ahorro": 25.0,
   "puntos": 81.5
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B07XVQVYPT",
+  "titulo": "The G-Lab K-Stand Radon Soporte Gaming para Cascos – Retroiluminación RGB, USB HUB 2 x 2.0, Base Anti-Deslizante – Stand Universal para PC PS5 Xbox One Nintendo Switch Soporte Cascos - Nuevo",
+  "precio": 15.37,
+  "url_afiliado": "https://www.amazon.es/dp/B07XVQVYPT?tag=botingamer-21",
+  "precio_antes": 23.96,
+  "imagen": "https://m.media-amazon.com/images/I/71QrvgCLYZL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Switch",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "997181c5",
+  "slug": "the-g-lab-k-stand-radon-soporte-gaming-para-cascos-retroilum-997181c5",
+  "precio_ref": 23.96,
+  "ref": "pvp",
+  "descuento": 36,
+  "minimo_historico": true,
+  "visto": "2026-12-30T08:50:10.829162+00:00",
+  "desde": "2026-12-30",
+  "historial": [
+   [
+    "2026-12-12",
+    18.6
+   ],
+   [
+    "2026-12-14",
+    15.37
+   ],
+   [
+    "2026-12-14",
+    18.6
+   ],
+   [
+    "2026-12-17",
+    19.99
+   ],
+   [
+    "2026-12-18",
+    18.6
+   ],
+   [
+    "2026-12-30",
+    15.37
+   ]
+  ],
+  "ahorro": 8.59,
+  "puntos": 81.4
  },
  {
   "tienda": "MediaMarkt",
