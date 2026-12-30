@@ -1,29 +1,29 @@
 {
  "epic": [
   {
-   "id": "epic-6530149f2d574e2a923fe059027e1473",
-   "titulo": "The Survivalists",
-   "tienda": "Epic Games Store",
-   "plataforma": "PC",
-   "imagen": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png?w=640&h=360&resize=1",
-   "url": "https://store.epicgames.com/es-ES/p/the-survivalists-a43bfc",
-   "valor": null,
-   "desde": "2026-12-29T16:00:00.000Z",
-   "hasta": "2026-12-30T16:00:00.000Z",
-   "estado": "ahora",
-   "desc": ""
-  },
-  {
-   "id": "epic-59e442a7230d4f5ea04d51c79d4eda1e",
+   "id": "epic-bc46e442de0b4d2aaf317a947e1c0ce1",
    "titulo": "Juego misterioso de Epic",
    "tienda": "Epic Games Store",
    "plataforma": "PC",
    "imagen": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5?w=640&h=360&resize=1",
    "url": "https://store.epicgames.com/es-ES/free-games",
    "valor": null,
+   "desde": "2026-12-31T16:00:00.000Z",
+   "hasta": "2027-01-07T16:00:00.000Z",
+   "estado": "pronto",
+   "desc": ""
+  },
+  {
+   "id": "epic-59e442a7230d4f5ea04d51c79d4eda1e",
+   "titulo": "Another Crab's Treasure",
+   "tienda": "Epic Games Store",
+   "plataforma": "PC",
+   "imagen": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg?w=640&h=360&resize=1",
+   "url": "https://store.epicgames.com/es-ES/p/another-crabs-treasure-643c46",
+   "valor": null,
    "desde": "2026-12-30T16:00:00.000Z",
    "hasta": "2026-12-31T16:00:00.000Z",
-   "estado": "pronto",
+   "estado": "ahora",
    "desc": ""
   }
  ],
@@ -55,5 +55,5 @@
    "desc": ""
   }
  ],
- "leido": "2026-12-30T14:33:44.521856+00:00"
+ "leido": "2026-12-30T17:33:52.990923+00:00"
 }
