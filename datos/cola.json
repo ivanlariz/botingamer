@@ -43,55 +43,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "103603",
-  "titulo": "EDENS ZERO - Day One Edition",
-  "precio": 17.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-103603)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fedens-zero-day-one-edition%2F103603)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/98C1-K1X3639870-fullhd_w1920_h1080_q75-edenszero-ps5-1743588334.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "4012927151396",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "731c6716",
-  "slug": "edens-zero-day-one-edition-731c6716",
-  "fotos": [
-   "https://assets.wakkap.com/image/67ed02411a5f0589a9957fd9/2d-edens-zero-ps5-packshot-pegi-d1.png"
-  ],
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 60,
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-30T20:03:34.555454+00:00",
-  "desde": "2026-12-16",
-  "historial": [
-   [
-    "2026-12-04",
-    26.95
-   ],
-   [
-    "2026-12-04",
-    44.95
-   ],
-   [
-    "2026-12-16",
-    17.99
-   ]
-  ],
-  "ahorro": 26.96,
-  "puntos": 199.8
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "82703",
   "titulo": "ConnecTank Special Limited Edition",
   "precio": 28.95,
@@ -1293,41 +1244,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "78781",
-  "titulo": "Rainbow Six Extraction Edición Guardian",
-  "precio": 9.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78781)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frainbow-six-extraction-edicion-guardian%2F78781)",
-  "precio_antes": 24.95,
-  "imagen": "https://static.xtralife.com/conversions/0MCD-3QKX443691-fullhd_w1920_h1080_q75-rainbowsixextractionguardianps4-1680529777.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "3307216215905",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1d559851",
-  "slug": "rainbow-six-extraction-edicion-guardian-1d559851",
-  "fotos": [
-   "https://images.todoconsolas.com/specific_photos/1600/223730-specific_photo1.jpg?20251224104445"
-  ],
-  "precio_ref": 24.95,
-  "ref": "pvp",
-  "descuento": 60,
-  "minimo_historico": false,
-  "visto": "2026-12-30T08:33:25.283624+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    9.95
-   ]
-  ],
-  "ahorro": 15.0,
-  "puntos": 166.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "74471",
   "titulo": "F1 Manager 2022",
   "precio": 9.99,
@@ -1362,6 +1278,41 @@
    [
     "2026-12-04",
     9.99
+   ]
+  ],
+  "ahorro": 15.0,
+  "puntos": 166.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "78781",
+  "titulo": "Rainbow Six Extraction Edición Guardian",
+  "precio": 9.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78781)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frainbow-six-extraction-edicion-guardian%2F78781)",
+  "precio_antes": 24.95,
+  "imagen": "https://static.xtralife.com/conversions/0MCD-3QKX443691-fullhd_w1920_h1080_q75-rainbowsixextractionguardianps4-1680529777.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "3307216215905",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1d559851",
+  "slug": "rainbow-six-extraction-edicion-guardian-1d559851",
+  "fotos": [
+   "https://images.todoconsolas.com/specific_photos/1600/223730-specific_photo1.jpg?20251224104445"
+  ],
+  "precio_ref": 24.95,
+  "ref": "pvp",
+  "descuento": 60,
+  "minimo_historico": false,
+  "visto": "2026-12-30T20:33:33.884162+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    9.95
    ]
   ],
   "ahorro": 15.0,
@@ -25087,48 +25038,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635623621",
-  "titulo": "Barbie Rewind Switch (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=44979399417&a=1306523&m=106903",
-  "precio_antes": 30.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269681-specific_photo1.jpg?20260902091528",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "5056635623621",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7d5aca1c",
-  "slug": "barbie-rewind-switch-sp-7d5aca1c",
-  "fotos": [
-   "https://static.xtralife.com/conversions/NMCZ-8D23705626-fullhd_w1920_h1080_q75-switchbarbierewind-1780917353.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178048983/fee_1500_1500_png"
-  ],
-  "precio_ref": 30.95,
-  "ref": "pvp",
-  "descuento": 36,
-  "otras": [
-   [
-    "Xtralife",
-    24.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T08:33:25.540927+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    19.95
-   ]
-  ],
-  "ahorro": 11.0,
-  "puntos": 89.5
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635623713",
   "titulo": "Barbie Rewind PS5 (SP)",
   "precio": 19.95,
@@ -25163,6 +25072,48 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-30T17:18:48.937836+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    19.95
+   ]
+  ],
+  "ahorro": 11.0,
+  "puntos": 89.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635623621",
+  "titulo": "Barbie Rewind Switch (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44979399417&a=1306523&m=106903",
+  "precio_antes": 30.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269681-specific_photo1.jpg?20260902091528",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "5056635623621",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7d5aca1c",
+  "slug": "barbie-rewind-switch-sp-7d5aca1c",
+  "fotos": [
+   "https://static.xtralife.com/conversions/NMCZ-8D23705626-fullhd_w1920_h1080_q75-switchbarbierewind-1780917353.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178048983/fee_1500_1500_png"
+  ],
+  "precio_ref": 30.95,
+  "ref": "pvp",
+  "descuento": 36,
+  "otras": [
+   [
+    "Xtralife",
+    24.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T20:33:34.261906+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -73365,50 +73316,6 @@
   "puntos": 44.3
  },
  {
-  "tienda": "AliExpress",
-  "id_tienda": "1005010144466556",
-  "titulo": "Anbernic-consola de juegos portátil RG35XX H, diseño de Joystick Dual, pantalla IPS de 3,5 pulgadas, reproductor de juegos de 3300 mAh, compatible con HDMI",
-  "precio": 59.95,
-  "url_afiliado": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVYQX6vXY0X3tzXzc0w7yyviqlUIl1UXKeaucRxD5YfBWKQS59wqmBdp9x9C0ydIKDiq4N7DtcI7dQSwfzblg0ZTU8KsaIW9UbBdOn8rxJCiWMv7WXec1euzEDY9JjO7cKVwSwTFqqhP50pIgcA1EvLWLbzfPCMNtEQxIoHbsM7x2S1EmgEpQPyjzlsFlo4PgThBSA2Az0MVDq0dDNc9U9e9I8u7ttgksCvkeOKnzplt2d8XAwSUOn5FZhUryMcoPXAAFIUYWJD4JBVEQ1XTCbslS2flelEUiU5tS7C5DfT1j7ih4jcvdXf1DNZNxoOdLeL6uWHgLXD5Hf9OKwmPUK8gNEVEiFh33cw5mf78AV7RdI9ZU7RqrPkZ2LjpBFKNsSKSXkZKscRdhZAoImRiqov2ZsvwM7QxysyBUtkXOCnWMvZxgXa9fEpAsWp65mIEtTYkOMVolYr4doUwvmLgyuZVUkRTmOqA8VooCcCsFKN6YVqV0QkNpM6fhvwtah7D5uIauAMkIa3CsPoz9QWSjlhuqaNY3p9zlKWfTO5vwHqRlVnbCER0wpxjPM94SHvsqx1QK8dbK2qDpqouShRCYggPorYA0WOpDICSZMRrIWyb01cKzxyfHt5n0jsqxvxujwGO2ifBH0bd5c49TFFz09aGR8zlrVAPUIw25ZoiG1GfP1BgTfcc3",
-  "precio_antes": null,
-  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S94ca4a6b95054c848a518991d546b0efU.jpg",
-  "categoria": "Juegos y accesorios",
-  "plataforma": "Retro",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": true,
-  "envio_espana": false,
-  "clave": "2c79281d",
-  "slug": "anbernic-consola-de-juegos-portatil-rg35xx-h-diseno-de-joyst-2c79281d",
-  "precio_ref": 70.04,
-  "ref": "historial",
-  "descuento": 14,
-  "minimo_historico": true,
-  "visto": "2026-12-30T08:33:25.509035+00:00",
-  "desde": "2026-12-29",
-  "historial": [
-   [
-    "2026-12-29",
-    74.02
-   ],
-   [
-    "2026-12-29",
-    73.29
-   ],
-   [
-    "2026-12-29",
-    70.04
-   ],
-   [
-    "2026-12-29",
-    59.95
-   ]
-  ],
-  "ahorro": 10.09,
-  "puntos": 43.8
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1612770",
   "titulo": "PS5 King of Tokyo",
@@ -73527,6 +73434,50 @@
    ]
   ],
   "ahorro": 7.05,
+  "puntos": 43.8
+ },
+ {
+  "tienda": "AliExpress",
+  "id_tienda": "1005010144466556",
+  "titulo": "Anbernic-consola de juegos portátil RG35XX H, diseño de Joystick Dual, pantalla IPS de 3,5 pulgadas, reproductor de juegos de 3300 mAh, compatible con HDMI",
+  "precio": 59.95,
+  "url_afiliado": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVYQX6vXY0X3tzXzc0w7yyviqlUIl1UXKeaucRxD5YfBWKQS59wqmBdp9x9C0ydIKDiq4N7DtcI7dQSwfzblg0ZTU8KsaIW9UbBdOn8rxJCiWMv7WXec1euzEDY9JjO7cKVwSwTFqqhP50pIgcA1EvLWLbzfPCMNtEQxIoHbsM7x2S1EmgEpQPyjzlsFlo4PgThBSA2Az0MVDq0dDNc9U9e9I8u7ttgksCvkeOKnzDCWl57EyujsAQfQAg4Q89f4qNYMYGvLMwlRyDEFHVsYK1v9CUWcTSbKr2TWfu5zgDO8t5Pcq6ARGrzaU0oWYPjJ4elzClMEKiAQx6TgwWjKBMR64Q7aENCqNCrFGl8d0OoH3ruckevyvGDwaE0PZsVxrWaSArGVlOOoA0OTqfvy5bb4MHo9ZZpKV59jIrwvlCGVo3BRXN0MgM5LOpVgg629afc1F1OYuK2iOSOyXmpVqp1Bn9ik71Kg0mxzNUWMyziN5LhtHpmHo06oe2vl9PAsHsiBV9XcIRYPLE7UzZMyqnoykIbGveKtGqQrJBC6u83GNPIf3Z1wmTcLKf1ysForGpUMLC8pGRgt64ksa9jfaaUxQFianbAZW3hk4Ju6mwpjQYg97kr74IztXtlkaCpNbF1IxZKJcxJhRU3uSaAZrXqA7iWqrGaL44Jt0s4OY9hFuiuMmC1R9",
+  "precio_antes": null,
+  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S94ca4a6b95054c848a518991d546b0efU.jpg",
+  "categoria": "Juegos y accesorios",
+  "plataforma": "Retro",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": true,
+  "envio_espana": false,
+  "clave": "2c79281d",
+  "slug": "anbernic-consola-de-juegos-portatil-rg35xx-h-diseno-de-joyst-2c79281d",
+  "precio_ref": 70.04,
+  "ref": "historial",
+  "descuento": 14,
+  "minimo_historico": true,
+  "visto": "2026-12-30T20:33:34.213804+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-29",
+    74.02
+   ],
+   [
+    "2026-12-29",
+    73.29
+   ],
+   [
+    "2026-12-29",
+    70.04
+   ],
+   [
+    "2026-12-29",
+    59.95
+   ]
+  ],
+  "ahorro": 10.09,
   "puntos": 43.8
  },
  {
