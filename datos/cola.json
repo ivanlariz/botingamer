@@ -3867,38 +3867,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "79022",
-  "titulo": "Cross Tails",
-  "precio": 19.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79022)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcross-tails%2F79022)",
-  "precio_antes": 39.95,
-  "imagen": "https://static.xtralife.com/conversions/RJC5-ZYM9447124-fullhd_w1920_h1080_q75-crosstailsswitch-1682333932.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "4589871980469",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1a5bd736",
-  "slug": "cross-tails-1a5bd736",
-  "precio_ref": 39.95,
-  "ref": "pvp",
-  "descuento": 50,
-  "minimo_historico": false,
-  "visto": "2026-12-29T14:50:25.325472+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    19.95
-   ]
-  ],
-  "ahorro": 20.0,
-  "puntos": 152.2
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "74025",
   "titulo": "Heroland Edición Knowble",
   "precio": 19.99,
@@ -3924,6 +3892,38 @@
    [
     "2026-12-04",
     19.99
+   ]
+  ],
+  "ahorro": 20.0,
+  "puntos": 152.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "79022",
+  "titulo": "Cross Tails",
+  "precio": 19.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79022)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcross-tails%2F79022)",
+  "precio_antes": 39.95,
+  "imagen": "https://static.xtralife.com/conversions/RJC5-ZYM9447124-fullhd_w1920_h1080_q75-crosstailsswitch-1682333932.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "4589871980469",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1a5bd736",
+  "slug": "cross-tails-1a5bd736",
+  "precio_ref": 39.95,
+  "ref": "pvp",
+  "descuento": 50,
+  "minimo_historico": false,
+  "visto": "2026-12-30T03:03:32.951987+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.95
    ]
   ],
   "ahorro": 20.0,
@@ -25837,66 +25837,6 @@
   "puntos": 89.2
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0FDTLRZSH",
-  "titulo": "Turtle Beach Airlite Fit Cascos con cable para Nintendo Switch 2",
-  "precio": 12.39,
-  "url_afiliado": "https://www.amazon.es/dp/B0FDTLRZSH?tag=botingamer-21",
-  "precio_antes": 20.65,
-  "imagen": "https://m.media-amazon.com/images/I/71AQO1Vfl-L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "43dcfc69",
-  "slug": "turtle-beach-airlite-fit-cascos-con-cable-para-nintendo-swit-43dcfc69",
-  "precio_ref": 20.65,
-  "ref": "pvp",
-  "descuento": 40,
-  "minimo_historico": true,
-  "visto": "2026-12-29T14:50:25.830443+00:00",
-  "desde": "2026-12-25",
-  "historial": [
-   [
-    "2026-12-08",
-    14.99
-   ],
-   [
-    "2026-12-13",
-    16.45
-   ],
-   [
-    "2026-12-14",
-    13.6
-   ],
-   [
-    "2026-12-14",
-    16.45
-   ],
-   [
-    "2026-12-18",
-    14.99
-   ],
-   [
-    "2026-12-22",
-    12.39
-   ],
-   [
-    "2026-12-25",
-    14.99
-   ],
-   [
-    "2026-12-25",
-    12.39
-   ]
-  ],
-  "ahorro": 8.26,
-  "puntos": 89.0
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_60ca0e6545fe54000d970b92",
   "titulo": "Rainbow Six Extraction - PS4 - Standard",
@@ -35367,58 +35307,6 @@
   ],
   "ahorro": 20.0,
   "puntos": 76.1
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0D87NXNSS",
-  "titulo": "Monopoly (Nintendo Switch)",
-  "precio": 16.45,
-  "url_afiliado": "https://www.amazon.es/dp/B0D87NXNSS?tag=botingamer-21",
-  "precio_antes": 24.79,
-  "imagen": "https://m.media-amazon.com/images/I/81MV140xmoL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0cf2d692",
-  "slug": "monopoly-nintendo-switch-0cf2d692",
-  "precio_ref": 24.79,
-  "ref": "pvp",
-  "descuento": 34,
-  "minimo_historico": true,
-  "visto": "2026-12-29T14:50:25.830781+00:00",
-  "desde": "2026-12-25",
-  "historial": [
-   [
-    "2026-12-14",
-    19.9
-   ],
-   [
-    "2026-12-14",
-    16.45
-   ],
-   [
-    "2026-12-15",
-    19.9
-   ],
-   [
-    "2026-12-22",
-    16.45
-   ],
-   [
-    "2026-12-25",
-    19.9
-   ],
-   [
-    "2026-12-25",
-    16.45
-   ]
-  ],
-  "ahorro": 8.34,
-  "puntos": 76.0
  },
  {
   "tienda": "TodoConsolas",
@@ -50533,49 +50421,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "4020628536329",
-  "titulo": "Hellraiser Revival Day One Edition PS5 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=45090872350&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/270639-specific_photo1.jpg?20260618084616",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "4020628536329",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8e648f2e",
-  "slug": "hellraiser-revival-day-one-edition-ps5-sp-8e648f2e",
-  "fotos": [
-   "https://static.xtralife.com/conversions/1MC6-3YJN706894-fullhd_w1920_h1080_q75-ps5hellraiser-1781776236.png",
-   "https://assets.wakkap.com/image/6a32b0f9538f4f67337bc375/ps5-hctr-uk-pksht-lt-dayone-v2.png"
-  ],
-  "precio_ref": 39.99,
-  "ref": "tienda",
-  "descuento": 25,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    39.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-29T21:03:34.010499+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    29.95
-   ]
-  ],
-  "ahorro": 10.04,
-  "puntos": 60.0
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "711719718697",
   "titulo": "Horizon Forbidden West PS4 (SP)",
   "precio": 29.95,
@@ -54422,8 +54267,7 @@
   "clave": "11d2f4ad",
   "slug": "crimson-desert-day-1-edition-11d2f4ad",
   "fotos": [
-   "https://assets.wakkap.com/image/68d67e85a7a8eb9d3987a9bf/ps5-crimsondesert-day1.jpg",
-   "https://images.todoconsolas.com/specific_photos/1600/247101-specific_photo1.jpg?20260928134125"
+   "https://assets.wakkap.com/image/68d67e85a7a8eb9d3987a9bf/ps5-crimsondesert-day1.jpg"
   ],
   "precio_ref": 59.95,
   "ref": "tienda",
@@ -64350,42 +64194,6 @@
   "puntos": 49.1
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5902367649937",
-  "titulo": "Cyberpunk 2077 Ultimate Edition Switch 2 (SP)",
-  "precio": 49.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040559556&a=1306523&m=106903",
-  "precio_antes": 61.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/231703-specific_photo1.jpg?20251231140756",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch 2",
-  "ean": "5902367649937",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a820185c",
-  "slug": "cyberpunk-2077-ultimate-edition-switch-2-sp-a820185c",
-  "fotos": [
-   "https://static.xtralife.com/conversions/KXCM-7PMP723182-fullhd_w1920_h1080_q75-switch2cp77f-1792588973.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_152523022/fee_1500_1500_png"
-  ],
-  "precio_ref": 61.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2026-12-29T15:14:08.978652+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    49.95
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 48.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "69353",
   "titulo": "TCA Yoke Pack Boeing Edition",
@@ -67791,56 +67599,6 @@
   "puntos": 46.2
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635624581",
-  "titulo": "Mortal Shell II PS5 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=44372449931&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/263731-specific_photo1.jpg?20260709084726",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635624581",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d171c372",
-  "slug": "mortal-shell-ii-ps5-sp-d171c372",
-  "fotos": [
-   "https://static.xtralife.com/conversions/3MC2-N7N1695487-fullhd_w1920_h1080_q75-ps5mortalshell2-1774877017.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_173971470/fee_1500_1500_png"
-  ],
-  "precio_ref": 37.95,
-  "ref": "historial",
-  "descuento": 21,
-  "otras": [
-   [
-    "Xtralife",
-    32.95
-   ],
-   [
-    "MediaMarkt",
-    36.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-29T14:53:40.211125+00:00",
-  "desde": "2026-12-29",
-  "historial": [
-   [
-    "2026-12-14",
-    37.95
-   ],
-   [
-    "2026-12-29",
-    29.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 46.1
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "107686",
   "titulo": "Nine Sols",
@@ -67981,6 +67739,56 @@
    ],
    [
     "2026-12-16",
+    29.95
+   ]
+  ],
+  "ahorro": 8.0,
+  "puntos": 46.1
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635624581",
+  "titulo": "Mortal Shell II PS5 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44372449931&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/263731-specific_photo1.jpg?20260709084726",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635624581",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d171c372",
+  "slug": "mortal-shell-ii-ps5-sp-d171c372",
+  "fotos": [
+   "https://static.xtralife.com/conversions/3MC2-N7N1695487-fullhd_w1920_h1080_q75-ps5mortalshell2-1774877017.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_173971470/fee_1500_1500_png"
+  ],
+  "precio_ref": 37.95,
+  "ref": "historial",
+  "descuento": 21,
+  "otras": [
+   [
+    "Xtralife",
+    32.95
+   ],
+   [
+    "Wakkap",
+    36.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-30T03:03:33.168536+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-14",
+    37.95
+   ],
+   [
+    "2026-12-29",
     29.95
    ]
   ],
@@ -72340,38 +72148,6 @@
   ],
   "ahorro": 4.96,
   "puntos": 44.6
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0CPQ11XVV",
-  "titulo": "GXTrust Fayzo Cascos Gaming USB 7.1 Sonido Envolvente, Blanco",
-  "precio": 33.05,
-  "url_afiliado": "https://www.amazon.es/dp/B0CPQ11XVV?tag=botingamer-21",
-  "precio_antes": 41.31,
-  "imagen": "https://m.media-amazon.com/images/I/719AommjMKL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b06797ce",
-  "slug": "gxtrust-fayzo-cascos-gaming-usb-7-1-sonido-envolvente-blanco-b06797ce",
-  "precio_ref": 41.31,
-  "ref": "pvp",
-  "descuento": 20,
-  "minimo_historico": false,
-  "visto": "2026-12-29T14:50:25.830695+00:00",
-  "desde": "2026-12-26",
-  "historial": [
-   [
-    "2026-12-26",
-    33.05
-   ]
-  ],
-  "ahorro": 8.26,
-  "puntos": 44.5
  },
  {
   "tienda": "Amazon",
@@ -79798,56 +79574,6 @@
   "puntos": 39.5
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "9120131604227",
-  "titulo": "Tides of Tomorrow PS5 (SP)",
-  "precio": 17.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=43234162589&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/252387-specific_photo1.jpg?20251120115954",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "9120131604227",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e7c71bf5",
-  "slug": "tides-of-tomorrow-ps5-sp-e7c71bf5",
-  "fotos": [
-   "https://static.xtralife.com/conversions/QJCW-3YZM674339-fullhd_w1920_h1080_q75-tides-of-tomorrow-ps5-portada-1763720652.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_169026108/fee_1500_1500_png"
-  ],
-  "precio_ref": 22.95,
-  "ref": "historial",
-  "descuento": 22,
-  "otras": [
-   [
-    "MediaMarkt",
-    20.9
-   ],
-   [
-    "Wakkap",
-    26.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-29T14:53:40.186265+00:00",
-  "desde": "2026-12-29",
-  "historial": [
-   [
-    "2026-12-22",
-    22.95
-   ],
-   [
-    "2026-12-29",
-    17.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 39.4
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "68751",
   "titulo": "Alchemic Cutie",
@@ -80450,6 +80176,56 @@
    ]
   ],
   "ahorro": 7.95,
+  "puntos": 39.4
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "9120131604227",
+  "titulo": "Tides of Tomorrow PS5 (SP)",
+  "precio": 17.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43234162589&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/252387-specific_photo1.jpg?20251120115954",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "9120131604227",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e7c71bf5",
+  "slug": "tides-of-tomorrow-ps5-sp-e7c71bf5",
+  "fotos": [
+   "https://static.xtralife.com/conversions/QJCW-3YZM674339-fullhd_w1920_h1080_q75-tides-of-tomorrow-ps5-portada-1763720652.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_169026108/fee_1500_1500_png"
+  ],
+  "precio_ref": 22.95,
+  "ref": "historial",
+  "descuento": 22,
+  "otras": [
+   [
+    "MediaMarkt",
+    24.99
+   ],
+   [
+    "Wakkap",
+    26.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-30T03:03:33.158347+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-22",
+    22.95
+   ],
+   [
+    "2026-12-29",
+    17.95
+   ]
+  ],
+  "ahorro": 5.0,
   "puntos": 39.4
  },
  {
@@ -83881,52 +83657,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "8721161648802",
-  "titulo": "Unicorn Academy Island of Magic PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=45196736681&a=1306523&m=106903",
-  "precio_antes": 24.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/272042-specific_photo1.jpg?20260824123343",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "8721161648802",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "88ca558b",
-  "slug": "unicorn-academy-island-of-magic-ps5-sp-88ca558b",
-  "fotos": [
-   "https://static.xtralife.com/conversions/KXCM-NZ44708414-fullhd_w1920_h1080_q75-ps5academiaunicornio-1782979091.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179682677/fee_1500_1500_png"
-  ],
-  "precio_ref": 24.95,
-  "ref": "pvp",
-  "descuento": 20,
-  "otras": [
-   [
-    "Xtralife",
-    27.95
-   ],
-   [
-    "MediaMarkt",
-    28.5
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-29T14:53:40.214003+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    19.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 35.8
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "711719791690",
   "titulo": "Uncharted Coleccion Legado de los Ladrones Remasterizado PS5 (SP)",
   "precio": 19.95,
@@ -85092,6 +84822,52 @@
   "historial": [
    [
     "2026-12-22",
+    19.95
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 35.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8721161648802",
+  "titulo": "Unicorn Academy Island of Magic PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=45196736681&a=1306523&m=106903",
+  "precio_antes": 24.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/272042-specific_photo1.jpg?20260824123343",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8721161648802",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "88ca558b",
+  "slug": "unicorn-academy-island-of-magic-ps5-sp-88ca558b",
+  "fotos": [
+   "https://static.xtralife.com/conversions/KXCM-NZ44708414-fullhd_w1920_h1080_q75-ps5academiaunicornio-1782979091.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179682677/fee_1500_1500_png"
+  ],
+  "precio_ref": 24.95,
+  "ref": "pvp",
+  "descuento": 20,
+  "otras": [
+   [
+    "Xtralife",
+    27.95
+   ],
+   [
+    "MediaMarkt",
+    29.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T03:03:33.169591+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
     19.95
    ]
   ],
@@ -90058,8 +89834,7 @@
   "clave": "3fa75077",
   "slug": "hogwarts-legacy-3fa75077",
   "fotos": [
-   "https://assets.wakkap.com/image/62ac77c0d61a8b001172ba88/ps4shol-1.jpg",
-   "https://images.todoconsolas.com/specific_photos/1600/154395-specific_photo1.jpg?20260317100039"
+   "https://assets.wakkap.com/image/62ac77c0d61a8b001172ba88/ps4shol-1.jpg"
   ],
   "precio_ref": 19.99,
   "ref": "pvp",
@@ -94589,41 +94364,6 @@
    ]
   ],
   "ahorro": 7.04,
-  "puntos": 29.2
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "8721082792561",
-  "titulo": "Nine Sols Switch (SP)",
-  "precio": 33.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=43092126274&a=1306523&m=106903",
-  "precio_antes": 39.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/250779-specific_photo1.jpg?20260424140654",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "8721082792561",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3521adf6",
-  "slug": "nine-sols-switch-sp-3521adf6",
-  "fotos": [
-   "https://static.xtralife.com/conversions/PJC3-73NX671819-fullhd_w1920_h1080_q75-switchninesolsbeauty-1762330634.png"
-  ],
-  "precio_ref": 39.95,
-  "ref": "pvp",
-  "descuento": 15,
-  "minimo_historico": false,
-  "visto": "2026-12-30T00:37:16.574882+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    33.95
-   ]
-  ],
-  "ahorro": 6.0,
   "puntos": 29.2
  },
  {
@@ -101181,62 +100921,6 @@
   "puntos": 24.9
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0CHVTW5YH",
-  "titulo": "Bluey: El Videojuego - Switch",
-  "precio": 13.55,
-  "url_afiliado": "https://www.amazon.es/dp/B0CHVTW5YH?tag=botingamer-21",
-  "precio_antes": 16.52,
-  "imagen": "https://m.media-amazon.com/images/I/81nfmCBASFL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c41adca4",
-  "slug": "bluey-el-videojuego-switch-c41adca4",
-  "precio_ref": 16.52,
-  "ref": "pvp",
-  "descuento": 18,
-  "minimo_historico": true,
-  "visto": "2026-12-29T14:50:25.830248+00:00",
-  "desde": "2026-12-24",
-  "historial": [
-   [
-    "2026-12-08",
-    19.99
-   ],
-   [
-    "2026-12-12",
-    19.9
-   ],
-   [
-    "2026-12-14",
-    16.45
-   ],
-   [
-    "2026-12-14",
-    13.6
-   ],
-   [
-    "2026-12-14",
-    16.45
-   ],
-   [
-    "2026-12-22",
-    13.6
-   ],
-   [
-    "2026-12-24",
-    13.55
-   ]
-  ],
-  "ahorro": 2.97,
-  "puntos": 24.8
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1571316",
   "titulo": "PS5 Ninja Turtles: Mutantes Desencadenados",
@@ -102553,52 +102237,6 @@
   ],
   "ahorro": 3.05,
   "puntos": 23.8
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5051893242621",
-  "titulo": "Hogwarts Legacy KD PS4 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547345&a=1306523&m=106903",
-  "precio_antes": 17.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/154395-specific_photo1.jpg?20260317100039",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "5051893242621",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0a8112e8",
-  "slug": "hogwarts-legacy-kd-ps4-sp-0a8112e8",
-  "fotos": [
-   "https://static.xtralife.com/conversions/98CX-DR7D386158-fullhd_w1920_h1080_q75-hogwartslegacyps4-1667478427.png",
-   "https://assets.wakkap.com/image/62ac77c0d61a8b001172ba88/ps4shol-1.jpg"
-  ],
-  "precio_ref": 17.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "Xtralife",
-    15.99
-   ],
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-29T15:14:08.970084+00:00",
-  "desde": "2026-12-12",
-  "historial": [
-   [
-    "2026-12-12",
-    14.95
-   ]
-  ],
-  "ahorro": 3.0,
-  "puntos": 23.6
  },
  {
   "tienda": "Xtralife",
