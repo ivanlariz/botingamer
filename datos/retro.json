@@ -132,14 +132,15 @@
  },
  "5060990240188": {
   "nombre": "Sunsoft Collection 1 31 Evercade (SP)",
-  "url": "https://www.todoconsolas.com/juegos-evercade/117782-sunsoft_collection_1_31_evercade_sp_182241-5060990240188.html",
-  "precio": 22.95,
-  "pvp": 24.99,
-  "imagen": "https://www.todoconsolas.com/371517-large_default/sunsoft_collection_1_31_evercade_sp_182241.jpg",
-  "estado": "agotado",
+  "url": "https://www.todoconsolas.com/index.php?controller=product&id_product=117782",
+  "precio": 26.95,
+  "pvp": 29.99,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/182241-specific_photo1.jpg?20251211102413",
+  "estado": "stock",
   "salida": "",
-  "revisado": "2026-12-22T12:37:14.387785+00:00",
-  "avisado": {}
+  "avisado": {
+   "stock": "2026-12-30T15:03:31.027885+00:00"
+  }
  },
  "5060990241215": {
   "nombre": "Activision Collection 1 47 Evercade (SP)",
@@ -258,8 +259,8 @@
  "5060990240164": {
   "nombre": "Sydney Hunter Collection 30 Legacy Evercade (SP)",
   "url": "https://www.todoconsolas.com/index.php?controller=product&id_product=115520",
-  "precio": 24.95,
-  "pvp": 24.99,
+  "precio": 26.95,
+  "pvp": 29.99,
   "imagen": "https://images.todoconsolas.com/specific_photos/1600/179995-specific_photo1.jpg?20251211102611",
   "estado": "stock",
   "salida": "",
@@ -308,8 +309,8 @@
  "5060690795803": {
   "nombre": "Morphcat Collection 1 25 Evercade (SP)",
   "url": "https://www.todoconsolas.com/index.php?controller=product&id_product=84057",
-  "precio": 22.95,
-  "pvp": 24.99,
+  "precio": 26.95,
+  "pvp": 29.99,
   "imagen": "https://images.todoconsolas.com/specific_photos/1600/151018-specific_photo1.jpg?20251211101132",
   "estado": "stock",
   "salida": "",
@@ -411,8 +412,8 @@
  "5060990240041": {
   "nombre": "The C64 Collection 2 C02 Evercade (SP)",
   "url": "https://www.todoconsolas.com/index.php?controller=product&id_product=108187",
-  "precio": 22.95,
-  "pvp": 24.99,
+  "precio": 26.95,
+  "pvp": 29.99,
   "imagen": "https://images.todoconsolas.com/specific_photos/1600/173165-specific_photo1.jpg?20251211103715",
   "estado": "stock",
   "salida": "",
@@ -600,8 +601,8 @@
  "5060990240140": {
   "nombre": "The C64 Collection 3 C06 Evercade (SP)",
   "url": "https://www.todoconsolas.com/index.php?controller=product&id_product=131788",
-  "precio": 22.95,
-  "pvp": 24.99,
+  "precio": 26.95,
+  "pvp": 29.99,
   "imagen": "https://images.todoconsolas.com/specific_photos/1600/196369-specific_photo1.jpg?20251211103806",
   "estado": "stock",
   "salida": "",
@@ -771,7 +772,7 @@
   "salida": "",
   "avisado": {}
  },
- "_ultima": "2026-12-30T09:03:23.756274+00:00",
+ "_ultima": "2026-12-30T15:03:31.027979+00:00",
  "_base": "2026-12-06T20:12:17.151214+00:00",
  "5060690796343": {
   "nombre": "IREM Arcade 1 A07 Legacy Evercade (SP)",
@@ -837,5 +838,25 @@
   "salida": "",
   "avisado": {}
  },
- "_catalogo": 1798621402.381409
+ "_catalogo": 1798643009.8921897,
+ "5060990240225": {
+  "nombre": "Super Pocket Capcom Edition Evercade",
+  "url": "https://www.todoconsolas.com/index.php?controller=product&id_product=134066",
+  "precio": 59.95,
+  "pvp": 59.99,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/198459-specific_photo1.jpg?20240209094755",
+  "estado": "stock",
+  "salida": "",
+  "avisado": {}
+ },
+ "5060690796329": {
+  "nombre": "The C64 Collection 1 C01 Evercade (SP)",
+  "url": "https://www.todoconsolas.com/index.php?controller=product&id_product=92344",
+  "precio": 26.95,
+  "pvp": 29.99,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/158442-specific_photo1.jpg?20251211103620",
+  "estado": "stock",
+  "salida": "",
+  "avisado": {}
+ }
 }
