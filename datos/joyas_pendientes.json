@@ -1,1 +1,458 @@
-[]
+[
+ {
+  "id": "pv_686bc49b694f520016759735",
+  "tipo": "bajada",
+  "canal": "principal",
+  "nombre": "Schildmaid MX - NSW - Asia",
+  "precio": 39.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998486846&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/686bc49b694f520016759734/schildmaid-mx-multilanguage-875157-11.webp",
+  "etiquetas": [
+   "Importación Asia"
+  ],
+  "retro": false,
+  "principal_tambien": false,
+  "antes": 59.9
+ },
+ {
+  "id": "variant_01MAHFSEG90AJRCNQKYC4FGB8K",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Schildmaid MX - NSW - Limited Edition - Asia",
+  "precio": 59.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330549&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/686bc49b694f520016759734/schildmaid-mx-multilanguage-875157-11.webp",
+  "etiquetas": [
+   "Edición limitada",
+   "Importación Asia"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01M9X6V7CYKAA0WRC63Y19XSFZ",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "9 Years of Shadows - Nintendo Switch - Collectors Edition",
+  "precio": 69.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330551&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/68d40460a7a8eb3f5287ca49/9yearsofshadows-standard-glamshot-1440p-esp.png",
+  "etiquetas": [
+   "Edición coleccionista"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01MAHWQG5VF93V248XNCDQ9XRN",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Starsand - Nintendo Switch - USA",
+  "precio": 29.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330554&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/691eed9a12edd958295661e5/71cfbvhweul--ac-sl1500--1.jpg",
+  "etiquetas": [
+   "Importación USA"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "pv_6964f27336dca6759d7c3366",
+  "tipo": "stock",
+  "canal": "principal",
+  "nombre": "Baldurs Gate 3 - PS5 - Japan",
+  "precio": 69.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998487695&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/6964f27236dca6759d7c3365/baldurs-gate-3-multilanguage-757757-8.webp",
+  "etiquetas": [
+   "Importación Japón"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "pv_69eb2f1fe3583772067488df",
+  "tipo": "stock",
+  "canal": "principal",
+  "nombre": "Doom Sweeper Rapid Fire Edition - NSW - Asia",
+  "precio": 49.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998488308&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/69eb2f1fe3583772067488de/doom-sweeper-rapidfire-edition-multilanguage-874875-8.webp",
+  "etiquetas": [
+   "Importación Asia"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "pv_69ef48f820478e92fb5d1621",
+  "tipo": "stock",
+  "canal": "principal",
+  "nombre": "My Little Puppy - PS5 - Asia",
+  "precio": 44.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998488310&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/69ef48f720478e92fb5d1620/my-little-puppy-cover-english-893775-9.webp",
+  "etiquetas": [
+   "Importación Asia"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "pv_69f3208920478e5e235d34b1",
+  "tipo": "stock",
+  "canal": "principal",
+  "nombre": "Kejora - NSW - Asia",
+  "precio": 44.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998488344&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/69f3208820478e5e235d34b0/kejora-multilanguage-cover-english-900797-8.webp",
+  "etiquetas": [
+   "Importación Asia"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "pv_6a1ed10f58b7c3759087615f",
+  "tipo": "stock",
+  "canal": "principal",
+  "nombre": "Kejora - PS5 - Asia",
+  "precio": 44.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998488345&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/69f3208820478e5e235d34b0/kejora-multilanguage-cover-english-900797-8.webp",
+  "etiquetas": [
+   "Importación Asia"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01MAH84F5AF4K4HBFAJPZ3RMDG",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Fate EXTRA Record - NSW - Limited Edition",
+  "precio": 94.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330557&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/6a9a86c1fb9071956ed943fd/ps5-packshot-fate-pegi.png",
+  "etiquetas": [
+   "Edición limitada"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01MAH84F5BNCNKRQ62GHEB4KHF",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Fate EXTRA Record - NS2 - Limited Edition",
+  "precio": 94.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330558&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/6a9a86c1fb9071956ed943fd/ps5-packshot-fate-pegi.png",
+  "etiquetas": [
+   "Edición limitada"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01MAH84F5APD4Q3JSE489SSHW6",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Fate EXTRA Record - PS5 - Limited Edition",
+  "precio": 94.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330559&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/6a9a86c1fb9071956ed943fd/ps5-packshot-fate-pegi.png",
+  "etiquetas": [
+   "Edición limitada"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "pv_6ae365d0683f140010d32239",
+  "tipo": "stock",
+  "canal": "principal",
+  "nombre": "inKONBINI One Store Many Stories - NS2 - Collectors Edition",
+  "precio": 79.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998489265&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/6ae3638343a0a89ad382fd53/inkonbini-1080p-glamshot-esp.jpg",
+  "etiquetas": [
+   "Edición coleccionista"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01MA483RT9G9TRJYD8QE02MWT2",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Shikhondo Blue Pieta - NS2 - Limited Edition - Asia",
+  "precio": 89.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330562&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/shikhondo-blue-pieta-cover-english-921313.11%20(1)-01MA47YCW008DZETG9A6SE8G0V.webp",
+  "etiquetas": [
+   "Edición limitada",
+   "Importación Asia"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01MA483RT86MJCM5J0ZDDKP46X",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Shikhondo Blue Pieta - PS5 - Limited Edition - Asia",
+  "precio": 84.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330563&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/shikhondo-blue-pieta-cover-english-921313.11%20(1)-01MA47YCW008DZETG9A6SE8G0V.webp",
+  "etiquetas": [
+   "Edición limitada",
+   "Importación Asia"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "pv_6aeaf86cbea4b87d515dbdcd",
+  "tipo": "bajada",
+  "canal": "principal",
+  "nombre": "Shikhondo Blue Pieta - NS2 - Asia",
+  "precio": 44.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998489281&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/shikhondo-blue-pieta-cover-english-921313.11%20(1)-01MA47YCW008DZETG9A6SE8G0V.webp",
+  "etiquetas": [
+   "Importación Asia"
+  ],
+  "retro": false,
+  "principal_tambien": false,
+  "antes": 89.9
+ },
+ {
+  "id": "pv_6aeaf802bea4b87d515dbdc3",
+  "tipo": "bajada",
+  "canal": "principal",
+  "nombre": "Shikhondo Blue Pieta - PS5 - Asia",
+  "precio": 44.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998489282&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/shikhondo-blue-pieta-cover-english-921313.11%20(1)-01MA47YCW008DZETG9A6SE8G0V.webp",
+  "etiquetas": [
+   "Importación Asia"
+  ],
+  "retro": false,
+  "principal_tambien": false,
+  "antes": 79.9
+ },
+ {
+  "id": "variant_01M9X8CKJM958N70TZ25GR3PQZ",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Arctic Awakening - PlayStation 5 - Collector's Edition",
+  "precio": 69.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330585&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/Arctic%20Awakening%20Standard%20(1080p%20Glamshot%20ESP)-01M9X8C50W9G2DH86M3TF1V42F.jpg",
+  "etiquetas": [
+   "Edición coleccionista"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01M9Z3VBA6JXBCA0952BT2CRE5",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Figura Persona Series 30th Anniversary Collaboration Vignette - Japan",
+  "precio": 79.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330590&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/934285.1-01M9Z3V2KSE1JHZ78WA0DP8Y1P.webp",
+  "etiquetas": [
+   "Importación Japón"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01M9ZYEYG8QQRRE4A46X1XEG09",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Set de Figuras de los 3 Iniciales Pokemon Journey with You! Anniversary A New Journey Begins - Japan",
+  "precio": 59.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330596&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/935683.1-01M9ZYEVPCBVWMK66SAFM9E0Z8.webp",
+  "etiquetas": [
+   "Importación Japón"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01MA2EC4DDHXCY66BF8ZBN2W9G",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Crymelight - Nintendo Switch 2 - Asia",
+  "precio": 49.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330597&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/crymelight-multilanguage-cover-english-928057.8%20(1)-01MA2EBMR19THK251SHZ3MMW50.webp",
+  "etiquetas": [
+   "Importación Asia"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01MA2ERGSZZS13F9CREE3EBY9B",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Pokemon TCG Mega 30th Celebration Card Set Bulbasaur, Charmander y Squirtle - Japan",
+  "precio": 64.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330598&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/pokemon-card-game-mega-30th-celebration-card-set-bulbasaur-char-923251.5%20(1)-01MA2ERCP5S647XK5D42F91M8Z.webp",
+  "etiquetas": [
+   "Importación Japón"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01MA2GY27EAY31PNEKYM4P6DZ8",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Set de Figuras de los 3 Iniciales Pokemon Journey with You! Anniversary The Road to Tomorrow - Japan",
+  "precio": 59.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330603&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/pokemon-journey-with-you-anniversary-the-road-to-tomorrow-set-of-935701.1%20(1)-01MA2GXZHTY9PQ7RYK220V8J7Z.webp",
+  "etiquetas": [
+   "Importación Japón"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01MA473EC2N275G21KKXMR2Y2Q",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Figura Mega Man Grand Scale Model Kit 11 Ver - Japan",
+  "precio": 109.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330604&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/mega-man-grande-scale-mega-man-mega-man-11--ver-940771.3-01MA4731NNZ3N14HPC4VXNWX0P.webp",
+  "etiquetas": [
+   "Importación Japón"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01MA4YGNBXVK7VCGECHNDR0AP6",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Revamp - PC - Collector's Edition",
+  "precio": 64.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330606&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/pc_3d_pegi-01MA4YD7DW3FP8PPRT1TV62KYP.png",
+  "etiquetas": [
+   "Edición coleccionista"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01MA4YGNBYSA4PF13JHYABYCYT",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Revamp - PlayStation 5 - Collector's Edition",
+  "precio": 69.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330608&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/pc_3d_pegi-01MA4YD7DW3FP8PPRT1TV62KYP.png",
+  "etiquetas": [
+   "Edición coleccionista"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01MA4YGNBZ2PP6VMGN4AA2YFHP",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Revamp - Nintendo Switch - Collector's Edition",
+  "precio": 69.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330609&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/pc_3d_pegi-01MA4YD7DW3FP8PPRT1TV62KYP.png",
+  "etiquetas": [
+   "Edición coleccionista"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01MA4YGNC0FN8P3XSV8DRP2FTV",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Revamp - Nintendo Switch 2 - Collector's Edition",
+  "precio": 84.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330611&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/pc_3d_pegi-01MA4YD7DW3FP8PPRT1TV62KYP.png",
+  "etiquetas": [
+   "Edición coleccionista"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01MABYCRF4W3K3CAZWFVHH68VR",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Changeable Guardian Estique - Nintendo Switch - Japan",
+  "precio": 44.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330613&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/changeable-guardian-estique-898729.12%20(1)-01MABYBSWHX5AGMQ0RSD6GHBKE.webp",
+  "etiquetas": [
+   "Importación Japón"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01MAM43RAYB7QTAWSYBV99V6M1",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Pokemon TCG Aura Seeker 30 Sobres Booster Box - Japan",
+  "precio": 99.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47329330638&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/715oCiYpb-L._AC_SL1500_-01MAM43MFDZ0YNNW67E9MX4ECF.avif",
+  "etiquetas": [
+   "Importación Japón"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ }
+]
