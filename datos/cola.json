@@ -8069,7 +8069,7 @@
   "clave": "5f0dfd43",
   "slug": "nintendo-labo-set-de-personalizacion-5f0dfd43",
   "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4770578/2512966_IMG_DEF.jpg?v=639322855093830000",
+   "https://pcbox.vteximg.com.br/arquivos/ids/4854765/2512966_IMG_DEF.jpg?v=639341918050200000",
    "https://pcbox.vteximg.com.br/arquivos/ids/4770578/2512966_IMG_DEF.jpg?v=639322855093830000"
   ],
   "precio_ref": 16.14,
@@ -56186,53 +56186,6 @@
   "puntos": 55.0
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1670699",
-  "titulo": "Auriculares gaming - Razer BlackShark V3 X HyperSpeed, 70 h de autonomía con conexion 2.4GHz en PC, Para PlayStation, Negro y azul",
-  "precio": 89.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1670699)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-razer-blackshark-v3-x-hyperspeed-70-h-de-autonomia-con-conexion-24ghz-en-pc-para-playstation-negro-y-azul-1670699.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180380389/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8887910061404",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "331dc616",
-  "slug": "auriculares-gaming-razer-blackshark-v3-x-hyperspeed-70-h-de-331dc616",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4843740/RZ04-05420400-R3G1_IMG_DEF.jpg?v=639339701434300000",
-   "https://pcbox.vteximg.com.br/arquivos/ids/4843740/RZ04-05420400-R3G1_IMG_DEF.jpg?v=639339701434300000"
-  ],
-  "precio_ref": 110.05,
-  "ref": "tienda",
-  "descuento": 18,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "Beep",
-    110.05
-   ],
-   [
-    "PCbox",
-    110.05
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-29T18:03:32.392626+00:00",
-  "desde": "2026-12-07",
-  "historial": [
-   [
-    "2026-12-07",
-    89.99
-   ]
-  ],
-  "ahorro": 20.06,
-  "puntos": 54.9
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "110119",
   "titulo": "MOUSE: P.I. For Hire",
@@ -56508,6 +56461,53 @@
    ]
   ],
   "ahorro": 8.0,
+  "puntos": 54.9
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1670699",
+  "titulo": "Auriculares gaming - Razer BlackShark V3 X HyperSpeed, 70 h de autonomía con conexion 2.4GHz en PC, Para PlayStation, Negro y azul",
+  "precio": 89.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1670699)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-razer-blackshark-v3-x-hyperspeed-70-h-de-autonomia-con-conexion-24ghz-en-pc-para-playstation-negro-y-azul-1670699.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180380389/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8887910061404",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "331dc616",
+  "slug": "auriculares-gaming-razer-blackshark-v3-x-hyperspeed-70-h-de-331dc616",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4843740/RZ04-05420400-R3G1_IMG_DEF.jpg?v=639339701434300000",
+   "https://pcbox.vteximg.com.br/arquivos/ids/4843740/RZ04-05420400-R3G1_IMG_DEF.jpg?v=639339701434300000"
+  ],
+  "precio_ref": 110.05,
+  "ref": "tienda",
+  "descuento": 18,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "Beep",
+    110.05
+   ],
+   [
+    "PCbox",
+    110.05
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T06:18:28.138591+00:00",
+  "desde": "2026-12-07",
+  "historial": [
+   [
+    "2026-12-07",
+    89.99
+   ]
+  ],
+  "ahorro": 20.06,
   "puntos": 54.9
  },
  {
