@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "82703",
+  "titulo": "ConnecTank Special Limited Edition",
+  "precio": 28.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-82703)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fconnectank-special-limited-edition%2F82703)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/2MC4-8RDY638123-fullhd_w1920_h1080_q75-connectank-noble-limited-edition-ps4-preorder-1-1742819002.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "4260650742545",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fb99f16b",
+  "slug": "connectank-special-limited-edition-fb99f16b",
+  "fotos": [
+   "https://assets.wakkap.com/image/68e65fcc2c24640011f06ac5/s4ope070-1.jpg"
+  ],
+  "precio_ref": 59.9,
+  "ref": "tienda",
+  "descuento": 52,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    59.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T10:18:28.533172+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 30.95,
+  "puntos": 180.1,
+  "publicado": "2026-12-30T22:18:37.034559+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "4041417881024",
   "titulo": "Firefighting Simulator Ignite Xbox Series (SP)",
@@ -18922,32 +18959,5 @@
   "ahorro": 12.91,
   "puntos": 97.4,
   "publicado": "2026-12-15T15:35:50.048960+01:00"
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0DQWKSQGR",
-  "titulo": "MONSGEEK FUN60 Pro HE Teclado Gaming Rapid Trigger Escaneo 16K",
-  "precio": 42.55,
-  "url_afiliado": "https://www.amazon.es/dp/B0DQWKSQGR?tag=botingamer-21",
-  "precio_antes": 55.99,
-  "imagen": "https://m.media-amazon.com/images/I/61G6Yt3VywL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ccf807b6",
-  "slug": "monsgeek-fun60-pro-he-teclado-gaming-rapid-trigger-escaneo-1-ccf807b6",
-  "precio_ref": 55.99,
-  "ref": "pvp",
-  "descuento": 24,
-  "minimo_historico": false,
-  "visto": "2026-12-15T10:49:11.470518+00:00",
-  "desde": "2026-12-14",
-  "ahorro": 13.44,
-  "puntos": 64.1,
-  "publicado": "2026-12-15T15:03:24.863503+01:00"
  }
 ]
