@@ -85,6 +85,48 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "65382",
+  "titulo": "Dungeons & Dragons: Dark Alliance Edición Day One",
+  "precio": 9.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-65382)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdungeons-dragons-dark-alliance-edicion-day-one%2F65382)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/PJCN-YWZ6313449-fullhd_w1920_h1080_q75-ps4dungeonsdragonsdarkalliance-1615909911.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "4020628701352",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "18366b81",
+  "slug": "dungeons-dragons-dark-alliance-edicion-day-one-18366b81",
+  "fotos": [
+   "https://assets.wakkap.com/image/60be214345fe54000f01f6de/xbxsdal.jpeg"
+  ],
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 67,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T16:33:28.128154+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    9.99
+   ]
+  ],
+  "ahorro": 19.91,
+  "puntos": 203.7
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "82703",
   "titulo": "ConnecTank Special Limited Edition",
   "precio": 28.95,
@@ -325,7 +367,7 @@
   "ref": "pvp",
   "descuento": 41,
   "minimo_historico": false,
-  "visto": "2026-12-30T04:18:52.777858+00:00",
+  "visto": "2026-12-30T16:33:28.225895+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1928,7 +1970,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-30T04:18:52.719459+00:00",
+  "visto": "2026-12-30T16:33:28.138230+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -1960,7 +2002,7 @@
   "ref": "pvp",
   "descuento": 57,
   "minimo_historico": false,
-  "visto": "2026-12-30T04:18:52.772779+00:00",
+  "visto": "2026-12-30T16:33:28.218308+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -3289,7 +3331,7 @@
   "ref": "pvp",
   "descuento": 41,
   "minimo_historico": false,
-  "visto": "2026-12-30T04:18:52.767891+00:00",
+  "visto": "2026-12-30T16:33:28.210965+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -31538,48 +31580,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "76828",
-  "titulo": "Thrustmaster TCA Sidestick X Airbus Edition - XBX/XBS/PC",
-  "precio": 99.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-76828)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthrustmaster-tca-sidestick-x-airbus-edition-xbxxbspc%2F76828)",
-  "precio_antes": 114.95,
-  "imagen": "https://static.xtralife.com/conversions/0MCD-XZ56419148-fullhd_w1920_h1080_q75-thrustmastertcasidestickxedicionairbus-1666883293.png",
-  "categoria": "Accesorios",
-  "plataforma": "Xbox Series",
-  "ean": "3362934403164",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e02a42bb",
-  "slug": "thrustmaster-tca-sidestick-x-airbus-edition-xbx-xbs-pc-e02a42bb",
-  "fotos": [
-   "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDExMjM2fGltYWdlL2pwZWd8YURjMkwyZzNPUzh4TkRnNE5qUTJNRE01TVRRMU5BfDFhOTllYzc2ZGQ0MTA3NmI3YWMwNjc0YjZhYTlkZjE3MzY5NGIxMmU4ZjJkZmFhNTZjZTJkYTkyMzI2YzA3MTY"
-  ],
-  "precio_ref": 129.99,
-  "ref": "tienda",
-  "descuento": 23,
-  "tienda_ref": "ToysRus",
-  "otras": [
-   [
-    "ToysRus",
-    129.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T04:18:52.743596+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    99.99
-   ]
-  ],
-  "ahorro": 30.0,
-  "puntos": 79.0
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "19974",
   "titulo": "GameBand Minecraft (Talla L)",
   "precio": 19.99,
@@ -33398,6 +33398,48 @@
    ]
   ],
   "ahorro": 9.95,
+  "puntos": 79.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "76828",
+  "titulo": "Thrustmaster TCA Sidestick X Airbus Edition - XBX/XBS/PC",
+  "precio": 99.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-76828)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthrustmaster-tca-sidestick-x-airbus-edition-xbxxbspc%2F76828)",
+  "precio_antes": 114.95,
+  "imagen": "https://static.xtralife.com/conversions/0MCD-XZ56419148-fullhd_w1920_h1080_q75-thrustmastertcasidestickxedicionairbus-1666883293.png",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox Series",
+  "ean": "3362934403164",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e02a42bb",
+  "slug": "thrustmaster-tca-sidestick-x-airbus-edition-xbx-xbs-pc-e02a42bb",
+  "fotos": [
+   "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDExMjM2fGltYWdlL2pwZWd8YURjMkwyZzNPUzh4TkRnNE5qUTJNRE01TVRRMU5BfDFhOTllYzc2ZGQ0MTA3NmI3YWMwNjc0YjZhYTlkZjE3MzY5NGIxMmU4ZjJkZmFhNTZjZTJkYTkyMzI2YzA3MTY"
+  ],
+  "precio_ref": 129.99,
+  "ref": "tienda",
+  "descuento": 23,
+  "tienda_ref": "ToysRus",
+  "otras": [
+   [
+    "ToysRus",
+    129.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T16:33:28.174499+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    99.99
+   ]
+  ],
+  "ahorro": 30.0,
   "puntos": 79.0
  },
  {
@@ -45841,61 +45883,6 @@
   "puntos": 66.7
  },
  {
-  "tienda": "Beep",
-  "id_tienda": "80448",
-  "titulo": "COOLBOX GAMING VENTILADOR INFINITY ARGB 120MM BLAN",
-  "precio": 5.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-80448)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fcoo-va-12ar02w-coolbox-gaming-ventilador-infinity-argb-120mm-blan)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4853695/COO-VA-12AR02W_IMG_DEF.jpg?v=639341729963430000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8436624420726",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f100880b",
-  "slug": "coolbox-gaming-ventilador-infinity-argb-120mm-blan-f100880b",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4853695/COO-VA-12AR02W_IMG_DEF.jpg?v=639341729963430000"
-  ],
-  "precio_ref": 10.02,
-  "ref": "historial",
-  "descuento": 41,
-  "minimo_historico": true,
-  "visto": "2026-12-30T04:18:52.946145+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-04",
-    9.97
-   ],
-   [
-    "2026-12-11",
-    24.71
-   ],
-   [
-    "2026-12-12",
-    18.8
-   ],
-   [
-    "2026-12-15",
-    10.06
-   ],
-   [
-    "2026-12-16",
-    9.97
-   ],
-   [
-    "2026-12-23",
-    5.95
-   ]
-  ],
-  "ahorro": 4.07,
-  "puntos": 66.5
- },
- {
   "tienda": "PCbox",
   "id_tienda": "80448",
   "titulo": "COOLBOX GAMING VENTILADOR INFINITY ARGB 120MM BLAN",
@@ -45995,6 +45982,61 @@
    ]
   ],
   "ahorro": 7.0,
+  "puntos": 66.5
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "80448",
+  "titulo": "COOLBOX GAMING VENTILADOR INFINITY ARGB 120MM BLAN",
+  "precio": 5.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-80448)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fcoo-va-12ar02w-coolbox-gaming-ventilador-infinity-argb-120mm-blan)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4853695/COO-VA-12AR02W_IMG_DEF.jpg?v=639341729963430000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8436624420726",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f100880b",
+  "slug": "coolbox-gaming-ventilador-infinity-argb-120mm-blan-f100880b",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4853695/COO-VA-12AR02W_IMG_DEF.jpg?v=639341729963430000"
+  ],
+  "precio_ref": 10.02,
+  "ref": "historial",
+  "descuento": 41,
+  "minimo_historico": true,
+  "visto": "2026-12-30T16:33:28.484743+00:00",
+  "desde": "2026-12-23",
+  "historial": [
+   [
+    "2026-12-04",
+    9.97
+   ],
+   [
+    "2026-12-11",
+    24.71
+   ],
+   [
+    "2026-12-12",
+    18.8
+   ],
+   [
+    "2026-12-15",
+    10.06
+   ],
+   [
+    "2026-12-16",
+    9.97
+   ],
+   [
+    "2026-12-23",
+    5.95
+   ]
+  ],
+  "ahorro": 4.07,
   "puntos": 66.5
  },
  {
@@ -64103,7 +64145,7 @@
   "ref": "historial",
   "descuento": 27,
   "minimo_historico": true,
-  "visto": "2026-12-30T04:18:52.951063+00:00",
+  "visto": "2026-12-30T16:33:28.493360+00:00",
   "desde": "2026-12-23",
   "historial": [
    [
@@ -89760,48 +89802,6 @@
   "puntos": 33.6
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "63492",
-  "titulo": "Volante Add-On Open Wheel Thrustmaster",
-  "precio": 154.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-63492)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fvolante-add-on-open-wheel-thrustmaster%2F63492)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/ZJC2-QD14261154-fullhd_w1920_h1080_q75-openwheeladdon01-1589464737.png",
-  "categoria": "Accesorios",
-  "plataforma": "PC",
-  "ean": "3362934001872",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "264c3d84",
-  "slug": "volante-add-on-open-wheel-thrustmaster-264c3d84",
-  "fotos": [
-   "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDExMjk3fGltYWdlL2pwZWd8YUdGa0wyaGlNaTh4TkRnNE5UY3lOekEzTmpNNE1nfDc1YzVlNmFmMTNhMTVhNGU3MDRlYTY0YmRhZjFmNDRhMDBmZjFlOThhMGZjYmUzZDYwOGZkZWY0NWI0NmM3YzA"
-  ],
-  "precio_ref": 174.99,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "ToysRus",
-  "otras": [
-   [
-    "ToysRus",
-    174.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T04:18:52.709146+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    154.95
-   ]
-  ],
-  "ahorro": 20.04,
-  "puntos": 33.5
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "8436016712835",
   "titulo": "Long Gone Days Collectors Edition PS5 (SP)",
@@ -89893,6 +89893,48 @@
    ]
   ],
   "ahorro": 9.95,
+  "puntos": 33.5
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "63492",
+  "titulo": "Volante Add-On Open Wheel Thrustmaster",
+  "precio": 154.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-63492)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fvolante-add-on-open-wheel-thrustmaster%2F63492)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/ZJC2-QD14261154-fullhd_w1920_h1080_q75-openwheeladdon01-1589464737.png",
+  "categoria": "Accesorios",
+  "plataforma": "PC",
+  "ean": "3362934001872",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "264c3d84",
+  "slug": "volante-add-on-open-wheel-thrustmaster-264c3d84",
+  "fotos": [
+   "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDExMjk3fGltYWdlL2pwZWd8YUdGa0wyaGlNaTh4TkRnNE5UY3lOekEzTmpNNE1nfDc1YzVlNmFmMTNhMTVhNGU3MDRlYTY0YmRhZjFmNDRhMDBmZjFlOThhMGZjYmUzZDYwOGZkZWY0NWI0NmM3YzA"
+  ],
+  "precio_ref": 174.99,
+  "ref": "tienda",
+  "descuento": 11,
+  "tienda_ref": "ToysRus",
+  "otras": [
+   [
+    "ToysRus",
+    174.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T16:33:28.122544+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    154.95
+   ]
+  ],
+  "ahorro": 20.04,
   "puntos": 33.5
  },
  {
@@ -92078,7 +92120,7 @@
   "ref": "historial",
   "descuento": 17,
   "minimo_historico": true,
-  "visto": "2026-12-30T04:18:52.945720+00:00",
+  "visto": "2026-12-30T16:33:28.484075+00:00",
   "desde": "2026-12-08",
   "historial": [
    [
@@ -114817,48 +114859,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "67239",
-  "titulo": "Figura Super Mario Mario & Friends pack 6 cm",
-  "precio": 26.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-67239)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffigura-super-mario-mario-friends-pack-6-cm%2F67239)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/D9C5-2P7W329676-fullhd_w1920_h1080_q75-supermario6friends-1621596099.png",
-  "categoria": "Catálogo Figuras",
-  "plataforma": "",
-  "ean": "0192995400900",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "34bed5e9",
-  "slug": "figura-super-mario-mario-friends-pack-6-cm-34bed5e9",
-  "fotos": [
-   "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDkyNjF8aW1hZ2UvanBlZ3xhRGN4TDJnd01pOHhNamMxTkRZMU1EYzVNVGsyTmd8Y2ZiMzA2ZjVmMGU0NTZiN2U1MDk4ZDlmNThkYmY2YmUzZjExMTYzOTZkYmI2MTQ0OTFmZjNiNTI5ODY4MzlmNg"
-  ],
-  "precio_ref": 29.99,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "ToysRus",
-  "otras": [
-   [
-    "ToysRus",
-    29.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T04:18:52.716987+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    26.95
-   ]
-  ],
-  "ahorro": 3.04,
-  "puntos": 14.0
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "61155",
   "titulo": "Afterglow Prismatic Wired Controller Licenciado",
   "precio": 27.95,
@@ -115440,6 +115440,48 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-30T13:18:32.164947+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    26.95
+   ]
+  ],
+  "ahorro": 3.04,
+  "puntos": 14.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "67239",
+  "titulo": "Figura Super Mario Mario & Friends pack 6 cm",
+  "precio": 26.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-67239)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffigura-super-mario-mario-friends-pack-6-cm%2F67239)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/D9C5-2P7W329676-fullhd_w1920_h1080_q75-supermario6friends-1621596099.png",
+  "categoria": "Catálogo Figuras",
+  "plataforma": "",
+  "ean": "0192995400900",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "34bed5e9",
+  "slug": "figura-super-mario-mario-friends-pack-6-cm-34bed5e9",
+  "fotos": [
+   "https://www.toysrus.es/medias/?context=bWFzdGVyfHByb2R1Y3RfaW1hZ2VzfDkyNjF8aW1hZ2UvanBlZ3xhRGN4TDJnd01pOHhNamMxTkRZMU1EYzVNVGsyTmd8Y2ZiMzA2ZjVmMGU0NTZiN2U1MDk4ZDlmNThkYmY2YmUzZjExMTYzOTZkYmI2MTQ0OTFmZjNiNTI5ODY4MzlmNg"
+  ],
+  "precio_ref": 29.99,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "ToysRus",
+  "otras": [
+   [
+    "ToysRus",
+    29.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T16:33:28.134462+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
