@@ -1,48 +1,6 @@
 [
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "3760156487052",
-  "titulo": "Asterix & Obelix Coleccion XXL PS4 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=43742698052&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/125584-specific_photo1.jpg?20260310162428",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "3760156487052",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d8ca798d",
-  "slug": "asterix-obelix-coleccion-xxl-ps4-sp-d8ca798d",
-  "fotos": [
-   "https://assets.wakkap.com/image/60613a9ca19e3719726beaef/captura-de-pantalla-2020-10-20-a-las-12-16.jpg"
-  ],
-  "precio_ref": 59.9,
-  "ref": "tienda",
-  "descuento": 58,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    59.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T18:03:21.477307+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    24.95
-   ]
-  ],
-  "ahorro": 34.95,
-  "puntos": 207.8
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "4020628712464",
   "titulo": "Spacebase Startopia PS4 (SP)",
   "precio": 14.95,
@@ -116031,6 +115989,53 @@
    ]
   ],
   "ahorro": 3.03,
+  "puntos": 13.9
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1162604",
+  "titulo": "Alfombrilla gaming - Steelseries Qck, Negro",
+  "precio": 12.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1162604)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_alfombrilla-gaming-steelseries-qck-goma-color-negro-1162604.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/pixelboxx-mss-37171145/fee_786_587_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "5707119001779",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "655ee15e",
+  "slug": "alfombrilla-gaming-steelseries-qck-negro-655ee15e",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4302100/63004_IMG_DEF.jpg?v=639235186000330000",
+   "https://pcbox.vteximg.com.br/arquivos/ids/4302100/63004_IMG_DEF.jpg?v=639235186000330000"
+  ],
+  "precio_ref": 14.9,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "Beep",
+    14.9
+   ],
+   [
+    "PCbox",
+    14.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T19:18:36.076903+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    12.99
+   ]
+  ],
+  "ahorro": 1.91,
   "puntos": 13.9
  },
  {

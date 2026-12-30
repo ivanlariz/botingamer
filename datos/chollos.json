@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3760156487052",
+  "titulo": "Asterix & Obelix Coleccion XXL PS4 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43742698052&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/125584-specific_photo1.jpg?20260310162428",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "3760156487052",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d8ca798d",
+  "slug": "asterix-obelix-coleccion-xxl-ps4-sp-d8ca798d",
+  "fotos": [
+   "https://assets.wakkap.com/image/60613a9ca19e3719726beaef/captura-de-pantalla-2020-10-20-a-las-12-16.jpg"
+  ],
+  "precio_ref": 59.9,
+  "ref": "tienda",
+  "descuento": 58,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    59.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T18:03:21.477307+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 34.95,
+  "puntos": 207.8,
+  "publicado": "2026-12-30T20:18:38.614929+01:00"
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1621663",
   "titulo": "REACONDICIONADO Seminuevo Muy bueno Auriculares gaming - Logitech G G432, De diadema, Cable, DTS Headphone:X 2.0, Transductores 50 mm, Multiplataforma",
@@ -12017,43 +12054,6 @@
   "ahorro": 42.0,
   "puntos": 225.7,
   "publicado": "2026-12-23T19:03:38.758691+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3760156487052",
-  "titulo": "Asterix & Obelix Coleccion XXL PS4 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=43742698052&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/125584-specific_photo1.jpg?20260310162428",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "3760156487052",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d8ca798d",
-  "slug": "asterix-obelix-coleccion-xxl-ps4-sp-d8ca798d",
-  "fotos": [
-   "https://assets.wakkap.com/image/60613a9ca19e3719726beaef/captura-de-pantalla-2020-10-20-a-las-12-16.jpg"
-  ],
-  "precio_ref": 59.9,
-  "ref": "tienda",
-  "descuento": 58,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    59.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T07:03:28.891571+00:00",
-  "desde": "2026-12-22",
-  "ahorro": 34.95,
-  "puntos": 207.8,
-  "publicado": "2026-12-23T18:48:29.019274+01:00"
  },
  {
   "tienda": "Amazon",
