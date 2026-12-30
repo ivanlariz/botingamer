@@ -1,48 +1,6 @@
 [
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "4260458360026",
-  "titulo": "BlackGuards 2 Limited Day One Edition PS4 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547298&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/196303-specific_photo1.jpg?20260112092321",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "4260458360026",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "54d713ac",
-  "slug": "blackguards-2-limited-day-one-edition-ps4-sp-54d713ac",
-  "fotos": [
-   "https://assets.wakkap.com/image/606146dba19e371718b0b5b3/blackguards-2-ps4.jpg"
-  ],
-  "precio_ref": 39.9,
-  "ref": "tienda",
-  "descuento": 63,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T20:50:07.269935+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    14.95
-   ]
-  ],
-  "ahorro": 24.95,
-  "puntos": 205.1
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5026555367400",
   "titulo": "NBA 2K23 Xbox Series (SP)",
   "precio": 9.95,
@@ -16456,6 +16414,38 @@
    [
     "2026-12-04",
     24.95
+   ]
+  ],
+  "ahorro": 15.0,
+  "puntos": 105.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "65575",
+  "titulo": "Auriculares Gaming F.R.E.Q. 2 Negros",
+  "precio": 24.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-65575)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-gaming-freq-2-negros%2F65575)",
+  "precio_antes": 39.99,
+  "imagen": "https://static.xtralife.com/conversions/ZJC2-ZX1Z309063-fullhd_w1920_h1080_q75-auricularesfreq203-1612874144.png",
+  "categoria": "Accesorios",
+  "plataforma": "PC",
+  "ean": "4897093960184",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "36606acc",
+  "slug": "auriculares-gaming-f-r-e-q-2-negros-36606acc",
+  "precio_ref": 39.99,
+  "ref": "pvp",
+  "descuento": 38,
+  "minimo_historico": false,
+  "visto": "2026-12-30T21:48:27.832012+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    24.99
    ]
   ],
   "ahorro": 15.0,

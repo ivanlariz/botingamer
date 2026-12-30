@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4260458360026",
+  "titulo": "BlackGuards 2 Limited Day One Edition PS4 (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547298&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/196303-specific_photo1.jpg?20260112092321",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "4260458360026",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "54d713ac",
+  "slug": "blackguards-2-limited-day-one-edition-ps4-sp-54d713ac",
+  "fotos": [
+   "https://assets.wakkap.com/image/606146dba19e371718b0b5b3/blackguards-2-ps4.jpg"
+  ],
+  "precio_ref": 39.9,
+  "ref": "tienda",
+  "descuento": 63,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T20:50:07.269935+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 24.95,
+  "puntos": 205.1,
+  "publicado": "2026-12-30T22:48:29.930838+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "102405",
   "titulo": "Elden Ring: Nightreign Collector Edition",
@@ -12027,43 +12064,6 @@
   "ahorro": 20.0,
   "puntos": 204.0,
   "publicado": "2026-12-23T22:03:34.069908+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "4260458360026",
-  "titulo": "BlackGuards 2 Limited Day One Edition PS4 (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547298&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/196303-specific_photo1.jpg?20260112092321",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "4260458360026",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "54d713ac",
-  "slug": "blackguards-2-limited-day-one-edition-ps4-sp-54d713ac",
-  "fotos": [
-   "https://assets.wakkap.com/image/606146dba19e371718b0b5b3/blackguards-2-ps4.jpg"
-  ],
-  "precio_ref": 39.9,
-  "ref": "tienda",
-  "descuento": 63,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T19:03:38.484329+00:00",
-  "desde": "2026-12-22",
-  "ahorro": 24.95,
-  "puntos": 205.1,
-  "publicado": "2026-12-23T21:35:47.214789+01:00"
  },
  {
   "tienda": "Amazon",
