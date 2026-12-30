@@ -42,6 +42,95 @@
   "puntos": 207.8
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4020628712464",
+  "titulo": "Spacebase Startopia PS4 (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040558155&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/229092-specific_photo1.jpg?20251229140421",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "4020628712464",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ecccac27",
+  "slug": "spacebase-startopia-ps4-sp-ecccac27",
+  "fotos": [
+   "https://static.xtralife.com/conversions/4MCP-22NP268071-fullhd_w1920_h1080_q75-ps4-spacebase-startopia-1597130390.png",
+   "https://assets.wakkap.com/image/60619d1aa19e37fe1497e8da/ps4ssse-1.jpeg"
+  ],
+  "precio_ref": 39.95,
+  "ref": "tienda",
+  "descuento": 63,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    39.95
+   ],
+   [
+    "Wakkap",
+    52.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T18:50:09.619704+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
+    14.95
+   ]
+  ],
+  "ahorro": 25.0,
+  "puntos": 205.3
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "81445",
+  "titulo": "Naruto X Boruto Ultimate Ninja Storm Connections Edición Coleccionista",
+  "precio": 79.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-81445)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fnaruto-x-boruto-ultimate-ninja-storm-connections-edicion-coleccionista%2F81445)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/QJC9-RZDX460680-fullhd_w1920_h1080_q75-narutoxborutocollectorps5-1692718515.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "3391892026245",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f095a398",
+  "slug": "naruto-x-boruto-ultimate-ninja-storm-connections-edicion-col-f095a398",
+  "fotos": [
+   "https://assets.wakkap.com/image/64061c80ad3ac000127f121c/ps4snxb.jpg"
+  ],
+  "precio_ref": 149.9,
+  "ref": "tienda",
+  "descuento": 47,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    149.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T18:50:09.182202+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    79.95
+   ]
+  ],
+  "ahorro": 69.95,
+  "puntos": 200.3
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "82703",
   "titulo": "ConnecTank Special Limited Edition",
@@ -548,47 +637,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "64365",
-  "titulo": "My Universe - Profe De Colegio",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64365)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmy-universe-profe-de-colegio%2F64365)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/Y3C1-85Z3275130-fullhd_w1920_h1080_q75-ps4profedecolegio-1602571295.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "3760156485867",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "eac7c897",
-  "slug": "my-universe-profe-de-colegio-eac7c897",
-  "fotos": [
-   "https://assets.wakkap.com/image/60613875a19e3719726bea0d/my-universe-profe-switch.jpg"
-  ],
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 57,
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T06:34:06.310453+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 19.96,
-  "puntos": 173.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "64479",
   "titulo": "Suicide Squad: Kill the Justice League",
   "precio": 14.99,
@@ -806,6 +854,47 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-30T12:18:56.976350+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 19.96,
+  "puntos": 173.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "64365",
+  "titulo": "My Universe - Profe De Colegio",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64365)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmy-universe-profe-de-colegio%2F64365)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/Y3C1-85Z3275130-fullhd_w1920_h1080_q75-ps4profedecolegio-1602571295.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "3760156485867",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "eac7c897",
+  "slug": "my-universe-profe-de-colegio-eac7c897",
+  "fotos": [
+   "https://assets.wakkap.com/image/60613875a19e3719726bea0d/my-universe-profe-switch.jpg"
+  ],
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 57,
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T18:50:09.073474+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -2057,7 +2146,7 @@
   "ref": "pvp",
   "descuento": 44,
   "minimo_historico": false,
-  "visto": "2026-12-30T06:34:06.394848+00:00",
+  "visto": "2026-12-30T18:50:09.195130+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -10129,50 +10218,6 @@
   ],
   "ahorro": 16.95,
   "puntos": 121.3
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1621663",
-  "titulo": "REACONDICIONADO Seminuevo Muy bueno Auriculares gaming - Logitech G G432, De diadema, Cable, DTS Headphone:X 2.0, Transductores 50 mm, Multiplataforma",
-  "precio": 29.74,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1621663)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_reacondicionado-seminuevo-muy-bueno-auriculares-gaming-logitech-g-g432-de-diadema-cable-dts-headphonex-20-transductores-50-mm-multiplataforma-1621663.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_90225212/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "2400007853742",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b21fc22c",
-  "slug": "reacondicionado-seminuevo-muy-bueno-auriculares-gaming-logit-b21fc22c",
-  "precio_ref": 49.29,
-  "ref": "historial",
-  "descuento": 40,
-  "minimo_historico": true,
-  "visto": "2026-12-30T17:18:48.745567+00:00",
-  "desde": "2026-12-30",
-  "historial": [
-   [
-    "2026-12-21",
-    49.29
-   ],
-   [
-    "2026-12-23",
-    89.99
-   ],
-   [
-    "2026-12-24",
-    43.34
-   ],
-   [
-    "2026-12-30",
-    29.74
-   ]
-  ],
-  "ahorro": 19.55,
-  "puntos": 120.9
  },
  {
   "tienda": "Xtralife",
@@ -30726,52 +30771,6 @@
   "puntos": 79.2
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5021290090866",
-  "titulo": "Final Fantasy VII Remake PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040554949&a=1306523&m=106903",
-  "precio_antes": 29.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/131218-specific_photo1.jpg?20251218082824",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5021290090866",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "29176c37",
-  "slug": "final-fantasy-vii-remake-ps5-sp-29176c37",
-  "fotos": [
-   "https://static.xtralife.com/conversions/98CX-QR2W311642-fullhd_w1920_h1080_q75-ps5finalfantasyviiremakeintergrade-1614338134.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_88796942/fee_1500_1500_png"
-  ],
-  "precio_ref": 29.95,
-  "ref": "pvp",
-  "descuento": 33,
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ],
-   [
-    "Wakkap",
-    24.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T06:34:06.699390+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-21",
-    19.95
-   ]
-  ],
-  "ahorro": 10.0,
-  "puntos": 79.1
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "9024",
   "titulo": "Call of Duty: Modern Warfare 3",
@@ -31490,6 +31489,52 @@
    ],
    [
     "2026-12-23",
+    19.95
+   ]
+  ],
+  "ahorro": 10.0,
+  "puntos": 79.1
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5021290090866",
+  "titulo": "Final Fantasy VII Remake PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040554949&a=1306523&m=106903",
+  "precio_antes": 29.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/131218-specific_photo1.jpg?20251218082824",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5021290090866",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "29176c37",
+  "slug": "final-fantasy-vii-remake-ps5-sp-29176c37",
+  "fotos": [
+   "https://static.xtralife.com/conversions/98CX-QR2W311642-fullhd_w1920_h1080_q75-ps5finalfantasyviiremakeintergrade-1614338134.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_88796942/fee_1500_1500_png"
+  ],
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 33,
+  "otras": [
+   [
+    "Xtralife",
+    19.99
+   ],
+   [
+    "Wakkap",
+    24.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T18:50:09.613522+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-21",
     19.95
    ]
   ],
