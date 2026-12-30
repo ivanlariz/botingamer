@@ -1,48 +1,6 @@
 [
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5051893242942",
-  "titulo": "Suicide Squad Kill the Justice League Xbox Series (SP)",
-  "precio": 9.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=43155567545&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/251654-specific_photo1.jpg?20251113130206",
-  "categoria": "Videojuegos",
-  "plataforma": "Xbox Series",
-  "ean": "5051893242942",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f2e906e6",
-  "slug": "suicide-squad-kill-the-justice-league-xbox-series-sp-f2e906e6",
-  "fotos": [
-   "https://static.xtralife.com/conversions/2MCP-2NN2467499-fullhd_w1920_h1080_q75-suicidesquadpxbox-1706710073.png"
-  ],
-  "precio_ref": 34.95,
-  "ref": "tienda",
-  "descuento": 72,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    34.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T12:50:14.943090+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    9.95
-   ]
-  ],
-  "ahorro": 25.0,
-  "puntos": 234.6
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "7350002931738",
   "titulo": "Redemption Reapers PS4 (SP)",
   "precio": 24.95,
@@ -82,6 +40,53 @@
   ],
   "ahorro": 40.0,
   "puntos": 230.2
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3665962021837",
+  "titulo": "Gangs of Sherwood PS5 (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040556979&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/224475-specific_photo1.jpg?20250902095533",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "3665962021837",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ffe5b0cb",
+  "slug": "gangs-of-sherwood-ps5-sp-ffe5b0cb",
+  "fotos": [
+   "https://static.xtralife.com/conversions/5RC8-MN8Z465641-fullhd_w1920_h1080_q75-gangsofsherwoodps5-1698313340.png",
+   "https://assets.wakkap.com/image/65240ffd9ec9f50016b1bb95/ps5sgas.jpg"
+  ],
+  "precio_ref": 44.95,
+  "ref": "tienda",
+  "descuento": 67,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    44.95
+   ],
+   [
+    "Wakkap",
+    46.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T14:50:07.721852+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
+    14.95
+   ]
+  ],
+  "ahorro": 30.0,
+  "puntos": 230.1
  },
  {
   "tienda": "Xtralife",
@@ -483,6 +488,48 @@
   ],
   "ahorro": 40.0,
   "puntos": 174.5
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_60c23ddf45fe54000d28b5bd_used",
+  "titulo": "Battlefield 2042 - PS4 - Standard - Used (segunda mano)",
+  "precio": 14.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998480393&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/60c23dde45fe54000d28b5bc/ps4sb42.jpeg",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "5030932124883",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4b573122",
+  "slug": "battlefield-2042-ps4-standard-used-segunda-mano-4b573122",
+  "fotos": [
+   "https://static.xtralife.com/conversions/1MCQ-JXK4354584-fullhd_w1920_h1080_q75-ps4battlefield2042-1636101396.png"
+  ],
+  "precio_ref": 34.95,
+  "ref": "tienda",
+  "descuento": 57,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    34.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T14:50:07.658835+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    14.9
+   ]
+  ],
+  "ahorro": 20.05,
+  "puntos": 173.7
  },
  {
   "tienda": "Xtralife",
