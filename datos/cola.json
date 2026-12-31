@@ -1,6 +1,52 @@
 [
  {
   "tienda": "Xtralife",
+  "id_tienda": "65416",
+  "titulo": "Nioh Collection",
+  "precio": 30.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-65416)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fnioh-collection%2F65416)",
+  "precio_antes": 69.95,
+  "imagen": "https://static.xtralife.com/conversions/PJCN-KJ3M303529-fullhd_w1920_h1080_q75-ps5niohcollection-1609843469.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "0711719816294",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "cad19f08",
+  "slug": "nioh-collection-cad19f08",
+  "fotos": [
+   "https://assets.wakkap.com/image/606144c0a19e3719726bef1b/nioh-collection-ps5.jpg",
+   "https://images.todoconsolas.com/specific_photos/1600/125804-specific_photo1.jpg?20251203134230"
+  ],
+  "precio_ref": 69.95,
+  "ref": "pvp",
+  "descuento": 56,
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-31T10:42:49.040222+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    64.95
+   ],
+   [
+    "2026-12-24",
+    30.95
+   ]
+  ],
+  "ahorro": 39.0,
+  "puntos": 206.6
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "90207",
   "titulo": "DREDGE Complete Collectors Edition",
   "precio": 49.95,
@@ -2384,38 +2430,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "64514",
-  "titulo": "Metro: Exodus Edición Limitada Aurora",
-  "precio": 24.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64514)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmetro-exodus-edicion-limitada-aurora%2F64514)",
-  "precio_antes": 49.99,
-  "imagen": "https://static.xtralife.com/conversions/3MC1-4PK2268446-fullhd_w1920_h1080_q75-ps4metroexodusaurora-1597657557.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "4020628765897",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "159ae8d5",
-  "slug": "metro-exodus-edicion-limitada-aurora-159ae8d5",
-  "precio_ref": 49.99,
-  "ref": "pvp",
-  "descuento": 50,
-  "minimo_historico": false,
-  "visto": "2026-12-30T22:33:40.166646+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    24.95
-   ]
-  ],
-  "ahorro": 25.04,
-  "puntos": 163.0
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "110444",
   "titulo": "Bluey's Happy Snaps Edición Deluxe",
   "precio": 19.99,
@@ -2550,6 +2564,38 @@
    ]
   ],
   "ahorro": 22.0,
+  "puntos": 163.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "64514",
+  "titulo": "Metro: Exodus Edición Limitada Aurora",
+  "precio": 24.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64514)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmetro-exodus-edicion-limitada-aurora%2F64514)",
+  "precio_antes": 49.99,
+  "imagen": "https://static.xtralife.com/conversions/3MC1-4PK2268446-fullhd_w1920_h1080_q75-ps4metroexodusaurora-1597657557.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "4020628765897",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "159ae8d5",
+  "slug": "metro-exodus-edicion-limitada-aurora-159ae8d5",
+  "precio_ref": 49.99,
+  "ref": "pvp",
+  "descuento": 50,
+  "minimo_historico": false,
+  "visto": "2026-12-31T10:42:49.037889+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    24.95
+   ]
+  ],
+  "ahorro": 25.04,
   "puntos": 163.0
  },
  {
@@ -3325,38 +3371,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "18433",
-  "titulo": "KidzPLAY Mando Infantil Wireless Oficial L. Sony - Rosa",
-  "precio": 7.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-18433)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fkidzplay-mando-infantil-wireless-oficial-l-sony-rosa%2F18433)",
-  "precio_antes": 19.99,
-  "imagen": "https://static.xtralife.com/conversions/V1MC-53KN53538-fullhd_w1920_h1080_q75-V1MC53KN53538-original-portada18433-1537245322.png",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "5055269703686",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "591326df",
-  "slug": "kidzplay-mando-infantil-wireless-oficial-l-sony-rosa-591326df",
-  "precio_ref": 19.99,
-  "ref": "pvp",
-  "descuento": 60,
-  "minimo_historico": false,
-  "visto": "2026-12-30T22:33:40.153217+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    7.99
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 153.9
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "18435",
   "titulo": "KidzPLAY Mando Infantil Racing Motion Oficial L.Sony - Rosa",
   "precio": 7.99,
@@ -3409,6 +3423,38 @@
   "descuento": 60,
   "minimo_historico": false,
   "visto": "2026-12-31T05:04:22.012372+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    7.99
+   ]
+  ],
+  "ahorro": 12.0,
+  "puntos": 153.9
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "18433",
+  "titulo": "KidzPLAY Mando Infantil Wireless Oficial L. Sony - Rosa",
+  "precio": 7.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-18433)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fkidzplay-mando-infantil-wireless-oficial-l-sony-rosa%2F18433)",
+  "precio_antes": 19.99,
+  "imagen": "https://static.xtralife.com/conversions/V1MC-53KN53538-fullhd_w1920_h1080_q75-V1MC53KN53538-original-portada18433-1537245322.png",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "5055269703686",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "591326df",
+  "slug": "kidzplay-mando-infantil-wireless-oficial-l-sony-rosa-591326df",
+  "precio_ref": 19.99,
+  "ref": "pvp",
+  "descuento": 60,
+  "minimo_historico": false,
+  "visto": "2026-12-31T10:42:49.029113+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -20969,48 +21015,6 @@
   "puntos": 97.6
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5061125540050",
-  "titulo": "The Walking Dead Streets of Survival Deluxe Edition PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46004296287&a=1306523&m=106903",
-  "precio_antes": 31.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/278084-specific_photo1.jpg?20260915090843",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5061125540050",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a79eacf9",
-  "slug": "the-walking-dead-streets-of-survival-deluxe-edition-ps5-sp-a79eacf9",
-  "fotos": [
-   "https://static.xtralife.com/conversions/4MC2-P9YQ720573-fullhd_w1920_h1080_q75-ps5walkingdead-1789646215.png",
-   "https://assets.wakkap.com/image/6aa961c34e68165815feadf9/twd-sos-deluxe-2d-packshot-nsw-pegi.png"
-  ],
-  "precio_ref": 31.95,
-  "ref": "pvp",
-  "descuento": 38,
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T22:33:40.619170+00:00",
-  "desde": "2026-12-16",
-  "historial": [
-   [
-    "2026-12-16",
-    19.95
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 97.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "79699",
   "titulo": "Estuche de Mensajero GLOW  Kart Drift",
@@ -21130,6 +21134,48 @@
    ]
   ],
   "ahorro": 12.95,
+  "puntos": 97.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5061125540050",
+  "titulo": "The Walking Dead Streets of Survival Deluxe Edition PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46004296287&a=1306523&m=106903",
+  "precio_antes": 31.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/278084-specific_photo1.jpg?20260915090843",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5061125540050",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a79eacf9",
+  "slug": "the-walking-dead-streets-of-survival-deluxe-edition-ps5-sp-a79eacf9",
+  "fotos": [
+   "https://static.xtralife.com/conversions/4MC2-P9YQ720573-fullhd_w1920_h1080_q75-ps5walkingdead-1789646215.png",
+   "https://assets.wakkap.com/image/6aa961c34e68165815feadf9/twd-sos-deluxe-2d-packshot-nsw-pegi.png"
+  ],
+  "precio_ref": 31.95,
+  "ref": "pvp",
+  "descuento": 38,
+  "otras": [
+   [
+    "Xtralife",
+    19.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T10:42:49.327098+00:00",
+  "desde": "2026-12-16",
+  "historial": [
+   [
+    "2026-12-16",
+    19.95
+   ]
+  ],
+  "ahorro": 12.0,
   "puntos": 97.5
  },
  {
@@ -52217,64 +52263,6 @@
   "puntos": 59.5
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1672263",
-  "titulo": "Ratón gaming - Corsair Harpoon V2, Inalámbrica con cable, 26000 dpi, Negro",
-  "precio": 49.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1672263)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-corsair-harpoon-v2-inalambrica-con-cable-26000-dpi-negro-1672263.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_183036398/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0840440499909",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f2fac1b9",
-  "slug": "raton-gaming-corsair-harpoon-v2-inalambrica-con-cable-26000-f2fac1b9",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4854433/CH-9311110-WW_IMG_DEF.jpg?v=639341807865800000",
-   "https://pcbox.vteximg.com.br/arquivos/ids/4854433/CH-9311110-WW_IMG_DEF.jpg?v=639341807865800000"
-  ],
-  "precio_ref": 63.91,
-  "ref": "historial",
-  "descuento": 22,
-  "otras": [
-   [
-    "Beep",
-    78.5
-   ],
-   [
-    "PCbox",
-    78.5
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-31T10:19:16.894928+00:00",
-  "desde": "2026-12-16",
-  "historial": [
-   [
-    "2026-12-04",
-    69.99
-   ],
-   [
-    "2026-12-13",
-    57.84
-   ],
-   [
-    "2026-12-15",
-    69.99
-   ],
-   [
-    "2026-12-16",
-    49.99
-   ]
-  ],
-  "ahorro": 13.92,
-  "puntos": 59.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "102755",
   "titulo": "Chronicles of the Wolf",
@@ -74984,48 +74972,6 @@
   "puntos": 42.0
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635617996",
-  "titulo": "Mortal Kombat: Legacy Kollection PS5 (SP)",
-  "precio": 34.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41970463194&a=1306523&m=106903",
-  "precio_antes": 42.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/241285-specific_photo1.jpg?20251226112044",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635617996",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b5c5fa93",
-  "slug": "mortal-kombat-legacy-kollection-ps5-sp-b5c5fa93",
-  "fotos": [
-   "https://static.xtralife.com/conversions/2MC4-XY75656224-fullhd_w1920_h1080_q75-mortal-kombat-legacy-kollection-st-ps5-1753784794.png",
-   "https://assets.wakkap.com/image/6888a543952d19c619966a5e/ydray-ps5-mortal-kombat-day1-pegi.png"
-  ],
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T22:33:40.606090+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    34.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 41.7
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1668046",
   "titulo": "PS4 Toaplan Arcade Garage: Flying Fire Shark",
@@ -75334,6 +75280,48 @@
    ]
   ],
   "ahorro": 7.04,
+  "puntos": 41.7
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635617996",
+  "titulo": "Mortal Kombat: Legacy Kollection PS5 (SP)",
+  "precio": 34.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41970463194&a=1306523&m=106903",
+  "precio_antes": 42.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/241285-specific_photo1.jpg?20251226112044",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635617996",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b5c5fa93",
+  "slug": "mortal-kombat-legacy-kollection-ps5-sp-b5c5fa93",
+  "fotos": [
+   "https://static.xtralife.com/conversions/2MC4-XY75656224-fullhd_w1920_h1080_q75-mortal-kombat-legacy-kollection-st-ps5-1753784794.png",
+   "https://assets.wakkap.com/image/6888a543952d19c619966a5e/ydray-ps5-mortal-kombat-day1-pegi.png"
+  ],
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T10:42:49.318155+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    34.95
+   ]
+  ],
+  "ahorro": 8.0,
   "puntos": 41.7
  },
  {
