@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1540879",
+  "titulo": "PS4 WRC GENERATIONS",
+  "precio": 12.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1540879)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-wrc-generations-1540879.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_98077011/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS4",
+  "ean": "3665962018165",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "78164911",
+  "slug": "ps4-wrc-generations-78164911",
+  "fotos": [
+   "https://assets.wakkap.com/image/632c4b252dde720b34881453/ps4swrg.jpg"
+  ],
+  "precio_ref": 37.9,
+  "ref": "tienda",
+  "descuento": 66,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    37.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T15:48:49.851785+00:00",
+  "desde": "2026-12-24",
+  "ahorro": 24.91,
+  "puntos": 214.8,
+  "publicado": "2026-12-31T17:03:39.487422+01:00"
+ },
+ {
   "tienda": "Beep",
   "id_tienda": "79164",
   "titulo": "Zone Evil Ryzen 5 5655G 16GB 1TB SSD RTX5050 Ordenador Gaming",
@@ -12068,43 +12105,6 @@
   "ahorro": 21.91,
   "puntos": 197.3,
   "publicado": "2026-12-24T17:03:48.154220+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1540879",
-  "titulo": "PS4 WRC GENERATIONS",
-  "precio": 12.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1540879)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-wrc-generations-1540879.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_98077011/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS4",
-  "ean": "3665962018165",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "78164911",
-  "slug": "ps4-wrc-generations-78164911",
-  "fotos": [
-   "https://assets.wakkap.com/image/632c4b252dde720b34881453/ps4swrg.jpg"
-  ],
-  "precio_ref": 37.9,
-  "ref": "tienda",
-  "descuento": 66,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    37.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T13:33:32.981179+00:00",
-  "desde": "2026-12-24",
-  "ahorro": 24.91,
-  "puntos": 214.8,
-  "publicado": "2026-12-24T16:33:31.699756+01:00"
  },
  {
   "tienda": "TodoConsolas",
