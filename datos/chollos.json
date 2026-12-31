@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Beep",
+  "id_tienda": "43368",
+  "titulo": "RATON GAMING RAZER DEATHADDER V3 | 30.000 DPI | OPTICO",
+  "precio": 49.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-43368)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Frz01-04640100-r3m1-raton-razer-deathadder-v3--rz01-04640100-r3m1-)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4844648/RZ01-04640100-R3M1_IMG_DEF.jpg?v=639339854416600000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8886419334071",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9bece4c2",
+  "slug": "raton-gaming-razer-deathadder-v3-30-000-dpi-optico-9bece4c2",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4844648/RZ01-04640100-R3M1_IMG_DEF.jpg?v=639342778584900000"
+  ],
+  "precio_ref": 77.15,
+  "ref": "tienda",
+  "descuento": 35,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    77.15
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.247619+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 27.16,
+  "puntos": 116.8,
+  "publicado": "2026-12-31T15:03:35.681861+01:00"
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1537430",
   "titulo": "PS4 Session",
@@ -18982,32 +19019,5 @@
   "ahorro": 30.0,
   "puntos": 118.2,
   "publicado": "2026-12-15T21:03:36.360044+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "79676",
-  "titulo": "Mando Rematch Mario Kart Racers​",
-  "precio": 12.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79676)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-rematch-mario-kart-racers%2F79676)",
-  "precio_antes": 32.99,
-  "imagen": "https://static.xtralife.com/conversions/0MCD-M08X463645-fullhd_w1920_h1080_q75-rematch-wired-controller-mario-kart-racers-1-1695727486.png",
-  "categoria": "Accesorios",
-  "plataforma": "Switch",
-  "ean": "0708056070823",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "09f1432c",
-  "slug": "mando-rematch-mario-kart-racers-09f1432c",
-  "precio_ref": 32.99,
-  "ref": "pvp",
-  "descuento": 61,
-  "minimo_historico": true,
-  "visto": "2026-12-15T17:33:53.782611+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 20.0,
-  "puntos": 185.7,
-  "publicado": "2026-12-15T19:36:10.893732+01:00"
  }
 ]
