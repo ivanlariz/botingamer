@@ -1,38 +1,6 @@
 [
  {
   "tienda": "Amazon",
-  "id_tienda": "B0H8B32DYQ",
-  "titulo": "EA SPORTS FC 27 Ultimate Edition | XBOX Series X|S and XBOX One - Código de descarga",
-  "precio": 43.99,
-  "url_afiliado": "https://www.amazon.es/dp/B0H8B32DYQ?tag=botingamer-21",
-  "precio_antes": 109.99,
-  "imagen": "https://m.media-amazon.com/images/I/61Q1WpGEm4L._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Xbox Series",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c4be6671",
-  "slug": "ea-sports-fc-27-ultimate-edition-xbox-series-x-s-and-xbox-on-c4be6671",
-  "precio_ref": 109.99,
-  "ref": "pvp",
-  "descuento": 60,
-  "minimo_historico": false,
-  "visto": "2026-12-31T12:50:17.515638+00:00",
-  "desde": "2026-12-17",
-  "historial": [
-   [
-    "2026-12-17",
-    43.99
-   ]
-  ],
-  "ahorro": 66.0,
-  "puntos": 252.3
- },
- {
-  "tienda": "Amazon",
   "id_tienda": "B0H89Y1JST",
   "titulo": "EA SPORTS FC 27 Standard Edition | XBOX Series X|S and XBOX One - Código de descarga",
   "precio": 31.99,
@@ -1021,7 +989,7 @@
   "ref": "pvp",
   "descuento": 55,
   "minimo_historico": false,
-  "visto": "2026-12-31T02:04:17.083644+00:00",
+  "visto": "2026-12-31T14:18:43.712402+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -2764,47 +2732,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "78346",
-  "titulo": "UFO Robot Grendizer",
-  "precio": 21.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78346)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fufo-robot-grendizer%2F78346)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/5RC8-M4K6457965-fullhd_w1920_h1080_q75-ps4uforobotest-1689260685.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "3701529508646",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9e8f89de",
-  "slug": "ufo-robot-grendizer-9e8f89de",
-  "fotos": [
-   "https://assets.wakkap.com/image/63fc88e93f2e8b12ad12a0c9/ps4surg-1.jpg"
-  ],
-  "precio_ref": 44.95,
-  "ref": "pvp",
-  "descuento": 51,
-  "otras": [
-   [
-    "Wakkap",
-    49.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-31T02:04:17.001081+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    21.95
-   ]
-  ],
-  "ahorro": 23.0,
-  "puntos": 162.1
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "78984",
   "titulo": "Plate Up! Collector´s Edition",
   "precio": 21.95,
@@ -2866,6 +2793,47 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-31T12:03:48.527360+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    21.95
+   ]
+  ],
+  "ahorro": 23.0,
+  "puntos": 162.1
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "78346",
+  "titulo": "UFO Robot Grendizer",
+  "precio": 21.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78346)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fufo-robot-grendizer%2F78346)",
+  "precio_antes": 44.95,
+  "imagen": "https://static.xtralife.com/conversions/5RC8-M4K6457965-fullhd_w1920_h1080_q75-ps4uforobotest-1689260685.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "3701529508646",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9e8f89de",
+  "slug": "ufo-robot-grendizer-9e8f89de",
+  "fotos": [
+   "https://assets.wakkap.com/image/63fc88e93f2e8b12ad12a0c9/ps4surg-1.jpg"
+  ],
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 51,
+  "otras": [
+   [
+    "Wakkap",
+    49.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T14:18:43.589365+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -20689,7 +20657,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-31T02:04:17.195749+00:00",
+  "visto": "2026-12-31T14:18:43.885567+00:00",
   "desde": "2026-12-29",
   "historial": [
    [
@@ -27947,7 +27915,7 @@
   "ref": "historial",
   "descuento": 24,
   "minimo_historico": true,
-  "visto": "2026-12-31T02:04:17.198951+00:00",
+  "visto": "2026-12-31T14:18:43.890155+00:00",
   "desde": "2026-12-26",
   "historial": [
    [
@@ -33721,6 +33689,48 @@
   "puntos": 78.4
  },
  {
+  "tienda": "Xtralife",
+  "id_tienda": "75100",
+  "titulo": "Arcadegeddon",
+  "precio": 8.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-75100)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Farcadegeddon%2F75100)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/QJC9-8WPR405701-fullhd_w1920_h1080_q75-ps4armagedon-1657553282.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5060760887780",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1fff6ce2",
+  "slug": "arcadegeddon-1fff6ce2",
+  "fotos": [
+   "https://assets.wakkap.com/image/62cc2049faac9c36f4fb6652/ydray-arc-ps4-boxshot-3d-pegi.png"
+  ],
+  "precio_ref": 14.9,
+  "ref": "tienda",
+  "descuento": 40,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    14.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T10:19:16.722797+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    8.99
+   ]
+  ],
+  "ahorro": 5.91,
+  "puntos": 77.3
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1669491",
   "titulo": "Nintendo Switch Hasbro Games Junior Collection",
@@ -33755,7 +33765,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-31T02:04:17.212550+00:00",
+  "visto": "2026-12-31T14:18:43.874293+00:00",
   "desde": "2026-12-29",
   "historial": [
    [
@@ -33836,48 +33846,6 @@
    ]
   ],
   "ahorro": 11.09,
-  "puntos": 77.3
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "75100",
-  "titulo": "Arcadegeddon",
-  "precio": 8.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-75100)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Farcadegeddon%2F75100)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/QJC9-8WPR405701-fullhd_w1920_h1080_q75-ps4armagedon-1657553282.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5060760887780",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1fff6ce2",
-  "slug": "arcadegeddon-1fff6ce2",
-  "fotos": [
-   "https://assets.wakkap.com/image/62cc2049faac9c36f4fb6652/ydray-arc-ps4-boxshot-3d-pegi.png"
-  ],
-  "precio_ref": 14.9,
-  "ref": "tienda",
-  "descuento": 40,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    14.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-31T10:19:16.722797+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    8.99
-   ]
-  ],
-  "ahorro": 5.91,
   "puntos": 77.3
  },
  {
@@ -37359,7 +37327,7 @@
   "ref": "historial",
   "descuento": 20,
   "minimo_historico": true,
-  "visto": "2026-12-31T02:04:17.243937+00:00",
+  "visto": "2026-12-31T14:18:43.942362+00:00",
   "desde": "2026-12-24",
   "historial": [
    [
@@ -46149,6 +46117,80 @@
   "puntos": 66.1
  },
  {
+  "tienda": "Xtralife",
+  "id_tienda": "83354",
+  "titulo": "Tengoku Struggle: Strayside - Imp - Multi-Language",
+  "precio": 39.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-83354)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ftengoku-struggle-strayside-imp-multi-language%2F83354)",
+  "precio_antes": 52.95,
+  "imagen": "https://static.xtralife.com/conversions/2MC4-J83Y476005-fullhd_w1920_h1080_q75-tengokuswitch-1706606990.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "0810075730456",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "724f662a",
+  "slug": "tengoku-struggle-strayside-imp-multi-language-724f662a",
+  "precio_ref": 52.95,
+  "ref": "pvp",
+  "descuento": 25,
+  "minimo_historico": false,
+  "visto": "2026-12-31T07:33:31.073475+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    39.95
+   ]
+  ],
+  "ahorro": 13.0,
+  "puntos": 66.0
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "45496478896",
+  "titulo": "Master Detective Archives Rain Code Switch (SP)",
+  "precio": 39.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546614&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/171617-specific_photo1.jpg?20251231135139",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "0045496478896",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ddce1570",
+  "slug": "master-detective-archives-rain-code-switch-sp-ddce1570",
+  "fotos": [
+   "https://static.xtralife.com/conversions/XJC6-0YQX439875-fullhd_w1920_h1080_q75-switcmasterdetectiveraincode-1677683790.png"
+  ],
+  "precio_ref": 52.95,
+  "ref": "tienda",
+  "descuento": 25,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    52.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T09:18:37.413094+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
+    39.95
+   ]
+  ],
+  "ahorro": 13.0,
+  "puntos": 66.0
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1670319",
   "titulo": "Nintendo Switch 2 The Crew Motorfest (Game Key Card)",
@@ -46183,7 +46225,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-31T02:04:17.187707+00:00",
+  "visto": "2026-12-31T14:18:43.861431+00:00",
   "desde": "2026-12-28",
   "historial": [
    [
@@ -46260,80 +46302,6 @@
    ]
   ],
   "ahorro": 9.55,
-  "puntos": 66.0
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "83354",
-  "titulo": "Tengoku Struggle: Strayside - Imp - Multi-Language",
-  "precio": 39.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-83354)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ftengoku-struggle-strayside-imp-multi-language%2F83354)",
-  "precio_antes": 52.95,
-  "imagen": "https://static.xtralife.com/conversions/2MC4-J83Y476005-fullhd_w1920_h1080_q75-tengokuswitch-1706606990.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "0810075730456",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "724f662a",
-  "slug": "tengoku-struggle-strayside-imp-multi-language-724f662a",
-  "precio_ref": 52.95,
-  "ref": "pvp",
-  "descuento": 25,
-  "minimo_historico": false,
-  "visto": "2026-12-31T07:33:31.073475+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    39.95
-   ]
-  ],
-  "ahorro": 13.0,
-  "puntos": 66.0
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "45496478896",
-  "titulo": "Master Detective Archives Rain Code Switch (SP)",
-  "precio": 39.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546614&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/171617-specific_photo1.jpg?20251231135139",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "0045496478896",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ddce1570",
-  "slug": "master-detective-archives-rain-code-switch-sp-ddce1570",
-  "fotos": [
-   "https://static.xtralife.com/conversions/XJC6-0YQX439875-fullhd_w1920_h1080_q75-switcmasterdetectiveraincode-1677683790.png"
-  ],
-  "precio_ref": 52.95,
-  "ref": "tienda",
-  "descuento": 25,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    52.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-31T09:18:37.413094+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    39.95
-   ]
-  ],
-  "ahorro": 13.0,
   "puntos": 66.0
  },
  {
@@ -48593,104 +48561,6 @@
   "puntos": 62.3
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1668462",
-  "titulo": "Nintendo Switch 2 Hello Kitty Party Land Day One Edition (Game Key Card)",
-  "precio": 32.9,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668462)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-hello-kitty-party-land-day-one-edition-game-key-card-1668462.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178270152/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "3391892044867",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "299e2aec",
-  "slug": "nintendo-switch-2-hello-kitty-party-land-day-one-edition-gam-299e2aec",
-  "fotos": [
-   "https://static.xtralife.com/conversions/5RC0-4P3R706087-fullhd_w1920_h1080_q75-switch2hellokittypartyland-1781098124.png",
-   "https://images.todoconsolas.com/specific_photos/1600/269924-specific_photo1.jpg?20260610140705"
-  ],
-  "precio_ref": 43.95,
-  "ref": "historial",
-  "descuento": 25,
-  "otras": [
-   [
-    "TodoConsolas",
-    37.95
-   ],
-   [
-    "Xtralife",
-    37.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-31T02:04:17.202860+00:00",
-  "desde": "2026-12-29",
-  "historial": [
-   [
-    "2026-12-04",
-    49.99
-   ],
-   [
-    "2026-12-07",
-    42.9
-   ],
-   [
-    "2026-12-09",
-    48.99
-   ],
-   [
-    "2026-12-09",
-    42.99
-   ],
-   [
-    "2026-12-11",
-    44.9
-   ],
-   [
-    "2026-12-13",
-    37.11
-   ],
-   [
-    "2026-12-15",
-    44.9
-   ],
-   [
-    "2026-12-15",
-    51.99
-   ],
-   [
-    "2026-12-16",
-    49.99
-   ],
-   [
-    "2026-12-21",
-    41.99
-   ],
-   [
-    "2026-12-21",
-    34.99
-   ],
-   [
-    "2026-12-28",
-    48.99
-   ],
-   [
-    "2026-12-28",
-    34.9
-   ],
-   [
-    "2026-12-29",
-    32.9
-   ]
-  ],
-  "ahorro": 11.05,
-  "puntos": 62.2
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "5056635621993",
   "titulo": "Blueys Quest for the Gold Pen PS4 (SP)",
@@ -48883,6 +48753,104 @@
  },
  {
   "tienda": "MediaMarkt",
+  "id_tienda": "1668462",
+  "titulo": "Nintendo Switch 2 Hello Kitty Party Land Day One Edition (Game Key Card)",
+  "precio": 32.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1668462)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-2-hello-kitty-party-land-day-one-edition-game-key-card-1668462.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178270152/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "3391892044867",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "299e2aec",
+  "slug": "nintendo-switch-2-hello-kitty-party-land-day-one-edition-gam-299e2aec",
+  "fotos": [
+   "https://static.xtralife.com/conversions/5RC0-4P3R706087-fullhd_w1920_h1080_q75-switch2hellokittypartyland-1781098124.png",
+   "https://images.todoconsolas.com/specific_photos/1600/269924-specific_photo1.jpg?20260610140705"
+  ],
+  "precio_ref": 43.95,
+  "ref": "historial",
+  "descuento": 25,
+  "otras": [
+   [
+    "TodoConsolas",
+    37.95
+   ],
+   [
+    "Xtralife",
+    37.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-31T14:18:43.895775+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-04",
+    49.99
+   ],
+   [
+    "2026-12-07",
+    42.9
+   ],
+   [
+    "2026-12-09",
+    48.99
+   ],
+   [
+    "2026-12-09",
+    42.99
+   ],
+   [
+    "2026-12-11",
+    44.9
+   ],
+   [
+    "2026-12-13",
+    37.11
+   ],
+   [
+    "2026-12-15",
+    44.9
+   ],
+   [
+    "2026-12-15",
+    51.99
+   ],
+   [
+    "2026-12-16",
+    49.99
+   ],
+   [
+    "2026-12-21",
+    41.99
+   ],
+   [
+    "2026-12-21",
+    34.99
+   ],
+   [
+    "2026-12-28",
+    48.99
+   ],
+   [
+    "2026-12-28",
+    34.9
+   ],
+   [
+    "2026-12-29",
+    32.9
+   ]
+  ],
+  "ahorro": 11.05,
+  "puntos": 62.2
+ },
+ {
+  "tienda": "MediaMarkt",
   "id_tienda": "1668461",
   "titulo": "Nintendo Switch Hello Kitty Party Land Day One Edition",
   "precio": 32.9,
@@ -48916,7 +48884,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2026-12-31T02:04:17.187551+00:00",
+  "visto": "2026-12-31T14:18:43.861186+00:00",
   "desde": "2026-12-29",
   "historial": [
    [
@@ -56444,46 +56412,6 @@
   "puntos": 54.8
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1624575",
-  "titulo": "REACONDICIONADO Seminuevo Bueno Auriculares gaming - Logitech G Pro X 2 Lightspeed + HS STAND, Inalámbrico, Bluetooth, Micrófono, 7.1 DTS",
-  "precio": 111.75,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1624575)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_reacondicionado-seminuevo-bueno-auriculares-gaming-logitech-g-pro-x-2-lightspeed-hs-stand-inalambrico-bluetooth-microfono-71-dts-1624575.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_145332383/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "2400007942989",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1b94dd6d",
-  "slug": "reacondicionado-seminuevo-bueno-auriculares-gaming-logitech-1b94dd6d",
-  "precio_ref": 134.99,
-  "ref": "historial",
-  "descuento": 17,
-  "minimo_historico": true,
-  "visto": "2026-12-31T02:04:17.196691+00:00",
-  "desde": "2026-12-28",
-  "historial": [
-   [
-    "2026-12-16",
-    279.0
-   ],
-   [
-    "2026-12-17",
-    134.99
-   ],
-   [
-    "2026-12-28",
-    111.75
-   ]
-  ],
-  "ahorro": 23.24,
-  "puntos": 54.2
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_615b26d8dab564000ca36c94",
   "titulo": "A Plague Tale Innocence - PS5 - Standard",
@@ -56859,6 +56787,46 @@
    ]
   ],
   "ahorro": 7.05,
+  "puntos": 54.2
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1624575",
+  "titulo": "REACONDICIONADO Seminuevo Bueno Auriculares gaming - Logitech G Pro X 2 Lightspeed + HS STAND, Inalámbrico, Bluetooth, Micrófono, 7.1 DTS",
+  "precio": 111.75,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1624575)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_reacondicionado-seminuevo-bueno-auriculares-gaming-logitech-g-pro-x-2-lightspeed-hs-stand-inalambrico-bluetooth-microfono-71-dts-1624575.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_145332383/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "2400007942989",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1b94dd6d",
+  "slug": "reacondicionado-seminuevo-bueno-auriculares-gaming-logitech-1b94dd6d",
+  "precio_ref": 134.99,
+  "ref": "historial",
+  "descuento": 17,
+  "minimo_historico": true,
+  "visto": "2026-12-31T14:18:43.886906+00:00",
+  "desde": "2026-12-28",
+  "historial": [
+   [
+    "2026-12-16",
+    279.0
+   ],
+   [
+    "2026-12-17",
+    134.99
+   ],
+   [
+    "2026-12-28",
+    111.75
+   ]
+  ],
+  "ahorro": 23.24,
   "puntos": 54.2
  },
  {
@@ -81705,6 +81673,138 @@
   "puntos": 38.2
  },
  {
+  "tienda": "AliExpress",
+  "id_tienda": "1005009394196772",
+  "titulo": "ANBERNIC RG40XX H Consola de Juegos Portátil Horizontal, Reproductor de Juegos Retro, Pantalla IPS de 4 Pulgadas H700, Linux de 64 Bits, 64 GB TF, Joystick RGB, WiFi, Bluetooth, Salida HDMI para TV, Reproductor de Video MP4, Ebook, Emulador de Arcade Portátil, Consola de Bolsillo, Regalo para Niños, Juguete para Viajes y Hogar, para Adultos",
+  "precio": 78.51,
+  "url_afiliado": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVYReeJpzJlC2YCA1uQf0MX67R5sIx7UzlskpRt3cuboGGebWctIfgCbfBLurGb6TXSW2lvs327FHNWU6701Mwa3lnhWDy7sns6jLYtrq3E54NSovinAiuBjMg1pqZ9mwrdpZIcwF4gh4sxMvlljOKGQWhyInoX3ME0BlwzyA2oZCTKUAE31MMeRlWkKYuvRsChPzVFwgjIN8F1juWhkxbbjeq4bYnEkGX0dErMaoSkrAQWBQwIM2qAnbeeW8ZNkKIc119Sjv5A7XVo67azoSBL4y0lOiX1CC2udXJ7BUlmL27MYzKgwLmDFEDv5pNTfo1s4NczUX0ZwFNoabi7mZHB5sWgUyUjG6NJikIOAmmZQ9lmkwxVDmr73N2VrSHySah8uNCAc9BeS8kRhCxHz8jFC92TMlFSeNLl46plSDwrIImbyAwqGV3HBAb6epbtWMJGkAYmXWWKn5bbyv9EwsVf1w3j9kEKFpoyMiV1f9SQ3CDQ3xlSsBa32NIi0dMcpEPnMo9NA9imRDrXhkqJ7wFWUW7NiqmoUP2sp6KfnOIAGJB0SaXD3t2hVQiv5DFj71oP7Jp6qqXgm1v6VFNgFVSU2PbJirCGs7emvwagEWmST8Z5wWWD3XqGWo2QSHJWTIPOxjhLj0LyD5depODEDBWaJK729OkiRz7QYvAfYcdGMD786HNKvH",
+  "precio_antes": null,
+  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/Se5499ae2f3134a619f8541ce00e72f9eL.jpg",
+  "categoria": "Juegos y accesorios",
+  "plataforma": "Retro",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": true,
+  "envio_espana": false,
+  "clave": "4948c578",
+  "slug": "anbernic-rg40xx-h-consola-de-juegos-portatil-horizontal-repr-4948c578",
+  "precio_ref": 89.1,
+  "ref": "historial",
+  "descuento": 12,
+  "minimo_historico": true,
+  "visto": "2026-12-31T14:18:44.030474+00:00",
+  "desde": "2026-12-31",
+  "historial": [
+   [
+    "2026-12-14",
+    84.62
+   ],
+   [
+    "2026-12-15",
+    84.6
+   ],
+   [
+    "2026-12-15",
+    87.05
+   ],
+   [
+    "2026-12-15",
+    102.05
+   ],
+   [
+    "2026-12-15",
+    87.05
+   ],
+   [
+    "2026-12-16",
+    89.14
+   ],
+   [
+    "2026-12-17",
+    89.09
+   ],
+   [
+    "2026-12-18",
+    89.11
+   ],
+   [
+    "2026-12-18",
+    89.19
+   ],
+   [
+    "2026-12-19",
+    89.12
+   ],
+   [
+    "2026-12-21",
+    89.09
+   ],
+   [
+    "2026-12-22",
+    89.12
+   ],
+   [
+    "2026-12-23",
+    89.13
+   ],
+   [
+    "2026-12-24",
+    89.12
+   ],
+   [
+    "2026-12-25",
+    89.13
+   ],
+   [
+    "2026-12-26",
+    89.11
+   ],
+   [
+    "2026-12-28",
+    89.1
+   ],
+   [
+    "2026-12-28",
+    92.17
+   ],
+   [
+    "2026-12-29",
+    92.16
+   ],
+   [
+    "2026-12-29",
+    81.77
+   ],
+   [
+    "2026-12-29",
+    84.57
+   ],
+   [
+    "2026-12-30",
+    83.03
+   ],
+   [
+    "2026-12-31",
+    80.05
+   ],
+   [
+    "2026-12-31",
+    78.51
+   ],
+   [
+    "2026-12-31",
+    83.03
+   ],
+   [
+    "2026-12-31",
+    78.51
+   ]
+  ],
+  "ahorro": 10.59,
+  "puntos": 38.2
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1564298",
   "titulo": "Auriculares gaming - Trust GXT 490 Fayzo, Micrófono integrado, Iluminación RGB, Para PC/PS4/PS5, Negro",
@@ -95826,6 +95926,72 @@
   ],
   "ahorro": 4.91,
   "puntos": 28.4
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1540528",
+  "titulo": "Alfombrilla gaming - Logitech G G840, Base antideslizante, Negro",
+  "precio": 29.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1540528)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_alfombrilla-gaming-logitech-g-g840-base-antideslizante-negro-1540528.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_97534904/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "5099206104310",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ec811749",
+  "slug": "alfombrilla-gaming-logitech-g-g840-base-antideslizante-negro-ec811749",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/520096/943-000778_IMG_DEF.jpg?v=638461806546370000",
+   "https://pcbox.vteximg.com.br/arquivos/ids/520096/943-000778_IMG_DEF.jpg?v=638461806546370000"
+  ],
+  "precio_ref": 35.49,
+  "ref": "historial",
+  "descuento": 15,
+  "otras": [
+   [
+    "Beep",
+    39.58
+   ],
+   [
+    "PCbox",
+    39.58
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-31T14:18:43.878599+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-04",
+    36.99
+   ],
+   [
+    "2026-12-13",
+    30.57
+   ],
+   [
+    "2026-12-15",
+    36.99
+   ],
+   [
+    "2026-12-17",
+    33.99
+   ],
+   [
+    "2026-12-21",
+    36.99
+   ],
+   [
+    "2026-12-24",
+    29.99
+   ]
+  ],
+  "ahorro": 5.5,
+  "puntos": 28.1
  },
  {
   "tienda": "Xtralife",
