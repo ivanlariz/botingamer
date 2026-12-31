@@ -6167,48 +6167,6 @@
   "puntos": 140.7
  },
  {
-  "tienda": "Beep",
-  "id_tienda": "76519",
-  "titulo": "Teclado Gaming Razer Huntsman V3 Pro Mini",
-  "precio": 139.98,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-76519)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Frz03-04990100-r3m1-teclado-razer-huntsman-v3-pro-mini--usa---rz03-04990100-r3m1)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3077376/RZ03-04990100-R3M1_IMG_DEF.jpg?v=639157863344200000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8887910073506",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "619bfe13",
-  "slug": "teclado-gaming-razer-huntsman-v3-pro-mini-619bfe13",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/3077376/RZ03-04990100-R3M1_IMG_DEF.jpg?v=639157863344200000"
-  ],
-  "precio_ref": 208.51,
-  "ref": "tienda",
-  "descuento": 33,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    208.51
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-31T11:19:23.251117+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    139.98
-   ]
-  ],
-  "ahorro": 68.53,
-  "puntos": 140.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "77057",
   "titulo": "R-Type Tactics I - II Cosmos Deluxe Edition",
@@ -10937,6 +10895,7 @@
   "clave": "b496bac0",
   "slug": "motogptm-26-b496bac0",
   "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172729135/fee_1500_1500_png",
    "https://images.todoconsolas.com/specific_photos/1600/261444-specific_photo1.jpg?20260305114233"
   ],
   "precio_ref": 46.95,
@@ -52459,6 +52418,54 @@
   "puntos": 59.7
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1561185",
+  "titulo": "Ratón gaming - Logitech G Pro X Superlight 2, Lightspeed, Inalámbrico-USB, 32.0000ppp, PC-Mac, Botones personalizables, Sensor Hero, Magenta",
+  "precio": 94.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1561185)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-logitech-g-pro-x-superlight-2-lightspeed-inalambrico-usb-320000-ppp-pc-mac-magenta-1561185.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_118763787/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "5099206113176",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a97534ad",
+  "slug": "raton-gaming-logitech-g-pro-x-superlight-2-lightspeed-inalam-a97534ad",
+  "precio_ref": 117.0,
+  "ref": "historial",
+  "descuento": 19,
+  "minimo_historico": true,
+  "visto": "2026-12-31T13:18:34.319936+00:00",
+  "desde": "2026-12-31",
+  "historial": [
+   [
+    "2026-12-21",
+    94.99
+   ],
+   [
+    "2026-12-21",
+    159.0
+   ],
+   [
+    "2026-12-21",
+    94.99
+   ],
+   [
+    "2026-12-31",
+    139.0
+   ],
+   [
+    "2026-12-31",
+    94.9
+   ]
+  ],
+  "ahorro": 22.09,
+  "puntos": 59.7
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "81399",
   "titulo": "The Walking Dead: Destinies",
@@ -90560,8 +90567,8 @@
   "clave": "3fa75077",
   "slug": "hogwarts-legacy-3fa75077",
   "fotos": [
-   "https://assets.wakkap.com/image/62ac77c0d61a8b001172ba88/ps4shol-1.jpg",
-   "https://images.todoconsolas.com/specific_photos/1600/154395-specific_photo1.jpg?20260317100039"
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_99222789/fee_1500_1500_png",
+   "https://assets.wakkap.com/image/62ac77c0d61a8b001172ba88/ps4shol-1.jpg"
   ],
   "precio_ref": 19.99,
   "ref": "pvp",
@@ -102910,7 +102917,7 @@
   "slug": "hogwarts-legacy-kd-ps4-sp-0a8112e8",
   "fotos": [
    "https://static.xtralife.com/conversions/98CX-DR7D386158-fullhd_w1920_h1080_q75-hogwartslegacyps4-1667478427.png",
-   "https://assets.wakkap.com/image/62ac77c0d61a8b001172ba88/ps4shol-1.jpg"
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_99222789/fee_1500_1500_png"
   ],
   "precio_ref": 17.95,
   "ref": "pvp",
