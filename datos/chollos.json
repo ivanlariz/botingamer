@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "9120131600915",
+  "titulo": "Jagged Alliance 3 Console Ed PS5 (SP)",
+  "precio": 22.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=47216695209&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/187668-specific_photo1.jpg?20261223114634",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "9120131600915",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0c1b8929",
+  "slug": "jagged-alliance-3-console-ed-ps5-sp-0c1b8929",
+  "fotos": [
+   "https://assets.wakkap.com/image/651d60ee62d3db765847763b/jaggedalliance3-ps5-pegi.jpg"
+  ],
+  "precio_ref": 54.9,
+  "ref": "tienda",
+  "descuento": 58,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    54.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T22:02:46.517962+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 31.95,
+  "puntos": 202.7,
+  "publicado": "2026-12-31T09:03:31.268716+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0G6ZHJ9X9",
   "titulo": "PlayStation 5-Saros- Edición Estándar",
@@ -12064,43 +12101,6 @@
   "ahorro": 45.05,
   "puntos": 157.0,
   "publicado": "2026-12-23T23:03:42.091077+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "9120131600915",
-  "titulo": "Jagged Alliance 3 Console Ed PS5 (SP)",
-  "precio": 22.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=47216695209&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/187668-specific_photo1.jpg?20231004170427",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "9120131600915",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0c1b8929",
-  "slug": "jagged-alliance-3-console-ed-ps5-sp-0c1b8929",
-  "fotos": [
-   "https://assets.wakkap.com/image/651d60ee62d3db765847763b/jaggedalliance3-ps5-pegi.jpg"
-  ],
-  "precio_ref": 54.9,
-  "ref": "tienda",
-  "descuento": 58,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    54.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T19:03:38.523487+00:00",
-  "desde": "2026-12-22",
-  "ahorro": 31.95,
-  "puntos": 202.7,
-  "publicado": "2026-12-23T22:48:19.466899+01:00"
  },
  {
   "tienda": "Amazon",
