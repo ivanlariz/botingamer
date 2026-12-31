@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893239942",
+  "titulo": "LEGO Star Wars: La Saga Skywalker Xbox One (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547340&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/119494-specific_photo1.jpg?20220412100312",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox One",
+  "ean": "5051893239942",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "bdba7281",
+  "slug": "lego-star-wars-la-saga-skywalker-xbox-one-sp-bdba7281",
+  "fotos": [
+   "https://assets.wakkap.com/image/61eab5bb3b30b5000fcb600f/xboslss-1-2.jpeg"
+  ],
+  "precio_ref": 37.9,
+  "ref": "tienda",
+  "descuento": 61,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    37.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T09:49:20.467185+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 22.95,
+  "puntos": 193.7,
+  "publicado": "2026-12-31T11:19:18.390120+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "65576",
   "titulo": "Auriculares Gaming F.R.E.Q. 4 Negros",
@@ -11919,43 +11956,6 @@
   "ahorro": 212.0,
   "puntos": 112.6,
   "publicado": "2026-12-24T11:03:33.169259+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5051893239942",
-  "titulo": "LEGO Star Wars: La Saga Skywalker Xbox One (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547340&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/119494-specific_photo1.jpg?20220412100312",
-  "categoria": "Videojuegos",
-  "plataforma": "Xbox One",
-  "ean": "5051893239942",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "bdba7281",
-  "slug": "lego-star-wars-la-saga-skywalker-xbox-one-sp-bdba7281",
-  "fotos": [
-   "https://assets.wakkap.com/image/61eab5bb3b30b5000fcb600f/xboslss-1-2.jpeg"
-  ],
-  "precio_ref": 37.9,
-  "ref": "tienda",
-  "descuento": 61,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    37.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T07:18:26.911498+00:00",
-  "desde": "2026-12-22",
-  "ahorro": 22.95,
-  "puntos": 193.7,
-  "publicado": "2026-12-24T10:48:18.488708+01:00"
  },
  {
   "tienda": "Amazon",

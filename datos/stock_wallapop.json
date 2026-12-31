@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-31T10:03:12.239417+00:00",
+ "cuando": "2026-12-31T10:18:35.226949+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 650,
-   "anuncios": 24
+  "PS5 Pro": {
+   "mediana": 1048,
+   "anuncios": 8
   },
   "PS5 con lector": {
-   "mediana": 659,
+   "mediana": 650,
    "anuncios": 75
   },
-  "PS5 Pro": {
-   "mediana": 1150,
-   "anuncios": 11
+  "PS5 Digital": {
+   "mediana": 650,
+   "anuncios": 26
   }
  },
  "anuncios": {
@@ -8323,6 +8323,51 @@
    "subido": 1798705004683,
    "segunda_mano": true,
    "detectado": "2026-12-31T09:49:00.153071+00:00"
+  },
+  "mznw43wm0kzn": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "mznw43wm0kzn",
+   "titulo": "Sony PlayStation 5 Pro (PS5 Pro)",
+   "precio": 860.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-pro-ps5-pro-1339815401",
+   "ciudad": "Alp",
+   "valoraciones": 229,
+   "ventas": 4,
+   "nota": null,
+   "subido": 1798711954359,
+   "segunda_mano": true,
+   "detectado": "2026-12-31T10:18:35.226949+00:00"
+  },
+  "qjw2lr2y94jo": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qjw2lr2y94jo",
+   "titulo": "Sony PlayStation 5 (PS5) con lector",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-con-lector-1339809677",
+   "ciudad": "Eivissa",
+   "valoraciones": 23,
+   "ventas": 40,
+   "nota": null,
+   "subido": 1798710913754,
+   "segunda_mano": true,
+   "detectado": "2026-12-31T10:18:35.226949+00:00"
+  },
+  "pj9nd445kkze": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "pj9nd445kkze",
+   "titulo": "PS5 Slim Digital 825GB como NUEVA + Mando",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-digital-825gb-como-nueva---mando-1339796761",
+   "ciudad": "Molins de Rei",
+   "valoraciones": 57,
+   "ventas": 67,
+   "nota": null,
+   "subido": 1798707714126,
+   "segunda_mano": true,
+   "detectado": "2026-12-31T10:18:35.226949+00:00"
   }
  }
 }
