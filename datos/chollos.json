@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "64185",
+  "titulo": "Warborn",
+  "precio": 12.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64185)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fwarborn%2F64185)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/ZJC2-QJQ7265778-fullhd_w1920_h1080_q75-ps4warborn-1594289732.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5060690791249",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3a65d72f",
+  "slug": "warborn-3a65d72f",
+  "fotos": [
+   "https://assets.wakkap.com/image/606139e7a19e3719726beaa5/warborn-switch.jpg"
+  ],
+  "precio_ref": 34.9,
+  "ref": "tienda",
+  "descuento": 63,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T14:50:39.886448+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 21.95,
+  "puntos": 197.4,
+  "publicado": "2026-12-31T16:18:26.660629+01:00"
+ },
+ {
   "tienda": "Beep",
   "id_tienda": "57177",
   "titulo": "RATON GAMING RAZER VIPER V3 HYPERSPEED | INALAMBRICO",
@@ -12041,43 +12078,6 @@
   "ahorro": 25.0,
   "puntos": 182.5,
   "publicado": "2026-12-24T16:18:45.845674+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "64185",
-  "titulo": "Warborn",
-  "precio": 12.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64185)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fwarborn%2F64185)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/ZJC2-QJQ7265778-fullhd_w1920_h1080_q75-ps4warborn-1594289732.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5060690791249",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3a65d72f",
-  "slug": "warborn-3a65d72f",
-  "fotos": [
-   "https://assets.wakkap.com/image/606139e7a19e3719726beaa5/warborn-switch.jpg"
-  ],
-  "precio_ref": 34.9,
-  "ref": "tienda",
-  "descuento": 63,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T06:07:38.802267+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 21.95,
-  "puntos": 197.4,
-  "publicado": "2026-12-24T15:48:14.848767+01:00"
  },
  {
   "tienda": "MediaMarkt",
