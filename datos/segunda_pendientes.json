@@ -124,8 +124,8 @@
    "imagen": "https://images.todoconsolas.com/specific_photos/1600/162259-specific_photo1.jpg?20230626160348",
    "categoria": "Accesorio",
    "tipo": "nuevo",
-   "ref": 149.0,
-   "rebaja": 40,
+   "ref": 148.0,
+   "rebaja": 39,
    "usado": true
   },
   {
@@ -303,9 +303,126 @@
    "ref": 54.95,
    "rebaja": 78,
    "usado": true
+  },
+  {
+   "id": "PO250063",
+   "nombre": "Sword Art Online Fractured Daydream PS5",
+   "edicion": "inglesa",
+   "precio": 19.95,
+   "canal": "principal",
+   "plataforma": "PS5",
+   "url": "https://www.awin1.com/pclick.php?p=46276899532&a=1306523&m=106903",
+   "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=213810",
+   "imagen": "https://images.todoconsolas.com/specific_photos/1600/209417-specific_photo1.jpg?20261009142348",
+   "categoria": "Videojuego",
+   "tipo": "nuevo",
+   "ref": 61.95,
+   "rebaja": 68,
+   "usado": true
   }
  ],
  "listas": [
+  {
+   "titulo": "MEGA DRIVE",
+   "juegos": [
+    {
+     "id": "PO229416",
+     "nombre": "World Cup Italia 90 Mega Drive",
+     "edicion": "española",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "Mega Drive",
+     "url": "https://www.awin1.com/pclick.php?p=43778746105&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=192566",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/257034-specific_photo1.jpg?20260121204909",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO4301",
+     "nombre": "Mega Games 1 Super Hang On / Columns / World Cup Italia 90 Mega Drive",
+     "edicion": "española",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "Mega Drive",
+     "url": "https://www.awin1.com/pclick.php?p=41040548161&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=1678",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/12791-specific_photo3.jpg?20261106122257",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO5227",
+     "nombre": "Winter Olympics Sega Mega Drive",
+     "edicion": "española",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "Mega Drive",
+     "url": "https://www.awin1.com/pclick.php?p=44623555276&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=200835",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/35118-specific_photo1.jpg?20260427142156",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO22799",
+     "nombre": "Art Alive Mega Drive",
+     "edicion": "española",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "Mega Drive",
+     "url": "https://www.awin1.com/pclick.php?p=45144001208&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=3964",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/29209-specific_photo1.jpg?20260626114130",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO252032",
+     "nombre": "PGA Tour Golf II Mega Drive",
+     "edicion": "española",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "Mega Drive",
+     "url": "https://www.awin1.com/pclick.php?p=46680819897&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=216304",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/282276-specific_photo1.jpg?20261106123323",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO62296",
+     "nombre": "Menacer 6 Juegos Mega Drive",
+     "edicion": "española",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "Mega Drive",
+     "url": "https://www.awin1.com/pclick.php?p=41738926652&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=59314",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/76659-specific_photo1.jpg?20210907115422",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO237552",
+     "nombre": "El Libro de la Selva Mega Drive",
+     "edicion": "alemana",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "Mega Drive",
+     "url": "https://www.awin1.com/pclick.php?p=44636360600&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=200969",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/266179-specific_photo1.jpg?20260428102731",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO33450",
+     "nombre": "Aquatic Games Mega Drive",
+     "edicion": "española",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "Mega Drive",
+     "url": "https://www.awin1.com/pclick.php?p=46680818601&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=51364",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/44950-specific_photo1.jpg?20210505123949",
+     "categoria": "Videojuego"
+    }
+   ]
+  },
   {
    "titulo": "RETRO",
    "juegos": [
@@ -408,102 +525,102 @@
    ]
   },
   {
-   "titulo": "MEGA DRIVE",
+   "titulo": "N64",
    "juegos": [
     {
-     "id": "PO229416",
-     "nombre": "World Cup Italia 90 Mega Drive",
+     "id": "PO2715",
+     "nombre": "International Superstar Soccer N64",
      "edicion": "española",
-     "precio": 7.95,
+     "precio": 9.95,
      "canal": "retro",
-     "plataforma": "Mega Drive",
-     "url": "https://www.awin1.com/pclick.php?p=43778746105&a=1306523&m=106903",
-     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=192566",
-     "imagen": "https://images.todoconsolas.com/specific_photos/1600/257034-specific_photo1.jpg?20260121204909",
+     "plataforma": "N64",
+     "url": "https://www.awin1.com/pclick.php?p=41738930551&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=1308",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/11661-specific_photo3.jpg?20261229144052",
      "categoria": "Videojuego"
     },
     {
-     "id": "PO4301",
-     "nombre": "Mega Games 1 Super Hang On / Columns / World Cup Italia 90 Mega Drive",
+     "id": "PO2172",
+     "nombre": "V-Rally 99 N64",
+     "edicion": "española",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "N64",
+     "url": "https://www.awin1.com/pclick.php?p=41040548051&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=1304",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/11644-specific_photo1.png?00000000000000",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO243805",
+     "nombre": "Wayne Gretzky's 98 3D Hockey N64",
+     "edicion": "alemana",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "N64",
+     "url": "https://www.awin1.com/pclick.php?p=45321766329&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=207352",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/273183-specific_photo1.jpg?20260717102428",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO139893",
+     "nombre": "Mario Party 3 N64",
+     "edicion": "japonesa",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "N64",
+     "url": "https://www.awin1.com/pclick.php?p=46680819677&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=94445",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/160052-specific_photo1.jpg?20220831165722",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO177514",
+     "nombre": "Mission Impossible N64",
+     "edicion": "inglesa",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "N64",
+     "url": "https://www.awin1.com/pclick.php?p=41738928462&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=136771",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/200330-specific_photo1.jpg?20240311143228",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO139911",
+     "nombre": "Yoshi's Story N64",
+     "edicion": "japonesa",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "N64",
+     "url": "https://www.awin1.com/pclick.php?p=46680819659&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=94446",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/160070-specific_photo1.jpg?20220831155212",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO63658",
+     "nombre": "Mario Party N64",
+     "edicion": "japonesa",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "N64",
+     "url": "https://www.awin1.com/pclick.php?p=46680819250&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=94582",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/78074-specific_photo1.jpg?20220831170037",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO18306",
+     "nombre": "WWC Mayhem N64",
      "edicion": "española",
      "precio": 5.95,
      "canal": "retro",
-     "plataforma": "Mega Drive",
-     "url": "https://www.awin1.com/pclick.php?p=41040548161&a=1306523&m=106903",
-     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=1678",
-     "imagen": "https://images.todoconsolas.com/specific_photos/1600/12791-specific_photo3.jpg?20261106122257",
-     "categoria": "Videojuego"
-    },
-    {
-     "id": "PO5227",
-     "nombre": "Winter Olympics Sega Mega Drive",
-     "edicion": "española",
-     "precio": 7.95,
-     "canal": "retro",
-     "plataforma": "Mega Drive",
-     "url": "https://www.awin1.com/pclick.php?p=44623555276&a=1306523&m=106903",
-     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=200835",
-     "imagen": "https://images.todoconsolas.com/specific_photos/1600/35118-specific_photo1.jpg?20260427142156",
-     "categoria": "Videojuego"
-    },
-    {
-     "id": "PO22799",
-     "nombre": "Art Alive Mega Drive",
-     "edicion": "española",
-     "precio": 9.95,
-     "canal": "retro",
-     "plataforma": "Mega Drive",
-     "url": "https://www.awin1.com/pclick.php?p=45144001208&a=1306523&m=106903",
-     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=3964",
-     "imagen": "https://images.todoconsolas.com/specific_photos/1600/29209-specific_photo1.jpg?20260626114130",
-     "categoria": "Videojuego"
-    },
-    {
-     "id": "PO252032",
-     "nombre": "PGA Tour Golf II Mega Drive",
-     "edicion": "española",
-     "precio": 7.95,
-     "canal": "retro",
-     "plataforma": "Mega Drive",
-     "url": "https://www.awin1.com/pclick.php?p=46680819897&a=1306523&m=106903",
-     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=216304",
-     "imagen": "https://images.todoconsolas.com/specific_photos/1600/282276-specific_photo1.jpg?20261106123323",
-     "categoria": "Videojuego"
-    },
-    {
-     "id": "PO62296",
-     "nombre": "Menacer 6 Juegos Mega Drive",
-     "edicion": "española",
-     "precio": 7.95,
-     "canal": "retro",
-     "plataforma": "Mega Drive",
-     "url": "https://www.awin1.com/pclick.php?p=41738926652&a=1306523&m=106903",
-     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=59314",
-     "imagen": "https://images.todoconsolas.com/specific_photos/1600/76659-specific_photo1.jpg?20210907115422",
-     "categoria": "Videojuego"
-    },
-    {
-     "id": "PO237552",
-     "nombre": "El Libro de la Selva Mega Drive",
-     "edicion": "alemana",
-     "precio": 9.95,
-     "canal": "retro",
-     "plataforma": "Mega Drive",
-     "url": "https://www.awin1.com/pclick.php?p=44636360600&a=1306523&m=106903",
-     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=200969",
-     "imagen": "https://images.todoconsolas.com/specific_photos/1600/266179-specific_photo1.jpg?20260428102731",
-     "categoria": "Videojuego"
-    },
-    {
-     "id": "PO33450",
-     "nombre": "Aquatic Games Mega Drive",
-     "edicion": "española",
-     "precio": 7.95,
-     "canal": "retro",
-     "plataforma": "Mega Drive",
-     "url": "https://www.awin1.com/pclick.php?p=46680818601&a=1306523&m=106903",
-     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=51364",
-     "imagen": "https://images.todoconsolas.com/specific_photos/1600/44950-specific_photo1.jpg?20210505123949",
+     "plataforma": "N64",
+     "url": "https://www.awin1.com/pclick.php?p=45231898964&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=1982",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/?",
      "categoria": "Videojuego"
     }
    ]
