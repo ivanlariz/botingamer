@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Beep",
+  "id_tienda": "76518",
+  "titulo": "Teclado Gaming Razer Huntsman V3 Pro Mini",
+  "precio": 179.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-76518)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Frz03-04970100-r3m1-teclado-razer-huntsman-v3-pro--usa---rz03-04970100-r3m1-)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4418085/RZ03-04970100-R3M1_IMG_DEF.jpg?v=639255786862770000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8887910073186",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7aa1107d",
+  "slug": "teclado-gaming-razer-huntsman-v3-pro-mini-7aa1107d",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4418085/RZ03-04970100-R3M1_IMG_DEF.jpg?v=639255786862770000"
+  ],
+  "precio_ref": 285.33,
+  "ref": "tienda",
+  "descuento": 37,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    285.33
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.242594+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 105.34,
+  "puntos": 172.7,
+  "publicado": "2026-12-31T12:48:39.094378+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "65416",
   "titulo": "Nioh Collection",
@@ -18949,32 +18986,5 @@
   "ahorro": 7.5,
   "puntos": 83.5,
   "publicado": "2026-12-15T17:18:55.989954+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "82182",
-  "titulo": "Valis: The Fantasm Soldier Collection III",
-  "precio": 54.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-82182)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fvalis-the-fantasm-soldier-collection-iii%2F82182)",
-  "precio_antes": 99.95,
-  "imagen": "https://static.xtralife.com/conversions/3MC1-NJWX465576-fullhd_w1920_h1080_q75-valisswitch-1698229305.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "4589889290451",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f7c848dd",
-  "slug": "valis-the-fantasm-soldier-collection-iii-f7c848dd",
-  "precio_ref": 99.95,
-  "ref": "pvp",
-  "descuento": 45,
-  "minimo_historico": false,
-  "visto": "2026-12-15T05:53:05.804537+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 45.0,
-  "puntos": 172.3,
-  "publicado": "2026-12-15T17:03:38.779643+01:00"
  }
 ]
