@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-31T19:03:20.315802+00:00",
+ "cuando": "2026-12-31T19:18:31.582315+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 750,
-   "anuncios": 79
+   "mediana": 722,
+   "anuncios": 78
+  },
+  "PS5 Digital": {
+   "mediana": 640,
+   "anuncios": 20
   },
   "PS5 Pro": {
    "mediana": 1100,
    "anuncios": 7
-  },
-  "PS5 Digital": {
-   "mediana": 628,
-   "anuncios": 20
   }
  },
  "anuncios": {
@@ -8345,6 +8345,21 @@
    "subido": 1798732129623,
    "segunda_mano": true,
    "detectado": "2026-12-31T18:50:19.803616+00:00"
+  },
+  "e657mq1v1kjo": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "e657mq1v1kjo",
+   "titulo": "PS5 (PlayStation 5) Edición Digital + GTA 6",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-edicion-digital---gta-6-1339947496",
+   "ciudad": "L'Hospitalet de Llobregat",
+   "valoraciones": 23,
+   "ventas": 18,
+   "nota": null,
+   "subido": 1798743460637,
+   "segunda_mano": true,
+   "detectado": "2026-12-31T19:18:31.582315+00:00"
   }
  }
 }
