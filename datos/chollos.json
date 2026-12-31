@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "9006113009108",
+  "titulo": "Warhammer: The End Times Vermintide PS4 (SP)",
+  "precio": 12.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546407&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/200614-specific_photo1.jpg?20260304135900",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "9006113009108",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "46da70bd",
+  "slug": "warhammer-the-end-times-vermintide-ps4-sp-46da70bd",
+  "fotos": [
+   "https://assets.wakkap.com/image/60614101a19e371718b0b393/warhammer-the-end-times-vermintide-pc.jpg"
+  ],
+  "precio_ref": 35.5,
+  "ref": "tienda",
+  "descuento": 64,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    35.5
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-30T22:51:02.000259+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 22.55,
+  "puntos": 202.2,
+  "publicado": "2026-12-31T09:50:08.217817+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "114360",
   "titulo": "Nioh 3",
@@ -12000,43 +12037,6 @@
   "ahorro": 16.89,
   "puntos": 138.4,
   "publicado": "2026-12-23T23:53:35.550869+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "9006113009108",
-  "titulo": "Warhammer: The End Times Vermintide PS4 (SP)",
-  "precio": 12.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546407&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/200614-specific_photo1.jpg?20260304135900",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "9006113009108",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "46da70bd",
-  "slug": "warhammer-the-end-times-vermintide-ps4-sp-46da70bd",
-  "fotos": [
-   "https://assets.wakkap.com/image/60614101a19e371718b0b393/warhammer-the-end-times-vermintide-pc.jpg"
-  ],
-  "precio_ref": 35.5,
-  "ref": "tienda",
-  "descuento": 64,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    35.5
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T19:03:38.474569+00:00",
-  "desde": "2026-12-22",
-  "ahorro": 22.55,
-  "puntos": 202.2,
-  "publicado": "2026-12-23T23:48:37.433075+01:00"
  },
  {
   "tienda": "MediaMarkt",
