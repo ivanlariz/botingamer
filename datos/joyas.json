@@ -87,7 +87,7 @@
  },
  "pv_66daf045e5337400102661a6": {
   "min": 39.9,
-  "stock": true,
+  "stock": false,
   "aviso": ""
  },
  "pv_66a125a986269a53bf1305e4": {
@@ -6932,8 +6932,8 @@
  },
  "pv_67645473b4db444932edbad0": {
   "min": 54.9,
-  "stock": false,
-  "aviso": ""
+  "stock": true,
+  "aviso": "2026-12-31"
  },
  "pv_6773ecb242023900108b5e68": {
   "min": 69.9,
@@ -7022,8 +7022,8 @@
  },
  "pv_679a4c60674d7d00127e1e53": {
   "min": 59.9,
-  "stock": false,
-  "aviso": ""
+  "stock": true,
+  "aviso": "2026-12-31"
  },
  "pv_679a60fe674d7d00127e1ed1": {
   "min": 49.9,
@@ -9092,7 +9092,7 @@
  },
  "pv_69025b0eb1894a00109627fc": {
   "min": 64.9,
-  "stock": true,
+  "stock": false,
   "aviso": ""
  },
  "pv_69032fd9b1894a0010962dc0": {
@@ -10432,8 +10432,8 @@
  },
  "pv_6a0c5e4a58b7c3001687616d": {
   "min": 34.9,
-  "stock": false,
-  "aviso": ""
+  "stock": true,
+  "aviso": "2026-12-31"
  },
  "pv_6ab28ef3ec63254418332619": {
   "min": 59.9,
@@ -11037,13 +11037,13 @@
  },
  "pv_6aa91bc5ec632520e0332174": {
   "min": 69.9,
-  "stock": false,
-  "aviso": ""
+  "stock": true,
+  "aviso": "2026-12-31"
  },
  "pv_6aa91be9ec632520e0332177": {
   "min": 69.9,
-  "stock": false,
-  "aviso": ""
+  "stock": true,
+  "aviso": "2026-12-31"
  },
  "pv_6aa945117af15d3f8d599bde": {
   "min": 89.9,
@@ -11072,8 +11072,8 @@
  },
  "pv_6ab28e6c3c93973f6d3943b5": {
   "min": 84.9,
-  "stock": false,
-  "aviso": ""
+  "stock": true,
+  "aviso": "2026-12-31"
  },
  "pv_6ab297e33c93973f6d39476f": {
   "min": 89.9,
@@ -11632,7 +11632,7 @@
  },
  "variant_01M90MV3DV81XG3SC6ZQ7QNKC2": {
   "min": 84.9,
-  "stock": true,
+  "stock": false,
   "aviso": ""
  },
  "_dia": {
@@ -11859,5 +11859,29 @@
   "stock": true,
   "aviso": "2026-12-30",
   "desde": "2026-12-30"
+ },
+ "variant_01MB13WQAAHF2QHVYH4X09GREA": {
+  "min": 46.9,
+  "stock": true,
+  "aviso": "2026-12-31",
+  "desde": "2026-12-31"
+ },
+ "variant_01MB12TJ017DQT106QQEHVKACB": {
+  "min": 79.9,
+  "stock": true,
+  "aviso": "2026-12-31",
+  "desde": "2026-12-31"
+ },
+ "variant_01MB15YS4YB2YTGHWV6QJS4GRM": {
+  "min": 44.9,
+  "stock": true,
+  "aviso": "2026-12-31",
+  "desde": "2026-12-31"
+ },
+ "variant_01MB15YS4YM5AE3RSBGJ2X7AGX": {
+  "min": 84.9,
+  "stock": true,
+  "aviso": "2026-12-31",
+  "desde": "2026-12-31"
  }
 }

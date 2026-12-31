@@ -84,6 +84,20 @@
   "principal_tambien": false
  },
  {
+  "id": "variant_01MB13WQAAHF2QHVYH4X09GREA",
+  "desde": "2026-12-31",
+  "nombre": "Like a Dragon Gaiden The Man Who Erased His Name - PS5 - Japan",
+  "precio": 46.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47335759074&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/64e4e597b5203b001064e945/like-a-dragon-gaiden-the-man-who-erased-his-name-733543-9.webp",
+  "etiquetas": [
+   "Importación Japón"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
   "id": "variant_01MAM14GAY09P7YYTKR2EX158Y",
   "desde": "2026-12-30",
   "nombre": "Dead or School - NSW - Japan",
@@ -98,20 +112,6 @@
   "principal_tambien": false
  },
  {
-  "id": "variant_01MABYCRF4W3K3CAZWFVHH68VR",
-  "desde": "2026-12-30",
-  "nombre": "Changeable Guardian Estique - Nintendo Switch - Japan",
-  "precio": 44.9,
-  "stock": true,
-  "url": "https://www.awin1.com/pclick.php?p=47329330613&a=1306523&m=17091",
-  "imagen": "https://assets.wakkap.com/changeable-guardian-estique-898729.12%20(1)-01MABYBSWHX5AGMQ0RSD6GHBKE.webp",
-  "etiquetas": [
-   "Importación Japón"
-  ],
-  "retro": false,
-  "principal_tambien": false
- },
- {
   "id": "variant_01MA483RT9G9TRJYD8QE02MWT2",
   "desde": "2026-12-30",
   "nombre": "Shikhondo Blue Pieta - NS2 - Limited Edition - Asia",
@@ -119,6 +119,21 @@
   "stock": true,
   "url": "https://www.awin1.com/pclick.php?p=47329330562&a=1306523&m=17091",
   "imagen": "https://assets.wakkap.com/shikhondo-blue-pieta-cover-english-921313.11%20(1)-01MA47YCW008DZETG9A6SE8G0V.webp",
+  "etiquetas": [
+   "Edición limitada",
+   "Importación Asia"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01MB12TJ017DQT106QQEHVKACB",
+  "desde": "2026-12-31",
+  "nombre": "Tumblepop Memories - NSW - Limited Edition - Asia",
+  "precio": 79.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47335759082&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/6aa13b451c6b690010627956/tumblepop-memories-cover-english-930781-5.webp",
   "etiquetas": [
    "Edición limitada",
    "Importación Asia"
@@ -564,20 +579,6 @@
    "Importación"
   ],
   "retro": false,
-  "principal_tambien": false
- },
- {
-  "id": "pv_6ad78b044413b2786366bdb4",
-  "desde": "",
-  "nombre": "Darius Extra Version Strictly Limited Games - Mega Drive - UK",
-  "precio": 69.9,
-  "stock": true,
-  "url": "https://www.awin1.com/pclick.php?p=46998489216&a=1306523&m=17091",
-  "imagen": "https://assets.wakkap.com/image/6ad78b034413b2786366bdb3/dcr-darius-extra-version-megadrive-mg-limited-edition-physical-copy-box-art-2d-1800x1800.webp",
-  "etiquetas": [
-   "Strictly Limited"
-  ],
-  "retro": true,
   "principal_tambien": false
  }
 ]

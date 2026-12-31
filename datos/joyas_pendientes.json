@@ -1,111 +1,5 @@
 [
  {
-  "id": "pv_69f3208920478e5e235d34b1",
-  "tipo": "stock",
-  "canal": "principal",
-  "nombre": "Kejora - NSW - Asia",
-  "precio": 44.9,
-  "stock": true,
-  "url": "https://www.awin1.com/pclick.php?p=46998488344&a=1306523&m=17091",
-  "imagen": "https://assets.wakkap.com/image/69f3208820478e5e235d34b0/kejora-multilanguage-cover-english-900797-8.webp",
-  "etiquetas": [
-   "Importación Asia"
-  ],
-  "retro": false,
-  "principal_tambien": false
- },
- {
-  "id": "pv_6a1ed10f58b7c3759087615f",
-  "tipo": "stock",
-  "canal": "principal",
-  "nombre": "Kejora - PS5 - Asia",
-  "precio": 44.9,
-  "stock": true,
-  "url": "https://www.awin1.com/pclick.php?p=46998488345&a=1306523&m=17091",
-  "imagen": "https://assets.wakkap.com/image/69f3208820478e5e235d34b0/kejora-multilanguage-cover-english-900797-8.webp",
-  "etiquetas": [
-   "Importación Asia"
-  ],
-  "retro": false,
-  "principal_tambien": false
- },
- {
-  "id": "pv_6ae365d0683f140010d32239",
-  "tipo": "stock",
-  "canal": "principal",
-  "nombre": "inKONBINI One Store Many Stories - NS2 - Collectors Edition",
-  "precio": 79.9,
-  "stock": true,
-  "url": "https://www.awin1.com/pclick.php?p=46998489265&a=1306523&m=17091",
-  "imagen": "https://assets.wakkap.com/image/6ae3638343a0a89ad382fd53/inkonbini-1080p-glamshot-esp.jpg",
-  "etiquetas": [
-   "Edición coleccionista"
-  ],
-  "retro": false,
-  "principal_tambien": false
- },
- {
-  "id": "variant_01MAHFSEG90AJRCNQKYC4FGB8K",
-  "tipo": "nueva",
-  "canal": "principal",
-  "nombre": "Schildmaid MX - NSW - Limited Edition - Asia",
-  "precio": 59.9,
-  "stock": true,
-  "url": "https://www.awin1.com/pclick.php?p=47329330549&a=1306523&m=17091",
-  "imagen": "https://assets.wakkap.com/image/686bc49b694f520016759734/schildmaid-mx-multilanguage-875157-11.webp",
-  "etiquetas": [
-   "Edición limitada",
-   "Importación Asia"
-  ],
-  "retro": false,
-  "principal_tambien": false
- },
- {
-  "id": "variant_01M9X6V7CYKAA0WRC63Y19XSFZ",
-  "tipo": "nueva",
-  "canal": "principal",
-  "nombre": "9 Years of Shadows - Nintendo Switch - Collectors Edition",
-  "precio": 69.9,
-  "stock": true,
-  "url": "https://www.awin1.com/pclick.php?p=47329330551&a=1306523&m=17091",
-  "imagen": "https://assets.wakkap.com/image/68d40460a7a8eb3f5287ca49/9yearsofshadows-standard-glamshot-1440p-esp.png",
-  "etiquetas": [
-   "Edición coleccionista"
-  ],
-  "retro": false,
-  "principal_tambien": false
- },
- {
-  "id": "variant_01MAHWQG5VF93V248XNCDQ9XRN",
-  "tipo": "nueva",
-  "canal": "principal",
-  "nombre": "Starsand - Nintendo Switch - USA",
-  "precio": 29.9,
-  "stock": true,
-  "url": "https://www.awin1.com/pclick.php?p=47329330554&a=1306523&m=17091",
-  "imagen": "https://assets.wakkap.com/image/691eed9a12edd958295661e5/71cfbvhweul--ac-sl1500--1.jpg",
-  "etiquetas": [
-   "Importación USA"
-  ],
-  "retro": false,
-  "principal_tambien": false
- },
- {
-  "id": "variant_01MAH84F5AF4K4HBFAJPZ3RMDG",
-  "tipo": "nueva",
-  "canal": "principal",
-  "nombre": "Fate EXTRA Record - NSW - Limited Edition",
-  "precio": 94.9,
-  "stock": true,
-  "url": "https://www.awin1.com/pclick.php?p=47329330557&a=1306523&m=17091",
-  "imagen": "https://assets.wakkap.com/image/6a9a86c1fb9071956ed943fd/ps5-packshot-fate-pegi.png",
-  "etiquetas": [
-   "Edición limitada"
-  ],
-  "retro": false,
-  "principal_tambien": false
- },
- {
   "id": "variant_01MAH84F5BNCNKRQ62GHEB4KHF",
   "tipo": "nueva",
   "canal": "principal",
@@ -409,5 +303,158 @@
   "retro": false,
   "principal_tambien": false,
   "antes": 79.9
+ },
+ {
+  "id": "variant_01MB13WQAAHF2QHVYH4X09GREA",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Like a Dragon Gaiden The Man Who Erased His Name - PS5 - Japan",
+  "precio": 46.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47335759074&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/64e4e597b5203b001064e945/like-a-dragon-gaiden-the-man-who-erased-his-name-733543-9.webp",
+  "etiquetas": [
+   "Importación Japón"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "pv_67645473b4db444932edbad0",
+  "tipo": "stock",
+  "canal": "principal",
+  "nombre": "BSO Xenoblade Chronicles X - Merchan - Japan",
+  "precio": 54.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998485897&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/67645473b4db444932edbacf/xenobladex-original-soundtrack-413471-1.webp",
+  "etiquetas": [
+   "Importación Japón"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "pv_679a4c60674d7d00127e1e53",
+  "tipo": "stock",
+  "canal": "principal",
+  "nombre": "Shin Chan Me and the Professor on Summer Vacation - NSW - USA",
+  "precio": 59.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998485989&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/679a4c60674d7d00127e1e52/shin-chan-summer-vaction-lrg-nsw-bf450e88-2df1-4259-aa40-a34585eced71-1.webp",
+  "etiquetas": [
+   "Importación USA"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "pv_6a0c5e4a58b7c3001687616d",
+  "tipo": "stock",
+  "canal": "principal",
+  "nombre": "Solateria - NSW - Asia",
+  "precio": 34.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998488429&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/6a0c5e4a58b7c3001687616c/solateria-multilanguage-cover-english-930357-8.webp",
+  "etiquetas": [
+   "Importación Asia"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01MB12TJ017DQT106QQEHVKACB",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Tumblepop Memories - NSW - Limited Edition - Asia",
+  "precio": 79.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47335759082&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/6aa13b451c6b690010627956/tumblepop-memories-cover-english-930781-5.webp",
+  "etiquetas": [
+   "Edición limitada",
+   "Importación Asia"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "pv_6aa91bc5ec632520e0332174",
+  "tipo": "stock",
+  "canal": "principal",
+  "nombre": "Profesor Layton y el Nuevo Mundo A Vapor - NSW - Japan",
+  "precio": 69.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998489007&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/6aa91bc4ec632520e0332173/professor-layton-and-the-new-world-of-steam-multilanguage-746561-8.webp",
+  "etiquetas": [
+   "Importación Japón"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "pv_6aa91be9ec632520e0332177",
+  "tipo": "stock",
+  "canal": "principal",
+  "nombre": "Profesor Layton y el Nuevo Mundo A Vapor - NS2 - Japan",
+  "precio": 69.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998489008&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/6aa91bc4ec632520e0332173/professor-layton-and-the-new-world-of-steam-multilanguage-746561-8.webp",
+  "etiquetas": [
+   "Importación Japón"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "pv_6ab28e6c3c93973f6d3943b5",
+  "tipo": "stock",
+  "canal": "principal",
+  "nombre": "Vinilo Final Fantasy X LP Set Eternal Calm Limited Edition - Merchan - Japan",
+  "precio": 99.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998489035&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/6ab28e6b3c93973f6d3943b4/final-fantasy-x-lp-vinyl-set-eternal-calm-limited-edition-viny-928165-1.webp",
+  "etiquetas": [
+   "Edición limitada",
+   "Importación Japón"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01MB15YS4YB2YTGHWV6QJS4GRM",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Shikhondo Blue Pieta - NSW - Asia",
+  "precio": 44.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47335759083&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/shikhondo-blue-pieta-cover-english-921313.11%20(1)-01MA47YCW008DZETG9A6SE8G0V.webp",
+  "etiquetas": [
+   "Importación Asia"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01MB15YS4YM5AE3RSBGJ2X7AGX",
+  "tipo": "nueva",
+  "canal": "principal",
+  "nombre": "Shikhondo Blue Pieta - NSW - Limited Edition - Asia",
+  "precio": 84.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47335759084&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/shikhondo-blue-pieta-cover-english-921313.11%20(1)-01MA47YCW008DZETG9A6SE8G0V.webp",
+  "etiquetas": [
+   "Edición limitada",
+   "Importación Asia"
+  ],
+  "retro": false,
+  "principal_tambien": false
  }
 ]
