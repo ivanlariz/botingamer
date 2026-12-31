@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3391892020458",
+  "titulo": "Sword Art Online Last Recollection PS4 (UK)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43199614277&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/252017-specific_photo1.jpg?20260311105333",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "3391892020458",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b6a23250",
+  "slug": "sword-art-online-last-recollection-ps4-uk-b6a23250",
+  "fotos": [
+   "https://static.xtralife.com/conversions/Y3C6-08W5587264-fullhd_w1920_h1080_q75-sword-art-online-last-recollection-cover-1728570976.png"
+  ],
+  "precio_ref": 42.95,
+  "ref": "tienda",
+  "descuento": 54,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    42.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T22:50:04.699108+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 23.0,
+  "puntos": 171.6,
+  "publicado": "2026-12-31T23:50:06.185878+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "21211",
   "titulo": "Volante TMX Force Feedback Thrustmaster XOne/XS/PC",
@@ -12128,43 +12165,6 @@
   "ahorro": 24.86,
   "puntos": 139.9,
   "publicado": "2026-12-25T09:03:30.939299+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3391892020458",
-  "titulo": "Sword Art Online Last Recollection PS4 (UK)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=43199614277&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/252017-specific_photo1.jpg?20260311105333",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "3391892020458",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b6a23250",
-  "slug": "sword-art-online-last-recollection-ps4-uk-b6a23250",
-  "fotos": [
-   "https://static.xtralife.com/conversions/Y3C6-08W5587264-fullhd_w1920_h1080_q75-sword-art-online-last-recollection-cover-1728570976.png"
-  ],
-  "precio_ref": 42.95,
-  "ref": "tienda",
-  "descuento": 54,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    42.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-24T19:19:07.456749+00:00",
-  "desde": "2026-12-22",
-  "ahorro": 23.0,
-  "puntos": 171.6,
-  "publicado": "2026-12-24T23:48:57.022562+01:00"
  },
  {
   "tienda": "Xtralife",
