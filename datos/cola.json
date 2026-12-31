@@ -1,45 +1,53 @@
 [
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3701529503016",
-  "titulo": "Alfred Hitchcock Vertigo Limited Edition PS4 (SP)",
-  "precio": 17.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41285807598&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/156612-specific_photo1.jpg?20261202091346",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "3701529503016",
+  "tienda": "Xtralife",
+  "id_tienda": "90209",
+  "titulo": "LEGO Horizon Adventures",
+  "precio": 11.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-90209)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flego-horizon-adventures%2F90209)",
+  "precio_antes": 36.95,
+  "imagen": "https://static.xtralife.com/conversions/4MC6-D04Q585031-fullhd_w1920_h1080_q75-ps5legohorizonadventures-1727856741.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "0711719584698",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "c4e5f2f0",
-  "slug": "alfred-hitchcock-vertigo-limited-edition-ps4-sp-c4e5f2f0",
+  "clave": "a9ab5f26",
+  "slug": "lego-horizon-adventures-a9ab5f26",
   "fotos": [
-   "https://static.xtralife.com/conversions/PJCN-MP63415604-fullhd_w1920_h1080_q75-alfredhitchcocklimitadaps4-1664293437.png"
+   "https://assets.wakkap.com/image/66fc021835ee221d1e916109/ps5-lha-pksht-ft-rgb-es-240918-1.jpg",
+   "https://images.todoconsolas.com/specific_photos/1600/216609-specific_photo1.jpg?20260715110120"
   ],
-  "precio_ref": 44.95,
-  "ref": "tienda",
-  "descuento": 60,
-  "tienda_ref": "Xtralife",
+  "precio_ref": 36.95,
+  "ref": "pvp",
+  "descuento": 68,
   "otras": [
    [
-    "Xtralife",
-    44.95
+    "TodoConsolas",
+    15.95
+   ],
+   [
+    "Wakkap",
+    22.9
    ]
   ],
-  "minimo_historico": false,
-  "visto": "2026-12-31T08:33:26.534228+00:00",
-  "desde": "2026-12-22",
+  "minimo_historico": true,
+  "visto": "2026-12-31T09:33:24.395352+00:00",
+  "desde": "2026-12-24",
   "historial": [
    [
-    "2026-12-22",
-    17.95
+    "2026-12-04",
+    36.95
+   ],
+   [
+    "2026-12-24",
+    11.99
    ]
   ],
-  "ahorro": 27.0,
-  "puntos": 199.9
+  "ahorro": 24.96,
+  "puntos": 221.4
  },
  {
   "tienda": "Xtralife",
@@ -19621,6 +19629,38 @@
    [
     "2026-12-22",
     39.95
+   ]
+  ],
+  "ahorro": 20.0,
+  "puntos": 100.5
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "65576",
+  "titulo": "Auriculares Gaming F.R.E.Q. 4 Negros",
+  "precio": 39.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-65576)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fauriculares-gaming-freq-4-negros%2F65576)",
+  "precio_antes": 59.99,
+  "imagen": "https://static.xtralife.com/conversions/0MCD-154K309071-fullhd_w1920_h1080_q75-auricularesfreq401-1612874145.png",
+  "categoria": "Accesorios",
+  "plataforma": "PC",
+  "ean": "4897093960207",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "77b0bed4",
+  "slug": "auriculares-gaming-f-r-e-q-4-negros-77b0bed4",
+  "precio_ref": 59.99,
+  "ref": "pvp",
+  "descuento": 33,
+  "minimo_historico": false,
+  "visto": "2026-12-31T09:33:24.213223+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    39.99
    ]
   ],
   "ahorro": 20.0,
@@ -101530,71 +101570,6 @@
    ]
   ],
   "ahorro": 4.0,
-  "puntos": 24.1
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1606033",
-  "titulo": "Funda Nintendo Switch 2 - Turtle Beach PLAYTREK TRAVEL CASE REVEAL TBA-8202-55, 2, Donkey Kong",
-  "precio": 18.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1606033)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_funda-nintendo-switch-2-turtle-beach-playtrek-travel-case-reveal-tba-8202-55-nintendo-switch-2-donkey-kong-1606033.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166174388/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "0840454402421",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "bd056dd6",
-  "slug": "funda-nintendo-switch-2-turtle-beach-playtrek-travel-case-re-bd056dd6",
-  "fotos": [
-   "https://static.xtralife.com/conversions/60CN-8P2M673607-fullhd_w1920_h1080_q75-funda-deluxe-travel-case-donkey-kong-portada-1763390743.png"
-  ],
-  "precio_ref": 22.49,
-  "ref": "historial",
-  "descuento": 16,
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-31T09:18:37.330095+00:00",
-  "desde": "2026-12-31",
-  "historial": [
-   [
-    "2026-12-04",
-    18.99
-   ],
-   [
-    "2026-12-05",
-    24.99
-   ],
-   [
-    "2026-12-07",
-    22.99
-   ],
-   [
-    "2026-12-13",
-    19.0
-   ],
-   [
-    "2026-12-15",
-    22.99
-   ],
-   [
-    "2026-12-21",
-    21.99
-   ],
-   [
-    "2026-12-31",
-    18.99
-   ]
-  ],
-  "ahorro": 3.5,
   "puntos": 24.1
  },
  {
