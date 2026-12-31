@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-31T11:48:16.673346+00:00",
+ "cuando": "2026-12-31T12:03:28.572981+00:00",
  "mercado": {
+  "PS5 Digital": {
+   "mediana": 700,
+   "anuncios": 25
+  },
   "PS5 con lector": {
-   "mediana": 654,
-   "anuncios": 74
+   "mediana": 700,
+   "anuncios": 76
   },
   "PS5 Pro": {
-   "mediana": 1000,
-   "anuncios": 9
-  },
-  "PS5 Digital": {
-   "mediana": 650,
-   "anuncios": 22
+   "mediana": 950,
+   "anuncios": 5
   }
  },
  "anuncios": {
@@ -8141,7 +8141,8 @@
    "nota": null,
    "subido": 1798671609649,
    "segunda_mano": true,
-   "detectado": "2026-12-31T05:03:30.112287+00:00"
+   "detectado": "2026-12-31T05:03:30.112287+00:00",
+   "fuera": "2026-12-31T12:03:28.572981+00:00"
   },
   "ejkp2m91xqzx": {
    "tienda": "Wallapop",
@@ -8279,6 +8280,81 @@
    "subido": 1798712232191,
    "segunda_mano": true,
    "detectado": "2026-12-31T10:50:22.598518+00:00"
+  },
+  "v6gompeyw7je": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "v6gompeyw7je",
+   "titulo": "Consola PlayStation 5 (PS5) con mando y juegos",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-mando-y-juegos-1339847288",
+   "ciudad": "Marratxí",
+   "valoraciones": 9,
+   "ventas": 6,
+   "nota": null,
+   "subido": 1798718148052,
+   "segunda_mano": true,
+   "detectado": "2026-12-31T12:03:28.572981+00:00"
+  },
+  "w67x8vk2qyjx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67x8vk2qyjx",
+   "titulo": "Consola Sony PlayStation 5 (PS5) con FC27",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-con-fc27-1339846828",
+   "ciudad": "Pamplona/Iruña",
+   "valoraciones": 32,
+   "ventas": 39,
+   "nota": null,
+   "subido": 1798718047318,
+   "segunda_mano": true,
+   "detectado": "2026-12-31T12:03:28.572981+00:00"
+  },
+  "qzm7gmp8rozv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "qzm7gmp8rozv",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1339845056",
+   "ciudad": "Yurre/Ihurre",
+   "valoraciones": 12,
+   "ventas": 15,
+   "nota": null,
+   "subido": 1798717664140,
+   "segunda_mano": true,
+   "detectado": "2026-12-31T12:03:28.572981+00:00"
+  },
+  "vjr4ye1rvl6k": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "vjr4ye1rvl6k",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1339838519",
+   "ciudad": "Sant Vicent del Raspeig",
+   "valoraciones": 137,
+   "ventas": 156,
+   "nota": null,
+   "subido": 1798716301304,
+   "segunda_mano": true,
+   "detectado": "2026-12-31T12:03:28.572981+00:00"
+  },
+  "ejkp2mevk1zx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "ejkp2mevk1zx",
+   "titulo": "PS5 Pro-PlayStation 5 Pro 2TB",
+   "precio": 950.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-pro-2tb-1339834295",
+   "ciudad": "Sierra de Yeguas",
+   "valoraciones": 6,
+   "ventas": 0,
+   "nota": null,
+   "subido": 1798715429693,
+   "segunda_mano": true,
+   "detectado": "2026-12-31T12:03:28.572981+00:00"
   }
  }
 }
