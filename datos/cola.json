@@ -1,63 +1,5 @@
 [
  {
-  "tienda": "Xtralife",
-  "id_tienda": "114360",
-  "titulo": "Nioh 3",
-  "precio": 19.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-114360)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fnioh-3%2F114360)",
-  "precio_antes": 74.95,
-  "imagen": "https://static.xtralife.com/conversions/ZJC8-2J3R723936-fullhd_w1920_h1080_q75-ps5nioh3-1793636484.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5060327538018",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "48c800ee",
-  "slug": "nioh-3-48c800ee",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_189339437/fee_1500_1500_png",
-   "https://assets.wakkap.com/image/695e44d36c4ed90012e1ba82/61em8allckl--ac-.jpg"
-  ],
-  "precio_ref": 74.95,
-  "ref": "pvp",
-  "descuento": 73,
-  "otras": [
-   [
-    "MediaMarkt",
-    24.9
-   ],
-   [
-    "TodoConsolas",
-    29.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-31T08:18:27.416751+00:00",
-  "desde": "2026-12-24",
-  "historial": [
-   [
-    "2026-12-04",
-    19.95
-   ],
-   [
-    "2026-12-07",
-    74.95
-   ],
-   [
-    "2026-12-21",
-    24.95
-   ],
-   [
-    "2026-12-24",
-    19.95
-   ]
-  ],
-  "ahorro": 55.0,
-  "puntos": 293.9
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "9006113009108",
   "titulo": "Warhammer: The End Times Vermintide PS4 (SP)",
@@ -98,6 +40,48 @@
   ],
   "ahorro": 22.55,
   "puntos": 202.2
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3701529503016",
+  "titulo": "Alfred Hitchcock Vertigo Limited Edition PS4 (SP)",
+  "precio": 17.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41285807598&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/156612-specific_photo1.jpg?20261202091346",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "3701529503016",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c4e5f2f0",
+  "slug": "alfred-hitchcock-vertigo-limited-edition-ps4-sp-c4e5f2f0",
+  "fotos": [
+   "https://static.xtralife.com/conversions/PJCN-MP63415604-fullhd_w1920_h1080_q75-alfredhitchcocklimitadaps4-1664293437.png"
+  ],
+  "precio_ref": 44.95,
+  "ref": "tienda",
+  "descuento": 60,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    44.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T08:33:26.534228+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
+    17.95
+   ]
+  ],
+  "ahorro": 27.0,
+  "puntos": 199.9
  },
  {
   "tienda": "Xtralife",
