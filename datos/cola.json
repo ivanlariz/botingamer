@@ -1,53 +1,45 @@
 [
  {
-  "tienda": "Xtralife",
-  "id_tienda": "90209",
-  "titulo": "LEGO Horizon Adventures",
-  "precio": 11.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-90209)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flego-horizon-adventures%2F90209)",
-  "precio_antes": 36.95,
-  "imagen": "https://static.xtralife.com/conversions/4MC6-D04Q585031-fullhd_w1920_h1080_q75-ps5legohorizonadventures-1727856741.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "0711719584698",
+  "tienda": "TodoConsolas",
+  "id_tienda": "5051893239942",
+  "titulo": "LEGO Star Wars: La Saga Skywalker Xbox One (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547340&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/119494-specific_photo1.jpg?20220412100312",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox One",
+  "ean": "5051893239942",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "a9ab5f26",
-  "slug": "lego-horizon-adventures-a9ab5f26",
+  "clave": "bdba7281",
+  "slug": "lego-star-wars-la-saga-skywalker-xbox-one-sp-bdba7281",
   "fotos": [
-   "https://assets.wakkap.com/image/66fc021835ee221d1e916109/ps5-lha-pksht-ft-rgb-es-240918-1.jpg",
-   "https://images.todoconsolas.com/specific_photos/1600/216609-specific_photo1.jpg?20260715110120"
+   "https://assets.wakkap.com/image/61eab5bb3b30b5000fcb600f/xboslss-1-2.jpeg"
   ],
-  "precio_ref": 36.95,
-  "ref": "pvp",
-  "descuento": 68,
+  "precio_ref": 37.9,
+  "ref": "tienda",
+  "descuento": 61,
+  "tienda_ref": "Wakkap",
   "otras": [
    [
-    "TodoConsolas",
-    15.95
-   ],
-   [
     "Wakkap",
-    22.9
+    37.9
    ]
   ],
-  "minimo_historico": true,
-  "visto": "2026-12-31T09:33:24.395352+00:00",
-  "desde": "2026-12-24",
+  "minimo_historico": false,
+  "visto": "2026-12-31T09:49:20.467185+00:00",
+  "desde": "2026-12-22",
   "historial": [
    [
-    "2026-12-04",
-    36.95
-   ],
-   [
-    "2026-12-24",
-    11.99
+    "2026-12-22",
+    14.95
    ]
   ],
-  "ahorro": 24.96,
-  "puntos": 221.4
+  "ahorro": 22.95,
+  "puntos": 193.7
  },
  {
   "tienda": "Xtralife",
@@ -82085,62 +82077,6 @@
   "puntos": 37.2
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1606008",
-  "titulo": "Mando Nintendo Switch 2 - Turtle beach Afterglow™ Wired Controller, Compatible con Switch, Con cable, Translúcido",
-  "precio": 24.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1606008)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-nintendo-switch-2-turtle-beach-afterglowtm-wired-controller-compatible-con-nintendo-switch-con-cable-translucido-1606008.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_177512325/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "0840454402254",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ba7daaa8",
-  "slug": "mando-nintendo-switch-2-turtle-beach-afterglowtm-wired-contr-ba7daaa8",
-  "precio_ref": 30.99,
-  "ref": "historial",
-  "descuento": 19,
-  "minimo_historico": true,
-  "visto": "2026-12-30T21:33:28.462789+00:00",
-  "desde": "2026-12-29",
-  "historial": [
-   [
-    "2026-12-04",
-    31.99
-   ],
-   [
-    "2026-12-11",
-    34.9
-   ],
-   [
-    "2026-12-13",
-    28.84
-   ],
-   [
-    "2026-12-15",
-    34.9
-   ],
-   [
-    "2026-12-16",
-    30.99
-   ],
-   [
-    "2026-12-21",
-    27.99
-   ],
-   [
-    "2026-12-29",
-    24.99
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 37.0
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "5056635622259",
   "titulo": "The Rogue Prince of Persia PS5 (SP)",
@@ -82213,6 +82149,62 @@
    [
     "2026-12-14",
     24.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 37.0
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1606008",
+  "titulo": "Mando Nintendo Switch 2 - Turtle beach Afterglow™ Wired Controller, Compatible con Switch, Con cable, Translúcido",
+  "precio": 24.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1606008)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-nintendo-switch-2-turtle-beach-afterglowtm-wired-controller-compatible-con-nintendo-switch-con-cable-translucido-1606008.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_177512325/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "0840454402254",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ba7daaa8",
+  "slug": "mando-nintendo-switch-2-turtle-beach-afterglowtm-wired-contr-ba7daaa8",
+  "precio_ref": 30.99,
+  "ref": "historial",
+  "descuento": 19,
+  "minimo_historico": true,
+  "visto": "2026-12-31T09:49:20.379128+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-04",
+    31.99
+   ],
+   [
+    "2026-12-11",
+    34.9
+   ],
+   [
+    "2026-12-13",
+    28.84
+   ],
+   [
+    "2026-12-15",
+    34.9
+   ],
+   [
+    "2026-12-16",
+    30.99
+   ],
+   [
+    "2026-12-21",
+    27.99
+   ],
+   [
+    "2026-12-29",
+    24.99
    ]
   ],
   "ahorro": 6.0,
@@ -94632,7 +94624,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-30T21:33:28.482996+00:00",
+  "visto": "2026-12-31T09:49:20.376504+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -104921,48 +104913,6 @@
   "puntos": 20.9
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "45496314859",
-  "titulo": "Xenoblade Chronicles 2 Switch 2 (SP)",
-  "precio": 62.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=44989102127&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269888-specific_photo1.jpg?20260610095319",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch 2",
-  "ean": "0045496314859",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "03a3f767",
-  "slug": "xenoblade-chronicles-2-switch-2-sp-03a3f767",
-  "fotos": [
-   "https://static.xtralife.com/conversions/JQC0-829P705893-fullhd_w1920_h1080_q75-switch2xenobladechronicles2-1781075243.png"
-  ],
-  "precio_ref": 69.95,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    69.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T21:33:28.611061+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    62.95
-   ]
-  ],
-  "ahorro": 7.0,
-  "puntos": 20.8
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "105872",
   "titulo": "Cooking Companions - Premium Edition",
@@ -105639,6 +105589,48 @@
    ]
   ],
   "ahorro": 3.95,
+  "puntos": 20.8
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "45496314859",
+  "titulo": "Xenoblade Chronicles 2 Switch 2 (SP)",
+  "precio": 62.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44989102127&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269888-specific_photo1.jpg?20260610095319",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch 2",
+  "ean": "0045496314859",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "03a3f767",
+  "slug": "xenoblade-chronicles-2-switch-2-sp-03a3f767",
+  "fotos": [
+   "https://static.xtralife.com/conversions/JQC0-829P705893-fullhd_w1920_h1080_q75-switch2xenobladechronicles2-1781075243.png"
+  ],
+  "precio_ref": 69.95,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    69.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T09:49:20.487251+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
+    62.95
+   ]
+  ],
+  "ahorro": 7.0,
   "puntos": 20.8
  },
  {
