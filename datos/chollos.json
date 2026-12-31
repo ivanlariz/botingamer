@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Beep",
+  "id_tienda": "28601",
+  "titulo": "AURICULARES GAMING RAZER BLACKSHARK V2 X | BLANCO",
+  "precio": 44.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-28601)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Frz04-03240700-r3m1-raton-razer-basilisk-v2-x-blanco--rz04-03240700-r3m1-)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4846014/RZ04-03240700-R3M1_IMG_DEF.jpg?v=639340079045130000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8886419379836",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b80ba514",
+  "slug": "auriculares-gaming-razer-blackshark-v2-x-blanco-b80ba514",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4846014/RZ04-03240700-R3M1_IMG_DEF.jpg?v=639340079045130000"
+  ],
+  "precio_ref": 77.15,
+  "ref": "tienda",
+  "descuento": 42,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    77.15
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.245171+00:00",
+  "desde": "2026-12-28",
+  "ahorro": 32.16,
+  "puntos": 147.1,
+  "publicado": "2026-12-31T13:18:46.885982+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "60454",
   "titulo": "Ace Combat 7: Skies Unknown Edición Deluxe",
@@ -18959,32 +18996,5 @@
   "ahorro": 30.0,
   "puntos": 171.7,
   "publicado": "2026-12-15T17:36:08.423596+01:00"
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0F99Y2K4Z",
-  "titulo": "Tomb Raider IV-VI Remastered Starring Lara Croft - PS5",
-  "precio": 11.49,
-  "url_afiliado": "https://www.amazon.es/dp/B0F99Y2K4Z?tag=botingamer-21",
-  "precio_antes": 18.99,
-  "imagen": "https://m.media-amazon.com/images/I/81Xpne3O7VL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "56603335",
-  "slug": "tomb-raider-iv-vi-remastered-starring-lara-croft-ps5-56603335",
-  "precio_ref": 18.99,
-  "ref": "pvp",
-  "descuento": 39,
-  "minimo_historico": true,
-  "visto": "2026-12-15T06:35:53.789752+00:00",
-  "desde": "2026-12-15",
-  "ahorro": 7.5,
-  "puntos": 83.5,
-  "publicado": "2026-12-15T17:18:55.989954+01:00"
  }
 ]
