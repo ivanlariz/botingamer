@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-31T15:33:12.536141+00:00",
+ "cuando": "2026-12-31T15:48:37.778925+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 650,
+   "mediana": 662,
    "anuncios": 70
   },
   "PS5 Pro": {
-   "mediana": 1125,
-   "anuncios": 8
+   "mediana": 1200,
+   "anuncios": 9
   },
   "PS5 Digital": {
-   "mediana": 649,
-   "anuncios": 29
+   "mediana": 630,
+   "anuncios": 27
   }
  },
  "anuncios": {
@@ -8267,7 +8267,8 @@
    "nota": null,
    "subido": 1798718605367,
    "segunda_mano": true,
-   "detectado": "2026-12-31T13:03:40.164359+00:00"
+   "detectado": "2026-12-31T13:03:40.164359+00:00",
+   "fuera": "2026-12-31T15:48:37.778925+00:00"
   },
   "vjr4yex8446k": {
    "tienda": "Wallapop",
@@ -8419,6 +8420,51 @@
    "subido": 1798723718632,
    "segunda_mano": true,
    "detectado": "2026-12-31T14:50:17.943107+00:00"
+  },
+  "ejkp2m0klqzx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "ejkp2m0klqzx",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1339907823",
+   "ciudad": "Doña Violeta",
+   "valoraciones": 5,
+   "ventas": 4,
+   "nota": null,
+   "subido": 1798731769265,
+   "segunda_mano": true,
+   "detectado": "2026-12-31T15:48:37.778925+00:00"
+  },
+  "pzpd8kxvxmz3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pzpd8kxvxmz3",
+   "titulo": "Consola PlayStation 5 Slim nueva",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-slim-nueva-1339904774",
+   "ciudad": "San Luis de Sabinillas",
+   "valoraciones": 31,
+   "ventas": 17,
+   "nota": null,
+   "subido": 1798730974476,
+   "segunda_mano": true,
+   "detectado": "2026-12-31T15:48:37.778925+00:00"
+  },
+  "8z85v8pe8lz3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "8z85v8pe8lz3",
+   "titulo": "PlayStation 5 (PS5) Digital Edition",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-digital-edition-1339897694",
+   "ciudad": "Palencia",
+   "valoraciones": 6,
+   "ventas": 8,
+   "nota": null,
+   "subido": 1798729121642,
+   "segunda_mano": true,
+   "detectado": "2026-12-31T15:48:37.778925+00:00"
   }
  }
 }

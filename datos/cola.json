@@ -1,5 +1,47 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1540879",
+  "titulo": "PS4 WRC GENERATIONS",
+  "precio": 12.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1540879)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_ps4-wrc-generations-1540879.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_98077011/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS4",
+  "ean": "3665962018165",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "78164911",
+  "slug": "ps4-wrc-generations-78164911",
+  "fotos": [
+   "https://assets.wakkap.com/image/632c4b252dde720b34881453/ps4swrg.jpg"
+  ],
+  "precio_ref": 37.9,
+  "ref": "tienda",
+  "descuento": 66,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    37.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T15:48:49.851785+00:00",
+  "desde": "2026-12-24",
+  "historial": [
+   [
+    "2026-12-24",
+    12.99
+   ]
+  ],
+  "ahorro": 24.91,
+  "puntos": 214.8
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0HPJ1L1CD",
   "titulo": "BATTLEFIELD 6 GOTY EDITION | Xbox Series X|S - Código de descarga",
@@ -13977,60 +14019,6 @@
   ],
   "ahorro": 11.96,
   "puntos": 112.7
- },
- {
-  "tienda": "Beep",
-  "id_tienda": "79164",
-  "titulo": "Zone Evil Ryzen 5 5655G 16GB 1TB SSD RTX5050 Ordenador Gaming",
-  "precio": 1069.28,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-79164)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fcgr55655g1615050-zone-evil-ryzen-5-5655g-16gb-1tb-ssd-rtx5050-ordenador-gaming)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3355277/CGR55655G1615050_IMG_DEF.jpg?v=639003926333370000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "9507951774512",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4849cf6a",
-  "slug": "zone-evil-ryzen-5-5655g-16gb-1tb-ssd-rtx5050-ordenador-gamin-4849cf6a",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/3355277/CGR55655G1615050_IMG_DEF.jpg?v=639003926333370000"
-  ],
-  "precio_ref": 1342.66,
-  "ref": "tienda",
-  "descuento": 20,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    1342.66
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2026-12-31T11:19:23.248249+00:00",
-  "desde": "2026-12-30",
-  "historial": [
-   [
-    "2026-12-04",
-    1172.25
-   ],
-   [
-    "2026-12-12",
-    1217.33
-   ],
-   [
-    "2026-12-22",
-    1244.64
-   ],
-   [
-    "2026-12-30",
-    1069.28
-   ]
-  ],
-  "ahorro": 273.38,
-  "puntos": 112.3
  },
  {
   "tienda": "Xtralife",

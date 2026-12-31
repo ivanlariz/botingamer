@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Beep",
+  "id_tienda": "79164",
+  "titulo": "Zone Evil Ryzen 5 5655G 16GB 1TB SSD RTX5050 Ordenador Gaming",
+  "precio": 1069.28,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-79164)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fcgr55655g1615050-zone-evil-ryzen-5-5655g-16gb-1tb-ssd-rtx5050-ordenador-gaming)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3355277/CGR55655G1615050_IMG_DEF.jpg?v=639003926333370000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "9507951774512",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4849cf6a",
+  "slug": "zone-evil-ryzen-5-5655g-16gb-1tb-ssd-rtx5050-ordenador-gamin-4849cf6a",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/3355277/CGR55655G1615050_IMG_DEF.jpg?v=639003926333370000"
+  ],
+  "precio_ref": 1342.66,
+  "ref": "tienda",
+  "descuento": 20,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    1342.66
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-31T11:19:23.248249+00:00",
+  "desde": "2026-12-30",
+  "ahorro": 273.38,
+  "puntos": 112.3,
+  "publicado": "2026-12-31T16:48:51.318863+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0CRJX8T67",
   "titulo": "Turtle Beach VelocityOne Race Volante y pedal de conducción directa - XBOX",
@@ -19002,32 +19039,5 @@
   "ahorro": 45.09,
   "puntos": 214.5,
   "publicado": "2026-12-15T22:18:38.187576+01:00"
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B07W7MJ46M",
-  "titulo": "Logitech G G502 X PLUS, Ratón inalámbrico gaming - Negro",
-  "precio": 84.99,
-  "url_afiliado": "https://www.amazon.es/dp/B07W7MJ46M?tag=botingamer-21",
-  "precio_antes": 149.99,
-  "imagen": "https://m.media-amazon.com/images/I/611N3puwGTL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "25a8f3fa",
-  "slug": "logitech-g-g502-x-plus-raton-inalambrico-gaming-negro-25a8f3fa",
-  "precio_ref": 149.99,
-  "ref": "pvp",
-  "descuento": 43,
-  "minimo_historico": false,
-  "visto": "2026-12-15T20:36:01.786105+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 65.0,
-  "puntos": 180.2,
-  "publicado": "2026-12-15T21:49:06.169185+01:00"
  }
 ]
