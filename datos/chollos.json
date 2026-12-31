@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_6a4b69ae56edf60011520349",
+  "titulo": "Custom Mech Wars - PS5 - Standard - Asia",
+  "precio": 64.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488713&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/6a4b69ae56edf60011520348/s-l1600-7.webp",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "4570005941999",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0b5ad24f",
+  "slug": "custom-mech-wars-ps5-standard-asia-0b5ad24f",
+  "fotos": [
+   "https://static.xtralife.com/conversions/PJCN-84R5464826-fullhd_w1920_h1080_q75-ps5custommechwars-1697022704.png"
+  ],
+  "precio_ref": 109.95,
+  "ref": "tienda",
+  "descuento": 41,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    109.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T10:19:16.986124+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 45.05,
+  "puntos": 157.0,
+  "publicado": "2026-12-31T11:33:20.978671+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "5051893239942",
   "titulo": "LEGO Star Wars: La Saga Skywalker Xbox One (SP)",
@@ -12064,43 +12101,6 @@
   "ahorro": 16.89,
   "puntos": 138.4,
   "publicado": "2026-12-23T23:53:35.550869+01:00"
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_6a4b69ae56edf60011520349",
-  "titulo": "Custom Mech Wars - PS5 - Standard - Asia",
-  "precio": 64.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998488713&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/6a4b69ae56edf60011520348/s-l1600-7.webp",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "4570005941999",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0b5ad24f",
-  "slug": "custom-mech-wars-ps5-standard-asia-0b5ad24f",
-  "fotos": [
-   "https://static.xtralife.com/conversions/PJCN-84R5464826-fullhd_w1920_h1080_q75-ps5custommechwars-1697022704.png"
-  ],
-  "precio_ref": 109.95,
-  "ref": "tienda",
-  "descuento": 41,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    109.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-23T18:03:35.632969+00:00",
-  "desde": "2026-12-09",
-  "ahorro": 45.05,
-  "puntos": 157.0,
-  "publicado": "2026-12-23T23:03:42.091077+01:00"
  },
  {
   "tienda": "Amazon",
