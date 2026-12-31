@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Xtralife",
+  "id_tienda": "64370",
+  "titulo": "The Bluecoats - North VS South Limited",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64370)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fthe-bluecoats-north-vs-south-limited%2F64370)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/2MCP-141M267238-fullhd_w1920_h1080_q75-les-tuniques-bleues-ps4-packshot-2d-pegi-en-1595950287.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "3760156485942",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8f1d006e",
+  "slug": "the-bluecoats-north-vs-south-limited-8f1d006e",
+  "fotos": [
+   "https://assets.wakkap.com/image/60613c9da19e3719726bebc4/swisbns.jpg"
+  ],
+  "precio_ref": 44.9,
+  "ref": "tienda",
+  "descuento": 55,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    44.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T10:19:16.695122+00:00",
+  "desde": "2026-12-04",
+  "ahorro": 24.91,
+  "puntos": 179.0,
+  "publicado": "2026-12-31T14:04:22.448018+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0FNY6N6XB",
   "titulo": "BATTLEFIELD 6 Standard Edition | Xbox Series X|S - Código de descarga",
@@ -18969,32 +19006,5 @@
   "ahorro": 45.09,
   "puntos": 214.5,
   "publicado": "2026-12-15T18:45:23.140055+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1624383",
-  "titulo": "Portátil gaming - Acer Nitro V 16 AI ANV16-42-R39B, 16\" WUXGA, AMD Ryzen™ 7 260, 16GB RAM, 512 GB SSD, GeForce RTX™ 5050, Sin sistema operativo",
-  "precio": 908.26,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1624383)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_portatil-gaming-acer-nitro-v-16-ai-anv16-42-r39b-16-wuxga-amd-ryzentm-7-260-16gb-ram-512-gb-ssd-geforce-rtxtm-5050-sin-sistema-operativo-1624383.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_190980981/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4711721040652",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "59e3be9c",
-  "slug": "portatil-gaming-acer-nitro-v-16-ai-anv16-42-r39b-16-wuxga-am-59e3be9c",
-  "precio_ref": 1149.0,
-  "ref": "historial",
-  "descuento": 21,
-  "minimo_historico": true,
-  "visto": "2026-12-15T09:33:43.621643+00:00",
-  "desde": "2026-12-13",
-  "ahorro": 240.74,
-  "puntos": 115.2,
-  "publicado": "2026-12-15T18:33:55.404093+01:00"
  }
 ]
