@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Beep",
+  "id_tienda": "28979",
+  "titulo": "SILLA GAMING RAZER ENKI",
+  "precio": 349.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-28979)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Frz38-03720100-r3g1-silla-gaming-razer-enki)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4853386/RZ38-03720100-R3G1_IMG_DEF.jpg?v=639341659395630000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8886419354109",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "85e3881a",
+  "slug": "silla-gaming-razer-enki-85e3881a",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4853386/RZ38-03720100-R3G1_IMG_DEF.jpg?v=639341659395630000"
+  ],
+  "precio_ref": 581.13,
+  "ref": "tienda",
+  "descuento": 40,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    581.13
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.253218+00:00",
+  "desde": "2026-12-30",
+  "ahorro": 231.14,
+  "puntos": 217.9,
+  "publicado": "2026-12-31T12:19:25.311065+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "5055377606121",
   "titulo": "Pretty Girls Game Collection 4 PS4 (EU)",
@@ -18939,38 +18976,5 @@
   "ahorro": 45.0,
   "puntos": 172.3,
   "publicado": "2026-12-15T17:03:38.779643+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5061005357457",
-  "titulo": "The Cat in the Hat: Caos En El Chaparron PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-ps5%2F203342-the_cat_in_the_hat__caos_en_el_chaparron_ps5_sp_268930-5061005357457.html",
-  "precio_antes": 33.95,
-  "imagen": "https://www.todoconsolas.com/412677-large_default/the_cat_in_the_hat__caos_en_el_chaparron_ps5_sp_268930.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5061005357457",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7bf66f69",
-  "slug": "the-cat-in-the-hat-caos-en-el-chaparron-ps5-sp-7bf66f69",
-  "precio_ref": 33.95,
-  "ref": "pvp",
-  "descuento": 41,
-  "otras": [
-   [
-    "Wakkap",
-    26.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-15T06:53:20.341527+00:00",
-  "desde": "2026-12-14",
-  "ahorro": 14.0,
-  "puntos": 88.8,
-  "publicado": "2026-12-15T16:33:51.794071+01:00"
  }
 ]

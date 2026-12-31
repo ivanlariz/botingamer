@@ -149,7 +149,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2026-12-30T23:03:59.201832+00:00",
+  "visto": "2026-12-31T11:19:22.942918+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -504,52 +504,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "79165",
-  "titulo": "Alchemic Cutie",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79165)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Falchemic-cutie%2F79165)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/ZJC2-08N3448970-fullhd_w1920_h1080_q75-s4alchemiccutiecover-1683286390.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5056280435198",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2068b9ec",
-  "slug": "alchemic-cutie-2068b9ec",
-  "fotos": [
-   "https://assets.wakkap.com/image/6454cdcd17577f4980c3bd78/ps4-alchemiccutie.png",
-   "https://images.todoconsolas.com/specific_photos/1600/177355-specific_photo1.jpg?20260224113402"
-  ],
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 57,
-  "otras": [
-   [
-    "TodoConsolas",
-    22.95
-   ],
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T23:03:59.253163+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 19.96,
-  "puntos": 173.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "80777",
   "titulo": "Super Crazy Rhythm Castle",
   "precio": 14.99,
@@ -774,6 +728,52 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "79165",
+  "titulo": "Alchemic Cutie",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79165)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Falchemic-cutie%2F79165)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/ZJC2-08N3448970-fullhd_w1920_h1080_q75-s4alchemiccutiecover-1683286390.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5056280435198",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2068b9ec",
+  "slug": "alchemic-cutie-2068b9ec",
+  "fotos": [
+   "https://assets.wakkap.com/image/6454cdcd17577f4980c3bd78/ps4-alchemiccutie.png",
+   "https://images.todoconsolas.com/specific_photos/1600/177355-specific_photo1.jpg?20260224113402"
+  ],
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 57,
+  "otras": [
+   [
+    "TodoConsolas",
+    22.95
+   ],
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.008008+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 19.96,
+  "puntos": 173.4
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "67679",
   "titulo": "Death Stranding: Director's Cut",
   "precio": 21.95,
@@ -862,6 +862,48 @@
    ]
   ],
   "ahorro": 25.0,
+  "puntos": 172.7
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "76518",
+  "titulo": "Teclado Gaming Razer Huntsman V3 Pro Mini",
+  "precio": 179.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-76518)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Frz03-04970100-r3m1-teclado-razer-huntsman-v3-pro--usa---rz03-04970100-r3m1-)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4418085/RZ03-04970100-R3M1_IMG_DEF.jpg?v=639255786862770000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8887910073186",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7aa1107d",
+  "slug": "teclado-gaming-razer-huntsman-v3-pro-mini-7aa1107d",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4418085/RZ03-04970100-R3M1_IMG_DEF.jpg?v=639255786862770000"
+  ],
+  "precio_ref": 285.33,
+  "ref": "tienda",
+  "descuento": 37,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    285.33
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.242594+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    179.99
+   ]
+  ],
+  "ahorro": 105.34,
   "puntos": 172.7
  },
  {
@@ -4755,6 +4797,48 @@
   "puntos": 147.4
  },
  {
+  "tienda": "Beep",
+  "id_tienda": "28601",
+  "titulo": "AURICULARES GAMING RAZER BLACKSHARK V2 X | BLANCO",
+  "precio": 44.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-28601)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Frz04-03240700-r3m1-raton-razer-basilisk-v2-x-blanco--rz04-03240700-r3m1-)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4846014/RZ04-03240700-R3M1_IMG_DEF.jpg?v=639340079045130000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8886419379836",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b80ba514",
+  "slug": "auriculares-gaming-razer-blackshark-v2-x-blanco-b80ba514",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4846014/RZ04-03240700-R3M1_IMG_DEF.jpg?v=639340079045130000"
+  ],
+  "precio_ref": 77.15,
+  "ref": "tienda",
+  "descuento": 42,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    77.15
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.245171+00:00",
+  "desde": "2026-12-28",
+  "historial": [
+   [
+    "2026-12-28",
+    44.99
+   ]
+  ],
+  "ahorro": 32.16,
+  "puntos": 147.1
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "69496",
   "titulo": "Maquillaje Resident Evil Kit \"Zombie\"",
@@ -5835,7 +5919,6 @@
   "clave": "b6220fae",
   "slug": "alfombrilla-dragon-ball-switch-2-b6220fae",
   "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/3345909/DB1004_IMG_DEF.jpg?v=639005698559570000",
    "https://pcbox.vteximg.com.br/arquivos/ids/3345909/DB1004_IMG_DEF.jpg?v=639005698559570000"
   ],
   "precio_ref": 22.03,
@@ -6042,6 +6125,48 @@
   ],
   "ahorro": 18.95,
   "puntos": 140.7
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "76519",
+  "titulo": "Teclado Gaming Razer Huntsman V3 Pro Mini",
+  "precio": 139.98,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-76519)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Frz03-04990100-r3m1-teclado-razer-huntsman-v3-pro-mini--usa---rz03-04990100-r3m1)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3077376/RZ03-04990100-R3M1_IMG_DEF.jpg?v=639157863344200000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8887910073506",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "619bfe13",
+  "slug": "teclado-gaming-razer-huntsman-v3-pro-mini-619bfe13",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/3077376/RZ03-04990100-R3M1_IMG_DEF.jpg?v=639157863344200000"
+  ],
+  "precio_ref": 208.51,
+  "ref": "tienda",
+  "descuento": 33,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    208.51
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.251117+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    139.98
+   ]
+  ],
+  "ahorro": 68.53,
+  "puntos": 140.0
  },
  {
   "tienda": "Xtralife",
@@ -12663,6 +12788,90 @@
   "puntos": 117.2
  },
  {
+  "tienda": "Beep",
+  "id_tienda": "43368",
+  "titulo": "RATON GAMING RAZER DEATHADDER V3 | 30.000 DPI | OPTICO",
+  "precio": 49.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-43368)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Frz01-04640100-r3m1-raton-razer-deathadder-v3--rz01-04640100-r3m1-)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4844648/RZ01-04640100-R3M1_IMG_DEF.jpg?v=639339854416600000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8886419334071",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9bece4c2",
+  "slug": "raton-gaming-razer-deathadder-v3-30-000-dpi-optico-9bece4c2",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4844648/RZ01-04640100-R3M1_IMG_DEF.jpg?v=639342778584900000"
+  ],
+  "precio_ref": 77.15,
+  "ref": "tienda",
+  "descuento": 35,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    77.15
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.247619+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    49.99
+   ]
+  ],
+  "ahorro": 27.16,
+  "puntos": 116.8
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "57177",
+  "titulo": "RATON GAMING RAZER VIPER V3 HYPERSPEED | INALAMBRICO",
+  "precio": 49.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-57177)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Frz01-04910100-r3m1-raton-razer-viper-v3-hyperspeed--rz01-04910100-r3m1-)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4301576/RZ01-04910100-R3M1_IMG_DEF.jpg?v=639235111757900000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8886419334248",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2428b85f",
+  "slug": "raton-gaming-razer-viper-v3-hyperspeed-inalambrico-2428b85f",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4301576/RZ01-04910100-R3M1_IMG_DEF.jpg?v=639343083636600000"
+  ],
+  "precio_ref": 77.15,
+  "ref": "tienda",
+  "descuento": 35,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    77.15
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.248207+00:00",
+  "desde": "2026-12-16",
+  "historial": [
+   [
+    "2026-12-16",
+    49.99
+   ]
+  ],
+  "ahorro": 27.16,
+  "puntos": 116.8
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "22938",
   "titulo": "Estación de Carga Metalica Ammo Clip AC1 Gioteck",
@@ -13939,6 +14148,60 @@
   ],
   "ahorro": 11.96,
   "puntos": 112.7
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "79164",
+  "titulo": "Zone Evil Ryzen 5 5655G 16GB 1TB SSD RTX5050 Ordenador Gaming",
+  "precio": 1069.28,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-79164)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fcgr55655g1615050-zone-evil-ryzen-5-5655g-16gb-1tb-ssd-rtx5050-ordenador-gaming)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3355277/CGR55655G1615050_IMG_DEF.jpg?v=639003926333370000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "9507951774512",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4849cf6a",
+  "slug": "zone-evil-ryzen-5-5655g-16gb-1tb-ssd-rtx5050-ordenador-gamin-4849cf6a",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/3355277/CGR55655G1615050_IMG_DEF.jpg?v=639003926333370000"
+  ],
+  "precio_ref": 1342.66,
+  "ref": "tienda",
+  "descuento": 20,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    1342.66
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-31T11:19:23.248249+00:00",
+  "desde": "2026-12-30",
+  "historial": [
+   [
+    "2026-12-04",
+    1172.25
+   ],
+   [
+    "2026-12-12",
+    1217.33
+   ],
+   [
+    "2026-12-22",
+    1244.64
+   ],
+   [
+    "2026-12-30",
+    1069.28
+   ]
+  ],
+  "ahorro": 273.38,
+  "puntos": 112.3
  },
  {
   "tienda": "Xtralife",
@@ -30373,42 +30636,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635621832",
-  "titulo": "Blueys Quest for the Gold Pen Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=42973570178&a=1306523&m=106903",
-  "precio_antes": 42.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/249680-specific_photo1.jpg?20260305122709",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch 2",
-  "ean": "5056635621832",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ec10f859",
-  "slug": "blueys-quest-for-the-gold-pen-switch-2-sp-ec10f859",
-  "fotos": [
-   "https://static.xtralife.com/conversions/1MC2-R9Z3670648-fullhd_w1920_h1080_q75-blueys-quest-for-the-gold-pen-nsw2-portada-1761312643.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_164418282/fee_1500_1500_png"
-  ],
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 30,
-  "minimo_historico": false,
-  "visto": "2026-12-30T23:03:59.524961+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    29.95
-   ]
-  ],
-  "ahorro": 13.0,
-  "puntos": 79.2
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5060327537301",
   "titulo": "Fate Samurai Remnant Switch (SP)",
   "precio": 29.95,
@@ -30443,6 +30670,42 @@
   "historial": [
    [
     "2026-12-22",
+    29.95
+   ]
+  ],
+  "ahorro": 13.0,
+  "puntos": 79.2
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635621832",
+  "titulo": "Blueys Quest for the Gold Pen Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=42973570178&a=1306523&m=106903",
+  "precio_antes": 42.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/249680-specific_photo1.jpg?20260305122709",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch 2",
+  "ean": "5056635621832",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ec10f859",
+  "slug": "blueys-quest-for-the-gold-pen-switch-2-sp-ec10f859",
+  "fotos": [
+   "https://static.xtralife.com/conversions/1MC2-R9Z3670648-fullhd_w1920_h1080_q75-blueys-quest-for-the-gold-pen-nsw2-portada-1761312643.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_164418282/fee_1500_1500_png"
+  ],
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 30,
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.354470+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
     29.95
    ]
   ],
@@ -44501,6 +44764,48 @@
   "puntos": 69.2
  },
  {
+  "tienda": "Beep",
+  "id_tienda": "77445",
+  "titulo": "Zone Evil Core Gaming Ryzen 7 5700 16GB 1TB RTX 3050 Windows 11 Negro",
+  "precio": 1352.74,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-77445)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fcoreg_r75700_16_1tb_3050_w11-zone-evil-core-gaming--ryzen-7-5700-16gb-1tb-rtx-3)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3117925/COREG_R75700_16_1TB_3050_W11_IMG_DEF.jpg?v=638859174587300000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "9505384842365",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5fde8dac",
+  "slug": "zone-evil-core-gaming-ryzen-7-5700-16gb-1tb-rtx-3050-windows-5fde8dac",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/3117925/COREG_R75700_16_1TB_3050_W11_IMG_DEF.jpg?v=638859174587300000"
+  ],
+  "precio_ref": 1556.47,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    1556.47
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.244085+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    1352.74
+   ]
+  ],
+  "ahorro": 203.73,
+  "puntos": 69.2
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "79169",
   "titulo": "Pocket Bravery",
@@ -47033,6 +47338,48 @@
    ]
   ],
   "ahorro": 4.0,
+  "puntos": 64.4
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "8698",
+  "titulo": "ALFOMBRILLA GAMING STEELSERIES QCK SMALL",
+  "precio": 9.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-8698)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2F63005-alfombrilla-steelseries-qck-mini)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4846286/63005_IMG_DEF.jpg?v=639340083136130000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0813810010431",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "508de64a",
+  "slug": "alfombrilla-gaming-steelseries-qck-small-508de64a",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4846286/63005_IMG_DEF.jpg?v=639340083136130000"
+  ],
+  "precio_ref": 15.19,
+  "ref": "tienda",
+  "descuento": 35,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    15.19
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.252069+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    9.9
+   ]
+  ],
+  "ahorro": 5.29,
   "puntos": 64.4
  },
  {
@@ -55637,7 +55984,6 @@
   "clave": "331dc616",
   "slug": "auriculares-gaming-razer-blackshark-v3-x-hyperspeed-70-h-de-331dc616",
   "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4843740/RZ04-05420400-R3G1_IMG_DEF.jpg?v=639339701434300000",
    "https://pcbox.vteximg.com.br/arquivos/ids/4843740/RZ04-05420400-R3G1_IMG_DEF.jpg?v=639339701434300000"
   ],
   "precio_ref": 110.05,
@@ -62939,58 +63285,6 @@
   "puntos": 50.4
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1674606",
-  "titulo": "Auriculares gaming - Turtle Beach Recon 70 Pacific Skyline Wired Headset, Sonido envolvente, Ligeros, Cable de 1.2m, Mini-Jack 3.5mm,",
-  "precio": 26.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1674606)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wired-headset-sonido-envolvente-ligeros-cable-de-12m-mini-jack-35mm-pacific-skyline-1674606.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_188565214/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0840454405651",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5cb26a64",
-  "slug": "auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wir-5cb26a64",
-  "precio_ref": 34.9,
-  "ref": "historial",
-  "descuento": 23,
-  "minimo_historico": true,
-  "visto": "2026-12-30T23:03:59.410845+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-04",
-    34.99
-   ],
-   [
-    "2026-12-11",
-    34.9
-   ],
-   [
-    "2026-12-13",
-    28.84
-   ],
-   [
-    "2026-12-15",
-    34.9
-   ],
-   [
-    "2026-12-16",
-    34.99
-   ],
-   [
-    "2026-12-22",
-    26.99
-   ]
-  ],
-  "ahorro": 7.91,
-  "puntos": 50.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "75685",
   "titulo": "Train Sim World 3",
@@ -63030,6 +63324,58 @@
    ]
   ],
   "ahorro": 9.95,
+  "puntos": 50.3
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1674606",
+  "titulo": "Auriculares gaming - Turtle Beach Recon 70 Pacific Skyline Wired Headset, Sonido envolvente, Ligeros, Cable de 1.2m, Mini-Jack 3.5mm,",
+  "precio": 26.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1674606)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wired-headset-sonido-envolvente-ligeros-cable-de-12m-mini-jack-35mm-pacific-skyline-1674606.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_188565214/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0840454405651",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5cb26a64",
+  "slug": "auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wir-5cb26a64",
+  "precio_ref": 34.9,
+  "ref": "historial",
+  "descuento": 23,
+  "minimo_historico": true,
+  "visto": "2026-12-31T11:19:23.226294+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-04",
+    34.99
+   ],
+   [
+    "2026-12-11",
+    34.9
+   ],
+   [
+    "2026-12-13",
+    28.84
+   ],
+   [
+    "2026-12-15",
+    34.9
+   ],
+   [
+    "2026-12-16",
+    34.99
+   ],
+   [
+    "2026-12-22",
+    26.99
+   ]
+  ],
+  "ahorro": 7.91,
   "puntos": 50.3
  },
  {
@@ -67335,6 +67681,48 @@
    ]
   ],
   "ahorro": 7.95,
+  "puntos": 46.0
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "15156",
+  "titulo": "Caja MARS GAMING MC51W Caja PC Gaming ATX Doble Cristal Templado 5xVentilador RGB Blanco Blanco",
+  "precio": 90.54,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-15156)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fmc51w-caja-mars-gaming--mc51w-caja-pc-gaming-atx-doble-cristal-templado-5xventi)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/1638993/MC51W_IMG_DEF.jpg?v=638770802753830000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "4711099470396",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d96318fe",
+  "slug": "caja-mars-gaming-mc51w-caja-pc-gaming-atx-doble-cristal-temp-d96318fe",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/1638993/MC51W_IMG_DEF.jpg?v=638770802753830000"
+  ],
+  "precio_ref": 107.24,
+  "ref": "tienda",
+  "descuento": 16,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    107.24
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.249205+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    90.54
+   ]
+  ],
+  "ahorro": 16.7,
   "puntos": 46.0
  },
  {
@@ -81176,6 +81564,71 @@
   "puntos": 38.0
  },
  {
+  "tienda": "PCbox",
+  "id_tienda": "74673",
+  "titulo": "Coolbox Gaming Ratón W01 1600DPI Inalámbrico Negr",
+  "precio": 9.4,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-74673)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fcoo-mou-w01-b-raton-coolbox-w01-1-600dpi-inalambrico-negro)",
+  "precio_antes": 9.4,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3134910/COO-MOU-W01-B_IMG_DEF.jpg?v=638974722691030000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8436624420030",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9ce4b060",
+  "slug": "coolbox-gaming-raton-w01-1600dpi-inalambrico-negr-9ce4b060",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/3134910/COO-MOU-W01-B_IMG_DEF.jpg?v=638974722691030000"
+  ],
+  "precio_ref": 12.68,
+  "ref": "historial",
+  "descuento": 26,
+  "otras": [
+   [
+    "Beep",
+    12.5
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-31T11:19:23.233667+00:00",
+  "desde": "2026-12-31",
+  "historial": [
+   [
+    "2026-12-04",
+    12.5
+   ],
+   [
+    "2026-12-07",
+    12.87
+   ],
+   [
+    "2026-12-08",
+    12.5
+   ],
+   [
+    "2026-12-10",
+    13.06
+   ],
+   [
+    "2026-12-10",
+    12.87
+   ],
+   [
+    "2026-12-18",
+    12.5
+   ],
+   [
+    "2026-12-31",
+    9.4
+   ]
+  ],
+  "ahorro": 3.28,
+  "puntos": 37.8
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_6823445a335cdb001655c54c",
   "titulo": "Folly of the Wizards - PS5 - Standard",
@@ -82477,6 +82930,53 @@
    ]
   ],
   "ahorro": 3.91,
+  "puntos": 36.6
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "66171",
+  "titulo": "ACCESORIO GAMEPAD KONTROLFREEK BY STEELSERIES Grips XT Extra Thin PS5 XT-4777-PS5",
+  "precio": 14.9,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-66171)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fxt-4777-ps5-accesorio-gamepad-kontrolfreek-by-steelseries-grips-xt-extra-thin-p)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2528867/XT-4777-PS5_IMG_DEF.jpg?v=639131691892430000",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0850007079956",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "057c66be",
+  "slug": "accesorio-gamepad-kontrolfreek-by-steelseries-grips-xt-extra-057c66be",
+  "fotos": [
+   "https://static.xtralife.com/conversions/0MCW-1PR2544726-fullhd_w1920_h1080_q75-xt-grips-front-ps5-1724400741.png",
+   "https://pcbox.vteximg.com.br/arquivos/ids/2528867/XT-4777-PS5_IMG_DEF.jpg?v=639131691892430000"
+  ],
+  "precio_ref": 19.19,
+  "ref": "tienda",
+  "descuento": 22,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    19.19
+   ],
+   [
+    "Xtralife",
+    19.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.252658+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.9
+   ]
+  ],
+  "ahorro": 4.29,
   "puntos": 36.6
  },
  {
@@ -86011,53 +86511,6 @@
   ],
   "ahorro": 4.95,
   "puntos": 35.7
- },
- {
-  "tienda": "PCbox",
-  "id_tienda": "46203",
-  "titulo": "AURICULAR GAMING STEREO KROM KOPA PRO",
-  "precio": 23.86,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-46203)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fnxkromkopapro-auricular-gaming-stereo-krom-kopa-pro)",
-  "precio_antes": 23.86,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/878254/NXKROMKOPAPRO_IMG_DEF.jpg?v=638518017721970000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8436587974304",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f4c49be8",
-  "slug": "auricular-gaming-stereo-krom-kopa-pro-f4c49be8",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/878254/NXKROMKOPAPRO_IMG_DEF.jpg?v=638518017721970000"
-  ],
-  "precio_ref": 29.37,
-  "ref": "historial",
-  "descuento": 19,
-  "minimo_historico": true,
-  "visto": "2026-12-31T05:33:25.640314+00:00",
-  "desde": "2026-12-30",
-  "historial": [
-   [
-    "2026-12-04",
-    29.39
-   ],
-   [
-    "2026-12-08",
-    29.34
-   ],
-   [
-    "2026-12-17",
-    29.39
-   ],
-   [
-    "2026-12-30",
-    23.86
-   ]
-  ],
-  "ahorro": 5.51,
-  "puntos": 35.6
  },
  {
   "tienda": "MediaMarkt",
@@ -92720,6 +93173,48 @@
   "puntos": 30.5
  },
  {
+  "tienda": "Beep",
+  "id_tienda": "19179",
+  "titulo": "ALFOMBRILLA GAMING RAZER GIGANTUS V2 | TALLA M | NEGRA",
+  "precio": 11.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-19179)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Frz02-03330200-r3m1-alfombrilla-gaming-razer-gigantus-v2)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4844379/RZ02-03330200-R3M1_IMG_DEF.jpg?v=639342631487630000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8886419318538",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "aadd68f0",
+  "slug": "alfombrilla-gaming-razer-gigantus-v2-talla-m-negra-aadd68f0",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4844379/RZ02-03330200-R3M1_IMG_DEF.jpg?v=639342631487630000"
+  ],
+  "precio_ref": 15.27,
+  "ref": "tienda",
+  "descuento": 21,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    15.27
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.248530+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    11.99
+   ]
+  ],
+  "ahorro": 3.28,
+  "puntos": 30.5
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1667342",
   "titulo": "PS5 Farming Camp",
@@ -93820,6 +94315,59 @@
   "puntos": 29.8
  },
  {
+  "tienda": "PCbox",
+  "id_tienda": "16722",
+  "titulo": "MOUSE MARS GAMING RGB MMEX DISE¾O HIVE PINK 32Kdpi PIXART 3389PRO SWITCH SUPERFICIE PERFORADA ILUMIN",
+  "precio": 13.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-16722)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fmmexp-mas-gaming-raton-mmex-32000dpi-75g-rgb-pink)",
+  "precio_antes": 13.95,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/670111/MMEXP_IMG_DEF.jpg?v=639334908847430000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "4710562759259",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b1947632",
+  "slug": "mouse-mars-gaming-rgb-mmex-dise34o-hive-pink-32kdpi-pixart-3-b1947632",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/670111/MMEXP_IMG_DEF.jpg?v=639334908847430000"
+  ],
+  "precio_ref": 17.34,
+  "ref": "historial",
+  "descuento": 20,
+  "otras": [
+   [
+    "Beep",
+    17.34
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-31T11:19:23.234148+00:00",
+  "desde": "2026-12-31",
+  "historial": [
+   [
+    "2026-12-04",
+    17.34
+   ],
+   [
+    "2026-12-25",
+    13.95
+   ],
+   [
+    "2026-12-30",
+    17.34
+   ],
+   [
+    "2026-12-31",
+    13.95
+   ]
+  ],
+  "ahorro": 3.39,
+  "puntos": 29.6
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "5061078711361",
   "titulo": "Bendy Double Pack Switch (SP)",
@@ -94030,48 +94578,6 @@
   "puntos": 29.3
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "110482",
-  "titulo": "Xeno Crisis",
-  "precio": 42.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-110482)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fxeno-crisis%2F110482)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/4MC2-MR74709340-fullhd_w1920_h1080_q75-switchxenocrisis-1783677802.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5061077022116",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4300e2f8",
-  "slug": "xeno-crisis-4300e2f8",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_174687509/fee_1500_1500_png"
-  ],
-  "precio_ref": 49.99,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    49.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T23:03:59.388780+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    42.95
-   ]
-  ],
-  "ahorro": 7.04,
-  "puntos": 29.2
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "8721082792615",
   "titulo": "Nine Sols PS5 (SP)",
@@ -94173,6 +94679,48 @@
    ]
   ],
   "ahorro": 6.0,
+  "puntos": 29.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "110482",
+  "titulo": "Xeno Crisis",
+  "precio": 42.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-110482)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fxeno-crisis%2F110482)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/4MC2-MR74709340-fullhd_w1920_h1080_q75-switchxenocrisis-1783677802.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5061077022116",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4300e2f8",
+  "slug": "xeno-crisis-4300e2f8",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_174687509/fee_1500_1500_png"
+  ],
+  "precio_ref": 49.99,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    49.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.183196+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    42.95
+   ]
+  ],
+  "ahorro": 7.04,
   "puntos": 29.2
  },
  {
@@ -94699,6 +95247,52 @@
   "puntos": 28.6
  },
  {
+  "tienda": "PCbox",
+  "id_tienda": "67935",
+  "titulo": "RATON GAMING FR-TEC ONE PIECE LUFFY",
+  "precio": 17.94,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-67935)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fop4002-raton-gaming-fr-tec-one-piece-luffy)",
+  "precio_antes": 17.94,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2580014/OP4002_IMG_DEF.jpg?v=638687441021400000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8436563094521",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "fe8be808",
+  "slug": "raton-gaming-fr-tec-one-piece-luffy-fe8be808",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/2580014/OP4002_IMG_DEF.jpg?v=638687441021400000"
+  ],
+  "precio_ref": 21.83,
+  "ref": "tienda",
+  "descuento": 18,
+  "tienda_ref": "Beep",
+  "otras": [
+   [
+    "Beep",
+    21.83
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-31T11:19:23.241201+00:00",
+  "desde": "2026-12-31",
+  "historial": [
+   [
+    "2026-12-30",
+    21.83
+   ],
+   [
+    "2026-12-31",
+    17.94
+   ]
+  ],
+  "ahorro": 3.89,
+  "puntos": 28.6
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "96336",
   "titulo": "Mario & Sonic at the Olympic Games Tokyo 2020",
@@ -95210,6 +95804,92 @@
    ]
   ],
   "ahorro": 15.04,
+  "puntos": 27.8
+ },
+ {
+  "tienda": "PCbox",
+  "id_tienda": "10402",
+  "titulo": "RATON GAMING LOGITECH G502 HERO | HIGH PERFORMANCE | 16000DPI",
+  "precio": 31.1,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-10402)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2F910-005471-raton-gaming-logitech-g502-hero-16000dpi)",
+  "precio_antes": 31.1,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/1297805/910-005471_IMG_DEF.jpg?v=638659009098400000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "5099206080270",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "770ee37a",
+  "slug": "raton-gaming-logitech-g502-hero-high-performance-16000dpi-770ee37a",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_92392294/fee_1500_1500_png",
+   "https://pcbox.vteximg.com.br/arquivos/ids/1297805/910-005471_IMG_DEF.jpg?v=638659009098400000"
+  ],
+  "precio_ref": 36.47,
+  "ref": "historial",
+  "descuento": 15,
+  "otras": [
+   [
+    "Beep",
+    34.4
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-31T11:19:23.241580+00:00",
+  "desde": "2026-12-31",
+  "historial": [
+   [
+    "2026-12-04",
+    47.42
+   ],
+   [
+    "2026-12-07",
+    44.41
+   ],
+   [
+    "2026-12-11",
+    42.98
+   ],
+   [
+    "2026-12-14",
+    39.71
+   ],
+   [
+    "2026-12-15",
+    42.82
+   ],
+   [
+    "2026-12-17",
+    36.47
+   ],
+   [
+    "2026-12-23",
+    31.63
+   ],
+   [
+    "2026-12-24",
+    31.1
+   ],
+   [
+    "2026-12-28",
+    31.93
+   ],
+   [
+    "2026-12-29",
+    31.1
+   ],
+   [
+    "2026-12-30",
+    34.4
+   ],
+   [
+    "2026-12-31",
+    31.1
+   ]
+  ],
+  "ahorro": 5.37,
   "puntos": 27.8
  },
  {
@@ -95755,6 +96435,48 @@
   ],
   "ahorro": 4.0,
   "puntos": 27.4
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "31374",
+  "titulo": "RATON MARS GAMING MMW3 3.200DPI INALAMBRICO NEGRO RGB FLOW",
+  "precio": 15.68,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-31374)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fmmw3-raton-mars-gaming-mmw3-3-200dpi-inalambrico-negro-rgb-flow)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/669838/MMW3_IMG_DEF.jpg?v=638519223993630000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8435693100003",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e426426a",
+  "slug": "raton-mars-gaming-mmw3-3-200dpi-inalambrico-negro-rgb-flow-e426426a",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/669838/MMW3_IMG_DEF.jpg?v=638519223993630000"
+  ],
+  "precio_ref": 19.23,
+  "ref": "tienda",
+  "descuento": 18,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    19.23
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.255213+00:00",
+  "desde": "2026-12-31",
+  "historial": [
+   [
+    "2026-12-31",
+    15.68
+   ]
+  ],
+  "ahorro": 3.55,
+  "puntos": 27.3
  },
  {
   "tienda": "Xtralife",
@@ -97204,6 +97926,52 @@
    ]
   ],
   "ahorro": 6.0,
+  "puntos": 25.3
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "2088",
+  "titulo": "PASTA TERMICA TACENS MARS GAMING MT1 3GR",
+  "precio": 6.68,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-2088)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fmt1-pasta-termica-tacens-mars-gaming-mt1-3gr)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/798063/MT1_GAL_1.jpg?v=638246992423830000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "4713105963199",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9733dcdf",
+  "slug": "pasta-termica-tacens-mars-gaming-mt1-3gr-9733dcdf",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/798063/MT1_GAL_1.jpg?v=638246992423830000"
+  ],
+  "precio_ref": 8.68,
+  "ref": "tienda",
+  "descuento": 23,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    8.68
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-31T11:19:23.254943+00:00",
+  "desde": "2026-12-31",
+  "historial": [
+   [
+    "2026-12-04",
+    8.68
+   ],
+   [
+    "2026-12-31",
+    6.68
+   ]
+  ],
+  "ahorro": 2.0,
   "puntos": 25.3
  },
  {
@@ -100443,6 +101211,63 @@
    ]
   ],
   "ahorro": 4.95,
+  "puntos": 25.0
+ },
+ {
+  "tienda": "PCbox",
+  "id_tienda": "19520",
+  "titulo": "AURICULARES GAMING HIDITEC ERYS ARGB",
+  "precio": 24.55,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-19520)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fghe010003-auriculares-gaming-hiditec-erys-argb)",
+  "precio_antes": 24.55,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2341556/GHE010003_IMG_DEF.jpg?v=638799191481900000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8436545692868",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "bcb841d8",
+  "slug": "auriculares-gaming-hiditec-erys-argb-bcb841d8",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/2341556/GHE010003_IMG_DEF.jpg?v=638799191481900000"
+  ],
+  "precio_ref": 28.83,
+  "ref": "historial",
+  "descuento": 15,
+  "otras": [
+   [
+    "Beep",
+    31.05
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-31T11:19:23.241325+00:00",
+  "desde": "2026-12-31",
+  "historial": [
+   [
+    "2026-12-04",
+    26.61
+   ],
+   [
+    "2026-12-17",
+    24.55
+   ],
+   [
+    "2026-12-24",
+    32.32
+   ],
+   [
+    "2026-12-25",
+    31.05
+   ],
+   [
+    "2026-12-31",
+    24.55
+   ]
+  ],
+  "ahorro": 4.28,
   "puntos": 25.0
  },
  {
@@ -105440,6 +106265,76 @@
   "puntos": 20.8
  },
  {
+  "tienda": "PCbox",
+  "id_tienda": "38428",
+  "titulo": "MOUSE CONCEPTRONIC GAMING RGB DJEBBEL04B USB 6400DPI 6 BOTONES PROGRAMABLES",
+  "precio": 21.49,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-38428)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fdjebbel04b-mouse-gaming-conceptronic-djebbel04b-usb--6400dpi-6-botones-programa)",
+  "precio_antes": 21.49,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/547574/DJEBBEL04B_IMG_DEF.jpg?v=638763900605230000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "4015867226971",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2ca5323a",
+  "slug": "mouse-conceptronic-gaming-rgb-djebbel04b-usb-6400dpi-6-boton-2ca5323a",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/547574/DJEBBEL04B_IMG_DEF.jpg?v=638763900605230000"
+  ],
+  "precio_ref": 24.87,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "Beep",
+  "otras": [
+   [
+    "Beep",
+    24.87
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-31T11:19:23.240730+00:00",
+  "desde": "2026-12-31",
+  "historial": [
+   [
+    "2026-12-04",
+    24.87
+   ],
+   [
+    "2026-12-16",
+    21.49
+   ],
+   [
+    "2026-12-17",
+    24.87
+   ],
+   [
+    "2026-12-23",
+    21.49
+   ],
+   [
+    "2026-12-25",
+    24.87
+   ],
+   [
+    "2026-12-29",
+    21.49
+   ],
+   [
+    "2026-12-30",
+    24.87
+   ],
+   [
+    "2026-12-31",
+    21.49
+   ]
+  ],
+  "ahorro": 3.38,
+  "puntos": 20.7
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "67760",
   "titulo": "Stranger of Paradise: Final Fantasy Origin",
@@ -109639,6 +110534,60 @@
   "puntos": 17.4
  },
  {
+  "tienda": "PCbox",
+  "id_tienda": "40213",
+  "titulo": "RATON GAMING FR-TEC DRAGON BALL SUPER",
+  "precio": 18.65,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-40213)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fdbpcmousego-pc-dragon-ball-super-mouse-goku-fr-tec-dragon-ba-ll)",
+  "precio_antes": 18.65,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/565060/DBPCMOUSEGO_IMG_DEF.jpg?v=638523774817470000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8436563093883",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a145b521",
+  "slug": "raton-gaming-fr-tec-dragon-ball-super-a145b521",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/565060/DBPCMOUSEGO_IMG_DEF.jpg?v=638523774817470000"
+  ],
+  "precio_ref": 21.45,
+  "ref": "tienda",
+  "descuento": 13,
+  "tienda_ref": "Beep",
+  "otras": [
+   [
+    "Beep",
+    21.45
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-31T11:19:23.233702+00:00",
+  "desde": "2026-12-31",
+  "historial": [
+   [
+    "2026-12-04",
+    21.45
+   ],
+   [
+    "2026-12-07",
+    18.65
+   ],
+   [
+    "2026-12-30",
+    21.45
+   ],
+   [
+    "2026-12-31",
+    18.65
+   ]
+  ],
+  "ahorro": 2.8,
+  "puntos": 17.4
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "107108",
   "titulo": "Auriculares Gaming BATMAN",
@@ -109862,6 +110811,48 @@
   ],
   "ahorro": 3.04,
   "puntos": 16.8
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "21491",
+  "titulo": "TECLADO MECANICO GAMING KROM KASIC TKL",
+  "precio": 28.01,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-21491)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fnxkromkasictkl-teclado-mecanico-gaming-krom-kasic-tkl)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2027614/NXKROMKASICTKL_IMG_DEF.jpg?v=638971881663930000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8436587972713",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b4beeb95",
+  "slug": "teclado-mecanico-gaming-krom-kasic-tkl-b4beeb95",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/2027614/NXKROMKASICTKL_IMG_DEF.jpg?v=638971881663930000"
+  ],
+  "precio_ref": 31.57,
+  "ref": "tienda",
+  "descuento": 11,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    31.57
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.255004+00:00",
+  "desde": "2026-12-31",
+  "historial": [
+   [
+    "2026-12-31",
+    28.01
+   ]
+  ],
+  "ahorro": 3.56,
+  "puntos": 16.7
  },
  {
   "tienda": "Xtralife",
@@ -110223,6 +111214,60 @@
   ],
   "ahorro": 2.95,
   "puntos": 16.5
+ },
+ {
+  "tienda": "PCbox",
+  "id_tienda": "36628",
+  "titulo": "RATON KROM KICK GAMING RGB 6200DPI NEGRO",
+  "precio": 26.4,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-36628)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fnxkromkick-raton-krom-kick-gaming-rgb-6200dpi-negro)",
+  "precio_antes": 26.4,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2022278/NXKROMKICK_IMG_DEF.jpg?v=638798813709230000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8436587971853",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "55af71e0",
+  "slug": "raton-krom-kick-gaming-rgb-6200dpi-negro-55af71e0",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/2022278/NXKROMKICK_IMG_DEF.jpg?v=638798813709230000"
+  ],
+  "precio_ref": 29.8,
+  "ref": "tienda",
+  "descuento": 11,
+  "tienda_ref": "Beep",
+  "otras": [
+   [
+    "Beep",
+    29.8
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-31T11:19:23.234074+00:00",
+  "desde": "2026-12-31",
+  "historial": [
+   [
+    "2026-12-04",
+    29.8
+   ],
+   [
+    "2026-12-17",
+    26.4
+   ],
+   [
+    "2026-12-30",
+    29.8
+   ],
+   [
+    "2026-12-31",
+    26.4
+   ]
+  ],
+  "ahorro": 3.4,
+  "puntos": 16.3
  },
  {
   "tienda": "TodoConsolas",
@@ -111491,48 +112536,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "104513",
-  "titulo": "Consola portátil Pixel Pocket Pro All-Star Sports My Arcade",
-  "precio": 26.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104513)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fconsola-portatil-pixel-pocket-pro-all-star-sports-my-arcade%2F104513)",
-  "precio_antes": 27.95,
-  "imagen": "https://static.xtralife.com/conversions/QJCW-D621670176-fullhd_w1920_h1080_q75-dgun-3944-all-star-sports-pixel-pocket-pro-01-portada-1761035117.png",
-  "categoria": "Consolas",
-  "plataforma": "",
-  "ean": "0845620039449",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "73645b0e",
-  "slug": "consola-portatil-pixel-pocket-pro-all-star-sports-my-arcade-73645b0e",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_167326029/fee_1500_1500_png"
-  ],
-  "precio_ref": 29.99,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    29.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-30T23:03:59.363273+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    26.95
-   ]
-  ],
-  "ahorro": 3.04,
-  "puntos": 14.0
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "102741",
   "titulo": "Monster Hunter Stories Collection - CIB",
   "precio": 26.95,
@@ -112118,6 +113121,48 @@
   "historial": [
    [
     "2026-12-22",
+    26.95
+   ]
+  ],
+  "ahorro": 3.04,
+  "puntos": 14.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "104513",
+  "titulo": "Consola portátil Pixel Pocket Pro All-Star Sports My Arcade",
+  "precio": 26.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104513)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fconsola-portatil-pixel-pocket-pro-all-star-sports-my-arcade%2F104513)",
+  "precio_antes": 27.95,
+  "imagen": "https://static.xtralife.com/conversions/QJCW-D621670176-fullhd_w1920_h1080_q75-dgun-3944-all-star-sports-pixel-pocket-pro-01-portada-1761035117.png",
+  "categoria": "Consolas",
+  "plataforma": "",
+  "ean": "0845620039449",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "73645b0e",
+  "slug": "consola-portatil-pixel-pocket-pro-all-star-sports-my-arcade-73645b0e",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_167326029/fee_1500_1500_png"
+  ],
+  "precio_ref": 29.99,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    29.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.150701+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
     26.95
    ]
   ],
@@ -115935,6 +116980,114 @@
   ],
   "ahorro": 1.91,
   "puntos": 11.7
+ },
+ {
+  "tienda": "PCbox",
+  "id_tienda": "16703",
+  "titulo": "MOUSE GAMING CONCEPTRONIC DJEBBEL03B USB ALTA SENSIBILIDAD SENSOR 7200dpi BOTONES PROGRAMABLES",
+  "precio": 19.8,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-16703)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fdjebbel03b-mouse-gaming-conceptronic-djebbel03b-usb-alta-sensibilidad-sensor-72)",
+  "precio_antes": 19.8,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2341357/DJEBBEL03B_IMG_DEF.jpg?v=639131465702730000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "4015867224328",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d47397e4",
+  "slug": "mouse-gaming-conceptronic-djebbel03b-usb-alta-sensibilidad-s-d47397e4",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/2341357/DJEBBEL03B_IMG_DEF.jpg?v=639131465702730000"
+  ],
+  "precio_ref": 22.0,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "Beep",
+  "otras": [
+   [
+    "Beep",
+    22.0
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-31T11:19:23.233735+00:00",
+  "desde": "2026-12-31",
+  "historial": [
+   [
+    "2026-12-04",
+    19.8
+   ],
+   [
+    "2026-12-30",
+    22.0
+   ],
+   [
+    "2026-12-31",
+    19.8
+   ]
+  ],
+  "ahorro": 2.2,
+  "puntos": 11.6
+ },
+ {
+  "tienda": "PCbox",
+  "id_tienda": "28839",
+  "titulo": "MARS GAMING Altavoces MSCUBE Premium 8W Pink",
+  "precio": 14.5,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-28839)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fmscubep-mars-gaming-altavoces-mscube-premium-8w-pink)",
+  "precio_antes": 14.5,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/668762/MSCUBEP_IMG_DEF.jpg?v=639198286817200000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8437023094532",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "eef5a122",
+  "slug": "mars-gaming-altavoces-mscube-premium-8w-pink-eef5a122",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/668762/MSCUBEP_IMG_DEF.jpg?v=639198286817200000"
+  ],
+  "precio_ref": 16.35,
+  "ref": "tienda",
+  "descuento": 11,
+  "tienda_ref": "Beep",
+  "otras": [
+   [
+    "Beep",
+    16.35
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2026-12-31T11:19:23.241246+00:00",
+  "desde": "2026-12-31",
+  "historial": [
+   [
+    "2026-12-15",
+    14.96
+   ],
+   [
+    "2026-12-16",
+    14.8
+   ],
+   [
+    "2026-12-17",
+    14.67
+   ],
+   [
+    "2026-12-30",
+    16.35
+   ],
+   [
+    "2026-12-31",
+    14.5
+   ]
+  ],
+  "ahorro": 1.85,
+  "puntos": 11.5
  },
  {
   "tienda": "Wakkap",
