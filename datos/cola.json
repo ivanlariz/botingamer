@@ -1086,41 +1086,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "78781",
-  "titulo": "Rainbow Six Extraction Edición Guardian",
-  "precio": 9.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78781)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frainbow-six-extraction-edicion-guardian%2F78781)",
-  "precio_antes": 24.95,
-  "imagen": "https://static.xtralife.com/conversions/0MCD-3QKX443691-fullhd_w1920_h1080_q75-rainbowsixextractionguardianps4-1680529777.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "3307216215905",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1d559851",
-  "slug": "rainbow-six-extraction-edicion-guardian-1d559851",
-  "fotos": [
-   "https://images.todoconsolas.com/specific_photos/1600/223730-specific_photo1.jpg?20251224104445"
-  ],
-  "precio_ref": 24.95,
-  "ref": "pvp",
-  "descuento": 60,
-  "minimo_historico": false,
-  "visto": "2026-12-31T08:50:06.716214+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    9.95
-   ]
-  ],
-  "ahorro": 15.0,
-  "puntos": 166.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "74471",
   "titulo": "F1 Manager 2022",
   "precio": 9.99,
@@ -1155,6 +1120,41 @@
    [
     "2026-12-04",
     9.99
+   ]
+  ],
+  "ahorro": 15.0,
+  "puntos": 166.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "78781",
+  "titulo": "Rainbow Six Extraction Edición Guardian",
+  "precio": 9.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78781)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frainbow-six-extraction-edicion-guardian%2F78781)",
+  "precio_antes": 24.95,
+  "imagen": "https://static.xtralife.com/conversions/0MCD-3QKX443691-fullhd_w1920_h1080_q75-rainbowsixextractionguardianps4-1680529777.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "3307216215905",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1d559851",
+  "slug": "rainbow-six-extraction-edicion-guardian-1d559851",
+  "fotos": [
+   "https://images.todoconsolas.com/specific_photos/1600/223730-specific_photo1.jpg?20251224104445"
+  ],
+  "precio_ref": 24.95,
+  "ref": "pvp",
+  "descuento": 60,
+  "minimo_historico": false,
+  "visto": "2026-12-31T20:50:30.272942+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    9.95
    ]
   ],
   "ahorro": 15.0,
@@ -24611,48 +24611,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635623621",
-  "titulo": "Barbie Rewind Switch (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=44979399417&a=1306523&m=106903",
-  "precio_antes": 30.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269681-specific_photo1.jpg?20260902091528",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "5056635623621",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7d5aca1c",
-  "slug": "barbie-rewind-switch-sp-7d5aca1c",
-  "fotos": [
-   "https://static.xtralife.com/conversions/NMCZ-8D23705626-fullhd_w1920_h1080_q75-switchbarbierewind-1780917353.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178048983/fee_1500_1500_png"
-  ],
-  "precio_ref": 30.95,
-  "ref": "pvp",
-  "descuento": 36,
-  "otras": [
-   [
-    "Xtralife",
-    24.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-31T08:50:06.958775+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    19.95
-   ]
-  ],
-  "ahorro": 11.0,
-  "puntos": 89.5
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635623713",
   "titulo": "Barbie Rewind PS5 (SP)",
   "precio": 19.95,
@@ -24687,6 +24645,48 @@
   ],
   "minimo_historico": false,
   "visto": "2026-12-31T17:33:56.027562+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    19.95
+   ]
+  ],
+  "ahorro": 11.0,
+  "puntos": 89.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635623621",
+  "titulo": "Barbie Rewind Switch (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44979399417&a=1306523&m=106903",
+  "precio_antes": 30.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269681-specific_photo1.jpg?20260902091528",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch",
+  "ean": "5056635623621",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7d5aca1c",
+  "slug": "barbie-rewind-switch-sp-7d5aca1c",
+  "fotos": [
+   "https://static.xtralife.com/conversions/NMCZ-8D23705626-fullhd_w1920_h1080_q75-switchbarbierewind-1780917353.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178048983/fee_1500_1500_png"
+  ],
+  "precio_ref": 30.95,
+  "ref": "pvp",
+  "descuento": 36,
+  "otras": [
+   [
+    "Xtralife",
+    24.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T20:50:30.789355+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
@@ -67842,266 +67842,6 @@
   ],
   "ahorro": 6.96,
   "puntos": 45.6
- },
- {
-  "tienda": "AliExpress",
-  "id_tienda": "1005009088298306",
-  "titulo": "Ratón inalámbrico de 6 botones 2,4G, Bluetooth 5,4, ratón recargable de modo Dual, ratón de oficina de 1600 DPI, ratón para juegos para PC y portátil",
-  "precio": 5.09,
-  "url_afiliado": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVZDjSIB6OjocFSrisz63NcBHduaVBHuxolgda0BI4m3gubADFjIP6PqXmOWtYzFn8663Oli2tfpbMz7ZeSIvWvWUqJHcysQ6xyGJHd2l0lmQRMhlD0xHDPySQnyMHcgvy4ZFMtZtAEBdOZcP0OPruYCCR8YpxK6nS3AP2raua37mEfdS6W0zDZ5MTrfJ5Sz90BBUKmdhHSuNtAmpofA0jgF21m5ab7uNDYCzKWiRAgzElwqnShkM90oMGYNfRUkm1dTOdE9N2XlcEiWzRWz8NVipS6xQVpzg9c2Js2SsmYiQ3yiLKBBQMrQKqmpyOs3li3NIuWMDZ5085elQTh4YRK6RLXukJj0tlNbQSOcgSWmzoMZGzIOBBkR8KDb6LA0WEzrU8lawZqQ6jBElZp4k3oPwUHHe5cvWGstWOKDXMQYRaul3nakQz6PsZpbxZG84t3U92Qyq2S2Jif9PASL3RcgPJpKwFy1uwBEU5eqCVMlbps5FqEXLaLXO0tOlkrahUWZoM83o8ZbebJHPa2NpBaVwVNJ9lnXBUx6zudTfdYM8oCm7Yaqxfrop9lBMLHK3PCl6gYHxwOJPQdmT0Xa8Kb0rLdBwIKUhnXQo1oFdv0fwfgVxRtOEaY4BNYMGZjOm0HW7nV6WP8ncug2S9rljgCTobkpNnN26mT99gnppdDWXjmytAktH",
-  "precio_antes": null,
-  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S464ec06575c04c20bc1f62591dcde218u.jpg",
-  "categoria": "Periféricos",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": true,
-  "envio_espana": false,
-  "clave": "7a26c324",
-  "slug": "raton-inalambrico-de-6-botones-2-4g-bluetooth-5-4-raton-reca-7a26c324",
-  "precio_ref": 7.29,
-  "ref": "historial",
-  "descuento": 30,
-  "minimo_historico": true,
-  "visto": "2026-12-31T20:18:29.806107+00:00",
-  "desde": "2026-12-31",
-  "historial": [
-   [
-    "2026-12-06",
-    7.49
-   ],
-   [
-    "2026-12-06",
-    7.19
-   ],
-   [
-    "2026-12-07",
-    7.09
-   ],
-   [
-    "2026-12-07",
-    7.39
-   ],
-   [
-    "2026-12-07",
-    7.09
-   ],
-   [
-    "2026-12-07",
-    7.39
-   ],
-   [
-    "2026-12-07",
-    7.09
-   ],
-   [
-    "2026-12-07",
-    7.39
-   ],
-   [
-    "2026-12-07",
-    7.09
-   ],
-   [
-    "2026-12-07",
-    7.39
-   ],
-   [
-    "2026-12-07",
-    7.09
-   ],
-   [
-    "2026-12-08",
-    7.39
-   ],
-   [
-    "2026-12-08",
-    7.09
-   ],
-   [
-    "2026-12-08",
-    7.39
-   ],
-   [
-    "2026-12-08",
-    7.09
-   ],
-   [
-    "2026-12-08",
-    7.39
-   ],
-   [
-    "2026-12-08",
-    7.09
-   ],
-   [
-    "2026-12-08",
-    6.99
-   ],
-   [
-    "2026-12-08",
-    7.19
-   ],
-   [
-    "2026-12-08",
-    7.29
-   ],
-   [
-    "2026-12-09",
-    7.19
-   ],
-   [
-    "2026-12-10",
-    7.39
-   ],
-   [
-    "2026-12-10",
-    7.19
-   ],
-   [
-    "2026-12-11",
-    7.29
-   ],
-   [
-    "2026-12-11",
-    7.49
-   ],
-   [
-    "2026-12-11",
-    7.29
-   ],
-   [
-    "2026-12-13",
-    7.49
-   ],
-   [
-    "2026-12-13",
-    7.29
-   ],
-   [
-    "2026-12-13",
-    7.49
-   ],
-   [
-    "2026-12-13",
-    7.29
-   ],
-   [
-    "2026-12-13",
-    7.49
-   ],
-   [
-    "2026-12-13",
-    7.29
-   ],
-   [
-    "2026-12-13",
-    7.49
-   ],
-   [
-    "2026-12-14",
-    7.29
-   ],
-   [
-    "2026-12-14",
-    7.19
-   ],
-   [
-    "2026-12-15",
-    7.09
-   ],
-   [
-    "2026-12-16",
-    7.29
-   ],
-   [
-    "2026-12-17",
-    7.09
-   ],
-   [
-    "2026-12-17",
-    7.29
-   ],
-   [
-    "2026-12-17",
-    7.09
-   ],
-   [
-    "2026-12-17",
-    7.29
-   ],
-   [
-    "2026-12-17",
-    7.09
-   ],
-   [
-    "2026-12-17",
-    7.29
-   ],
-   [
-    "2026-12-18",
-    7.19
-   ],
-   [
-    "2026-12-18",
-    7.29
-   ],
-   [
-    "2026-12-25",
-    7.39
-   ],
-   [
-    "2026-12-29",
-    7.89
-   ],
-   [
-    "2026-12-29",
-    7.39
-   ],
-   [
-    "2026-12-30",
-    7.19
-   ],
-   [
-    "2026-12-30",
-    7.29
-   ],
-   [
-    "2026-12-31",
-    7.79
-   ],
-   [
-    "2026-12-31",
-    5.09
-   ],
-   [
-    "2026-12-31",
-    7.79
-   ],
-   [
-    "2026-12-31",
-    5.09
-   ],
-   [
-    "2026-12-31",
-    7.79
-   ],
-   [
-    "2026-12-31",
-    5.09
-   ],
-   [
-    "2026-12-31",
-    7.79
-   ],
-   [
-    "2026-12-31",
-    5.09
-   ]
-  ],
-  "ahorro": 2.2,
-  "puntos": 45.4
  },
  {
   "tienda": "Wakkap",
