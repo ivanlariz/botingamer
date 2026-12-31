@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Beep",
+  "id_tienda": "57177",
+  "titulo": "RATON GAMING RAZER VIPER V3 HYPERSPEED | INALAMBRICO",
+  "precio": 49.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-57177)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Frz01-04910100-r3m1-raton-razer-viper-v3-hyperspeed--rz01-04910100-r3m1-)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4301576/RZ01-04910100-R3M1_IMG_DEF.jpg?v=639235111757900000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8886419334248",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2428b85f",
+  "slug": "raton-gaming-razer-viper-v3-hyperspeed-inalambrico-2428b85f",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4301576/RZ01-04910100-R3M1_IMG_DEF.jpg?v=639343083636600000"
+  ],
+  "precio_ref": 77.15,
+  "ref": "tienda",
+  "descuento": 35,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    77.15
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T11:19:23.248207+00:00",
+  "desde": "2026-12-16",
+  "ahorro": 27.16,
+  "puntos": 116.8,
+  "publicado": "2026-12-31T16:04:06.553827+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0H89Y1JST",
   "titulo": "EA SPORTS FC 27 Standard Edition | XBOX Series X|S and XBOX One - Código de descarga",
@@ -18992,32 +19029,5 @@
   "ahorro": 65.0,
   "puntos": 180.2,
   "publicado": "2026-12-15T21:49:06.169185+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555370059",
-  "titulo": "NBA 2K27 Xbox Series (SP)",
-  "precio": 39.95,
-  "url_afiliado": "https://www.awin1.com/cread.php?awinmid=106903&awinaffid=1306523&ued=https%3A%2F%2Fwww.todoconsolas.com%2Fjuegos-xbox-series%2F207804-nba_2k27_xbox_series_sp_273696-5026555370059.html",
-  "precio_antes": 69.95,
-  "imagen": "https://www.todoconsolas.com/425172-large_default/nba_2k27_xbox_series_sp_273696.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Xbox Series",
-  "ean": "5026555370059",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "cbd003ad",
-  "slug": "nba-2k27-xbox-series-sp-cbd003ad",
-  "precio_ref": 69.95,
-  "ref": "pvp",
-  "descuento": 43,
-  "minimo_historico": false,
-  "visto": "2026-12-15T18:49:05.784169+00:00",
-  "desde": "2026-12-08",
-  "ahorro": 30.0,
-  "puntos": 118.2,
-  "publicado": "2026-12-15T21:03:36.360044+01:00"
  }
 ]
