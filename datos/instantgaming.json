@@ -1,5 +1,5 @@
 {
- "cuando": "2026-12-31T10:42:23.576467+00:00",
+ "cuando": "2026-12-31T13:47:50.206256+00:00",
  "ofertas": [
   {
    "id": "19289",
@@ -34,14 +34,6 @@
    "imagen": "https://gaming-cdn.com/images/products/15005/616x353/ea-sports-fc-24-12000-fc-points-12000-fc-pc-juego-ea-app-cover.jpg?v=1718719093"
   },
   {
-   "id": "23712",
-   "url": "https://www.instant-gaming.com/es/23712-comprar-welcome-to-elderfield-pc-steam/",
-   "titulo": "Welcome to Elderfield - PC (Steam)",
-   "precio": 10.99,
-   "descuento": 39,
-   "imagen": "https://gaming-cdn.com/images/products/23712/616x353/welcome-to-elderfield-pc-steam-cover.jpg?v=1789052380"
-  },
-  {
    "id": "1245",
    "url": "https://www.instant-gaming.com/es/1245-comprar-syberia-2-pc-mac-juego-steam/",
    "titulo": "Syberia 2 - PC & Mac (Steam)",
@@ -50,12 +42,12 @@
    "imagen": "https://gaming-cdn.com/images/products/1245/616x353/syberia-2-pc-mac-juego-steam-cover.jpg?v=1649154325"
   },
   {
-   "id": "18024",
-   "url": "https://www.instant-gaming.com/es/18024-comprar-avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store/",
-   "titulo": "Avowed Premium Upgrade Edition - PC & XBOX Series X|S (Microsoft Store)",
-   "precio": 4.99,
-   "descuento": 83,
-   "imagen": "https://gaming-cdn.com/images/products/18024/616x353/avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1783932162"
+   "id": "23712",
+   "url": "https://www.instant-gaming.com/es/23712-comprar-welcome-to-elderfield-pc-steam/",
+   "titulo": "Welcome to Elderfield - PC (Steam)",
+   "precio": 10.99,
+   "descuento": 39,
+   "imagen": "https://gaming-cdn.com/images/products/23712/616x353/welcome-to-elderfield-pc-steam-cover.jpg?v=1789052380"
   },
   {
    "id": "6358",
@@ -64,6 +56,14 @@
    "precio": 29.99,
    "descuento": 57,
    "imagen": "https://gaming-cdn.com/images/products/6358/616x353/vampire-the-masquerade-bloodlines-2-deluxe-edition-pc-steam-cover.jpg?v=1780989267"
+  },
+  {
+   "id": "18024",
+   "url": "https://www.instant-gaming.com/es/18024-comprar-avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store/",
+   "titulo": "Avowed Premium Upgrade Edition - PC & XBOX Series X|S (Microsoft Store)",
+   "precio": 4.99,
+   "descuento": 83,
+   "imagen": "https://gaming-cdn.com/images/products/18024/616x353/avowed-premium-upgrade-edition-xbox-series-x-s-pc-microsoft-store-cover.jpg?v=1783932162"
   },
   {
    "id": "8867",
