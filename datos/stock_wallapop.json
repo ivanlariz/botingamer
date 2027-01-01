@@ -1,17 +1,17 @@
 {
- "cuando": "2026-12-31T23:59:01.217077+00:00",
+ "cuando": "2027-01-01T00:03:43.869351+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 638,
-   "anuncios": 20
-  },
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 77
+   "anuncios": 79
+  },
+  "PS5 Digital": {
+   "mediana": 600,
+   "anuncios": 16
   },
   "PS5 Pro": {
-   "mediana": 1125,
-   "anuncios": 8
+   "mediana": 1100,
+   "anuncios": 5
   }
  },
  "anuncios": {
@@ -8205,6 +8205,81 @@
    "subido": 1798745125384,
    "segunda_mano": true,
    "detectado": "2026-12-31T19:59:40.896032+00:00"
+  },
+  "3zl0em374pzx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zl0em374pzx",
+   "titulo": "Ps5",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-1339968421",
+   "ciudad": "Valencia",
+   "valoraciones": 6,
+   "ventas": 0,
+   "nota": null,
+   "subido": 1798753434990,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T00:03:43.869351+00:00"
+  },
+  "v6gompwv75je": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "v6gompwv75je",
+   "titulo": "PS5 Version Disco",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/ps5-version-disco-leer-bien-1339966864",
+   "ciudad": "Barbate",
+   "valoraciones": 113,
+   "ventas": 167,
+   "nota": null,
+   "subido": 1798751765886,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T00:03:43.869351+00:00"
+  },
+  "9jd8dwpxr26k": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "9jd8dwpxr26k",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1339961236",
+   "ciudad": "Mieres del Camino",
+   "valoraciones": 48,
+   "ventas": 51,
+   "nota": null,
+   "subido": 1798747281449,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T00:03:43.869351+00:00"
+  },
+  "nz0r98poerzo": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nz0r98poerzo",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 645.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1339956175",
+   "ciudad": "El Palmar de Troya",
+   "valoraciones": 8,
+   "ventas": 25,
+   "nota": null,
+   "subido": 1798745823305,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T00:03:43.869351+00:00"
+  },
+  "nz0r983w2rzo": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "nz0r983w2rzo",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1339923703",
+   "ciudad": "Los Santos de Maimona",
+   "valoraciones": 25,
+   "ventas": 15,
+   "nota": null,
+   "subido": 1798736073793,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T00:03:43.869351+00:00"
   }
  }
 }
