@@ -1,6 +1,52 @@
 [
  {
   "tienda": "Xtralife",
+  "id_tienda": "79273",
+  "titulo": "Los Pitufos Kart",
+  "precio": 13.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79273)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flos-pitufos-kart%2F79273)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/3MC1-W716450158-fullhd_w1920_h1080_q75-pitufoskartss5-1683885427.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "3701529505461",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5e9427a8",
+  "slug": "los-pitufos-kart-5e9427a8",
+  "fotos": [
+   "https://assets.wakkap.com/image/645e0542fd1f490013900c1a/smurfs-kart-ps4-packshot-2d-spit.png",
+   "https://images.todoconsolas.com/specific_photos/1600/177972-specific_photo1.jpg?20251229112648"
+  ],
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 60,
+  "otras": [
+   [
+    "Wakkap",
+    24.9
+   ],
+   [
+    "TodoConsolas",
+    24.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T20:50:27.237699+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    13.99
+   ]
+  ],
+  "ahorro": 20.96,
+  "puntos": 185.4
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "69125",
   "titulo": "Destroy all Humans 2: Reprobed",
   "precio": 9.99,
