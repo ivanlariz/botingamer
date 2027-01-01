@@ -1,17 +1,17 @@
 {
- "cuando": "2027-01-01T01:18:13.535688+00:00",
+ "cuando": "2027-01-01T01:33:40.195451+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 79
-  },
-  "PS5 Digital": {
-   "mediana": 600,
-   "anuncios": 16
+   "mediana": 699,
+   "anuncios": 75
   },
   "PS5 Pro": {
    "mediana": 1100,
-   "anuncios": 5
+   "anuncios": 7
+  },
+  "PS5 Digital": {
+   "mediana": 625,
+   "anuncios": 19
   }
  },
  "anuncios": {
@@ -8282,6 +8282,66 @@
    "subido": 1798736073793,
    "segunda_mano": true,
    "detectado": "2027-01-01T00:03:43.869351+00:00"
+  },
+  "8j3pv8q8el69": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8j3pv8q8el69",
+   "titulo": "PS5 Slim",
+   "precio": 379.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-1339977710",
+   "ciudad": "Las Palmas de Gran Canaria",
+   "valoraciones": 461,
+   "ventas": 1746,
+   "nota": null,
+   "subido": 1798763833290,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T01:33:40.195451+00:00"
+  },
+  "xzoxkgpgk7z9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "xzoxkgpgk7z9",
+   "titulo": "PS5 Pro",
+   "precio": 629.0,
+   "url": "https://es.wallapop.com/item/ps5-pro-1339977609",
+   "ciudad": "Las Palmas de Gran Canaria",
+   "valoraciones": 461,
+   "ventas": 1746,
+   "nota": null,
+   "subido": 1798763678889,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T01:33:40.195451+00:00"
+  },
+  "3zl0emy1eqzx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zl0emy1eqzx",
+   "titulo": "Ps5 fat lector",
+   "precio": 580.0,
+   "url": "https://es.wallapop.com/item/ps5-fat-lector-1339976469",
+   "ciudad": "Camargo",
+   "valoraciones": 33,
+   "ventas": 27,
+   "nota": null,
+   "subido": 1798761962657,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T01:33:40.195451+00:00"
+  },
+  "8j3pv8qxdy69": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "8j3pv8qxdy69",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1339976258",
+   "ciudad": "Viladecans",
+   "valoraciones": 28,
+   "ventas": 34,
+   "nota": null,
+   "subido": 1798761683006,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T01:33:40.195451+00:00"
   }
  }
 }
