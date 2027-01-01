@@ -1,83 +1,20 @@
 {
- "cuando": "2027-01-01T13:48:03.555890+00:00",
+ "cuando": "2027-01-01T14:03:39.968160+00:00",
  "mercado": {
   "PS5 con lector": {
-   "mediana": 700,
-   "anuncios": 78
+   "mediana": 699,
+   "anuncios": 77
+  },
+  "PS5 Digital": {
+   "mediana": 670,
+   "anuncios": 28
   },
   "PS5 Pro": {
    "mediana": 1090,
    "anuncios": 10
-  },
-  "PS5 Digital": {
-   "mediana": 674,
-   "anuncios": 26
   }
  },
  "anuncios": {
-  "mznw44nnegzn": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "mznw44nnegzn",
-   "titulo": "Consola PlayStation 5 (PS5) con 2 Mandos",
-   "precio": 500.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-2-mandos-1337994673",
-   "ciudad": "Santander",
-   "valoraciones": 72,
-   "ventas": 107,
-   "nota": null,
-   "subido": 1798206154307,
-   "segunda_mano": true,
-   "detectado": "2026-12-25T14:03:37.805424+00:00",
-   "fuera": "2026-12-25T14:35:20.185280+00:00"
-  },
-  "wzv299od41jl": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "wzv299od41jl",
-   "titulo": "Consola PS5 Slim con lector 1 TB",
-   "precio": 700.0,
-   "url": "https://es.wallapop.com/item/consola-ps5-slim-con-lector-1-tb-1337991117",
-   "ciudad": "Montijo",
-   "valoraciones": 63,
-   "ventas": 116,
-   "nota": null,
-   "subido": 1798204895958,
-   "segunda_mano": true,
-   "detectado": "2026-12-25T14:03:37.805424+00:00"
-  },
-  "p61599gm75z5": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "p61599gm75z5",
-   "titulo": "Consola PlayStation 5 con lector de disco",
-   "precio": 680.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-con-lector-de-disco-1337991055",
-   "ciudad": "Moncofa",
-   "valoraciones": 305,
-   "ventas": 284,
-   "nota": null,
-   "subido": 1798204874272,
-   "segunda_mano": true,
-   "detectado": "2026-12-25T14:03:37.805424+00:00",
-   "fuera": "2026-12-26T22:18:19.087061+00:00"
-  },
-  "4z40oo50386y": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 Digital",
-   "id": "4z40oo50386y",
-   "titulo": "Consola PlayStation 5 (PS5) Digital",
-   "precio": 595.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-digital-1337987814",
-   "ciudad": "Arganda del Rey",
-   "valoraciones": 9,
-   "ventas": 15,
-   "nota": null,
-   "subido": 1798203916633,
-   "segunda_mano": true,
-   "detectado": "2026-12-25T14:03:37.805424+00:00",
-   "fuera": "2026-12-25T19:48:16.502174+00:00"
-  },
   "8j3pvvn2v269": {
    "tienda": "Wallapop",
    "modelo": "PS5 con lector",
@@ -8221,6 +8158,51 @@
    "subido": 1798805632013,
    "segunda_mano": true,
    "detectado": "2027-01-01T13:33:40.216514+00:00"
+  },
+  "3zl0e099v4zx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "3zl0e099v4zx",
+   "titulo": "PS5 (PlayStation 5) 825GB con Lector",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-825gb-con-lector-1340086993",
+   "ciudad": "Zaragoza",
+   "valoraciones": 13,
+   "ventas": 12,
+   "nota": null,
+   "subido": 1798810514329,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T14:03:39.968160+00:00"
+  },
+  "nz0r9rvmprzo": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Pro",
+   "id": "nz0r9rvmprzo",
+   "titulo": "Consola PlayStation 5 Pro (PS5 Pro)",
+   "precio": 950.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-pro-ps5-pro-1340086303",
+   "ciudad": "Capdepera",
+   "valoraciones": 9,
+   "ventas": 1,
+   "nota": null,
+   "subido": 1798810326876,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T14:03:39.968160+00:00"
+  },
+  "e657m73y20jo": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "e657m73y20jo",
+   "titulo": "Consola Sony PlayStation 5 (PS5) con 2 Juegos",
+   "precio": 699.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-con-2-juegos-1340086196",
+   "ciudad": "Torrenueva",
+   "valoraciones": 5,
+   "ventas": 7,
+   "nota": null,
+   "subido": 1798810298313,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T14:03:39.968160+00:00"
   }
  }
 }
