@@ -1,17 +1,17 @@
 {
- "cuando": "2027-01-01T12:03:04.695734+00:00",
+ "cuando": "2027-01-01T12:19:01.000897+00:00",
  "mercado": {
-  "PS5 Digital": {
-   "mediana": 700,
-   "anuncios": 26
-  },
   "PS5 con lector": {
    "mediana": 700,
-   "anuncios": 73
+   "anuncios": 72
   },
   "PS5 Pro": {
-   "mediana": 982,
-   "anuncios": 6
+   "mediana": 1015,
+   "anuncios": 7
+  },
+  "PS5 Digital": {
+   "mediana": 695,
+   "anuncios": 28
   }
  },
  "anuncios": {
@@ -7991,7 +7991,8 @@
    "nota": null,
    "subido": 1798763833290,
    "segunda_mano": true,
-   "detectado": "2027-01-01T01:33:40.195451+00:00"
+   "detectado": "2027-01-01T01:33:40.195451+00:00",
+   "fuera": "2027-01-01T12:19:01.000897+00:00"
   },
   "xzoxkgpgk7z9": {
    "tienda": "Wallapop",
@@ -8006,7 +8007,8 @@
    "nota": null,
    "subido": 1798763678889,
    "segunda_mano": true,
-   "detectado": "2027-01-01T01:33:40.195451+00:00"
+   "detectado": "2027-01-01T01:33:40.195451+00:00",
+   "fuera": "2027-01-01T12:19:01.000897+00:00"
   },
   "3zl0emy1eqzx": {
    "tienda": "Wallapop",
@@ -8037,7 +8039,8 @@
    "nota": null,
    "subido": 1798761683006,
    "segunda_mano": true,
-   "detectado": "2027-01-01T01:33:40.195451+00:00"
+   "detectado": "2027-01-01T01:33:40.195451+00:00",
+   "fuera": "2027-01-01T12:19:01.000897+00:00"
   },
   "nz0r987kn3zo": {
    "tienda": "Wallapop",
@@ -8129,6 +8132,141 @@
    "subido": 1798760398873,
    "segunda_mano": true,
    "detectado": "2027-01-01T11:18:47.175691+00:00"
+  },
+  "ejkp2px5rrzx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "ejkp2px5rrzx",
+   "titulo": "Playstation 5 Slim 1TB PS5 + 5 juegos",
+   "precio": 390.0,
+   "url": "https://es.wallapop.com/item/una-playstation-5-1340062547",
+   "ciudad": "Sevilla",
+   "valoraciones": 8,
+   "ventas": 1,
+   "nota": null,
+   "subido": 1798805351848,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T12:19:01.000897+00:00"
+  },
+  "w67x8x37r5jx": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "w67x8x37r5jx",
+   "titulo": "Consola PlayStation 5 1TB Blanca",
+   "precio": 680.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-1tb-blanca-1340061952",
+   "ciudad": "Cúllar Vega",
+   "valoraciones": 58,
+   "ventas": 38,
+   "nota": null,
+   "subido": 1798805222456,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T12:19:01.000897+00:00"
+  },
+  "36e898d12k6d": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "36e898d12k6d",
+   "titulo": "Consola PlayStation 5 (PS5) + 2 Mandos",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5---2-mandos-1340060487",
+   "ciudad": "Granada",
+   "valoraciones": 234,
+   "ventas": 205,
+   "nota": null,
+   "subido": 1798804919020,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T12:19:01.000897+00:00"
+  },
+  "p61595vvwdz5": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "p61595vvwdz5",
+   "titulo": "Consola Sony PlayStation 5 (PS5) con Lector",
+   "precio": 680.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-con-lector-1340058107",
+   "ciudad": "Ergoien",
+   "valoraciones": 69,
+   "ventas": 170,
+   "nota": null,
+   "subido": 1798804419378,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T12:19:01.000897+00:00"
+  },
+  "vjr4y4y8896k": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "vjr4y4y8896k",
+   "titulo": "Consola PlayStation 5 (PS5) 1TB con mando",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1tb-con-mando-1340052267",
+   "ciudad": "Guardamar del Segura",
+   "valoraciones": 15,
+   "ventas": 2,
+   "nota": null,
+   "subido": 1798803376546,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T12:19:01.000897+00:00"
+  },
+  "qzm7g7g89yzv": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "qzm7g7g89yzv",
+   "titulo": "PlayStation 5 + GTA 6 Digital",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/playstation-5-digital-edition-1340051932",
+   "ciudad": "Barcelona",
+   "valoraciones": 86,
+   "ventas": 70,
+   "nota": null,
+   "subido": 1798803319136,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T12:19:01.000897+00:00"
+  },
+  "nzxrdrdy5pz2": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "nzxrdrdy5pz2",
+   "titulo": "Sony PlayStation 5 Digital Edition",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-digital-edition-1340045054",
+   "ciudad": "Villanueva de Gállego",
+   "valoraciones": 7,
+   "ventas": 11,
+   "nota": null,
+   "subido": 1798802091400,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T12:19:01.000897+00:00"
+  },
+  "xzoxkge4p5z9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "xzoxkge4p5z9",
+   "titulo": "PS5 con Lector y 2 Juegos",
+   "precio": 580.0,
+   "url": "https://es.wallapop.com/item/ps5-con-lector-y-2-juegos-1340039709",
+   "ciudad": "Camargo",
+   "valoraciones": 33,
+   "ventas": 27,
+   "nota": null,
+   "subido": 1798800984810,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T12:19:01.000897+00:00"
+  },
+  "x6qvlqr44yjy": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "x6qvlqr44yjy",
+   "titulo": "Consola PlayStation 5 (PS5) Slim",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-slim-1340034242",
+   "ciudad": "Cercedilla",
+   "valoraciones": 38,
+   "ventas": 37,
+   "nota": null,
+   "subido": 1798799476727,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T12:19:01.000897+00:00"
   }
  }
 }
