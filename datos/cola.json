@@ -3477,6 +3477,38 @@
   "puntos": 153.6
  },
  {
+  "tienda": "Amazon",
+  "id_tienda": "B08X6MRFYT",
+  "titulo": "Nacon - Mando XBOX Pro Compact, Blanco",
+  "precio": 20.65,
+  "url_afiliado": "https://www.amazon.es/dp/B08X6MRFYT?tag=botingamer-21",
+  "precio_antes": 41.24,
+  "imagen": "https://m.media-amazon.com/images/I/61nnuj0lVOL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox One",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "21c0b65e",
+  "slug": "nacon-mando-xbox-pro-compact-blanco-21c0b65e",
+  "precio_ref": 41.24,
+  "ref": "pvp",
+  "descuento": 50,
+  "minimo_historico": false,
+  "visto": "2027-01-01T02:50:12.906242+00:00",
+  "desde": "2026-12-30",
+  "historial": [
+   [
+    "2026-12-30",
+    20.65
+   ]
+  ],
+  "ahorro": 20.59,
+  "puntos": 153.6
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "68889",
   "titulo": "Marvel’s Spider-Man 2",
@@ -32996,6 +33028,38 @@
    ]
   ],
   "ahorro": 11.09,
+  "puntos": 77.3
+ },
+ {
+  "tienda": "Amazon",
+  "id_tienda": "B08H99BPJN",
+  "titulo": "Playstation 5 - Mando inalámbrico DualSense",
+  "precio": 45.45,
+  "url_afiliado": "https://www.amazon.es/dp/B08H99BPJN?tag=botingamer-21",
+  "precio_antes": 61.98,
+  "imagen": "https://m.media-amazon.com/images/I/61tpbGZhxBL._AC_UY218_.jpg",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1c316cc1",
+  "slug": "playstation-5-mando-inalambrico-dualsense-1c316cc1",
+  "precio_ref": 61.98,
+  "ref": "pvp",
+  "descuento": 27,
+  "minimo_historico": false,
+  "visto": "2027-01-01T02:50:12.906063+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2027-01-01",
+    45.45
+   ]
+  ],
+  "ahorro": 16.53,
   "puntos": 77.3
  },
  {
