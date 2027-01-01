@@ -1,6 +1,47 @@
 [
  {
   "tienda": "Xtralife",
+  "id_tienda": "68778",
+  "titulo": "Beyond a Steel Sky Edición Utopía",
+  "precio": 39.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-68778)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fbeyond-a-steel-sky-edicion-utopia%2F68778)",
+  "precio_antes": 144.95,
+  "imagen": "https://static.xtralife.com/conversions/RJC5-RR4W345878-fullhd_w1920_h1080_q75-ps4beyondskyutopia2-1630656547.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "3760156488219",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f3c2e43d",
+  "slug": "beyond-a-steel-sky-edicion-utopia-f3c2e43d",
+  "fotos": [
+   "https://assets.wakkap.com/image/61894d70906123000fa09a2b/ps5sbsu-1-1.jpeg"
+  ],
+  "precio_ref": 144.95,
+  "ref": "pvp",
+  "descuento": 72,
+  "otras": [
+   [
+    "Wakkap",
+    139.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T18:50:15.604972+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    39.95
+   ]
+  ],
+  "ahorro": 105.0,
+  "puntos": 335.8
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "69125",
   "titulo": "Destroy all Humans 2: Reprobed",
   "precio": 9.99,
@@ -3493,48 +3534,6 @@
   ],
   "ahorro": 31.0,
   "puntos": 152.5
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_5fd4b8d844353b0b8e3bb366",
-  "titulo": "Persona 5 Strikers - PS4 - Limited Edition",
-  "precio": 19.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998479837&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/60614330a19e3719726bee77/persona-5-scramble-switch.png",
-  "categoria": "game",
-  "plataforma": "PS4",
-  "ean": "5055277040100",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "50ab2a02",
-  "slug": "persona-5-strikers-ps4-limited-edition-50ab2a02",
-  "fotos": [
-   "https://static.xtralife.com/conversions/5RC8-XWRM296163-fullhd_w1920_h1080_q75-ps4persona5strikers-1607682983.png"
-  ],
-  "precio_ref": 39.95,
-  "ref": "tienda",
-  "descuento": 50,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    39.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T17:18:42.695310+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    19.9
-   ]
-  ],
-  "ahorro": 20.05,
-  "puntos": 152.3
  },
  {
   "tienda": "Xtralife",
@@ -16222,8 +16221,7 @@
   "clave": "81e69ad3",
   "slug": "uncharted-collection-ps-hits-81e69ad3",
   "fotos": [
-   "https://assets.wakkap.com/image/6061bd72a19e37c82a64b846/uncharted-collection-ps4.jpg",
-   "https://images.todoconsolas.com/specific_photos/1600/93544-specific_photo1.jpg?20260922101153"
+   "https://assets.wakkap.com/image/6061bd72a19e37c82a64b846/uncharted-collection-ps4.jpg"
   ],
   "precio_ref": 19.99,
   "ref": "pvp",
@@ -32327,53 +32325,6 @@
   ],
   "minimo_historico": false,
   "visto": "2027-01-01T09:33:21.790817+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    19.95
-   ]
-  ],
-  "ahorro": 9.95,
-  "puntos": 79.0
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5906961191243",
-  "titulo": "Sniper Ghost Warrior Contracts 1 & 2 PS5 (UK)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=47018972613&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/285154-specific_photo1.jpg?20261201115039",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5906961191243",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9b544a56",
-  "slug": "sniper-ghost-warrior-contracts-1-2-ps5-uk-9b544a56",
-  "fotos": [
-   "https://static.xtralife.com/conversions/ZJCQ-D616590269-fullhd_w1920_h1080_q75-sniper-ghost-warrior-contracts-12-double-pack-cover-1729195387.png",
-   "https://assets.wakkap.com/image/63dbee8f329c677137e96ed2/sgwc2-sgwc-ps5-boxshot-3dl-fr-sp.png"
-  ],
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 33,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ],
-   [
-    "Xtralife",
-    31.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T09:33:21.806603+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -53764,56 +53715,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "711719711216",
-  "titulo": "Uncharted: The Nathan Drake Collection PSHits PS4 (SP)",
-  "precio": 9.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=47145375781&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/93544-specific_photo1.jpg?20260922101153",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "0711719711216",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b2a30014",
-  "slug": "uncharted-the-nathan-drake-collection-pshits-ps4-sp-b2a30014",
-  "fotos": [
-   "https://static.xtralife.com/conversions/V4MC-X34566194-fullhd_w1920_h1080_q75-portada26653-1544034215.png",
-   "https://assets.wakkap.com/image/6061bd72a19e37c82a64b846/uncharted-collection-ps4.jpg"
-  ],
-  "precio_ref": 14.95,
-  "ref": "historial",
-  "descuento": 33,
-  "otras": [
-   [
-    "Xtralife",
-    10.99
-   ],
-   [
-    "Wakkap",
-    19.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2027-01-01T09:33:21.786982+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-22",
-    14.95
-   ],
-   [
-    "2026-12-23",
-    9.95
-   ]
-  ],
-  "ahorro": 5.0,
-  "puntos": 59.1
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5051893164466",
   "titulo": "Lego Movie The VideoGame PS4 (SP)",
   "precio": 9.95,
@@ -56592,8 +56493,7 @@
   "clave": "3b41dc06",
   "slug": "moomintroll-la-calidez-del-invierno-3b41dc06",
   "fotos": [
-   "https://assets.wakkap.com/image/6a181273dbedb2c76dcc16b1/moomintroll-banners-retail-esnsw-1080x1080.png",
-   "https://images.todoconsolas.com/specific_photos/1600/268928-specific_photo1.jpg?20260529133529"
+   "https://assets.wakkap.com/image/6a181273dbedb2c76dcc16b1/moomintroll-banners-retail-esnsw-1080x1080.png"
   ],
   "precio_ref": 31.95,
   "ref": "pvp",
@@ -82812,48 +82712,6 @@
   "descuento": 19,
   "minimo_historico": false,
   "visto": "2027-01-01T13:18:31.734018+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    24.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 37.0
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635627476",
-  "titulo": "Moomintroll: La Calidez del Invierno PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=44889902975&a=1306523&m=106903",
-  "precio_antes": 30.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/268928-specific_photo1.jpg?20260529133529",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635627476",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "249a1828",
-  "slug": "moomintroll-la-calidez-del-invierno-ps5-sp-249a1828",
-  "fotos": [
-   "https://static.xtralife.com/conversions/MYC8-058X704772-fullhd_w1920_h1080_q75-ps5moomintrollbeauty-1780301855.png",
-   "https://assets.wakkap.com/image/6a181273dbedb2c76dcc16b1/moomintroll-banners-retail-esnsw-1080x1080.png"
-  ],
-  "precio_ref": 30.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T15:03:23.663460+00:00",
   "desde": "2026-12-14",
   "historial": [
    [
