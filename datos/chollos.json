@@ -1,5 +1,47 @@
 [
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1454648",
+  "titulo": "Ratón gaming - Corsair Harpoon Pro, 12000 DPI, RGB PRO, Negro",
+  "precio": 24.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1454648)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_rat%25C3%25B3n-corsair-ch-9301111-eu-harpoon-12000-dpi-rgb-pro-negro-1454648.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_93035424/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0840006606321",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ff27f6f5",
+  "slug": "raton-gaming-corsair-harpoon-pro-12000-dpi-rgb-pro-negro-ff27f6f5",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/1434438/CH-9301111-EU_IMG_DEF.jpg?v=638456407494300000",
+   "https://pcbox.vteximg.com.br/arquivos/ids/1434438/CH-9301111-EU_IMG_DEF.jpg?v=638456407494300000"
+  ],
+  "precio_ref": 37.49,
+  "ref": "tienda",
+  "descuento": 33,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "Beep",
+    37.49
+   ],
+   [
+    "PCbox",
+    37.49
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T18:33:56.148262+00:00",
+  "desde": "2026-12-17",
+  "ahorro": 12.5,
+  "puntos": 85.9,
+  "publicado": "2027-01-01T20:03:30.393867+01:00"
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_5fd4b8d844353b0b8e3bb366",
   "titulo": "Persona 5 Strikers - PS4 - Limited Edition",
@@ -12112,48 +12154,6 @@
   "ahorro": 14.05,
   "puntos": 132.9,
   "publicado": "2026-12-25T19:35:18.179849+01:00"
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1454648",
-  "titulo": "Ratón gaming - Corsair Harpoon Pro, 12000 DPI, RGB PRO, Negro",
-  "precio": 24.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1454648)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_rat%25C3%25B3n-corsair-ch-9301111-eu-harpoon-12000-dpi-rgb-pro-negro-1454648.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_93035424/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0840006606321",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ff27f6f5",
-  "slug": "raton-gaming-corsair-harpoon-pro-12000-dpi-rgb-pro-negro-ff27f6f5",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/1434438/CH-9301111-EU_IMG_DEF.jpg?v=638456407494300000",
-   "https://pcbox.vteximg.com.br/arquivos/ids/1434438/CH-9301111-EU_IMG_DEF.jpg?v=638456407494300000"
-  ],
-  "precio_ref": 37.49,
-  "ref": "tienda",
-  "descuento": 33,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "Beep",
-    37.49
-   ],
-   [
-    "PCbox",
-    37.49
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T17:48:14.181493+00:00",
-  "desde": "2026-12-17",
-  "ahorro": 12.5,
-  "puntos": 85.9,
-  "publicado": "2026-12-25T19:18:59.684039+01:00"
  },
  {
   "tienda": "TodoConsolas",
