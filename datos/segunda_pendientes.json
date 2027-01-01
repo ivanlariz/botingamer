@@ -303,9 +303,126 @@
    "ref": 54.95,
    "rebaja": 73,
    "usado": true
+  },
+  {
+   "id": "PO168199",
+   "nombre": "Call of Duty Modern Warfare III KD PS5",
+   "edicion": "española",
+   "precio": 29.95,
+   "canal": "principal",
+   "plataforma": "PS5",
+   "url": "https://www.awin1.com/pclick.php?p=45079041907&a=1306523&m=106903",
+   "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=126105",
+   "imagen": "https://images.todoconsolas.com/specific_photos/1600/184192-specific_photo1.jpg?20260928134424",
+   "categoria": "Videojuego",
+   "tipo": "nuevo",
+   "ref": 69.95,
+   "rebaja": 57,
+   "usado": true
   }
  ],
  "listas": [
+  {
+   "titulo": "PS2",
+   "juegos": [
+    {
+     "id": "PO10634",
+     "nombre": "Habitrail Hamster Ball PS2",
+     "edicion": "española",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "PS2",
+     "url": "https://www.awin1.com/pclick.php?p=42606724029&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=113688",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/19575-specific_photo1.jpg?20230522155955",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO115152",
+     "nombre": "Clever Kids: Dino Land PS2",
+     "edicion": "española",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "PS2",
+     "url": "https://www.awin1.com/pclick.php?p=41040555649&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=53092",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/133267-specific_photo1.jpg?20210602131156",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO24385",
+     "nombre": "Heroes of the Pacific PS2",
+     "edicion": "española",
+     "precio": 9.95,
+     "canal": "retro",
+     "plataforma": "PS2",
+     "url": "https://www.awin1.com/pclick.php?p=47286053847&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=35883",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/30524-specific_photo1.jpg?20220425093132",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO3637",
+     "nombre": "Adiboo y los Ladrones de Energia PS2",
+     "edicion": "española",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "PS2",
+     "url": "https://www.awin1.com/pclick.php?p=43317407121&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=19021",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/16424-specific_photo1.png?00000000000000",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO18104",
+     "nombre": "Madagascar 2 Escape Africa PS2",
+     "edicion": "española",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "PS2",
+     "url": "https://www.awin1.com/pclick.php?p=44700653262&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=25742",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/25457-specific_photo1.jpg?00000000000000",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO5574",
+     "nombre": "Go Go Golf PS2",
+     "edicion": "española",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "PS2",
+     "url": "https://www.awin1.com/pclick.php?p=41040549207&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=101990",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/35350-specific_photo1.jpg?20221209130204",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO12218",
+     "nombre": "Star Trek Shattered Universe PS2",
+     "edicion": "española",
+     "precio": 5.95,
+     "canal": "retro",
+     "plataforma": "PS2",
+     "url": "https://www.awin1.com/pclick.php?p=47071219962&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=3328",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/20726-specific_photo1.png?00000000000000",
+     "categoria": "Videojuego"
+    },
+    {
+     "id": "PO74589",
+     "nombre": "Tarta de Fresa: El Juego de los Dulce Sueños PS2",
+     "edicion": "española",
+     "precio": 7.95,
+     "canal": "retro",
+     "plataforma": "PS2",
+     "url": "https://www.awin1.com/pclick.php?p=44788295162&a=1306523&m=106903",
+     "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=28034",
+     "imagen": "https://images.todoconsolas.com/specific_photos/1600/89494-specific_photo1.jpg?00000000000000",
+     "categoria": "Videojuego"
+    }
+   ]
+  },
   {
    "titulo": "RETRO",
    "juegos": [
