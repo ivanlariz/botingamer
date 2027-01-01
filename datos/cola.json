@@ -1232,8 +1232,8 @@
   "clave": "dcce04d6",
   "slug": "gran-turismo-7-dcce04d6",
   "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_87723557/fee_1500_1500_png",
-   "https://assets.wakkap.com/image/614a0a2fa72f1b000c5f6a3c/s4gt7.jpeg"
+   "https://assets.wakkap.com/image/614a0a2fa72f1b000c5f6a3c/s4gt7.jpeg",
+   "https://images.todoconsolas.com/specific_photos/1600/140380-specific_photo1.jpg?20260113102706"
   ],
   "precio_ref": 69.95,
   "ref": "pvp",
@@ -82204,7 +82204,7 @@
   "slug": "gran-turismo-7-ps5-sp-5c8a2530",
   "fotos": [
    "https://static.xtralife.com/conversions/KXC7-R45P347686-fullhd_w1920_h1080_q75-ps5gt7-1632227512.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_87723557/fee_1500_1500_png"
+   "https://assets.wakkap.com/image/614a0a2fa72f1b000c5f6a3c/s4gt7.jpeg"
   ],
   "precio_ref": 47.95,
   "ref": "historial",
@@ -93503,6 +93503,53 @@
    ]
   ],
   "ahorro": 5.0,
+  "puntos": 30.5
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "850072097855",
+  "titulo": "Stage Tour + Mando Guitarra Kramer PS5 (SP)",
+  "precio": 119.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=45950467785&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/277728-specific_photo1.jpg?20260910091634",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "0850072097855",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a0ae3822",
+  "slug": "stage-tour-mando-guitarra-kramer-ps5-sp-a0ae3822",
+  "fotos": [
+   "https://static.xtralife.com/conversions/Y3C8-1W7K717150-fullhd_w1920_h1080_q75-ps5stagetour-1789032480.png",
+   "https://assets.wakkap.com/image/6aa2b9ba6a8c1a0e28013336/ps5-game-bundle-eu.png"
+  ],
+  "precio_ref": 134.9,
+  "ref": "tienda",
+  "descuento": 11,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    134.9
+   ],
+   [
+    "Xtralife",
+    134.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T21:18:47.010578+00:00",
+  "desde": "2026-12-28",
+  "historial": [
+   [
+    "2026-12-28",
+    119.95
+   ]
+  ],
+  "ahorro": 14.95,
   "puntos": 30.5
  },
  {
