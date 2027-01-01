@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_630caef99108450010477f70",
+  "titulo": "Dead Island 2 - PS4 - Day One Edition",
+  "precio": 24.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998478070&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/606128eca19e37183dda4664/dead-island-2-xbox-one.jpeg",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "4020628682156",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "dda0d355",
+  "slug": "dead-island-2-ps4-day-one-edition-dda0d355",
+  "fotos": [
+   "https://static.xtralife.com/conversions/NMCX-0PNJ411088-fullhd_w1920_h1080_q75-dead-island-2-day-one-edition-portada-ps4-1661415130.png"
+  ],
+  "precio_ref": 39.95,
+  "ref": "tienda",
+  "descuento": 38,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    39.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T08:03:09.090961+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 15.05,
+  "puntos": 105.5,
+  "publicado": "2027-01-01T10:33:23.081425+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "70182",
   "titulo": "DC Liga de Supermascotas: Aventuras de Krypto & Ace",
@@ -19038,32 +19075,5 @@
   "ahorro": 2.3,
   "puntos": 20.2,
   "publicado": "2026-12-16T11:03:35.792586+01:00"
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0H7K1XGBS",
-  "titulo": "EA SPORTS FC™ 27 - Edición Estándar Nintendo Switch 2 Llave de Juego",
-  "precio": 28.84,
-  "url_afiliado": "https://www.amazon.es/dp/B0H7K1XGBS?tag=botingamer-21",
-  "precio_antes": 69.99,
-  "imagen": "https://m.media-amazon.com/images/I/81UiDRcFDaL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch 2",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c8249c56",
-  "slug": "ea-sports-fctm-27-edicion-estandar-nintendo-switch-2-llave-d-c8249c56",
-  "precio_ref": 69.99,
-  "ref": "pvp",
-  "descuento": 59,
-  "minimo_historico": true,
-  "visto": "2026-12-16T06:36:03.997405+00:00",
-  "desde": "2026-12-16",
-  "ahorro": 41.15,
-  "puntos": 220.7,
-  "publicado": "2026-12-16T10:33:39.051626+01:00"
  }
 ]
