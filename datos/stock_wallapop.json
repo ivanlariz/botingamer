@@ -1,5 +1,5 @@
 {
- "cuando": "2027-01-01T14:33:36.860090+00:00",
+ "cuando": "2027-01-01T14:50:05.592584+00:00",
  "mercado": {
   "PS5 Digital": {
    "mediana": 660,
@@ -15,37 +15,6 @@
   }
  },
  "anuncios": {
-  "8j3pvvn2v269": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "8j3pvvn2v269",
-   "titulo": "Consola PlayStation 5 (PS5)",
-   "precio": 500.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1338003082",
-   "ciudad": "Mataró",
-   "valoraciones": 5,
-   "ventas": 7,
-   "nota": null,
-   "subido": 1798208454137,
-   "segunda_mano": true,
-   "detectado": "2026-12-25T14:35:20.185280+00:00",
-   "fuera": "2026-12-25T15:03:31.376360+00:00"
-  },
-  "pj9ndd1v4oze": {
-   "tienda": "Wallapop",
-   "modelo": "PS5 con lector",
-   "id": "pj9ndd1v4oze",
-   "titulo": "Sony PlayStation 5 Slim 1TB con Lector",
-   "precio": 680.0,
-   "url": "https://es.wallapop.com/item/sony-playstation-5-slim-1tb-con-lector-1338002661",
-   "ciudad": "Azuqueca de Henares",
-   "valoraciones": 23,
-   "ventas": 3,
-   "nota": null,
-   "subido": 1798208287106,
-   "segunda_mano": true,
-   "detectado": "2026-12-25T14:35:20.185280+00:00"
-  },
   "qzm7ggl1dgzv": {
    "tienda": "Wallapop",
    "modelo": "PS5 con lector",
@@ -7976,7 +7945,8 @@
    "nota": null,
    "subido": 1798804419378,
    "segunda_mano": true,
-   "detectado": "2027-01-01T12:19:01.000897+00:00"
+   "detectado": "2027-01-01T12:19:01.000897+00:00",
+   "fuera": "2027-01-01T14:50:05.592584+00:00"
   },
   "vjr4y4y8896k": {
    "tienda": "Wallapop",

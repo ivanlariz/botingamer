@@ -1,7 +1,120 @@
 {
- "cuando": "2027-01-01T12:47:43.578988+00:00",
+ "cuando": "2027-01-01T14:47:56.583241+00:00",
  "leido": {
-  "Amazon": "2027-01-01T02:47:49.909899+00:00"
+  "Amazon": "2027-01-01T14:47:56.583241+00:00"
  },
- "productos": []
+ "productos": [
+  {
+   "tienda": "Amazon",
+   "id_tienda": "B0HFNH29C9",
+   "titulo": "Minecraft Nintendo Switch 2 Edition",
+   "precio": 20.65,
+   "url_afiliado": "https://www.amazon.es/dp/B0HFNH29C9?tag=botingamer-21",
+   "precio_antes": 21.48,
+   "imagen": "https://m.media-amazon.com/images/I/81FiGEwKKCL._AC_UY218_.jpg",
+   "categoria": "Videojuegos",
+   "plataforma": "Switch 2",
+   "ean": "",
+   "cupon": "",
+   "manual": false,
+   "envio_rapido": false,
+   "envio_espana": false
+  },
+  {
+   "tienda": "Amazon",
+   "id_tienda": "B0FJXWB78M",
+   "titulo": "Battlefield 6 Standard Edition PS5 | Videojuegos | Castellano",
+   "precio": 12.39,
+   "url_afiliado": "https://www.amazon.es/dp/B0FJXWB78M?tag=botingamer-21",
+   "precio_antes": 49.58,
+   "imagen": "https://m.media-amazon.com/images/I/81-ZPHWE9VL._AC_UY218_.jpg",
+   "categoria": "Videojuegos",
+   "plataforma": "PS5",
+   "ean": "",
+   "cupon": "",
+   "manual": false,
+   "envio_rapido": false,
+   "envio_espana": false
+  },
+  {
+   "tienda": "Amazon",
+   "id_tienda": "B0C7X5Q6R1",
+   "titulo": "Marvel's Spiderman 2 para PS5, Videojuego Original de Playstation Sony Interactive, Configurable en Español, Inglés y Portugués",
+   "precio": 30.57,
+   "url_afiliado": "https://www.amazon.es/dp/B0C7X5Q6R1?tag=botingamer-21",
+   "precio_antes": 39.66,
+   "imagen": "https://m.media-amazon.com/images/I/81DC-janmJL._AC_UY218_.jpg",
+   "categoria": "Videojuegos",
+   "plataforma": "PS5",
+   "ean": "",
+   "cupon": "",
+   "manual": false,
+   "envio_rapido": false,
+   "envio_espana": false
+  },
+  {
+   "tienda": "Amazon",
+   "id_tienda": "B0G6ZHJ9X9",
+   "titulo": "PlayStation 5-Saros- Edición Estándar",
+   "precio": 30.41,
+   "url_afiliado": "https://www.amazon.es/dp/B0G6ZHJ9X9?tag=botingamer-21",
+   "precio_antes": 66.11,
+   "imagen": "https://m.media-amazon.com/images/I/51Da0Wa5L0L._AC_UY218_.jpg",
+   "categoria": "Videojuegos",
+   "plataforma": "PS5",
+   "ean": "",
+   "cupon": "",
+   "manual": false,
+   "envio_rapido": false,
+   "envio_espana": false
+  },
+  {
+   "tienda": "Amazon",
+   "id_tienda": "B0D669NGW7",
+   "titulo": "Alan Wake 2 Deluxe Edition - PS5",
+   "precio": 16.45,
+   "url_afiliado": "https://www.amazon.es/dp/B0D669NGW7?tag=botingamer-21",
+   "precio_antes": 23.88,
+   "imagen": "https://m.media-amazon.com/images/I/81g+jALGr-L._AC_UY218_.jpg",
+   "categoria": "Videojuegos",
+   "plataforma": "PS5",
+   "ean": "",
+   "cupon": "",
+   "manual": false,
+   "envio_rapido": false,
+   "envio_espana": false
+  },
+  {
+   "tienda": "Amazon",
+   "id_tienda": "B0CHVTW5YH",
+   "titulo": "Bluey: El Videojuego - Switch",
+   "precio": 16.45,
+   "url_afiliado": "https://www.amazon.es/dp/B0CHVTW5YH?tag=botingamer-21",
+   "precio_antes": 20.65,
+   "imagen": "https://m.media-amazon.com/images/I/81nfmCBASFL._AC_UY218_.jpg",
+   "categoria": "Videojuegos",
+   "plataforma": "",
+   "ean": "",
+   "cupon": "",
+   "manual": false,
+   "envio_rapido": false,
+   "envio_espana": false
+  },
+  {
+   "tienda": "Amazon",
+   "id_tienda": "B0GXL8QVM6",
+   "titulo": "Assassin's Creed Black Flag Resynced Standard Edition (PS5)",
+   "precio": 32.98,
+   "url_afiliado": "https://www.amazon.es/dp/B0GXL8QVM6?tag=botingamer-21",
+   "precio_antes": 49.58,
+   "imagen": "https://m.media-amazon.com/images/I/81GwM8-O4sL._AC_UY218_.jpg",
+   "categoria": "Videojuegos",
+   "plataforma": "PS5",
+   "ean": "",
+   "cupon": "",
+   "manual": false,
+   "envio_rapido": false,
+   "envio_espana": false
+  }
+ ]
 }
