@@ -311,42 +311,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "64479",
-  "titulo": "Suicide Squad: Kill the Justice League",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64479)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsuicide-squad-kill-the-justice-league%2F64479)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/ZJC2-JPPP467497-fullhd_w1920_h1080_q75-suicidesquadps5-1706710179.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5051893242935",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4c077d5d",
-  "slug": "suicide-squad-kill-the-justice-league-4c077d5d",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_134297682/fee_1500_1500_png",
-   "https://assets.wakkap.com/image/655e3cbccbf398001060c297/ps5sskj.jpg"
-  ],
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 57,
-  "minimo_historico": false,
-  "visto": "2027-01-01T08:33:17.200605+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 19.96,
-  "puntos": 173.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "69243",
   "titulo": "PUI PUI Molcar Let’s! Molcar Party!",
   "precio": 14.99,
@@ -569,6 +533,42 @@
   ],
   "minimo_historico": false,
   "visto": "2027-01-01T19:18:31.354159+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 19.96,
+  "puntos": 173.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "64479",
+  "titulo": "Suicide Squad: Kill the Justice League",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64479)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsuicide-squad-kill-the-justice-league%2F64479)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/ZJC2-JPPP467497-fullhd_w1920_h1080_q75-suicidesquadps5-1706710179.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "5051893242935",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4c077d5d",
+  "slug": "suicide-squad-kill-the-justice-league-4c077d5d",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_134297682/fee_1500_1500_png",
+   "https://assets.wakkap.com/image/655e3cbccbf398001060c297/ps5sskj.jpg"
+  ],
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 57,
+  "minimo_historico": false,
+  "visto": "2027-01-01T20:33:22.646983+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -4019,48 +4019,6 @@
   "puntos": 150.1
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_5efa105739ebfc001a46864b",
-  "titulo": "Persona 5 Royal - PS4 - Standard",
-  "precio": 29.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998479316&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/60612c5da19e3719726be50c/persona-5-royal-ps4.jpg",
-  "categoria": "game",
-  "plataforma": "PS4",
-  "ean": "5055277036912",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b5bc4855",
-  "slug": "persona-5-royal-ps4-standard-b5bc4855",
-  "fotos": [
-   "https://static.xtralife.com/conversions/RJC5-K8W6267524-fullhd_w1920_h1080_q75-ps4-persona-5-royal-1596453430.png"
-  ],
-  "precio_ref": 54.95,
-  "ref": "tienda",
-  "descuento": 46,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    54.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T19:33:30.035705+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    29.9
-   ]
-  ],
-  "ahorro": 25.05,
-  "puntos": 150.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "107121",
   "titulo": "DC Custom Kit Batman",
@@ -4096,7 +4054,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2027-01-01T08:33:17.514517+00:00",
+  "visto": "2027-01-01T20:33:22.868193+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -41165,53 +41123,6 @@
   "puntos": 70.1
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "107306",
-  "titulo": "Demon Slayer Custom Kit Tanjiro",
-  "precio": 12.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-107306)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdemon-slayer-custom-kit-tanjiro%2F107306)",
-  "precio_antes": 14.99,
-  "imagen": "https://static.xtralife.com/conversions/4MC6-5Y8R668659-fullhd_w1920_h1080_q75-demon-slayer-combo-kit-tanjiro-portada-1760363275.png",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "8436563094422",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "db9da48c",
-  "slug": "demon-slayer-custom-kit-tanjiro-db9da48c",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/3354445/DSPS5CPTAN_IMG_DEF.jpg?v=639003606622700000",
-   "https://pcbox.vteximg.com.br/arquivos/ids/3354445/DSPS5CPTAN_IMG_DEF.jpg?v=639003606622700000"
-  ],
-  "precio_ref": 19.81,
-  "ref": "tienda",
-  "descuento": 34,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "Beep",
-    19.81
-   ],
-   [
-    "PCbox",
-    19.81
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T08:33:17.515800+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    12.99
-   ]
-  ],
-  "ahorro": 6.82,
-  "puntos": 69.9
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1623981",
   "titulo": "Auriculares gaming - Corsair VOID Max WIRELESS v2, Autonomía de 70 h, Tecnología SoundID, Ligero, Audio espacial DolbyAtmos inmersivo, Carbón",
@@ -46387,6 +46298,53 @@
   ],
   "ahorro": 14.29,
   "puntos": 65.5
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "107306",
+  "titulo": "Demon Slayer Custom Kit Tanjiro",
+  "precio": 12.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-107306)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdemon-slayer-custom-kit-tanjiro%2F107306)",
+  "precio_antes": 14.99,
+  "imagen": "https://static.xtralife.com/conversions/4MC6-5Y8R668659-fullhd_w1920_h1080_q75-demon-slayer-combo-kit-tanjiro-portada-1760363275.png",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "8436563094422",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "db9da48c",
+  "slug": "demon-slayer-custom-kit-tanjiro-db9da48c",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/3354445/DSPS5CPTAN_IMG_DEF.jpg?v=639003606622700000",
+   "https://pcbox.vteximg.com.br/arquivos/ids/3354445/DSPS5CPTAN_IMG_DEF.jpg?v=639003606622700000"
+  ],
+  "precio_ref": 19.25,
+  "ref": "tienda",
+  "descuento": 33,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    19.25
+   ],
+   [
+    "Beep",
+    19.81
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T20:33:22.869105+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    12.99
+   ]
+  ],
+  "ahorro": 6.26,
+  "puntos": 65.4
  },
  {
   "tienda": "TodoConsolas",
@@ -64141,53 +64099,6 @@
   "puntos": 49.1
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "69353",
-  "titulo": "TCA Yoke Pack Boeing Edition",
-  "precio": 429.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-69353)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ftca-yoke-pack-boeing-edition%2F69353)",
-  "precio_antes": 494.95,
-  "imagen": "https://static.xtralife.com/conversions/5RC8-ZYZ3355516-fullhd_w1920_h1080_q75-palancatcaboeing06-1636455325.png",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "3362934403065",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5b37b003",
-  "slug": "tca-yoke-pack-boeing-edition-5b37b003",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/283758/4460210_IMG_DEF.jpg?v=638523548835300000",
-   "https://pcbox.vteximg.com.br/arquivos/ids/283758/4460210_IMG_DEF.jpg?v=638523548835300000"
-  ],
-  "precio_ref": 486.7,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "Beep",
-    486.7
-   ],
-   [
-    "PCbox",
-    486.7
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T08:33:17.224620+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    429.99
-   ]
-  ],
-  "ahorro": 56.71,
-  "puntos": 48.7
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1623659",
   "titulo": "Nintendo Switch 2 Culdcept BEGINS",
@@ -64262,6 +64173,53 @@
    ]
   ],
   "ahorro": 9.15,
+  "puntos": 48.7
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "69353",
+  "titulo": "TCA Yoke Pack Boeing Edition",
+  "precio": 429.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-69353)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ftca-yoke-pack-boeing-edition%2F69353)",
+  "precio_antes": 494.95,
+  "imagen": "https://static.xtralife.com/conversions/5RC8-ZYZ3355516-fullhd_w1920_h1080_q75-palancatcaboeing06-1636455325.png",
+  "categoria": "Accesorios",
+  "plataforma": "",
+  "ean": "3362934403065",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5b37b003",
+  "slug": "tca-yoke-pack-boeing-edition-5b37b003",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/283758/4460210_IMG_DEF.jpg?v=638523548835300000",
+   "https://pcbox.vteximg.com.br/arquivos/ids/283758/4460210_IMG_DEF.jpg?v=638523548835300000"
+  ],
+  "precio_ref": 486.7,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "Beep",
+    486.7
+   ],
+   [
+    "PCbox",
+    486.7
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T20:33:22.664035+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    429.99
+   ]
+  ],
+  "ahorro": 56.71,
   "puntos": 48.7
  },
  {
@@ -66958,76 +66916,6 @@
  },
  {
   "tienda": "MediaMarkt",
-  "id_tienda": "1502155",
-  "titulo": "Nintendo Switch Plants VS Zombies Battle For Neighborville (Ed. Completa)",
-  "precio": 22.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1502155)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-plants-vs-zombies-battle-for-neighborville-ed-completa-1502155.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_113075731/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch",
-  "ean": "5030936123837",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "eb90f65e",
-  "slug": "nintendo-switch-plants-vs-zombies-battle-for-neighborville-e-eb90f65e",
-  "fotos": [
-   "https://static.xtralife.com/conversions/98CX-Q002310329-fullhd_w1920_h1080_q75-switchplantsvszombiesbattlecomplete-1748596900.png",
-   "https://images.todoconsolas.com/specific_photos/1600/128567-specific_photo1.jpg?20260601161259"
-  ],
-  "precio_ref": 29.9,
-  "ref": "historial",
-  "descuento": 23,
-  "otras": [
-   [
-    "TodoConsolas",
-    24.95
-   ],
-   [
-    "Xtralife",
-    24.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2027-01-01T08:33:17.581616+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    29.99
-   ],
-   [
-    "2026-12-11",
-    29.9
-   ],
-   [
-    "2026-12-13",
-    24.71
-   ],
-   [
-    "2026-12-15",
-    29.9
-   ],
-   [
-    "2026-12-15",
-    30.99
-   ],
-   [
-    "2026-12-16",
-    29.99
-   ],
-   [
-    "2026-12-21",
-    22.99
-   ]
-  ],
-  "ahorro": 6.91,
-  "puntos": 47.6
- },
- {
-  "tienda": "MediaMarkt",
   "id_tienda": "1668883",
   "titulo": "Auriculares gaming - Corsair HS35 V3, Inalámbricos, 30h autonomía, Transductores de neodimio 50 mm, Multiplataformas, Negro",
   "precio": 59.99,
@@ -67128,6 +67016,76 @@
    ]
   ],
   "ahorro": 13.06,
+  "puntos": 47.6
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1502155",
+  "titulo": "Nintendo Switch Plants VS Zombies Battle For Neighborville (Ed. Completa)",
+  "precio": 22.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1502155)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_nintendo-switch-plants-vs-zombies-battle-for-neighborville-ed-completa-1502155.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_113075731/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch",
+  "ean": "5030936123837",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "eb90f65e",
+  "slug": "nintendo-switch-plants-vs-zombies-battle-for-neighborville-e-eb90f65e",
+  "fotos": [
+   "https://static.xtralife.com/conversions/98CX-Q002310329-fullhd_w1920_h1080_q75-switchplantsvszombiesbattlecomplete-1748596900.png",
+   "https://images.todoconsolas.com/specific_photos/1600/128567-specific_photo1.jpg?20260601161259"
+  ],
+  "precio_ref": 29.9,
+  "ref": "historial",
+  "descuento": 23,
+  "otras": [
+   [
+    "TodoConsolas",
+    24.95
+   ],
+   [
+    "Xtralife",
+    24.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2027-01-01T20:33:22.909352+00:00",
+  "desde": "2026-12-21",
+  "historial": [
+   [
+    "2026-12-04",
+    29.99
+   ],
+   [
+    "2026-12-11",
+    29.9
+   ],
+   [
+    "2026-12-13",
+    24.71
+   ],
+   [
+    "2026-12-15",
+    29.9
+   ],
+   [
+    "2026-12-15",
+    30.99
+   ],
+   [
+    "2026-12-16",
+    29.99
+   ],
+   [
+    "2026-12-21",
+    22.99
+   ]
+  ],
+  "ahorro": 6.91,
   "puntos": 47.6
  },
  {

@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_5efa105739ebfc001a46864b",
+  "titulo": "Persona 5 Royal - PS4 - Standard",
+  "precio": 29.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998479316&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/60612c5da19e3719726be50c/persona-5-royal-ps4.jpg",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "5055277036912",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b5bc4855",
+  "slug": "persona-5-royal-ps4-standard-b5bc4855",
+  "fotos": [
+   "https://static.xtralife.com/conversions/RJC5-K8W6267524-fullhd_w1920_h1080_q75-ps4-persona-5-royal-1596453430.png"
+  ],
+  "precio_ref": 54.95,
+  "ref": "tienda",
+  "descuento": 46,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    54.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T19:33:30.035705+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 25.05,
+  "puntos": 150.0,
+  "publicado": "2027-01-01T21:33:24.789435+01:00"
+ },
+ {
   "tienda": "Instant Gaming",
   "id_tienda": "9901",
   "titulo": "Battlefield 2042 Cross-Gen Ultimate - XBOX One & XBOX Series X|S",
@@ -12132,43 +12169,6 @@
   "ahorro": 19.84,
   "puntos": 91.1,
   "publicado": "2026-12-25T20:48:32.114428+01:00"
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_5efa105739ebfc001a46864b",
-  "titulo": "Persona 5 Royal - PS4 - Standard",
-  "precio": 29.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998479316&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/60612c5da19e3719726be50c/persona-5-royal-ps4.jpg",
-  "categoria": "game",
-  "plataforma": "PS4",
-  "ean": "5055277036912",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b5bc4855",
-  "slug": "persona-5-royal-ps4-standard-b5bc4855",
-  "fotos": [
-   "https://static.xtralife.com/conversions/RJC5-K8W6267524-fullhd_w1920_h1080_q75-ps4-persona-5-royal-1596453430.png"
-  ],
-  "precio_ref": 54.95,
-  "ref": "tienda",
-  "descuento": 46,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    54.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T18:35:16.887919+00:00",
-  "desde": "2026-12-09",
-  "ahorro": 25.05,
-  "puntos": 150.0,
-  "publicado": "2026-12-25T20:19:00.256076+01:00"
  },
  {
   "tienda": "Amazon",
