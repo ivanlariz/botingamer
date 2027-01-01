@@ -851,12 +851,21 @@ async function publicarResultadoSorteo(env) {
   return `🏆 Resultado publicado en ${env.CANAL} (post ${r.result.message_id}). ` +
     (g.ok ? "Mensaje entregado al ganador." : `NO se pudo escribir al ganador: ${g.description}`);
 }
+// valor «fijar»: fija el resultado (post 1706) y suelta los tres anuncios del sorteo, sin borrarlos
+async function fijarResultadoSorteo(env) {
+  const r = await tg(env, "pinChatMessage", { chat_id: env.CANAL, message_id: 1706, disable_notification: true });
+  if (!r.ok) return `No se pudo fijar el resultado: ${r.description}`;
+  const q = [];
+  for (const id of [1623, 1360, 1090]) { const x = await tg(env, "unpinChatMessage", { chat_id: env.CANAL, message_id: id }); q.push(`${id} ${x.ok ? "ok" : x.description}`); }
+  const c = await tg(env, "getChat", { chat_id: env.CANAL });
+  return `📌 Resultado fijado. Anuncios soltados: ${q.join(" · ")}. Fijado ahora: ${c.result?.pinned_message?.message_id}`;
+}
 // publicación pedida desde fuera del chat (clave KV «sorteo:anuncio-pendiente», la pone wrangler): sale en el cron de 2 min
 async function anuncioPendiente(env) {
   const cual = await env.ALERTAS.get("sorteo:anuncio-pendiente");
   if (!cual) return;
   await env.ALERTAS.delete("sorteo:anuncio-pendiente");
-  const t = cual === "lista" ? await publicarListaSorteo(env) : cual === "resultado" ? await publicarResultadoSorteo(env) : await publicarAnuncioSorteo(env, cual === "recordatorio" ? RECORDATORIO_SORTEO : ANUNCIO_SORTEO);
+  const t = cual === "lista" ? await publicarListaSorteo(env) : cual === "resultado" ? await publicarResultadoSorteo(env) : cual === "fijar" ? await fijarResultadoSorteo(env) : await publicarAnuncioSorteo(env, cual === "recordatorio" ? RECORDATORIO_SORTEO : ANUNCIO_SORTEO);
   await env.ALERTAS.put("sorteo:anuncio-resultado", t);
   if (env.ADMIN_ID) await plano(env, env.ADMIN_ID, t);
 }
