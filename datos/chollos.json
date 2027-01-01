@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_5b5f3e9f5de18f0011361483_used",
+  "titulo": "Call of Duty Black Ops 4 (IIII) - PS4 - Standard - Used (segunda mano)",
+  "precio": 12.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998475370&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/60614bada19e371718b0b779/cod-black-ops-4-ps4.jpg",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "5030917238871",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a7ff4fca",
+  "slug": "call-of-duty-black-ops-4-iiii-ps4-standard-used-segunda-mano-a7ff4fca",
+  "fotos": [
+   "https://images.todoconsolas.com/specific_photos/1600/81027-specific_photo1.jpg?20260220110034"
+  ],
+  "precio_ref": 22.95,
+  "ref": "tienda",
+  "descuento": 44,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    22.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2026-12-31T21:22:37.792226+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 10.05,
+  "puntos": 105.7,
+  "publicado": "2027-01-01T09:03:11.028447+01:00"
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "3391892020458",
   "titulo": "Sword Art Online Last Recollection PS4 (UK)",
@@ -19018,32 +19055,5 @@
   "ahorro": 3.2,
   "puntos": 26.1,
   "publicado": "2026-12-16T09:45:10.141022+01:00"
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0H7KH6117",
-  "titulo": "EA SPORTS FC™ 27 - Edición Estándar PlayStation 5| Disco fisico | Videojuegos | Castellano",
-  "precio": 32.98,
-  "url_afiliado": "https://www.amazon.es/dp/B0H7KH6117?tag=botingamer-21",
-  "precio_antes": 79.99,
-  "imagen": "https://m.media-amazon.com/images/I/81vNgxfUZJL._AC_UY218_.jpg",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3bea3c2f",
-  "slug": "ea-sports-fctm-27-edicion-estandar-playstation-5-disco-fisic-3bea3c2f",
-  "precio_ref": 79.99,
-  "ref": "pvp",
-  "descuento": 59,
-  "minimo_historico": true,
-  "visto": "2026-12-15T22:36:02.292479+00:00",
-  "desde": "2026-12-15",
-  "ahorro": 47.01,
-  "puntos": 228.4,
-  "publicado": "2026-12-16T09:36:08.190027+01:00"
  }
 ]

@@ -1,5 +1,35 @@
 [
  {
+  "id": "pv_688c89adc3301ab50135a58b",
+  "tipo": "stock",
+  "canal": "principal",
+  "nombre": "Doom The Classics Collection - NSW - USA",
+  "precio": 54.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998486947&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/688c89adc3301ab50135a58a/61qkp6bgjel--uf1000-1000-ql80-.jpg",
+  "etiquetas": [
+   "Importación USA"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "pv_68e79f612b422e52dc751340",
+  "tipo": "stock",
+  "canal": "principal",
+  "nombre": "Animal Well Superdeluxe Games - NSW - Japan",
+  "precio": 44.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998487302&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/68e79f202c2464270df06975/anim-mockup-jack-map-ps5.webp",
+  "etiquetas": [
+   "Importación Japón"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
   "id": "variant_01MA2GY27EAY31PNEKYM4P6DZ8",
   "tipo": "nueva",
   "canal": "principal",
@@ -177,99 +207,6 @@
   "etiquetas": [
    "Edición limitada",
    "Importación Asia"
-  ],
-  "retro": false,
-  "principal_tambien": false
- },
- {
-  "id": "pv_686bc49b694f520016759735",
-  "tipo": "bajada",
-  "canal": "principal",
-  "nombre": "Schildmaid MX - NSW - Asia",
-  "precio": 39.9,
-  "stock": true,
-  "url": "https://www.awin1.com/pclick.php?p=46998486846&a=1306523&m=17091",
-  "imagen": "https://assets.wakkap.com/image/686bc49b694f520016759734/schildmaid-mx-multilanguage-875157-11.webp",
-  "etiquetas": [
-   "Importación Asia"
-  ],
-  "retro": false,
-  "principal_tambien": false,
-  "antes": 59.9
- },
- {
-  "id": "pv_6aeaf86cbea4b87d515dbdcd",
-  "tipo": "bajada",
-  "canal": "principal",
-  "nombre": "Shikhondo Blue Pieta - NS2 - Asia",
-  "precio": 44.9,
-  "stock": true,
-  "url": "https://www.awin1.com/pclick.php?p=46998489281&a=1306523&m=17091",
-  "imagen": "https://assets.wakkap.com/shikhondo-blue-pieta-cover-english-921313.11%20(1)-01MA47YCW008DZETG9A6SE8G0V.webp",
-  "etiquetas": [
-   "Importación Asia"
-  ],
-  "retro": false,
-  "principal_tambien": false,
-  "antes": 89.9
- },
- {
-  "id": "pv_6aeaf802bea4b87d515dbdc3",
-  "tipo": "bajada",
-  "canal": "principal",
-  "nombre": "Shikhondo Blue Pieta - PS5 - Asia",
-  "precio": 44.9,
-  "stock": true,
-  "url": "https://www.awin1.com/pclick.php?p=46998489282&a=1306523&m=17091",
-  "imagen": "https://assets.wakkap.com/shikhondo-blue-pieta-cover-english-921313.11%20(1)-01MA47YCW008DZETG9A6SE8G0V.webp",
-  "etiquetas": [
-   "Importación Asia"
-  ],
-  "retro": false,
-  "principal_tambien": false,
-  "antes": 79.9
- },
- {
-  "id": "pv_66a90a1a4e9cc300112a10cb",
-  "tipo": "stock",
-  "canal": "principal",
-  "nombre": "Saga Emerald Beyond - PS5 - Asia",
-  "precio": 74.9,
-  "stock": true,
-  "url": "https://www.awin1.com/pclick.php?p=46998485315&a=1306523&m=17091",
-  "imagen": "https://assets.wakkap.com/image/66a909c2a4bcab0010deeda4/saga-emerald-beyond-english-771743-6.webp",
-  "etiquetas": [
-   "Importación Asia"
-  ],
-  "retro": false,
-  "principal_tambien": false
- },
- {
-  "id": "pv_688c89adc3301ab50135a58b",
-  "tipo": "stock",
-  "canal": "principal",
-  "nombre": "Doom The Classics Collection - NSW - USA",
-  "precio": 54.9,
-  "stock": true,
-  "url": "https://www.awin1.com/pclick.php?p=46998486947&a=1306523&m=17091",
-  "imagen": "https://assets.wakkap.com/image/688c89adc3301ab50135a58a/61qkp6bgjel--uf1000-1000-ql80-.jpg",
-  "etiquetas": [
-   "Importación USA"
-  ],
-  "retro": false,
-  "principal_tambien": false
- },
- {
-  "id": "pv_68e79f612b422e52dc751340",
-  "tipo": "stock",
-  "canal": "principal",
-  "nombre": "Animal Well Superdeluxe Games - NSW - Japan",
-  "precio": 44.9,
-  "stock": true,
-  "url": "https://www.awin1.com/pclick.php?p=46998487302&a=1306523&m=17091",
-  "imagen": "https://assets.wakkap.com/image/68e79f202c2464270df06975/anim-mockup-jack-map-ps5.webp",
-  "etiquetas": [
-   "Importación Japón"
   ],
   "retro": false,
   "principal_tambien": false
@@ -455,5 +392,53 @@
   ],
   "retro": false,
   "principal_tambien": false
+ },
+ {
+  "id": "pv_686bc49b694f520016759735",
+  "tipo": "bajada",
+  "canal": "principal",
+  "nombre": "Schildmaid MX - NSW - Asia",
+  "precio": 39.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998486846&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/686bc49b694f520016759734/schildmaid-mx-multilanguage-875157-11.webp",
+  "etiquetas": [
+   "Importación Asia"
+  ],
+  "retro": false,
+  "principal_tambien": false,
+  "antes": 59.9
+ },
+ {
+  "id": "pv_6aeaf86cbea4b87d515dbdcd",
+  "tipo": "bajada",
+  "canal": "principal",
+  "nombre": "Shikhondo Blue Pieta - NS2 - Asia",
+  "precio": 44.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998489281&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/shikhondo-blue-pieta-cover-english-921313.11%20(1)-01MA47YCW008DZETG9A6SE8G0V.webp",
+  "etiquetas": [
+   "Importación Asia"
+  ],
+  "retro": false,
+  "principal_tambien": false,
+  "antes": 89.9
+ },
+ {
+  "id": "pv_6aeaf802bea4b87d515dbdc3",
+  "tipo": "bajada",
+  "canal": "principal",
+  "nombre": "Shikhondo Blue Pieta - PS5 - Asia",
+  "precio": 44.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998489282&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/shikhondo-blue-pieta-cover-english-921313.11%20(1)-01MA47YCW008DZETG9A6SE8G0V.webp",
+  "etiquetas": [
+   "Importación Asia"
+  ],
+  "retro": false,
+  "principal_tambien": false,
+  "antes": 79.9
  }
 ]
