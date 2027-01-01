@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5060525895586",
+  "titulo": "Soporte Mando / Movil Deadpool Cable Guy Ikon",
+  "precio": 34.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547006&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/167857-specific_photo1.jpg?20221213153426",
+  "categoria": "Accesorios",
+  "plataforma": "Xbox One",
+  "ean": "5060525895586",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "6070ea50",
+  "slug": "soporte-mando-movil-deadpool-cable-guy-ikon-6070ea50",
+  "fotos": [
+   "https://static.xtralife.com/conversions/89CX-PWWZ403610-fullhd_w1920_h1080_q75-cargadordeadpool-1656415165.png"
+  ],
+  "precio_ref": 54.95,
+  "ref": "tienda",
+  "descuento": 36,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    54.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T09:33:21.784004+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 20.0,
+  "puntos": 109.6,
+  "publicado": "2027-01-01T17:03:28.495877+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "112491",
   "titulo": "EA SPORTS FC 27",
@@ -19058,32 +19095,5 @@
   "ahorro": 30.09,
   "puntos": 189.0,
   "publicado": "2026-12-16T12:16:18.708894+01:00"
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "69125",
-  "titulo": "Destroy all Humans 2: Reprobed",
-  "precio": 9.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-69125)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fdestroy-all-humans-2-reprobed%2F69125)",
-  "precio_antes": 25.95,
-  "imagen": "https://static.xtralife.com/conversions/2MCP-3X7M349364-fullhd_w1920_h1080_q75-xboxdestroyallhumansreprobed-1632990491.png",
-  "categoria": "Juegos",
-  "plataforma": "Xbox Series",
-  "ean": "9120080077387",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b6836820",
-  "slug": "destroy-all-humans-2-reprobed-b6836820",
-  "precio_ref": 25.95,
-  "ref": "pvp",
-  "descuento": 62,
-  "minimo_historico": false,
-  "visto": "2026-12-16T06:48:57.347760+00:00",
-  "desde": "2026-12-04",
-  "ahorro": 15.96,
-  "puntos": 175.5,
-  "publicado": "2026-12-16T12:03:36.366707+01:00"
  }
 ]
