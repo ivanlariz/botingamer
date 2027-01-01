@@ -1,5 +1,47 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3701529502583",
+  "titulo": "Alfred Hitchcock Vertigo Limited Edition PS5 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547105&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/156613-specific_photo1.jpg?20261214113024",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "3701529502583",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "353c7ecf",
+  "slug": "alfred-hitchcock-vertigo-limited-edition-ps5-sp-353c7ecf",
+  "fotos": [
+   "https://static.xtralife.com/conversions/ZJC2-MX98415605-fullhd_w1920_h1080_q75-alfredhitchcocklimitadaps5-1664293651.png",
+   "https://assets.wakkap.com/image/62c439a7faac9c358afbc9d6/ydray-mid247-vertigo-beautyshots-all-en-pegi.jpg"
+  ],
+  "precio_ref": 39.9,
+  "ref": "tienda",
+  "descuento": 50,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    39.9
+   ],
+   [
+    "Xtralife",
+    44.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T18:18:32.316770+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 19.95,
+  "puntos": 152.1,
+  "publicado": "2027-01-01T20:33:32.479801+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "68778",
   "titulo": "Beyond a Steel Sky Edición Utopía",
@@ -12154,48 +12196,6 @@
   "ahorro": 14.05,
   "puntos": 132.9,
   "publicado": "2026-12-25T19:35:18.179849+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3701529502583",
-  "titulo": "Alfred Hitchcock Vertigo Limited Edition PS5 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547105&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/156613-specific_photo1.jpg?20261214113024",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "3701529502583",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "353c7ecf",
-  "slug": "alfred-hitchcock-vertigo-limited-edition-ps5-sp-353c7ecf",
-  "fotos": [
-   "https://static.xtralife.com/conversions/ZJC2-MX98415605-fullhd_w1920_h1080_q75-alfredhitchcocklimitadaps5-1664293651.png",
-   "https://assets.wakkap.com/image/62c439a7faac9c358afbc9d6/ydray-mid247-vertigo-beautyshots-all-en-pegi.jpg"
-  ],
-  "precio_ref": 39.9,
-  "ref": "tienda",
-  "descuento": 50,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    39.9
-   ],
-   [
-    "Xtralife",
-    44.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T07:33:39.466625+00:00",
-  "desde": "2026-12-22",
-  "ahorro": 19.95,
-  "puntos": 152.1,
-  "publicado": "2026-12-25T19:04:06.087639+01:00"
  },
  {
   "tienda": "Amazon",
