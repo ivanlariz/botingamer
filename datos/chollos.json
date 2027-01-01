@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "3307215889336",
+  "titulo": "Rainbow Six Siege Xbox One (SP)",
+  "precio": 7.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546759&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/44683-specific_photo1.jpg?20261203155258",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox One",
+  "ean": "3307215889336",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "a5659893",
+  "slug": "rainbow-six-siege-xbox-one-sp-a5659893",
+  "fotos": [
+   "https://static.xtralife.com/conversions/V2MC-KJKK64026-fullhd_w1920_h1080_q75-V2MCKJKK64026-original-portada16335-1537513058.png"
+  ],
+  "precio_ref": 19.99,
+  "ref": "tienda",
+  "descuento": 60,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    19.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T16:33:44.250677+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 12.04,
+  "puntos": 154.1,
+  "publicado": "2027-01-01T18:03:34.707908+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B07DX45YD6",
   "titulo": "Newskill EOS Ratón Gaming RGB Sensor Óptico 16000 dpi Ajustables Negro",
@@ -12122,43 +12159,6 @@
   "ahorro": 18.05,
   "puntos": 153.2,
   "publicado": "2026-12-25T17:35:14.007166+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "3307215889336",
-  "titulo": "Rainbow Six Siege Xbox One (SP)",
-  "precio": 7.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546759&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/44683-specific_photo1.jpg?20261203155258",
-  "categoria": "Videojuegos",
-  "plataforma": "Xbox One",
-  "ean": "3307215889336",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a5659893",
-  "slug": "rainbow-six-siege-xbox-one-sp-a5659893",
-  "fotos": [
-   "https://static.xtralife.com/conversions/V2MC-KJKK64026-fullhd_w1920_h1080_q75-V2MCKJKK64026-original-portada16335-1537513058.png"
-  ],
-  "precio_ref": 19.99,
-  "ref": "tienda",
-  "descuento": 60,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    19.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T07:33:39.462637+00:00",
-  "desde": "2026-12-22",
-  "ahorro": 12.04,
-  "puntos": 154.1,
-  "publicado": "2026-12-25T17:19:03.717454+01:00"
  },
  {
   "tienda": "Xtralife",
