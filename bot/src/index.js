@@ -284,7 +284,7 @@ async function participantes(env) {
 function textosLista(lista) {
   const lineas = lista.filas.map((f) => `${rango(f)} · ${f.nombre}`);
   const cab = `🎁 SORTEO DE NAVIDAD · LISTA DE PAPELETAS\n${lista.filas.length} participantes · ${lista.total} papeletas (del 1 al ${lista.total})\n` +
-    `El ganador sale en directo con random.org entre el 1 y el ${lista.total}.\n\n`;
+    `El ganador sale hoy con random.org, entre el 1 y el ${lista.total}, en un vídeo grabado sin cortes.\n\n`;
   const trozos = [];
   let t = cab;
   for (const l of lineas) {
@@ -822,12 +822,24 @@ async function publicarAnuncioSorteo(env, texto = ANUNCIO_SORTEO) {
   return `🎁 Anuncio del sorteo publicado en ${env.CANAL} (post ${r.result.message_id})` + (fijar.ok ? " y fijado." : ` (sin fijar: ${fijar.description}).`);
 }
 
+// lista numerada en el canal, antes del sorteo (valor «lista» en la misma clave)
+async function publicarListaSorteo(env) {
+  const lista = await env.ALERTAS.get("sorteo:lista", "json");
+  if (!lista) return "La lista del sorteo aún no está cerrada.";
+  const posts = [];
+  for (const text of textosLista(lista)) {
+    const r = await tg(env, "sendMessage", { chat_id: env.CANAL, text });
+    if (!r.ok) return `No se pudo publicar la lista: ${r.description}`;
+    posts.push(r.result.message_id);
+  }
+  return `🎁 Lista del sorteo publicada en ${env.CANAL} (post ${posts.join(", ")}).`;
+}
 // publicación pedida desde fuera del chat (clave KV «sorteo:anuncio-pendiente», la pone wrangler): sale en el cron de 2 min
 async function anuncioPendiente(env) {
   const cual = await env.ALERTAS.get("sorteo:anuncio-pendiente");
   if (!cual) return;
   await env.ALERTAS.delete("sorteo:anuncio-pendiente");
-  const t = await publicarAnuncioSorteo(env, cual === "recordatorio" ? RECORDATORIO_SORTEO : ANUNCIO_SORTEO);
+  const t = cual === "lista" ? await publicarListaSorteo(env) : await publicarAnuncioSorteo(env, cual === "recordatorio" ? RECORDATORIO_SORTEO : ANUNCIO_SORTEO);
   await env.ALERTAS.put("sorteo:anuncio-resultado", t);
   if (env.ADMIN_ID) await plano(env, env.ADMIN_ID, t);
 }
