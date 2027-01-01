@@ -1,17 +1,17 @@
 {
- "cuando": "2027-01-01T16:18:02.549530+00:00",
+ "cuando": "2027-01-01T16:33:33.228498+00:00",
  "mercado": {
   "PS5 Digital": {
-   "mediana": 634,
-   "anuncios": 22
+   "mediana": 650,
+   "anuncios": 23
   },
   "PS5 con lector": {
-   "mediana": 670,
-   "anuncios": 79
+   "mediana": 678,
+   "anuncios": 80
   },
   "PS5 Pro": {
    "mediana": 1100,
-   "anuncios": 10
+   "anuncios": 9
   }
  },
  "anuncios": {
@@ -8295,6 +8295,66 @@
    "subido": 1798813962835,
    "segunda_mano": true,
    "detectado": "2027-01-01T16:11:14.382165+00:00"
+  },
+  "xzoxkxg84wz9": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "xzoxkxg84wz9",
+   "titulo": "NUEVA | PS5 Slim + Mando",
+   "precio": 639.0,
+   "url": "https://es.wallapop.com/item/nueva-ps5-slim---mando-1340127781",
+   "ciudad": "Barcelona",
+   "valoraciones": 51,
+   "ventas": 59,
+   "nota": null,
+   "subido": 1798820530661,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T16:33:33.228498+00:00"
+  },
+  "e657m7qyv2jo": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "e657m7qyv2jo",
+   "titulo": "NUEVA | PS5 Slim + Mando",
+   "precio": 639.0,
+   "url": "https://es.wallapop.com/item/nueva-ps5-slim---mando-1340127396",
+   "ciudad": "Barcelona",
+   "valoraciones": 51,
+   "ventas": 59,
+   "nota": null,
+   "subido": 1798820433759,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T16:33:33.228498+00:00"
+  },
+  "nz0r9r89xrzo": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "nz0r9r89xrzo",
+   "titulo": "PS5 Slim Edición Digital 825GB",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-edicion-digital-825gb-1340126503",
+   "ciudad": "Perillo",
+   "valoraciones": 7,
+   "ventas": 2,
+   "nota": null,
+   "subido": 1798820218895,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T16:33:33.228498+00:00"
+  },
+  "e657m7qm70jo": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "e657m7qm70jo",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1340126396",
+   "ciudad": "Valdepeñas",
+   "valoraciones": 10,
+   "ventas": 17,
+   "nota": null,
+   "subido": 1798820191383,
+   "segunda_mano": true,
+   "detectado": "2027-01-01T16:33:33.228498+00:00"
   }
  }
 }
