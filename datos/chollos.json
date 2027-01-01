@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_66b610b54e9cc311f02a1ea5",
+  "titulo": "Dead Rising Deluxe Remaster Special Edition - PS5 - Remaster Special Edition",
+  "precio": 29.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998485346&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/66b610b54e9cc311f02a1ea4/capcom-drdr-ps5-3d-pegi18.jpg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "5055060955178",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0be2e254",
+  "slug": "dead-rising-deluxe-remaster-special-edition-ps5-remaster-spe-0be2e254",
+  "fotos": [
+   "https://static.xtralife.com/conversions/NMCQ-DYQZ527607-fullhd_w1920_h1080_q75-deadrising-remaster-ps5-portada-1723456275.png"
+  ],
+  "precio_ref": 54.95,
+  "ref": "tienda",
+  "descuento": 46,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    54.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T22:03:25.596779+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 25.05,
+  "puntos": 150.0,
+  "publicado": "2027-01-01T23:03:27.462287+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "80535",
   "titulo": "Fate/Samurai Remnant",
@@ -12105,43 +12142,6 @@
   "ahorro": 24.96,
   "puntos": 182.4,
   "publicado": "2026-12-25T23:03:46.494626+01:00"
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_66b610b54e9cc311f02a1ea5",
-  "titulo": "Dead Rising Deluxe Remaster Special Edition - PS5 - Remaster Special Edition",
-  "precio": 29.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998485346&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/66b610b54e9cc311f02a1ea4/capcom-drdr-ps5-3d-pegi18.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "5055060955178",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "0be2e254",
-  "slug": "dead-rising-deluxe-remaster-special-edition-ps5-remaster-spe-0be2e254",
-  "fotos": [
-   "https://static.xtralife.com/conversions/NMCQ-DYQZ527607-fullhd_w1920_h1080_q75-deadrising-remaster-ps5-portada-1723456275.png"
-  ],
-  "precio_ref": 54.95,
-  "ref": "tienda",
-  "descuento": 46,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    54.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T18:35:16.904002+00:00",
-  "desde": "2026-12-09",
-  "ahorro": 25.05,
-  "puntos": 150.0,
-  "publicado": "2026-12-25T22:48:41.812497+01:00"
  },
  {
   "tienda": "Amazon",
