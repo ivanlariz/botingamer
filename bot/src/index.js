@@ -860,12 +860,26 @@ async function fijarResultadoSorteo(env) {
   const c = await tg(env, "getChat", { chat_id: env.CANAL });
   return `📌 Resultado fijado. Anuncios soltados: ${q.join(" · ")}. Fijado ahora: ${c.result?.pinned_message?.message_id}`;
 }
+// valor «entregado»: avisa de que el premio está entregado, lo fija y suelta el resultado (1706), sin borrarlo
+async function publicarPremioEntregado(env) {
+  const r = await tg(env, "sendMessage", { chat_id: env.CANAL, text: `✅ Premio entregado
+
+Mantis (…738), ganador del sorteo de Navidad, ya tiene su tarjeta regalo de 50 € de Amazon.es. ¡Enhorabuena! 🎉
+
+Gracias a los 23 que habéis participado. El vídeo del sorteo sigue en el canal.` });
+  if (!r.ok) return `No se pudo publicar la entrega: ${r.description}`;
+  const id = r.result.message_id;
+  const p = await tg(env, "pinChatMessage", { chat_id: env.CANAL, message_id: id, disable_notification: true });
+  const u = p.ok ? await tg(env, "unpinChatMessage", { chat_id: env.CANAL, message_id: 1706 }) : p;
+  const c = await tg(env, "getChat", { chat_id: env.CANAL });
+  return `✅ Entrega publicada (post ${id}). Fijar: ${p.ok ? "ok" : p.description}. Soltar 1706: ${u.ok ? "ok" : u.description}. Fijado ahora: ${c.result?.pinned_message?.message_id}`;
+}
 // publicación pedida desde fuera del chat (clave KV «sorteo:anuncio-pendiente», la pone wrangler): sale en el cron de 2 min
 async function anuncioPendiente(env) {
   const cual = await env.ALERTAS.get("sorteo:anuncio-pendiente");
   if (!cual) return;
   await env.ALERTAS.delete("sorteo:anuncio-pendiente");
-  const t = cual === "lista" ? await publicarListaSorteo(env) : cual === "resultado" ? await publicarResultadoSorteo(env) : cual === "fijar" ? await fijarResultadoSorteo(env) : await publicarAnuncioSorteo(env, cual === "recordatorio" ? RECORDATORIO_SORTEO : ANUNCIO_SORTEO);
+  const t = cual === "lista" ? await publicarListaSorteo(env) : cual === "resultado" ? await publicarResultadoSorteo(env) : cual === "fijar" ? await fijarResultadoSorteo(env) : cual === "entregado" ? await publicarPremioEntregado(env) : await publicarAnuncioSorteo(env, cual === "recordatorio" ? RECORDATORIO_SORTEO : ANUNCIO_SORTEO);
   await env.ALERTAS.put("sorteo:anuncio-resultado", t);
   if (env.ADMIN_ID) await plano(env, env.ADMIN_ID, t);
 }
