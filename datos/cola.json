@@ -1,49 +1,48 @@
 [
  {
   "tienda": "Xtralife",
-  "id_tienda": "83153",
-  "titulo": "Honkai: Star Rail - Trailblazer Edition",
-  "precio": 18.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-83153)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fhonkai-star-rail-trailblazer-edition%2F83153)",
-  "precio_antes": 44.95,
-  "imagen": "https://static.xtralife.com/conversions/1MC2-49R0585571-fullhd_w1920_h1080_q75-honkai-star-rail-ps5-portada-1728038930.png",
+  "id_tienda": "64873",
+  "titulo": "Sackboy: Una Aventura a lo Grande",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-64873)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsackboy-una-aventura-a-lo-grande%2F64873)",
+  "precio_antes": 46.95,
+  "imagen": "https://static.xtralife.com/conversions/98CX-0D17273038-fullhd_w1920_h1080_q75-ps4sackboy-1601285645.png",
   "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "5056635611888",
+  "plataforma": "PS4",
+  "ean": "0711719821229",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "a2dd8fce",
-  "slug": "honkai-star-rail-trailblazer-edition-a2dd8fce",
+  "clave": "b330f904",
+  "slug": "sackboy-una-aventura-a-lo-grande-b330f904",
   "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_149732321/fee_1500_1500_png",
-   "https://assets.wakkap.com/image/670401fa35ee2218e6916eb5/image003.jpg"
+   "https://assets.wakkap.com/image/606139c9a19e3719726bea99/sackboy-ps5.jpg"
   ],
-  "precio_ref": 44.95,
+  "precio_ref": 46.95,
   "ref": "pvp",
-  "descuento": 58,
+  "descuento": 57,
   "otras": [
    [
-    "MediaMarkt",
-    19.99
-   ],
-   [
     "Wakkap",
-    26.9
+    49.9
    ]
   ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T10:03:16.520836+00:00",
-  "desde": "2026-12-04",
+  "minimo_historico": true,
+  "visto": "2027-01-01T10:33:20.791561+00:00",
+  "desde": "2026-12-24",
   "historial": [
    [
     "2026-12-04",
-    18.99
+    39.99
+   ],
+   [
+    "2026-12-24",
+    19.99
    ]
   ],
-  "ahorro": 25.96,
-  "puntos": 191.1
+  "ahorro": 26.96,
+  "puntos": 189.9
  },
  {
   "tienda": "Xtralife",
