@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "810050911085",
+  "titulo": "Funda Rigida y Compacta Hori Negra Switch",
+  "precio": 9.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43295835205&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/252893-specific_photo1.jpg?20251124164003",
+  "categoria": "Accesorios",
+  "plataforma": "Switch",
+  "ean": "0810050911085",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "8f72722d",
+  "slug": "funda-rigida-y-compacta-hori-negra-switch-8f72722d",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185311598/fee_1500_1500_png"
+  ],
+  "precio_ref": 23.99,
+  "ref": "tienda",
+  "descuento": 59,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    23.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T10:50:06.982727+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 14.04,
+  "puntos": 159.9,
+  "publicado": "2027-01-01T12:48:28.468318+01:00"
+ },
+ {
   "tienda": "Wakkap",
   "id_tienda": "pv_681b3a039ce88b00108468bb",
   "titulo": "Against The Storm - PS5 - Standard",
@@ -12213,43 +12250,6 @@
   "ahorro": 24.79,
   "puntos": 139.7,
   "publicado": "2026-12-25T12:03:24.268976+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "810050911085",
-  "titulo": "Funda Rigida y Compacta Hori Negra Switch",
-  "precio": 9.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=43295835205&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/252893-specific_photo1.jpg?20251124164003",
-  "categoria": "Accesorios",
-  "plataforma": "Switch",
-  "ean": "0810050911085",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8f72722d",
-  "slug": "funda-rigida-y-compacta-hori-negra-switch-8f72722d",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_185311598/fee_1500_1500_png"
-  ],
-  "precio_ref": 23.99,
-  "ref": "tienda",
-  "descuento": 59,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    23.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T07:33:39.495546+00:00",
-  "desde": "2026-12-22",
-  "ahorro": 14.04,
-  "puntos": 159.9,
-  "publicado": "2026-12-25T11:35:36.762492+01:00"
  },
  {
   "tienda": "Xtralife",
