@@ -6152,8 +6152,8 @@
  },
  "pv_66a90a1a4e9cc300112a10cb": {
   "min": 66.9,
-  "stock": false,
-  "aviso": ""
+  "stock": true,
+  "aviso": "2027-01-01"
  },
  "pv_66b33d14a4bcab0016df3001": {
   "min": 59.9,
@@ -6262,7 +6262,7 @@
  },
  "pv_69aadc75c8fbe100131b4af3": {
   "min": 39.9,
-  "stock": true,
+  "stock": false,
   "aviso": "2026-12-30"
  },
  "pv_66dae14be53374001026611a": {
@@ -8492,8 +8492,8 @@
  },
  "pv_688c89adc3301ab50135a58b": {
   "min": 49.9,
-  "stock": false,
-  "aviso": ""
+  "stock": true,
+  "aviso": "2027-01-01"
  },
  "pv_688c8a41c3301ab50135a59c": {
   "min": 39.9,
@@ -8987,8 +8987,8 @@
  },
  "pv_68e79f612b422e52dc751340": {
   "min": 44.9,
-  "stock": false,
-  "aviso": ""
+  "stock": true,
+  "aviso": "2027-01-01"
  },
  "pv_68e7a9272b422e52dc751395": {
   "min": 42.9,
@@ -10137,7 +10137,7 @@
  },
  "pv_69d3d7a7313705447dcdee70": {
   "min": 24.9,
-  "stock": true,
+  "stock": false,
   "aviso": ""
  },
  "pv_69d3d8663d3c30ed13065554": {
@@ -11883,5 +11883,77 @@
   "stock": true,
   "aviso": "2026-12-31",
   "desde": "2026-12-31"
+ },
+ "variant_01MB3YYP832MTYGJMFTVPXSSDH": {
+  "min": 54.9,
+  "stock": true,
+  "aviso": "2027-01-01",
+  "desde": "2027-01-01"
+ },
+ "variant_01MB3YYP83245DRJB61AE2D9KG": {
+  "min": 54.9,
+  "stock": true,
+  "aviso": "2027-01-01",
+  "desde": "2027-01-01"
+ },
+ "variant_01MB34T1CFZTQRVC59Q461JGPS": {
+  "min": 49.9,
+  "stock": true,
+  "aviso": "2027-01-01",
+  "desde": "2027-01-01"
+ },
+ "variant_01MB3WG9BP10EJHMT3PS5HQ3RB": {
+  "min": 49.9,
+  "stock": true,
+  "aviso": "2027-01-01",
+  "desde": "2027-01-01"
+ },
+ "variant_01MB3WV6NEE4EKPJ1D07QBKJYK": {
+  "min": 54.9,
+  "stock": true,
+  "aviso": "2027-01-01",
+  "desde": "2027-01-01"
+ },
+ "variant_01MB3WZKFQE81EBN77480FNCTS": {
+  "min": 54.9,
+  "stock": true,
+  "aviso": "2027-01-01",
+  "desde": "2027-01-01"
+ },
+ "variant_01MB3X69N91VCS97YK5E5CNF1S": {
+  "min": 39.9,
+  "stock": true,
+  "aviso": "2027-01-01",
+  "desde": "2027-01-01"
+ },
+ "variant_01MB3XKJ27RMM5X27FRJQ1V6TT": {
+  "min": 74.9,
+  "stock": true,
+  "aviso": "2027-01-01",
+  "desde": "2027-01-01"
+ },
+ "variant_01MB3Y2D7EQ8RQFS819DKV8PB3": {
+  "min": 64.9,
+  "stock": true,
+  "aviso": "2027-01-01",
+  "desde": "2027-01-01"
+ },
+ "variant_01MB3Y2D7E4VNZYFFD8KS2BS4M": {
+  "min": 64.9,
+  "stock": true,
+  "aviso": "2027-01-01",
+  "desde": "2027-01-01"
+ },
+ "variant_01MB3Z9WD3NHKSZ13S4743ZXEP": {
+  "min": 64.9,
+  "stock": true,
+  "aviso": "2027-01-01",
+  "desde": "2027-01-01"
+ },
+ "variant_01MB3ZE9C0Z1GF4G640PQ5ASEW": {
+  "min": 64.9,
+  "stock": true,
+  "aviso": "2027-01-01",
+  "desde": "2027-01-01"
  }
 }
