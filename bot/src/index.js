@@ -834,12 +834,29 @@ async function publicarListaSorteo(env) {
   }
   return `🎁 Lista del sorteo publicada en ${env.CANAL} (post ${posts.join(", ")}).`;
 }
+// resultado (valor «resultado»): vídeo + texto al canal y aviso privado al ganador. Lo prepara wrangler en KV:
+// «sorteo:resultado» {texto, ganador, privado} y «sorteo:video» (mp4). Se borra antes de enviar: nunca sale dos veces.
+async function publicarResultadoSorteo(env) {
+  const d = await env.ALERTAS.get("sorteo:resultado", "json");
+  const video = await env.ALERTAS.get("sorteo:video", "arrayBuffer");
+  if (!d || !video) return "Falta el texto o el vídeo del resultado del sorteo.";
+  await env.ALERTAS.delete("sorteo:resultado");
+  const f = new FormData();
+  f.append("chat_id", env.CANAL); f.append("caption", d.texto); f.append("parse_mode", "HTML"); f.append("supports_streaming", "true");
+  f.append("width", String(d.ancho)); f.append("height", String(d.alto));
+  f.append("video", new Blob([video], { type: "video/mp4" }), "sorteo.mp4");
+  const r = await (await fetch(`https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/sendVideo`, { method: "POST", body: f })).json();
+  if (!r.ok) return `No se pudo publicar el resultado (al ganador no se le ha escrito): ${r.description}`;
+  const g = await tg(env, "sendMessage", { chat_id: d.ganador, text: d.privado });
+  return `🏆 Resultado publicado en ${env.CANAL} (post ${r.result.message_id}). ` +
+    (g.ok ? "Mensaje entregado al ganador." : `NO se pudo escribir al ganador: ${g.description}`);
+}
 // publicación pedida desde fuera del chat (clave KV «sorteo:anuncio-pendiente», la pone wrangler): sale en el cron de 2 min
 async function anuncioPendiente(env) {
   const cual = await env.ALERTAS.get("sorteo:anuncio-pendiente");
   if (!cual) return;
   await env.ALERTAS.delete("sorteo:anuncio-pendiente");
-  const t = cual === "lista" ? await publicarListaSorteo(env) : await publicarAnuncioSorteo(env, cual === "recordatorio" ? RECORDATORIO_SORTEO : ANUNCIO_SORTEO);
+  const t = cual === "lista" ? await publicarListaSorteo(env) : cual === "resultado" ? await publicarResultadoSorteo(env) : await publicarAnuncioSorteo(env, cual === "recordatorio" ? RECORDATORIO_SORTEO : ANUNCIO_SORTEO);
   await env.ALERTAS.put("sorteo:anuncio-resultado", t);
   if (env.ADMIN_ID) await plano(env, env.ADMIN_ID, t);
 }
