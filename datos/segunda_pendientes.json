@@ -1,6 +1,22 @@
 {
  "ofertas": [
   {
+   "id": "PO27169",
+   "nombre": "Buggy Heat DC",
+   "edicion": "española",
+   "precio": 19.95,
+   "canal": "retro",
+   "plataforma": "Dreamcast",
+   "url": "https://www.awin1.com/pclick.php?p=47056154399&a=1306523&m=106903",
+   "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=94404",
+   "imagen": "https://images.todoconsolas.com/specific_photos/1600/33020-specific_photo1.jpg?20261207120607",
+   "categoria": "Videojuego",
+   "tipo": "nuevo",
+   "ref": 49.9,
+   "rebaja": 60,
+   "usado": true
+  },
+  {
    "id": "PO159001",
    "nombre": "Nintendo Switch 32GB 2019 JoyCons Gris",
    "edicion": "",
@@ -14,22 +30,6 @@
    "tipo": "nuevo",
    "ref": 289.95,
    "rebaja": 31,
-   "usado": true
-  },
-  {
-   "id": "PO99885",
-   "nombre": "Nintendo Switch Lite Coral",
-   "edicion": "",
-   "precio": 149.95,
-   "canal": "principal",
-   "plataforma": "Switch",
-   "url": "https://www.awin1.com/pclick.php?p=45897492487&a=1306523&m=106903",
-   "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=26486",
-   "imagen": "https://images.todoconsolas.com/specific_photos/1600/115433-specific_photo2.jpg?20220831154651",
-   "categoria": "Consola",
-   "tipo": "nuevo",
-   "ref": 229.9,
-   "rebaja": 35,
    "usado": true
   },
   {
@@ -314,6 +314,22 @@
    "url": "https://www.awin1.com/pclick.php?p=45099542087&a=1306523&m=106903",
    "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=113945",
    "imagen": "https://images.todoconsolas.com/specific_photos/1600/177550-specific_photo1.jpg?20230525093535",
+   "categoria": "Videojuego",
+   "tipo": "nuevo",
+   "ref": 54.95,
+   "rebaja": 73,
+   "usado": true
+  },
+  {
+   "id": "PO161645",
+   "nombre": "Atlas Fallen Xbox Series",
+   "edicion": "española",
+   "precio": 14.95,
+   "canal": "principal",
+   "plataforma": "Xbox Series",
+   "url": "https://www.awin1.com/pclick.php?p=44290275290&a=1306523&m=106903",
+   "ficha": "https://www.todoconsolas.com/index.php?controller=product&id_product=119306",
+   "imagen": "https://images.todoconsolas.com/specific_photos/1600/160480-specific_photo1.jpg?20230810092717",
    "categoria": "Videojuego",
    "tipo": "nuevo",
    "ref": 54.95,
