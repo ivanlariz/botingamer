@@ -353,52 +353,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "79165",
-  "titulo": "Alchemic Cutie",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79165)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Falchemic-cutie%2F79165)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/ZJC2-08N3448970-fullhd_w1920_h1080_q75-s4alchemiccutiecover-1683286390.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5056280435198",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2068b9ec",
-  "slug": "alchemic-cutie-2068b9ec",
-  "fotos": [
-   "https://assets.wakkap.com/image/6454cdcd17577f4980c3bd78/ps4-alchemiccutie.png",
-   "https://images.todoconsolas.com/specific_photos/1600/177355-specific_photo1.jpg?20260224113402"
-  ],
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 57,
-  "otras": [
-   [
-    "TodoConsolas",
-    22.95
-   ],
-   [
-    "Wakkap",
-    34.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T11:48:25.627841+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 19.96,
-  "puntos": 173.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "80777",
   "titulo": "Super Crazy Rhythm Castle",
   "precio": 14.99,
@@ -619,6 +573,52 @@
    ]
   ],
   "ahorro": 19.95,
+  "puntos": 173.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "79165",
+  "titulo": "Alchemic Cutie",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-79165)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Falchemic-cutie%2F79165)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/ZJC2-08N3448970-fullhd_w1920_h1080_q75-s4alchemiccutiecover-1683286390.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5056280435198",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2068b9ec",
+  "slug": "alchemic-cutie-2068b9ec",
+  "fotos": [
+   "https://assets.wakkap.com/image/6454cdcd17577f4980c3bd78/ps4-alchemiccutie.png",
+   "https://images.todoconsolas.com/specific_photos/1600/177355-specific_photo1.jpg?20260224113402"
+  ],
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 57,
+  "otras": [
+   [
+    "TodoConsolas",
+    22.95
+   ],
+   [
+    "Wakkap",
+    34.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T23:48:26.677909+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 19.96,
   "puntos": 173.4
  },
  {
@@ -30194,42 +30194,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635621832",
-  "titulo": "Blueys Quest for the Gold Pen Switch 2 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=42973570178&a=1306523&m=106903",
-  "precio_antes": 42.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/249680-specific_photo1.jpg?20260305122709",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch 2",
-  "ean": "5056635621832",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ec10f859",
-  "slug": "blueys-quest-for-the-gold-pen-switch-2-sp-ec10f859",
-  "fotos": [
-   "https://static.xtralife.com/conversions/1MC2-R9Z3670648-fullhd_w1920_h1080_q75-blueys-quest-for-the-gold-pen-nsw2-portada-1761312643.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_164418282/fee_1500_1500_png"
-  ],
-  "precio_ref": 42.95,
-  "ref": "pvp",
-  "descuento": 30,
-  "minimo_historico": false,
-  "visto": "2027-01-01T11:48:26.111628+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    29.95
-   ]
-  ],
-  "ahorro": 13.0,
-  "puntos": 79.2
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5060327537301",
   "titulo": "Fate Samurai Remnant Switch (SP)",
   "precio": 29.95,
@@ -30264,6 +30228,42 @@
   "historial": [
    [
     "2026-12-22",
+    29.95
+   ]
+  ],
+  "ahorro": 13.0,
+  "puntos": 79.2
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635621832",
+  "titulo": "Blueys Quest for the Gold Pen Switch 2 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=42973570178&a=1306523&m=106903",
+  "precio_antes": 42.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/249680-specific_photo1.jpg?20260305122709",
+  "categoria": "Videojuegos",
+  "plataforma": "Switch 2",
+  "ean": "5056635621832",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ec10f859",
+  "slug": "blueys-quest-for-the-gold-pen-switch-2-sp-ec10f859",
+  "fotos": [
+   "https://static.xtralife.com/conversions/1MC2-R9Z3670648-fullhd_w1920_h1080_q75-blueys-quest-for-the-gold-pen-nsw2-portada-1761312643.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_164418282/fee_1500_1500_png"
+  ],
+  "precio_ref": 42.95,
+  "ref": "pvp",
+  "descuento": 30,
+  "minimo_historico": false,
+  "visto": "2027-01-01T23:48:27.159226+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
     29.95
    ]
   ],
@@ -63590,58 +63590,6 @@
   "puntos": 50.4
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1674606",
-  "titulo": "Auriculares gaming - Turtle Beach Recon 70 Pacific Skyline Wired Headset, Sonido envolvente, Ligeros, Cable de 1.2m, Mini-Jack 3.5mm,",
-  "precio": 26.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1674606)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wired-headset-sonido-envolvente-ligeros-cable-de-12m-mini-jack-35mm-pacific-skyline-1674606.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_188565214/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0840454405651",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5cb26a64",
-  "slug": "auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wir-5cb26a64",
-  "precio_ref": 34.9,
-  "ref": "historial",
-  "descuento": 23,
-  "minimo_historico": true,
-  "visto": "2027-01-01T11:48:25.937466+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-04",
-    34.99
-   ],
-   [
-    "2026-12-11",
-    34.9
-   ],
-   [
-    "2026-12-13",
-    28.84
-   ],
-   [
-    "2026-12-15",
-    34.9
-   ],
-   [
-    "2026-12-16",
-    34.99
-   ],
-   [
-    "2026-12-22",
-    26.99
-   ]
-  ],
-  "ahorro": 7.91,
-  "puntos": 50.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "75685",
   "titulo": "Train Sim World 3",
@@ -63681,6 +63629,58 @@
    ]
   ],
   "ahorro": 9.95,
+  "puntos": 50.3
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1674606",
+  "titulo": "Auriculares gaming - Turtle Beach Recon 70 Pacific Skyline Wired Headset, Sonido envolvente, Ligeros, Cable de 1.2m, Mini-Jack 3.5mm,",
+  "precio": 26.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1674606)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wired-headset-sonido-envolvente-ligeros-cable-de-12m-mini-jack-35mm-pacific-skyline-1674606.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_188565214/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "0840454405651",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5cb26a64",
+  "slug": "auriculares-gaming-turtle-beach-recon-70-pacific-skyline-wir-5cb26a64",
+  "precio_ref": 34.9,
+  "ref": "historial",
+  "descuento": 23,
+  "minimo_historico": true,
+  "visto": "2027-01-01T23:48:26.983282+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-04",
+    34.99
+   ],
+   [
+    "2026-12-11",
+    34.9
+   ],
+   [
+    "2026-12-13",
+    28.84
+   ],
+   [
+    "2026-12-15",
+    34.9
+   ],
+   [
+    "2026-12-16",
+    34.99
+   ],
+   [
+    "2026-12-22",
+    26.99
+   ]
+  ],
+  "ahorro": 7.91,
   "puntos": 50.3
  },
  {
@@ -69601,6 +69601,274 @@
    ]
   ],
   "ahorro": 6.04,
+  "puntos": 44.9
+ },
+ {
+  "tienda": "AliExpress",
+  "id_tienda": "1005012013826953",
+  "titulo": "8BitDo Ultimate 2C controlador Bluetooth Gamepad inalámbrico con efecto Hall Joystock para Nintendo Switch/Swicth 2/consola OLED",
+  "precio": 32.99,
+  "url_afiliado": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4oBONjDiDPUmAnSvv6nyomF6AYUXuppTPMK6q4ZO7GotGBhrunzKIbl28px6AvLhe2lNRN0AQzptEmcUfQXKo6sKEvadHTA1p2O23XVOjeXjw4vu8wSjSTGAu8M2wHIm5Q1ZXkbZwENkyPoiPMfC07RqrTibmWzBVdUCzHwMFX7Br5Baub7KBUEI5fETfYJbsDS5F9kxObWFpesTP6itPj7gtBgFa85PSzB36Tc5SmVqwzDd5wHjlSLmoTIWbYS7jV55gJpQo1j52fVjvXunsF0LgPSR8sZv7nUpRqYDfxYOPokQiyyKJ2T4fDefEKSniSQgoJaUDJ7BtprzloIOnxDZ1YpsNJlQlR8Vte6EiTWjbrc3GWzjcQTm4IFQ2idXRuKzytjJjwwy4bbupIOpdhcojcspivBQ6KH2dEWneKEdlPHlTvXa9IICtf6zQTqBqbXr2qE8lrcQXQ61EoLaAf4JkdBnOXBbCBlqRBrNXNBvPI4RAc2S58y4dHXK6ScbsBI2HDU66ksTRJozxY2Rht1LF2Rh05u5JJnbHRGbYgDy3JBiSg84zZQyWtz9ETSRgMDLvQaJZsHhn66TZ4dd7P0UKGY7pJTLVK83BqnH7DEDxT1yDsh2IzMFZihYKg2AXszdrU65V8XeAphWI84i6W154p2Y7O4sgQVwGy4j8SFwCmEkK44LXDgbshwkvnn4mLGywztcAxMN9L",
+  "precio_antes": null,
+  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/Sc34fb1ff5e83486aa61cf72e18359adbT.jpg",
+  "categoria": "Juegos y accesorios",
+  "plataforma": "Switch",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": true,
+  "envio_espana": false,
+  "clave": "b1e3e0e6",
+  "slug": "8bitdo-ultimate-2c-controlador-bluetooth-gamepad-inalambrico-b1e3e0e6",
+  "precio_ref": 39.59,
+  "ref": "historial",
+  "descuento": 17,
+  "minimo_historico": true,
+  "visto": "2027-01-01T23:48:27.109234+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-11",
+    35.59
+   ],
+   [
+    "2026-12-11",
+    33.79
+   ],
+   [
+    "2026-12-13",
+    35.59
+   ],
+   [
+    "2026-12-13",
+    33.79
+   ],
+   [
+    "2026-12-13",
+    35.59
+   ],
+   [
+    "2026-12-13",
+    33.79
+   ],
+   [
+    "2026-12-13",
+    35.59
+   ],
+   [
+    "2026-12-13",
+    33.79
+   ],
+   [
+    "2026-12-13",
+    35.59
+   ],
+   [
+    "2026-12-14",
+    43.59
+   ],
+   [
+    "2026-12-15",
+    42.79
+   ],
+   [
+    "2026-12-15",
+    39.39
+   ],
+   [
+    "2026-12-16",
+    39.19
+   ],
+   [
+    "2026-12-16",
+    39.59
+   ],
+   [
+    "2026-12-16",
+    39.39
+   ],
+   [
+    "2026-12-16",
+    39.59
+   ],
+   [
+    "2026-12-16",
+    39.39
+   ],
+   [
+    "2026-12-16",
+    39.59
+   ],
+   [
+    "2026-12-16",
+    39.39
+   ],
+   [
+    "2026-12-16",
+    39.59
+   ],
+   [
+    "2026-12-16",
+    39.39
+   ],
+   [
+    "2026-12-16",
+    39.59
+   ],
+   [
+    "2026-12-16",
+    39.39
+   ],
+   [
+    "2026-12-16",
+    39.59
+   ],
+   [
+    "2026-12-16",
+    39.39
+   ],
+   [
+    "2026-12-16",
+    39.59
+   ],
+   [
+    "2026-12-16",
+    39.39
+   ],
+   [
+    "2026-12-16",
+    39.59
+   ],
+   [
+    "2026-12-16",
+    39.39
+   ],
+   [
+    "2026-12-16",
+    39.59
+   ],
+   [
+    "2026-12-16",
+    39.39
+   ],
+   [
+    "2026-12-17",
+    39.79
+   ],
+   [
+    "2026-12-17",
+    39.59
+   ],
+   [
+    "2026-12-17",
+    40.39
+   ],
+   [
+    "2026-12-17",
+    42.59
+   ],
+   [
+    "2026-12-17",
+    40.39
+   ],
+   [
+    "2026-12-17",
+    42.59
+   ],
+   [
+    "2026-12-17",
+    40.39
+   ],
+   [
+    "2026-12-18",
+    40.19
+   ],
+   [
+    "2026-12-18",
+    42.39
+   ],
+   [
+    "2026-12-20",
+    43.39
+   ],
+   [
+    "2026-12-21",
+    43.59
+   ],
+   [
+    "2026-12-21",
+    43.79
+   ],
+   [
+    "2026-12-23",
+    43.59
+   ],
+   [
+    "2026-12-24",
+    43.79
+   ],
+   [
+    "2026-12-27",
+    42.59
+   ],
+   [
+    "2026-12-27",
+    43.79
+   ],
+   [
+    "2026-12-28",
+    42.59
+   ],
+   [
+    "2026-12-29",
+    42.79
+   ],
+   [
+    "2026-12-29",
+    43.99
+   ],
+   [
+    "2026-12-30",
+    44.19
+   ],
+   [
+    "2026-12-31",
+    44.39
+   ],
+   [
+    "2026-12-31",
+    36.39
+   ],
+   [
+    "2027-01-01",
+    32.99
+   ],
+   [
+    "2027-01-01",
+    36.39
+   ],
+   [
+    "2027-01-01",
+    32.99
+   ],
+   [
+    "2027-01-01",
+    36.39
+   ],
+   [
+    "2027-01-01",
+    32.99
+   ],
+   [
+    "2027-01-01",
+    36.39
+   ],
+   [
+    "2027-01-01",
+    32.99
+   ]
+  ],
+  "ahorro": 6.6,
   "puntos": 44.9
  },
  {
@@ -83244,6 +83512,198 @@
   "puntos": 36.6
  },
  {
+  "tienda": "AliExpress",
+  "id_tienda": "1005011824526718",
+  "titulo": "Funda protectora para consola de juegos Retro Retroid Pocket Flip 2, cubierta transparente de TPU, a prueba de golpes, a prueba de caídas, carcasa de protección completa",
+  "precio": 6.79,
+  "url_afiliado": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVZDEJn0eZhBVfquHlBNdqQz9YDnENHTnRTzRGH9OT81Nlpr4f5DF2xdjytop0AYq1QpPBT6eCs8izwroS1ZFYMtCndj8MXdYtiyNw1JfSdzlyVfTlrKYGf3fHLwkJloHYdx301Hbu4Lb7QfgYt9JN5UXUtraIZvg33JMjKqdNOTKtnlRYr7ZhYfXW5K2efQidxjzVDGkiKEuo4SW8MrejhnmK5g8KGHBSgPVv0q8xS7TRE0jFY3YPA9SEBYPYNm2RYhBA4yiSBFGpi9xDwLQRqMajN212g8USALpzT4Ckux9PlH9p7ozYFg4GQBav9HMy15JAnE3zDBWWRzf1aVrMb4Ha2RsnNwhDuZKNq6r0Xgq0Fb4pxnavO7Kqogb4p6pgqXQjrxrVSMdxp4qCzlch7Lz31oN3xiwMJ1vvg2gyyqhj63WeRBWoQ4gJdAdRYyxgHxXZcn9RkfQmsbpNBlbS4djfOLeMChDYABBCGNoWxvbMJLiV0Xs1UC5n8CGo79cWuLaLOfArM0hXrD0GHYzw9QbCuyEJvmFB6D4SU37V0MhWTNNzXyIP1tZydrNMKC8RpaZgU9I0Px2gBxjTvyusG5mf2rPxS8zKGVncqzsD7BGbCPlZQFG44cTRIskxhdA9y5G0yH6MVgYcBneuECe2ggYyQRCslWbINxuISQKacu6xRttDQFD",
+  "precio_antes": null,
+  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S61fa8b3305d64a998fee960624de69ebV.png",
+  "categoria": "Juegos y accesorios",
+  "plataforma": "Retro",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": true,
+  "envio_espana": false,
+  "clave": "85622743",
+  "slug": "funda-protectora-para-consola-de-juegos-retro-retroid-pocket-85622743",
+  "precio_ref": 8.99,
+  "ref": "historial",
+  "descuento": 24,
+  "minimo_historico": true,
+  "visto": "2027-01-01T23:48:27.107312+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-06",
+    9.59
+   ],
+   [
+    "2026-12-06",
+    8.69
+   ],
+   [
+    "2026-12-07",
+    8.49
+   ],
+   [
+    "2026-12-07",
+    9.59
+   ],
+   [
+    "2026-12-07",
+    8.49
+   ],
+   [
+    "2026-12-08",
+    9.59
+   ],
+   [
+    "2026-12-08",
+    8.49
+   ],
+   [
+    "2026-12-08",
+    9.59
+   ],
+   [
+    "2026-12-08",
+    8.49
+   ],
+   [
+    "2026-12-08",
+    9.59
+   ],
+   [
+    "2026-12-08",
+    8.49
+   ],
+   [
+    "2026-12-08",
+    9.59
+   ],
+   [
+    "2026-12-08",
+    9.49
+   ],
+   [
+    "2026-12-08",
+    8.59
+   ],
+   [
+    "2026-12-08",
+    8.69
+   ],
+   [
+    "2026-12-10",
+    8.89
+   ],
+   [
+    "2026-12-11",
+    8.99
+   ],
+   [
+    "2026-12-11",
+    9.59
+   ],
+   [
+    "2026-12-11",
+    9.03
+   ],
+   [
+    "2026-12-13",
+    9.59
+   ],
+   [
+    "2026-12-14",
+    9.69
+   ],
+   [
+    "2026-12-15",
+    8.79
+   ],
+   [
+    "2026-12-15",
+    9.69
+   ],
+   [
+    "2026-12-16",
+    8.79
+   ],
+   [
+    "2026-12-16",
+    8.89
+   ],
+   [
+    "2026-12-17",
+    8.99
+   ],
+   [
+    "2026-12-17",
+    9.19
+   ],
+   [
+    "2026-12-18",
+    9.1
+   ],
+   [
+    "2026-12-18",
+    9.69
+   ],
+   [
+    "2026-12-18",
+    9.1
+   ],
+   [
+    "2026-12-18",
+    9.69
+   ],
+   [
+    "2026-12-19",
+    9.59
+   ],
+   [
+    "2026-12-24",
+    9.69
+   ],
+   [
+    "2026-12-27",
+    7.19
+   ],
+   [
+    "2026-12-27",
+    7.29
+   ],
+   [
+    "2026-12-28",
+    7.19
+   ],
+   [
+    "2026-12-29",
+    7.29
+   ],
+   [
+    "2026-12-30",
+    7.39
+   ],
+   [
+    "2027-01-01",
+    6.79
+   ],
+   [
+    "2027-01-01",
+    7.39
+   ],
+   [
+    "2027-01-01",
+    6.79
+   ]
+  ],
+  "ahorro": 2.2,
+  "puntos": 36.3
+ },
+ {
   "tienda": "MediaMarkt",
   "id_tienda": "1566536",
   "titulo": "Auriculares gaming - Newskill Sobek 7.1 Ivory , Cancelación Activa de ruido, Iluminación RGB, Multiplataforma, Blanco",
@@ -87341,65 +87801,6 @@
   "puntos": 35.4
  },
  {
-  "tienda": "PCbox",
-  "id_tienda": "74673",
-  "titulo": "Coolbox Gaming Ratón W01 1600DPI Inalámbrico Negr",
-  "precio": 9.4,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-74673)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fcoo-mou-w01-b-raton-coolbox-w01-1-600dpi-inalambrico-negro)",
-  "precio_antes": 9.4,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3134910/COO-MOU-W01-B_IMG_DEF.jpg?v=638974722691030000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8436624420030",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9ce4b060",
-  "slug": "coolbox-gaming-raton-w01-1600dpi-inalambrico-negr-9ce4b060",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/3134910/COO-MOU-W01-B_IMG_DEF.jpg?v=638974722691030000"
-  ],
-  "precio_ref": 12.5,
-  "ref": "historial",
-  "descuento": 25,
-  "minimo_historico": true,
-  "visto": "2027-01-01T11:48:25.945517+00:00",
-  "desde": "2026-12-31",
-  "historial": [
-   [
-    "2026-12-04",
-    12.5
-   ],
-   [
-    "2026-12-07",
-    12.87
-   ],
-   [
-    "2026-12-08",
-    12.5
-   ],
-   [
-    "2026-12-10",
-    13.06
-   ],
-   [
-    "2026-12-10",
-    12.87
-   ],
-   [
-    "2026-12-18",
-    12.5
-   ],
-   [
-    "2026-12-31",
-    9.4
-   ]
-  ],
-  "ahorro": 3.1,
-  "puntos": 35.3
- },
- {
   "tienda": "Beep",
   "id_tienda": "74673",
   "titulo": "Coolbox Gaming Ratón W01 1600DPI Inalámbrico Negr",
@@ -87452,6 +87853,65 @@
    ],
    [
     "2027-01-01",
+    9.4
+   ]
+  ],
+  "ahorro": 3.1,
+  "puntos": 35.3
+ },
+ {
+  "tienda": "PCbox",
+  "id_tienda": "74673",
+  "titulo": "Coolbox Gaming Ratón W01 1600DPI Inalámbrico Negr",
+  "precio": 9.4,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-74673)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Fcoo-mou-w01-b-raton-coolbox-w01-1-600dpi-inalambrico-negro)",
+  "precio_antes": 9.4,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3134910/COO-MOU-W01-B_IMG_DEF.jpg?v=638974722691030000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8436624420030",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9ce4b060",
+  "slug": "coolbox-gaming-raton-w01-1600dpi-inalambrico-negr-9ce4b060",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/3134910/COO-MOU-W01-B_IMG_DEF.jpg?v=638974722691030000"
+  ],
+  "precio_ref": 12.5,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2027-01-01T23:48:26.991332+00:00",
+  "desde": "2026-12-31",
+  "historial": [
+   [
+    "2026-12-04",
+    12.5
+   ],
+   [
+    "2026-12-07",
+    12.87
+   ],
+   [
+    "2026-12-08",
+    12.5
+   ],
+   [
+    "2026-12-10",
+    13.06
+   ],
+   [
+    "2026-12-10",
+    12.87
+   ],
+   [
+    "2026-12-18",
+    12.5
+   ],
+   [
+    "2026-12-31",
     9.4
    ]
   ],
@@ -95051,48 +95511,6 @@
   "puntos": 29.3
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "110482",
-  "titulo": "Xeno Crisis",
-  "precio": 42.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-110482)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fxeno-crisis%2F110482)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/4MC2-MR74709340-fullhd_w1920_h1080_q75-switchxenocrisis-1783677802.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "5061077022116",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4300e2f8",
-  "slug": "xeno-crisis-4300e2f8",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_174687509/fee_1500_1500_png"
-  ],
-  "precio_ref": 49.99,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    49.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T11:48:25.870598+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    42.95
-   ]
-  ],
-  "ahorro": 7.04,
-  "puntos": 29.2
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "8721082792615",
   "titulo": "Nine Sols PS5 (SP)",
@@ -95194,6 +95612,48 @@
    ]
   ],
   "ahorro": 6.0,
+  "puntos": 29.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "110482",
+  "titulo": "Xeno Crisis",
+  "precio": 42.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-110482)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fxeno-crisis%2F110482)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/4MC2-MR74709340-fullhd_w1920_h1080_q75-switchxenocrisis-1783677802.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "5061077022116",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4300e2f8",
+  "slug": "xeno-crisis-4300e2f8",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_174687509/fee_1500_1500_png"
+  ],
+  "precio_ref": 49.99,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    49.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T23:48:26.921258+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    42.95
+   ]
+  ],
+  "ahorro": 7.04,
   "puntos": 29.2
  },
  {
@@ -104155,6 +104615,258 @@
   "puntos": 22.5
  },
  {
+  "tienda": "AliExpress",
+  "id_tienda": "1005012519595033",
+  "titulo": "Control inalámbrico Bluetooth para Nintendo Switch, OLED y Lite. Mando de juego, accesorios para mando de juegos.",
+  "precio": 29.39,
+  "url_afiliado": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4odLj83rN6LLiY2bz1zTAFWi71Gj2u6FFtfnjiJ1BOeGOgwPuuI6YWcqIzTKCZXijQKTpCM6hSt8ya8QefGZVAtVzF75YTaphxuW5rBsnwTayheJ6g3c42Y8vYNghWXo8ucrE3loJHkzNBZ8kyTZ3jiOQarBzWWjTTSTCVLklcHBTLFGX2eMk0GkpQu5wsmMhDg53MDwf2339jHLrWOJeiGCL9uYq8t4tMOzXVrD0uAiz09uf8Vfr9gQU48gLycKCghIirK0WQQSLR4D2gARc3NOpRNeEOxYmIyu2TyXIv2YQPeXUvh7OVlXEYhDHRlNYDpPKghldlsBRA3HaDQb9RjYIgYWTLtk0eJUYOtYPxhUz96IOMxMnLlRB9M6ch8AuAWUsMUbXToZS7yIWZIONDN5nBhMgfyEiQx5pPYjhyfI4JGYv4oeAVhhLvC45c0WSI2wt4y7I2Y55rd3nMCuzwPhazNDqSOMEd61VR9j5XgA1ZVxyT1UqZ8A6cCjVLhtZrtjzJnAYgfQhQn0Ozi3hJE1ieBUT9IIc7eFPAR4LyuKy4oPfjkYhJJkqL5wiXvyi9V35qXQtjNBHg2Us99nVe1SnQUt4QI1xZtXFqKtzK9fhQjh0VLAQvrBgUwD7DHd1Jpq3eFwUSekRD3hDndpadu7IjoTjTpSGY0INjqhcpjKw4Av90yEKmBQP6ZKyID9Z5VnQOtPKwK1LX",
+  "precio_antes": null,
+  "imagen": "https://ae-pic-a1.aliexpress-media.com/kf/S449a308eab584ae197f658d619551e23H.jpg",
+  "categoria": "Juegos y accesorios",
+  "plataforma": "Switch",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": true,
+  "envio_espana": false,
+  "clave": "b27c1b89",
+  "slug": "control-inalambrico-bluetooth-para-nintendo-switch-oled-y-li-b27c1b89",
+  "precio_ref": 33.19,
+  "ref": "historial",
+  "descuento": 11,
+  "minimo_historico": true,
+  "visto": "2027-01-01T23:48:27.110889+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-06",
+    36.19
+   ],
+   [
+    "2026-12-06",
+    35.59
+   ],
+   [
+    "2026-12-06",
+    36.19
+   ],
+   [
+    "2026-12-06",
+    35.59
+   ],
+   [
+    "2026-12-06",
+    32.19
+   ],
+   [
+    "2026-12-07",
+    32.79
+   ],
+   [
+    "2026-12-07",
+    31.99
+   ],
+   [
+    "2026-12-07",
+    32.19
+   ],
+   [
+    "2026-12-07",
+    36.19
+   ],
+   [
+    "2026-12-07",
+    35.59
+   ],
+   [
+    "2026-12-07",
+    31.59
+   ],
+   [
+    "2026-12-07",
+    35.59
+   ],
+   [
+    "2026-12-08",
+    31.59
+   ],
+   [
+    "2026-12-08",
+    35.59
+   ],
+   [
+    "2026-12-08",
+    31.59
+   ],
+   [
+    "2026-12-08",
+    35.59
+   ],
+   [
+    "2026-12-08",
+    31.59
+   ],
+   [
+    "2026-12-08",
+    35.59
+   ],
+   [
+    "2026-12-08",
+    31.59
+   ],
+   [
+    "2026-12-08",
+    35.59
+   ],
+   [
+    "2026-12-08",
+    31.59
+   ],
+   [
+    "2026-12-08",
+    31.39
+   ],
+   [
+    "2026-12-08",
+    31.99
+   ],
+   [
+    "2026-12-08",
+    32.39
+   ],
+   [
+    "2026-12-08",
+    32.79
+   ],
+   [
+    "2026-12-09",
+    32.99
+   ],
+   [
+    "2026-12-10",
+    33.79
+   ],
+   [
+    "2026-12-11",
+    34.19
+   ],
+   [
+    "2026-12-11",
+    36.39
+   ],
+   [
+    "2026-12-11",
+    34.39
+   ],
+   [
+    "2026-12-12",
+    34.59
+   ],
+   [
+    "2026-12-13",
+    36.59
+   ],
+   [
+    "2026-12-15",
+    33.19
+   ],
+   [
+    "2026-12-15",
+    36.59
+   ],
+   [
+    "2026-12-16",
+    33.19
+   ],
+   [
+    "2026-12-16",
+    32.99
+   ],
+   [
+    "2026-12-16",
+    33.59
+   ],
+   [
+    "2026-12-17",
+    33.79
+   ],
+   [
+    "2026-12-17",
+    34.59
+   ],
+   [
+    "2026-12-18",
+    34.39
+   ],
+   [
+    "2026-12-18",
+    36.59
+   ],
+   [
+    "2026-12-18",
+    34.39
+   ],
+   [
+    "2026-12-18",
+    36.59
+   ],
+   [
+    "2026-12-21",
+    36.79
+   ],
+   [
+    "2026-12-27",
+    56.69
+   ],
+   [
+    "2026-12-27",
+    31.19
+   ],
+   [
+    "2026-12-27",
+    32.19
+   ],
+   [
+    "2026-12-27",
+    31.19
+   ],
+   [
+    "2026-12-28",
+    32.19
+   ],
+   [
+    "2026-12-30",
+    32.39
+   ],
+   [
+    "2026-12-31",
+    32.59
+   ],
+   [
+    "2027-01-01",
+    29.39
+   ],
+   [
+    "2027-01-01",
+    32.59
+   ],
+   [
+    "2027-01-01",
+    29.39
+   ],
+   [
+    "2027-01-01",
+    32.59
+   ],
+   [
+    "2027-01-01",
+    29.39
+   ]
+  ],
+  "ahorro": 3.8,
+  "puntos": 22.5
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "22551",
   "titulo": "Pack 6 Tarjetas amiibo Animal Crossing/Hello Kitty",
@@ -112609,48 +113321,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "104513",
-  "titulo": "Consola portátil Pixel Pocket Pro All-Star Sports My Arcade",
-  "precio": 26.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104513)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fconsola-portatil-pixel-pocket-pro-all-star-sports-my-arcade%2F104513)",
-  "precio_antes": 27.95,
-  "imagen": "https://static.xtralife.com/conversions/QJCW-D621670176-fullhd_w1920_h1080_q75-dgun-3944-all-star-sports-pixel-pocket-pro-01-portada-1761035117.png",
-  "categoria": "Consolas",
-  "plataforma": "",
-  "ean": "0845620039449",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "73645b0e",
-  "slug": "consola-portatil-pixel-pocket-pro-all-star-sports-my-arcade-73645b0e",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_167326029/fee_1500_1500_png"
-  ],
-  "precio_ref": 29.99,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    29.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T11:48:25.824217+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    26.95
-   ]
-  ],
-  "ahorro": 3.04,
-  "puntos": 14.0
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "102741",
   "titulo": "Monster Hunter Stories Collection - CIB",
   "precio": 26.95,
@@ -113236,6 +113906,48 @@
   "historial": [
    [
     "2026-12-22",
+    26.95
+   ]
+  ],
+  "ahorro": 3.04,
+  "puntos": 14.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "104513",
+  "titulo": "Consola portátil Pixel Pocket Pro All-Star Sports My Arcade",
+  "precio": 26.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-104513)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fconsola-portatil-pixel-pocket-pro-all-star-sports-my-arcade%2F104513)",
+  "precio_antes": 27.95,
+  "imagen": "https://static.xtralife.com/conversions/QJCW-D621670176-fullhd_w1920_h1080_q75-dgun-3944-all-star-sports-pixel-pocket-pro-01-portada-1761035117.png",
+  "categoria": "Consolas",
+  "plataforma": "",
+  "ean": "0845620039449",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "73645b0e",
+  "slug": "consola-portatil-pixel-pocket-pro-all-star-sports-my-arcade-73645b0e",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_167326029/fee_1500_1500_png"
+  ],
+  "precio_ref": 29.99,
+  "ref": "tienda",
+  "descuento": 10,
+  "tienda_ref": "MediaMarkt",
+  "otras": [
+   [
+    "MediaMarkt",
+    29.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T23:48:26.875465+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
     26.95
    ]
   ],
