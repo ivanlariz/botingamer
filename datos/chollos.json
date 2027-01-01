@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5060525895630",
+  "titulo": "Soporte Mando / Movil Bat Señal Cable Guy Ikon",
+  "precio": 34.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547005&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/167856-specific_photo1.jpg?20221213135923",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "5060525895630",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f263922c",
+  "slug": "soporte-mando-movil-bat-senal-cable-guy-ikon-f263922c",
+  "fotos": [
+   "https://static.xtralife.com/conversions/WJCQ-6PPD403611-fullhd_w1920_h1080_q75-cargadorddcbatmanlogo-1656415397.png"
+  ],
+  "precio_ref": 54.95,
+  "ref": "tienda",
+  "descuento": 36,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    54.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T09:33:21.783983+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 20.0,
+  "puntos": 109.6,
+  "publicado": "2027-01-01T13:50:13.955687+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "64873",
   "titulo": "Sackboy: Una Aventura a lo Grande",
@@ -19058,32 +19095,5 @@
   "ahorro": 61.8,
   "puntos": 140.8,
   "publicado": "2026-12-16T11:49:05.989332+01:00"
- },
- {
-  "tienda": "Amazon",
-  "id_tienda": "B0DBJ5PBLT",
-  "titulo": "Logitech G Astro A50 Lightspeed Auriculares inalámbricos de Gaming + Base",
-  "precio": 179.99,
-  "url_afiliado": "https://www.amazon.es/dp/B0DBJ5PBLT?tag=botingamer-21",
-  "precio_antes": 299.99,
-  "imagen": "https://m.media-amazon.com/images/I/71UGadI3LoL._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5ec08a3b",
-  "slug": "logitech-g-astro-a50-lightspeed-auriculares-inalambricos-de-5ec08a3b",
-  "precio_ref": 299.99,
-  "ref": "pvp",
-  "descuento": 40,
-  "minimo_historico": true,
-  "visto": "2026-12-15T22:36:02.292059+00:00",
-  "desde": "2026-12-15",
-  "ahorro": 120.0,
-  "puntos": 191.8,
-  "publicado": "2026-12-16T11:18:38.050982+01:00"
  }
 ]

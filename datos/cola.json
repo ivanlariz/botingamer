@@ -41,6 +41,48 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "83324",
+  "titulo": "Golazo!2 Deluxe - Complete Edition",
+  "precio": 9.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-83324)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fgolazo2-deluxe-complete-edition%2F83324)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/5RCJ-47D3475504-fullhd_w1920_h1080_q75-golazops5-1706096574.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "8437024411369",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d92d71ec",
+  "slug": "golazo-2-deluxe-complete-edition-d92d71ec",
+  "fotos": [
+   "https://assets.wakkap.com/image/65b0e529f4ec316de3cc1ba0/golazo-2-mockup-pegi-es.png"
+  ],
+  "precio_ref": 27.9,
+  "ref": "tienda",
+  "descuento": 64,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    27.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T12:50:11.854016+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    9.99
+   ]
+  ],
+  "ahorro": 17.91,
+  "puntos": 188.1
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "69125",
   "titulo": "Destroy all Humans 2: Reprobed",
   "precio": 9.99,
@@ -14722,48 +14764,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5060525895630",
-  "titulo": "Soporte Mando / Movil Bat Señal Cable Guy Ikon",
-  "precio": 34.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040547005&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/167856-specific_photo1.jpg?20221213135923",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "5060525895630",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f263922c",
-  "slug": "soporte-mando-movil-bat-senal-cable-guy-ikon-f263922c",
-  "fotos": [
-   "https://static.xtralife.com/conversions/WJCQ-6PPD403611-fullhd_w1920_h1080_q75-cargadorddcbatmanlogo-1656415397.png"
-  ],
-  "precio_ref": 54.95,
-  "ref": "tienda",
-  "descuento": 36,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    54.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T09:33:21.783983+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    34.95
-   ]
-  ],
-  "ahorro": 20.0,
-  "puntos": 109.6
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5060525895586",
   "titulo": "Soporte Mando / Movil Deadpool Cable Guy Ikon",
   "precio": 34.95,
@@ -26955,6 +26955,50 @@
    ]
   ],
   "ahorro": 17.0,
+  "puntos": 86.7
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1465567",
+  "titulo": "Monitor gaming - LG UltraGear 24GL600F-B, 23.6\" Full HD, 16:9, 1 ms, 144 Hz, FreeSync, Negro",
+  "precio": 139.3,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1465567)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-lg-24gl600f-b-23-6-full-hd-16-9-1-ms-144-hz-freesync-negro-1465567.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_91344773/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8806098421145",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f00a1078",
+  "slug": "monitor-gaming-lg-ultragear-24gl600f-b-23-6-full-hd-16-9-1-m-f00a1078",
+  "precio_ref": 181.73,
+  "ref": "historial",
+  "descuento": 23,
+  "minimo_historico": true,
+  "visto": "2027-01-01T12:50:12.026323+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    199.0
+   ],
+   [
+    "2026-12-13",
+    164.46
+   ],
+   [
+    "2026-12-15",
+    199.0
+   ],
+   [
+    "2026-12-18",
+    139.3
+   ]
+  ],
+  "ahorro": 42.43,
   "puntos": 86.7
  },
  {
