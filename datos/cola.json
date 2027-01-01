@@ -1,48 +1,6 @@
 [
  {
   "tienda": "Xtralife",
-  "id_tienda": "60836",
-  "titulo": "RICO",
-  "precio": 12.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-60836)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Frico%2F60836)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/EWJC-RNZ172678-fullhd_w1920_h1080_q75-ricos4-1551955743.png",
-  "categoria": "Juegos",
-  "plataforma": "PS4",
-  "ean": "5060102955436",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "8eb8a04b",
-  "slug": "rico-8eb8a04b",
-  "fotos": [
-   "https://assets.wakkap.com/image/60612e7ea19e37183dda48ad/rico-ps4.jpg"
-  ],
-  "precio_ref": 32.95,
-  "ref": "tienda",
-  "descuento": 61,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    32.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T16:11:31.989634+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    12.99
-   ]
-  ],
-  "ahorro": 19.96,
-  "puntos": 185.6
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "69125",
   "titulo": "Destroy all Humans 2: Reprobed",
   "precio": 9.99,
@@ -3577,6 +3535,48 @@
   ],
   "ahorro": 31.0,
   "puntos": 152.5
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_5fd4b8d844353b0b8e3bb366",
+  "titulo": "Persona 5 Strikers - PS4 - Limited Edition",
+  "precio": 19.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998479837&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/60614330a19e3719726bee77/persona-5-scramble-switch.png",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "5055277040100",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "50ab2a02",
+  "slug": "persona-5-strikers-ps4-limited-edition-50ab2a02",
+  "fotos": [
+   "https://static.xtralife.com/conversions/5RC8-XWRM296163-fullhd_w1920_h1080_q75-ps4persona5strikers-1607682983.png"
+  ],
+  "precio_ref": 39.95,
+  "ref": "tienda",
+  "descuento": 50,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    39.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T17:18:42.695310+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    19.9
+   ]
+  ],
+  "ahorro": 20.05,
+  "puntos": 152.3
  },
  {
   "tienda": "Xtralife",
@@ -21972,58 +21972,6 @@
   "puntos": 93.6
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1539188",
-  "titulo": "Auriculares gaming - Corsair HS65 Surround, Cable 1.8 m, Micrófono abatible, Carbón",
-  "precio": 58.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1539188)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-corsair-hs65-surround-no-bluetooth-cable-18-m-carbon-1539188.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_97635589/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0840006643784",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "dfa9752c",
-  "slug": "auriculares-gaming-corsair-hs65-surround-cable-1-8-m-microfo-dfa9752c",
-  "precio_ref": 82.75,
-  "ref": "historial",
-  "descuento": 29,
-  "minimo_historico": true,
-  "visto": "2027-01-01T08:33:17.593361+00:00",
-  "desde": "2026-12-21",
-  "historial": [
-   [
-    "2026-12-04",
-    89.99
-   ],
-   [
-    "2026-12-07",
-    82.5
-   ],
-   [
-    "2026-12-09",
-    82.99
-   ],
-   [
-    "2026-12-13",
-    68.59
-   ],
-   [
-    "2026-12-15",
-    82.99
-   ],
-   [
-    "2026-12-21",
-    58.99
-   ]
-  ],
-  "ahorro": 23.76,
-  "puntos": 93.1
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "65021",
   "titulo": "Disco Duro HDD Externo Seagate PS4 2TB",
@@ -28894,6 +28842,372 @@
   "puntos": 82.1
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1609994",
+  "titulo": "Mando PS5 - Sony Dualsense V2, Para PlayStation 5, Bluetooth, Retroalimentación háptica, Starlight blue",
+  "precio": 54.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1609994)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-sony-dualsense-v3-para-playstation-5-bluetooth-retroalimentacion-haptica-starlight-blue-1609994.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166121705/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0711719023104",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "85ae9981",
+  "slug": "mando-ps5-sony-dualsense-v2-para-playstation-5-bluetooth-ret-85ae9981",
+  "fotos": [
+   "https://static.xtralife.com/conversions/WJCQ-7PJZ392769-fullhd_w1920_h1080_q75-mandodualsenseiceblue-1650893542.png",
+   "https://images.todoconsolas.com/specific_photos/1600/256938-specific_photo1.jpg?20260116132105"
+  ],
+  "precio_ref": 74.9,
+  "ref": "historial",
+  "descuento": 27,
+  "otras": [
+   [
+    "TodoConsolas",
+    72.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2027-01-01T17:18:42.587440+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    74.99
+   ],
+   [
+    "2026-12-11",
+    74.9
+   ],
+   [
+    "2026-12-13",
+    61.9
+   ],
+   [
+    "2026-12-15",
+    74.9
+   ],
+   [
+    "2026-12-16",
+    74.99
+   ],
+   [
+    "2027-01-01",
+    54.99
+   ]
+  ],
+  "ahorro": 19.91,
+  "puntos": 82.1
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1609995",
+  "titulo": "Mando - Sony Dualsense V2, Para PlayStation 5, Bluetooth, Retroalimentación háptica, Grey Camo",
+  "precio": 54.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1609995)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-sony-dualsense-v2-para-playstation-5-bluetooth-retroalimentacion-haptica-grey-camo-1609995.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166121711/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0711719023609",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b9a520e8",
+  "slug": "mando-sony-dualsense-v2-para-playstation-5-bluetooth-retroal-b9a520e8",
+  "fotos": [
+   "https://static.xtralife.com/conversions/98CX-8P57417512-fullhd_w1920_h1080_q75-ps5dualsensecamogrey-1665659286.png"
+  ],
+  "precio_ref": 74.9,
+  "ref": "historial",
+  "descuento": 27,
+  "minimo_historico": true,
+  "visto": "2027-01-01T17:18:42.592923+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    74.99
+   ],
+   [
+    "2026-12-11",
+    74.9
+   ],
+   [
+    "2026-12-13",
+    61.9
+   ],
+   [
+    "2026-12-15",
+    74.9
+   ],
+   [
+    "2026-12-16",
+    74.99
+   ],
+   [
+    "2027-01-01",
+    54.99
+   ]
+  ],
+  "ahorro": 19.91,
+  "puntos": 82.1
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1620394",
+  "titulo": "Mando PS5 - Sony DualSense®: Midnight Black + cable USB para PC, Para PlayStation 5, Mac y Inalámbrica, Retroalimentación háptica,",
+  "precio": 54.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1620394)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-ps5-sony-dualsenser-midnight-black-cable-usb-para-pc-para-playstation-5-mac-y-pc-inalambrica-retroalimentacion-haptica-midnight-black-1620394.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172355200/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0711719025962",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ad84e7fb",
+  "slug": "mando-ps5-sony-dualsense-midnight-black-cable-usb-para-pc-pa-ad84e7fb",
+  "fotos": [
+   "https://static.xtralife.com/conversions/3MC2-WWDR691535-fullhd_w1920_h1080_q75-mandodualsensenegropc-1772640295.png",
+   "https://images.todoconsolas.com/specific_photos/1600/260468-specific_photo1.jpg?20260304092855"
+  ],
+  "precio_ref": 74.9,
+  "ref": "historial",
+  "descuento": 27,
+  "otras": [
+   [
+    "TodoConsolas",
+    72.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2027-01-01T17:18:42.600642+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    74.99
+   ],
+   [
+    "2026-12-11",
+    74.9
+   ],
+   [
+    "2026-12-13",
+    61.9
+   ],
+   [
+    "2026-12-15",
+    74.9
+   ],
+   [
+    "2026-12-16",
+    74.99
+   ],
+   [
+    "2027-01-01",
+    54.99
+   ]
+  ],
+  "ahorro": 19.91,
+  "puntos": 82.1
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1609992",
+  "titulo": "Mando PS5 - Sony Dualsense V2, Para PlayStation 5, Bluetooth, Retroalimentación háptica, Nova Pink",
+  "precio": 54.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1609992)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-sony-dualsense-v3-para-playstation-5-bluetooth-retroalimentacion-haptica-nova-pink-1609992.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166121689/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0711719023036",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0ad88d3b",
+  "slug": "mando-ps5-sony-dualsense-v2-para-playstation-5-bluetooth-ret-0ad88d3b",
+  "fotos": [
+   "https://static.xtralife.com/conversions/PJCN-639Y395303-fullhd_w1920_h1080_q75-mandorosa-1652455209.png"
+  ],
+  "precio_ref": 74.9,
+  "ref": "historial",
+  "descuento": 27,
+  "minimo_historico": true,
+  "visto": "2027-01-01T17:18:42.604875+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    74.99
+   ],
+   [
+    "2026-12-11",
+    74.9
+   ],
+   [
+    "2026-12-13",
+    61.9
+   ],
+   [
+    "2026-12-15",
+    74.9
+   ],
+   [
+    "2026-12-16",
+    74.99
+   ],
+   [
+    "2026-12-18",
+    72.99
+   ],
+   [
+    "2026-12-18",
+    74.99
+   ],
+   [
+    "2027-01-01",
+    54.99
+   ]
+  ],
+  "ahorro": 19.91,
+  "puntos": 82.1
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1609993",
+  "titulo": "Mando PS5 - Sony Dualsense V2, Para PlayStation 5, Bluetooth, Retroalimentación háptica, Galactic Purple",
+  "precio": 54.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1609993)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-sony-dualsense-v3-para-playstation-5-bluetooth-retroalimentacion-haptica-galactic-purple-1609993.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166121697/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0711719023067",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "29e39aac",
+  "slug": "mando-ps5-sony-dualsense-v2-para-playstation-5-bluetooth-ret-29e39aac",
+  "fotos": [
+   "https://static.xtralife.com/conversions/JQC5-P8R7479596-fullhd_w1920_h1080_q75-mandodualsense-1-1709656399.png",
+   "https://images.todoconsolas.com/specific_photos/1600/259725-specific_photo1.jpg?20260216140329"
+  ],
+  "precio_ref": 74.9,
+  "ref": "historial",
+  "descuento": 27,
+  "otras": [
+   [
+    "TodoConsolas",
+    72.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2027-01-01T17:18:42.604932+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    74.99
+   ],
+   [
+    "2026-12-11",
+    74.9
+   ],
+   [
+    "2026-12-13",
+    61.9
+   ],
+   [
+    "2026-12-15",
+    74.9
+   ],
+   [
+    "2026-12-16",
+    74.99
+   ],
+   [
+    "2027-01-01",
+    54.99
+   ]
+  ],
+  "ahorro": 19.91,
+  "puntos": 82.1
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1609991",
+  "titulo": "Mando PS5 - Sony Dualsense V2, Para PlayStation 5, Bluetooth, Retroalimentación háptica, Cosmic Red",
+  "precio": 54.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1609991)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-sony-dualsense-v3-para-playstation-5-bluetooth-retroalimentacion-haptica-cosmic-red-1609991.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166121677/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0711719023005",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "032ee342",
+  "slug": "mando-ps5-sony-dualsense-v2-para-playstation-5-bluetooth-ret-032ee342",
+  "fotos": [
+   "https://static.xtralife.com/conversions/RJC5-D9JJ328405-fullhd_w1920_h1080_q75-mandocosmicred01-1620998398.png",
+   "https://images.todoconsolas.com/specific_photos/1600/258790-specific_photo1.jpg?20260205141556"
+  ],
+  "precio_ref": 74.9,
+  "ref": "historial",
+  "descuento": 27,
+  "otras": [
+   [
+    "TodoConsolas",
+    74.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2027-01-01T17:18:42.617522+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    74.99
+   ],
+   [
+    "2026-12-11",
+    74.9
+   ],
+   [
+    "2026-12-13",
+    61.9
+   ],
+   [
+    "2026-12-15",
+    74.9
+   ],
+   [
+    "2026-12-16",
+    74.99
+   ],
+   [
+    "2027-01-01",
+    54.99
+   ]
+  ],
+  "ahorro": 19.91,
+  "puntos": 82.1
+ },
+ {
   "tienda": "TodoConsolas",
   "id_tienda": "8424365724456",
   "titulo": "Masterchef El Videojuego Oficial PS5 (SP)",
@@ -34334,6 +34648,187 @@
   "puntos": 76.0
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1617046",
+  "titulo": "Mando PS5 - Sony DualSense V2 Chroma Indigo, Retroalimentación háptica, Inalámbrica, Indigo",
+  "precio": 59.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1617046)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-ps5-sony-dualsense-v2-chroma-indigo-playstation-5-inalambrica-chroma-indigo-1617046.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_149728294/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0711719023814",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d6f3fe01",
+  "slug": "mando-ps5-sony-dualsense-v2-chroma-indigo-retroalimentacion-d6f3fe01",
+  "fotos": [
+   "https://static.xtralife.com/conversions/7DC7-JR6K631618-fullhd_w1920_h1080_q75-dualsense-indigo-hero-1-1738081889.png"
+  ],
+  "precio_ref": 79.9,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2027-01-01T17:18:42.604762+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    79.99
+   ],
+   [
+    "2026-12-05",
+    78.99
+   ],
+   [
+    "2026-12-07",
+    79.99
+   ],
+   [
+    "2026-12-09",
+    78.99
+   ],
+   [
+    "2026-12-11",
+    79.9
+   ],
+   [
+    "2026-12-13",
+    66.03
+   ],
+   [
+    "2026-12-15",
+    79.9
+   ],
+   [
+    "2026-12-16",
+    77.99
+   ],
+   [
+    "2026-12-28",
+    79.99
+   ],
+   [
+    "2027-01-01",
+    59.99
+   ]
+  ],
+  "ahorro": 19.91,
+  "puntos": 76.0
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1617045",
+  "titulo": "Mando PS5 - Sony DualSense Chroma Teal, Retroalimentación háptica, Micrófono, Altavoz, Verde",
+  "precio": 59.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1617045)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-ps5-sony-dualsense-chroma-teal-para-ps5-microfono-altavoz-verde-1617045.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_148881999/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0711719023913",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1c56f3cb",
+  "slug": "mando-ps5-sony-dualsense-chroma-teal-retroalimentacion-hapti-1c56f3cb",
+  "fotos": [
+   "https://static.xtralife.com/conversions/89CR-PNYR630478-fullhd_w1920_h1080_q75-sony-dualsense-chroma-teal-ps5-1-l-1737478435.png"
+  ],
+  "precio_ref": 79.9,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2027-01-01T17:18:42.617732+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    79.99
+   ],
+   [
+    "2026-12-11",
+    79.9
+   ],
+   [
+    "2026-12-13",
+    66.03
+   ],
+   [
+    "2026-12-15",
+    79.9
+   ],
+   [
+    "2026-12-16",
+    79.99
+   ],
+   [
+    "2027-01-01",
+    59.99
+   ]
+  ],
+  "ahorro": 19.91,
+  "puntos": 76.0
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1609996",
+  "titulo": "Mando PS5 - Sony DualSense V2 Chroma Pearl, Inalámbrica, Retroalimentación háptica, Pearl",
+  "precio": 59.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1609996)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-ps5-sony-dualsense-v2-chroma-pearl-playstation-5-inalambrica-chroma-pearl-1609996.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_149728300/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0711719023715",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c72dc7ac",
+  "slug": "mando-ps5-sony-dualsense-v2-chroma-pearl-inalambrica-retroal-c72dc7ac",
+  "fotos": [
+   "https://static.xtralife.com/conversions/JQC5-DY80631623-fullhd_w1920_h1080_q75-1458-sony-dualsense-chroma-pearl-mando-inalambrico-para-ps5-review-1738081968.png"
+  ],
+  "precio_ref": 79.9,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2027-01-01T17:18:42.629274+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    79.99
+   ],
+   [
+    "2026-12-11",
+    79.9
+   ],
+   [
+    "2026-12-13",
+    66.03
+   ],
+   [
+    "2026-12-15",
+    79.9
+   ],
+   [
+    "2026-12-16",
+    79.99
+   ],
+   [
+    "2027-01-01",
+    59.99
+   ]
+  ],
+  "ahorro": 19.91,
+  "puntos": 76.0
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "64497",
   "titulo": "Instant Chef Party",
@@ -36535,74 +37030,6 @@
   "puntos": 73.9
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1667517",
-  "titulo": "TV Mini-LED 65\" - Haier M92 Series H65M92FUX, 4K UHD, HDR10+, Google TV, Gaming 240Hz, Dolby Atmos, UltraSense AI, Sonido KEF, Negro",
-  "precio": 764.0,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1667517)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_tv-mini-led-65-haier-m92-series-h65m92fux-4k-google-tv-dolby-atmos-sonido-kef-gaming-144hz-negro-1667517.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_188166616/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "6976454834765",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "abd3814b",
-  "slug": "tv-mini-led-65-haier-m92-series-h65m92fux-4k-uhd-hdr10-googl-abd3814b",
-  "precio_ref": 899.0,
-  "ref": "historial",
-  "descuento": 15,
-  "minimo_historico": true,
-  "visto": "2027-01-01T05:49:28.618768+00:00",
-  "desde": "2026-12-30",
-  "historial": [
-   [
-    "2026-12-04",
-    899.0
-   ],
-   [
-    "2026-12-07",
-    999.0
-   ],
-   [
-    "2026-12-10",
-    899.0
-   ],
-   [
-    "2026-12-13",
-    1029.0
-   ],
-   [
-    "2026-12-13",
-    850.41
-   ],
-   [
-    "2026-12-15",
-    1029.0
-   ],
-   [
-    "2026-12-16",
-    799.0
-   ],
-   [
-    "2026-12-26",
-    899.0
-   ],
-   [
-    "2026-12-28",
-    849.0
-   ],
-   [
-    "2026-12-30",
-    764.0
-   ]
-  ],
-  "ahorro": 135.0,
-  "puntos": 73.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "94958",
   "titulo": "Symphonic Rain (Multi-Language) Imp Asia",
@@ -36779,6 +37206,68 @@
    [
     "2027-01-01",
     54.95
+   ]
+  ],
+  "ahorro": 18.0,
+  "puntos": 73.6
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1609990",
+  "titulo": "Mando PS5 - Sony Dualsense V2, Para PlayStation 5, Bluetooth, Retroalimentación háptica, Blanco",
+  "precio": 54.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1609990)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-sony-dualsense-v3-para-playstation-5-bluetooth-retroalimentacion-haptica-blanco-1609990.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166121632/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0711719022756",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d665ee20",
+  "slug": "mando-ps5-sony-dualsense-v2-para-playstation-5-bluetooth-ret-d665ee20",
+  "fotos": [
+   "https://static.xtralife.com/conversions/JQCP-55R9256948-fullhd_w1920_h1080_q75-ps5dualshock501-1586347280.png",
+   "https://images.todoconsolas.com/specific_photos/1600/266428-specific_photo1.jpg?20260429103552"
+  ],
+  "precio_ref": 72.99,
+  "ref": "historial",
+  "descuento": 25,
+  "otras": [
+   [
+    "TodoConsolas",
+    72.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2027-01-01T17:18:42.612464+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    72.99
+   ],
+   [
+    "2026-12-11",
+    74.9
+   ],
+   [
+    "2026-12-13",
+    61.9
+   ],
+   [
+    "2026-12-15",
+    74.9
+   ],
+   [
+    "2026-12-16",
+    72.99
+   ],
+   [
+    "2027-01-01",
+    54.99
    ]
   ],
   "ahorro": 18.0,
@@ -40819,7 +41308,7 @@
   "clave": "59cb9c5b",
   "slug": "monitor-gaming-philips-evnia-27m2n3201pl-00-27-full-hd-240-h-59cb9c5b",
   "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4739099/27M2N3201PL-00_IMG_DEF.jpg?v=639317197394330000",
+   "https://pcbox.vteximg.com.br/arquivos/ids/4866476/27M2N3201PL-00_IMG_DEF.jpg?v=639344009197670000",
    "https://pcbox.vteximg.com.br/arquivos/ids/4739099/27M2N3201PL-00_IMG_DEF.jpg?v=639317197394330000"
   ],
   "precio_ref": 160.94,
@@ -44307,6 +44796,62 @@
   "puntos": 68.9
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1667018",
+  "titulo": "Monitor gaming - Xiaomi G34WQi 2026, 34\" WQHD, 180 Hz, 1ms, VA, Curvo, Altura Ajustable, FreeSync Premium, HDR 400, Negro",
+  "precio": 199.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1667018)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_monitor-gaming-xiaomi-g34wqi-2026-34-wqhd-180-hz-1ms-va-curvo-altura-ajustable-freesync-premium-hdr-400-negro-1667018.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_181772284/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8436575538334",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e1b302f5",
+  "slug": "monitor-gaming-xiaomi-g34wqi-2026-34-wqhd-180-hz-1ms-va-curv-e1b302f5",
+  "precio_ref": 244.0,
+  "ref": "historial",
+  "descuento": 18,
+  "minimo_historico": true,
+  "visto": "2027-01-01T17:18:42.602055+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    259.0
+   ],
+   [
+    "2026-12-07",
+    249.0
+   ],
+   [
+    "2026-12-13",
+    205.79
+   ],
+   [
+    "2026-12-15",
+    249.0
+   ],
+   [
+    "2026-12-16",
+    239.0
+   ],
+   [
+    "2026-12-26",
+    219.0
+   ],
+   [
+    "2027-01-01",
+    199.0
+   ]
+  ],
+  "ahorro": 45.0,
+  "puntos": 68.9
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "68118",
   "titulo": "Nickelodeon All-Star Brawl",
@@ -46384,6 +46929,112 @@
    [
     "2027-01-01",
     64.95
+   ]
+  ],
+  "ahorro": 18.0,
+  "puntos": 64.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1618375",
+  "titulo": "Mando PS5 - Sony DualSense Techno Red, Retroalimentación háptica, Inalámbrica, Remix Green",
+  "precio": 64.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1618375)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-ps5-sony-dualsense-techno-red-playstation-5-inalambrica-remix-green-1618375.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_169204403/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0711719020905",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c8574d40",
+  "slug": "mando-ps5-sony-dualsense-techno-red-retroalimentacion-haptic-c8574d40",
+  "fotos": [
+   "https://static.xtralife.com/conversions/98C1-M1Y0682773-fullhd_w1920_h1080_q75-mandodualsensegreen-1768552633.png",
+   "https://assets.wakkap.com/image/696a18dd36dca6a6067c322e/ps5adrg.jpg"
+  ],
+  "precio_ref": 82.99,
+  "ref": "historial",
+  "descuento": 22,
+  "otras": [
+   [
+    "TodoConsolas",
+    79.95
+   ],
+   [
+    "Wakkap",
+    81.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2027-01-01T17:18:42.613035+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    84.99
+   ],
+   [
+    "2026-12-05",
+    83.99
+   ],
+   [
+    "2026-12-07",
+    81.99
+   ],
+   [
+    "2026-12-10",
+    82.99
+   ],
+   [
+    "2026-12-10",
+    81.99
+   ],
+   [
+    "2026-12-11",
+    84.9
+   ],
+   [
+    "2026-12-13",
+    70.17
+   ],
+   [
+    "2026-12-15",
+    84.9
+   ],
+   [
+    "2026-12-16",
+    84.99
+   ],
+   [
+    "2026-12-17",
+    80.8
+   ],
+   [
+    "2026-12-18",
+    80.99
+   ],
+   [
+    "2026-12-21",
+    81.99
+   ],
+   [
+    "2026-12-21",
+    84.99
+   ],
+   [
+    "2026-12-22",
+    81.99
+   ],
+   [
+    "2026-12-31",
+    83.99
+   ],
+   [
+    "2027-01-01",
+    64.99
    ]
   ],
   "ahorro": 18.0,
@@ -49585,6 +50236,178 @@
   ],
   "ahorro": 19.95,
   "puntos": 60.8
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1618376",
+  "titulo": "Mando PS5 - Sony DualSense Rhythm Blue, Retroalimentación háptica, Inalámbrica, Blue",
+  "precio": 64.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1618376)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-ps5-sony-dualsense-rhythm-blue-playstation-5-inalambrica-rhythm-blue-1618376.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_169204409/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0711719020936",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2b4580ec",
+  "slug": "mando-ps5-sony-dualsense-rhythm-blue-retroalimentacion-hapti-2b4580ec",
+  "fotos": [
+   "https://static.xtralife.com/conversions/D9CQ-ZQ8Q682860-fullhd_w1920_h1080_q75-psdualsenserythmblue-1768555008.png",
+   "https://assets.wakkap.com/image/696a1930f12609d2aca42847/ps5adrb.jpg"
+  ],
+  "precio_ref": 81.99,
+  "ref": "historial",
+  "descuento": 21,
+  "otras": [
+   [
+    "Wakkap",
+    81.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2027-01-01T17:18:42.600461+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    81.99
+   ],
+   [
+    "2026-12-05",
+    80.99
+   ],
+   [
+    "2026-12-09",
+    76.99
+   ],
+   [
+    "2026-12-11",
+    84.9
+   ],
+   [
+    "2026-12-13",
+    70.17
+   ],
+   [
+    "2026-12-15",
+    84.9
+   ],
+   [
+    "2026-12-16",
+    84.99
+   ],
+   [
+    "2026-12-17",
+    80.8
+   ],
+   [
+    "2026-12-18",
+    80.99
+   ],
+   [
+    "2026-12-21",
+    83.99
+   ],
+   [
+    "2026-12-24",
+    84.99
+   ],
+   [
+    "2027-01-01",
+    64.99
+   ]
+  ],
+  "ahorro": 17.0,
+  "puntos": 60.7
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1618374",
+  "titulo": "Mando PS5 - Sony DualSense Techno Red, Retroalimentación háptica, Inalámbrica, Red",
+  "precio": 64.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1618374)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-ps5-sony-dualsense-techno-red-playstation-5-inalambrica-techno-red-1618374.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_169204397/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0711719020691",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "14847ecc",
+  "slug": "mando-ps5-sony-dualsense-techno-red-retroalimentacion-haptic-14847ecc",
+  "fotos": [
+   "https://static.xtralife.com/conversions/KXC2-P2YW682804-fullhd_w1920_h1080_q75-ps5dualsensetechnored-1768554079.png",
+   "https://assets.wakkap.com/image/696a18adf12609c558a43e0d/ps5adtr.jpg"
+  ],
+  "precio_ref": 81.99,
+  "ref": "historial",
+  "descuento": 21,
+  "otras": [
+   [
+    "Wakkap",
+    81.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2027-01-01T17:18:42.612976+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    81.99
+   ],
+   [
+    "2026-12-06",
+    80.99
+   ],
+   [
+    "2026-12-09",
+    78.99
+   ],
+   [
+    "2026-12-11",
+    84.9
+   ],
+   [
+    "2026-12-13",
+    70.17
+   ],
+   [
+    "2026-12-15",
+    84.9
+   ],
+   [
+    "2026-12-16",
+    84.99
+   ],
+   [
+    "2026-12-17",
+    81.99
+   ],
+   [
+    "2026-12-24",
+    83.99
+   ],
+   [
+    "2026-12-28",
+    81.99
+   ],
+   [
+    "2026-12-30",
+    80.99
+   ],
+   [
+    "2027-01-01",
+    64.99
+   ]
+  ],
+  "ahorro": 17.0,
+  "puntos": 60.7
  },
  {
   "tienda": "Wakkap",
@@ -70032,6 +70855,58 @@
   "puntos": 44.8
  },
  {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1493034",
+  "titulo": "Auriculares gaming - JBL Quantum 400, De diadema, Con cable, Multiplataforma, RGB, Jack 3.5 mm, Negro",
+  "precio": 49.0,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1493034)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_auriculares-gaming-jbl-quantum-400-diadema-jack-3-5-mm-multiplataforma-negro-1493034.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_83397094/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "6925281969683",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "7c7bf9e7",
+  "slug": "auriculares-gaming-jbl-quantum-400-de-diadema-con-cable-mult-7c7bf9e7",
+  "precio_ref": 59.99,
+  "ref": "historial",
+  "descuento": 18,
+  "minimo_historico": true,
+  "visto": "2027-01-01T17:18:42.608340+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    59.99
+   ],
+   [
+    "2026-12-13",
+    67.9
+   ],
+   [
+    "2026-12-13",
+    56.12
+   ],
+   [
+    "2026-12-15",
+    67.9
+   ],
+   [
+    "2026-12-16",
+    59.99
+   ],
+   [
+    "2027-01-01",
+    49.0
+   ]
+  ],
+  "ahorro": 10.99,
+  "puntos": 44.7
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "73883",
   "titulo": "Figura Super Comando Mandalorian Star Wars: Clone Wars 10 cm",
@@ -89764,64 +90639,6 @@
   "puntos": 32.3
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1680467",
-  "titulo": "Ratón gaming - Turtle Beach Command Series MC3, Por cable, 30000 dpi, Sensor óptico Owl Eye, 15 botones, Negro",
-  "precio": 73.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1680467)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_raton-gaming-turtle-beach-command-series-mc3-por-cable-30000-dpi-sensor-optico-owl-eye-15-botones-negro-1680467.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_191481479/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0840454401646",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "eb5a37cd",
-  "slug": "raton-gaming-turtle-beach-command-series-mc3-por-cable-30000-eb5a37cd",
-  "fotos": [
-   "https://static.xtralife.com/conversions/Y3C6-Q737699835-fullhd_w1920_h1080_q75-a-render-3-1777302611.png"
-  ],
-  "precio_ref": 84.95,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    84.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2027-01-01T09:33:21.696885+00:00",
-  "desde": "2026-12-30",
-  "historial": [
-   [
-    "2026-12-17",
-    82.99
-   ],
-   [
-    "2026-12-21",
-    74.9
-   ],
-   [
-    "2026-12-23",
-    73.99
-   ],
-   [
-    "2026-12-29",
-    74.99
-   ],
-   [
-    "2026-12-30",
-    73.99
-   ]
-  ],
-  "ahorro": 10.96,
-  "puntos": 32.3
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "3391892019728",
   "titulo": "Park Beyond Xbox Series (SP)",
@@ -96184,53 +97001,6 @@
   "puntos": 27.2
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "850072097855",
-  "titulo": "Stage Tour + Mando Guitarra Kramer PS5 (SP)",
-  "precio": 119.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=45950467785&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/277728-specific_photo1.jpg?20260910091634",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "0850072097855",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a0ae3822",
-  "slug": "stage-tour-mando-guitarra-kramer-ps5-sp-a0ae3822",
-  "fotos": [
-   "https://static.xtralife.com/conversions/Y3C8-1W7K717150-fullhd_w1920_h1080_q75-ps5stagetour-1789032480.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_183784566/fee_1500_1500_png"
-  ],
-  "precio_ref": 134.0,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    134.0
-   ],
-   [
-    "Wakkap",
-    134.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T05:19:13.779655+00:00",
-  "desde": "2026-12-28",
-  "historial": [
-   [
-    "2026-12-28",
-    119.95
-   ]
-  ],
-  "ahorro": 14.05,
-  "puntos": 27.1
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_695502b1f126090010a42ba2",
   "titulo": "Military Logistics Simulator - PS5 - Standard",
@@ -96790,6 +97560,56 @@
   ],
   "ahorro": 4.95,
   "puntos": 26.8
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "31716",
+  "titulo": "CAJA ATX GAMING NOX HUMMER NEMESIS BLANCA",
+  "precio": 60.75,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-31716)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fnxhummernmsswh-caja-atx-gaming-nox-hummer-nemesis-blanca)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4836439/NXHUMMERNMSSWH_IMG_DEF.jpg?v=639338356215900000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8436587973109",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "91bc0c6d",
+  "slug": "caja-atx-gaming-nox-hummer-nemesis-blanca-91bc0c6d",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4836439/NXHUMMERNMSSWH_IMG_DEF.jpg?v=639338356215900000"
+  ],
+  "precio_ref": 69.04,
+  "ref": "tienda",
+  "descuento": 12,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    69.04
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2027-01-01T17:18:42.668039+00:00",
+  "desde": "2026-12-18",
+  "historial": [
+   [
+    "2026-12-04",
+    65.27
+   ],
+   [
+    "2026-12-12",
+    65.33
+   ],
+   [
+    "2026-12-18",
+    60.75
+   ]
+  ],
+  "ahorro": 8.29,
+  "puntos": 26.7
  },
  {
   "tienda": "Xtralife",
@@ -99834,53 +100654,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "8721082792752",
-  "titulo": "Faith The Unholy Trinity PS5 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=47112916745&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/266811-specific_photo1.jpg?20260505084213",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "8721082792752",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "33d4a482",
-  "slug": "faith-the-unholy-trinity-ps5-sp-33d4a482",
-  "fotos": [
-   "https://static.xtralife.com/conversions/JQC5-17WD701111-fullhd_w1920_h1080_q75-ps5faithunholytrinity-1777973092.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_175595751/fee_1500_1500_png"
-  ],
-  "precio_ref": 34.9,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ],
-   [
-    "MediaMarkt",
-    35.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T09:33:21.800374+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    29.95
-   ]
-  ],
-  "ahorro": 4.95,
-  "puntos": 25.0
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5906213246035",
   "titulo": "Laysara Summit Kingdom PS5 (SP)",
   "precio": 29.95,
@@ -102856,48 +103629,6 @@
   ],
   "minimo_historico": false,
   "visto": "2027-01-01T07:48:26.226255+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    34.95
-   ]
-  ],
-  "ahorro": 5.04,
-  "puntos": 23.4
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "108684",
-  "titulo": "Long Gone Days",
-  "precio": 34.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108684)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flong-gone-days%2F108684)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/NMCQ-3529683832-fullhd_w1920_h1080_q75-switchlonggonedays-1769184086.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "8436016712781",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "307f9580",
-  "slug": "long-gone-days-307f9580",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_169841727/fee_1500_1500_png"
-  ],
-  "precio_ref": 39.99,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "MediaMarkt",
-  "otras": [
-   [
-    "MediaMarkt",
-    39.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T07:48:26.345658+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -107042,6 +107773,48 @@
    ]
   ],
   "ahorro": 2.05,
+  "puntos": 19.0
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "31964",
+  "titulo": "BASE DE REFRIGERACION PARA PORTATILES GAMING CONCEPTRONIC HASTA 17\" 6 VENTILADORES LUZ RBG",
+  "precio": 37.5,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-31964)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fthyia01b-base-de-refrigeracion-para-portatiles-gaming-conceptronic--hasta-17--6)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4772008/THYIA01B_IMG_DEF.jpg?v=639323208293270000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "4015867225615",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c8b3ec69",
+  "slug": "base-de-refrigeracion-para-portatiles-gaming-conceptronic-ha-c8b3ec69",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4772008/THYIA01B_IMG_DEF.jpg?v=639323208293270000"
+  ],
+  "precio_ref": 42.11,
+  "ref": "tienda",
+  "descuento": 11,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "PCbox",
+    42.11
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T17:18:42.655218+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    37.5
+   ]
+  ],
+  "ahorro": 4.61,
   "puntos": 19.0
  },
  {
