@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "4020628582197",
+  "titulo": "Lets Sing 2025 Xbox One (SP)",
+  "precio": 14.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=45701249971&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/219554-specific_photo1.jpg?20260915142445",
+  "categoria": "Videojuegos",
+  "plataforma": "Xbox One",
+  "ean": "4020628582197",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "93aa3c9d",
+  "slug": "lets-sing-2025-xbox-one-sp-93aa3c9d",
+  "fotos": [
+   "https://static.xtralife.com/conversions/MYCX-5KK6518708-fullhd_w1920_h1080_q75-xboxletssing25-1721035508.png"
+  ],
+  "precio_ref": 32.95,
+  "ref": "tienda",
+  "descuento": 55,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    32.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T09:48:23.318804+00:00",
+  "desde": "2026-12-22",
+  "ahorro": 18.0,
+  "puntos": 161.9,
+  "publicado": "2027-01-01T11:18:24.359096+01:00"
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "77618",
   "titulo": "DC Justice League: Cosmic Chaos Edición Day One",
@@ -12202,43 +12239,6 @@
   "ahorro": 25.96,
   "puntos": 191.1,
   "publicado": "2026-12-25T10:48:26.344760+01:00"
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "4020628582197",
-  "titulo": "Lets Sing 2025 Xbox One (SP)",
-  "precio": 14.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=45701249971&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/219554-specific_photo1.jpg?20260915142445",
-  "categoria": "Videojuegos",
-  "plataforma": "Xbox One",
-  "ean": "4020628582197",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "93aa3c9d",
-  "slug": "lets-sing-2025-xbox-one-sp-93aa3c9d",
-  "fotos": [
-   "https://static.xtralife.com/conversions/MYCX-5KK6518708-fullhd_w1920_h1080_q75-xboxletssing25-1721035508.png"
-  ],
-  "precio_ref": 32.95,
-  "ref": "tienda",
-  "descuento": 55,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    32.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T07:33:39.495622+00:00",
-  "desde": "2026-12-22",
-  "ahorro": 18.0,
-  "puntos": 161.9,
-  "publicado": "2026-12-25T10:33:31.242812+01:00"
  },
  {
   "tienda": "Amazon",
