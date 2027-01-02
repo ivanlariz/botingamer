@@ -300,7 +300,7 @@
   "ref": "pvp",
   "descuento": 62,
   "minimo_historico": false,
-  "visto": "2027-01-02T01:03:20.764537+00:00",
+  "visto": "2027-01-02T13:03:20.218387+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -591,47 +591,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "80777",
-  "titulo": "Super Crazy Rhythm Castle",
-  "precio": 14.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-80777)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsuper-crazy-rhythm-castle%2F80777)",
-  "precio_antes": 34.95,
-  "imagen": "https://static.xtralife.com/conversions/1MCQ-M9RY457784-fullhd_w1920_h1080_q75-supercrazyrhythmcastles5-1689145856.png",
-  "categoria": "Juegos",
-  "plataforma": "PS5",
-  "ean": "4012927150436",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d8ff4293",
-  "slug": "super-crazy-rhythm-castle-d8ff4293",
-  "fotos": [
-   "https://assets.wakkap.com/image/64ad4a918816630017645235/2d-scrc-packshot-ps4-pegi.png"
-  ],
-  "precio_ref": 34.95,
-  "ref": "pvp",
-  "descuento": 57,
-  "otras": [
-   [
-    "Wakkap",
-    24.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-02T01:03:20.808073+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    14.99
-   ]
-  ],
-  "ahorro": 19.96,
-  "puntos": 173.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "64365",
   "titulo": "My Universe - Profe De Colegio",
   "precio": 14.99,
@@ -849,6 +808,47 @@
   ],
   "minimo_historico": false,
   "visto": "2027-01-02T11:48:49.552888+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    14.99
+   ]
+  ],
+  "ahorro": 19.96,
+  "puntos": 173.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "80777",
+  "titulo": "Super Crazy Rhythm Castle",
+  "precio": 14.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-80777)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fsuper-crazy-rhythm-castle%2F80777)",
+  "precio_antes": 34.95,
+  "imagen": "https://static.xtralife.com/conversions/1MCQ-M9RY457784-fullhd_w1920_h1080_q75-supercrazyrhythmcastles5-1689145856.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "4012927150436",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d8ff4293",
+  "slug": "super-crazy-rhythm-castle-d8ff4293",
+  "fotos": [
+   "https://assets.wakkap.com/image/64ad4a918816630017645235/2d-scrc-packshot-ps4-pegi.png"
+  ],
+  "precio_ref": 34.95,
+  "ref": "pvp",
+  "descuento": 57,
+  "otras": [
+   [
+    "Wakkap",
+    24.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T13:03:20.306442+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -3165,7 +3165,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2027-01-02T01:03:20.809532+00:00",
+  "visto": "2027-01-02T13:03:20.309204+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -72409,53 +72409,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "107131",
-  "titulo": "One Piece Custom Kit Fire",
-  "precio": 12.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-107131)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fone-piece-custom-kit-fire%2F107131)",
-  "precio_antes": 14.99,
-  "imagen": "https://static.xtralife.com/conversions/MYCX-17DJ668592-fullhd_w1920_h1080_q75-one-piece-custom-kit-fire-portada-1760354827.png",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "8436563094309",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b8669542",
-  "slug": "one-piece-custom-kit-fire-b8669542",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4849807/OPPS5CKFIR_IMG_DEF.jpg?v=639340815164500000",
-   "https://pcbox.vteximg.com.br/arquivos/ids/4849807/OPPS5CKFIR_IMG_DEF.jpg?v=639340815164500000"
-  ],
-  "precio_ref": 17.5,
-  "ref": "tienda",
-  "descuento": 26,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "Beep",
-    17.5
-   ],
-   [
-    "PCbox",
-    17.5
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-02T01:03:20.913941+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    12.99
-   ]
-  ],
-  "ahorro": 4.51,
-  "puntos": 44.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "79783",
   "titulo": "The Plucky Squire",
   "precio": 14.99,
@@ -73191,6 +73144,53 @@
    ]
   ],
   "ahorro": 4.91,
+  "puntos": 44.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "107131",
+  "titulo": "One Piece Custom Kit Fire",
+  "precio": 12.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-107131)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fone-piece-custom-kit-fire%2F107131)",
+  "precio_antes": 14.99,
+  "imagen": "https://static.xtralife.com/conversions/MYCX-17DJ668592-fullhd_w1920_h1080_q75-one-piece-custom-kit-fire-portada-1760354827.png",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "8436563094309",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "b8669542",
+  "slug": "one-piece-custom-kit-fire-b8669542",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4849807/OPPS5CKFIR_IMG_DEF.jpg?v=639340815164500000",
+   "https://pcbox.vteximg.com.br/arquivos/ids/4849807/OPPS5CKFIR_IMG_DEF.jpg?v=639340815164500000"
+  ],
+  "precio_ref": 17.5,
+  "ref": "tienda",
+  "descuento": 26,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "Beep",
+    17.5
+   ],
+   [
+    "PCbox",
+    17.5
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T13:03:20.505072+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    12.99
+   ]
+  ],
+  "ahorro": 4.51,
   "puntos": 44.4
  },
  {
@@ -89847,52 +89847,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056208827142",
-  "titulo": "Valor Mortis PS5 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=44989102075&a=1306523&m=106903",
-  "precio_antes": 35.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269904-specific_photo1.jpg?20260610115438",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056208827142",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "13de0007",
-  "slug": "valor-mortis-ps5-sp-13de0007",
-  "fotos": [
-   "https://static.xtralife.com/conversions/JQC0-82Q6706060-fullhd_w1920_h1080_q75-ps5valormortis-1781092597.png",
-   "https://assets.wakkap.com/image/6a292902538f4f00107bbf55/valor-mortis-ps5-3d-pegi.png"
-  ],
-  "precio_ref": 35.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "otras": [
-   [
-    "Wakkap",
-    34.9
-   ],
-   [
-    "Xtralife",
-    37.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-02T01:03:21.066634+00:00",
-  "desde": "2026-12-16",
-  "historial": [
-   [
-    "2026-12-16",
-    29.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 33.1
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635609373",
   "titulo": "Alan Wake 2 Deluxe Edition KD PS5 (SP)",
   "precio": 29.95,
@@ -90068,6 +90022,52 @@
   "historial": [
    [
     "2026-12-21",
+    29.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 33.1
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056208827142",
+  "titulo": "Valor Mortis PS5 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44989102075&a=1306523&m=106903",
+  "precio_antes": 35.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/269904-specific_photo1.jpg?20260610115438",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056208827142",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "13de0007",
+  "slug": "valor-mortis-ps5-sp-13de0007",
+  "fotos": [
+   "https://static.xtralife.com/conversions/JQC0-82Q6706060-fullhd_w1920_h1080_q75-ps5valormortis-1781092597.png",
+   "https://assets.wakkap.com/image/6a292902538f4f00107bbf55/valor-mortis-ps5-3d-pegi.png"
+  ],
+  "precio_ref": 35.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "otras": [
+   [
+    "Wakkap",
+    34.9
+   ],
+   [
+    "Xtralife",
+    37.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T13:03:20.777369+00:00",
+  "desde": "2026-12-16",
+  "historial": [
+   [
+    "2026-12-16",
     29.95
    ]
   ],
@@ -92147,53 +92147,6 @@
  },
  {
   "tienda": "Wakkap",
-  "id_tienda": "pv_62d13fd11c6f9e0010a56400_used",
-  "titulo": "God of War Ragnarok - PS4 - Standard - Used (segunda mano)",
-  "precio": 24.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998482075&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/62d13f531c6f9e0010a563f9/ps5-gowr-ste-pksht-lt-uk-rgb-220610.jpg",
-  "categoria": "game",
-  "plataforma": "PS4",
-  "ean": "0711719408598",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "1ee3a661",
-  "slug": "god-of-war-ragnarok-ps4-standard-used-segunda-mano-1ee3a661",
-  "fotos": [
-   "https://static.xtralife.com/conversions/WJC8-MRW1652642-fullhd_w1920_h1080_q75-s4gowr-p-1751876590.png",
-   "https://images.todoconsolas.com/specific_photos/1600/157338-specific_photo1.jpg?20260218121852"
-  ],
-  "precio_ref": 29.95,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "TodoConsolas",
-  "otras": [
-   [
-    "TodoConsolas",
-    29.95
-   ],
-   [
-    "Xtralife",
-    30.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-02T01:03:21.005047+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    24.9
-   ]
-  ],
-  "ahorro": 5.05,
-  "puntos": 30.6
- },
- {
-  "tienda": "Wakkap",
   "id_tienda": "pv_64ee1d56a4669d0016a108d4",
   "titulo": "Borderlands 3 - PS5 - Standard - UK",
   "precio": 24.9,
@@ -92466,6 +92419,53 @@
   ],
   "minimo_historico": false,
   "visto": "2027-01-02T09:48:22.869595+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    24.9
+   ]
+  ],
+  "ahorro": 5.05,
+  "puntos": 30.6
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_62d13fd11c6f9e0010a56400_used",
+  "titulo": "God of War Ragnarok - PS4 - Standard - Used (segunda mano)",
+  "precio": 24.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998482075&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/62d13f531c6f9e0010a563f9/ps5-gowr-ste-pksht-lt-uk-rgb-220610.jpg",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "0711719408598",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "1ee3a661",
+  "slug": "god-of-war-ragnarok-ps4-standard-used-segunda-mano-1ee3a661",
+  "fotos": [
+   "https://static.xtralife.com/conversions/WJC8-MRW1652642-fullhd_w1920_h1080_q75-s4gowr-p-1751876590.png",
+   "https://images.todoconsolas.com/specific_photos/1600/157338-specific_photo1.jpg?20260218121852"
+  ],
+  "precio_ref": 29.95,
+  "ref": "tienda",
+  "descuento": 17,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    29.95
+   ],
+   [
+    "Xtralife",
+    30.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T13:03:20.664127+00:00",
   "desde": "2026-12-09",
   "historial": [
    [
