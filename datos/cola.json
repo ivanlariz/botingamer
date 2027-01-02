@@ -80968,53 +80968,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "4020628640651",
-  "titulo": "Lets Sing ABBA PS4 (SP)",
-  "precio": 17.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040546923&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/160876-specific_photo1.jpg?20251126125223",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "4020628640651",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9dfa3832",
-  "slug": "lets-sing-abba-ps4-sp-9dfa3832",
-  "fotos": [
-   "https://static.xtralife.com/conversions/PJCN-94Y5411564-fullhd_w1920_h1080_q75-letssingabba-1661848618.png",
-   "https://assets.wakkap.com/image/6311cf59cafe8c0010986b53/ps4-cover-int-2x.jpg"
-  ],
-  "precio_ref": 22.9,
-  "ref": "tienda",
-  "descuento": 22,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    22.9
-   ],
-   [
-    "Xtralife",
-    22.99
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T21:48:16.544352+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    17.95
-   ]
-  ],
-  "ahorro": 4.95,
-  "puntos": 39.2
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "9120080076878",
   "titulo": "Star Wars Jedi Knight Collection PS4 (SP)",
   "precio": 17.95,
@@ -82791,48 +82744,6 @@
    ]
   ],
   "ahorro": 8.0,
-  "puntos": 37.4
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5061077021898",
-  "titulo": "Ariana and the Elder Codex Switch (SP)",
-  "precio": 32.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=44143995638&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/261277-specific_photo1.jpg?20260303164122",
-  "categoria": "Videojuegos",
-  "plataforma": "Switch",
-  "ean": "5061077021898",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "cb30bd73",
-  "slug": "ariana-and-the-elder-codex-switch-sp-cb30bd73",
-  "fotos": [
-   "https://static.xtralife.com/conversions/4MC6-0NNY691103-fullhd_w1920_h1080_q75-ariana-and-the-elder-codex-nsw-portada-1772460992.png"
-  ],
-  "precio_ref": 39.95,
-  "ref": "tienda",
-  "descuento": 18,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    39.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T21:48:16.581056+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    32.95
-   ]
-  ],
-  "ahorro": 7.0,
   "puntos": 37.4
  },
  {
