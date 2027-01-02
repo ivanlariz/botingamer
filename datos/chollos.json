@@ -1,5 +1,42 @@
 [
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_66d03ff43e0b744af6f98f1e",
+  "titulo": "Fairy Tail 2 - PS5 - Standard",
+  "precio": 29.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998485464&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/66d03fdf3e1a7a0016b65a84/ps4-ites.png",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "5060327537523",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "05b9e170",
+  "slug": "fairy-tail-2-ps5-standard-05b9e170",
+  "fotos": [
+   "https://static.xtralife.com/conversions/PJC3-JQ87595801-fullhd_w1920_h1080_q75-ps5fairytail2-1731578799.png"
+  ],
+  "precio_ref": 54.95,
+  "ref": "tienda",
+  "descuento": 46,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    54.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-01T22:33:18.688230+00:00",
+  "desde": "2026-12-09",
+  "ahorro": 25.05,
+  "puntos": 150.0,
+  "publicado": "2027-01-02T09:33:43.696011+01:00"
+ },
+ {
   "tienda": "Amazon",
   "id_tienda": "B0CJ3H9XD9",
   "titulo": "Sony INZONE H5 Auriculares inalámbricos Gaming, 360 Spatial Sound, 28 H",
@@ -12159,43 +12196,6 @@
   "ahorro": 37.19,
   "puntos": 149.3,
   "publicado": "2026-12-26T09:03:46.414110+01:00"
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_66d03ff43e0b744af6f98f1e",
-  "titulo": "Fairy Tail 2 - PS5 - Standard",
-  "precio": 29.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998485464&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/66d03fdf3e1a7a0016b65a84/ps4-ites.png",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "5060327537523",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "05b9e170",
-  "slug": "fairy-tail-2-ps5-standard-05b9e170",
-  "fotos": [
-   "https://static.xtralife.com/conversions/PJC3-JQ87595801-fullhd_w1920_h1080_q75-ps5fairytail2-1731578799.png"
-  ],
-  "precio_ref": 54.95,
-  "ref": "tienda",
-  "descuento": 46,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    54.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2026-12-25T18:35:16.904359+00:00",
-  "desde": "2026-12-09",
-  "ahorro": 25.05,
-  "puntos": 150.0,
-  "publicado": "2026-12-25T23:18:48.673915+01:00"
  },
  {
   "tienda": "Amazon",

@@ -1,16 +1,16 @@
 {
- "cuando": "2027-01-02T08:18:27.229182+00:00",
+ "cuando": "2027-01-02T08:33:26.349466+00:00",
  "mercado": {
   "PS5 con lector": {
    "mediana": 680,
    "anuncios": 70
   },
   "PS5 Digital": {
-   "mediana": 650,
-   "anuncios": 28
+   "mediana": 652,
+   "anuncios": 26
   },
   "PS5 Pro": {
-   "mediana": 1100,
+   "mediana": 1000,
    "anuncios": 10
   }
  },
@@ -8321,6 +8321,21 @@
    "subido": 1798854905237,
    "segunda_mano": true,
    "detectado": "2027-01-02T04:33:49.063434+00:00"
+  },
+  "pzpd8doenkz3": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "pzpd8doenkz3",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 550.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1340274750",
+   "ciudad": "Sils",
+   "valoraciones": 105,
+   "ventas": 88,
+   "nota": null,
+   "subido": 1798874719638,
+   "segunda_mano": true,
+   "detectado": "2027-01-02T08:33:26.349466+00:00"
   }
  }
 }
