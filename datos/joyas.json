@@ -5572,7 +5572,7 @@
  },
  "pv_663b56f4b2ce500016f701b1": {
   "min": 29.9,
-  "stock": true,
+  "stock": false,
   "aviso": ""
  },
  "pv_663b57b51a8a0c2f05bfef68": {
@@ -7612,8 +7612,8 @@
  },
  "pv_67fcf120251f7b9f8a4eba28": {
   "min": 34.9,
-  "stock": false,
-  "aviso": ""
+  "stock": true,
+  "aviso": "2027-01-02"
  },
  "pv_67fd04488ebdc947fec212f0": {
   "min": 109.9,
@@ -8947,7 +8947,7 @@
  },
  "pv_6ad1ee1d1a6868c0a0590964": {
   "min": 44.9,
-  "stock": true,
+  "stock": false,
   "aviso": ""
  },
  "pv_68e3e6cb2c2464270df05115": {
@@ -10612,8 +10612,8 @@
  },
  "pv_6a32619e538f4f67397bc09b": {
   "min": 59.9,
-  "stock": false,
-  "aviso": ""
+  "stock": true,
+  "aviso": "2027-01-02"
  },
  "pv_6a3265153d68165e6c405c43": {
   "min": 42.9,
@@ -11632,8 +11632,8 @@
  },
  "variant_01M90MV3DV81XG3SC6ZQ7QNKC2": {
   "min": 84.9,
-  "stock": false,
-  "aviso": ""
+  "stock": true,
+  "aviso": "2027-01-02"
  },
  "_dia": {
   "dia": "2027-01-01",

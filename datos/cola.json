@@ -17258,48 +17258,6 @@
   "puntos": 102.7
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "8057168507010",
-  "titulo": "Ride 5 PS5 (SP)",
-  "precio": 17.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=44499516042&a=1306523&m=106903",
-  "precio_antes": null,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/175949-specific_photo1.jpg?20251016133450",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "8057168507010",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "667958bd",
-  "slug": "ride-5-ps5-sp-667958bd",
-  "fotos": [
-   "https://static.xtralife.com/conversions/QJC9-38R2444788-fullhd_w1920_h1080_q75-ride5ps5-1681463999.png"
-  ],
-  "precio_ref": 29.95,
-  "ref": "tienda",
-  "descuento": 40,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    29.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T13:18:31.729975+00:00",
-  "desde": "2026-12-22",
-  "historial": [
-   [
-    "2026-12-22",
-    17.95
-   ]
-  ],
-  "ahorro": 12.0,
-  "puntos": 102.6
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "81159",
   "titulo": "Firefighting Simulator The Squad",
@@ -17452,6 +17410,48 @@
   ],
   "minimo_historico": false,
   "visto": "2027-01-01T21:48:16.560629+00:00",
+  "desde": "2026-12-22",
+  "historial": [
+   [
+    "2026-12-22",
+    17.95
+   ]
+  ],
+  "ahorro": 12.0,
+  "puntos": 102.6
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8057168507010",
+  "titulo": "Ride 5 PS5 (SP)",
+  "precio": 17.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=44499516042&a=1306523&m=106903",
+  "precio_antes": null,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/175949-specific_photo1.jpg?20251016133450",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8057168507010",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "667958bd",
+  "slug": "ride-5-ps5-sp-667958bd",
+  "fotos": [
+   "https://static.xtralife.com/conversions/QJC9-38R2444788-fullhd_w1920_h1080_q75-ride5ps5-1681463999.png"
+  ],
+  "precio_ref": 29.95,
+  "ref": "tienda",
+  "descuento": 40,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    29.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T01:18:35.696798+00:00",
   "desde": "2026-12-22",
   "historial": [
    [
@@ -22205,48 +22205,6 @@
    ]
   ],
   "ahorro": 15.04,
-  "puntos": 91.6
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_62bee64cfaac9c0016fbadf9",
-  "titulo": "No Man's Sky - PS5 - Standard",
-  "precio": 29.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998474210&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/60613cc0a19e371718b0b209/no-mans-sky-ps4.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "3391892023626",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b7cb80a2",
-  "slug": "no-man-s-sky-ps5-standard-b7cb80a2",
-  "fotos": [
-   "https://static.xtralife.com/conversions/JQCP-D7KN403139-fullhd_w1920_h1080_q75-nomansskyps5-1655997268.png"
-  ],
-  "precio_ref": 44.95,
-  "ref": "tienda",
-  "descuento": 33,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    44.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T20:03:22.884108+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    29.9
-   ]
-  ],
-  "ahorro": 15.05,
   "puntos": 91.6
  },
  {
@@ -28416,7 +28374,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2027-01-01T13:18:31.442678+00:00",
+  "visto": "2027-01-02T01:18:35.294893+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -28574,76 +28532,6 @@
   ],
   "ahorro": 20.0,
   "puntos": 82.2
- },
- {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1609989",
-  "titulo": "Mando PS5 - Sony Dualsense V2, Para PlayStation 5, Bluetooth, Retroalimentación háptica, Midnight Black",
-  "precio": 54.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1609989)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-sony-dualsense-v2-para-playstation-5-bluetooth-retroalimentacion-haptica-midnight-black-1609989.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166121588/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "PS5",
-  "ean": "0711719022374",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c39da013",
-  "slug": "mando-ps5-sony-dualsense-v2-para-playstation-5-bluetooth-ret-c39da013",
-  "fotos": [
-   "https://static.xtralife.com/conversions/D9CQ-440Z647018-fullhd_w1920_h1080_q75-mando-dualsense-midnight-black-v2-portada-1748354591.png",
-   "https://assets.wakkap.com/image/60a4e260aec70f000d9f6d10/ps5awmb.jpeg"
-  ],
-  "precio_ref": 74.9,
-  "ref": "historial",
-  "descuento": 27,
-  "otras": [
-   [
-    "TodoConsolas",
-    72.95
-   ],
-   [
-    "Wakkap",
-    74.9
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2027-01-01T13:18:31.623121+00:00",
-  "desde": "2027-01-01",
-  "historial": [
-   [
-    "2026-12-04",
-    74.99
-   ],
-   [
-    "2026-12-11",
-    74.9
-   ],
-   [
-    "2026-12-13",
-    61.9
-   ],
-   [
-    "2026-12-15",
-    74.9
-   ],
-   [
-    "2026-12-16",
-    71.99
-   ],
-   [
-    "2026-12-18",
-    74.99
-   ],
-   [
-    "2027-01-01",
-    54.99
-   ]
-  ],
-  "ahorro": 19.91,
-  "puntos": 82.1
  },
  {
   "tienda": "MediaMarkt",
@@ -29224,6 +29112,76 @@
    ]
   ],
   "ahorro": 12.0,
+  "puntos": 82.1
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1609989",
+  "titulo": "Mando PS5 - Sony Dualsense V2, Para PlayStation 5, Bluetooth, Retroalimentación háptica, Midnight Black",
+  "precio": 54.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1609989)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-sony-dualsense-v2-para-playstation-5-bluetooth-retroalimentacion-haptica-midnight-black-1609989.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166121588/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "PS5",
+  "ean": "0711719022374",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c39da013",
+  "slug": "mando-ps5-sony-dualsense-v2-para-playstation-5-bluetooth-ret-c39da013",
+  "fotos": [
+   "https://static.xtralife.com/conversions/D9CQ-440Z647018-fullhd_w1920_h1080_q75-mando-dualsense-midnight-black-v2-portada-1748354591.png",
+   "https://assets.wakkap.com/image/60a4e260aec70f000d9f6d10/ps5awmb.jpeg"
+  ],
+  "precio_ref": 74.9,
+  "ref": "historial",
+  "descuento": 27,
+  "otras": [
+   [
+    "TodoConsolas",
+    72.95
+   ],
+   [
+    "Wakkap",
+    74.9
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2027-01-02T01:18:35.568886+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    74.99
+   ],
+   [
+    "2026-12-11",
+    74.9
+   ],
+   [
+    "2026-12-13",
+    61.9
+   ],
+   [
+    "2026-12-15",
+    74.9
+   ],
+   [
+    "2026-12-16",
+    71.99
+   ],
+   [
+    "2026-12-18",
+    74.99
+   ],
+   [
+    "2027-01-01",
+    54.99
+   ]
+  ],
+  "ahorro": 19.91,
   "puntos": 82.1
  },
  {
@@ -30066,48 +30024,6 @@
   ],
   "ahorro": 15.04,
   "puntos": 80.5
- },
- {
-  "tienda": "Beep",
-  "id_tienda": "23375",
-  "titulo": "BASE DE REFRIGERACION PARA PORTATILES GAMING CONCEPTRONIC HASTA 17\" 2 VENTILADORES LUZ RBG",
-  "precio": 31.18,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-23375)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fthyia02b-base-de-refrigeracion-para-portatiles-gaming-conceptronic--hasta-17--2)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3944496/THYIA02B_IMG_DEF.jpg?v=639171445605000000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4015867225622",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "b718536d",
-  "slug": "base-de-refrigeracion-para-portatiles-gaming-conceptronic-ha-b718536d",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/3944496/THYIA02B_IMG_DEF.jpg?v=639171445605000000"
-  ],
-  "precio_ref": 44.62,
-  "ref": "tienda",
-  "descuento": 30,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    44.62
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T23:32:54.864453+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    31.18
-   ]
-  ],
-  "ahorro": 13.44,
-  "puntos": 80.1
  },
  {
   "tienda": "Xtralife",
@@ -41281,7 +41197,7 @@
   "slug": "monitor-gaming-philips-evnia-27m2n3201pl-00-27-full-hd-240-h-59cb9c5b",
   "fotos": [
    "https://pcbox.vteximg.com.br/arquivos/ids/4866476/27M2N3201PL-00_IMG_DEF.jpg?v=639344009197670000",
-   "https://pcbox.vteximg.com.br/arquivos/ids/4739099/27M2N3201PL-00_IMG_DEF.jpg?v=639317197394330000"
+   "https://pcbox.vteximg.com.br/arquivos/ids/4866476/27M2N3201PL-00_IMG_DEF.jpg?v=639344009197670000"
   ],
   "precio_ref": 160.94,
   "ref": "tienda",
@@ -46390,56 +46306,6 @@
   "puntos": 65.5
  },
  {
-  "tienda": "Beep",
-  "id_tienda": "82364",
-  "titulo": "ASUS VZ279HG Eye Care Gaming Monitor - 2",
-  "precio": 103.47,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-82364)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2F90lm0bu1-b01a71-asus-monitor-vz279hg-27-inch-ips-full-hd-99-srgb--frameless-12)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4286981/90LM0BU1-B01A71_IMG_DEF.jpg?v=639342954590770000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4711636043380",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "76b94f37",
-  "slug": "asus-vz279hg-eye-care-gaming-monitor-2-76b94f37",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4865768/90LM0BU1-B01A71_IMG_DEF.jpg?v=639343905355430000"
-  ],
-  "precio_ref": 128.97,
-  "ref": "tienda",
-  "descuento": 20,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    128.97
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2027-01-01T23:32:54.871732+00:00",
-  "desde": "2027-01-01",
-  "historial": [
-   [
-    "2026-12-30",
-    104.58
-   ],
-   [
-    "2026-12-31",
-    108.57
-   ],
-   [
-    "2027-01-01",
-    103.47
-   ]
-  ],
-  "ahorro": 25.5,
-  "puntos": 65.5
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "107306",
   "titulo": "Demon Slayer Custom Kit Tanjiro",
@@ -47600,6 +47466,53 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "78436",
+  "titulo": "Ratón Gaming ASUS TUF M4 Air",
+  "precio": 49.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78436)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fraton-gaming-asus-tuf-m4-air%2F78436)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/2MCP-N592440769-fullhd_w1920_h1080_q75-ratonasusm4airtuf-1678269685.png",
+  "categoria": "Accesorios",
+  "plataforma": "PC",
+  "ean": "4711081335474",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "529e7b90",
+  "slug": "raton-gaming-asus-tuf-m4-air-529e7b90",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/3200083/90MP02K0-BMUA00_IMG_DEF.jpg?v=638938012918400000",
+   "https://pcbox.vteximg.com.br/arquivos/ids/3200083/90MP02K0-BMUA00_IMG_DEF.jpg?v=638938012918400000"
+  ],
+  "precio_ref": 65.16,
+  "ref": "tienda",
+  "descuento": 23,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "Beep",
+    65.16
+   ],
+   [
+    "PCbox",
+    65.16
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T01:18:35.353081+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    49.95
+   ]
+  ],
+  "ahorro": 15.21,
+  "puntos": 64.1
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "26153",
   "titulo": "Blacksad: Under the Skin",
   "precio": 11.99,
@@ -48062,52 +47975,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5026555430845",
-  "titulo": "GTA The Trilogy The Definitive Edition PS4 (SP)",
-  "precio": 19.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040554926&a=1306523&m=106903",
-  "precio_antes": 27.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/142059-specific_photo1.jpg?20260317095824",
-  "categoria": "Videojuegos",
-  "plataforma": "PS4",
-  "ean": "5026555430845",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c46b3d39",
-  "slug": "gta-the-trilogy-the-definitive-edition-ps4-sp-c46b3d39",
-  "fotos": [
-   "https://static.xtralife.com/conversions/4MCP-8PNN352305-fullhd_w1920_h1080_q75-ps4gtatrilogy-1635154270.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_88418665/fee_1500_1500_png"
-  ],
-  "precio_ref": 27.95,
-  "ref": "pvp",
-  "descuento": 29,
-  "otras": [
-   [
-    "Xtralife",
-    20.95
-   ],
-   [
-    "Wakkap",
-    22.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T13:18:31.722400+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
-    19.95
-   ]
-  ],
-  "ahorro": 8.0,
-  "puntos": 63.7
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "711719722298",
   "titulo": "Death Stranding Directors Cut PS5 (SP)",
   "precio": 19.95,
@@ -48344,6 +48211,52 @@
    ]
   ],
   "ahorro": 14.95,
+  "puntos": 63.7
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555430845",
+  "titulo": "GTA The Trilogy The Definitive Edition PS4 (SP)",
+  "precio": 19.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040554926&a=1306523&m=106903",
+  "precio_antes": 27.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/142059-specific_photo1.jpg?20260317095824",
+  "categoria": "Videojuegos",
+  "plataforma": "PS4",
+  "ean": "5026555430845",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c46b3d39",
+  "slug": "gta-the-trilogy-the-definitive-edition-ps4-sp-c46b3d39",
+  "fotos": [
+   "https://static.xtralife.com/conversions/4MCP-8PNN352305-fullhd_w1920_h1080_q75-ps4gtatrilogy-1635154270.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_88418665/fee_1500_1500_png"
+  ],
+  "precio_ref": 27.95,
+  "ref": "pvp",
+  "descuento": 29,
+  "otras": [
+   [
+    "Xtralife",
+    20.95
+   ],
+   [
+    "Wakkap",
+    22.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T01:18:35.686205+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    19.95
+   ]
+  ],
+  "ahorro": 8.0,
   "puntos": 63.7
  },
  {
@@ -54824,6 +54737,48 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "94637",
+  "titulo": "CATAN - Console Edition",
+  "precio": 17.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-94637)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcatan-console-edition%2F94637)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/3MC2-6KN2646120-fullhd_w1920_h1080_q75-catan-ps4-1747903430.png",
+  "categoria": "Juegos",
+  "plataforma": "PS4",
+  "ean": "5055957705459",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "babf5a45",
+  "slug": "catan-console-edition-babf5a45",
+  "fotos": [
+   "https://assets.wakkap.com/image/64e62a2eb5203b79ae64b935/ps5-catan-cov-retail.png"
+  ],
+  "precio_ref": 24.9,
+  "ref": "tienda",
+  "descuento": 28,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    24.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T01:18:35.428422+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    17.95
+   ]
+  ],
+  "ahorro": 6.95,
+  "puntos": 58.0
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "68796",
   "titulo": "Figura Okami Shiranui Celestial Howl Edition 22cm",
   "precio": 84.95,
@@ -59508,6 +59463,53 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "78435",
+  "titulo": "Ratón Gaming ASUS ROG Gladius III",
+  "precio": 84.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-78435)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fraton-gaming-asus-rog-gladius-iii%2F78435)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/3MC1-38KD440765-fullhd_w1920_h1080_q75-ratonasusroggladius3-1678269378.png",
+  "categoria": "Accesorios",
+  "plataforma": "PC",
+  "ean": "4718017966450",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "2154937f",
+  "slug": "raton-gaming-asus-rog-gladius-iii-2154937f",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4782594/90MP0270-BMUA00_IMG_DEF.jpg?v=639326297312630000",
+   "https://pcbox.vteximg.com.br/arquivos/ids/4782594/90MP0270-BMUA00_IMG_DEF.jpg?v=639326297312630000"
+  ],
+  "precio_ref": 103.12,
+  "ref": "tienda",
+  "descuento": 18,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "Beep",
+    103.12
+   ],
+   [
+    "PCbox",
+    103.12
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T01:18:35.351965+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    84.95
+   ]
+  ],
+  "ahorro": 18.17,
+  "puntos": 53.2
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "103505",
   "titulo": "EA Sports F1 2025",
   "precio": 29.95,
@@ -64138,59 +64140,6 @@
   "puntos": 49.8
  },
  {
-  "tienda": "Beep",
-  "id_tienda": "2804",
-  "titulo": "ALFOMBRILLA NOX GAMING KROM KNOUT XL",
-  "precio": 14.19,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-2804)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fnxkromkntxl-alfombrilla-nox-gaming-krom-knout-xl)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/663400/NXKROMKNTXL_IMG_DEF.jpg?v=638516972775670000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8436532164224",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3fb600dc",
-  "slug": "alfombrilla-nox-gaming-krom-knout-xl-3fb600dc",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/663400/NXKROMKNTXL_IMG_DEF.jpg?v=638516972775670000"
-  ],
-  "precio_ref": 19.47,
-  "ref": "historial",
-  "descuento": 27,
-  "otras": [
-   [
-    "PCbox",
-    19.12
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2027-01-01T17:03:32.757865+00:00",
-  "desde": "2026-12-23",
-  "historial": [
-   [
-    "2026-12-04",
-    19.82
-   ],
-   [
-    "2026-12-19",
-    22.02
-   ],
-   [
-    "2026-12-22",
-    19.12
-   ],
-   [
-    "2026-12-23",
-    14.19
-   ]
-  ],
-  "ahorro": 5.28,
-  "puntos": 49.6
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1665834",
   "titulo": "Xbox Series X S 007 First Light Edición Coleccionista + Máscara dorada",
@@ -66241,48 +66190,6 @@
   "puntos": 48.0
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "114056",
-  "titulo": "My Lovely Daughter: ReBorn - JPN",
-  "precio": 39.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-114056)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmy-lovely-daughter-reborn-jpn%2F114056)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/ZJC8-2912720941-fullhd_w1920_h1080_q75-my-lovely-daughter-reborn-portada-1789983358.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "4573591751430",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "de693ea0",
-  "slug": "my-lovely-daughter-reborn-jpn-de693ea0",
-  "fotos": [
-   "https://assets.wakkap.com/my-lovely-daughter-reborn-multilanguage-954393.1-01MB3WG2XRZ42HHJ690CKCYD9W.webp"
-  ],
-  "precio_ref": 49.9,
-  "ref": "tienda",
-  "descuento": 20,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    49.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T13:18:31.613402+00:00",
-  "desde": "2026-12-30",
-  "historial": [
-   [
-    "2026-12-30",
-    39.95
-   ]
-  ],
-  "ahorro": 9.95,
-  "puntos": 47.9
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1536911",
   "titulo": "Auriculares gaming - JBL QUANTUM610BLK, Bluetooth, Inalámbrico, 40h, Cancelación de ruido, Negro",
@@ -66566,6 +66473,48 @@
   "historial": [
    [
     "2026-12-04",
+    39.95
+   ]
+  ],
+  "ahorro": 9.95,
+  "puntos": 47.9
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "114056",
+  "titulo": "My Lovely Daughter: ReBorn - JPN",
+  "precio": 39.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-114056)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmy-lovely-daughter-reborn-jpn%2F114056)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/ZJC8-2912720941-fullhd_w1920_h1080_q75-my-lovely-daughter-reborn-portada-1789983358.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "4573591751430",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "de693ea0",
+  "slug": "my-lovely-daughter-reborn-jpn-de693ea0",
+  "fotos": [
+   "https://assets.wakkap.com/my-lovely-daughter-reborn-multilanguage-954393.1-01MB3WG2XRZ42HHJ690CKCYD9W.webp"
+  ],
+  "precio_ref": 49.9,
+  "ref": "tienda",
+  "descuento": 20,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    49.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T01:18:35.539226+00:00",
+  "desde": "2026-12-30",
+  "historial": [
+   [
+    "2026-12-30",
     39.95
    ]
   ],
@@ -74993,48 +74942,6 @@
   "puntos": 43.1
  },
  {
-  "tienda": "Beep",
-  "id_tienda": "292",
-  "titulo": "ALFOMBRILLA GAMING ASUS ROG SHEATH",
-  "precio": 31.23,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-292)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2F90mp00k1-b0ua00-alfombrilla-gaming-asus-rog-sheath)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2865492/90MP00K1-B0UA00_IMG_DEF.jpg?v=638799194771500000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4712900364170",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "89100bb4",
-  "slug": "alfombrilla-gaming-asus-rog-sheath-89100bb4",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/2865492/90MP00K1-B0UA00_IMG_DEF.jpg?v=638799194771500000"
-  ],
-  "precio_ref": 38.84,
-  "ref": "tienda",
-  "descuento": 20,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    38.84
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T23:32:54.879633+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    31.23
-   ]
-  ],
-  "ahorro": 7.61,
-  "puntos": 43.1
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "66655",
   "titulo": "Tales of Arise",
@@ -82119,48 +82026,6 @@
   "puntos": 38.0
  },
  {
-  "tienda": "Beep",
-  "id_tienda": "64374",
-  "titulo": "TORRE GAMING NZXT H7 FLOW RGB (2024) | ATX | BLANCA",
-  "precio": 117.29,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-64374)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fcm-h72fw-r1-caja-nzxt-nzxt-h7-flow-rgb--2024--mid-tower-case---white-cm-)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3784209/CM-H72FW-R1_IMG_DEF.jpg?v=639141967176200000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "0810074845588",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a26f6b9c",
-  "slug": "torre-gaming-nzxt-h7-flow-rgb-2024-atx-blanca-a26f6b9c",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/3784209/CM-H72FW-R1_IMG_DEF.jpg?v=639141967176200000"
-  ],
-  "precio_ref": 134.89,
-  "ref": "tienda",
-  "descuento": 13,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    134.89
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T23:32:54.876721+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    117.29
-   ]
-  ],
-  "ahorro": 17.6,
-  "puntos": 38.0
- },
- {
   "tienda": "Wakkap",
   "id_tienda": "pv_6823445a335cdb001655c54c",
   "titulo": "Folly of the Wizards - PS5 - Standard",
@@ -82747,48 +82612,6 @@
   "puntos": 37.4
  },
  {
-  "tienda": "Beep",
-  "id_tienda": "282",
-  "titulo": "ALFOMBRILLA GAMING ASUS ROG SCARBBARD II",
-  "precio": 48.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-282)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2F90mp0210-bpua00-alfombrilla-gaming-asus-rog-scarbbard-ii)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4847564/90MP0210-BPUA00_IMG_DEF.jpg?v=639340442849970000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4718017832670",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "be56d87f",
-  "slug": "alfombrilla-gaming-asus-rog-scarbbard-ii-be56d87f",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4847564/90MP0210-BPUA00_IMG_DEF.jpg?v=639340442849970000"
-  ],
-  "precio_ref": 58.3,
-  "ref": "tienda",
-  "descuento": 16,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    58.3
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T23:32:54.877718+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    48.99
-   ]
-  ],
-  "ahorro": 9.31,
-  "puntos": 37.3
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "96751",
   "titulo": "Batman: A Telltale Game Series",
@@ -82819,42 +82642,6 @@
   ],
   "ahorro": 2.96,
   "puntos": 37.2
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635622259",
-  "titulo": "The Rogue Prince of Persia PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=43155567483&a=1306523&m=106903",
-  "precio_antes": 30.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/251744-specific_photo1.jpg?20260410140122",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635622259",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e4ac4180",
-  "slug": "the-rogue-prince-of-persia-ps5-sp-e4ac4180",
-  "fotos": [
-   "https://static.xtralife.com/conversions/1MC2-0P9D673239-fullhd_w1920_h1080_q75-the-rogue-prince-of-persia-ps5-portada-1763113103.png",
-   "https://assets.wakkap.com/image/6916221d12edd9001056724b/ps5-the-rogue-prince-of-persia-3d-pegi.png"
-  ],
-  "precio_ref": 30.95,
-  "ref": "pvp",
-  "descuento": 19,
-  "minimo_historico": false,
-  "visto": "2027-01-01T13:18:31.734018+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    24.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 37.0
  },
  {
   "tienda": "MediaMarkt",
@@ -82907,6 +82694,42 @@
    [
     "2026-12-29",
     24.99
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 37.0
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635622259",
+  "titulo": "The Rogue Prince of Persia PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43155567483&a=1306523&m=106903",
+  "precio_antes": 30.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/251744-specific_photo1.jpg?20260410140122",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635622259",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e4ac4180",
+  "slug": "the-rogue-prince-of-persia-ps5-sp-e4ac4180",
+  "fotos": [
+   "https://static.xtralife.com/conversions/1MC2-0P9D673239-fullhd_w1920_h1080_q75-the-rogue-prince-of-persia-ps5-portada-1763113103.png",
+   "https://assets.wakkap.com/image/6916221d12edd9001056724b/ps5-the-rogue-prince-of-persia-3d-pegi.png"
+  ],
+  "precio_ref": 30.95,
+  "ref": "pvp",
+  "descuento": 19,
+  "minimo_historico": false,
+  "visto": "2027-01-02T01:18:35.702344+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    24.95
    ]
   ],
   "ahorro": 6.0,
@@ -87712,65 +87535,6 @@
   "puntos": 35.4
  },
  {
-  "tienda": "Beep",
-  "id_tienda": "74673",
-  "titulo": "Coolbox Gaming Ratón W01 1600DPI Inalámbrico Negr",
-  "precio": 9.4,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-74673)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fcoo-mou-w01-b-raton-coolbox-w01-1-600dpi-inalambrico-negro)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3134910/COO-MOU-W01-B_IMG_DEF.jpg?v=638974722691030000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8436624420030",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "4d8b920b",
-  "slug": "coolbox-gaming-raton-w01-1600dpi-inalambrico-negr-4d8b920b",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/3134910/COO-MOU-W01-B_IMG_DEF.jpg?v=638974722691030000"
-  ],
-  "precio_ref": 12.5,
-  "ref": "historial",
-  "descuento": 25,
-  "minimo_historico": true,
-  "visto": "2027-01-01T13:18:31.652932+00:00",
-  "desde": "2027-01-01",
-  "historial": [
-   [
-    "2026-12-04",
-    12.5
-   ],
-   [
-    "2026-12-08",
-    12.87
-   ],
-   [
-    "2026-12-09",
-    12.5
-   ],
-   [
-    "2026-12-10",
-    13.06
-   ],
-   [
-    "2026-12-11",
-    12.87
-   ],
-   [
-    "2026-12-19",
-    12.5
-   ],
-   [
-    "2027-01-01",
-    9.4
-   ]
-  ],
-  "ahorro": 3.1,
-  "puntos": 35.3
- },
- {
   "tienda": "PCbox",
   "id_tienda": "74673",
   "titulo": "Coolbox Gaming Ratón W01 1600DPI Inalámbrico Negr",
@@ -87823,6 +87587,65 @@
    ],
    [
     "2026-12-31",
+    9.4
+   ]
+  ],
+  "ahorro": 3.1,
+  "puntos": 35.3
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "74673",
+  "titulo": "Coolbox Gaming Ratón W01 1600DPI Inalámbrico Negr",
+  "precio": 9.4,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-74673)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fcoo-mou-w01-b-raton-coolbox-w01-1-600dpi-inalambrico-negro)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3134910/COO-MOU-W01-B_IMG_DEF.jpg?v=638974722691030000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8436624420030",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "4d8b920b",
+  "slug": "coolbox-gaming-raton-w01-1600dpi-inalambrico-negr-4d8b920b",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/3134910/COO-MOU-W01-B_IMG_DEF.jpg?v=638974722691030000"
+  ],
+  "precio_ref": 12.5,
+  "ref": "historial",
+  "descuento": 25,
+  "minimo_historico": true,
+  "visto": "2027-01-02T01:18:35.592998+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    12.5
+   ],
+   [
+    "2026-12-08",
+    12.87
+   ],
+   [
+    "2026-12-09",
+    12.5
+   ],
+   [
+    "2026-12-10",
+    13.06
+   ],
+   [
+    "2026-12-11",
+    12.87
+   ],
+   [
+    "2026-12-19",
+    12.5
+   ],
+   [
+    "2027-01-01",
     9.4
    ]
   ],
@@ -88103,48 +87926,6 @@
  },
  {
   "tienda": "TodoConsolas",
-  "id_tienda": "5056635625885",
-  "titulo": "Solarpunk PS5 (SP)",
-  "precio": 27.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=45079042132&a=1306523&m=106903",
-  "precio_antes": 33.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/270547-specific_photo1.jpg?20260617123746",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635625885",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "81aa3844",
-  "slug": "solarpunk-ps5-sp-81aa3844",
-  "fotos": [
-   "https://static.xtralife.com/conversions/5RC0-4YP4706772-fullhd_w1920_h1080_q75-ps5solarpunk-1781693907.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178772732/fee_1500_1500_png"
-  ],
-  "precio_ref": 33.95,
-  "ref": "pvp",
-  "descuento": 18,
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T13:18:31.736542+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    27.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 35.0
- },
- {
-  "tienda": "TodoConsolas",
   "id_tienda": "5056635617569",
   "titulo": "Wanderstop PS5 (SP)",
   "precio": 27.95,
@@ -88324,6 +88105,48 @@
    [
     "2026-12-04",
     26.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 35.0
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635625885",
+  "titulo": "Solarpunk PS5 (SP)",
+  "precio": 27.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=45079042132&a=1306523&m=106903",
+  "precio_antes": 33.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/270547-specific_photo1.jpg?20260617123746",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635625885",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "81aa3844",
+  "slug": "solarpunk-ps5-sp-81aa3844",
+  "fotos": [
+   "https://static.xtralife.com/conversions/5RC0-4YP4706772-fullhd_w1920_h1080_q75-ps5solarpunk-1781693907.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_178772732/fee_1500_1500_png"
+  ],
+  "precio_ref": 33.95,
+  "ref": "pvp",
+  "descuento": 18,
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T01:18:35.705753+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
+    27.95
    ]
   ],
   "ahorro": 6.0,
@@ -90257,42 +90080,6 @@
   "puntos": 33.2
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5056635609373",
-  "titulo": "Alan Wake 2 Deluxe Edition KD PS5 (SP)",
-  "precio": 29.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040555467&a=1306523&m=106903",
-  "precio_antes": 35.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/207647-specific_photo1.jpg?20260713163551",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5056635609373",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "9f0a60af",
-  "slug": "alan-wake-2-deluxe-edition-kd-ps5-sp-9f0a60af",
-  "fotos": [
-   "https://static.xtralife.com/conversions/PJC3-JM7P594286-fullhd_w1920_h1080_q75-alan-wake-ii-deluxe-ps5-portada-1731061604.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_141887095/fee_1500_1500_png"
-  ],
-  "precio_ref": 35.95,
-  "ref": "pvp",
-  "descuento": 17,
-  "minimo_historico": false,
-  "visto": "2027-01-01T13:18:31.723024+00:00",
-  "desde": "2026-12-14",
-  "historial": [
-   [
-    "2026-12-14",
-    29.95
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 33.1
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "94210",
   "titulo": "Broken Sword - Shadow of the Templars: Reforged",
@@ -90479,6 +90266,42 @@
   "historial": [
    [
     "2026-12-16",
+    29.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 33.1
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5056635609373",
+  "titulo": "Alan Wake 2 Deluxe Edition KD PS5 (SP)",
+  "precio": 29.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=41040555467&a=1306523&m=106903",
+  "precio_antes": 35.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/207647-specific_photo1.jpg?20260713163551",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5056635609373",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "9f0a60af",
+  "slug": "alan-wake-2-deluxe-edition-kd-ps5-sp-9f0a60af",
+  "fotos": [
+   "https://static.xtralife.com/conversions/PJC3-JM7P594286-fullhd_w1920_h1080_q75-alan-wake-ii-deluxe-ps5-portada-1731061604.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_141887095/fee_1500_1500_png"
+  ],
+  "precio_ref": 35.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "minimo_historico": false,
+  "visto": "2027-01-02T01:18:35.686966+00:00",
+  "desde": "2026-12-14",
+  "historial": [
+   [
+    "2026-12-14",
     29.95
    ]
   ],
@@ -90732,48 +90555,6 @@
   ],
   "ahorro": 8.04,
   "puntos": 33.0
- },
- {
-  "tienda": "Beep",
-  "id_tienda": "78397",
-  "titulo": "MONITOR GAMING TCL 25G54 25\" FHD (1920 X 1080), 5MS, 144HZ, HDMI, VGA, BLANCO",
-  "precio": 150.42,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-78397)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2F25g54-tcl-25g54-monitor-25-miniled--fhd-144hz)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4819875/25G54_IMG_DEF.jpg?v=639334905210800000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5901292529048",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "a5d40704",
-  "slug": "monitor-gaming-tcl-25g54-25-fhd-1920-x-1080-5ms-144hz-hdmi-v-a5d40704",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4819875/25G54_IMG_DEF.jpg?v=639334905210800000"
-  ],
-  "precio_ref": 169.41,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    169.41
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T23:32:54.874642+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    150.42
-   ]
-  ],
-  "ahorro": 18.99,
-  "puntos": 32.9
  },
  {
   "tienda": "Wakkap",
@@ -91389,53 +91170,6 @@
   "puntos": 32.1
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "90690",
-  "titulo": "Teclado Apex 3 TKL",
-  "precio": 54.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-90690)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fteclado-apex-3-tkl%2F90690)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/PJC3-YDRK544682-fullhd_w1920_h1080_q75-tecladoapex3tkl-1-1724398444.png",
-  "categoria": "Accesorios",
-  "plataforma": "PC",
-  "ean": "5707119044790",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ec8819df",
-  "slug": "teclado-apex-3-tkl-ec8819df",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4301500/64831_IMG_DEF.jpg?v=639342630892200000",
-   "https://pcbox.vteximg.com.br/arquivos/ids/4301500/64831_IMG_DEF.jpg?v=639342630892200000"
-  ],
-  "precio_ref": 63.79,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "Beep",
-    63.79
-   ],
-   [
-    "PCbox",
-    63.79
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T13:18:31.513996+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    54.99
-   ]
-  ],
-  "ahorro": 8.8,
-  "puntos": 32.0
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "3391892022568",
   "titulo": "Lego Brawls PS4 (SP)",
@@ -91616,6 +91350,53 @@
    ]
   ],
   "ahorro": 3.95,
+  "puntos": 32.0
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "90690",
+  "titulo": "Teclado Apex 3 TKL",
+  "precio": 54.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-90690)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fteclado-apex-3-tkl%2F90690)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/PJC3-YDRK544682-fullhd_w1920_h1080_q75-tecladoapex3tkl-1-1724398444.png",
+  "categoria": "Accesorios",
+  "plataforma": "PC",
+  "ean": "5707119044790",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ec8819df",
+  "slug": "teclado-apex-3-tkl-ec8819df",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/4301500/64831_IMG_DEF.jpg?v=639342630892200000",
+   "https://pcbox.vteximg.com.br/arquivos/ids/4301500/64831_IMG_DEF.jpg?v=639342630892200000"
+  ],
+  "precio_ref": 63.79,
+  "ref": "tienda",
+  "descuento": 14,
+  "tienda_ref": "PCbox",
+  "otras": [
+   [
+    "Beep",
+    63.79
+   ],
+   [
+    "PCbox",
+    63.79
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T01:18:35.398235+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    54.99
+   ]
+  ],
+  "ahorro": 8.8,
   "puntos": 32.0
  },
  {
@@ -91968,68 +91749,6 @@
    ]
   ],
   "ahorro": 5.36,
-  "puntos": 31.5
- },
- {
-  "tienda": "PCbox",
-  "id_tienda": "50955",
-  "titulo": "TOOQ Caja Semitorre Gaming Ragnärok, Negra Negro",
-  "precio": 52.36,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(341632)product(50247-50955)ttid(3)url(https%3A%2F%2Fwww.pcbox.com%2Fproduct%2Ftqgcc101-b-tooq-caja-semitorre-gaming-tqgcc101-b--ragn--rok--negra)",
-  "precio_antes": 52.36,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4856331/TQGCC101-B_IMG_DEF.jpg?v=639342256851600000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8433281013568",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "94412bb1",
-  "slug": "tooq-caja-semitorre-gaming-ragnarok-negra-negro-94412bb1",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4856331/TQGCC101-B_IMG_DEF.jpg?v=639342256851600000"
-  ],
-  "precio_ref": 60.83,
-  "ref": "tienda",
-  "descuento": 14,
-  "tienda_ref": "Beep",
-  "otras": [
-   [
-    "Beep",
-    60.83
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2027-01-01T23:32:54.853536+00:00",
-  "desde": "2027-01-01",
-  "historial": [
-   [
-    "2026-12-04",
-    53.7
-   ],
-   [
-    "2026-12-22",
-    52.36
-   ],
-   [
-    "2026-12-28",
-    54.24
-   ],
-   [
-    "2026-12-29",
-    54.1
-   ],
-   [
-    "2026-12-31",
-    60.83
-   ],
-   [
-    "2027-01-01",
-    52.36
-   ]
-  ],
-  "ahorro": 8.47,
   "puntos": 31.5
  },
  {
@@ -92661,48 +92380,6 @@
   "puntos": 30.7
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_64ee1d56a4669d0016a108d4",
-  "titulo": "Borderlands 3 - PS5 - Standard - UK",
-  "precio": 24.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998478352&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/60612f90a19e37183dda491c/borderlands-3-xbox-one.jpg",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "5026555431170",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ef234e24",
-  "slug": "borderlands-3-ps5-standard-uk-ef234e24",
-  "fotos": [
-   "https://static.xtralife.com/conversions/WJCQ-DXR3465748-fullhd_w1920_h1080_q75-ps5borderlands3ultimate-1698395418.png"
-  ],
-  "precio_ref": 29.95,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    29.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T13:18:31.669393+00:00",
-  "desde": "2027-01-01",
-  "historial": [
-   [
-    "2027-01-01",
-    24.9
-   ]
-  ],
-  "ahorro": 5.05,
-  "puntos": 30.6
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "102773",
   "titulo": "Figura Mega Man Luminasta SEGA 19cm",
@@ -92992,50 +92669,46 @@
   "puntos": 30.6
  },
  {
-  "tienda": "TodoConsolas",
-  "id_tienda": "8424365731003",
-  "titulo": "Polloliebre y El Tesoro de Barbapico PS5 (SP)",
-  "precio": 24.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=43487340788&a=1306523&m=106903",
-  "precio_antes": 29.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/254616-specific_photo1.jpg?20251217135051",
-  "categoria": "Videojuegos",
+  "tienda": "Wakkap",
+  "id_tienda": "pv_64ee1d56a4669d0016a108d4",
+  "titulo": "Borderlands 3 - PS5 - Standard - UK",
+  "precio": 24.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998478352&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/60612f90a19e37183dda491c/borderlands-3-xbox-one.jpg",
+  "categoria": "game",
   "plataforma": "PS5",
-  "ean": "8424365731003",
+  "ean": "5026555431170",
   "cupon": "",
   "manual": false,
   "envio_rapido": false,
   "envio_espana": false,
-  "clave": "0996ff2b",
-  "slug": "polloliebre-y-el-tesoro-de-barbapico-ps5-sp-0996ff2b",
+  "clave": "ef234e24",
+  "slug": "borderlands-3-ps5-standard-uk-ef234e24",
   "fotos": [
-   "https://static.xtralife.com/conversions/Y3C6-X7ZN678287-fullhd_w1920_h1080_q75-pollolibre-ps5-1765981666.png",
-   "https://assets.wakkap.com/image/6944425268470c9834e9ee4d/ps5-chickenhare-3d-esp.png"
+   "https://static.xtralife.com/conversions/WJCQ-DXR3465748-fullhd_w1920_h1080_q75-ps5borderlands3ultimate-1698395418.png"
   ],
   "precio_ref": 29.95,
-  "ref": "pvp",
+  "ref": "tienda",
   "descuento": 17,
+  "tienda_ref": "Xtralife",
   "otras": [
    [
-    "Wakkap",
-    27.9
-   ],
-   [
     "Xtralife",
-    39.99
+    29.95
    ]
   ],
   "minimo_historico": false,
-  "visto": "2027-01-01T13:18:31.734964+00:00",
-  "desde": "2026-12-08",
+  "visto": "2027-01-02T01:18:35.614017+00:00",
+  "desde": "2027-01-01",
   "historial": [
    [
-    "2026-12-08",
-    24.95
+    "2027-01-01",
+    24.9
    ]
   ],
-  "ahorro": 5.0,
-  "puntos": 30.5
+  "ahorro": 5.05,
+  "puntos": 30.6
  },
  {
   "tienda": "Xtralife",
@@ -94070,6 +93743,52 @@
   "puntos": 30.5
  },
  {
+  "tienda": "TodoConsolas",
+  "id_tienda": "8424365731003",
+  "titulo": "Polloliebre y El Tesoro de Barbapico PS5 (SP)",
+  "precio": 24.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=43487340788&a=1306523&m=106903",
+  "precio_antes": 29.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/254616-specific_photo1.jpg?20251217135051",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "8424365731003",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0996ff2b",
+  "slug": "polloliebre-y-el-tesoro-de-barbapico-ps5-sp-0996ff2b",
+  "fotos": [
+   "https://static.xtralife.com/conversions/Y3C6-X7ZN678287-fullhd_w1920_h1080_q75-pollolibre-ps5-1765981666.png",
+   "https://assets.wakkap.com/image/6944425268470c9834e9ee4d/ps5-chickenhare-3d-esp.png"
+  ],
+  "precio_ref": 29.95,
+  "ref": "pvp",
+  "descuento": 17,
+  "otras": [
+   [
+    "Wakkap",
+    27.9
+   ],
+   [
+    "Xtralife",
+    39.99
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T01:18:35.703631+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
+    24.95
+   ]
+  ],
+  "ahorro": 5.0,
+  "puntos": 30.5
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "62276",
   "titulo": "Consola Micro Player Retro Arcade Burger Time",
@@ -95019,48 +94738,6 @@
    ]
   ],
   "ahorro": 4.95,
-  "puntos": 30.3
- },
- {
-  "tienda": "Beep",
-  "id_tienda": "68737",
-  "titulo": "TORRE GAMING NZXT H5 FLOW RGB (2024) | ATX | NEGRA",
-  "precio": 119.44,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-68737)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fcc-h52fb-r1-caja-nzxt-h5-flow--2024--black-rgb-cc-h52fb-r1)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/3769640/CC-H52FB-R1_IMG_DEF.jpg?v=639343305706970000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5056547205878",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "2c20b997",
-  "slug": "torre-gaming-nzxt-h5-flow-rgb-2024-atx-negra-2c20b997",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/3769640/CC-H52FB-R1_IMG_DEF.jpg?v=639343305706970000"
-  ],
-  "precio_ref": 134.13,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    134.13
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T23:32:54.882450+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    119.44
-   ]
-  ],
-  "ahorro": 14.69,
   "puntos": 30.3
  },
  {
@@ -96176,48 +95853,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "65337",
-  "titulo": "Cartucho Evercade Jaleco Colección 1",
-  "precio": 24.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-65337)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcartucho-evercade-jaleco-coleccion-1%2F65337)",
-  "precio_antes": null,
-  "imagen": "https://static.xtralife.com/conversions/WJCQ-25M9279649-fullhd_w1920_h1080_q75-caruchojaleco01-1604500045.png",
-  "categoria": "Juegos",
-  "plataforma": "Retro",
-  "ean": "5060690792086",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "948ccf72",
-  "slug": "cartucho-evercade-jaleco-coleccion-1-948ccf72",
-  "fotos": [
-   "https://assets.wakkap.com/image/60803aa7360013000dc90b88/retsej1.jpeg"
-  ],
-  "precio_ref": 29.9,
-  "ref": "tienda",
-  "descuento": 16,
-  "tienda_ref": "Wakkap",
-  "otras": [
-   [
-    "Wakkap",
-    29.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T13:18:31.446873+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    24.99
-   ]
-  ],
-  "ahorro": 4.91,
-  "puntos": 28.4
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "63356",
   "titulo": "Assassin's Creed Valhalla",
   "precio": 24.99,
@@ -96467,6 +96102,48 @@
   "historial": [
    [
     "2026-12-07",
+    24.99
+   ]
+  ],
+  "ahorro": 4.91,
+  "puntos": 28.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "65337",
+  "titulo": "Cartucho Evercade Jaleco Colección 1",
+  "precio": 24.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-65337)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fcartucho-evercade-jaleco-coleccion-1%2F65337)",
+  "precio_antes": null,
+  "imagen": "https://static.xtralife.com/conversions/WJCQ-25M9279649-fullhd_w1920_h1080_q75-caruchojaleco01-1604500045.png",
+  "categoria": "Juegos",
+  "plataforma": "Retro",
+  "ean": "5060690792086",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "948ccf72",
+  "slug": "cartucho-evercade-jaleco-coleccion-1-948ccf72",
+  "fotos": [
+   "https://assets.wakkap.com/image/60803aa7360013000dc90b88/retsej1.jpeg"
+  ],
+  "precio_ref": 29.9,
+  "ref": "tienda",
+  "descuento": 16,
+  "tienda_ref": "Wakkap",
+  "otras": [
+   [
+    "Wakkap",
+    29.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T01:18:35.300965+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
     24.99
    ]
   ],
@@ -97146,6 +96823,98 @@
    ]
   ],
   "ahorro": 2.95,
+  "puntos": 27.5
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_63da6bb9886edc0015b50ea4",
+  "titulo": "WWI Verdun Western Front - PS5 - Standard",
+  "precio": 19.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998480113&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/60619d1fa19e37fe1497e8dc/ps4swvw.jpeg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "8720254990064",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e68de658",
+  "slug": "wwi-verdun-western-front-ps5-standard-e68de658",
+  "fotos": [
+   "https://images.todoconsolas.com/specific_photos/1600/264555-specific_photo1.jpg?20260409130344"
+  ],
+  "precio_ref": 23.95,
+  "ref": "tienda",
+  "descuento": 17,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    23.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2027-01-02T01:18:35.618605+00:00",
+  "desde": "2027-01-02",
+  "historial": [
+   [
+    "2026-12-09",
+    24.9
+   ],
+   [
+    "2027-01-02",
+    19.9
+   ]
+  ],
+  "ahorro": 4.05,
+  "puntos": 27.5
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_63da6b84329c677137e964ef",
+  "titulo": "WWI Tannenberg Eastern Front - PS5 - Standard",
+  "precio": 19.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998480117&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/60619d22a19e37fe1497e8dd/ps4swte.jpeg",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "8720254990071",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3073c26b",
+  "slug": "wwi-tannenberg-eastern-front-ps5-standard-3073c26b",
+  "fotos": [
+   "https://images.todoconsolas.com/specific_photos/1600/264554-specific_photo1.jpg?20260409125612"
+  ],
+  "precio_ref": 23.95,
+  "ref": "tienda",
+  "descuento": 17,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    23.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2027-01-02T01:18:35.618660+00:00",
+  "desde": "2027-01-02",
+  "historial": [
+   [
+    "2026-12-09",
+    24.9
+   ],
+   [
+    "2027-01-02",
+    19.9
+   ]
+  ],
+  "ahorro": 4.05,
   "puntos": 27.5
  },
  {
@@ -97871,56 +97640,6 @@
   "puntos": 26.8
  },
  {
-  "tienda": "Beep",
-  "id_tienda": "31716",
-  "titulo": "CAJA ATX GAMING NOX HUMMER NEMESIS BLANCA",
-  "precio": 60.75,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-31716)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fnxhummernmsswh-caja-atx-gaming-nox-hummer-nemesis-blanca)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4836439/NXHUMMERNMSSWH_IMG_DEF.jpg?v=639338356215900000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8436587973109",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "91bc0c6d",
-  "slug": "caja-atx-gaming-nox-hummer-nemesis-blanca-91bc0c6d",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4836439/NXHUMMERNMSSWH_IMG_DEF.jpg?v=639338356215900000"
-  ],
-  "precio_ref": 69.04,
-  "ref": "tienda",
-  "descuento": 12,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    69.04
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2027-01-01T17:18:42.668039+00:00",
-  "desde": "2026-12-18",
-  "historial": [
-   [
-    "2026-12-04",
-    65.27
-   ],
-   [
-    "2026-12-12",
-    65.33
-   ],
-   [
-    "2026-12-18",
-    60.75
-   ]
-  ],
-  "ahorro": 8.29,
-  "puntos": 26.7
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "65038",
   "titulo": "Figura POP! Takemura Cyberpunk 2077",
@@ -98563,48 +98282,6 @@
   ],
   "ahorro": 2.96,
   "puntos": 26.1
- },
- {
-  "tienda": "Beep",
-  "id_tienda": "78396",
-  "titulo": "MONITOR GAMING TCL 24G54 23.8\" FHD (1920 X 1080), 5MS, 100HZ, HDMI, VGA, BLANCO",
-  "precio": 112.54,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-78396)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2F24g54-tcl-24g54-monitor-24-miniled-fhd-100hz)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4616363/24G54_IMG_DEF.jpg?v=639293361115970000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "5901292529055",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "98fc684c",
-  "slug": "monitor-gaming-tcl-24g54-23-8-fhd-1920-x-1080-5ms-100hz-hdmi-98fc684c",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4864602/24G54_IMG_DEF.jpg?v=639343767071200000"
-  ],
-  "precio_ref": 124.7,
-  "ref": "tienda",
-  "descuento": 10,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    124.7
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T23:32:54.874159+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    112.54
-   ]
-  ],
-  "ahorro": 12.16,
-  "puntos": 25.8
  },
  {
   "tienda": "Xtralife",
@@ -100226,61 +99903,6 @@
   ],
   "ahorro": 5.0,
   "puntos": 25.1
- },
- {
-  "tienda": "Beep",
-  "id_tienda": "19520",
-  "titulo": "AURICULARES GAMING HIDITEC ERYS ARGB",
-  "precio": 24.55,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-19520)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fghe010003-auriculares-gaming-hiditec-erys-argb)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2341556/GHE010003_IMG_DEF.jpg?v=638799191481900000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "8436545692868",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "e7aa3442",
-  "slug": "auriculares-gaming-hiditec-erys-argb-e7aa3442",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/2341556/GHE010003_IMG_DEF.jpg?v=638799191481900000"
-  ],
-  "precio_ref": 28.83,
-  "ref": "historial",
-  "descuento": 15,
-  "minimo_historico": true,
-  "visto": "2027-01-01T13:18:31.657985+00:00",
-  "desde": "2027-01-01",
-  "historial": [
-   [
-    "2026-12-04",
-    31.05
-   ],
-   [
-    "2026-12-05",
-    26.61
-   ],
-   [
-    "2026-12-18",
-    24.55
-   ],
-   [
-    "2026-12-25",
-    32.32
-   ],
-   [
-    "2026-12-26",
-    31.05
-   ],
-   [
-    "2027-01-01",
-    24.55
-   ]
-  ],
-  "ahorro": 4.28,
-  "puntos": 25.0
  },
  {
   "tienda": "Xtralife",
@@ -101977,6 +101599,61 @@
    ]
   ],
   "ahorro": 4.95,
+  "puntos": 25.0
+ },
+ {
+  "tienda": "Beep",
+  "id_tienda": "19520",
+  "titulo": "AURICULARES GAMING HIDITEC ERYS ARGB",
+  "precio": 24.55,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-19520)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fghe010003-auriculares-gaming-hiditec-erys-argb)",
+  "precio_antes": null,
+  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/2341556/GHE010003_IMG_DEF.jpg?v=638799191481900000",
+  "categoria": "",
+  "plataforma": "",
+  "ean": "8436545692868",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "e7aa3442",
+  "slug": "auriculares-gaming-hiditec-erys-argb-e7aa3442",
+  "fotos": [
+   "https://pcbox.vteximg.com.br/arquivos/ids/2341556/GHE010003_IMG_DEF.jpg?v=638799191481900000"
+  ],
+  "precio_ref": 28.83,
+  "ref": "historial",
+  "descuento": 15,
+  "minimo_historico": true,
+  "visto": "2027-01-02T01:18:35.600360+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    31.05
+   ],
+   [
+    "2026-12-05",
+    26.61
+   ],
+   [
+    "2026-12-18",
+    24.55
+   ],
+   [
+    "2026-12-25",
+    32.32
+   ],
+   [
+    "2026-12-26",
+    31.05
+   ],
+   [
+    "2027-01-01",
+    24.55
+   ]
+  ],
+  "ahorro": 4.28,
   "puntos": 25.0
  },
  {
@@ -107200,7 +106877,7 @@
    ]
   ],
   "minimo_historico": false,
-  "visto": "2027-01-01T13:18:31.704792+00:00",
+  "visto": "2027-01-02T01:18:35.662375+00:00",
   "desde": "2027-01-01",
   "historial": [
    [
@@ -108293,48 +107970,6 @@
   ],
   "ahorro": 2.59,
   "puntos": 19.2
- },
- {
-  "tienda": "Beep",
-  "id_tienda": "31964",
-  "titulo": "BASE DE REFRIGERACION PARA PORTATILES GAMING CONCEPTRONIC HASTA 17\" 6 VENTILADORES LUZ RBG",
-  "precio": 37.5,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(347347)product(51903-31964)ttid(3)url(https%3A%2F%2Fwww.beep.es%2Fproduct%2Fthyia01b-base-de-refrigeracion-para-portatiles-gaming-conceptronic--hasta-17--6)",
-  "precio_antes": null,
-  "imagen": "https://pcbox.vteximg.com.br/arquivos/ids/4772008/THYIA01B_IMG_DEF.jpg?v=639323208293270000",
-  "categoria": "",
-  "plataforma": "",
-  "ean": "4015867225615",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c8b3ec69",
-  "slug": "base-de-refrigeracion-para-portatiles-gaming-conceptronic-ha-c8b3ec69",
-  "fotos": [
-   "https://pcbox.vteximg.com.br/arquivos/ids/4772008/THYIA01B_IMG_DEF.jpg?v=639323208293270000"
-  ],
-  "precio_ref": 42.11,
-  "ref": "tienda",
-  "descuento": 11,
-  "tienda_ref": "PCbox",
-  "otras": [
-   [
-    "PCbox",
-    42.11
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T17:18:42.655218+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    37.5
-   ]
-  ],
-  "ahorro": 4.61,
-  "puntos": 19.0
  },
  {
   "tienda": "Wakkap",
