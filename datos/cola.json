@@ -19878,53 +19878,6 @@
   "puntos": 97.7
  },
  {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_6aa9629d4e68165815feae18",
-  "titulo": "The Walking Dead Streets of Survival - PS5 - Standard",
-  "precio": 19.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998489015&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/6aa961c34e68165815feadf9/twd-sos-deluxe-2d-packshot-nsw-pegi.png",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "5061125540050",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "680d4cd3",
-  "slug": "the-walking-dead-streets-of-survival-ps5-standard-680d4cd3",
-  "fotos": [
-   "https://static.xtralife.com/conversions/4MC2-P9YQ720573-fullhd_w1920_h1080_q75-ps5walkingdead-1789646215.png",
-   "https://images.todoconsolas.com/specific_photos/1600/278084-specific_photo1.jpg?20260915090843"
-  ],
-  "precio_ref": 31.95,
-  "ref": "tienda",
-  "descuento": 38,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "TodoConsolas",
-    31.95
-   ],
-   [
-    "Xtralife",
-    31.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T23:32:54.962883+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    19.9
-   ]
-  ],
-  "ahorro": 12.05,
-  "puntos": 97.6
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "78644",
   "titulo": "Noob: The Factionless",
@@ -20424,6 +20377,53 @@
    ]
   ],
   "ahorro": 13.0,
+  "puntos": 97.6
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_6aa9629d4e68165815feae18",
+  "titulo": "The Walking Dead Streets of Survival - PS5 - Standard",
+  "precio": 19.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998489015&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/6aa961c34e68165815feadf9/twd-sos-deluxe-2d-packshot-nsw-pegi.png",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "5061125540050",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "680d4cd3",
+  "slug": "the-walking-dead-streets-of-survival-ps5-standard-680d4cd3",
+  "fotos": [
+   "https://static.xtralife.com/conversions/4MC2-P9YQ720573-fullhd_w1920_h1080_q75-ps5walkingdead-1789646215.png",
+   "https://images.todoconsolas.com/specific_photos/1600/278084-specific_photo1.jpg?20260915090843"
+  ],
+  "precio_ref": 31.95,
+  "ref": "tienda",
+  "descuento": 38,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "TodoConsolas",
+    31.95
+   ],
+   [
+    "Xtralife",
+    31.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T11:33:23.933777+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    19.9
+   ]
+  ],
+  "ahorro": 12.05,
   "puntos": 97.6
  },
  {
@@ -23677,6 +23677,38 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "68080",
+  "titulo": "Los Pitufos Operación Vilhoja Edición Collector",
+  "precio": 52.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-68080)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flos-pitufos-operacion-vilhoja-edicion-collector%2F68080)",
+  "precio_antes": 74.95,
+  "imagen": "https://static.xtralife.com/conversions/60CY-5Q17339925-fullhd_w1920_h1080_q75-switchpitufoscoleccionista-1626172884.png",
+  "categoria": "Juegos",
+  "plataforma": "Switch",
+  "ean": "3760156488677",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "f630a67a",
+  "slug": "los-pitufos-operacion-vilhoja-edicion-collector-f630a67a",
+  "precio_ref": 74.95,
+  "ref": "pvp",
+  "descuento": 29,
+  "minimo_historico": false,
+  "visto": "2027-01-02T08:03:25.261026+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    52.95
+   ]
+  ],
+  "ahorro": 22.0,
+  "puntos": 90.9
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "108191",
   "titulo": "Mando DualSense Blue Starlight  V2",
   "precio": 54.95,
@@ -23710,7 +23742,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2027-01-01T23:32:54.763636+00:00",
+  "visto": "2027-01-02T11:33:23.784677+00:00",
   "desde": "2027-01-01",
   "historial": [
    [
@@ -23755,7 +23787,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2027-01-01T23:32:54.764190+00:00",
+  "visto": "2027-01-02T11:33:23.785087+00:00",
   "desde": "2027-01-01",
   "historial": [
    [
@@ -23800,7 +23832,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2027-01-01T23:32:54.766516+00:00",
+  "visto": "2027-01-02T11:33:23.786784+00:00",
   "desde": "2027-01-01",
   "historial": [
    [
@@ -23850,7 +23882,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2027-01-01T23:32:54.766605+00:00",
+  "visto": "2027-01-02T11:33:23.786850+00:00",
   "desde": "2027-01-01",
   "historial": [
    [
@@ -23900,7 +23932,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2027-01-01T23:32:54.766667+00:00",
+  "visto": "2027-01-02T11:33:23.786913+00:00",
   "desde": "2027-01-01",
   "historial": [
    [
@@ -23910,38 +23942,6 @@
    [
     "2027-01-01",
     54.95
-   ]
-  ],
-  "ahorro": 22.0,
-  "puntos": 90.9
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "68080",
-  "titulo": "Los Pitufos Operación Vilhoja Edición Collector",
-  "precio": 52.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-68080)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Flos-pitufos-operacion-vilhoja-edicion-collector%2F68080)",
-  "precio_antes": 74.95,
-  "imagen": "https://static.xtralife.com/conversions/60CY-5Q17339925-fullhd_w1920_h1080_q75-switchpitufoscoleccionista-1626172884.png",
-  "categoria": "Juegos",
-  "plataforma": "Switch",
-  "ean": "3760156488677",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "f630a67a",
-  "slug": "los-pitufos-operacion-vilhoja-edicion-collector-f630a67a",
-  "precio_ref": 74.95,
-  "ref": "pvp",
-  "descuento": 29,
-  "minimo_historico": false,
-  "visto": "2027-01-02T08:03:25.261026+00:00",
-  "desde": "2026-12-04",
-  "historial": [
-   [
-    "2026-12-04",
-    52.95
    ]
   ],
   "ahorro": 22.0,
@@ -26640,48 +26640,6 @@
  },
  {
   "tienda": "Wakkap",
-  "id_tienda": "pv_672a039503b6e7001607a4a6",
-  "titulo": "Sniper Elite Resistance - PS5 - Standard",
-  "precio": 39.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998485768&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/672a039503b6e7001607a4a5/ser-ps5-2d-pegi.png",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "5056208825070",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "11620c6d",
-  "slug": "sniper-elite-resistance-ps5-standard-11620c6d",
-  "fotos": [
-   "https://static.xtralife.com/conversions/NMCQ-KM9X593033-fullhd_w1920_h1080_q75-sniper-elite-resistance-ps5-portada-1730797170.png"
-  ],
-  "precio_ref": 56.95,
-  "ref": "tienda",
-  "descuento": 30,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    56.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T23:32:54.940830+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    39.9
-   ]
-  ],
-  "ahorro": 17.05,
-  "puntos": 86.8
- },
- {
-  "tienda": "Wakkap",
   "id_tienda": "pv_661f9a1a8989f551a637e134",
   "titulo": "Monster Hunter Stories Collection - PS4 - Standard",
   "precio": 39.9,
@@ -26712,6 +26670,48 @@
   ],
   "minimo_historico": false,
   "visto": "2027-01-02T08:03:25.593450+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    39.9
+   ]
+  ],
+  "ahorro": 17.05,
+  "puntos": 86.8
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_672a039503b6e7001607a4a6",
+  "titulo": "Sniper Elite Resistance - PS5 - Standard",
+  "precio": 39.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998485768&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/672a039503b6e7001607a4a5/ser-ps5-2d-pegi.png",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "5056208825070",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "11620c6d",
+  "slug": "sniper-elite-resistance-ps5-standard-11620c6d",
+  "fotos": [
+   "https://static.xtralife.com/conversions/NMCQ-KM9X593033-fullhd_w1920_h1080_q75-sniper-elite-resistance-ps5-portada-1730797170.png"
+  ],
+  "precio_ref": 56.95,
+  "ref": "tienda",
+  "descuento": 30,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    56.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T11:33:23.917302+00:00",
   "desde": "2026-12-09",
   "historial": [
    [
@@ -33752,51 +33752,6 @@
  },
  {
   "tienda": "Xtralife",
-  "id_tienda": "109673",
-  "titulo": "Mando DualSense Chroma Indigo",
-  "precio": 59.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-109673)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-dualsense-chroma-indigo%2F109673)",
-  "precio_antes": 79.99,
-  "imagen": "https://static.xtralife.com/conversions/7DC7-JR6K631618-fullhd_w1920_h1080_q75-dualsense-indigo-hero-1-1738081889.png",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "0711719023814",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "5b697200",
-  "slug": "mando-dualsense-chroma-indigo-5b697200",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_149728294/fee_1500_1500_png"
-  ],
-  "precio_ref": 79.99,
-  "ref": "pvp",
-  "descuento": 25,
-  "otras": [
-   [
-    "MediaMarkt",
-    59.99
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2027-01-01T23:32:54.774573+00:00",
-  "desde": "2027-01-01",
-  "historial": [
-   [
-    "2026-12-04",
-    79.99
-   ],
-   [
-    "2027-01-01",
-    59.95
-   ]
-  ],
-  "ahorro": 20.04,
-  "puntos": 76.2
- },
- {
-  "tienda": "Xtralife",
   "id_tienda": "105341",
   "titulo": "NBA 2K26 - Imp UK",
   "precio": 59.95,
@@ -33899,6 +33854,51 @@
    ]
   ],
   "ahorro": 20.05,
+  "puntos": 76.2
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "109673",
+  "titulo": "Mando DualSense Chroma Indigo",
+  "precio": 59.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-109673)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-dualsense-chroma-indigo%2F109673)",
+  "precio_antes": 79.99,
+  "imagen": "https://static.xtralife.com/conversions/7DC7-JR6K631618-fullhd_w1920_h1080_q75-dualsense-indigo-hero-1-1738081889.png",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "0711719023814",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "5b697200",
+  "slug": "mando-dualsense-chroma-indigo-5b697200",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_149728294/fee_1500_1500_png"
+  ],
+  "precio_ref": 79.99,
+  "ref": "pvp",
+  "descuento": 25,
+  "otras": [
+   [
+    "MediaMarkt",
+    59.99
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2027-01-02T11:33:23.792642+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    79.99
+   ],
+   [
+    "2027-01-01",
+    59.95
+   ]
+  ],
+  "ahorro": 20.04,
   "puntos": 76.2
  },
  {
@@ -36806,156 +36806,6 @@
   "puntos": 73.7
  },
  {
-  "tienda": "Xtralife",
-  "id_tienda": "108029",
-  "titulo": "Mando DualSense Midnight Black V3",
-  "precio": 54.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108029)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-dualsense-midnight-black-v3%2F108029)",
-  "precio_antes": 72.95,
-  "imagen": "https://static.xtralife.com/conversions/D9CQ-440Z647018-fullhd_w1920_h1080_q75-mando-dualsense-midnight-black-v2-portada-1748354591.png",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "0711719022374",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "c64736bb",
-  "slug": "mando-dualsense-midnight-black-v3-c64736bb",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166121588/fee_1500_1500_png",
-   "https://assets.wakkap.com/image/60a4e260aec70f000d9f6d10/ps5awmb.jpeg"
-  ],
-  "precio_ref": 72.95,
-  "ref": "pvp",
-  "descuento": 25,
-  "otras": [
-   [
-    "MediaMarkt",
-    54.99
-   ],
-   [
-    "TodoConsolas",
-    72.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2027-01-01T23:32:54.762763+00:00",
-  "desde": "2027-01-01",
-  "historial": [
-   [
-    "2026-12-04",
-    72.95
-   ],
-   [
-    "2027-01-01",
-    54.95
-   ]
-  ],
-  "ahorro": 18.0,
-  "puntos": 73.6
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "108564",
-  "titulo": "Mando DualSense Inalámbrico Blanco",
-  "precio": 54.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108564)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-inalambrico-dualsense-white%2F108564)",
-  "precio_antes": 72.95,
-  "imagen": "https://static.xtralife.com/conversions/JQCP-55R9256948-fullhd_w1920_h1080_q75-ps5dualshock501-1586347280.png",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "0711719022756",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "73730f69",
-  "slug": "mando-dualsense-inalambrico-blanco-73730f69",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166121632/fee_1500_1500_png",
-   "https://images.todoconsolas.com/specific_photos/1600/266428-specific_photo1.jpg?20260429103552"
-  ],
-  "precio_ref": 72.95,
-  "ref": "pvp",
-  "descuento": 25,
-  "otras": [
-   [
-    "MediaMarkt",
-    54.99
-   ],
-   [
-    "TodoConsolas",
-    72.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2027-01-01T23:32:54.766471+00:00",
-  "desde": "2027-01-01",
-  "historial": [
-   [
-    "2026-12-04",
-    72.95
-   ],
-   [
-    "2027-01-01",
-    54.95
-   ]
-  ],
-  "ahorro": 18.0,
-  "puntos": 73.6
- },
- {
-  "tienda": "Xtralife",
-  "id_tienda": "109422",
-  "titulo": "Mando Inalámbico DualSense Midnight Black + Cable USB para PC",
-  "precio": 54.95,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-109422)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-inalambico-dualsense-midnight-black-cable-usb-para-pc%2F109422)",
-  "precio_antes": 72.95,
-  "imagen": "https://static.xtralife.com/conversions/3MC2-WWDR691535-fullhd_w1920_h1080_q75-mandodualsensenegropc-1772640295.png",
-  "categoria": "Accesorios",
-  "plataforma": "PS5",
-  "ean": "0711719025962",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "db9a04b8",
-  "slug": "mando-inalambico-dualsense-midnight-black-cable-usb-para-pc-db9a04b8",
-  "fotos": [
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172355200/fee_1500_1500_png",
-   "https://images.todoconsolas.com/specific_photos/1600/260468-specific_photo1.jpg?20260304092855"
-  ],
-  "precio_ref": 72.95,
-  "ref": "pvp",
-  "descuento": 25,
-  "otras": [
-   [
-    "MediaMarkt",
-    54.99
-   ],
-   [
-    "TodoConsolas",
-    72.95
-   ]
-  ],
-  "minimo_historico": true,
-  "visto": "2027-01-01T23:32:54.773945+00:00",
-  "desde": "2027-01-01",
-  "historial": [
-   [
-    "2026-12-04",
-    72.95
-   ],
-   [
-    "2027-01-01",
-    54.95
-   ]
-  ],
-  "ahorro": 18.0,
-  "puntos": 73.6
- },
- {
   "tienda": "MediaMarkt",
   "id_tienda": "1609990",
   "titulo": "Mando PS5 - Sony Dualsense V2, Para PlayStation 5, Bluetooth, Retroalimentación háptica, Blanco",
@@ -37012,6 +36862,156 @@
    [
     "2027-01-01",
     54.99
+   ]
+  ],
+  "ahorro": 18.0,
+  "puntos": 73.6
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "108029",
+  "titulo": "Mando DualSense Midnight Black V3",
+  "precio": 54.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108029)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-dualsense-midnight-black-v3%2F108029)",
+  "precio_antes": 72.95,
+  "imagen": "https://static.xtralife.com/conversions/D9CQ-440Z647018-fullhd_w1920_h1080_q75-mando-dualsense-midnight-black-v2-portada-1748354591.png",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "0711719022374",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "c64736bb",
+  "slug": "mando-dualsense-midnight-black-v3-c64736bb",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166121588/fee_1500_1500_png",
+   "https://assets.wakkap.com/image/60a4e260aec70f000d9f6d10/ps5awmb.jpeg"
+  ],
+  "precio_ref": 72.95,
+  "ref": "pvp",
+  "descuento": 25,
+  "otras": [
+   [
+    "MediaMarkt",
+    54.99
+   ],
+   [
+    "TodoConsolas",
+    72.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2027-01-02T11:33:23.784040+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    72.95
+   ],
+   [
+    "2027-01-01",
+    54.95
+   ]
+  ],
+  "ahorro": 18.0,
+  "puntos": 73.6
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "108564",
+  "titulo": "Mando DualSense Inalámbrico Blanco",
+  "precio": 54.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-108564)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-inalambrico-dualsense-white%2F108564)",
+  "precio_antes": 72.95,
+  "imagen": "https://static.xtralife.com/conversions/JQCP-55R9256948-fullhd_w1920_h1080_q75-ps5dualshock501-1586347280.png",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "0711719022756",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "73730f69",
+  "slug": "mando-dualsense-inalambrico-blanco-73730f69",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_166121632/fee_1500_1500_png",
+   "https://images.todoconsolas.com/specific_photos/1600/266428-specific_photo1.jpg?20260429103552"
+  ],
+  "precio_ref": 72.95,
+  "ref": "pvp",
+  "descuento": 25,
+  "otras": [
+   [
+    "MediaMarkt",
+    54.99
+   ],
+   [
+    "TodoConsolas",
+    72.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2027-01-02T11:33:23.786752+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    72.95
+   ],
+   [
+    "2027-01-01",
+    54.95
+   ]
+  ],
+  "ahorro": 18.0,
+  "puntos": 73.6
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "109422",
+  "titulo": "Mando Inalámbico DualSense Midnight Black + Cable USB para PC",
+  "precio": 54.95,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-109422)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fmando-inalambico-dualsense-midnight-black-cable-usb-para-pc%2F109422)",
+  "precio_antes": 72.95,
+  "imagen": "https://static.xtralife.com/conversions/3MC2-WWDR691535-fullhd_w1920_h1080_q75-mandodualsensenegropc-1772640295.png",
+  "categoria": "Accesorios",
+  "plataforma": "PS5",
+  "ean": "0711719025962",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "db9a04b8",
+  "slug": "mando-inalambico-dualsense-midnight-black-cable-usb-para-pc-db9a04b8",
+  "fotos": [
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_172355200/fee_1500_1500_png",
+   "https://images.todoconsolas.com/specific_photos/1600/260468-specific_photo1.jpg?20260304092855"
+  ],
+  "precio_ref": 72.95,
+  "ref": "pvp",
+  "descuento": 25,
+  "otras": [
+   [
+    "MediaMarkt",
+    54.99
+   ],
+   [
+    "TodoConsolas",
+    72.95
+   ]
+  ],
+  "minimo_historico": true,
+  "visto": "2027-01-02T11:33:23.792206+00:00",
+  "desde": "2027-01-01",
+  "historial": [
+   [
+    "2026-12-04",
+    72.95
+   ],
+   [
+    "2027-01-01",
+    54.95
    ]
   ],
   "ahorro": 18.0,
@@ -46536,7 +46536,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2027-01-01T23:32:54.766212+00:00",
+  "visto": "2027-01-02T11:33:23.786563+00:00",
   "desde": "2027-01-01",
   "historial": [
    [
@@ -46586,7 +46586,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2027-01-01T23:32:54.766257+00:00",
+  "visto": "2027-01-02T11:33:23.786596+00:00",
   "desde": "2027-01-01",
   "historial": [
    [
@@ -46636,7 +46636,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2027-01-01T23:32:54.766323+00:00",
+  "visto": "2027-01-02T11:33:23.786642+00:00",
   "desde": "2027-01-01",
   "historial": [
    [
@@ -48023,6 +48023,48 @@
   "puntos": 63.7
  },
  {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_668d1c02bf6c8f00165a48f1",
+  "titulo": "Bloodrayne: Revamped Limited Run #432 - PS4 - Standard - USA",
+  "precio": 59.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998485195&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/668d1c01bf6c8f00165a48f0/bloodrayne-revamped-limited-run-432-import.webp",
+  "categoria": "game",
+  "plataforma": "PS4",
+  "ean": "0819976027719",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "3017261e",
+  "slug": "bloodrayne-revamped-limited-run-432-ps4-standard-usa-3017261e",
+  "fotos": [
+   "https://static.xtralife.com/conversions/QJCW-JK6P587536-fullhd_w1920_h1080_q75-bloodrayne-revamped-limited-run-432-import-cover-1728571004.png"
+  ],
+  "precio_ref": 76.95,
+  "ref": "tienda",
+  "descuento": 22,
+  "tienda_ref": "Xtralife",
+  "otras": [
+   [
+    "Xtralife",
+    76.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T08:03:25.595404+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    59.9
+   ]
+  ],
+  "ahorro": 17.05,
+  "puntos": 63.6
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "108568",
   "titulo": "Mando inalámbrico DualSense® CHROMA PEARL",
@@ -48052,7 +48094,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2027-01-01T23:32:54.766560+00:00",
+  "visto": "2027-01-02T11:33:23.786815+00:00",
   "desde": "2027-01-01",
   "historial": [
    [
@@ -48097,7 +48139,7 @@
    ]
   ],
   "minimo_historico": true,
-  "visto": "2027-01-01T23:32:54.780664+00:00",
+  "visto": "2027-01-02T11:33:23.797177+00:00",
   "desde": "2027-01-01",
   "historial": [
    [
@@ -48110,48 +48152,6 @@
    ]
   ],
   "ahorro": 17.0,
-  "puntos": 63.6
- },
- {
-  "tienda": "Wakkap",
-  "id_tienda": "pv_668d1c02bf6c8f00165a48f1",
-  "titulo": "Bloodrayne: Revamped Limited Run #432 - PS4 - Standard - USA",
-  "precio": 59.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998485195&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/668d1c01bf6c8f00165a48f0/bloodrayne-revamped-limited-run-432-import.webp",
-  "categoria": "game",
-  "plataforma": "PS4",
-  "ean": "0819976027719",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "3017261e",
-  "slug": "bloodrayne-revamped-limited-run-432-ps4-standard-usa-3017261e",
-  "fotos": [
-   "https://static.xtralife.com/conversions/QJCW-JK6P587536-fullhd_w1920_h1080_q75-bloodrayne-revamped-limited-run-432-import-cover-1728571004.png"
-  ],
-  "precio_ref": 76.95,
-  "ref": "tienda",
-  "descuento": 22,
-  "tienda_ref": "Xtralife",
-  "otras": [
-   [
-    "Xtralife",
-    76.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-02T08:03:25.595404+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    59.9
-   ]
-  ],
-  "ahorro": 17.05,
   "puntos": 63.6
  },
  {
@@ -89577,53 +89577,6 @@
  },
  {
   "tienda": "Wakkap",
-  "id_tienda": "pv_6aa96443ec63255f5d32f6c1",
-  "titulo": "Warrior Cats Clans of the Forest - PS5 - Standard",
-  "precio": 29.9,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998489020&a=1306523&m=17091",
-  "precio_antes": null,
-  "imagen": "https://assets.wakkap.com/image/6aa963ce7af15d3ae6599e60/wc-cotf-deluxe-2d-packshot-nsw-pegi.png",
-  "categoria": "game",
-  "plataforma": "PS5",
-  "ean": "5061125540302",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "75acf4fd",
-  "slug": "warrior-cats-clans-of-the-forest-ps5-standard-75acf4fd",
-  "fotos": [
-   "https://static.xtralife.com/conversions/98C0-XD20720613-fullhd_w1920_h1080_q75-ps5warriorcats-1789654133.png",
-   "https://images.todoconsolas.com/specific_photos/1600/278088-specific_photo1.jpg?20260915092215"
-  ],
-  "precio_ref": 35.95,
-  "ref": "tienda",
-  "descuento": 17,
-  "tienda_ref": "TodoConsolas",
-  "otras": [
-   [
-    "TodoConsolas",
-    35.95
-   ],
-   [
-    "Xtralife",
-    36.95
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-01T23:32:54.962931+00:00",
-  "desde": "2026-12-09",
-  "historial": [
-   [
-    "2026-12-09",
-    29.9
-   ]
-  ],
-  "ahorro": 6.05,
-  "puntos": 33.2
- },
- {
-  "tienda": "Wakkap",
   "id_tienda": "pv_699f0060ab700061bf5b6d27",
   "titulo": "Kingdom Come Deliverance Royal Edition - PS5 - Standard",
   "precio": 29.9,
@@ -89747,6 +89700,53 @@
   ],
   "minimo_historico": false,
   "visto": "2027-01-02T11:18:23.028216+00:00",
+  "desde": "2026-12-09",
+  "historial": [
+   [
+    "2026-12-09",
+    29.9
+   ]
+  ],
+  "ahorro": 6.05,
+  "puntos": 33.2
+ },
+ {
+  "tienda": "Wakkap",
+  "id_tienda": "pv_6aa96443ec63255f5d32f6c1",
+  "titulo": "Warrior Cats Clans of the Forest - PS5 - Standard",
+  "precio": 29.9,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=46998489020&a=1306523&m=17091",
+  "precio_antes": null,
+  "imagen": "https://assets.wakkap.com/image/6aa963ce7af15d3ae6599e60/wc-cotf-deluxe-2d-packshot-nsw-pegi.png",
+  "categoria": "game",
+  "plataforma": "PS5",
+  "ean": "5061125540302",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "75acf4fd",
+  "slug": "warrior-cats-clans-of-the-forest-ps5-standard-75acf4fd",
+  "fotos": [
+   "https://static.xtralife.com/conversions/98C0-XD20720613-fullhd_w1920_h1080_q75-ps5warriorcats-1789654133.png",
+   "https://images.todoconsolas.com/specific_photos/1600/278088-specific_photo1.jpg?20260915092215"
+  ],
+  "precio_ref": 35.95,
+  "ref": "tienda",
+  "descuento": 17,
+  "tienda_ref": "TodoConsolas",
+  "otras": [
+   [
+    "TodoConsolas",
+    35.95
+   ],
+   [
+    "Xtralife",
+    36.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T11:33:23.933813+00:00",
   "desde": "2026-12-09",
   "historial": [
    [
