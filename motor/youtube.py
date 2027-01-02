@@ -65,7 +65,8 @@ def enviar(v: dict, chat: str) -> bool:
     base = f"https://api.telegram.org/bot{config.TOKEN}"
     botones = {"inline_keyboard": [[{"text": "▶️ Ver en YouTube", "url": v["enlace"]}],
                                    [{"text": "🔔 Suscribirme", "url": f"https://www.youtube.com/channel/{CANAL_ID}?sub_confirmation=1"}]]}
-    datos = {"chat_id": chat, "parse_mode": "HTML", "reply_markup": json.dumps(botones)}
+    datos = {"chat_id": chat, "parse_mode": "HTML", "reply_markup": json.dumps(botones),
+             "disable_notification": "true"}   # sin sonido (2-ene-2027)
     miniatura = f"https://i.ytimg.com/vi/{v['id']}/{'hqdefault' if v['short'] else 'maxresdefault'}.jpg"
     r = requests.post(f"{base}/sendPhoto", data={**datos, "photo": miniatura, "caption": texto(v)}, timeout=40)
     if r.ok:

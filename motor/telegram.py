@@ -169,6 +169,8 @@ def mandar_foto(datos: dict, urls: list[str], texto: str) -> bool:
     puede, la bajamos y la subimos. Sin foto no se manda nada (petición 22-dic-2026)."""
     base = f"https://api.telegram.org/bot{config.TOKEN}"
     datos = {**datos, "caption": texto, "parse_mode": "HTML"}
+    if datos.get("chat_id") == config.CANAL:  # en el principal, sin sonido salvo que quien llama diga otra cosa
+        datos.setdefault("disable_notification", "true")
     for u in urls:
         r = requests.post(f"{base}/sendPhoto", data={**datos, "photo": u}, timeout=40)
         if r.ok:
@@ -186,10 +188,16 @@ def mandar_foto(datos: dict, urls: list[str], texto: str) -> bool:
     return False
 
 
+def sin_sonido(c: dict, chat: str) -> bool:
+    """En el canal principal solo suenan los chollos con mucha rebaja y los que manda el equipo a mano."""
+    return chat == config.CANAL and not c.get("manual") and (c.get("descuento") or 0) < config.DESCUENTO_CON_SONIDO
+
+
 def enviar(c: dict, chat: str) -> bool:
     base = f"https://api.telegram.org/bot{config.TOKEN}"
     texto = texto_post(c)
-    datos = {"chat_id": chat, "reply_markup": json.dumps(teclado(c))}
+    datos = {"chat_id": chat, "reply_markup": json.dumps(teclado(c)),
+             "disable_notification": "true" if sin_sonido(c, chat) else "false"}
     try:  # tarjeta generada: logo, foto, tienda y precio
         png = tarjeta.generar(c)
         r = requests.post(f"{base}/sendPhoto", data={**datos, "caption": texto, "parse_mode": "HTML"},
@@ -227,7 +235,7 @@ def publicar_gratis(j: dict) -> bool:
     botones = json.dumps({"inline_keyboard": [
         [{"text": "🎁 Conseguir gratis", "url": j["url"]}],
         [{"text": "🗺️ Todos los juegos gratis", "url": f"{config.DOMINIO}/juegos-gratis/"}]]})
-    return mandar_foto({"chat_id": chat, "reply_markup": botones}, [j["imagen"]] if j.get("imagen") else [], texto_gratis(j))
+    return mandar_foto({"chat_id": chat, "reply_markup": botones, "disable_notification": "false"}, [j["imagen"]] if j.get("imagen") else [], texto_gratis(j))
 
 
 def publicar_semana(lista: list[dict]) -> bool:

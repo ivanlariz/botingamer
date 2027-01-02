@@ -121,7 +121,8 @@ ZONA = "Europe/Madrid"
 HORA_INICIO = 9      # primera hora en la que se publica
 HORA_FIN = 24        # se publica hasta medianoche; de 0 a 9 descansa
 MAX_POR_PASADA = 1   # la pasada es cada 15 min -> hasta 4 posts/hora (~56 al día)
-CHOLLOS_DIA = 42     # chollos al día en el canal principal; con stock, vídeos y gratis ≈ 50 posts
+CHOLLOS_DIA = 20     # chollos al día en el canal principal (antes 42; 2-ene-2027: muchas bajas y la mitad de vistas por post)
+DESCUENTO_CON_SONIDO = 65   # en el principal, los chollos con menos rebaja llegan sin sonido (2-ene-2027)
 DESCUENTO_MINIMO = 15        # % de rebaja respecto al precio de referencia
 # AliExpress mide la rebaja contra su mínimo de 30 días (el «antes» legal), que rara vez baja un 15 %:
 # con un 10 % entran más (14-dic-2026: es la tienda que mejor convierte)
