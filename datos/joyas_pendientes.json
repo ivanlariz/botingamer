@@ -1,5 +1,35 @@
 [
  {
+  "id": "pv_6a32619e538f4f67397bc09b",
+  "tipo": "stock",
+  "canal": "principal",
+  "nombre": "Dynasty Warriors 3 Complete Edition Remastered - PS5 - Asia",
+  "precio": 59.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=46998488653&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/image/6a32617503098c64f53a874d/dynasty-warriors-3-complete-edition-remastered-multilanguage-cov-892151-7.webp",
+  "etiquetas": [
+   "Importación Asia"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
+  "id": "variant_01M90MV3DV81XG3SC6ZQ7QNKC2",
+  "tipo": "stock",
+  "canal": "principal",
+  "nombre": "Mando Dualsense Gran Turismo Edicion Limitada - PlayStation 5",
+  "precio": 84.9,
+  "stock": true,
+  "url": "https://www.awin1.com/pclick.php?p=47056596491&a=1306523&m=17091",
+  "imagen": "https://assets.wakkap.com/ps5adgt-01M90MTYDJAN12S5GX9W9EX72B.jpg",
+  "etiquetas": [
+   "Edición limitada"
+  ],
+  "retro": false,
+  "principal_tambien": false
+ },
+ {
   "id": "variant_01MA2GY27EAY31PNEKYM4P6DZ8",
   "tipo": "nueva",
   "canal": "principal",
@@ -395,50 +425,5 @@
   "retro": false,
   "principal_tambien": false,
   "antes": 79.9
- },
- {
-  "id": "pv_67fcf120251f7b9f8a4eba28",
-  "tipo": "stock",
-  "canal": "principal",
-  "nombre": "Pico Park 1 + 2 - NSW - Japan",
-  "precio": 34.9,
-  "stock": true,
-  "url": "https://www.awin1.com/pclick.php?p=46998486414&a=1306523&m=17091",
-  "imagen": "https://assets.wakkap.com/image/67fcf120251f7b9f8a4eba27/pico-park-1-2-multilanguage-827533-1.webp",
-  "etiquetas": [
-   "Importación Japón"
-  ],
-  "retro": false,
-  "principal_tambien": false
- },
- {
-  "id": "pv_6a32619e538f4f67397bc09b",
-  "tipo": "stock",
-  "canal": "principal",
-  "nombre": "Dynasty Warriors 3 Complete Edition Remastered - PS5 - Asia",
-  "precio": 59.9,
-  "stock": true,
-  "url": "https://www.awin1.com/pclick.php?p=46998488653&a=1306523&m=17091",
-  "imagen": "https://assets.wakkap.com/image/6a32617503098c64f53a874d/dynasty-warriors-3-complete-edition-remastered-multilanguage-cov-892151-7.webp",
-  "etiquetas": [
-   "Importación Asia"
-  ],
-  "retro": false,
-  "principal_tambien": false
- },
- {
-  "id": "variant_01M90MV3DV81XG3SC6ZQ7QNKC2",
-  "tipo": "stock",
-  "canal": "principal",
-  "nombre": "Mando Dualsense Gran Turismo Edicion Limitada - PlayStation 5",
-  "precio": 84.9,
-  "stock": true,
-  "url": "https://www.awin1.com/pclick.php?p=47056596491&a=1306523&m=17091",
-  "imagen": "https://assets.wakkap.com/ps5adgt-01M90MTYDJAN12S5GX9W9EX72B.jpg",
-  "etiquetas": [
-   "Edición limitada"
-  ],
-  "retro": false,
-  "principal_tambien": false
  }
 ]
