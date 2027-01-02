@@ -2971,46 +2971,6 @@
   "puntos": 159.6
  },
  {
-  "tienda": "Amazon",
-  "id_tienda": "B0CJ3H9XD9",
-  "titulo": "Sony INZONE H5 Auriculares inalámbricos Gaming, 360 Spatial Sound, 28 H",
-  "precio": 73.55,
-  "url_afiliado": "https://www.amazon.es/dp/B0CJ3H9XD9?tag=botingamer-21",
-  "precio_antes": 123.14,
-  "imagen": "https://m.media-amazon.com/images/I/61WjB7qTt7L._AC_UY218_.jpg",
-  "categoria": "Accesorios",
-  "plataforma": "",
-  "ean": "",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "7272324f",
-  "slug": "sony-inzone-h5-auriculares-inalambricos-gaming-360-spatial-s-7272324f",
-  "precio_ref": 123.14,
-  "ref": "pvp",
-  "descuento": 40,
-  "minimo_historico": true,
-  "visto": "2027-01-02T02:50:06.699901+00:00",
-  "desde": "2026-12-25",
-  "historial": [
-   [
-    "2026-12-22",
-    73.55
-   ],
-   [
-    "2026-12-25",
-    89.0
-   ],
-   [
-    "2026-12-25",
-    73.55
-   ]
-  ],
-  "ahorro": 49.59,
-  "puntos": 157.0
- },
- {
   "tienda": "Xtralife",
   "id_tienda": "63839",
   "titulo": "Marvel's Spider-Man: Miles Morales",
@@ -4470,6 +4430,48 @@
   "historial": [
    [
     "2026-12-04",
+    39.95
+   ]
+  ],
+  "ahorro": 30.0,
+  "puntos": 147.7
+ },
+ {
+  "tienda": "TodoConsolas",
+  "id_tienda": "5026555439732",
+  "titulo": "NBA 2K27 PS5 (SP)",
+  "precio": 39.95,
+  "url_afiliado": "https://www.awin1.com/pclick.php?p=45369872383&a=1306523&m=106903",
+  "precio_antes": 69.95,
+  "imagen": "https://images.todoconsolas.com/specific_photos/1600/273695-specific_photo1.jpg?20260723140221",
+  "categoria": "Videojuegos",
+  "plataforma": "PS5",
+  "ean": "5026555439732",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "d08abaa3",
+  "slug": "nba-2k27-ps5-sp-d08abaa3",
+  "fotos": [
+   "https://static.xtralife.com/conversions/XJC2-9723710599-fullhd_w1920_h1080_q75-ps5nba2k27-1784812830.png",
+   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180751316/fee_1500_1500_png"
+  ],
+  "precio_ref": 69.95,
+  "ref": "pvp",
+  "descuento": 43,
+  "otras": [
+   [
+    "Wakkap",
+    49.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T08:18:45.738553+00:00",
+  "desde": "2026-12-08",
+  "historial": [
+   [
+    "2026-12-08",
     39.95
    ]
   ],
