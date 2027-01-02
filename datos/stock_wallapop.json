@@ -1,16 +1,16 @@
 {
- "cuando": "2027-01-02T04:18:21.753983+00:00",
+ "cuando": "2027-01-02T04:33:49.063434+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 699,
-   "anuncios": 73
-  },
   "PS5 Digital": {
    "mediana": 650,
-   "anuncios": 26
+   "anuncios": 30
+  },
+  "PS5 con lector": {
+   "mediana": 680,
+   "anuncios": 70
   },
   "PS5 Pro": {
-   "mediana": 1050,
+   "mediana": 1100,
    "anuncios": 11
   }
  },
@@ -8306,6 +8306,36 @@
    "subido": 1798836519839,
    "segunda_mano": true,
    "detectado": "2027-01-02T00:18:50.796325+00:00"
+  },
+  "e657m75dy2jo": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "e657m75dy2jo",
+   "titulo": "Consola Sony PlayStation 5 Blanca",
+   "precio": 680.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-blanca-1340258172",
+   "ciudad": "La Papiola",
+   "valoraciones": 7,
+   "ventas": 9,
+   "nota": null,
+   "subido": 1798857184130,
+   "segunda_mano": true,
+   "detectado": "2027-01-02T04:33:49.063434+00:00"
+  },
+  "pj9ndn7n8mze": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 Digital",
+   "id": "pj9ndn7n8mze",
+   "titulo": "Consola PlayStation 5 (PS5) Digital Edition",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-digital-edition-1340255213",
+   "ciudad": "Vitoria-Gasteiz",
+   "valoraciones": 15,
+   "ventas": 1,
+   "nota": null,
+   "subido": 1798854905237,
+   "segunda_mano": true,
+   "detectado": "2027-01-02T04:33:49.063434+00:00"
   }
  }
 }
