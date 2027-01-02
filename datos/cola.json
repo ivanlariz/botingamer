@@ -36,6 +36,48 @@
  },
  {
   "tienda": "Xtralife",
+  "id_tienda": "80552",
+  "titulo": "Farming Simulator 22: Premium Edition",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-80552)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Ffarming-simulator-22-premium-edition%2F80552)",
+  "precio_antes": 44.95,
+  "imagen": "https://static.xtralife.com/conversions/5RC8-23PY456068-fullhd_w1920_h1080_q75-farmingsimulator22ps5-1687864367.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "4064635500409",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "be1a703d",
+  "slug": "farming-simulator-22-premium-edition-be1a703d",
+  "fotos": [
+   "https://assets.wakkap.com/image/6194e44a1c4267000c32c227/2107231631-n-ps4sfs2.jpeg",
+   "https://images.todoconsolas.com/specific_photos/1600/180689-specific_photo1.jpg?20251231121240"
+  ],
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 56,
+  "otras": [
+   [
+    "Wakkap",
+    44.9
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T08:50:11.006739+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ]
+  ],
+  "ahorro": 24.96,
+  "puntos": 182.4
+ },
+ {
+  "tienda": "Xtralife",
   "id_tienda": "69125",
   "titulo": "Destroy all Humans 2: Reprobed",
   "precio": 9.99,
@@ -4423,48 +4465,6 @@
   "historial": [
    [
     "2026-12-04",
-    39.95
-   ]
-  ],
-  "ahorro": 30.0,
-  "puntos": 147.7
- },
- {
-  "tienda": "TodoConsolas",
-  "id_tienda": "5026555439732",
-  "titulo": "NBA 2K27 PS5 (SP)",
-  "precio": 39.95,
-  "url_afiliado": "https://www.awin1.com/pclick.php?p=45369872383&a=1306523&m=106903",
-  "precio_antes": 69.95,
-  "imagen": "https://images.todoconsolas.com/specific_photos/1600/273695-specific_photo1.jpg?20260723140221",
-  "categoria": "Videojuegos",
-  "plataforma": "PS5",
-  "ean": "5026555439732",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "d08abaa3",
-  "slug": "nba-2k27-ps5-sp-d08abaa3",
-  "fotos": [
-   "https://static.xtralife.com/conversions/XJC2-9723710599-fullhd_w1920_h1080_q75-ps5nba2k27-1784812830.png",
-   "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180751316/fee_1500_1500_png"
-  ],
-  "precio_ref": 69.95,
-  "ref": "pvp",
-  "descuento": 43,
-  "otras": [
-   [
-    "Wakkap",
-    49.9
-   ]
-  ],
-  "minimo_historico": false,
-  "visto": "2027-01-02T08:18:45.738553+00:00",
-  "desde": "2026-12-08",
-  "historial": [
-   [
-    "2026-12-08",
     39.95
    ]
   ],
