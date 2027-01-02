@@ -1,16 +1,16 @@
 {
- "cuando": "2027-01-02T09:03:12.674329+00:00",
+ "cuando": "2027-01-02T09:18:43.550434+00:00",
  "mercado": {
-  "PS5 con lector": {
-   "mediana": 680,
-   "anuncios": 70
-  },
   "PS5 Digital": {
-   "mediana": 652,
-   "anuncios": 26
+   "mediana": 700,
+   "anuncios": 29
+  },
+  "PS5 con lector": {
+   "mediana": 689,
+   "anuncios": 66
   },
   "PS5 Pro": {
-   "mediana": 1000,
+   "mediana": 1095,
    "anuncios": 10
   }
  },
@@ -8338,6 +8338,21 @@
    "segunda_mano": true,
    "detectado": "2027-01-02T08:33:26.349466+00:00",
    "fuera": "2027-01-02T09:03:12.674329+00:00"
+  },
+  "36e898019v6d": {
+   "tienda": "Wallapop",
+   "modelo": "PS5 con lector",
+   "id": "36e898019v6d",
+   "titulo": "Consola PlayStation 5 y 6 Juegos",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-y-6-juegos-1340294987",
+   "ciudad": "Moncofa",
+   "valoraciones": 309,
+   "ventas": 289,
+   "nota": null,
+   "subido": 1798880594946,
+   "segunda_mano": true,
+   "detectado": "2027-01-02T09:18:43.550434+00:00"
   }
  }
 }
