@@ -20,7 +20,6 @@ from motor.fuentes import aliexpress, awin, todoconsolas
 
 LISTA = config.DATOS / "externos.json"
 SALIDA = config.DATOS / "externos_precios.json"
-ALTA = config.DATOS / "externos_alta.json"   # Evercade de TodoConsolas entre los que elegir qué dar de alta
 WEB = "https://retrodelnorte.com"
 MINIMO = {"TodoConsolas": 10000, "Wakkap": 5000, "Xtralife": 1000}   # menos filas = catálogo a medias
 HORAS_FICHA, FICHAS_POR_PASADA = 4, 2
@@ -91,36 +90,7 @@ def _ebay(ids: list[str]) -> dict[str, tuple]:
         return {i: v for i, v in ex.map(uno, ids) if v}
 
 
-def candidatos() -> None:
-    """Una sola vez: consolas, accesorios y juegos de las secciones vacías de la tienda (petición 2-ene-2027)."""
-    if detector.cargar(ALTA, {}).get("lote") == 2:
-        return
-    filas = todoconsolas.filas()
-    if len(filas) < MINIMO["TodoConsolas"]:
-        return
-    elegidos = []
-    for f in filas:
-        precio = awin._num(f["search_price"])
-        tipo, usado = f["product_type"] or "", f["condition"] in ("used", "refurbished")
-        vacias = any(x in tipo for x in ("Xbox360", "Xbox One", "Xbox Series", "PS4", "PS5", "Switch 2"))
-        if not ("amiibo" in f["product_name"].lower() or usado and f["merchant_category"] in segunda.CATEGORIAS
-                and (vacias or f["merchant_category"] != "Videojuego")) or f["in_stock"] != "1" \
-                or f.get("pre_order") == "1" or not f["merchant_image_url"] or not f["aw_deep_link"] or not precio:
-            continue
-        nombre, edicion = segunda._limpio(f["product_name"])
-        elegidos.append({"id": f["merchant_product_id"], "nombre": nombre, "edicion": edicion, "precio": precio,
-                         "estado": f["condition"], "tipo": f["product_type"], "categoria": f["merchant_category"],
-                         "url": f["aw_deep_link"], "ficha": f["merchant_deep_link"], "imagen": f["merchant_image_url"],
-                         "ean": todoconsolas.ean(f)})
-    detector.guardar(ALTA, {"lote": 2, "tc": todoconsolas.cuando(), "productos": elegidos})
-    print(f"[externos] {len(elegidos)} candidatos para dar de alta")
-
-
 def revisar(leidos=None) -> None:
-    try:
-        candidatos()
-    except Exception as e:
-        print(f"[externos] candidatos falló: {type(e).__name__}")
     lista = detector.cargar(LISTA, [])
     if not lista:
         return
