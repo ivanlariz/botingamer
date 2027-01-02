@@ -1,5 +1,37 @@
 [
  {
+  "tienda": "Instant Gaming",
+  "id_tienda": "13400",
+  "titulo": "Dead Island 2 - XBOX One & XBOX Series X|S",
+  "precio": 9.99,
+  "url_afiliado": "https://www.instant-gaming.com/es/13400-comprar-dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store/?igr=gamer-88710b",
+  "precio_antes": 49.95,
+  "imagen": "https://gaming-cdn.com/images/products/13400/616x353/dead-island-2-xbox-one-xbox-series-x-s-juego-microsoft-store-cover.jpg?v=1739359692",
+  "categoria": "Juegos digitales",
+  "plataforma": "Xbox Series",
+  "ean": "",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "13122886",
+  "slug": "dead-island-2-xbox-one-xbox-series-x-s-13122886",
+  "precio_ref": 49.95,
+  "ref": "pvp",
+  "descuento": 80,
+  "minimo_historico": false,
+  "visto": "2027-01-02T10:19:06.331704+00:00",
+  "desde": "2026-12-05",
+  "historial": [
+   [
+    "2026-12-05",
+    9.99
+   ]
+  ],
+  "ahorro": 39.96,
+  "puntos": 297.0
+ },
+ {
   "tienda": "Xtralife",
   "id_tienda": "69603",
   "titulo": "Yakuza: Like a Dragon",
@@ -67,6 +99,47 @@
   ],
   "minimo_historico": false,
   "visto": "2027-01-02T08:50:11.006739+00:00",
+  "desde": "2026-12-04",
+  "historial": [
+   [
+    "2026-12-04",
+    19.99
+   ]
+  ],
+  "ahorro": 24.96,
+  "puntos": 182.4
+ },
+ {
+  "tienda": "Xtralife",
+  "id_tienda": "82581",
+  "titulo": "Just Dance 2024 Edición Estándar (Código de descarga)",
+  "precio": 19.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(360200)product(106116-82581)ttid(3)url(https%3A%2F%2Fwww.xtralife.com%2Fproducto%2Fjust-dance-2024-edicion-estandar-codigo-de-descarga%2F82581)",
+  "precio_antes": 44.95,
+  "imagen": "https://static.xtralife.com/conversions/ZJC2-09X4454490-fullhd_w1920_h1080_q75-ps5justdance2024-1686729326.png",
+  "categoria": "Juegos",
+  "plataforma": "PS5",
+  "ean": "3307216277989",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "0495ee89",
+  "slug": "just-dance-2024-edicion-estandar-codigo-de-descarga-0495ee89",
+  "fotos": [
+   "https://images.todoconsolas.com/specific_photos/1600/250893-specific_photo1.jpg?20251106112546"
+  ],
+  "precio_ref": 44.95,
+  "ref": "pvp",
+  "descuento": 56,
+  "otras": [
+   [
+    "TodoConsolas",
+    24.95
+   ]
+  ],
+  "minimo_historico": false,
+  "visto": "2027-01-02T10:19:06.040485+00:00",
   "desde": "2026-12-04",
   "historial": [
    [
@@ -82438,62 +82511,6 @@
   "puntos": 37.2
  },
  {
-  "tienda": "MediaMarkt",
-  "id_tienda": "1606008",
-  "titulo": "Mando Nintendo Switch 2 - Turtle beach Afterglow™ Wired Controller, Compatible con Switch, Con cable, Translúcido",
-  "precio": 24.99,
-  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1606008)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-nintendo-switch-2-turtle-beach-afterglowtm-wired-controller-compatible-con-nintendo-switch-con-cable-translucido-1606008.html)",
-  "precio_antes": null,
-  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_177512325/fee_1500_1500_png",
-  "categoria": "",
-  "plataforma": "Switch 2",
-  "ean": "0840454402254",
-  "cupon": "",
-  "manual": false,
-  "envio_rapido": false,
-  "envio_espana": false,
-  "clave": "ba7daaa8",
-  "slug": "mando-nintendo-switch-2-turtle-beach-afterglowtm-wired-contr-ba7daaa8",
-  "precio_ref": 30.99,
-  "ref": "historial",
-  "descuento": 19,
-  "minimo_historico": true,
-  "visto": "2027-01-01T22:18:39.081488+00:00",
-  "desde": "2026-12-29",
-  "historial": [
-   [
-    "2026-12-04",
-    31.99
-   ],
-   [
-    "2026-12-11",
-    34.9
-   ],
-   [
-    "2026-12-13",
-    28.84
-   ],
-   [
-    "2026-12-15",
-    34.9
-   ],
-   [
-    "2026-12-16",
-    30.99
-   ],
-   [
-    "2026-12-21",
-    27.99
-   ],
-   [
-    "2026-12-29",
-    24.99
-   ]
-  ],
-  "ahorro": 6.0,
-  "puntos": 37.0
- },
- {
   "tienda": "TodoConsolas",
   "id_tienda": "5056635622259",
   "titulo": "The Rogue Prince of Persia PS5 (SP)",
@@ -82524,6 +82541,62 @@
    [
     "2026-12-14",
     24.95
+   ]
+  ],
+  "ahorro": 6.0,
+  "puntos": 37.0
+ },
+ {
+  "tienda": "MediaMarkt",
+  "id_tienda": "1606008",
+  "titulo": "Mando Nintendo Switch 2 - Turtle beach Afterglow™ Wired Controller, Compatible con Switch, Con cable, Translúcido",
+  "precio": 24.99,
+  "url_afiliado": "https://pdt.tradedoubler.com/click?a(3510234)p(336358)product(49575-1606008)ttid(3)url(https%3A%2F%2Fwww.mediamarkt.es%2Fes%2Fproduct%2F_mando-nintendo-switch-2-turtle-beach-afterglowtm-wired-controller-compatible-con-nintendo-switch-con-cable-translucido-1606008.html)",
+  "precio_antes": null,
+  "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_177512325/fee_1500_1500_png",
+  "categoria": "",
+  "plataforma": "Switch 2",
+  "ean": "0840454402254",
+  "cupon": "",
+  "manual": false,
+  "envio_rapido": false,
+  "envio_espana": false,
+  "clave": "ba7daaa8",
+  "slug": "mando-nintendo-switch-2-turtle-beach-afterglowtm-wired-contr-ba7daaa8",
+  "precio_ref": 30.99,
+  "ref": "historial",
+  "descuento": 19,
+  "minimo_historico": true,
+  "visto": "2027-01-02T10:19:06.229178+00:00",
+  "desde": "2026-12-29",
+  "historial": [
+   [
+    "2026-12-04",
+    31.99
+   ],
+   [
+    "2026-12-11",
+    34.9
+   ],
+   [
+    "2026-12-13",
+    28.84
+   ],
+   [
+    "2026-12-15",
+    34.9
+   ],
+   [
+    "2026-12-16",
+    30.99
+   ],
+   [
+    "2026-12-21",
+    27.99
+   ],
+   [
+    "2026-12-29",
+    24.99
    ]
   ],
   "ahorro": 6.0,
